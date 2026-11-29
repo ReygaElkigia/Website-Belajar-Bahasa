@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
-import { Flame, Heart, Infinity as InfinityIcon, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
+import { Flame, Heart, Infinity as InfinityIcon, Lightbulb, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
 import { buildLesson, buildPractice, checkBuild, checkTyped, lessonDefs, type Exercise, type Item, type UnitPack } from "@/lib/lessons";
 import { completeLesson, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
@@ -13,7 +13,10 @@ import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { PRAISE } from "@/data/gamify";
 import { TuuSprite, type TuuMood } from "../companion/TuuSprite";
-import { Build, Choice, Match, Speak, TypeIn, speechSupported, type Answer } from "./Exercises";
+import { Build, Choice, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
+
+/** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
+export const HINTS_PER_LESSON = 3;
 
 interface Props {
   lang: { slug: string; name: string; tts: string; dir: "ltr" | "rtl" };
@@ -72,6 +75,8 @@ function LessonScreen({ lang, units }: Props) {
   const [solved, setSolved] = useState(0);
   const [result, setResult] = useState<Answer | null>(null);
   const [ready, setReady] = useState(false);
+  const [hintsLeft, setHintsLeft] = useState(HINTS_PER_LESSON);
+  const [hint, setHint] = useState(0);
   const [phase, setPhase] = useState<Phase>("play");
   const [combo, setCombo] = useState(0);
   const [stats, setStats] = useState({ right: 0, wrong: 0, best: 0 });
@@ -101,6 +106,8 @@ function LessonScreen({ lang, units }: Props) {
     setIdx(0);
     setSolved(0);
     setResult(null);
+    setHintsLeft(HINTS_PER_LESSON);
+    setHint(0);
     setCombo(0);
     setStats({ right: 0, wrong: 0, best: 0 });
     setSummary(null);
@@ -157,7 +164,7 @@ function LessonScreen({ lang, units }: Props) {
       setResult(a);
       tuu({ type: "answer", correct: a.ok, source: "quiz" });
       if (a.ok) {
-        const c = combo + 1;
+        const c = hint ? combo : combo + 1;
         setCombo(c);
         if (c > 0 && c % 5 === 0) sfx.combo(c);
         else sfx.right();
@@ -176,7 +183,7 @@ function LessonScreen({ lang, units }: Props) {
       }
       if (a.say) window.setTimeout(() => speak(a.say!.split(" / ")[0], lang.tts), a.ok ? 150 : 350);
     },
-    [slot, combo, practice, lang.tts],
+    [slot, combo, practice, lang.tts, hint],
   );
 
   const check = useCallback(() => {
@@ -187,6 +194,7 @@ function LessonScreen({ lang, units }: Props) {
   const next = useCallback(() => {
     const ni = idx + 1;
     setResult(null);
+    setHint(0);
     setReady(false);
     checker.current = null;
     const p = getProgress();
@@ -206,6 +214,7 @@ function LessonScreen({ lang, units }: Props) {
       if (a === "skip") {
         setSolved((s) => s + 1);
         setResult(null);
+        setHint(0);
         const ni = idx + 1;
         if (ni >= slots.length) finish(stats.right, stats.wrong, stats.best);
         else setIdx(ni);
@@ -339,7 +348,15 @@ function LessonScreen({ lang, units }: Props) {
   }
 
   const ex = slot.ex;
-  const common = { tts: lang.tts, dir: lang.dir, locked: !!result, setChecker, autoDone };
+  const common = { tts: lang.tts, dir: lang.dir, locked: !!result, setChecker, autoDone, hint };
+  const steps = hintSteps(ex);
+  const canHint = !result && steps > 0 && hint < steps && hintsLeft > 0;
+  const takeHint = () => {
+    if (!canHint) return;
+    sfx.tap();
+    setHint((h) => h + 1);
+    setHintsLeft((n) => n - 1);
+  };
   const selfChecking = ex.type === "match" || ex.type === "speak";
 
   return (
@@ -375,7 +392,24 @@ function LessonScreen({ lang, units }: Props) {
 
       <main className="lesson-body">
         <div className="lesson-stage" key={slot.key}>
-          {slot.retry && <span className="ex-badge ex-badge-retry">Kesalahan sebelumnya</span>}
+          <div className="lesson-stage-top">
+            {slot.retry ? <span className="ex-badge ex-badge-retry">Kesalahan sebelumnya</span> : <span />}
+            {steps > 0 && !result && (
+              <button
+                type="button"
+                className="lesson-hint-btn"
+                onClick={takeHint}
+                disabled={!canHint}
+                title={hintsLeft <= 0 ? "Petunjuk untuk pelajaran ini sudah habis" : hint >= steps ? "Petunjuk untuk soal ini sudah maksimal" : "Buka petunjuk"}
+              >
+                <Lightbulb size={18} aria-hidden />
+                Petunjuk
+                <span className="lesson-hint-left" aria-label={`sisa ${hintsLeft} dari ${HINTS_PER_LESSON}`}>
+                  {hintsLeft}
+                </span>
+              </button>
+            )}
+          </div>
           {ex.type === "intro" || ex.type === "meaning" || ex.type === "word" || ex.type === "listen" ? (
             <Choice ex={ex} {...common} />
           ) : ex.type === "match" ? (

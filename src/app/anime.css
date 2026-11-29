@@ -6340,3 +6340,96 @@ button.world-flag[aria-current="true"] {
     animation: none;
   }
 }
+
+/* ---------- Petunjuk di pelajaran ---------- */
+
+.lesson-stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 36px;
+  margin-bottom: 6px;
+}
+
+.lesson-hint-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 4px 6px 4px 12px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: 2px 2px 0 var(--stroke);
+  font: 700 14px/1 var(--font-sans);
+  cursor: pointer;
+}
+
+.lesson-hint-btn:not(:disabled):hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--stroke);
+}
+
+.lesson-hint-btn svg {
+  color: #e0a100;
+}
+
+.lesson-hint-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lesson-hint-left {
+  display: grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--pen);
+  color: #fff;
+  font-size: 13px;
+}
+
+.ex-hint-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 4px;
+  padding: 8px 12px;
+  border: 1.5px dashed #e0a100;
+  border-radius: 12px;
+  background: color-mix(in srgb, #ffd54a 16%, var(--sheet));
+  font-size: 15px;
+  animation: tuu-bubble-in 260ms var(--ease);
+}
+
+.ex-hint-note svg {
+  flex: none;
+  color: #c98c00;
+}
+
+.ex-hint-letters {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.ex-option[data-struck] {
+  opacity: 0.35;
+  text-decoration: line-through;
+}
+
+.ex-match-tile[data-state="hint"] {
+  border-color: #e0a100;
+  background: color-mix(in srgb, #ffd54a 30%, var(--sheet));
+  animation: ex-hint-pulse 600ms ease-in-out 3;
+}
+
+@keyframes ex-hint-pulse {
+  50% {
+    transform: scale(1.04);
+  }
+}

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Mic, Snail, Volume2 } from "lucide-react";
+import { Lightbulb, Mic, Snail, Volume2 } from "lucide-react";
 import { speak } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
 import { mainForm, speechScore, type Exercise, type Item } from "@/lib/lessons";
@@ -25,6 +25,38 @@ export interface ExProps<E extends Exercise> {
   setChecker: (fn: (() => Answer) | null) => void;
   /** Latihan yang menilai dirinya sendiri (pasangkan, ucapkan). */
   autoDone: (a: Answer | "skip") => void;
+  /** Jumlah petunjuk yang sudah dibuka untuk soal ini (0 = belum ada). */
+  hint?: number;
+}
+
+/** Berapa petunjuk yang bisa dibuka untuk satu soal. */
+export function hintSteps(ex: Exercise): number {
+  if (ex.type === "speak") return 0;
+  if (ex.type === "match") return 1;
+  if (ex.type === "build") return Math.min(2, Math.max(0, ex.answer.length - 1));
+  if (ex.type === "type") return 2;
+  return Math.min(2, ex.options.length - 2);
+}
+
+/** "makan malam" → langkah 1: "m____ m_____", langkah 2: separuh huruf terbuka. */
+export function letterHint(answer: string, step: number) {
+  const main = answer.split(/\s*[\/;(]\s*/)[0].trim();
+  return main
+    .split(" ")
+    .map((w) => {
+      const chars = [...w];
+      const open = step >= 2 ? Math.ceil(chars.length / 2) : 1;
+      return chars.map((c, i) => (i < open || !/\p{L}/u.test(c) ? c : "_")).join("");
+    })
+    .join("  ");
+}
+
+function HintNote({ children }: { children: React.ReactNode }) {
+  return (
+    <p className="ex-hint-note" role="status">
+      <Lightbulb size={16} aria-hidden /> {children}
+    </p>
+  );
 }
 
 const say = (text: string, tts: string, slow = false) => speak(mainForm(text), tts, { slow });
@@ -48,10 +80,13 @@ export function TargetText({ item, tts, dir, big = true, hint }: { item: Item; t
 
 /* ---------- Pilihan ganda (kata baru, arti, kata, dengar) ---------- */
 
-export function Choice({ ex, tts, dir, locked, setChecker }: ExProps<Extract<Exercise, { type: "intro" | "meaning" | "word" | "listen" }>>) {
+export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extract<Exercise, { type: "intro" | "meaning" | "word" | "listen" }>>) {
   const [picked, setPicked] = useState<string | null>(null);
   const showWord = ex.type === "word";
   const item = ex.item;
+  // Urutan pilihan salah yang dicoret oleh petunjuk, ditentukan sekali per soal.
+  const wrongOrder = useMemo(() => ex.options.filter((o) => o.id !== item.id).sort(() => Math.random() - 0.5), [ex, item.id]);
+  const struck = new Set(wrongOrder.slice(0, hint).map((o) => o.id));
 
   useEffect(() => {
     if (ex.type !== "word") say(item.word, tts);
@@ -74,7 +109,7 @@ export function Choice({ ex, tts, dir, locked, setChecker }: ExProps<Extract<Exe
     const key = (e: KeyboardEvent) => {
       if (locked || (e.target as HTMLElement)?.tagName === "INPUT") return;
       const n = Number(e.key);
-      if (n >= 1 && n <= ex.options.length) {
+      if (n >= 1 && n <= ex.options.length && !struck.has(ex.options[n - 1].id)) {
         setPicked(ex.options[n - 1].id);
         sfx.tap();
         if (showWord) say(ex.options[n - 1].word, tts);
@@ -82,7 +117,8 @@ export function Choice({ ex, tts, dir, locked, setChecker }: ExProps<Extract<Exe
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
-  }, [ex.options, locked, showWord, tts]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ex.options, locked, showWord, tts, hint]);
 
   return (
     <div className="ex">
@@ -100,8 +136,9 @@ export function Choice({ ex, tts, dir, locked, setChecker }: ExProps<Extract<Exe
           </button>
         </div>
       ) : ex.type !== "word" ? (
-        <TargetText item={item} tts={tts} dir={dir} big={item.kind === "word"} hint={ex.type === "intro" ? `Petunjuk: ${item.meaning}` : undefined} />
+        <TargetText item={item} tts={tts} dir={dir} big={item.kind === "word"} />
       ) : null}
+      {hint > 0 && <HintNote>{hint === 1 ? "Satu pilihan yang salah sudah dicoret." : "Dua pilihan yang salah sudah dicoret."}</HintNote>}
       <ul className={`ex-options${showWord ? " ex-options-target" : ""}`}>
         {ex.options.map((o, i) => (
           <li key={o.id}>
@@ -109,7 +146,8 @@ export function Choice({ ex, tts, dir, locked, setChecker }: ExProps<Extract<Exe
               type="button"
               className="ex-option"
               aria-pressed={picked === o.id}
-              disabled={locked}
+              data-struck={struck.has(o.id) || undefined}
+              disabled={locked || struck.has(o.id)}
               onClick={() => {
                 setPicked(o.id);
                 sfx.tap();
@@ -137,7 +175,7 @@ export function Choice({ ex, tts, dir, locked, setChecker }: ExProps<Extract<Exe
 
 /* ---------- Pasangkan ---------- */
 
-export function Match({ ex, tts, dir, autoDone }: ExProps<Extract<Exercise, { type: "match" }>>) {
+export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exercise, { type: "match" }>>) {
   const left = useMemo(() => [...ex.items].sort(() => Math.random() - 0.5), [ex]);
   const right = useMemo(() => [...ex.items].sort(() => Math.random() - 0.5), [ex]);
   const [sel, setSel] = useState<{ side: "l" | "r"; id: string } | null>(null);
@@ -145,6 +183,16 @@ export function Match({ ex, tts, dir, autoDone }: ExProps<Extract<Exercise, { ty
   const [bad, setBad] = useState<string[]>([]);
   const [okFlash, setOkFlash] = useState<string | null>(null);
   const finished = useRef(false);
+  const [glow, setGlow] = useState<string | null>(null);
+  useEffect(() => {
+    if (!hint) return;
+    const target = ex.items.find((it) => !done.includes(it.id));
+    if (!target) return;
+    setGlow(target.id);
+    const t = window.setTimeout(() => setGlow(null), 1800);
+    return () => window.clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hint]);
 
   const pick = (side: "l" | "r", id: string, item: Item) => {
     if (done.includes(id)) return;
@@ -175,7 +223,9 @@ export function Match({ ex, tts, dir, autoDone }: ExProps<Extract<Exercise, { ty
   };
 
   const state = (id: string, side: "l" | "r") =>
-    done.includes(id) ? (okFlash === id ? "ok" : "done") : bad.includes(id + side) ? "bad" : sel?.id === id && sel.side === side ? "sel" : undefined;
+    glow === id && !done.includes(id)
+      ? "hint"
+      : done.includes(id) ? (okFlash === id ? "ok" : "done") : bad.includes(id + side) ? "bad" : sel?.id === id && sel.side === side ? "sel" : undefined;
 
   return (
     <div className="ex">
@@ -208,7 +258,7 @@ export function Match({ ex, tts, dir, autoDone }: ExProps<Extract<Exercise, { ty
 
 /* ---------- Ketik artinya ---------- */
 
-export function TypeIn({ ex, tts, dir, locked, setChecker, check }: ExProps<Extract<Exercise, { type: "type" }>> & { check: (v: string) => "right" | "typo" | "wrong" }) {
+export function TypeIn({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExProps<Extract<Exercise, { type: "type" }>> & { check: (v: string) => "right" | "typo" | "wrong" }) {
   const [v, setV] = useState("");
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => {
@@ -229,6 +279,11 @@ export function TypeIn({ ex, tts, dir, locked, setChecker, check }: ExProps<Extr
     <div className="ex">
       <h2 className="ex-title">Tulis artinya dalam bahasa Indonesia</h2>
       <TargetText item={ex.item} tts={tts} dir={dir} big={ex.item.kind === "word"} />
+      {hint > 0 && (
+        <HintNote>
+          <span className="ex-hint-letters">{letterHint(ex.item.meaning, hint)}</span>
+        </HintNote>
+      )}
       <input
         ref={input}
         className="ex-input"
@@ -247,7 +302,7 @@ export function TypeIn({ ex, tts, dir, locked, setChecker, check }: ExProps<Extr
 
 /* ---------- Susun kalimat dari ubin ---------- */
 
-export function Build({ ex, tts, dir, locked, setChecker, check }: ExProps<Extract<Exercise, { type: "build" }>> & { check: (p: string[], a: string[]) => boolean }) {
+export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExProps<Extract<Exercise, { type: "build" }>> & { check: (p: string[], a: string[]) => boolean }) {
   const tiles = useMemo(() => ex.tiles.map((t, i) => ({ t, k: `${i}` })), [ex]);
   const [chosen, setChosen] = useState<string[]>([]);
   const toTarget = ex.dir === "to-target";
@@ -289,6 +344,14 @@ export function Build({ ex, tts, dir, locked, setChecker, check }: ExProps<Extra
         </div>
       ) : (
         <TargetText item={ex.item} tts={tts} dir={dir} big={false} />
+      )}
+      {hint > 0 && (
+        <HintNote>
+          {hint === 1 ? "Kata pertama: " : "Dua kata pertama: "}
+          <strong lang={toTarget ? tts : "id"} dir={toTarget ? dir : "ltr"}>
+            {ex.answer.slice(0, hint).join(" ")}
+          </strong>
+        </HintNote>
       )}
       <div className="ex-answer-line" data-empty={!chosen.length || undefined} dir={toTarget ? dir : "ltr"}>
         {chosen.map((k) => (
