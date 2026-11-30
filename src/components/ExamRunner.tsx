@@ -17,6 +17,8 @@ interface Props {
   tts: string;
   dir: "ltr" | "rtl";
   onExit: () => void;
+  /** Batas waktu total dalam detik (mode simulasi). Soal yang belum dijawab saat waktu habis dihitung 0. */
+  timeLimit?: number;
 }
 
 /** Hasil satu soal: skor 0..1 dan apakah dinilai otomatis. */
@@ -38,11 +40,19 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-export function ExamRunner({ examId, langSlug, part, tts, dir, onExit }: Props) {
+export function ExamRunner({ examId, langSlug, part, tts, dir, onExit, timeLimit }: Props) {
   const [i, setI] = useState(0);
-  const [results, setResults] = useState<Result[]>([]);
+  const [answered, setResults] = useState<Result[]>([]);
+  const [timedOut, setTimedOut] = useState(false);
+  const [run, setRun] = useState(0);
   const q = part.questions[i];
-  const done = i >= part.questions.length;
+  const done = timedOut || i >= part.questions.length;
+  // Saat waktu habis, soal yang belum dijawab dihitung 0 seperti di ujian sungguhan.
+  const results = useMemo(
+    () => (timedOut ? part.questions.map((x, k) => answered[k] ?? { score: 0, auto: isAuto(x) }) : answered),
+    [timedOut, part.questions, answered],
+  );
+  const missed = timedOut ? part.questions.length - answered.filter(Boolean).length : 0;
 
   const record = useCallback((r: Result) => {
     const xp = r.auto ? Math.round(XP.correct * r.score) : XP.selfCheck;
@@ -72,6 +82,8 @@ export function ExamRunner({ examId, langSlug, part, tts, dir, onExit }: Props) 
   const restart = () => {
     setI(0);
     setResults([]);
+    setTimedOut(false);
+    setRun((r) => r + 1);
   };
 
   if (done) {
@@ -91,6 +103,11 @@ export function ExamRunner({ examId, langSlug, part, tts, dir, onExit }: Props) 
             <dd>{selfPct === null ? "–" : `${selfPct}%`}</dd>
           </div>
         </dl>
+        {timedOut && (
+          <p className="small mt-4" style={{ color: "var(--margin)" }}>
+            Waktu habis. {missed} dari {part.questions.length} soal belum dijawab dan dihitung salah.
+          </p>
+        )}
         <p className="small muted mt-5">
           Persentase ini hanya gambaran latihan dan tidak dikonversi ke skor resmi ujian, karena setiap penyelenggara
           memakai skala dan pembobotan sendiri.
@@ -115,9 +132,12 @@ export function ExamRunner({ examId, langSlug, part, tts, dir, onExit }: Props) 
           {part.section}. Soal {i + 1} dari {part.questions.length}
           {q.task ? <> · <span lang={tts}>{q.task}</span></> : null}
         </p>
-        <button type="button" className="btn btn-quiet btn-sm" onClick={onExit}>
-          Keluar
-        </button>
+        <span className="row" style={{ gap: 8 }}>
+          {timeLimit ? <Countdown key={run} seconds={timeLimit} label="Sisa waktu" onDone={() => setTimedOut(true)} /> : null}
+          <button type="button" className="btn btn-quiet btn-sm" onClick={onExit}>
+            Keluar
+          </button>
+        </span>
       </div>
       <div className="quiz-progress" aria-hidden>
         <i style={{ width: `${(i / part.questions.length) * 100}%` }} />

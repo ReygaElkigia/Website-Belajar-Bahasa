@@ -92,7 +92,7 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
               </p>
               <VoiceNotice tts={l.tts} name={l.name} />
               <div className="mt-4">
-                <ExamParts exam={e} tts={l.tts} dir={l.dir} />
+                <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate />
               </div>
             </section>
           </div>

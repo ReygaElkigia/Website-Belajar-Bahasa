@@ -1,51 +1,143 @@
 "use client";
 
-import { useRef, useState } from "react";
-import type { Exam } from "@/data/exams/types";
+import { useMemo, useRef, useState } from "react";
+import { Timer } from "lucide-react";
+import type { Exam, PracticePart } from "@/data/exams/types";
 import { useProgress } from "@/lib/progress";
 import { ExamRunner } from "./ExamRunner";
 
-export function ExamParts({ exam, tts, dir }: { exam: Pick<Exam, "id" | "lang" | "parts">; tts: string; dir: "ltr" | "rtl" }) {
+const SIM_ID = "simulasi";
+
+interface Props {
+  exam: Pick<Exam, "id" | "lang" | "parts">;
+  tts: string;
+  dir: "ltr" | "rtl";
+  /** Tampilkan mode simulasi: semua bagian berurutan dengan satu batas waktu. */
+  simulate?: boolean;
+}
+
+export function ExamParts({ exam, tts, dir, simulate }: Props) {
   const [active, setActive] = useState<string | null>(null);
   const progress = useProgress();
   const best = progress.exams[exam.id] ?? {};
   const top = useRef<HTMLDivElement>(null);
-  const part = exam.parts.find((p) => p.id === active);
+  const sim = useMemo<PracticePart>(() => {
+    const questions = exam.parts.flatMap((p) => p.questions);
+    const minutes = exam.parts.reduce(
+      (n, p) => n + (p.minutes ?? Math.ceil(p.questions.length * 1.5)),
+      0,
+    );
+    return {
+      id: SIM_ID,
+      section: "Simulasi penuh",
+      title: "Simulasi penuh",
+      instructions: "Semua bagian berurutan dengan satu batas waktu.",
+      minutes,
+      questions,
+    };
+  }, [exam.parts]);
+  const part =
+    active === SIM_ID ? sim : exam.parts.find((p) => p.id === active);
 
   const open = (id: string) => {
     setActive(id);
-    requestAnimationFrame(() => top.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    requestAnimationFrame(() =>
+      top.current?.scrollIntoView({ behavior: "smooth", block: "start" }),
+    );
   };
 
   return (
     <div ref={top} style={{ scrollMarginTop: 80 }}>
       {part ? (
-        <ExamRunner key={part.id} examId={exam.id} langSlug={exam.lang} part={part} tts={tts} dir={dir} onExit={() => setActive(null)} />
+        <ExamRunner
+          key={part.id}
+          examId={exam.id}
+          langSlug={exam.lang}
+          part={part}
+          tts={tts}
+          dir={dir}
+          onExit={() => setActive(null)}
+          timeLimit={part.id === SIM_ID ? (part.minutes ?? 30) * 60 : undefined}
+        />
       ) : (
-        <ul className="part-list">
-          {exam.parts.map((p) => (
-            <li key={p.id}>
-              <span>
-                <span className="row" style={{ gap: 8 }}>
-                  <strong>{p.title}</strong>
-                  <span className="level">{p.questions.length} soal</span>
-                  {p.minutes ? <span className="level">±{p.minutes} menit</span> : null}
-                </span>
-                <span className="small muted" style={{ display: "block", marginTop: 4 }}>
-                  {p.instructions}
-                </span>
-                {best[p.id] !== undefined && (
-                  <span className="small" style={{ display: "block", marginTop: 4, color: "var(--ok)" }}>
-                    Skor terbaik: {best[p.id]}%
-                  </span>
+        <>
+          {simulate && (
+            <div className="panel sim-panel">
+              <div>
+                <h3 style={{ marginBottom: 4 }}>
+                  <Timer
+                    size={20}
+                    aria-hidden
+                    style={{ verticalAlign: "-3px", marginRight: 6 }}
+                  />
+                  Simulasi penuh
+                </h3>
+                <p className="small muted">
+                  {sim.questions.length} soal dari semua bagian, berurutan,
+                  dengan satu batas waktu ±{sim.minutes} menit. Soal yang belum
+                  dijawab saat waktu habis dihitung salah.
+                </p>
+                {best[SIM_ID] !== undefined && (
+                  <p
+                    className="small"
+                    style={{ marginTop: 4, color: "var(--ok)" }}
+                  >
+                    Skor simulasi terbaik: {best[SIM_ID]}%
+                  </p>
                 )}
-              </span>
-              <button type="button" className="btn btn-primary btn-sm" onClick={() => open(p.id)}>
-                {best[p.id] !== undefined ? "Ulangi" : "Mulai"}
+              </div>
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={() => open(SIM_ID)}
+              >
+                {best[SIM_ID] !== undefined
+                  ? "Ulangi simulasi"
+                  : "Mulai simulasi"}
               </button>
-            </li>
-          ))}
-        </ul>
+            </div>
+          )}
+          <ul className="part-list">
+            {exam.parts.map((p) => (
+              <li key={p.id}>
+                <span>
+                  <span className="row" style={{ gap: 8 }}>
+                    <strong>{p.title}</strong>
+                    <span className="level">{p.questions.length} soal</span>
+                    {p.minutes ? (
+                      <span className="level">±{p.minutes} menit</span>
+                    ) : null}
+                  </span>
+                  <span
+                    className="small muted"
+                    style={{ display: "block", marginTop: 4 }}
+                  >
+                    {p.instructions}
+                  </span>
+                  {best[p.id] !== undefined && (
+                    <span
+                      className="small"
+                      style={{
+                        display: "block",
+                        marginTop: 4,
+                        color: "var(--ok)",
+                      }}
+                    >
+                      Skor terbaik: {best[p.id]}%
+                    </span>
+                  )}
+                </span>
+                <button
+                  type="button"
+                  className="btn btn-primary btn-sm"
+                  onClick={() => open(p.id)}
+                >
+                  {best[p.id] !== undefined ? "Ulangi" : "Mulai"}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
     </div>
   );
