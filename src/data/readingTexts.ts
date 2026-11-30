@@ -194,6 +194,39 @@ It is in that space that I have, at last, learned to feel at home.`,
 每天晚上，她都把自己的经历写在日记里。 | měi tiān wǎnshang, tā dōu bǎ zìjǐ de jīnglì xiě zài rìjì lǐ.
 回国前，她给家人买了纪念品。 | huíguó qián, tā gěi jiārén mǎi le jìniànpǐn.
 她明年还要再去，所以现在每天都学习中文。 | tā míngnián hái yào zài qù, suǒyǐ xiànzài měi tiān dōu xuéxí Zhōngwén.`,
+    sari: `
+上个月，萨丽在西安一家科技公司申请了数据分析师的职位。 | shàng ge yuè, Sàlì zài Xī'ān yì jiā kējì gōngsī shēnqǐng le shùjù fēnxīshī de zhíwèi.
+她的申请通过了，被邀请周一去面试。 | tā de shēnqǐng tōngguò le, bèi yāoqǐng zhōuyī qù miànshì.
+面试官问她为什么想离开现在的工作。 | miànshìguān wèn tā wèishénme xiǎng líkāi xiànzài de gōngzuò.
+萨丽回答说，她在寻找更大的责任和成长的机会。 | Sàlì huídá shuō, tā zài xúnzhǎo gèng dà de zérèn hé chéngzhǎng de jīhuì.
+接着，她被要求讲一个失败的项目。 | jiēzhe, tā bèi yāoqiú jiǎng yí ge shībài de xiàngmù.
+尽管很紧张，她还是承认了自己的错误，并说明了从中学到的东西。 | jǐnguǎn hěn jǐnzhāng, tā háishi chéngrèn le zìjǐ de cuòwù, bìng shuōmíng le cóng zhōng xuédào de dōngxi.
+一周后，公司通知她这个职位已经由别人担任了。 | yì zhōu hòu, gōngsī tōngzhī tā zhège zhíwèi yǐjīng yóu biérén dānrèn le.
+不过，他们为她提供了另一个团队的六个月合同。 | búguò, tāmen wèi tā tígōng le lìng yí ge tuánduì de liù ge yuè hétong.
+要不是她坦诚地谈了自己的失败，也许就不会得到这个机会。 | yàobúshì tā tǎnchéng de tán le zìjǐ de shībài, yěxǔ jiù bú huì dédào zhège jīhuì.
+萨丽接受了这个机会，现在她把那次面试看作一次宝贵的经历。 | Sàlì jiēshòu le zhège jīhuì, xiànzài tā bǎ nà cì miànshì kànzuò yí cì bǎoguì de jīnglì.`,
+    kota: `
+自从远程办公变得普遍以来，西安市中心的许多写字楼都空了一半。 | zìcóng yuǎnchéng bàngōng biàn de pǔbiàn yǐlái, Xī'ān shì zhōngxīn de xǔduō xiězìlóu dōu kōng le yíbàn.
+对附近餐馆和商店的老板来说，上班族的减少意味着失去大部分收入。 | duì fùjìn cānguǎn hé shāngdiàn de lǎobǎn lái shuō, shàngbānzú de jiǎnshǎo yìwèizhe shīqù dà bùfen shōurù.
+然而，常常被忽视的是这一变化所带来的机遇。 | rán'ér, chángcháng bèi hūshì de shì zhè yí biànhuà suǒ dàilái de jīyù.
+一些城市把空置的写字楼改造成住宅，让居民重新回到市中心。 | yìxiē chéngshì bǎ kòngzhì de xiězìlóu gǎizào chéng zhùzhái, ràng jūmín chóngxīn huídào shì zhōngxīn.
+这类政策固然成本高，也需要修改建筑法规。 | zhè lèi zhèngcè gùrán chéngběn gāo, yě xūyào xiūgǎi jiànzhù fǎguī.
+此外，并非所有建筑都适合改造成住房。 | cǐwài, bìngfēi suǒyǒu jiànzhù dōu shìhé gǎizào chéng zhùfáng.
+批评者认为，政府应该鼓励员工回到办公室。 | pīpíngzhě rènwéi, zhèngfǔ yīnggāi gǔlì yuángōng huídào bàngōngshì.
+但是，强迫人们回到旧的工作模式，恐怕难以成为长久之计。 | dànshì, qiǎngpò rénmen huídào jiù de gōngzuò móshì, kǒngpà nányǐ chéngwéi chángjiǔ zhī jì.
+真正需要的，是把居住、工作和公共空间结合起来的城市规划。 | zhēnzhèng xūyào de, shì bǎ jūzhù, gōngzuò hé gōnggòng kōngjiān jiéhé qǐlái de chéngshì guīhuà.
+只有这样，市中心才能在更加灵活的工作时代生存下去。 | zhǐyǒu zhèyàng, shì zhōngxīn cái néng zài gèngjiā línghuó de gōngzuò shídài shēngcún xiàqù.`,
+    bahasa: `
+人们常说，学会一门新语言，就是得到一个新的灵魂。 | rénmen cháng shuō, xuéhuì yì mén xīn yǔyán, jiù shì dédào yí ge xīn de línghún.
+这话很美，但或许有些过于简单。 | zhè huà hěn měi, dàn huòxǔ yǒuxiē guòyú jiǎndān.
+在西安生活了十年以后，我开始用中文做梦。 | zài Xī'ān shēnghuó le shí nián yǐhòu, wǒ kāishǐ yòng Zhōngwén zuò mèng.
+可是每次给母亲打电话时，有些词会突然在舌尖上变得陌生。 | kěshì měi cì gěi mǔqīn dǎ diànhuà shí, yǒuxiē cí huì tūrán zài shéjiān shang biàn de mòshēng.
+直到那些记忆开始淡去，我才意识到语言与记忆联系得多么紧密。 | zhídào nàxiē jìyì kāishǐ dànqù, wǒ cái yìshí dào yǔyán yǔ jìyì liánxì de duōme jǐnmì.
+第二语言给了我成为另一个人的自由：更直接，有时也更大胆。 | dì-èr yǔyán gěi le wǒ chéngwéi lìng yí ge rén de zìyóu: gèng zhíjiē, yǒushí yě gèng dàdǎn.
+然而这份自由是有代价的：我与童年的语言渐渐有了距离。 | rán'ér zhè fèn zìyóu shì yǒu dàijià de: wǒ yǔ tóngnián de yǔyán jiànjiàn yǒu le jùlí.
+也许身份认同并不是我们拥有的东西，而是我们不断翻译的东西。 | yěxǔ shēnfèn rèntóng bìng bú shì wǒmen yōngyǒu de dōngxi, ér shì wǒmen búduàn fānyì de dōngxi.
+在两种语言之间，有一个不完全属于任何一方的空间。 | zài liǎng zhǒng yǔyán zhī jiān, yǒu yí ge bù wánquán shǔyú rènhé yì fāng de kōngjiān.
+正是在那个空间里，我终于找到了归属感。 | zhèng shì zài nàge kōngjiān lǐ, wǒ zhōngyú zhǎodào le guīshǔgǎn.`,
   },
 
   arab: {

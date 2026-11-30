@@ -329,6 +329,110 @@ If you haven't read the report, please do so before Monday. | Kalau Anda belum m
       },
     ],
   },
+  mandarin: {
+    B2: [
+      {
+        title: "Kalimat 被 (pasif)",
+        body: "被 menandai pasif: subjek + 被 (+ pelaku) + kata kerja + unsur lain (了, hasil, arah). Secara tradisional dipakai untuk hal yang merugikan, tetapi kini juga netral dalam berita. Dalam lisan, 被 sering diganti 叫 atau 让.",
+        examples: `
+我的自行车被偷了。 | wǒ de zìxíngchē bèi tōu le. | Sepeda saya dicuri.
+这个问题已经被解决了。 | zhège wèntí yǐjīng bèi jiějué le. | Masalah ini sudah diselesaikan.
+他被公司派到上海工作。 | tā bèi gōngsī pài dào Shànghǎi gōngzuò. | Dia ditugaskan perusahaan bekerja di Shanghai.`,
+      },
+      {
+        title: "Penghubung berpasangan: 不但……而且, 既……又, 即使……也",
+        body: "Bahasa Mandarin lanjut banyak memakai penghubung berpasangan untuk menyusun argumen: 不但……而且 (tidak hanya … tetapi juga), 既……又 (baik … maupun), 即使……也 (sekalipun … tetap).",
+        examples: `
+他不但会说汉语，而且会写汉字。 | tā búdàn huì shuō Hànyǔ, érqiě huì xiě Hànzì. | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga bisa menulis hanzi.
+这个办法既省钱又省时间。 | zhège bànfǎ jì shěng qián yòu shěng shíjiān. | Cara ini hemat uang sekaligus hemat waktu.
+即使下雨，比赛也照常进行。 | jíshǐ xià yǔ, bǐsài yě zhàocháng jìnxíng. | Sekalipun hujan, pertandingan tetap berlangsung.`,
+      },
+      {
+        title: "Kalimat 把 dengan hasil dan arah",
+        body: "把 memindahkan objek ke depan kata kerja untuk menekankan apa yang terjadi pada objek. Kata kerja wajib diikuti unsur lain: hasil (完, 好), arah (进去, 回来), atau tempat (在, 到).",
+        examples: `
+请把文件放在桌子上。 | qǐng bǎ wénjiàn fàng zài zhuōzi shang. | Tolong letakkan dokumen di atas meja.
+我已经把报告写完了。 | wǒ yǐjīng bǎ bàogào xiěwán le. | Saya sudah menyelesaikan laporannya.
+他把书带回家了。 | tā bǎ shū dài huí jiā le. | Dia membawa pulang bukunya.`,
+      },
+      {
+        title: "Kalimat pengandaian: 如果……就, 要不是……就",
+        body: "如果/要是……就 untuk syarat biasa. 要不是……就 (kalau bukan karena …) untuk kenyataan yang sudah terjadi, sering bermakna pengandaian terbalik tentang masa lalu.",
+        examples: `
+如果明天下雨，我们就改天去。 | rúguǒ míngtiān xià yǔ, wǒmen jiù gǎitiān qù. | Kalau besok hujan, kita pergi lain hari.
+要不是你帮忙，我就完不成了。 | yàobúshì nǐ bāngmáng, wǒ jiù wán bù chéng le. | Kalau bukan karena bantuanmu, saya tidak akan selesai.
+要是早知道，我就不来了。 | yàoshi zǎo zhīdào, wǒ jiù bù lái le. | Kalau tahu dari awal, saya tidak akan datang.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Bahasa tulis: 之, 其, 于, 以",
+        body: "Tulisan resmi meminjam kata klasik: 之 (的), 其 (他的/它的), 于 (在/对/比), 以 (用/为了). Bentuk ini membuat kalimat padat dan resmi.",
+        examples: `
+这是解决问题的关键之一。 | zhè shì jiějué wèntí de guānjiàn zhī yī. | Ini salah satu kunci penyelesaian masalah.
+该公司成立于1998年。 | gāi gōngsī chénglì yú yī jiǔ jiǔ bā nián. | Perusahaan itu didirikan pada tahun 1998.
+政府采取措施以减少污染。 | zhèngfǔ cǎiqǔ cuòshī yǐ jiǎnshǎo wūrǎn. | Pemerintah mengambil langkah untuk mengurangi polusi.`,
+      },
+      {
+        title: "Penekanan: 是……的, 连……都/也",
+        body: "是……的 menyorot waktu, tempat, atau cara dari kejadian lampau. 连……都/也 (bahkan …) menekankan hal yang ekstrem.",
+        examples: `
+我是去年来北京的。 | wǒ shì qùnián lái Běijīng de. | Saya datang ke Beijing tahun lalu.
+这个问题连专家都回答不了。 | zhège wèntí lián zhuānjiā dōu huídá bù liǎo. | Pertanyaan ini bahkan tidak bisa dijawab ahli.
+他忙得连饭都没时间吃。 | tā máng de lián fàn dōu méi shíjiān chī. | Dia sibuk sampai tidak sempat makan.`,
+      },
+      {
+        title: "Kata kerja formal dalam berita: 进行, 加以, 予以",
+        body: "Berita dan dokumen resmi memakai kata kerja 'kosong' yang diikuti kata kerja-benda dua suku kata: 进行调查 (melakukan penyelidikan), 加以改进 (mengadakan perbaikan), 予以支持 (memberikan dukungan).",
+        examples: `
+有关部门正在对此事进行调查。 | yǒuguān bùmén zhèngzài duì cǐ shì jìnxíng diàochá. | Instansi terkait sedang menyelidiki hal ini.
+这些问题需要加以解决。 | zhèxiē wèntí xūyào jiāyǐ jiějué. | Masalah-masalah ini perlu diselesaikan.
+政府对创新企业予以支持。 | zhèngfǔ duì chuàngxīn qǐyè yǔyǐ zhīchí. | Pemerintah memberi dukungan kepada perusahaan inovatif.`,
+      },
+      {
+        title: "Konsesi dan kontras: 尽管……但, 与其……不如",
+        body: "尽管……但(是) (meskipun … namun) adalah konsesi resmi. 与其……不如 (daripada … lebih baik) membandingkan dua pilihan dan memilih yang kedua.",
+        examples: `
+尽管困难很多，但我们还是完成了任务。 | jǐnguǎn kùnnan hěn duō, dàn wǒmen háishi wánchéng le rènwu. | Meskipun banyak kesulitan, kami tetap menyelesaikan tugas.
+与其抱怨，不如想办法解决。 | yǔqí bàoyuàn, bùrú xiǎng bànfǎ jiějué. | Daripada mengeluh, lebih baik mencari solusi.
+与其等待，不如主动出击。 | yǔqí děngdài, bùrú zhǔdòng chūjī. | Daripada menunggu, lebih baik bertindak lebih dulu.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Chengyu (成语) dalam tulisan dan pidato",
+        body: "Chengyu adalah ungkapan empat aksara dengan sejarah atau cerita di baliknya. Penutur mahir memakainya secara tepat dan hemat: 一举两得 (sekali dayung dua pulau), 半途而废 (berhenti di tengah jalan), 画蛇添足 (menambah yang tak perlu sampai merusak).",
+        examples: `
+骑车上班既锻炼身体又省钱，真是一举两得。 | qí chē shàngbān jì duànliàn shēntǐ yòu shěng qián, zhēn shì yì jǔ liǎng dé. | Bersepeda ke kantor itu olahraga sekaligus hemat: sekali dayung dua pulau.
+学外语最怕半途而废。 | xué wàiyǔ zuì pà bàntú ér fèi. | Yang paling ditakutkan dalam belajar bahasa asing adalah berhenti di tengah jalan.
+这句话已经很清楚了，再解释就是画蛇添足。 | zhè jù huà yǐjīng hěn qīngchu le, zài jiěshì jiù shì huà shé tiān zú. | Kalimat ini sudah jelas; menjelaskan lagi justru berlebihan.`,
+      },
+      {
+        title: "Gaya surat dan dokumen resmi",
+        body: "Surat resmi Tiongkok punya rumus: 尊敬的…… di pembuka, 现将……如下 (berikut kami sampaikan), 特此通知 (demikian pemberitahuan ini), 此致敬礼 di penutup. Kata ganti 贵 (milik Anda yang terhormat) dan 我方/贵方 sering dipakai.",
+        examples: `
+现将会议安排通知如下。 | xiàn jiāng huìyì ānpái tōngzhī rúxià. | Berikut kami sampaikan susunan rapat.
+感谢贵公司长期以来的支持。 | gǎnxiè guì gōngsī chángqī yǐlái de zhīchí. | Terima kasih atas dukungan perusahaan Anda selama ini.
+特此通知。 | tècǐ tōngzhī. | Demikian pemberitahuan ini.`,
+      },
+      {
+        title: "Ungkapan halus dan menahan klaim",
+        body: "Penulis mahir menghindari klaim mutlak: 在一定程度上 (sampai batas tertentu), 未必 (belum tentu), 不无道理 (bukan tanpa alasan), 或许 (barangkali).",
+        examples: `
+这种看法在一定程度上是正确的。 | zhè zhǒng kànfǎ zài yídìng chéngdù shang shì zhèngquè de. | Pandangan ini sampai batas tertentu benar.
+贵的东西未必就好。 | guì de dōngxi wèibì jiù hǎo. | Barang mahal belum tentu bagus.
+他的批评不无道理。 | tā de pīpíng bù wú dàolǐ. | Kritiknya bukan tanpa alasan.`,
+      },
+      {
+        title: "Xiehouyu (歇后语): teka-teki berpasangan",
+        body: "Xiehouyu adalah ungkapan dua bagian: bagian pertama gambaran, bagian kedua maknanya, dan sering hanya bagian pertama yang diucapkan. Contoh: 竹篮打水——一场空 (menimba air dengan keranjang bambu: sia-sia).",
+        examples: `
+他的计划是竹篮打水——一场空。 | tā de jìhuà shì zhúlán dǎ shuǐ, yì chǎng kōng. | Rencananya seperti menimba air dengan keranjang: sia-sia.
+这件事是芝麻开花——节节高。 | zhè jiàn shì shì zhīma kāi huā, jiéjié gāo. | Urusan ini seperti wijen berbunga: makin lama makin naik.
+你这是外甥打灯笼——照舅（照旧）。 | nǐ zhè shì wàisheng dǎ dēnglong, zhào jiù. | Kamu ini keponakan membawa lentera: menerangi paman (permainan kata: sama seperti dulu).`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {
