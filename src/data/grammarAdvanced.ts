@@ -1057,6 +1057,110 @@ Hai preso lucciole per lanterne. | Kamu salah paham besar.`,
       },
     ],
   },
+  thai: {
+    B2: [
+      {
+        title: "Pasif dengan ถูก dan ได้รับ",
+        body: "ถูก menandai pasif yang biasanya tidak menyenangkan (dimarahi, dicuri). ได้รับ dipakai untuk hal positif atau netral (mendapat undangan). Gaya baku modern kadang memakai ถูก secara netral karena pengaruh bahasa Inggris.",
+        examples: `
+กระเป๋าสตางค์ของฉันถูกขโมย | krapao satang khong chan thuk khamoi. | Dompet saya dicuri.
+เขาได้รับเชิญไปงานแต่งงาน | khao dai rap choen pai ngan taengngan. | Dia diundang ke pesta pernikahan.
+โครงการนี้ได้รับการสนับสนุนจากรัฐบาล | khrongkan ni dai rap kan sanapsanun chak ratthaban. | Proyek ini mendapat dukungan pemerintah.`,
+      },
+      {
+        title: "Kalimat pengandaian: ถ้า…ก็, ถ้า…คง…แล้ว",
+        body: "ถ้า … ก็ untuk syarat biasa. Untuk pengandaian tidak nyata di masa lalu dipakai ถ้า … คง … แล้ว atau ถ้าหาก … ก็คง.",
+        examples: `
+ถ้าฝนตก เราก็จะไม่ไป | tha fon tok, rao ko cha mai pai. | Kalau hujan, kita tidak akan pergi.
+ถ้าออกเร็วกว่านี้ คงไม่พลาดรถไฟแล้ว | tha ok reo kwa ni, khong mai phlat rot fai laeo. | Kalau berangkat lebih awal, pasti tidak ketinggalan kereta.
+ถ้าฉันเป็นคุณ ฉันคงรับข้อเสนอนั้น | tha chan pen khun, chan khong rap kho sanoe nan. | Kalau saya jadi kamu, saya akan menerima tawaran itu.`,
+      },
+      {
+        title: "Kata penghubung relatif: ที่ dan ซึ่ง",
+        body: "ที่ adalah penghubung relatif umum (yang). ซึ่ง lebih resmi dan sering dipakai untuk keterangan tambahan dalam tulisan.",
+        examples: `
+เพื่อนที่ช่วยฉันมาจากเชียงใหม่ | phuean thi chuai chan ma chak Chiang Mai. | Teman yang membantu saya berasal dari Chiang Mai.
+หนังสือที่คุณแนะนำสนุกมาก | nangsue thi khun naenam sanuk mak. | Buku yang kamu sarankan seru sekali.
+โครงการนี้ ซึ่งเริ่มเมื่อปีที่แล้ว ประสบความสำเร็จ | khrongkan ni, sueng roem muea pi thi laeo, prasop khwam samret. | Proyek ini, yang dimulai tahun lalu, berhasil.`,
+      },
+      {
+        title: "Kalimat tidak langsung: บอกว่า, ถามว่า",
+        body: "Ucapan orang lain dilaporkan dengan ว่า setelah kata kerja seperti บอก, พูด, ถาม. Kala tidak berubah karena bahasa Thai tidak punya infleksi waktu.",
+        examples: `
+เขาบอกว่าเหนื่อย | khao bok wa nueai. | Dia bilang dia lelah.
+แม่ถามว่ากินข้าวหรือยัง | mae tham wa kin khao rue yang. | Ibu bertanya apakah saya sudah makan.
+หัวหน้าบอกให้ส่งรายงานพรุ่งนี้ | hua na bok hai song rai ngan phrung ni. | Atasan menyuruh menyerahkan laporan besok.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Bahasa tulis: การ dan ความ",
+        body: "Tulisan resmi mengubah kata kerja menjadi kata benda dengan การ (untuk tindakan: การศึกษา, pendidikan) dan ความ (untuk keadaan atau perasaan: ความสุข, kebahagiaan).",
+        examples: `
+การพัฒนาเศรษฐกิจต้องใช้เวลา | kan phatthana setthakit tong chai wela. | Pembangunan ekonomi membutuhkan waktu.
+ความปลอดภัยของประชาชนสำคัญที่สุด | khwam plot phai khong prachachon samkhan thi sut. | Keselamatan rakyat adalah yang terpenting.
+การตัดสินใจครั้งนี้มีผลต่ออนาคต | kan tatsin chai khrang ni mi phon to anakhot. | Keputusan kali ini berpengaruh pada masa depan.`,
+      },
+      {
+        title: "Penghubung argumen resmi",
+        body: "Esai dan berita memakai: อย่างไรก็ตาม (namun), เนื่องจาก (karena), ดังนั้น (oleh karena itu), ในขณะที่ (sementara), กล่าวคือ (yaitu).",
+        examples: `
+เนื่องจากฝนตกหนัก การแข่งขันจึงถูกยกเลิก | nueang chak fon tok nak, kan khaeng khan chueng thuk yok loek. | Karena hujan lebat, pertandingan dibatalkan.
+ภาคเหนือมีฝนมาก ในขณะที่ภาคอีสานแห้งแล้ง | phak nuea mi fon mak, nai khana thi phak isan haeng laeng. | Utara banyak hujan, sementara timur laut kering.
+ปัญหานี้ซับซ้อน กล่าวคือมีหลายฝ่ายเกี่ยวข้อง | panha ni sap son, klao khue mi lai fai kiao khong. | Masalah ini rumit, yaitu melibatkan banyak pihak.`,
+      },
+      {
+        title: "Kata kerja seri dan arah",
+        body: "Bahasa Thai merangkai kata kerja tanpa penghubung, dan kata kerja arah (ไป, มา, ขึ้น, ลง) menambah nuansa: ดีขึ้น (membaik), แย่ลง (memburuk), เปลี่ยนไป (berubah).",
+        examples: `
+สถานการณ์ดีขึ้นมาก | sathanakan di khuen mak. | Keadaan jauh membaik.
+ราคาสินค้าแพงขึ้นเรื่อยๆ | rakha sinkha phaeng khuen rueai rueai. | Harga barang terus naik.
+เมืองนี้เปลี่ยนไปเยอะ | mueang ni plian pai yoe. | Kota ini sudah banyak berubah.`,
+      },
+      {
+        title: "Partikel penahan dan penekanan: ก็, เลย, จึง",
+        body: "ก็ (juga, maka, ya sudah), เลย (jadi, sama sekali), dan จึง (maka, resmi) mengatur hubungan sebab akibat dan nada kalimat.",
+        examples: `
+ไม่มีเวลา เลยไม่ได้ไป | mai mi wela, loei mai dai pai. | Tidak ada waktu, jadi tidak pergi.
+เขาป่วย จึงไม่ได้มาประชุม | khao puai, chueng mai dai ma prachum. | Dia sakit, maka tidak datang ke rapat.
+ไม่เข้าใจเลย | mai khao chai loei. | Sama sekali tidak mengerti.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Bahasa kerajaan dan bahasa resmi (ราชาศัพท์)",
+        body: "Bahasa Thai punya kosakata khusus untuk keluarga kerajaan (ราชาศัพท์) dan register resmi untuk pejabat. Penutur mahir mengenali kata seperti เสด็จ (pergi, untuk raja), ทรง (awalan kata kerja kerajaan), dan พระราชดำรัส (sabda raja).",
+        examples: `
+พระมหากษัตริย์เสด็จไปเชียงใหม่ | phra maha kasat sadet pai Chiang Mai. | Raja berkunjung ke Chiang Mai.
+พระองค์ทรงงานหนักเพื่อประชาชน | phra ong song ngan nak phuea prachachon. | Beliau bekerja keras untuk rakyat.
+นายกรัฐมนตรีกล่าวเปิดงาน | nayok ratthamontri klao poet ngan. | Perdana menteri menyampaikan sambutan pembukaan.`,
+      },
+      {
+        title: "Surat resmi: เรียน … ขอแสดงความนับถือ",
+        body: "Surat resmi Thai dibuka dengan เรียน + jabatan, memakai ungkapan ตามที่ (sehubungan dengan), จึงเรียนมาเพื่อโปรดทราบ (demikian kami sampaikan untuk diketahui), dan ditutup ขอแสดงความนับถือ.",
+        examples: `
+เรียน ผู้อำนวยการ | rian phu amnuai kan. | Kepada Yth. Bapak/Ibu Direktur
+จึงเรียนมาเพื่อโปรดทราบ | chueng rian ma phuea prot sap. | Demikian kami sampaikan untuk diketahui.
+จึงเรียนมาเพื่อโปรดพิจารณา | chueng rian ma phuea prot phicharana. | Demikian kami sampaikan untuk dipertimbangkan.`,
+      },
+      {
+        title: "Kata majemuk berima dan berpasangan",
+        body: "Bahasa Thai lanjut kaya kata berpasangan dan berima (คำซ้อน): บ้านเรือน (rumah tangga), ข้าวของ (barang-barang), เงียบเหงา (sepi sunyi). Ini memberi irama dan kesan sastra.",
+        examples: `
+หมู่บ้านนี้เงียบเหงามาก | mu ban ni ngiap ngao mak. | Desa ini sangat sepi.
+เขาเก็บข้าวของเตรียมย้ายบ้าน | khao kep khao khong triam yai ban. | Dia mengemas barang-barang bersiap pindah rumah.
+บ้านเรือนเสียหายจากน้ำท่วม | ban ruean sia hai chak nam thuam. | Rumah-rumah rusak akibat banjir.`,
+      },
+      {
+        title: "Samnuan (สำนวน) sehari-hari",
+        body: "Penutur mahir memakai ungkapan kiasan: ขี่ช้างจับตั๊กแตน (menunggang gajah untuk menangkap belalang: usaha besar untuk hasil kecil), น้ำขึ้นให้รีบตัก (selagi air pasang, cepat timba), หัวล้านได้หวี (si botak dapat sisir).",
+        examples: `
+ลงทุนขนาดนี้เพื่อกำไรนิดเดียว ขี่ช้างจับตั๊กแตนชัดๆ | long thun khanat ni phuea kamrai nit diao, khi chang chap takkataen chat chat. | Modal sebesar ini untuk untung sedikit, jelas usaha besar hasil kecil.
+มีโอกาสก็ต้องรีบคว้า น้ำขึ้นให้รีบตัก | mi okat ko tong rip khwa, nam khuen hai rip tak. | Ada kesempatan harus segera diambil, selagi air pasang cepat timba.
+ได้คอมพิวเตอร์ทั้งที่ใช้ไม่เป็น เหมือนหัวล้านได้หวี | dai khomphiotoe thang thi chai mai pen, muean hua lan dai wi. | Dapat komputer padahal tidak bisa memakainya, seperti si botak dapat sisir.`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {

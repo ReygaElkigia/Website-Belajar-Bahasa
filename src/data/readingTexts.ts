@@ -586,6 +586,39 @@ Tra due lingue esiste uno spazio che non appartiene del tutto a nessuna delle du
 ทุกคืน เธอเขียนเล่าประสบการณ์ลงในสมุดบันทึก | thuk khuen, thoe khian lao prasopkan long nai samut banthuek.
 ก่อนกลับบ้าน เธอซื้อของฝากให้ครอบครัว | kon klap ban, thoe sue khong fak hai khrop khrua.
 ปีหน้าเธอจะกลับไปอีก ตอนนี้เธอจึงเรียนภาษาไทยทุกวัน | pi na thoe cha klap pai ik, ton ni thoe chueng rian phasa thai thuk wan.`,
+    sari: `
+เมื่อเดือนที่แล้ว สาริสมัครตำแหน่งนักวิเคราะห์ข้อมูลที่บริษัทเทคโนโลยีแห่งหนึ่งในเชียงใหม่ | muea duean thi laeo, Sari samak tamnaeng nak wikhro kho mun thi borisat theknoloyi haeng nueng nai Chiang Mai.
+ใบสมัครของเธอผ่าน และเธอได้รับเชิญไปสัมภาษณ์ในวันจันทร์ | bai samak khong thoe phan, lae thoe dai rap choen pai samphat nai wan chan.
+ผู้สัมภาษณ์ถามว่าทำไมเธอถึงอยากลาออกจากงานปัจจุบัน | phu samphat tham wa thammai thoe thueng yak la ok chak ngan patchuban.
+สาริตอบว่าเธอกำลังมองหาความรับผิดชอบที่มากขึ้นและโอกาสในการเติบโต | Sari top wa thoe kamlang mong ha khwam rap phit chop thi mak khuen lae okat nai kan toep to.
+จากนั้นเธอถูกขอให้เล่าถึงโครงการที่ล้มเหลว | chak nan thoe thuk kho hai lao thueng khrongkan thi lom leo.
+ถึงแม้จะตื่นเต้น เธอก็ยอมรับความผิดพลาดและอธิบายสิ่งที่ได้เรียนรู้ | thueng mae cha tuen ten, thoe ko yom rap khwam phit phlat lae athibai sing thi dai rian ru.
+หนึ่งสัปดาห์ต่อมา บริษัทแจ้งว่าตำแหน่งนั้นมีคนอื่นได้ไปแล้ว | nueng sapda to ma, borisat chaeng wa tamnaeng nan mi khon uen dai pai laeo.
+อย่างไรก็ตาม พวกเขาเสนอสัญญาหกเดือนในอีกทีมหนึ่งให้เธอ | yang rai ko tam, phuak khao sanoe sanya hok duean nai ik thim nueng hai thoe.
+ถ้าเธอไม่ได้พูดถึงความล้มเหลวอย่างตรงไปตรงมา เธออาจไม่ได้รับข้อเสนอนั้น | tha thoe mai dai phut thueng khwam lom leo yang trong pai trong ma, thoe at mai dai rap kho sanoe nan.
+สาริรับข้อเสนอ และตอนนี้มองว่าการสัมภาษณ์ครั้งนั้นเป็นประสบการณ์ที่มีค่า | Sari rap kho sanoe, lae ton ni mong wa kan samphat khrang nan pen prasopkan thi mi kha.`,
+    kota: `
+ตั้งแต่การทำงานจากที่บ้านกลายเป็นเรื่องปกติ อาคารสำนักงานหลายแห่งในใจกลางเชียงใหม่ก็ว่างไปครึ่งหนึ่ง | tang tae kan tham ngan chak thi ban klai pen rueang pakati, akhan samnakngan lai haeng nai chai klang Chiang Mai ko wang pai khrueng nueng.
+สำหรับเจ้าของร้านอาหารและร้านค้าใกล้เคียง พนักงานออฟฟิศที่ลดลงหมายถึงรายได้ส่วนใหญ่ที่หายไป | samrap chao khong ran ahan lae ran kha klai khiang, phanakngan ofit thi lot long mai thueng rai dai suan yai thi hai pai.
+อย่างไรก็ตาม สิ่งที่มักถูกมองข้ามคือโอกาสที่มาพร้อมกับการเปลี่ยนแปลงนี้ | yang rai ko tam, sing thi mak thuk mong kham khue okat thi ma phrom kap kan plianplaeng ni.
+บางเมืองได้เปลี่ยนสำนักงานที่ว่างเป็นที่อยู่อาศัย ทำให้ผู้คนกลับมาอยู่ใจกลางเมืองอีกครั้ง | bang mueang dai plian samnakngan thi wang pen thi yu asai, tham hai phu khon klap ma yu chai klang mueang ik khrang.
+แน่นอนว่านโยบายเช่นนี้มีค่าใช้จ่ายสูงและต้องแก้ไขกฎหมายควบคุมอาคาร | nae non wa nayobai chen ni mi kha chai chai sung lae tong kaekhai kotmai khuapkhum akhan.
+นอกจากนี้ ไม่ใช่ทุกอาคารที่เหมาะจะดัดแปลงเป็นที่พักอาศัย | nok chak ni, mai chai thuk akhan thi mo cha datplaeng pen thi phak asai.
+ผู้วิจารณ์มองว่ารัฐบาลควรจูงใจให้พนักงานกลับไปทำงานที่สำนักงาน | phu wichan mong wa ratthaban khuan chung chai hai phanakngan klap pai tham ngan thi samnakngan.
+แต่การบังคับให้ผู้คนกลับไปใช้ชีวิตแบบเดิมดูไม่น่าจะเป็นทางออกระยะยาว | tae kan bangkhap hai phu khon klap pai chai chiwit baep doem du mai na cha pen thang ok raya yao.
+สิ่งที่จำเป็นคือการวางผังเมืองที่ผสานที่อยู่อาศัย การทำงาน และพื้นที่สาธารณะเข้าด้วยกัน | sing thi champen khue kan wang phang mueang thi phasan thi yu asai, kan tham ngan, lae phuen thi satharana khao duai kan.
+มีเพียงวิธีนี้เท่านั้นที่ใจกลางเมืองจะอยู่รอดในยุคของการทำงานที่ยืดหยุ่น | mi phiang withi ni thao nan thi chai klang mueang cha yu rot nai yuk khong kan tham ngan thi yuet yun.`,
+    bahasa: `
+มีคนกล่าวว่า การเรียนภาษาใหม่คือการได้รับจิตวิญญาณใหม่ | mi khon klao wa, kan rian phasa mai khue kan dai rap chit winyan mai.
+เป็นคำพูดที่งดงาม แต่บางทีอาจเรียบง่ายเกินไป | pen kham phut thi ngot ngam, tae bang thi at riap ngai koen pai.
+หลังจากอยู่เชียงใหม่มาสิบปี ฉันเริ่มฝันเป็นภาษาไทย | lang chak yu Chiang Mai ma sip pi, chan roem fan pen phasa Thai.
+แต่ทุกครั้งที่โทรหาแม่ คำบางคำกลับรู้สึกแปลกหน้าบนลิ้นขึ้นมาทันที | tae thuk khrang thi tho ha mae, kham bang kham klap ru suek plaek na bon lin khuen ma thanthi.
+ฉันแทบไม่เคยตระหนักว่าภาษาผูกพันกับความทรงจำมากเพียงใด จนกระทั่งความทรงจำเหล่านั้นเริ่มเลือนลาง | chan thaep mai khoei tranak wa phasa phuk phan kap khwam song cham mak phiang dai, chon krathang khwam song cham lao nan roem luean lang.
+ภาษาที่สองให้อิสระแก่ฉันที่จะเป็นอีกคนหนึ่ง ตรงไปตรงมามากขึ้น และบางครั้งกล้ามากขึ้น | phasa thi song hai itsara kae chan thi cha pen ik khon nueng, trong pai trong ma mak khuen, lae bang khrang kla mak khuen.
+แต่อิสระนั้นมีราคา คือระยะห่างที่ค่อยๆ เพิ่มขึ้นจากภาษาในวัยเด็กของฉัน | tae itsara nan mi rakha, khue raya hang thi khoi khoi phoem khuen chak phasa nai wai dek khong chan.
+บางทีอัตลักษณ์อาจไม่ใช่สิ่งที่เราครอบครอง แต่เป็นสิ่งที่เราแปลอยู่ไม่รู้จบ | bang thi attalak at mai chai sing thi rao khrop khrong, tae pen sing thi rao plae yu mai ru chop.
+ระหว่างสองภาษา มีพื้นที่หนึ่งที่ไม่ได้เป็นของภาษาใดภาษาหนึ่งโดยสมบูรณ์ | rawang song phasa, mi phuen thi nueng thi mai dai pen khong phasa dai phasa nueng doi sombun.
+และในพื้นที่นั้นเอง ในที่สุดฉันก็ได้เรียนรู้ที่จะรู้สึกเหมือนอยู่บ้าน | lae nai phuen thi nan eng, nai thi sut chan ko dai rian ru thi cha ru suek muean yu ban.`,
   },
 
   hindi: {

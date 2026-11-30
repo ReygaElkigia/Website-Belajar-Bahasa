@@ -176,6 +176,138 @@ sudah | แล้ว | laeo | di akhir kalimat
 belum | ยัง | yang | ยังไม่… = belum…
 mulai | เริ่ม | roem
 selesai | เสร็จ | set
+# ---------- B2: karier
+wawancara | สัมภาษณ์งาน | samphat ngan
+gaji | เงินเดือน | ngoen duean
+rapat | การประชุม | kan prachum
+tenggat | กำหนดส่ง | kamnot song | juga: เดดไลน์
+rekankerja | เพื่อนร่วมงาน | phuean ruam ngan
+tanggungjawab | ความรับผิดชอบ | khwam rap phit chop
+kontrak | สัญญา | sanya
+pengalamankerja | ประสบการณ์ทำงาน | prasopkan tham ngan
+melamar | สมัครงาน | samak ngan
+mengundurkan | ลาออก | la ok
+# ---------- B2: media
+berita | ข่าว | khao
+internet | อินเทอร์เน็ต | inthoenet
+data | ข้อมูล | kho mun
+privasi | ความเป็นส่วนตัว | khwam pen suan tua
+aplikasi | แอปพลิเคชัน | aepphlikhechan | santai: แอป
+iklan | โฆษณา | khotsana
+sumber | แหล่งที่มา | laeng thi ma
+ai | ปัญญาประดิษฐ์ | panya pradit | santai: เอไอ
+mengunduh | ดาวน์โหลด | daolot
+menyebarkan | เผยแพร่ | phoei phrae | menyebar (gosip): แพร่กระจาย
+# ---------- B2: lingkungan
+polusi | มลพิษ | monlaphit
+iklim | การเปลี่ยนแปลงสภาพภูมิอากาศ | kan plianplaeng saphap phumi akat
+energi | พลังงานหมุนเวียน | phalang ngan mun wian
+sampah | ขยะ | khaya
+penduduk | ประชากร | prachakon
+kebijakan | นโยบาย | nayobai
+sukarelawan | อาสาสมัคร | asa samak
+daurulang | รีไซเคิล | risaikhoen
+menghemat | ประหยัด | prayat
+melindungi | ปกป้อง | pok pong | melestarikan: อนุรักษ์
+# ---------- B2: diskusi
+namun | อย่างไรก็ตาม | yang rai ko tam
+olehkarena | ดังนั้น | dang nan
+selainitu | นอกจากนี้ | nok chak ni
+meskipun | ถึงแม้ว่า | thueng mae wa
+menurutsaya | ในความคิดของฉัน | nai khwam khit khong chan | penutur pria: ผม
+sebaliknya | ในทางกลับกัน | nai thang klap kan
+alasan | เหตุผล | het phon
+kesimpulan | ข้อสรุป | kho sarup
+sudutpandang | มุมมอง | mum mong
+membuktikan | พิสูจน์ | phisut
+# ---------- C1: ekonomi
+pasar | ตลาด | talat
+investasi | การลงทุน | kan long thun
+inflasi | เงินเฟ้อ | ngoen foe
+pertumbuhan | การเติบโต | kan toep to
+krisis | วิกฤต | wikrit
+keuntungan | กำไร | kamrai
+pajak | ภาษี | phasi
+negosiasi | การเจรจา | kan chencha
+strategi | กลยุทธ์ | kon la yut
+persaingan | การแข่งขัน | kan khaeng khan
+# ---------- C1: ilmu
+penelitian | การวิจัย | kan wichai
+hipotesis | สมมติฐาน | sommuttithan
+analisis | การวิเคราะห์ | kan wikhro
+bukti | หลักฐาน | lak than
+teori | ทฤษฎี | tritsadi
+percobaan | การทดลอง | kan thotlong
+metode | วิธีการ | withi kan
+temuan | ผลการวิจัย | phon kan wichai | penemuan: การค้นพบ
+menyimpulkan | สรุป | sarup
+mengutip | อ้างอิง | ang ing
+# ---------- C1: hukum
+pemerintah | รัฐบาล | ratthaban
+pemilu | การเลือกตั้ง | kan lueak tang
+undangundang | กฎหมาย | kotmai
+ham | สิทธิมนุษยชน | sitthi manutsayachon
+pengadilan | ศาล | san
+demokrasi | ประชาธิปไตย | prachathippatai
+kebebasan | เสรีภาพ | seriphap
+korupsi | การทุจริต | kan thutcharit | juga: คอร์รัปชัน
+warganegara | พลเมือง | phonlamueang
+reformasi | การปฏิรูป | kan patirup
+# ---------- C1: budaya
+karyaseni | ผลงานศิลปะ | phon ngan sinlapa
+pameran | นิทรรศการ | nithatsakan
+sastra | วรรณกรรม | wannakam
+tradisi | ประเพณี | prapheni
+warisan | มรดกทางวัฒนธรรม | moradok thang watthanatham
+penonton | ผู้ชม | phu chom
+kritikus | นักวิจารณ์ | nak wichan
+inspirasi | แรงบันดาลใจ | raeng bandan chai
+keberagaman | ความหลากหลาย | khwam lak lai
+ekspresi | แสดงออก | sadaeng ok
+# ---------- C2: abstrak
+kesadaran | จิตสำนึก | chit samnuek
+keadilan | ความยุติธรรม | khwam yutitham
+identitas | อัตลักษณ์ | attalak
+nilai | ค่านิยม | kha niyom
+makna | ความหมาย | khwam mai
+etika | จริยธรรม | chariyatham
+paradoks | ความย้อนแย้ง | khwam yon yaeng
+prasangka | อคติ | akhati
+kebijaksanaan | ปัญญา | panya | juga: ภูมิปัญญา (kearifan)
+keberadaan | การดำรงอยู่ | kan damrong yu
+# ---------- C2: formal
+sehubungan | ตามที่ | tam thi | pembuka surat: ตามที่ท่านได้…
+denganhormat | เรียน | rian | pembuka surat resmi: เรียน + nama/jabatan
+demikian | ขอแสดงความนับถือ | kho sadaeng khwam napthue | penutup surat resmi
+terlampir | สิ่งที่ส่งมาด้วย | sing thi song ma duai
+sesuai | ตาม | tam | juga: ตามที่กำหนด
+mempertimbangkan | พิจารณา | phicharana
+menindaklanjuti | ดำเนินการต่อ | damnoen kan to | juga: ติดตามผล
+mengusulkan | เสนอ | sanoe
+kesepakatan | ข้อตกลง | kho toklong
+delegasi | คณะผู้แทน | khana phu thaen
+# ---------- C2: wacana
+menegaskan | ยืนยัน | yuen yan | menekankan: เน้นย้ำ
+menyiratkan | บอกเป็นนัย | bok pen nai
+mengakui | ยอมรับ | yom rap
+membantah | โต้แย้ง | to yaeng | menyangkal: ปฏิเสธ
+menyoroti | ชี้ให้เห็น | chi hai hen
+konteks | บริบท | boribot
+nuansa | นัย | nai | juga: ความแตกต่างเล็กน้อย
+ironi | การประชดประชัน | kan prachot prachan
+retorika | วาทศิลป์ | wathasin
+implikasi | นัยสำคัญ | nai samkhan | dampak: ผลกระทบ
+# ---------- C2: kiasan
+peribahasa | สุภาษิต | suphasit
+kiasan | สำนวน | samnuan
+perumpamaan | อุปมา | upama | metafora: อุปลักษณ์
+sindiran | การเสียดสี | kan siat si
+pepatah | คำพังเพย | kham phang phoei
+majas | ภาพพจน์ | phapphot
+amanat | ข้อคิด | kho khit | juga: คติสอนใจ
+harfiah | ตามตัวอักษร | tam tua akson
+tersirat | โดยนัย | doi nai
+tersurat | อย่างชัดแจ้ง | yang chat chaeng
 `,
   phrases: `
 s1 | สบายดีไหม | sabai di mai?
@@ -237,6 +369,54 @@ r1 | ตอนเด็กๆ ฉันอยู่ที่หมู่บ้�
 r2 | ฉันไม่เคยนั่งเครื่องบิน | chan mai khoei nang khrueang bin.
 r3 | ปีหน้าฉันจะไปเรียนต่อต่างประเทศ | pi na chan cha pai rian to tang prathet.
 r4 | ถ้ามีเวลา ฉันอยากเรียนภาษาอื่นอีก | tha mi wela, chan yak rian phasa uen ik.
+kr1 | ฉันอยากสมัครตำแหน่งนี้ค่ะ | chan yak samak tamnaeng ni kha. | penutur pria: ผม…ครับ
+kr2 | โครงการนี้ต้องส่งเมื่อไหร่ | khrongkan ni tong song muea rai?
+kr3 | เราขอเลื่อนการประชุมได้ไหม | rao kho luean kan prachum dai mai?
+kr4 | ฉันรับผิดชอบทีมการตลาด | chan rap phit chop thim kan talat.
+md1 | ข่าวนี้มาจากแหล่งไหน | khao ni ma chak laeng nai?
+md2 | อย่าเผยแพร่ข้อมูลที่ยังไม่ได้ตรวจสอบ | ya phoei phrae kho mun thi yang mai dai truat sop.
+md3 | แอปนี้เก็บข้อมูลมากเกินไป | aep ni kep kho mun mak koen pai.
+md4 | ปัญญาประดิษฐ์กำลังเปลี่ยนวิธีการทำงานของเรา | panya pradit kamlang plian withi kan tham ngan khong rao.
+lg1 | เราต้องลดขยะพลาสติก | rao tong lot khaya phlasatik.
+lg2 | การเปลี่ยนแปลงสภาพภูมิอากาศส่งผลต่อทุกคน | kan plianplaeng saphap phumi akat song phon to thuk khon.
+lg3 | รัฐบาลต้องมีนโยบายพลังงานที่ดีกว่านี้ | ratthaban tong mi nayobai phalang ngan thi di kwa ni.
+lg4 | ฉันเป็นอาสาสมัครทุกเดือน | chan pen asa samak thuk duean.
+ds1 | ในความคิดของฉัน ยังมีเหตุผลอื่นอีก | nai khwam khit khong chan, yang mi het phon uen ik.
+ds2 | ถึงอย่างนั้น ฉันก็ยังไม่เห็นด้วย | thueng yang nan, chan ko yang mai hen duai.
+ds3 | ดังนั้น เราต้องมีหลักฐาน | dang nan, rao tong mi lak than.
+ds4 | ข้อสรุปของการอภิปรายนี้คืออะไร | kho sarup khong kan aphiprai ni khue arai?
+ek1 | ปีนี้เงินเฟ้อสูงกว่าที่คาดไว้ | pi ni ngoen foe sung kwa thi khat wai.
+ek2 | บริษัทนั้นลงทุนในเอเชียตะวันออกเฉียงใต้ | borisat nan long thun nai Esia Tawan-ok Chiang Tai.
+ek3 | การเจรจาใช้เวลานานกว่าที่คิด | kan chencha chai wela nan kwa thi khit.
+ek4 | การแข่งขันในตลาดนี้ดุเดือดมาก | kan khaeng khan nai talat ni dudueat mak.
+il1 | ผลการวิจัยนี้สนับสนุนสมมติฐานของเรา | phon kan wichai ni sanapsanun sommuttithan khong rao.
+il2 | เราต้องการหลักฐานเพิ่มเติม | rao tongkan lak than phoem toem.
+il3 | วิธีการอธิบายไว้ในส่วนที่สอง | withi kan athibai wai nai suan thi song.
+il4 | ผลการวิจัยเหล่านี้ต้องได้รับการทบทวน | phon kan wichai lao ni tong dai rap kan thopthuan.
+hk1 | พลเมืองทุกคนมีสิทธิ์เลือกตั้ง | phonlamueang thuk khon mi sit lueak tang.
+hk2 | กฎหมายใหม่ฉบับนั้นถูกวิจารณ์อย่างมาก | kotmai mai chabap nan thuk wichan yang mak.
+hk3 | เมื่อวานศาลตัดสินคดีนั้นแล้ว | muea wan san tatsin khadi nan laeo.
+hk4 | เสรีภาพของสื่อเป็นเสาหลักของประชาธิปไตย | seriphap khong sue pen sao lak khong prachathippatai.
+bd1 | นิทรรศการนี้จัดแสดงผลงานของศิลปินรุ่นใหม่ | nithatsakan ni chat sadaeng phon ngan khong sinlapin run mai.
+bd2 | ประเพณีนี้สืบทอดกันมาหลายชั่วอายุคน | prapheni ni suep thot kan ma lai chua ayu khon.
+bd3 | นักวิจารณ์ต่างชื่นชมนวนิยายเรื่องนั้น | nak wichan tang chuen chom nawaniyai rueang nan.
+bd4 | ความหลากหลายคือความมั่งคั่งของเรา | khwam lak lai khue khwam mang khang khong rao.
+ab1 | สำหรับคุณ ความหมายของชีวิตคืออะไร | samrap khun, khwam mai khong chiwit khue arai?
+ab2 | ความยุติธรรมไม่ได้หมายถึงความเท่าเทียมเสมอไป | khwam yutitham mai dai mai thueng khwam thao thiam samoe pai.
+ab3 | อัตลักษณ์ของเราถูกหล่อหลอมด้วยประสบการณ์ | attalak khong rao thuk lo lom duai prasopkan.
+ab4 | อคติมักเกิดจากความไม่รู้ | akhati mak koet chak khwam mai ru.
+fm1 | เรียน ท่านผู้เกี่ยวข้อง ขอแจ้งให้ทราบดังต่อไปนี้ | rian than phu kiao khong, kho chaeng hai sap dang to pai ni.
+fm2 | ตามที่ท่านได้ส่งหนังสือมา จึงขอเสนอให้มีการประชุม | tam thi than dai song nangsue ma, chueng kho sanoe hai mi kan prachum.
+fm3 | ได้แนบเอกสารที่ท่านขอมาพร้อมนี้ | dai naep ekkasan thi than kho ma phrom ni.
+fm4 | เราจะดำเนินการตามข้อตกลงนี้โดยเร็วที่สุด | rao cha damnoen kan tam kho toklong ni doi reo thi sut.
+wc1 | ผู้เขียนบอกเป็นนัยว่านโยบายนั้นล้มเหลว | phu khian bok pen nai wa nayobai nan lom leo.
+wc2 | เราต้องดูบริบทก่อน | rao tong du boribot kon.
+wc3 | เขายอมรับความผิดพลาด แต่ปฏิเสธข้อกล่าวหานั้น | khao yom rap khwam phit phlat, tae patiset kho klao ha nan.
+wc4 | ที่น่าขันคือ ทางออกนั้นกลับสร้างปัญหาใหม่ | thi na khan khue, thang ok nan klap sang panha mai.
+ks1 | น้ำหยดลงหินทุกวัน หินมันยังกร่อน | nam yot long hin thuk wan, hin man yang kron. | tetes air setiap hari pun mengikis batu
+ks2 | ปากหวานก้นเปรี้ยว | pak wan kon priao. | mulut manis, tetapi tindakannya tidak sesuai ucapan
+ks3 | ถังเปล่าเสียงดัง | thang plao siang dang. | tong kosong bunyinya nyaring
+ks4 | น้ำผึ้งหยดเดียว | nam phueng yot diao. | setetes madu (masalah kecil yang berbuntut besar)
 `,
   alphabet: {
     title: "Aksara Thai",

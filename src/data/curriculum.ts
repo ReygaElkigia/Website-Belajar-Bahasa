@@ -34,6 +34,7 @@ export const units: Unit[] = [
 
 /** Level lanjut yang datanya sudah lengkap per bahasa. Diisi bertahap. */
 export const LEVELS_READY: Record<string, ("B2" | "C1" | "C2")[]> = {
+  thai: ["B2", "C1", "C2"],
   italia: ["B2", "C1", "C2"],
   rusia: ["B2", "C1", "C2"],
   spanyol: ["B2", "C1", "C2"],
