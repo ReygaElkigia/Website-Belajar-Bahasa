@@ -34,6 +34,7 @@ export const units: Unit[] = [
 
 /** Level lanjut yang datanya sudah lengkap per bahasa. Diisi bertahap. */
 export const LEVELS_READY: Record<string, ("B2" | "C1" | "C2")[]> = {
+  hindi: ["B2", "C1", "C2"],
   thai: ["B2", "C1", "C2"],
   italia: ["B2", "C1", "C2"],
   rusia: ["B2", "C1", "C2"],
@@ -636,3 +637,8 @@ export const phraseConcepts: PhraseConcept[] = [
 export const conceptById = Object.fromEntries(concepts.map((x) => [x.id, x]));
 export const phraseById = Object.fromEntries(phraseConcepts.map((x) => [x.id, x]));
 export const unitById = Object.fromEntries(units.map((u) => [u.id, u])) as Record<string, Unit>;
+
+/** Jumlah unit yang dimiliki semua bahasa (bahasa paling sedikit), untuk teks ringkasan. */
+export function unitsInEveryLanguage(slugs: string[]): Unit[] {
+  return slugs.map((s) => unitsFor(s)).reduce((a, b) => (b.length < a.length ? b : a));
+}

@@ -1161,6 +1161,110 @@ Hai preso lucciole per lanterne. | Kamu salah paham besar.`,
       },
     ],
   },
+  hindi: {
+    B2: [
+      {
+        title: "Kalimat pasif: जाना",
+        body: "Pasif dibentuk dengan bentuk lampau kata kerja + जाना: किया जाता है (dilakukan), लिखा गया (ditulis). Pelaku ditandai द्वारा (dalam bahasa resmi) atau से.",
+        examples: `
+यह पुल 1990 में बनाया गया था। | yah pul 1990 meṃ banāyā gayā thā. | Jembatan ini dibangun pada tahun 1990.
+नतीजे कल घोषित किए जाएँगे। | natīje kal ghoṣit kie jāeṃge. | Hasilnya akan diumumkan besok.
+यह फ़ैसला समिति द्वारा लिया गया। | yah faislā samiti dvārā liyā gayā. | Keputusan ini diambil oleh komite.`,
+      },
+      {
+        title: "Pengandaian: अगर … तो",
+        body: "अगर/यदि … तो untuk syarat. Untuk pengandaian tidak nyata di masa lalu dipakai bentuk habitual lampau: अगर मैं जल्दी निकलता, तो ट्रेन नहीं छूटती.",
+        examples: `
+अगर बारिश हुई, तो हम नहीं जाएँगे। | agar bāriś huī, to ham nahīṃ jāeṃge. | Kalau hujan, kita tidak akan pergi.
+अगर मैं जल्दी निकलता, तो ट्रेन नहीं छूटती। | agar maiṃ jaldī nikaltā, to ṭren nahīṃ chūṭtī. | Kalau saya berangkat lebih awal, saya tidak akan ketinggalan kereta.
+अगर मैं तुम्हारी जगह होता, तो मान जाता। | agar maiṃ tumhārī jagah hotā, to mān jātā. | Kalau saya di posisimu, saya akan setuju.`,
+      },
+      {
+        title: "Kalimat relatif: जो … वह",
+        body: "Bahasa Hindi memakai pasangan korelatif: जो … वह (yang … itu), जहाँ … वहाँ (di mana … di situ), जब … तब (ketika … maka).",
+        examples: `
+जो सहकर्मी मेरी मदद करता है, वह दिल्ली से है। | jo sahkarmī merī madad kartā hai, vah dillī se hai. | Rekan kerja yang membantu saya berasal dari Delhi.
+जहाँ चाह, वहाँ राह। | jahāṃ cāh, vahāṃ rāh. | Di mana ada kemauan, di situ ada jalan.
+जब मैं पहुँचा, तब बैठक शुरू हो चुकी थी। | jab maiṃ pahuṃcā, tab baiṭhak śurū ho cukī thī. | Ketika saya tiba, rapat sudah dimulai.`,
+      },
+      {
+        title: "Kalimat tidak langsung: कहा कि",
+        body: "Ucapan dilaporkan dengan कि setelah kata kerja seperti कहना, बताना, पूछना. Bahasa Hindi sering mempertahankan bentuk asli ucapan, termasuk kata gantinya.",
+        examples: `
+उसने कहा कि वह थकी हुई है। | usne kahā ki vah thakī huī hai. | Dia bilang dia lelah.
+माँ ने पूछा कि क्या मैंने खाना खाया। | māṃ ne pūchā ki kyā maiṃne khānā khāyā. | Ibu bertanya apakah saya sudah makan.
+बॉस ने कहा कि रिपोर्ट कल तक भेज दो। | bŏs ne kahā ki riporṭ kal tak bhej do. | Bos bilang kirim laporannya paling lambat besok.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Kosakata Sanskerta (tatsama) untuk register resmi",
+        body: "Hindi resmi (शुद्ध हिंदी) memakai kata Sanskerta, sedangkan bahasa sehari-hari memakai kata Urdu-Persia atau Inggris: ज़रूरत → आवश्यकता, मदद → सहायता, इस्तेमाल → प्रयोग.",
+        examples: `
+हमें आपकी सहायता की आवश्यकता है। | hameṃ āpkī sahāyatā kī āvaśyaktā hai. | Kami memerlukan bantuan Anda. (resmi)
+हमें तुम्हारी मदद की ज़रूरत है। | hameṃ tumhārī madad kī zarūrat hai. | Kami butuh bantuanmu. (santai)
+इस उपकरण का प्रयोग सावधानी से करें। | is upkaraṇ kā prayog sāvdhānī se kareṃ. | Gunakan alat ini dengan hati-hati.`,
+      },
+      {
+        title: "Kata kerja majemuk (संयुक्त क्रिया)",
+        body: "Kata kerja bantu seperti जाना, देना, लेना, डालना memberi nuansa: selesai tuntas, untuk orang lain, untuk diri sendiri, atau tiba-tiba. Penutur mahir memilihnya dengan tepat.",
+        examples: `
+वह सारा खाना खा गया। | vah sārā khānā khā gayā. | Dia menghabiskan semua makanan.
+मैंने उसे किताब दे दी। | maiṃne use kitāb de dī. | Saya memberikan buku itu kepadanya.
+उसने चिट्ठी फाड़ डाली। | usne ciṭṭhī phāṛ ḍālī. | Dia merobek surat itu (begitu saja).`,
+      },
+      {
+        title: "Penghubung argumen resmi",
+        body: "Esai memakai: यद्यपि … तथापि (meskipun … namun), अतः (oleh karena itu), इसके विपरीत (sebaliknya), जबकि (sedangkan), अर्थात् (yaitu).",
+        examples: `
+यद्यपि योजना महँगी है, तथापि आवश्यक है। | yadyapi yojnā mahaṃgī hai, tathāpi āvaśyak hai. | Meskipun rencana ini mahal, namun perlu.
+अतः हमें और प्रमाण चाहिए। | ataḥ hameṃ aur pramāṇ cāhie. | Oleh karena itu, kita memerlukan lebih banyak bukti.
+उत्तर में बारिश अधिक होती है, जबकि पश्चिम सूखा है। | uttar meṃ bāriś adhik hotī hai, jabki paścim sūkhā hai. | Utara banyak hujan, sedangkan barat kering.`,
+      },
+      {
+        title: "Bentuk partisip: करते हुए, किया हुआ",
+        body: "Partisip menyatakan tindakan bersamaan (पढ़ते हुए, sambil membaca) atau keadaan hasil (लिखा हुआ, yang tertulis), dan sering dipakai dalam tulisan sebagai kata sifat.",
+        examples: `
+वह गाना गाते हुए काम करती है। | vah gānā gāte hue kām kartī hai. | Dia bekerja sambil bernyanyi.
+यह लिखा हुआ नियम है। | yah likhā huā niyam hai. | Ini aturan yang tertulis.
+थका हुआ आदमी सो गया। | thakā huā ādmī so gayā. | Laki-laki yang kelelahan itu tertidur.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Surat resmi (औपचारिक पत्र)",
+        body: "Surat resmi Hindi memakai rumus: सेवा में (kepada), महोदय/महोदया, विषय (perihal), सविनय निवेदन है कि (dengan hormat kami sampaikan), dan penutup भवदीय/भवदीया + nama.",
+        examples: `
+सेवा में, प्रधानाचार्य जी | sevā meṃ, pradhānācārya jī | Kepada Yth. Bapak/Ibu Kepala Sekolah
+सविनय निवेदन है कि मुझे दो दिन का अवकाश दिया जाए। | savinay nivedan hai ki mujhe do din kā avkāś diyā jāe. | Dengan hormat, saya mohon diberi cuti dua hari.
+धन्यवाद सहित, भवदीय | dhanyavād sahit, bhavdīya | Dengan terima kasih, hormat saya`,
+      },
+      {
+        title: "Muhavare (मुहावरे) sehari-hari",
+        body: "Penutur mahir memakai muhavare: नाक में दम करना (membuat jengkel sekali), आँखों का तारा (kesayangan), हाथ पर हाथ धरे बैठना (berpangku tangan), ईद का चाँद होना (jarang sekali kelihatan).",
+        examples: `
+बच्चों ने नाक में दम कर दिया है। | baccoṃ ne nāk meṃ dam kar diyā hai. | Anak-anak membuat saya sangat jengkel.
+वह अपनी माँ की आँखों का तारा है। | vah apnī māṃ kī āṃkhoṃ kā tārā hai. | Dia anak kesayangan ibunya.
+आजकल तुम ईद का चाँद हो गए हो। | ājkal tum īd kā cāṃd ho gae ho. | Akhir-akhir ini kamu jarang sekali kelihatan.`,
+      },
+      {
+        title: "Register: Hindi, Urdu, dan Hinglish",
+        body: "Penutur C2 berpindah register sesuai situasi: Hindi baku bernuansa Sanskerta (शासन), bahasa sehari-hari bernuansa Urdu (हुकूमत), dan Hinglish di kota besar (गवर्नमेंट).",
+        examples: `
+शासन ने नई नीति लागू की। | śāsan ne naī nīti lāgū kī. | Pemerintah menerapkan kebijakan baru. (resmi)
+हुकूमत ने नया क़ानून बनाया। | hukūmat ne nayā qānūn banāyā. | Pemerintah membuat undang-undang baru. (bernuansa Urdu)
+गवर्नमेंट ने नई पॉलिसी लॉन्च की। | gavarnmeṃṭ ne naī pŏlisī lŏnc kī. | Pemerintah meluncurkan kebijakan baru. (Hinglish)`,
+      },
+      {
+        title: "Alaṅkār dalam sastra dan pidato",
+        body: "Sastra Hindi kaya alaṅkār (majas): उपमा (perumpamaan dengan जैसा/सा), रूपक (metafora), dan अनुप्रास (aliterasi). Mengenalinya penting untuk membaca puisi dan pidato.",
+        examples: `
+उसका मुख चाँद-सा सुंदर है। | uskā mukh cāṃd-sā sundar hai. | Wajahnya indah bagai bulan. (उपमा)
+जीवन एक संघर्ष है। | jīvan ek saṅgharṣ hai. | Hidup adalah perjuangan. (रूपक)
+चारु चंद्र की चंचल किरणें | cāru candra kī cañcal kiraṇeṃ | Sinar bulan yang indah dan berkilau (अनुप्रास)`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {

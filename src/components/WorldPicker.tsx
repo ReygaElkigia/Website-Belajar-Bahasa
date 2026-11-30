@@ -25,7 +25,7 @@ const INTERVAL = 3200;
  * deretan bendera untuk memilih, dan kartu pratinjau yang langsung membawa
  * ke jalur belajar. Sedikit teks, banyak yang bisa disentuh.
  */
-export function WorldPicker({ items, units, lessons }: { items: WorldItem[]; units: number; lessons: number }) {
+export function WorldPicker({ items, units, lessons, top }: { items: WorldItem[]; units: number; lessons: number; top: string }) {
   const [{ i, prev }, setPos] = useState({ i: 0, prev: 0 });
   const [auto, setAuto] = useState(false);
   const [chosen, setChosen] = useState(false);
@@ -93,7 +93,7 @@ export function WorldPicker({ items, units, lessons }: { items: WorldItem[]; uni
               <strong>{lessons}</strong> pelajaran 5 menit
             </li>
             <li>
-              <strong>A1–B1</strong>
+              <strong>A1–{top}</strong>
             </li>
           </ul>
         </div>

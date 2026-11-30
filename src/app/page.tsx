@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { conceptById, concepts, languages, onlineLanguages, phraseConcepts } from "@/data";
-import { unitsFor } from "@/data/curriculum";
+import { unitsInEveryLanguage } from "@/data/curriculum";
 import { HeroGreeting, type Greeting } from "@/components/HeroGreeting";
 import { LanguageIndex } from "@/components/LanguageIndex";
 import { SpeakButton } from "@/components/Speak";
@@ -48,7 +48,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <LanguageIndex items={languageSummaries()} totalUnits={unitsFor(undefined).length} />
+          <LanguageIndex items={languageSummaries()} totalUnits={unitsInEveryLanguage(languages.map((l) => l.slug)).length} />
         </div>
       </section>
 
@@ -56,7 +56,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <h2>Satu unit, empat langkah</h2>
-            <p className="muted">Setiap bahasa punya {unitsFor(undefined).length} unit dengan urutan yang sama. Contoh di bawah diambil dari bahasa Jepang.</p>
+            <p className="muted">Setiap bahasa punya {unitsInEveryLanguage(languages.map((l) => l.slug)).length} unit dengan urutan yang sama. Contoh di bawah diambil dari bahasa Jepang.</p>
           </div>
           <ol className="steps">
             <li className="step">

@@ -642,5 +642,38 @@ Tra due lingue esiste uno spazio che non appartiene del tutto a nessuna delle du
 हर रात वह अपने अनुभव डायरी में लिखती थी। | har rāt vah apne anubhav ḍāyrī meṃ likhtī thī.
 लौटने से पहले उसने परिवार के लिए सुवेनियर ख़रीदे। | lauṭne se pahle usne parivār ke lie suveniyar kharīde.
 वह अगले साल फिर जाएगी, इसलिए अब वह रोज़ हिंदी सीखती है। | vah agle sāl phir jāegī, islie ab vah roz hindī sīkhtī hai.`,
+    sari: `
+पिछले महीने सारी ने जयपुर की एक टेक्नोलॉजी कंपनी में डेटा विश्लेषक के पद के लिए आवेदन किया। | pichle mahīne sārī ne jaypur kī ek ṭeknolŏjī kampanī meṃ ḍeṭā viśleṣak ke pad ke lie āvedan kiyā.
+उसका आवेदन स्वीकार हो गया और उसे सोमवार को साक्षात्कार के लिए बुलाया गया। | uskā āvedan svīkār ho gayā aur use somvār ko sākṣātkār ke lie bulāyā gayā.
+साक्षात्कारकर्ता ने पूछा कि वह अपनी मौजूदा नौकरी क्यों छोड़ना चाहती है। | sākṣātkārkartā ne pūchā ki vah apnī maujūdā naukrī kyoṃ choṛnā cāhtī hai.
+सारी ने जवाब दिया कि वह ज़्यादा ज़िम्मेदारी और आगे बढ़ने के मौक़े चाहती है। | sārī ne javāb diyā ki vah zyādā zimmedārī aur āge baṛhne ke mauqe cāhtī hai.
+फिर उससे एक असफल प्रोजेक्ट के बारे में बताने को कहा गया। | phir usse ek asaphal projekṭ ke bāre meṃ batāne ko kahā gayā.
+घबराई होने के बावजूद उसने अपनी ग़लती मानी और बताया कि उससे क्या सीखा। | ghabrāī hone ke bāvjūd usne apnī galtī mānī aur batāyā ki usse kyā sīkhā.
+एक हफ़्ते बाद कंपनी ने बताया कि वह पद किसी और को दे दिया गया है। | ek hafte bād kampanī ne batāyā ki vah pad kisī aur ko de diyā gayā hai.
+लेकिन उन्होंने उसे दूसरी टीम में छह महीने का अनुबंध देने का प्रस्ताव रखा। | lekin unhoṃne use dūsrī ṭīm meṃ chah mahīne kā anubandh dene kā prastāv rakhā.
+अगर वह अपनी असफलता के बारे में ईमानदार न होती, तो शायद उसे यह प्रस्ताव न मिलता। | agar vah apnī asaphaltā ke bāre meṃ īmāndār na hotī, to śāyad use yah prastāv na miltā.
+सारी ने प्रस्ताव स्वीकार कर लिया और अब वह उस साक्षात्कार को एक क़ीमती अनुभव मानती है। | sārī ne prastāv svīkār kar liyā aur ab vah us sākṣātkār ko ek qīmtī anubhav māntī hai.`,
+    kota: `
+जब से घर से काम करना आम हुआ है, जयपुर के केंद्र की कई दफ़्तर इमारतें आधी ख़ाली पड़ी हैं। | jab se ghar se kām karnā ām huā hai, jaypur ke kendra kī kaī daftar imārateṃ ādhī khālī paṛī haiṃ.
+आसपास के रेस्तराँ और दुकानों के मालिकों के लिए कर्मचारियों की कमी का मतलब आमदनी का बड़ा हिस्सा खोना है। | āspās ke restarāṃ aur dukānoṃ ke mālikoṃ ke lie karmacāriyoṃ kī kamī kā matlab āmdanī kā baṛā hissā khonā hai.
+परंतु जिस बात को अक्सर अनदेखा किया जाता है, वह है इस बदलाव से मिलने वाले अवसर। | parantu jis bāt ko aksar andekhā kiyā jātā hai, vah hai is badlāv se milne vāle avsar.
+कुछ शहरों ने ख़ाली दफ़्तरों को घरों में बदल दिया है और लोगों को फिर से शहर के केंद्र में बसाया है। | kuch śahroṃ ne khālī daftaroṃ ko gharoṃ meṃ badal diyā hai aur logoṃ ko phir se śahar ke kendra meṃ basāyā hai.
+निस्संदेह ऐसी नीतियाँ महँगी हैं और इनके लिए भवन नियमों में बदलाव ज़रूरी है। | nissandeh aisī nītiyāṃ mahaṃgī haiṃ aur inke lie bhavan niyamoṃ meṃ badlāv zarūrī hai.
+इसके अलावा, हर इमारत घरों में बदलने योग्य नहीं होती। | iske alāvā, har imārat gharoṃ meṃ badalne yogya nahīṃ hotī.
+आलोचकों का मानना है कि सरकार को कर्मचारियों को दफ़्तर लौटने के लिए प्रेरित करना चाहिए। | ālocakoṃ kā mānnā hai ki sarkār ko karmacāriyoṃ ko daftar lauṭne ke lie prerit karnā cāhie.
+फिर भी, लोगों को ज़बरदस्ती पुराने ढर्रे पर लौटाना शायद ही कोई स्थायी समाधान हो। | phir bhī, logoṃ ko zabardastī purāne ḍharre par lauṭānā śāyad hī koī sthāyī samādhān ho.
+ज़रूरत ऐसी नगर योजना की है जो आवास, काम और सार्वजनिक स्थान को एक साथ जोड़े। | zarūrat aisī nagar yojnā kī hai jo āvās, kām aur sārvajanik sthān ko ek sāth joṛe.
+केवल इसी तरह शहरों के केंद्र लचीले काम के इस युग में टिक पाएँगे। | keval isī tarah śahroṃ ke kendra lacīle kām ke is yug meṃ ṭik pāeṃge.`,
+    bahasa: `
+अक्सर कहा जाता है कि नई भाषा सीखना एक नई आत्मा पाने जैसा है। | aksar kahā jātā hai ki naī bhāṣā sīkhnā ek naī ātmā pāne jaisā hai.
+यह सुंदर बात है, पर शायद कुछ ज़्यादा ही सरल। | yah sundar bāt hai, par śāyad kuch zyādā hī saral.
+जयपुर में दस साल रहने के बाद मैं हिंदी में सपने देखने लगी। | jaypur meṃ das sāl rahne ke bād maiṃ hindī meṃ sapne dekhne lagī.
+फिर भी, जब भी मैं माँ को फ़ोन करती हूँ, कुछ शब्द अचानक ज़ुबान पर पराए लगने लगते हैं। | phir bhī, jab bhī maiṃ māṃ ko fon kartī hūṃ, kuch śabd acānak zubān par parāe lagne lagte haiṃ.
+मुझे कभी अहसास नहीं हुआ था कि भाषा यादों से कितनी गहराई से जुड़ी है, जब तक वे यादें धुँधली नहीं होने लगीं। | mujhe kabhī ahsās nahīṃ huā thā ki bhāṣā yādoṃ se kitnī gahrāī se juṛī hai, jab tak ve yādeṃ dhuṃdhlī nahīṃ hone lagīṃ.
+दूसरी भाषा ने मुझे कोई और बनने की आज़ादी दी: ज़्यादा स्पष्ट, कभी-कभी ज़्यादा साहसी। | dūsrī bhāṣā ne mujhe koī aur banne kī āzādī dī: zyādā spaṣṭ, kabhī-kabhī zyādā sāhasī.
+पर इस आज़ादी की एक क़ीमत थी: बचपन की भाषा से धीरे-धीरे बढ़ती दूरी। | par is āzādī kī ek qīmat thī: bacpan kī bhāṣā se dhīre-dhīre baṛhtī dūrī.
+शायद पहचान कोई ऐसी चीज़ नहीं जो हमारे पास हो, बल्कि ऐसी चीज़ है जिसका हम लगातार अनुवाद करते रहते हैं। | śāyad pahcān koī aisī cīz nahīṃ jo hamāre pās ho, balki aisī cīz hai jiskā ham lagātār anuvād karte rahte haiṃ.
+दो भाषाओं के बीच एक ऐसा स्थान है जो पूरी तरह किसी का नहीं है। | do bhāṣāoṃ ke bīc ek aisā sthān hai jo pūrī tarah kisī kā nahīṃ hai.
+उसी स्थान में आख़िरकार मैंने अपनापन महसूस करना सीखा। | usī sthān meṃ ākhirkār maiṃne apnāpan mahsūs karnā sīkhā.`,
   },
 };

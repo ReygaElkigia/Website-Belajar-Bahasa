@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Bacaan bertingkat bahasa ${l.name}`,
-    description: `Cerita pendek bahasa ${l.name} tingkat A2 dan B1, bersuara, dengan terjemahan per kalimat dan soal pemahaman.`,
+    description: `Bacaan bertingkat bahasa ${l.name} dari A2 sampai C2, bersuara, dengan terjemahan per kalimat dan soal pemahaman.`,
   };
 }
 
@@ -42,8 +42,8 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
           </nav>
           <h1>Bacaan bertingkat</h1>
           <p className="lead">
-            Dua cerita pendek dalam bahasa {l.name}: satu tingkat A2 tentang kegiatan sehari-hari, satu tingkat B1 tentang pengalaman
-            bepergian. Dengarkan, tebak artinya dulu, baru buka terjemahannya.
+            {readings.length} bacaan bahasa {l.name} dari {readings[0]?.level} sampai {readings[readings.length - 1]?.level}: dari cerita
+            sehari-hari, wawancara kerja, artikel opini, sampai esai reflektif. Dengarkan, tebak artinya dulu, baru buka terjemahannya.
           </p>
           <nav className="btn-row" aria-label="Pilih cerita">
             {readings.map((r) => (
