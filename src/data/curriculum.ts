@@ -35,6 +35,7 @@ export const units: Unit[] = [
 /** Level lanjut yang datanya sudah lengkap per bahasa. Diisi bertahap. */
 export const LEVELS_READY: Record<string, ("B2" | "C1" | "C2")[]> = {
   inggris: ["B2", "C1", "C2"],
+  jepang: ["B2", "C1", "C2"],
 };
 
 const CORE_LEVELS = new Set(["A1", "A2", "B1"]);

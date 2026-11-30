@@ -82,6 +82,39 @@ It is in that space that I have, at last, learned to feel at home.`,
 毎晩、その日の経験を日記に書きました。 | maiban, sono hi no keiken o nikki ni kakimashita.
 帰る前に、家族へのお土産を買いました。 | kaeru mae ni, kazoku e no omiyage o kaimashita.
 来年また行くつもりなので、今は毎日日本語を勉強しています。 | rainen mata iku tsumori na node, ima wa mainichi nihongo o benkyō shite imasu.`,
+    sari: `
+先月、サリさんは京都のIT企業のデータアナリストの職に応募した。 | sengetsu, Sari-san wa Kyōto no aitī kigyō no dēta anarisuto no shoku ni ōbo shita.
+書類選考に通り、月曜日の面接に招かれた。 | shorui senkō ni tōri, getsuyōbi no mensetsu ni manekareta.
+面接官は、なぜ今の仕事を辞めたいのかと尋ねた。 | mensetsukan wa, naze ima no shigoto o yametai no ka to tazuneta.
+サリさんは、より大きな責任と成長の機会を求めていると答えた。 | Sari-san wa, yori ōki na sekinin to seichō no kikai o motomete iru to kotaeta.
+次に、失敗したプロジェクトについて説明するよう求められた。 | tsugi ni, shippai shita purojekuto ni tsuite setsumei suru yō motomerareta.
+緊張していたものの、彼女は自分の失敗を認め、そこから学んだことを説明した。 | kinchō shite ita mono no, kanojo wa jibun no shippai o mitome, soko kara manda koto o setsumei shita.
+一週間後、そのポジションはすでに別の人に決まったと知らされた。 | isshūkan go, sono pojishon wa sude ni betsu no hito ni kimatta to shirasareta.
+しかし、別のチームで六か月の契約を提案された。 | shikashi, betsu no chīmu de rokkagetsu no keiyaku o teian sareta.
+もし失敗について正直に話していなかったら、その提案はなかったかもしれない。 | moshi shippai ni tsuite shōjiki ni hanashite inakattara, sono teian wa nakatta ka mo shirenai.
+サリさんはその提案を受け入れ、今ではあの面接を貴重な経験だと考えている。 | Sari-san wa sono teian o ukeire, ima de wa ano mensetsu o kichō na keiken da to kangaete iru.`,
+    kota: `
+在宅勤務が当たり前になって以来、京都の中心部では多くのオフィスビルが半ば空いている。 | zaitaku kinmu ga atarimae ni natte irai, Kyōto no chūshinbu de wa ōku no ofisu biru ga nakaba aite iru.
+周辺の飲食店や商店の経営者にとって、会社員の減少は収入の大部分を失うことを意味する。 | shūhen no inshokuten ya shōten no keieisha ni totte, kaishain no genshō wa shūnyū no daibubun o ushinau koto o imi suru.
+しかし、見落とされがちなのは、この変化がもたらす機会である。 | shikashi, miotosaregachi na no wa, kono henka ga motarasu kikai de aru.
+いくつかの都市では空きオフィスを住宅に転換し、中心部に住民を呼び戻している。 | ikutsu ka no toshi de wa aki ofisu o jūtaku ni tenkan shi, chūshinbu ni jūmin o yobimodoshite iru.
+こうした政策は確かに費用がかかり、建築規制の変更も必要となる。 | kōshita seisaku wa tashika ni hiyō ga kakari, kenchiku kisei no henkō mo hitsuyō to naru.
+さらに、すべての建物が住宅への転換に適しているわけではない。 | sarani, subete no tatemono ga jūtaku e no tenkan ni tekishite iru wake de wa nai.
+批判的な人々は、政府は社員の出社を促すべきだと主張する。 | hihanteki na hitobito wa, seifu wa shain no shussha o unagasu beki da to shuchō suru.
+だが、人々を古い働き方に無理に戻すことが長期的な解決策になるとは思えない。 | da ga, hitobito o furui hatarakikata ni muri ni modosu koto ga chōkiteki na kaiketsusaku ni naru to wa omoenai.
+求められているのは、住まいと仕事と公共空間を組み合わせた都市計画である。 | motomerarete iru no wa, sumai to shigoto to kōkyō kūkan o kumiawaseta toshi keikaku de aru.
+そうして初めて、都市の中心部は柔軟な働き方の時代を生き抜くことができるだろう。 | sōshite hajimete, toshi no chūshinbu wa jūnan na hatarakikata no jidai o ikinuku koto ga dekiru darō.`,
+    bahasa: `
+新しい言語を学ぶことは新しい魂を得ることだ、とよく言われる。 | atarashii gengo o manabu koto wa atarashii tamashii o eru koto da, to yoku iwareru.
+美しい言葉だが、少し単純すぎるのかもしれない。 | utsukushii kotoba da ga, sukoshi tanjun sugiru no ka mo shirenai.
+京都に住んで十年が経ち、私は日本語で夢を見るようになった。 | Kyōto ni sunde jūnen ga tachi, watashi wa Nihongo de yume o miru yō ni natta.
+けれども母に電話をするたび、ある言葉が急に舌の上でよそよそしく感じられる。 | keredomo haha ni denwa o suru tabi, aru kotoba ga kyū ni shita no ue de yosoyososhiku kanjirareru.
+言葉がいかに記憶と深く結びついているか、その記憶が薄れ始めるまで気づかなかった。 | kotoba ga ika ni kioku to fukaku musubitsuite iru ka, sono kioku ga usurehajimeru made kizukanakatta.
+第二の言語は、別の自分になる自由を与えてくれた。より率直で、時にはより大胆な自分に。 | daini no gengo wa, betsu no jibun ni naru jiyū o ataete kureta. yori sotchoku de, toki ni wa yori daitan na jibun ni.
+だがその自由には代償があった。幼いころの言葉から、少しずつ距離が生まれていったのだ。 | da ga sono jiyū ni wa daishō ga atta. osanai koro no kotoba kara, sukoshi zutsu kyori ga umarete itta no da.
+アイデンティティとは持っているものではなく、絶えず翻訳し続けるものなのかもしれない。 | aidentiti to wa motte iru mono de wa naku, taezu hon'yaku shitsuzukeru mono na no ka mo shirenai.
+二つの言語のあいだには、どちらにも完全には属さない空間がある。 | futatsu no gengo no aida ni wa, dochira ni mo kanzen ni wa zokusanai kūkan ga aru.
+その空間でこそ、私はようやく居場所を見つけたのだ。 | sono kūkan de koso, watashi wa yōyaku ibasho o mitsuketa no da.`,
   },
 
   korea: {

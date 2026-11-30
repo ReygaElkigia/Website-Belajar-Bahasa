@@ -121,6 +121,110 @@ If you haven't read the report, please do so before Monday. | Kalau Anda belum m
       },
     ],
   },
+  jepang: {
+    B2: [
+      {
+        title: "Pasif dan kausatif-pasif: 〜られる dan 〜させられる",
+        body: "Pasif (〜られる) dipakai bila subjek terkena tindakan, sering dengan nuansa dirugikan (pasif penderitaan). Kausatif-pasif (〜させられる, santai 〜される) berarti dipaksa melakukan sesuatu.",
+        examples: `
+財布を盗まれました。 | saifu o nusumaremashita. | Dompet saya dicuri.
+雨に降られて、びしょぬれになった。 | ame ni furarete, bishonure ni natta. | Saya kehujanan sampai basah kuyup.
+子どものころ、毎日ピアノを練習させられた。 | kodomo no koro, mainichi piano o renshū saserareta. | Waktu kecil, saya dipaksa berlatih piano setiap hari.`,
+      },
+      {
+        title: "Keigo: sonkeigo dan kenjōgo",
+        body: "Sonkeigo meninggikan tindakan orang lain (いらっしゃる, 召し上がる, ご覧になる), kenjōgo merendahkan tindakan sendiri (参る, いただく, 拝見する). Di tempat kerja, keduanya dipakai bersama bentuk ます.",
+        examples: `
+部長は明日、大阪にいらっしゃいます。 | buchō wa ashita, Ōsaka ni irasshaimasu. | Pak kepala bagian besok pergi ke Osaka.
+資料を拝見しました。 | shiryō o haiken shimashita. | Saya sudah melihat dokumennya.
+私が駅までお送りします。 | watashi ga eki made o-okuri shimasu. | Saya akan mengantar Anda sampai stasiun.`,
+      },
+      {
+        title: "〜わけだ dan 〜わけではない",
+        body: "〜わけだ menyimpulkan sesuatu yang masuk akal dari informasi sebelumnya (pantas saja). 〜わけではない menyangkal sebagian: tidak berarti bahwa.",
+        examples: `
+十年も日本に住んでいたのか。日本語が上手なわけだ。 | jūnen mo Nihon ni sunde ita no ka. Nihongo ga jōzu na wake da. | Sepuluh tahun tinggal di Jepang? Pantas bahasa Jepangnya bagus.
+肉が嫌いなわけではありません。 | niku ga kirai na wake de wa arimasen. | Bukan berarti saya tidak suka daging.
+高ければいいというわけではない。 | takakereba ii to iu wake de wa nai. | Mahal belum tentu bagus.`,
+      },
+      {
+        title: "〜ようにする dan 〜ことにする",
+        body: "〜ようにする berarti berusaha membiasakan sesuatu. 〜ことにする menyatakan keputusan sendiri, sedangkan 〜ことになる menyatakan keputusan dari luar atau hasil keadaan.",
+        examples: `
+毎日野菜を食べるようにしています。 | mainichi yasai o taberu yō ni shite imasu. | Saya berusaha makan sayur setiap hari.
+来年、留学することにしました。 | rainen, ryūgaku suru koto ni shimashita. | Saya memutuskan kuliah di luar negeri tahun depan.
+来月から大阪に転勤することになりました。 | raigetsu kara Ōsaka ni tenkin suru koto ni narimashita. | Mulai bulan depan saya dipindahtugaskan ke Osaka.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Gaya tulis である",
+        body: "Tulisan akademik, koran, dan esai memakai gaya である, bukan です/ます. だ menjadi である, dan kalimat sering ditutup dengan 〜と考えられる atau 〜と言える untuk menahan klaim.",
+        examples: `
+この問題は社会全体の課題である。 | kono mondai wa shakai zentai no kadai de aru. | Masalah ini adalah tantangan bagi seluruh masyarakat.
+少子化は経済にも影響を与えると考えられる。 | shōshika wa keizai ni mo eikyō o ataeru to kangaerareru. | Penurunan angka kelahiran diperkirakan juga memengaruhi ekonomi.
+これは一つの転換点と言えるだろう。 | kore wa hitotsu no tenkanten to ieru darō. | Ini bisa dikatakan sebagai satu titik balik.`,
+      },
+      {
+        title: "Partikel majemuk resmi: 〜において, 〜に対して, 〜に関して",
+        body: "Bahasa tulis memakai partikel majemuk: 〜において (di/dalam, setara で), 〜に対して (terhadap), 〜に関して (mengenai), 〜によって (oleh/tergantung). Bentuk sebelum kata benda: 〜における, 〜に対する, 〜に関する.",
+        examples: `
+会議は東京において行われた。 | kaigi wa Tōkyō ni oite okonawareta. | Rapat diadakan di Tokyo.
+学生に対する支援が不足している。 | gakusei ni taisuru shien ga fusoku shite iru. | Dukungan terhadap mahasiswa masih kurang.
+環境に関する法律が改正された。 | kankyō ni kansuru hōritsu ga kaisei sareta. | Undang-undang tentang lingkungan telah direvisi.`,
+      },
+      {
+        title: "〜ざるを得ない dan 〜を余儀なくされる",
+        body: "〜ざるを得ない berarti terpaksa (tidak bisa tidak). 〜を余儀なくされる adalah bentuk pasif yang sangat resmi: dipaksa keadaan untuk melakukan sesuatu.",
+        examples: `
+予算が足りないので、計画を見直さざるを得ない。 | yosan ga tarinai node, keikaku o minaosazaru o enai. | Karena anggaran kurang, rencananya terpaksa ditinjau ulang.
+台風のため、イベントは中止を余儀なくされた。 | taifū no tame, ibento wa chūshi o yoginaku sareta. | Karena topan, acara itu terpaksa dibatalkan.
+そう言われたら、認めざるを得ない。 | sō iwaretara, mitomezaru o enai. | Kalau dikatakan begitu, saya terpaksa mengakuinya.`,
+      },
+      {
+        title: "Konsesi: 〜ものの dan 〜にもかかわらず",
+        body: "〜ものの (walaupun …, tetapi) dan 〜にもかかわらず (meskipun, terlepas dari) menyatakan hasil yang berlawanan dengan harapan. Keduanya lebih resmi daripada のに.",
+        examples: `
+大学は卒業したものの、仕事が見つからない。 | daigaku wa sotsugyō shita mono no, shigoto ga mitsukaranai. | Walaupun sudah lulus kuliah, saya belum menemukan pekerjaan.
+悪天候にもかかわらず、多くの人が集まった。 | akutenkō ni mo kakawarazu, ōku no hito ga atsumatta. | Meskipun cuaca buruk, banyak orang berkumpul.
+努力したにもかかわらず、結果は出なかった。 | doryoku shita ni mo kakawarazu, kekka wa denakatta. | Meskipun sudah berusaha, hasilnya tidak muncul.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Surat bisnis: 拝啓, salam musim, dan 敬具",
+        body: "Surat resmi Jepang punya kerangka tetap: pembuka 拝啓, salam musim (時候の挨拶), ucapan terima kasih atas hubungan baik, isi, lalu penutup 敬具. Email bisnis lebih ringkas, tetapi tetap memakai いつもお世話になっております.",
+        examples: `
+拝啓 晩秋の候、貴社ますますご清栄のこととお喜び申し上げます。 | haikei, banshū no kō, kisha masumasu go-seiei no koto to o-yorokobi mōshiagemasu. | Dengan hormat, di akhir musim gugur ini kami turut bergembira atas kemajuan perusahaan Anda.
+いつもお世話になっております。 | itsumo o-sewa ni natte orimasu. | Terima kasih atas kerja samanya selama ini.
+今後ともよろしくお願い申し上げます。敬具 | kongo tomo yoroshiku o-negai mōshiagemasu. keigu | Kami mohon kerja samanya ke depan. Hormat kami.`,
+      },
+      {
+        title: "Ungkapan tidak langsung: 〜かねる, 〜ではないだろうか",
+        body: "Penolakan dan pendapat dalam bahasa Jepang lanjut sering diperhalus. 〜かねる berarti sulit (tidak bisa) dilakukan dengan sopan; 〜ではないだろうか menyampaikan pendapat sebagai pertanyaan retoris.",
+        examples: `
+申し訳ございませんが、そのご要望にはお応えしかねます。 | mōshiwake gozaimasen ga, sono go-yōbō ni wa o-kotae shikanemasu. | Mohon maaf, kami tidak dapat memenuhi permintaan itu.
+むしろ制度そのものに問題があるのではないだろうか。 | mushiro seido sono mono ni mondai ga aru no de wa nai darō ka. | Bukankah justru sistem itu sendiri yang bermasalah?
+即答しかねますので、検討させてください。 | sokutō shikanemasu node, kentō sasete kudasai. | Saya belum bisa langsung menjawab, izinkan saya mempertimbangkannya.`,
+      },
+      {
+        title: "Sisa bahasa klasik: 〜べく, 〜ずに, 〜ねばならない",
+        body: "Tulisan resmi masih memakai bentuk klasik: 〜べく (agar, untuk), 〜ずに/〜ず (tanpa), 〜ねばならない (harus), 〜得る (mungkin). Bentuk ini memberi kesan padat dan berwibawa.",
+        examples: `
+問題を解決すべく、委員会が設置された。 | mondai o kaiketsu subeku, iinkai ga secchi sareta. | Untuk menyelesaikan masalah itu, sebuah komite dibentuk.
+彼は何も言わずに去った。 | kare wa nani mo iwazu ni satta. | Dia pergi tanpa berkata apa-apa.
+誰にでも起こり得ることだ。 | dare ni demo okoriuru koto da. | Itu bisa terjadi pada siapa saja.`,
+      },
+      {
+        title: "Kanyōku: ungkapan dengan bagian tubuh",
+        body: "Penutur mahir memakai banyak kanyōku (慣用句), ungkapan tetap yang maknanya tidak harfiah, terutama dengan bagian tubuh: 顔が広い, 耳が痛い, 腹が立つ, 頭が上がらない.",
+        examples: `
+彼は顔が広いから、誰でも知っている。 | kare wa kao ga hiroi kara, dare demo shitte iru. | Dia punya banyak kenalan, jadi kenal siapa saja.
+先生の話は耳が痛かった。 | sensei no hanashi wa mimi ga itakatta. | Kata-kata guru itu menusuk (karena benar tentang saya).
+母には頭が上がらない。 | haha ni wa atama ga agaranai. | Saya tidak bisa membantah ibu (karena berutang budi).`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {
