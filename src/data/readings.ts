@@ -2,6 +2,7 @@ import type { Example } from "./types";
 import { readingTexts } from "./readingTexts";
 import { readingTextsPro } from "./readingTextsPro";
 import { readingTextsPro2 } from "./readingTextsPro2";
+import { READING_IDS } from "./progressMeta";
 
 /**
  * Bacaan bertingkat: cerita yang sama untuk semua bahasa, ditulis ulang oleh
@@ -330,3 +331,7 @@ export function readingsFor(slug: string, languageName: string): Reading[] {
 }
 
 export const readingIds = STORIES.map((s) => s.id);
+
+if ([...readingIds].sort().join() !== [...READING_IDS].sort().join()) {
+  throw new Error("[bacaan] READING_IDS di progressMeta.ts tidak sama dengan STORIES");
+}

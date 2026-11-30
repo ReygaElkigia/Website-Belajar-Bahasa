@@ -6456,3 +6456,8 @@ button.world-flag[aria-current="true"] {
     transform: scale(1.04);
   }
 }
+
+.path-story[data-done] .path-story-icon {
+  background: var(--ok);
+  color: var(--sheet);
+}

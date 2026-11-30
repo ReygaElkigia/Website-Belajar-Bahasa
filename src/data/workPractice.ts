@@ -2,6 +2,7 @@ import type { Exam, PracticePart } from "./exams/types";
 import { mc } from "./exams/build";
 import { workTexts } from "./workTexts";
 import { workTexts2 } from "./workTexts2";
+import { WORK_PART_IDS, workExamId } from "./progressMeta";
 
 /** Panjang minimal email, disesuaikan dengan cara tiap aksara dihitung. */
 const LENGTH: Record<string, { min: number; unit: "kata" | "karakter" }> = {
@@ -156,5 +157,7 @@ export function workPracticeFor(slug: string): WorkPractice | null {
     ],
   };
 
-  return { id: `kerja-${slug}`, lang: slug, parts: [surel, presentasi, keluhan, wawancara, negosiasi] };
+  const parts = [surel, presentasi, keluhan, wawancara, negosiasi];
+  if (parts.map((x) => x.id).join() !== WORK_PART_IDS.join()) throw new Error("[kerja] WORK_PART_IDS di progressMeta.ts tidak sama");
+  return { id: workExamId(slug), lang: slug, parts };
 }

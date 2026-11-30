@@ -200,17 +200,23 @@ export function PathMap({ lang, units, stories }: Props) {
                   );
                 })}
               </ol>
-              {unitStories.map((story) => (
-                <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
+              {unitStories.map((story) => {
+                const read = (p.reads[lang.slug]?.[story.id] ?? 0) >= PASS;
+                return (
+                <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" data-done={read || undefined} style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
                   <span className="path-story-icon">
-                    <BookOpenText size={26} aria-hidden />
+                    {read ? <Check size={26} strokeWidth={3} aria-hidden /> : <BookOpenText size={26} aria-hidden />}
                   </span>
                   <span>
-                    <span className="tiny">{story.dialog ? "Dialog" : "Cerita"} {story.level}</span>
+                    <span className="tiny">
+                      {story.dialog ? "Dialog" : "Cerita"} {story.level}
+                      {read ? " · selesai" : ""}
+                    </span>
                     <strong>{story.title}</strong>
                   </span>
                 </Link>
-              ))}
+                );
+              })}
             </section>
           );
         })}

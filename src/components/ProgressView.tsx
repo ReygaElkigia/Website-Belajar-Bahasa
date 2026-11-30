@@ -12,6 +12,7 @@ import { AppPanel } from "./pwa/AppPanel";
 import { CountUp } from "./fx/CountUp";
 import { TuuSettingsPanel } from "./companion/TuuSettingsPanel";
 import { Flag } from "@/components/Flag";
+import { READING_IDS, WORK_PART_IDS, WRITING_PART_IDS, workExamId, writingExamId } from "@/data/progressMeta";
 
 const DAYS = 28;
 
@@ -23,7 +24,10 @@ export function ProgressView() {
   useEffect(() => setMounted(true), []);
   if (!mounted) return <div style={{ minHeight: 480 }} aria-busy="true" />;
 
-  const active = languages.filter((l) => p.done[l.slug] || p.cards[l.slug]);
+  const active = languages.filter((l) => p.done[l.slug] || p.cards[l.slug] || p.reads[l.slug] || p.exams[workExamId(l.slug)] || p.exams[writingExamId(l.slug)]);
+  const readsDone = (slug: string) => READING_IDS.filter((id) => (p.reads[slug]?.[id] ?? 0) >= PASS).length;
+  const writeDone = (slug: string) => WRITING_PART_IDS.filter((id) => p.exams[writingExamId(slug)]?.[id] !== undefined).length;
+  const workDone = (slug: string) => WORK_PART_IDS.filter((id) => p.exams[workExamId(slug)]?.[id] !== undefined).length;
   const unitsDone = languages.reduce(
     (n, l) => n + Object.values(p.done[l.slug] ?? {}).filter((s) => s >= PASS).length,
     0,
@@ -144,7 +148,7 @@ export function ProgressView() {
         <h2 style={{ fontSize: 22, marginBottom: 16 }}>Per bahasa</h2>
         {active.length === 0 ? (
           <div className="empty">
-            <p>Belum ada progres. Selesaikan kuis di akhir unit atau satu sesi kartu hafalan, dan hasilnya muncul di sini.</p>
+            <p>Belum ada progres. Selesaikan satu pelajaran, bacaan, latihan menulis atau kerja, atau sesi kartu hafalan, dan hasilnya muncul di sini.</p>
             <Link className="btn btn-primary" href="/bahasa/">
               Pilih bahasa
             </Link>
@@ -160,6 +164,15 @@ export function ProgressView() {
                   </th>
                   <th scope="col" className="num">
                     Kata melekat
+                  </th>
+                  <th scope="col" className="num">
+                    Bacaan
+                  </th>
+                  <th scope="col" className="num">
+                    Menulis
+                  </th>
+                  <th scope="col" className="num">
+                    Latihan kerja
                   </th>
                   <th scope="col">
                     <span className="sr-only">Tindakan</span>
@@ -188,6 +201,21 @@ export function ProgressView() {
                       </td>
                       <td className="num">
                         {learnedCount(p, l.slug)} / {concepts.length}
+                      </td>
+                      <td className="num">
+                        <Link href={`/bahasa/${l.slug}/bacaan/`}>
+                          {readsDone(l.slug)} / {READING_IDS.length}
+                        </Link>
+                      </td>
+                      <td className="num">
+                        <Link href={`/bahasa/${l.slug}/menulis/`}>
+                          {writeDone(l.slug)} / {WRITING_PART_IDS.length}
+                        </Link>
+                      </td>
+                      <td className="num">
+                        <Link href={`/bahasa/${l.slug}/kerja/`}>
+                          {workDone(l.slug)} / {WORK_PART_IDS.length}
+                        </Link>
                       </td>
                       <td style={{ textAlign: "right" }}>
                         <Link href={`/bahasa/${l.slug}/jalur/`}>Lanjutkan</Link>
