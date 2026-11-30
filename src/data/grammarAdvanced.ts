@@ -537,6 +537,110 @@ If you haven't read the report, please do so before Monday. | Kalau Anda belum m
       },
     ],
   },
+  jerman: {
+    B2: [
+      {
+        title: "Passiv: werden, Zustandspassiv, dan Passiv dengan modal",
+        body: "Vorgangspassiv = werden + Partizip II (proses). Zustandspassiv = sein + Partizip II (keadaan hasil). Dengan kata kerja modal: modal + Partizip II + werden di akhir kalimat.",
+        examples: `
+Die Brücke wird gerade repariert. | Jembatan itu sedang diperbaiki.
+Das Geschäft ist heute geschlossen. | Tokonya hari ini tutup.
+Der Vertrag muss bis Freitag unterschrieben werden. | Kontrak itu harus ditandatangani paling lambat Jumat.`,
+      },
+      {
+        title: "Konjunktiv II untuk pengandaian dan kesopanan",
+        body: "Konjunktiv II menyatakan hal yang tidak nyata: würde + infinitif, atau bentuk khusus wäre, hätte, könnte. Untuk masa lalu: hätte/wäre + Partizip II. Juga dipakai untuk permintaan sopan.",
+        examples: `
+Wenn ich mehr Zeit hätte, würde ich Japanisch lernen. | Kalau saya punya lebih banyak waktu, saya akan belajar bahasa Jepang.
+Wenn wir früher losgefahren wären, hätten wir den Zug erreicht. | Kalau kita berangkat lebih awal, kita akan sempat naik kereta.
+Könnten Sie mir bitte helfen? | Bisakah Anda membantu saya?`,
+      },
+      {
+        title: "Relativsatz dengan preposisi",
+        body: "Kata ganti relatif mengikuti jenis dan jumlah kata benda, tetapi kasusnya ditentukan fungsi di anak kalimat. Preposisi diletakkan di depan kata ganti relatif, dan kata kerja ke akhir.",
+        examples: `
+Das ist die Kollegin, mit der ich das Projekt leite. | Itu rekan kerja yang bersama saya memimpin proyek.
+Der Grund, aus dem er gekündigt hat, ist unklar. | Alasan dia mengundurkan diri tidak jelas.
+Die Stadt, in der ich aufgewachsen bin, liegt am Meer. | Kota tempat saya dibesarkan terletak di tepi laut.`,
+      },
+      {
+        title: "Kata penghubung dua bagian: zwar … aber, je … desto",
+        body: "Penghubung dua bagian menyusun argumen: zwar … aber (memang …, tetapi), entweder … oder, nicht nur … sondern auch, je + komparatif … desto + komparatif.",
+        examples: `
+Die Wohnung ist zwar klein, aber sehr zentral. | Apartemennya memang kecil, tetapi sangat strategis.
+Je mehr ich lese, desto besser verstehe ich. | Makin banyak saya membaca, makin baik saya mengerti.
+Sie spricht nicht nur Deutsch, sondern auch Arabisch. | Dia tidak hanya berbahasa Jerman, tetapi juga Arab.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Nominalstil dalam bahasa resmi",
+        body: "Bahasa Jerman akademik dan administratif mengubah kata kerja menjadi kata benda dengan preposisi: nachdem sie entschieden hatte → nach ihrer Entscheidung; weil es regnete → wegen des Regens.",
+        examples: `
+Nach Abschluss der Verhandlungen wurde ein Vertrag unterzeichnet. | Setelah perundingan selesai, sebuah kontrak ditandatangani.
+Wegen der steigenden Kosten wurde das Projekt gestoppt. | Karena biaya yang meningkat, proyek itu dihentikan.
+Zur Verbesserung der Lage sind Maßnahmen nötig. | Untuk memperbaiki keadaan, diperlukan langkah-langkah.`,
+      },
+      {
+        title: "Konjunktiv I untuk kalimat tidak langsung",
+        body: "Berita dan laporan memakai Konjunktiv I untuk menyampaikan ucapan orang lain secara netral: er sagt, er sei krank; sie erklärt, sie habe keine Zeit. Bila bentuknya sama dengan indikatif, dipakai Konjunktiv II.",
+        examples: `
+Der Minister sagte, die Lage sei unter Kontrolle. | Menteri mengatakan keadaan terkendali.
+Die Firma erklärte, sie habe keine Fehler gemacht. | Perusahaan menyatakan tidak melakukan kesalahan.
+Die Zeugen behaupten, sie hätten nichts gesehen. | Para saksi mengaku tidak melihat apa pun.`,
+      },
+      {
+        title: "Partizipialattribut: atribut partisip yang panjang",
+        body: "Bahasa tulis menaruh keterangan panjang di depan kata benda dengan partisip: die seit Jahren steigenden Mieten (sewa yang sudah bertahun-tahun naik). Bacalah dari kata benda, lalu mundur.",
+        examples: `
+die seit Jahren steigenden Mieten | sewa yang sudah bertahun-tahun naik
+der von der Regierung vorgelegte Plan | rencana yang diajukan oleh pemerintah
+die im Bericht genannten Zahlen | angka-angka yang disebut dalam laporan`,
+      },
+      {
+        title: "Modalpartikeln: doch, ja, eben, wohl",
+        body: "Partikel modal tidak mengubah isi kalimat, tetapi mengubah nada: ja (sudah diketahui bersama), doch (penekanan atau keberatan halus), eben (memang begitu adanya), wohl (barangkali).",
+        examples: `
+Das ist ja interessant! | Wah, itu menarik!
+Komm doch mit! | Ayo ikut saja!
+Er ist wohl schon nach Hause gegangen. | Barangkali dia sudah pulang.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Funktionsverbgefüge",
+        body: "Bahasa resmi memakai gabungan kata benda + kata kerja yang hampir tak bermakna: in Betracht ziehen (mempertimbangkan), zur Verfügung stellen (menyediakan), in Kraft treten (mulai berlaku), Kritik üben (melontarkan kritik).",
+        examples: `
+Wir ziehen alle Möglichkeiten in Betracht. | Kami mempertimbangkan semua kemungkinan.
+Das Gesetz tritt im Januar in Kraft. | Undang-undang itu mulai berlaku pada bulan Januari.
+Die Firma stellt den Mitarbeitern Laptops zur Verfügung. | Perusahaan menyediakan laptop bagi karyawan.`,
+      },
+      {
+        title: "Surat resmi dan gaya kantor",
+        body: "Surat resmi Jerman punya rumus tetap: Sehr geehrte Damen und Herren, Bezug nehmend auf …, Für Rückfragen stehen wir Ihnen gern zur Verfügung, Mit freundlichen Grüßen. Kalimat pembuka tidak diawali huruf kapital setelah koma sapaan.",
+        examples: `
+Bezug nehmend auf Ihr Schreiben vom 3. März teilen wir Ihnen mit, dass … | Sehubungan dengan surat Anda tanggal 3 Maret, kami memberitahukan bahwa …
+Für Rückfragen stehen wir Ihnen gern zur Verfügung. | Bila ada pertanyaan, kami siap membantu.
+Wir bitten um Ihr Verständnis. | Kami mohon pengertian Anda.`,
+      },
+      {
+        title: "Hedging dan sikap hati-hati dalam tulisan akademik",
+        body: "Penulis mahir menahan klaim: es ist anzunehmen, dass (dapat diduga), dürfte (kemungkinan besar), gewissermaßen (dalam arti tertentu), keineswegs (sama sekali tidak).",
+        examples: `
+Es ist anzunehmen, dass die Effekte nur vorübergehend sind. | Dapat diduga bahwa dampaknya hanya sementara.
+Die Zahl dürfte noch steigen. | Angkanya kemungkinan besar masih akan naik.
+Das ist keineswegs selbstverständlich. | Itu sama sekali tidak bisa dianggap wajar.`,
+      },
+      {
+        title: "Redewendungen sehari-hari",
+        body: "Penutur mahir memahami dan memakai idiom: ins Fettnäpfchen treten (salah bicara), die Daumen drücken (mendoakan semoga sukses), Tomaten auf den Augen haben (tidak melihat yang jelas).",
+        examples: `
+Mit dieser Bemerkung ist er ins Fettnäpfchen getreten. | Dengan komentar itu dia salah bicara.
+Ich drücke dir die Daumen für die Prüfung! | Semoga sukses ujiannya!
+Hast du Tomaten auf den Augen? | Kamu tidak lihat, ya? (padahal jelas sekali)`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {

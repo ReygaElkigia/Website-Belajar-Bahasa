@@ -306,6 +306,39 @@ Rina findet, dass das Essen auf dem Markt am besten war.
 Jeden Abend hat sie ihre Erlebnisse in ihr Tagebuch geschrieben.
 Vor der Heimreise hat sie Souvenirs für ihre Familie gekauft.
 Nächstes Jahr fährt sie wieder hin, deshalb lernt sie jetzt jeden Tag Deutsch.`,
+    sari: `
+Letzten Monat bewarb sich Sari bei einem Technologieunternehmen in München um eine Stelle als Datenanalystin.
+Ihre Bewerbung wurde angenommen, und sie wurde am Montag zu einem Vorstellungsgespräch eingeladen.
+Der Interviewer fragte, warum sie ihre jetzige Stelle verlassen wolle.
+Sari antwortete, sie suche mehr Verantwortung und die Möglichkeit, sich weiterzuentwickeln.
+Dann wurde sie gebeten, ein gescheitertes Projekt zu beschreiben.
+Obwohl sie nervös war, gab sie ihren Fehler zu und erklärte, was sie daraus gelernt hatte.
+Eine Woche später teilte ihr die Firma mit, die Stelle sei bereits anderweitig vergeben worden.
+Allerdings bot man ihr einen Sechsmonatsvertrag in einem anderen Team an.
+Wäre sie nicht ehrlich mit ihrem Misserfolg umgegangen, hätte sie dieses Angebot vielleicht nicht bekommen.
+Sari nahm das Angebot an und betrachtet das Gespräch heute als wertvolle Erfahrung.`,
+    kota: `
+Seit Homeoffice zum Alltag geworden ist, stehen viele Bürogebäude in der Münchner Innenstadt halb leer.
+Für die Besitzer nahe gelegener Restaurants und Geschäfte bedeutet der Rückgang der Büroangestellten den Verlust eines Großteils ihrer Einnahmen.
+Was dabei jedoch oft übersehen wird, sind die Chancen, die dieser Wandel mit sich bringt.
+Einige Städte haben leere Büros in Wohnungen umgewandelt und so wieder Bewohner ins Zentrum geholt.
+Solche Maßnahmen sind zwar teuer und erfordern Änderungen der Bauvorschriften.
+Darüber hinaus eignet sich nicht jedes Gebäude für eine Umwandlung in Wohnraum.
+Kritiker meinen, die Regierung solle die Beschäftigten zur Rückkehr ins Büro bewegen.
+Menschen in alte Muster zurückzuzwingen, scheint jedoch kaum eine dauerhafte Lösung zu sein.
+Was gebraucht wird, ist eine Stadtplanung, die Wohnen, Arbeiten und öffentlichen Raum verbindet.
+Nur so werden die Innenstädte im Zeitalter flexibler Arbeit bestehen können.`,
+    bahasa: `
+Man sagt oft, wer eine neue Sprache lernt, gewinne eine neue Seele.
+Ein schöner Satz, aber vielleicht ein wenig zu einfach.
+Nach zehn Jahren in München begann ich, auf Deutsch zu träumen.
+Doch jedes Mal, wenn ich meine Mutter anrufe, fühlen sich manche Wörter plötzlich fremd auf der Zunge an.
+Selten war mir bewusst, wie eng Sprache mit Erinnerung verbunden ist, bis diese Erinnerungen zu verblassen begannen.
+Meine zweite Sprache gab mir die Freiheit, jemand anderes zu sein: direkter, manchmal mutiger.
+Doch diese Freiheit hatte ihren Preis: eine langsam wachsende Distanz zur Sprache meiner Kindheit.
+Vielleicht ist Identität nichts, was wir besitzen, sondern etwas, das wir unaufhörlich übersetzen.
+Zwischen zwei Sprachen gibt es einen Raum, der keiner von beiden ganz gehört.
+Gerade in diesem Raum habe ich schließlich gelernt, mich zu Hause zu fühlen.`,
   },
 
   prancis: {
