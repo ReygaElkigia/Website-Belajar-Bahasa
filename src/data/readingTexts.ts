@@ -474,6 +474,39 @@ Fue en ese espacio, por fin, donde aprendí a sentirme en casa.`,
 Каждый вечер она записывала свои впечатления в дневник. | kazhdyy vecher ona zapisyvala svoi vpechatleniya v dnevnik.
 Перед возвращением она купила сувениры для семьи. | pered vozvrashcheniyem ona kupila suveniry dlya sem'i.
 В следующем году она поедет туда снова, поэтому сейчас каждый день учит русский. | v sleduyushchem godu ona poyedet tuda snova, poetomu seychas kazhdyy den' uchit russkiy.`,
+    sari: `
+В прошлом месяце Сари подала заявку на должность аналитика данных в технологической компании в Санкт-Петербурге. | v proshlom mesyatse Sari podala zayavku na dolzhnost' analitika dannykh v tekhnologicheskoy kompanii v Sankt-Peterburge.
+Её заявку одобрили и пригласили её на собеседование в понедельник. | yeyo zayavku odobrili i priglasili yeyo na sobesedovaniye v ponedel'nik.
+Интервьюер спросил, почему она хочет уйти с нынешней работы. | interv'yuer sprosil, pochemu ona khochet uyti s nyneshney raboty.
+Сари ответила, что ищет больше ответственности и возможностей для роста. | Sari otvetila, chto ishchet bol'she otvetstvennosti i vozmozhnostey dlya rosta.
+Затем её попросили рассказать о проекте, который провалился. | zatem yeyo poprosili rasskazat' o proyekte, kotoryy provalilsya.
+Хотя она волновалась, она признала свою ошибку и объяснила, чему научилась. | khotya ona volnovalas', ona priznala svoyu oshibku i ob"yasnila, chemu nauchilas'.
+Через неделю компания сообщила, что вакансия уже занята. | cherez nedelyu kompaniya soobshchila, chto vakansiya uzhe zanyata.
+Однако ей предложили шестимесячный контракт в другой команде. | odnako yey predlozhili shestimesyachnyy kontrakt v drugoy komande.
+Если бы она не рассказала честно о своей неудаче, она, возможно, не получила бы это предложение. | yesli by ona ne rasskazala chestno o svoyey neudache, ona, vozmozhno, ne poluchila by eto predlozheniye.
+Сари приняла предложение и теперь считает то собеседование ценным опытом. | Sari prinyala predlozheniye i teper' schitayet to sobesedovaniye tsennym opytom.`,
+    kota: `
+С тех пор как удалённая работа стала нормой, многие офисные здания в центре Санкт-Петербурга наполовину пустуют. | s tekh por kak udalyonnaya rabota stala normoy, mnogiye ofisnyye zdaniya v tsentre Sankt-Peterburga napolovinu pustuyut.
+Для владельцев соседних ресторанов и магазинов сокращение числа офисных работников означает потерю значительной части дохода. | dlya vladel'tsev sosednikh restoranov i magazinov sokrashcheniye chisla ofisnykh rabotnikov oznachayet poteryu znachitel'noy chasti dokhoda.
+Однако часто упускают из виду возможности, которые открывает эта перемена. | odnako chasto upuskayut iz vidu vozmozhnosti, kotoryye otkryvayet eta peremena.
+Некоторые города превратили пустующие офисы в жильё и тем самым вернули жителей в центр. | nekotoryye goroda prevratili pustuyushchiye ofisy v zhil'yo i tem samym vernuli zhiteley v tsentr.
+Разумеется, такая политика обходится дорого и требует изменения строительных норм. | razumeyetsya, takaya politika obkhoditsya dorogo i trebuyet izmeneniya stroitel'nykh norm.
+Кроме того, не каждое здание подходит для переоборудования под жильё. | krome togo, ne kazhdoye zdaniye podkhodit dlya pereoborudovaniya pod zhil'yo.
+Критики утверждают, что правительство должно побуждать сотрудников возвращаться в офисы. | kritiki utverzhdayut, chto pravitel'stvo dolzhno pobuzhdat' sotrudnikov vozvrashchat'sya v ofisy.
+Тем не менее принуждение людей к старым привычкам вряд ли станет долгосрочным решением. | tem ne meneye prinuzhdeniye lyudey k starym privychkam vryad li stanet dolgosrochnym resheniyem.
+Нужно городское планирование, объединяющее жильё, работу и общественное пространство. | nuzhno gorodskoye planirovaniye, ob"yedinyayushcheye zhil'yo, rabotu i obshchestvennoye prostranstvo.
+Только так центры городов смогут выжить в эпоху гибкой работы. | tol'ko tak tsentry gorodov smogut vyzhit' v epokhu gibkoy raboty.`,
+    bahasa: `
+Часто говорят, что выучить новый язык — значит обрести новую душу. | chasto govoryat, chto vyuchit' novyy yazyk — znachit obresti novuyu dushu.
+Красивая мысль, но, пожалуй, слишком простая. | krasivaya mysl', no, pozhaluy, slishkom prostaya.
+Прожив десять лет в Санкт-Петербурге, я начала видеть сны по-русски. | prozhiv desyat' let v Sankt-Peterburge, ya nachala videt' sny po-russki.
+Но каждый раз, когда я звоню маме, некоторые слова вдруг кажутся мне чужими. | no kazhdyy raz, kogda ya zvonyu mame, nekotoryye slova vdrug kazhutsya mne chuzhimi.
+Я и не подозревала, насколько язык связан с памятью, пока эти воспоминания не начали тускнеть. | ya i ne podozrevala, naskol'ko yazyk svyazan s pamyat'yu, poka eti vospominaniya ne nachali tusknet'.
+Второй язык дал мне свободу быть другим человеком: более прямым, порой более смелым. | vtoroy yazyk dal mne svobodu byt' drugim chelovekom: boleye pryamym, poroy boleye smelym.
+Но у этой свободы была цена — медленно растущее расстояние до языка моего детства. | no u etoy svobody byla tsena — medlenno rastushcheye rasstoyaniye do yazyka moyego detstva.
+Быть может, идентичность — это не то, чем мы владеем, а то, что мы непрестанно переводим. | byt' mozhet, identichnost' — eto ne to, chem my vladeyem, a to, chto my neprestanno perevodim.
+Между двумя языками есть пространство, которое не принадлежит целиком ни одному из них. | mezhdu dvumya yazykami yest' prostranstvo, kotoroye ne prinadlezhit tselikom ni odnomu iz nikh.
+Именно в этом пространстве я наконец научилась чувствовать себя дома. | imenno v etom prostranstve ya nakonets nauchilas' chuvstvovat' sebya doma.`,
   },
 
   italia: {

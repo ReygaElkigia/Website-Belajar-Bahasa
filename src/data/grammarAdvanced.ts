@@ -849,6 +849,110 @@ Metí la pata en la reunión. | Saya berbuat salah di rapat tadi.`,
       },
     ],
   },
+  rusia: {
+    B2: [
+      {
+        title: "Aspek kata kerja dalam narasi",
+        body: "Aspek perfektif untuk tindakan tuntas dan berurutan, imperfektif untuk proses, kebiasaan, dan latar. Dalam narasi, latar memakai imperfektif dan peristiwa utama perfektif.",
+        examples: `
+Когда я читал книгу, позвонил друг. | kogda ya chital knigu, pozvonil drug. | Ketika saya sedang membaca buku, teman saya menelepon.
+Он открыл дверь и вошёл. | on otkryl dver' i voshyol. | Dia membuka pintu lalu masuk.
+Раньше я часто ездил к бабушке. | ran'she ya chasto yezdil k babushke. | Dulu saya sering pergi ke rumah nenek.`,
+      },
+      {
+        title: "Kalimat pengandaian dengan бы",
+        body: "Если бы + bentuk lampau, … бы + bentuk lampau menyatakan pengandaian yang tidak nyata, baik sekarang maupun masa lalu. Konteks yang menentukan waktunya.",
+        examples: `
+Если бы у меня было время, я бы выучил японский. | yesli by u menya bylo vremya, ya by vyuchil yaponskiy. | Kalau saya punya waktu, saya akan belajar bahasa Jepang.
+Если бы мы вышли раньше, мы бы не опоздали. | yesli by my vyshli ran'she, my by ne opozdali. | Kalau kita berangkat lebih awal, kita tidak akan terlambat.
+Я бы на твоём месте согласился. | ya by na tvoyom meste soglasilsya. | Kalau saya di posisimu, saya akan setuju.`,
+      },
+      {
+        title: "Partisip: читающий, прочитанный",
+        body: "Partisip aktif (-ущ/-ющ, -вш) dan pasif (-ем, -нн/-т) dipakai sebagai kata sifat, terutama dalam tulisan, untuk menggantikan klausa который.",
+        examples: `
+Студент, читающий книгу, — мой брат. | student, chitayushchiy knigu, — moy brat. | Mahasiswa yang sedang membaca buku itu adalah adik saya.
+Это прочитанная книга. | eto prochitannaya kniga. | Ini buku yang sudah dibaca.
+Принятый закон вызвал споры. | prinyatyy zakon vyzval spory. | Undang-undang yang disahkan itu memicu perdebatan.`,
+      },
+      {
+        title: "Kalimat tidak langsung: что, ли, чтобы",
+        body: "Bahasa Rusia tidak menggeser kala dalam kalimat tidak langsung. Pernyataan memakai что, pertanyaan ya/tidak memakai ли, dan permintaan memakai чтобы + lampau.",
+        examples: `
+Она сказала, что устала. | ona skazala, chto ustala. | Dia bilang dia lelah.
+Он спросил, приду ли я завтра. | on sprosil, pridu li ya zavtra. | Dia bertanya apakah saya akan datang besok.
+Мама попросила, чтобы я позвонил. | mama poprosila, chtoby ya pozvonil. | Ibu meminta saya menelepon.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Gerund (деепричастие) dalam bahasa tulis",
+        body: "Gerund menyatakan tindakan sampingan dengan subjek yang sama: imperfektif (-я/-а: читая) untuk bersamaan, perfektif (-в/-вши: прочитав) untuk yang lebih dulu.",
+        examples: `
+Читая статью, я делал заметки. | chitaya stat'yu, ya delal zametki. | Sambil membaca artikel, saya membuat catatan.
+Закончив работу, она ушла домой. | zakonchiv rabotu, ona ushla domoy. | Setelah menyelesaikan pekerjaan, dia pulang.
+Не зная ответа, он промолчал. | ne znaya otveta, on promolchal. | Karena tidak tahu jawabannya, dia diam.`,
+      },
+      {
+        title: "Gaya resmi: konstruksi pasif dan bentuk -ся",
+        body: "Teks resmi memakai pasif dengan -ся (решение принимается) dan partisip pendek (закон принят). Pelaku dalam bentuk instrumental.",
+        examples: `
+Решение принимается комиссией. | resheniye prinimayetsya komissiyey. | Keputusan diambil oleh komisi.
+Закон был принят в прошлом году. | zakon byl prinyat v proshlom godu. | Undang-undang itu disahkan tahun lalu.
+Здесь строится новая школа. | zdes' stroitsya novaya shkola. | Di sini sedang dibangun sekolah baru.`,
+      },
+      {
+        title: "Penghubung argumen",
+        body: "Esai resmi memakai: несмотря на то что (meskipun), в то время как (sementara), благодаря тому что (berkat), тем не менее (meskipun demikian), таким образом (dengan demikian).",
+        examples: `
+Несмотря на то что шёл дождь, матч состоялся. | nesmotrya na to chto shyol dozhd', match sostoyalsya. | Meskipun hujan, pertandingan tetap berlangsung.
+Тем не менее проблема остаётся. | tem ne meneye problema ostayotsya. | Meskipun demikian, masalahnya tetap ada.
+Таким образом, гипотеза подтвердилась. | takim obrazom, gipoteza podtverdilas'. | Dengan demikian, hipotesis itu terbukti.`,
+      },
+      {
+        title: "Urutan kata untuk penekanan",
+        body: "Urutan kata Rusia bebas tetapi bermakna: informasi baru diletakkan di akhir kalimat. Mengubah urutan berarti mengubah apa yang ditekankan.",
+        examples: `
+Книгу написал Толстой. | knigu napisal Tolstoy. | Yang menulis buku itu adalah Tolstoy.
+Толстой написал книгу. | Tolstoy napisal knigu. | Tolstoy menulis sebuah buku.
+В комнату вошла незнакомая женщина. | v komnatu voshla neznakomaya zhenshchina. | Masuklah ke ruangan itu seorang perempuan asing.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Surat resmi dan gaya kantor (официально-деловой стиль)",
+        body: "Dokumen resmi Rusia memakai ungkapan tetap: Настоящим сообщаем (dengan ini kami sampaikan), Просим Вас рассмотреть (mohon Anda pertimbangkan), В связи с вышеизложенным (sehubungan dengan hal di atas), С уважением.",
+        examples: `
+Настоящим сообщаем, что заседание переносится. | nastoyashchim soobshchayem, chto zasedaniye perenositsya. | Dengan ini kami sampaikan bahwa rapat ditunda.
+Просим Вас рассмотреть наше предложение. | prosim Vas rassmotret' nashe predlozheniye. | Mohon Anda mempertimbangkan usulan kami.
+В связи с вышеизложенным предлагаем изменить сроки. | v svyazi s vysheizlozhennym predlagayem izmenit' sroki. | Sehubungan dengan hal di atas, kami mengusulkan perubahan tenggat.`,
+      },
+      {
+        title: "Nuansa partikel: же, ведь, -то, разве",
+        body: "Partikel memberi nada: же (penekanan, kan sudah), ведь (kan, karena memang), -то (soal itu sih), разве (masa sih?). Penutur mahir memakainya secara alami.",
+        examples: `
+Я же тебе говорил! | ya zhe tebe govoril! | Kan sudah kubilang!
+Ведь мы договорились. | ved' my dogovorilis'. | Kan kita sudah sepakat.
+Разве это возможно? | razve eto vozmozhno? | Masa sih itu mungkin?`,
+      },
+      {
+        title: "Bahasa sastra dan gaya tinggi",
+        body: "Sastra dan pidato memakai kosakata Slavonik Gereja dan susunan khusus: бытие (keberadaan), отнюдь не (sama sekali bukan), дабы (agar, kuno), коль скоро (sejauh, karena).",
+        examples: `
+Это отнюдь не простой вопрос. | eto otnyud' ne prostoy vopros. | Ini sama sekali bukan pertanyaan sederhana.
+Коль скоро мы начали, надо закончить. | kol' skoro my nachali, nado zakonchit'. | Karena kita sudah mulai, harus diselesaikan.
+Он говорил тихо, дабы никого не разбудить. | on govoril tikho, daby nikogo ne razbudit'. | Dia berbicara pelan agar tidak membangunkan siapa pun.`,
+      },
+      {
+        title: "Frazeologisme sehari-hari",
+        body: "Penutur mahir memakai frazeologisme: вешать лапшу на уши (membohongi), бить баклуши (bermalas-malasan), как с гуся вода (tidak terpengaruh apa pun), медвежья услуга (bantuan yang justru merugikan).",
+        examples: `
+Не вешай мне лапшу на уши! | ne veshay mne lapshu na ushi! | Jangan bohongi saya!
+Он весь день бьёт баклуши. | on ves' den' byot baklushi. | Dia bermalas-malasan sepanjang hari.
+Ты оказал мне медвежью услугу. | ty okazal mne medvezh'yu uslugu. | Bantuanmu justru merugikan saya.`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {
