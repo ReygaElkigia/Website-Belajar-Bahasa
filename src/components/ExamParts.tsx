@@ -5,7 +5,7 @@ import type { Exam } from "@/data/exams/types";
 import { useProgress } from "@/lib/progress";
 import { ExamRunner } from "./ExamRunner";
 
-export function ExamParts({ exam, tts, dir }: { exam: Exam; tts: string; dir: "ltr" | "rtl" }) {
+export function ExamParts({ exam, tts, dir }: { exam: Pick<Exam, "id" | "lang" | "parts">; tts: string; dir: "ltr" | "rtl" }) {
   const [active, setActive] = useState<string | null>(null);
   const progress = useProgress();
   const best = progress.exams[exam.id] ?? {};

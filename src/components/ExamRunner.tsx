@@ -236,8 +236,9 @@ interface TypeProps<T extends Question> {
 }
 
 function Prompt({ text, tts, dir }: { text: string; tts: string; dir: "ltr" | "rtl" }) {
+  // Perintah soal bisa berbahasa Indonesia meski bahasanya RTL; arahnya mengikuti huruf pertama.
   return (
-    <p className="exam-prompt" lang={tts} dir={dir}>
+    <p className="exam-prompt" lang={tts} dir={dir === "rtl" ? "auto" : dir}>
       {text}
     </p>
   );
