@@ -362,6 +362,39 @@ Pour Rina, la nourriture du marché était la meilleure.
 Chaque soir, elle racontait ses expériences dans son journal.
 Avant de rentrer, elle a acheté des souvenirs pour sa famille.
 Elle y retournera l'année prochaine, donc maintenant elle apprend le français tous les jours.`,
+    sari: `
+Le mois dernier, Sari a postulé à un poste d'analyste de données dans une entreprise technologique à Lyon.
+Sa candidature a été retenue, et elle a été invitée à un entretien le lundi.
+Le recruteur lui a demandé pourquoi elle voulait quitter son poste actuel.
+Sari a répondu qu'elle cherchait davantage de responsabilités et des perspectives d'évolution.
+On lui a ensuite demandé de décrire un projet qui avait échoué.
+Bien qu'elle fût nerveuse, elle a reconnu son erreur et expliqué ce qu'elle en avait appris.
+Une semaine plus tard, l'entreprise l'a informée que le poste avait déjà été pourvu.
+Cependant, on lui a proposé un contrat de six mois dans une autre équipe.
+Si elle n'avait pas été honnête au sujet de son échec, elle n'aurait peut-être pas reçu cette offre.
+Sari a accepté l'offre et considère aujourd'hui cet entretien comme une expérience précieuse.`,
+    kota: `
+Depuis que le télétravail s'est généralisé, de nombreux immeubles de bureaux du centre de Lyon sont à moitié vides.
+Pour les propriétaires des restaurants et commerces voisins, la baisse du nombre d'employés signifie la perte d'une grande partie de leurs revenus.
+Ce que l'on oublie souvent, en revanche, ce sont les possibilités qu'offre ce changement.
+Plusieurs villes ont transformé des bureaux vides en logements, ramenant ainsi des habitants au centre-ville.
+Certes, de telles politiques coûtent cher et exigent de modifier les règles d'urbanisme.
+En outre, tous les bâtiments ne se prêtent pas à une conversion en logements.
+Les détracteurs estiment que le gouvernement devrait inciter les salariés à revenir au bureau.
+Or, contraindre les gens à retrouver leurs anciennes habitudes ne semble guère une solution durable.
+Ce dont nous avons besoin, c'est d'un urbanisme qui associe logement, travail et espace public.
+Ce n'est qu'à cette condition que les centres-villes survivront à l'ère du travail flexible.`,
+    bahasa: `
+On dit souvent qu'apprendre une nouvelle langue, c'est acquérir une nouvelle âme.
+La formule est belle, mais peut-être un peu trop simple.
+Après dix ans à Lyon, j'ai commencé à rêver en français.
+Pourtant, chaque fois que j'appelle ma mère, certains mots me paraissent soudain étrangers sur la langue.
+Je n'avais guère mesuré à quel point la langue est liée à la mémoire, jusqu'à ce que ces souvenirs commencent à s'estomper.
+Ma deuxième langue m'a donné la liberté d'être quelqu'un d'autre : plus direct, parfois plus audacieux.
+Mais cette liberté avait un prix : une distance qui grandissait lentement avec la langue de mon enfance.
+Peut-être l'identité n'est-elle pas une chose que l'on possède, mais une chose que l'on ne cesse de traduire.
+Entre deux langues, il existe un espace qui n'appartient tout à fait à aucune des deux.
+C'est dans cet espace, finalement, que j'ai appris à me sentir chez moi.`,
   },
 
   spanyol: {

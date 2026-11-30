@@ -641,6 +641,110 @@ Hast du Tomaten auf den Augen? | Kamu tidak lihat, ya? (padahal jelas sekali)`,
       },
     ],
   },
+  prancis: {
+    B2: [
+      {
+        title: "Subjonctif: setelah ungkapan keinginan, perasaan, dan keharusan",
+        body: "Subjonctif dipakai setelah il faut que, vouloir que, bien que, avant que, pour que, dan ungkapan perasaan (je suis content que). Bila subjeknya sama, pakai infinitif.",
+        examples: `
+Il faut que tu finisses ce rapport aujourd'hui. | Kamu harus menyelesaikan laporan ini hari ini.
+Bien qu'il soit fatigué, il continue à travailler. | Meskipun lelah, dia terus bekerja.
+Je suis content que vous puissiez venir. | Saya senang Anda bisa datang.`,
+      },
+      {
+        title: "Kalimat pengandaian: si + imparfait / plus-que-parfait",
+        body: "Si + imparfait, conditionnel présent untuk hal tidak nyata sekarang. Si + plus-que-parfait, conditionnel passé untuk masa lalu yang tidak terjadi. Setelah si tidak pernah dipakai conditionnel.",
+        examples: `
+Si j'avais plus de temps, j'apprendrais le japonais. | Kalau saya punya lebih banyak waktu, saya akan belajar bahasa Jepang.
+Si nous étions partis plus tôt, nous n'aurions pas raté le train. | Kalau kita berangkat lebih awal, kita tidak akan ketinggalan kereta.
+Si j'étais toi, j'accepterais. | Kalau saya jadi kamu, saya akan menerima.`,
+      },
+      {
+        title: "Pronoms relatifs composés: dont, lequel, auquel",
+        body: "dont menggantikan de + kata benda. Setelah preposisi lain dipakai lequel/laquelle/lesquels, yang bergabung dengan à dan de: auquel, duquel.",
+        examples: `
+C'est le livre dont je t'ai parlé. | Itu buku yang saya ceritakan kepadamu.
+La raison pour laquelle il est parti reste floue. | Alasan dia pergi masih belum jelas.
+Le projet auquel je participe est passionnant. | Proyek yang saya ikuti sangat menarik.`,
+      },
+      {
+        title: "Discours indirect dan concordance des temps",
+        body: "Bila kata kerja pengantar dalam bentuk lampau, kala mundur: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel. Pertanyaan ya/tidak memakai si.",
+        examples: `
+Elle a dit qu'elle était fatiguée. | Dia bilang dia lelah.
+Il m'a demandé si j'avais fini. | Dia bertanya apakah saya sudah selesai.
+Ils ont annoncé qu'ils viendraient le lendemain. | Mereka mengumumkan akan datang keesokan harinya.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Nominalisation dalam tulisan resmi",
+        body: "Tulisan resmi Prancis mengubah kata kerja menjadi kata benda: augmenter → l'augmentation, décider → la décision. Judul berita dan laporan hampir selalu bergaya nominal.",
+        examples: `
+L'augmentation des prix inquiète les consommateurs. | Kenaikan harga meresahkan konsumen.
+La mise en place de cette réforme prendra du temps. | Penerapan reformasi ini akan memakan waktu.
+Fermeture exceptionnelle de la bibliothèque lundi. | Perpustakaan tutup khusus pada hari Senin.`,
+      },
+      {
+        title: "Mise en relief: c'est … qui/que, ce qui … c'est",
+        body: "Untuk menyorot satu unsur, bahasa Prancis memakai c'est … qui/que atau ce qui/ce que … c'est. Struktur ini sangat umum dalam lisan maupun tulisan.",
+        examples: `
+C'est le prix qui m'a surpris, pas la qualité. | Yang mengejutkan saya adalah harganya, bukan kualitasnya.
+Ce qui compte, c'est la persévérance. | Yang penting adalah ketekunan.
+Ce que je regrette, c'est de ne pas avoir essayé. | Yang saya sesali adalah tidak pernah mencoba.`,
+      },
+      {
+        title: "Participe présent dan gérondif",
+        body: "Gérondif (en + -ant) menyatakan cara atau waktu bersamaan: en travaillant. Participe présent tanpa en dipakai dalam tulisan untuk menggantikan klausa relatif atau sebab: les étudiants souhaitant s'inscrire.",
+        examples: `
+On apprend en se trompant. | Kita belajar dengan berbuat salah.
+Les candidats souhaitant postuler doivent envoyer un CV. | Pelamar yang ingin melamar harus mengirim CV.
+Ayant terminé son travail, elle est rentrée. | Setelah menyelesaikan pekerjaannya, dia pulang.`,
+      },
+      {
+        title: "Connecteurs logiques untuk argumentasi",
+        body: "Esai resmi bergantung pada penghubung: certes … mais (memang … tetapi), en revanche (sebaliknya), dans la mesure où (sejauh), or (padahal), ainsi (dengan demikian).",
+        examples: `
+Certes, ce projet est coûteux, mais il est nécessaire. | Memang proyek ini mahal, tetapi perlu.
+Le nord est pluvieux ; le sud, en revanche, est sec. | Utara banyak hujan; selatan, sebaliknya, kering.
+Il prétend être innocent. Or, les preuves disent le contraire. | Dia mengaku tidak bersalah. Padahal, bukti mengatakan sebaliknya.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Passé simple dan register sastra",
+        body: "Passé simple dipakai dalam sastra, sejarah, dan cerita tertulis, bukan dalam percakapan. Penutur C2 harus mengenalinya dengan lancar: il fut, elle prit, ils vinrent.",
+        examples: `
+Il ouvrit la porte et sortit sans un mot. | Dia membuka pintu dan keluar tanpa sepatah kata.
+Victor Hugo naquit en 1802. | Victor Hugo lahir pada tahun 1802.
+Ils vinrent nombreux à la cérémonie. | Mereka datang berbondong-bondong ke upacara itu.`,
+      },
+      {
+        title: "Lettre administrative: rumus surat resmi",
+        body: "Surat resmi Prancis memakai rumus tetap: Madame, Monsieur, J'ai l'honneur de …, Je vous saurais gré de … (saya akan berterima kasih bila …), dan penutup panjang seperti Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+        examples: `
+J'ai l'honneur de solliciter un rendez-vous. | Dengan hormat, saya memohon sebuah pertemuan.
+Je vous saurais gré de bien vouloir me répondre rapidement. | Saya akan sangat berterima kasih bila Anda berkenan segera membalas.
+Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées. | Sambil menunggu balasan Anda, terimalah salam hormat saya.`,
+      },
+      {
+        title: "Ne explétif dan nuansa gaya tinggi",
+        body: "Dalam gaya resmi, ne tanpa makna negatif muncul setelah avant que, à moins que, craindre que, dan perbandingan: plus … que je ne pensais. Ini tanda register tinggi, bukan penyangkalan.",
+        examples: `
+Partons avant qu'il ne pleuve. | Ayo berangkat sebelum hujan.
+Je crains qu'il ne soit trop tard. | Saya khawatir sudah terlambat.
+C'est plus difficile que je ne le pensais. | Ini lebih sulit daripada yang saya kira.`,
+      },
+      {
+        title: "Expressions idiomatiques",
+        body: "Penutur mahir memakai idiom secara wajar: poser un lapin (tidak datang ke janji), avoir le cafard (sedang murung), coûter les yeux de la tête (sangat mahal), mettre son grain de sel (ikut campur memberi komentar).",
+        examples: `
+Il m'a posé un lapin hier soir. | Semalam dia tidak datang ke janji kami.
+Cette voiture coûte les yeux de la tête. | Mobil ini mahal sekali.
+Il faut toujours qu'elle mette son grain de sel. | Dia selalu saja ikut berkomentar.`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {
