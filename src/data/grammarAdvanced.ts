@@ -953,6 +953,110 @@ Metí la pata en la reunión. | Saya berbuat salah di rapat tadi.`,
       },
     ],
   },
+  italia: {
+    B2: [
+      {
+        title: "Congiuntivo presente dan passato",
+        body: "Congiuntivo dipakai setelah kata kerja pendapat, keinginan, dan perasaan (penso che, voglio che, sono felice che) serta penghubung seperti benché, affinché, prima che. Congiuntivo passato untuk hal yang sudah terjadi.",
+        examples: `
+Penso che sia una buona idea. | Saya kira itu ide yang bagus.
+Benché sia stanco, continua a lavorare. | Walaupun lelah, dia terus bekerja.
+Sono contento che tu sia venuto. | Saya senang kamu datang.`,
+      },
+      {
+        title: "Periodo ipotetico tipe 2 dan 3",
+        body: "Se + congiuntivo imperfetto, condizionale presente untuk hal tidak nyata sekarang. Se + congiuntivo trapassato, condizionale passato untuk masa lalu yang tidak terjadi.",
+        examples: `
+Se avessi più tempo, imparerei il giapponese. | Kalau saya punya lebih banyak waktu, saya akan belajar bahasa Jepang.
+Se fossimo partiti prima, non avremmo perso il treno. | Kalau kita berangkat lebih awal, kita tidak akan ketinggalan kereta.
+Se fossi in te, accetterei. | Kalau saya jadi kamu, saya akan menerima.`,
+      },
+      {
+        title: "Forma passiva dan si passivante",
+        body: "Pasif dibentuk dengan essere atau venire + participio. Bahasa sehari-hari sering memakai si passivante: si vendono case (rumah dijual).",
+        examples: `
+Il ponte è stato inaugurato dal sindaco. | Jembatan itu diresmikan oleh wali kota.
+La lettera viene spedita domani. | Surat itu dikirim besok.
+In Italia si mangia molta pasta. | Di Italia orang makan banyak pasta.`,
+      },
+      {
+        title: "Discorso indiretto",
+        body: "Bila kata kerja pengantar lampau, kala mundur: presente → imperfetto, passato prossimo → trapassato prossimo, futuro → condizionale passato.",
+        examples: `
+Ha detto che era stanca. | Dia bilang dia lelah.
+Mi ha chiesto se avevo finito. | Dia bertanya apakah saya sudah selesai.
+Hanno detto che sarebbero venuti. | Mereka bilang akan datang.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Nominalizzazione dan gaya resmi",
+        body: "Bahasa resmi Italia memadatkan kalimat: aumentare → l'aumento, chiudere → la chiusura. Judul berita hampir selalu nominal.",
+        examples: `
+L'aumento dei prezzi preoccupa i consumatori. | Kenaikan harga meresahkan konsumen.
+L'attuazione della riforma richiederà tempo. | Penerapan reformasi itu akan memakan waktu.
+Chiusura straordinaria della biblioteca lunedì. | Perpustakaan tutup khusus pada hari Senin.`,
+      },
+      {
+        title: "Gerundio dan participio passato assoluto",
+        body: "Gerundio menyatakan cara, sebab, atau waktu bersamaan. Participio passato tanpa kata kerja bantu (finito il lavoro) menyatakan tindakan yang selesai lebih dulu, khas bahasa tulis.",
+        examples: `
+Studiando ogni giorno, ha superato l'esame. | Dengan belajar setiap hari, dia lulus ujian.
+Finito il lavoro, siamo usciti. | Setelah pekerjaan selesai, kami keluar.
+Arrivati a Roma, abbiamo cercato l'albergo. | Setibanya di Roma, kami mencari hotel.`,
+      },
+      {
+        title: "Connettivi argomentativi",
+        body: "Esai memakai: sebbene (walaupun), dal momento che (mengingat), purché (asalkan), ciononostante (meskipun demikian), in definitiva (pada akhirnya).",
+        examples: `
+Dal momento che manca il budget, il progetto è rinviato. | Mengingat anggaran tidak ada, proyek itu ditunda.
+Puoi uscire, purché torni entro mezzanotte. | Kamu boleh keluar, asalkan pulang sebelum tengah malam.
+In definitiva, la proposta merita una seconda possibilità. | Pada akhirnya, usulan itu layak mendapat kesempatan kedua.`,
+      },
+      {
+        title: "Frase scissa: è … che",
+        body: "Untuk menyorot satu unsur, bahasa Italia memakai frase scissa: è stato Marco a vincere; è qui che ci siamo conosciuti.",
+        examples: `
+È stato il prezzo a sorprendermi, non la qualità. | Yang mengejutkan saya adalah harganya, bukan kualitasnya.
+È qui che ci siamo conosciuti. | Di sinilah kita berkenalan.
+È per questo che ho deciso di partire. | Karena itulah saya memutuskan untuk pergi.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Passato remoto dan register sastra",
+        body: "Passato remoto dipakai dalam sastra, sejarah, dan di Italia selatan juga dalam lisan. Penutur C2 harus mengenali bentuk tak beraturannya: fu, ebbe, nacque, disse.",
+        examples: `
+Dante nacque a Firenze nel 1265. | Dante lahir di Firenze pada tahun 1265.
+Aprì la porta e uscì senza dire una parola. | Dia membuka pintu dan keluar tanpa sepatah kata.
+Fu un periodo difficile. | Itu masa yang sulit.`,
+      },
+      {
+        title: "Lettera formale: rumus surat resmi",
+        body: "Surat resmi Italia memakai Spettabile (untuk perusahaan), Gentile Signora, con la presente (dengan surat ini), resto in attesa di un Suo cortese riscontro, dan Distinti saluti. Kata ganti hormat Lei/Suo ditulis dengan huruf kapital.",
+        examples: `
+Con la presente La informiamo che la riunione è rinviata. | Dengan surat ini kami memberitahukan bahwa rapat ditunda.
+Resto in attesa di un Suo cortese riscontro. | Saya menantikan tanggapan Anda.
+La ringrazio anticipatamente per la Sua disponibilità. | Terima kasih sebelumnya atas kesediaan Anda.`,
+      },
+      {
+        title: "Congiuntivo dalam nuansa tinggi",
+        body: "Penutur mahir memakai congiuntivo dalam pola halus: che io sappia (sepengetahuan saya), qualora (seandainya), comunque sia (apa pun yang terjadi), magari + congiuntivo imperfetto (andai saja).",
+        examples: `
+Che io sappia, la riunione è confermata. | Sepengetahuan saya, rapatnya tetap jadi.
+Qualora ci fossero problemi, ci contatti. | Seandainya ada masalah, hubungi kami.
+Magari fosse vero! | Andai saja itu benar!`,
+      },
+      {
+        title: "Modi di dire",
+        body: "Penutur mahir memakai idiom: in bocca al lupo (semoga sukses), avere le mani bucate (boros), essere al verde (tidak punya uang), prendere lucciole per lanterne (salah paham besar).",
+        examples: `
+In bocca al lupo per l'esame! — Crepi! | Semoga sukses ujiannya! — Terima kasih!
+Sono al verde fino a fine mese. | Saya bokek sampai akhir bulan.
+Hai preso lucciole per lanterne. | Kamu salah paham besar.`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {

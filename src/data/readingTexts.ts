@@ -530,6 +530,39 @@ Secondo Rina, il cibo del mercato era il più buono.
 Ogni sera scriveva le sue esperienze nel diario.
 Prima di tornare a casa ha comprato dei souvenir per la sua famiglia.
 Ci tornerà l'anno prossimo, quindi adesso studia l'italiano ogni giorno.`,
+    sari: `
+Il mese scorso Sari si è candidata per un posto di analista di dati in un'azienda tecnologica di Firenze.
+La sua candidatura è stata accettata ed è stata invitata a un colloquio lunedì.
+Il selezionatore le ha chiesto perché volesse lasciare il suo lavoro attuale.
+Sari ha risposto che cercava maggiori responsabilità e opportunità di crescita.
+Poi le hanno chiesto di descrivere un progetto che era fallito.
+Benché fosse nervosa, ha ammesso il suo errore e ha spiegato che cosa ne aveva imparato.
+Una settimana dopo, l'azienda le ha comunicato che il posto era già stato assegnato.
+Tuttavia, le hanno offerto un contratto di sei mesi in un altro team.
+Se non fosse stata sincera sul suo fallimento, forse non avrebbe ricevuto quell'offerta.
+Sari ha accettato l'offerta e oggi considera quel colloquio un'esperienza preziosa.`,
+    kota: `
+Da quando il lavoro da remoto è diventato la norma, molti edifici per uffici del centro di Firenze sono semivuoti.
+Per i proprietari dei ristoranti e dei negozi vicini, il calo degli impiegati significa la perdita di gran parte delle entrate.
+Ciò che spesso si trascura, tuttavia, sono le opportunità offerte da questo cambiamento.
+Alcune città hanno trasformato uffici vuoti in abitazioni, riportando così residenti in centro.
+Certo, misure del genere sono costose e richiedono modifiche ai regolamenti edilizi.
+Inoltre, non tutti gli edifici si prestano a essere trasformati in abitazioni.
+I critici sostengono che il governo dovrebbe incoraggiare i dipendenti a tornare in ufficio.
+Costringere le persone a tornare alle vecchie abitudini, però, difficilmente sembra una soluzione duratura.
+Ciò di cui c'è bisogno è un'urbanistica che unisca abitare, lavoro e spazio pubblico.
+Solo così i centri storici potranno sopravvivere nell'era del lavoro flessibile.`,
+    bahasa: `
+Si dice spesso che imparare una nuova lingua significhi acquistare una nuova anima.
+È una bella frase, ma forse un po' troppo semplice.
+Dopo dieci anni a Firenze, ho cominciato a sognare in italiano.
+Eppure, ogni volta che chiamo mia madre, certe parole mi sembrano all'improvviso estranee sulla lingua.
+Raramente mi ero resa conto di quanto la lingua sia legata alla memoria, finché quei ricordi non hanno cominciato a sbiadire.
+La mia seconda lingua mi ha dato la libertà di essere un'altra persona: più diretta, a volte più coraggiosa.
+Ma quella libertà ha avuto un prezzo: una distanza che cresceva lentamente dalla lingua della mia infanzia.
+Forse l'identità non è qualcosa che possediamo, ma qualcosa che continuiamo a tradurre.
+Tra due lingue esiste uno spazio che non appartiene del tutto a nessuna delle due.
+È proprio in quello spazio che, alla fine, ho imparato a sentirmi a casa.`,
   },
 
   thai: {
