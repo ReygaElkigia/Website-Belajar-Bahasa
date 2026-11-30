@@ -418,6 +418,39 @@ Según Rina, la comida del mercado era la más rica.
 Cada noche escribía sus experiencias en su diario.
 Antes de volver, compró recuerdos para su familia.
 Volverá el año que viene, así que ahora estudia español todos los días.`,
+    sari: `
+El mes pasado, Sari solicitó un puesto de analista de datos en una empresa tecnológica de Sevilla.
+Su candidatura fue aceptada y la invitaron a una entrevista el lunes.
+El entrevistador le preguntó por qué quería dejar su trabajo actual.
+Sari respondió que buscaba más responsabilidad y oportunidades de crecer.
+Después le pidieron que describiera un proyecto que había fracasado.
+Aunque estaba nerviosa, reconoció su error y explicó lo que había aprendido de él.
+Una semana más tarde, la empresa le comunicó que el puesto ya se había cubierto.
+Sin embargo, le ofrecieron un contrato de seis meses en otro equipo.
+Si no hubiera sido sincera sobre su fracaso, quizá no habría recibido esa oferta.
+Sari aceptó la oferta y hoy considera aquella entrevista una experiencia valiosa.`,
+    kota: `
+Desde que el teletrabajo se generalizó, muchos edificios de oficinas del centro de Sevilla están medio vacíos.
+Para los dueños de los restaurantes y comercios cercanos, la disminución de oficinistas supone la pérdida de buena parte de sus ingresos.
+Lo que a menudo se pasa por alto, sin embargo, son las oportunidades que trae este cambio.
+Algunas ciudades han convertido oficinas vacías en viviendas, devolviendo así residentes al centro.
+Es cierto que estas políticas son caras y exigen modificar la normativa urbanística.
+Además, no todos los edificios son aptos para convertirse en viviendas.
+Los críticos sostienen que el gobierno debería animar a los empleados a volver a la oficina.
+No obstante, obligar a la gente a recuperar viejas costumbres difícilmente parece una solución duradera.
+Lo que se necesita es un urbanismo que combine vivienda, trabajo y espacio público.
+Solo así podrán sobrevivir los centros urbanos en la era del trabajo flexible.`,
+    bahasa: `
+Se suele decir que aprender un idioma nuevo es ganar un alma nueva.
+Es una frase hermosa, pero quizá demasiado simple.
+Tras diez años en Sevilla, empecé a soñar en español.
+Sin embargo, cada vez que llamo a mi madre, algunas palabras de repente me resultan ajenas en la lengua.
+Pocas veces me había dado cuenta de lo unida que está la lengua a la memoria, hasta que esos recuerdos empezaron a desvanecerse.
+Mi segundo idioma me dio la libertad de ser otra persona: más directa, a veces más valiente.
+Pero esa libertad tuvo un precio: una distancia que crecía despacio con la lengua de mi infancia.
+Tal vez la identidad no sea algo que poseemos, sino algo que no dejamos de traducir.
+Entre dos lenguas existe un espacio que no pertenece del todo a ninguna.
+Fue en ese espacio, por fin, donde aprendí a sentirme en casa.`,
   },
 
   rusia: {

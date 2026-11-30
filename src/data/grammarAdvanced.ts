@@ -745,6 +745,110 @@ Il faut toujours qu'elle mette son grain de sel. | Dia selalu saja ikut berkomen
       },
     ],
   },
+  spanyol: {
+    B2: [
+      {
+        title: "Subjuntivo dalam klausa keterangan",
+        body: "Subjuntivo wajib setelah para que, antes de que, sin que, dan dipakai setelah cuando, hasta que, en cuanto bila merujuk ke masa depan. Untuk kebiasaan atau masa lalu, pakai indikatif.",
+        examples: `
+Te lo explico para que lo entiendas. | Saya jelaskan supaya kamu mengerti.
+Cuando termine el proyecto, me tomaré unas vacaciones. | Setelah proyeknya selesai, saya akan berlibur.
+Salió sin que nadie lo viera. | Dia keluar tanpa ada yang melihat.`,
+      },
+      {
+        title: "Kalimat pengandaian dengan imperfecto de subjuntivo",
+        body: "Si + imperfecto de subjuntivo, condicional untuk hal tidak nyata sekarang. Si + pluscuamperfecto de subjuntivo, condicional compuesto untuk masa lalu yang tidak terjadi.",
+        examples: `
+Si tuviera más tiempo, aprendería japonés. | Kalau saya punya lebih banyak waktu, saya akan belajar bahasa Jepang.
+Si hubiéramos salido antes, no habríamos perdido el tren. | Kalau kita berangkat lebih awal, kita tidak akan ketinggalan kereta.
+Si yo fuera tú, aceptaría la oferta. | Kalau saya jadi kamu, saya akan menerima tawarannya.`,
+      },
+      {
+        title: "Voz pasiva dan pasiva refleja",
+        body: "Pasif dengan ser + participio dipakai dalam berita resmi. Bahasa sehari-hari lebih sering memakai pasiva refleja: se + kata kerja orang ketiga (se venden pisos).",
+        examples: `
+El puente fue inaugurado por el alcalde. | Jembatan itu diresmikan oleh wali kota.
+Se publicaron los resultados ayer. | Hasilnya diumumkan kemarin.
+Se buscan voluntarios. | Dicari sukarelawan.`,
+      },
+      {
+        title: "Estilo indirecto",
+        body: "Saat melaporkan dengan kata kerja lampau, kala mundur: presente → imperfecto, pretérito → pluscuamperfecto, futuro → condicional. Perintah menjadi que + subjuntivo.",
+        examples: `
+Dijo que estaba cansada. | Dia bilang dia lelah.
+Me preguntó si había terminado. | Dia bertanya apakah saya sudah selesai.
+Nos pidió que llegáramos temprano. | Dia meminta kami datang lebih awal.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Nominalización dan gaya tulis resmi",
+        body: "Tulisan resmi Spanyol memadatkan kalimat dengan kata benda: aumentar → el aumento, aplicar → la aplicación. Judul berita hampir selalu bergaya nominal.",
+        examples: `
+El aumento de los precios preocupa a los consumidores. | Kenaikan harga meresahkan konsumen.
+La aplicación de la reforma llevará tiempo. | Penerapan reformasi itu akan memakan waktu.
+Cierre temporal de la biblioteca por obras. | Perpustakaan tutup sementara karena renovasi.`,
+      },
+      {
+        title: "Oraciones concesivas: por mucho que, por más que, si bien",
+        body: "Untuk konsesi yang kuat dipakai por mucho/más que + subjuntivo (sekeras apa pun), si bien (walaupun, resmi), aun cuando (bahkan bila).",
+        examples: `
+Por mucho que insistas, no cambiaré de opinión. | Sekeras apa pun kamu memaksa, saya tidak akan berubah pikiran.
+Si bien el proyecto es costoso, es necesario. | Walaupun proyek ini mahal, ini perlu.
+Aun cuando lo supiera, no te lo diría. | Bahkan kalau saya tahu, saya tidak akan memberitahumu.`,
+      },
+      {
+        title: "Perífrasis verbales",
+        body: "Perifrasis memberi nuansa aspek: llevar + gerundio (sudah selama), acabar de + infinitivo (baru saja), volver a + infinitivo (lagi), seguir + gerundio (masih terus), estar a punto de (hampir).",
+        examples: `
+Llevo cinco años viviendo en Madrid. | Saya sudah lima tahun tinggal di Madrid.
+Acaba de salir el informe. | Laporannya baru saja terbit.
+Sigue lloviendo y el partido está a punto de cancelarse. | Hujan masih turun dan pertandingan hampir dibatalkan.`,
+      },
+      {
+        title: "Conectores argumentativos",
+        body: "Esai memakai penghubung: no obstante (namun), en cambio (sebaliknya), dado que (mengingat bahwa), de ahí que + subjuntivo (oleh karena itu), en definitiva (pada akhirnya).",
+        examples: `
+Dado que no hay presupuesto, el proyecto se aplaza. | Mengingat tidak ada anggaran, proyek itu ditunda.
+Faltó planificación; de ahí que fracasara. | Perencanaannya kurang; karena itulah gagal.
+En definitiva, la propuesta merece una segunda oportunidad. | Pada akhirnya, usulan itu layak mendapat kesempatan kedua.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Futuro de subjuntivo dan bahasa hukum",
+        body: "Futuro de subjuntivo (hubiere, fuere) hampir hilang dari bahasa sehari-hari, tetapi masih muncul dalam teks hukum dan peribahasa. Penutur C2 perlu mengenalinya.",
+        examples: `
+El que infringiere esta norma será sancionado. | Siapa pun yang melanggar aturan ini akan dikenai sanksi.
+Sea lo que fuere, seguiremos adelante. | Apa pun yang terjadi, kita akan terus maju.
+Adonde fueres, haz lo que vieres. | Di mana bumi dipijak, di situ langit dijunjung.`,
+      },
+      {
+        title: "Carta formal: rumus surat resmi",
+        body: "Surat resmi Spanyol memakai Estimado/a señor/a: (dengan titik dua), Por medio de la presente (dengan surat ini), Quedo a la espera de su respuesta, dan Atentamente atau Reciba un cordial saludo.",
+        examples: `
+Por medio de la presente, solicito una cita. | Dengan surat ini, saya memohon sebuah pertemuan.
+Quedo a la espera de su respuesta. | Saya menunggu balasan Anda.
+Sin otro particular, reciba un cordial saludo. | Tanpa hal lain, terimalah salam hangat saya.`,
+      },
+      {
+        title: "Matices del subjuntivo: el hecho de que, que yo sepa",
+        body: "Nuansa C2: el hecho de que dapat diikuti subjuntivo walau faktual (menekankan penilaian), que yo sepa (sepengetahuan saya), no es que + subjuntivo (bukannya …).",
+        examples: `
+El hecho de que no haya venido me preocupa. | Kenyataan bahwa dia tidak datang membuat saya khawatir.
+Que yo sepa, la reunión sigue en pie. | Sepengetahuan saya, rapatnya tetap jadi.
+No es que no quiera, es que no puedo. | Bukannya saya tidak mau, tetapi saya tidak bisa.`,
+      },
+      {
+        title: "Modismos y frases hechas",
+        body: "Penutur mahir memakai ungkapan tetap: tomar el pelo (mengolok-olok), estar en las nubes (melamun), costar un ojo de la cara (sangat mahal), meter la pata (berbuat salah).",
+        examples: `
+¿Me estás tomando el pelo? | Kamu sedang mengerjai saya, ya?
+Este coche cuesta un ojo de la cara. | Mobil ini mahal sekali.
+Metí la pata en la reunión. | Saya berbuat salah di rapat tadi.`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {

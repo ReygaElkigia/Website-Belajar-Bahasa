@@ -176,6 +176,138 @@ sudah | ya
 belum | todavía no
 mulai | empezar | | juga: comenzar
 selesai | terminar
+# ---------- B2: karier
+wawancara | la entrevista de trabajo
+gaji | el sueldo | | juga: el salario
+rapat | la reunión
+tenggat | el plazo | | juga: la fecha límite
+rekankerja | el compañero de trabajo | | perempuan: la compañera
+tanggungjawab | la responsabilidad
+kontrak | el contrato
+pengalamankerja | la experiencia laboral
+melamar | solicitar un puesto | | juga: postularse (Amerika Latin)
+mengundurkan | dimitir | | santai: renunciar
+# ---------- B2: media
+berita | las noticias
+internet | internet
+data | los datos
+privasi | la privacidad
+aplikasi | la aplicación | | santai: la app
+iklan | el anuncio | | periklanan: la publicidad
+sumber | la fuente
+ai | la inteligencia artificial | | singkatan: la IA
+mengunduh | descargar
+menyebarkan | difundir | | juga: propagar
+# ---------- B2: lingkungan
+polusi | la contaminación
+iklim | el cambio climático
+energi | las energías renovables
+sampah | los residuos | | santai: la basura
+penduduk | la población
+kebijakan | la política | | satu langkah: la medida
+sukarelawan | el voluntario | | perempuan: la voluntaria
+daurulang | reciclar
+menghemat | ahorrar
+melindungi | proteger
+# ---------- B2: diskusi
+namun | sin embargo
+olehkarena | por lo tanto | | juga: por eso
+selainitu | además
+meskipun | aunque | | + subjuntivo untuk hal hipotetis
+menurutsaya | en mi opinión | | juga: a mi juicio
+sebaliknya | al contrario | | juga: en cambio
+alasan | la razón | | juga: el motivo
+kesimpulan | la conclusión
+sudutpandang | el punto de vista
+membuktikan | demostrar | | juga: probar
+# ---------- C1: ekonomi
+pasar | el mercado
+investasi | la inversión
+inflasi | la inflación
+pertumbuhan | el crecimiento
+krisis | la crisis
+keuntungan | el beneficio | | juga: la ganancia
+pajak | el impuesto
+negosiasi | la negociación
+strategi | la estrategia
+persaingan | la competencia
+# ---------- C1: ilmu
+penelitian | la investigación
+hipotesis | la hipótesis
+analisis | el análisis
+bukti | la prueba | | juga: la evidencia
+teori | la teoría
+percobaan | el experimento
+metode | el método
+temuan | los hallazgos | | juga: los resultados
+menyimpulkan | concluir
+mengutip | citar
+# ---------- C1: hukum
+pemerintah | el gobierno
+pemilu | las elecciones
+undangundang | la ley
+ham | los derechos humanos
+pengadilan | el tribunal
+demokrasi | la democracia
+kebebasan | la libertad
+korupsi | la corrupción
+warganegara | el ciudadano | | perempuan: la ciudadana
+reformasi | la reforma
+# ---------- C1: budaya
+karyaseni | la obra de arte
+pameran | la exposición
+sastra | la literatura
+tradisi | la tradición
+warisan | el patrimonio cultural
+penonton | el público
+kritikus | el crítico | | perempuan: la crítica
+inspirasi | la inspiración
+keberagaman | la diversidad
+ekspresi | expresar | | expresarse = mengungkapkan diri
+# ---------- C2: abstrak
+kesadaran | la conciencia
+keadilan | la justicia
+identitas | la identidad
+nilai | el valor | | nilai-nilai: los valores
+makna | el sentido | | juga: el significado
+etika | la ética
+paradoks | la paradoja
+prasangka | el prejuicio
+kebijaksanaan | la sabiduría
+keberadaan | la existencia
+# ---------- C2: formal
+sehubungan | en relación con | | juga: con respecto a
+denganhormat | Estimado/a señor/a | | pembuka surat resmi
+demikian | Atentamente | | penutup surat resmi
+terlampir | adjunto | | juga: se adjunta
+sesuai | de conformidad con | | juga: conforme a
+mempertimbangkan | tener en cuenta
+menindaklanjuti | dar seguimiento a
+mengusulkan | proponer
+kesepakatan | el acuerdo
+delegasi | la delegación
+# ---------- C2: wacana
+menegaskan | afirmar | | menekankan: subrayar
+menyiratkan | insinuar | | juga: dar a entender
+mengakui | reconocer | | mengakui kesalahan: admitir
+membantah | refutar | | menyangkal: negar
+menyoroti | destacar | | juga: poner de relieve
+konteks | el contexto
+nuansa | el matiz
+ironi | la ironía
+retorika | la retórica
+implikasi | la implicación | | dampak: la consecuencia
+# ---------- C2: kiasan
+peribahasa | el refrán
+kiasan | la figura retórica
+perumpamaan | el símil | | metafora: la metáfora
+sindiran | el sarcasmo | | sindiran halus: la indirecta
+pepatah | el dicho
+majas | el lenguaje figurado
+amanat | la moraleja
+harfiah | literal
+tersirat | implícito
+tersurat | explícito
 `,
   phrases: `
 s1 | ¿Cómo estás?
@@ -237,6 +369,54 @@ r1 | Cuando era niño, vivía en un pueblo. | | penutur perempuan: niña
 r2 | Nunca he viajado en avión.
 r3 | El año que viene estudiaré en el extranjero.
 r4 | Si tengo tiempo, quiero aprender otro idioma.
+kr1 | Me gustaría solicitar este puesto.
+kr2 | ¿Cuál es el plazo de este proyecto?
+kr3 | ¿Podríamos cambiar la fecha de la reunión?
+kr4 | Soy responsable del equipo de marketing.
+md1 | ¿De dónde viene esta noticia?
+md2 | No difundas información que no se ha verificado.
+md3 | Esta aplicación recopila demasiados datos.
+md4 | La inteligencia artificial está cambiando nuestra forma de trabajar.
+lg1 | Tenemos que reducir los residuos de plástico.
+lg2 | El cambio climático nos afecta a todos.
+lg3 | El gobierno necesita una mejor política energética.
+lg4 | Hago voluntariado todos los meses.
+ds1 | En mi opinión, hay otra razón.
+ds2 | Aun así, sigo sin estar de acuerdo.
+ds3 | Por lo tanto, necesitamos pruebas.
+ds4 | ¿Cuál es la conclusión de este debate?
+ek1 | La inflación de este año es más alta de lo previsto.
+ek2 | La empresa está invirtiendo en el sudeste asiático.
+ek3 | Las negociaciones duraron más de lo esperado.
+ek4 | La competencia en este mercado es feroz.
+il1 | Los resultados de este estudio respaldan nuestra hipótesis.
+il2 | Necesitamos más pruebas.
+il3 | El método se describe en la segunda sección.
+il4 | Estos hallazgos deben revisarse.
+hk1 | Todo ciudadano tiene derecho a votar.
+hk2 | La nueva ley ha recibido muchas críticas.
+hk3 | El tribunal dictó sentencia ayer.
+hk4 | La libertad de prensa es un pilar de la democracia.
+bd1 | Esta exposición muestra obras de artistas jóvenes.
+bd2 | Esta tradición se ha transmitido de generación en generación.
+bd3 | Los críticos elogiaron la novela.
+bd4 | La diversidad es nuestra riqueza.
+ab1 | ¿Cuál es, para ti, el sentido de la vida?
+ab2 | La justicia no siempre significa igualdad.
+ab3 | Nuestra identidad se forma a través de nuestras experiencias.
+ab4 | Los prejuicios suelen nacer de la ignorancia.
+fm1 | Estimados señores: por medio de la presente les comunicamos lo siguiente.
+fm2 | En relación con su carta, les proponemos una reunión.
+fm3 | Adjuntamos los documentos solicitados.
+fm4 | Daremos seguimiento a este acuerdo lo antes posible.
+wc1 | El autor insinúa que la política ha fracasado.
+wc2 | Primero hay que examinar el contexto.
+wc3 | Reconoció su error, pero negó la acusación.
+wc4 | Irónicamente, esa solución creó nuevos problemas.
+ks1 | Grano a grano, llena la gallina el buche. | | butir demi butir, ayam mengenyangkan temboloknya
+ks2 | Hay gato encerrado. | | ada kucing terkurung: ada maksud tersembunyi
+ks3 | Perro ladrador, poco mordedor. | | anjing yang menggonggong jarang menggigit
+ks4 | A lo hecho, pecho. | | yang sudah terjadi, hadapi dengan dada tegak
 `,
   alphabet: {
     title: "Alfabet dan bunyi",
