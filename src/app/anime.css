@@ -1784,6 +1784,23 @@ h3 {
   min-width: 0;
 }
 
+.reader-speaker {
+  justify-self: start;
+  padding: 2px 10px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet);
+  color: var(--ink-2);
+  font: 800 12px/1.4 var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.reader-speaker[data-turn="b"] {
+  background: var(--pen);
+  border-color: var(--pen);
+  color: var(--on-pen, #fff);
+}
+
 .reader-sentence {
   padding: 0;
   border: 0;

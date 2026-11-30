@@ -1,5 +1,6 @@
 import type { Example } from "./types";
 import { readingTexts } from "./readingTexts";
+import { readingTextsPro } from "./readingTextsPro";
 
 /**
  * Bacaan bertingkat: cerita yang sama untuk semua bahasa, ditulis ulang oleh
@@ -18,12 +19,16 @@ export interface ReadingQuestion {
 }
 
 export interface Reading {
-  id: "dimas" | "rina" | "sari" | "kota" | "bahasa";
+  id: "dimas" | "rina" | "sari" | "kota" | "klinik" | "hotel" | "rapat" | "bahasa";
   level: "A2" | "B1" | "B2" | "C1" | "C2";
   title: string;
   summary: string;
   focus: string[];
-  sentences: Example[];
+  /** Ada untuk bacaan berbentuk dialog */
+  dialog?: boolean;
+  /** Unit yang paling dekat dengan bacaan ini; dipakai untuk menaruhnya di jalur */
+  afterUnit?: string;
+  sentences: (Example & { speaker?: string })[];
   questions: ReadingQuestion[];
 }
 
@@ -33,6 +38,9 @@ interface Story {
   title: string;
   summary: string;
   focus: string[];
+  /** Untuk dialog: nama pembicara tiap baris, dalam bahasa Indonesia */
+  speakers?: string[];
+  afterUnit?: string;
   lines: string[];
   questions: ReadingQuestion[];
 }
@@ -141,6 +149,84 @@ const STORIES: Story[] = [
     ],
   },
   {
+    id: "klinik",
+    level: "C1",
+    title: "Konsultasi di klinik",
+    summary: "Dialog antara dokter dan pasien: menanyakan keluhan, riwayat alergi, resep, dan pemeriksaan lanjutan.",
+    focus: ["Bahasa sopan dalam pelayanan kesehatan", "Menjelaskan gejala", "Instruksi dan anjuran", "Kalimat syarat"],
+    afterUnit: "medis",
+    speakers: ["Dokter", "Pasien", "Dokter", "Pasien", "Dokter", "Dokter", "Pasien", "Dokter"],
+    lines: [
+      "Selamat pagi. Keluhan apa yang membawa Anda ke sini?",
+      "Sudah tiga hari saya demam, dan tenggorokan saya sakit sekali.",
+      "Apakah Anda punya alergi terhadap obat tertentu?",
+      "Setahu saya tidak, tetapi kulit saya pernah ruam setelah minum antibiotik.",
+      "Kalau begitu, saya akan meresepkan obat lain yang lebih aman untuk Anda.",
+      "Minum obat ini dua kali sehari setelah makan, dan perbanyak istirahat.",
+      "Apakah saya perlu tes darah juga?",
+      "Ya. Hasilnya keluar besok, dan kalau demamnya belum turun, silakan kembali ke sini.",
+    ],
+    questions: [
+      { q: "Sudah berapa lama pasien demam?", options: ["Tiga hari", "Satu minggu", "Sejak kemarin", "Dua hari"], answer: 0, line: 2 },
+      { q: "Apa yang pernah dialami pasien setelah minum antibiotik?", options: ["Sakit kepala", "Ruam di kulit", "Demam tinggi", "Mual"], answer: 1, line: 4 },
+      { q: "Mengapa dokter memilih obat lain?", options: ["Karena lebih murah", "Karena obat pertama habis", "Karena lebih aman untuk pasien", "Karena pasien memintanya"], answer: 2, line: 5 },
+      { q: "Bagaimana aturan minum obatnya?", options: ["Sekali sehari sebelum tidur", "Tiga kali sehari sebelum makan", "Setiap empat jam", "Dua kali sehari setelah makan"], answer: 3, line: 6 },
+      { q: "Kapan pasien harus kembali ke klinik?", options: ["Jika demamnya belum turun", "Minggu depan", "Setelah obatnya habis", "Tidak perlu kembali"], answer: 0, line: 8 },
+    ],
+  },
+  {
+    id: "hotel",
+    level: "C1",
+    title: "Keluhan di meja depan",
+    summary: "Seorang tamu hotel menyampaikan keluhan, dan resepsionis menanganinya dengan sopan dan menawarkan ganti rugi.",
+    focus: ["Menyampaikan keluhan dengan tegas tetapi sopan", "Bahasa permintaan maaf resmi", "Menawarkan solusi", "Kosakata perhotelan"],
+    afterUnit: "pariwisata",
+    speakers: ["Tamu", "Resepsionis", "Tamu", "Resepsionis", "Resepsionis", "Resepsionis", "Tamu", "Resepsionis"],
+    lines: [
+      "Permisi, saya memesan kamar untuk dua orang dengan pemandangan laut.",
+      "Selamat malam. Boleh saya lihat konfirmasi reservasinya?",
+      "Ini. Tetapi kamar yang diberikan menghadap ke tempat parkir, dan AC-nya tidak berfungsi.",
+      "Mohon maaf atas ketidaknyamanannya. Saya akan segera memeriksanya.",
+      "Malam ini kami penuh, tetapi besok pagi kami bisa memindahkan Anda ke kamar yang Anda pesan.",
+      "Sebagai permintaan maaf, sarapan selama Anda menginap tidak dikenakan biaya.",
+      "Baiklah, tetapi tolong perbaiki AC-nya malam ini juga.",
+      "Tentu. Teknisi kami akan datang dalam sepuluh menit.",
+    ],
+    questions: [
+      { q: "Kamar seperti apa yang dipesan tamu?", options: ["Kamar dengan pemandangan laut", "Kamar untuk satu orang", "Kamar dekat tempat parkir", "Kamar dengan dapur"], answer: 0, line: 1 },
+      { q: "Apa saja masalah kamar yang diberikan?", options: ["Kotor dan bising", "Menghadap tempat parkir dan AC-nya rusak", "Terlalu kecil dan gelap", "Tidak ada air panas"], answer: 1, line: 3 },
+      { q: "Mengapa tamu tidak bisa pindah malam itu juga?", options: ["Resepsionis menolak", "Kamarnya sedang dibersihkan", "Hotel sedang penuh", "Tamu tidak mau"], answer: 2, line: 5 },
+      { q: "Apa ganti rugi yang ditawarkan hotel?", options: ["Potongan harga kamar", "Makan malam gratis", "Satu malam gratis", "Sarapan gratis selama menginap"], answer: 3, line: 6 },
+      { q: "Kapan teknisi akan datang?", options: ["Dalam sepuluh menit", "Besok pagi", "Dalam satu jam", "Setelah tamu pindah kamar"], answer: 0, line: 8 },
+    ],
+  },
+  {
+    id: "rapat",
+    level: "C1",
+    title: "Rapat penjualan kuartal",
+    summary: "Manajer dan analis membahas angka penjualan, penurunan pangsa pasar, dan langkah berikutnya sebelum presentasi.",
+    focus: ["Melaporkan angka dan tren", "Menanyakan dan menjelaskan sebab", "Mengusulkan tindakan", "Kosakata pemasaran dan penjualan"],
+    afterUnit: "pemasaran",
+    speakers: ["Manajer", "Analis", "Analis", "Manajer", "Analis", "Manajer", "Analis", "Manajer"],
+    lines: [
+      "Mari kita mulai. Bagaimana angka penjualan kuartal ini?",
+      "Penjualan naik sepuluh persen, terutama berkat promosi daring.",
+      "Namun, pangsa pasar kita di luar kota justru sedikit turun.",
+      "Menurutmu, apa penyebabnya?",
+      "Pesaing menawarkan pengiriman gratis, sedangkan kita belum.",
+      "Kalau begitu, kita perlu menghitung apakah pengiriman gratis masih menguntungkan bagi kita.",
+      "Saya akan menyiapkan analisisnya sebelum presentasi hari Jumat.",
+      "Bagus. Ingat, target kita tahun ini adalah menjadi merek nomor satu di wilayah ini.",
+    ],
+    questions: [
+      { q: "Berapa kenaikan penjualan kuartal ini?", options: ["Sepuluh persen", "Lima persen", "Dua puluh persen", "Tidak naik"], answer: 0, line: 2 },
+      { q: "Apa yang turun menurut analis?", options: ["Jumlah karyawan", "Pangsa pasar di luar kota", "Harga produk", "Biaya promosi"], answer: 1, line: 3 },
+      { q: "Apa penyebab penurunan itu?", options: ["Produknya rusak", "Promosinya terlalu sedikit", "Pesaing menawarkan pengiriman gratis", "Harga bahan naik"], answer: 2, line: 5 },
+      { q: "Kapan analisisnya akan siap?", options: ["Hari ini juga", "Bulan depan", "Setelah presentasi", "Sebelum presentasi hari Jumat"], answer: 3, line: 7 },
+      { q: "Apa target perusahaan tahun ini?", options: ["Menjadi merek nomor satu di wilayah itu", "Membuka toko di luar negeri", "Mengurangi biaya pengiriman", "Meluncurkan sepuluh produk"], answer: 0, line: 8 },
+    ],
+  },
+  {
     id: "bahasa",
     level: "C2",
     title: "Rumah dalam dua bahasa",
@@ -169,8 +255,9 @@ const STORIES: Story[] = [
 ];
 
 export function readingsFor(slug: string, languageName: string): Reading[] {
-  const t = readingTexts[slug];
-  if (!t) return [];
+  const base = readingTexts[slug];
+  if (!base) return [];
+  const t: Record<string, string | undefined> = { ...base, ...readingTextsPro[slug] };
   return STORIES.filter((s) => t[s.id]).map((s) => {
     const rows = (t[s.id] as string)
       .trim()
@@ -180,11 +267,12 @@ export function readingsFor(slug: string, languageName: string): Reading[] {
       console.warn(`[bacaan] ${slug}/${s.id}: ${rows.length} kalimat, seharusnya ${s.lines.length}`);
     }
     const sentences = s.lines.map((meaning, i) => ({
+      speaker: s.speakers?.[i],
       text: rows[i]?.[0] ?? "",
       roman: rows[i]?.[1] || undefined,
-      meaning: meaning.replace("{kota}", t.city).replace("{bahasa}", languageName),
+      meaning: meaning.replace("{kota}", base.city).replace("{bahasa}", languageName),
     }));
-    return { id: s.id, level: s.level, title: s.title, summary: s.summary, focus: s.focus, sentences, questions: s.questions };
+    return { id: s.id, level: s.level, title: s.title, summary: s.summary, focus: s.focus, dialog: !!s.speakers, afterUnit: s.afterUnit, sentences, questions: s.questions };
   });
 }
 

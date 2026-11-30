@@ -179,6 +179,11 @@ export function Reader({ reading, langSlug, tts, dir }: Props) {
                   {i + 1}
                 </span>
                 <div className="reader-body">
+                  {s.speaker && (
+                    <span className="reader-speaker" data-turn={s.speaker === reading.sentences[0].speaker ? "a" : "b"}>
+                      {s.speaker}
+                    </span>
+                  )}
                   <button
                     type="button"
                     className="reader-sentence"

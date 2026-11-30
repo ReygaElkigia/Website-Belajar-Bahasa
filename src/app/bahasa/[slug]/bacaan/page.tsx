@@ -43,7 +43,7 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
           <h1>Bacaan bertingkat</h1>
           <p className="lead">
             {readings.length} bacaan bahasa {l.name} dari {readings[0]?.level} sampai {readings[readings.length - 1]?.level}: dari cerita
-            sehari-hari, wawancara kerja, artikel opini, sampai esai reflektif. Dengarkan, tebak artinya dulu, baru buka terjemahannya.
+            sehari-hari, wawancara kerja, dialog di klinik, hotel, dan ruang rapat, artikel opini, sampai esai reflektif. Dengarkan, tebak artinya dulu, baru buka terjemahannya.
           </p>
           <nav className="btn-row" aria-label="Pilih cerita">
             {readings.map((r) => (

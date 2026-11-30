@@ -22,7 +22,7 @@ interface Props {
   lang: { slug: string; name: string; tts: string; glyph: string };
   units: UnitInfo[];
   /** Cerita bacaan yang disisipkan setelah unit tertentu (indeks unit). */
-  stories: { after: number; id: string; title: string; level: string }[];
+  stories: { after: number; id: string; title: string; level: string; dialog?: boolean }[];
 }
 
 type NodeState = "done" | "current" | "open" | "locked";
@@ -127,7 +127,7 @@ export function PathMap({ lang, units, stories }: Props) {
 
         {units.map((u, ui) => {
           const defs = lessonDefs(u.id);
-          const story = stories.find((s) => s.after === ui);
+          const unitStories = stories.filter((s) => s.after === ui);
           const unitDone = (p.done[lang.slug]?.[u.id] ?? 0) >= PASS;
           return (
             <section key={u.id} className="path-unit" aria-labelledby={`pu-${u.id}`} style={defs.some((d) => d.key === openKey) ? { zIndex: 30 } : undefined}>
@@ -200,17 +200,17 @@ export function PathMap({ lang, units, stories }: Props) {
                   );
                 })}
               </ol>
-              {story && (
-                <Link href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
+              {unitStories.map((story) => (
+                <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
                   <span className="path-story-icon">
                     <BookOpenText size={26} aria-hidden />
                   </span>
                   <span>
-                    <span className="tiny">Cerita {story.level}</span>
+                    <span className="tiny">{story.dialog ? "Dialog" : "Cerita"} {story.level}</span>
                     <strong>{story.title}</strong>
                   </span>
                 </Link>
-              )}
+              ))}
             </section>
           );
         })}

@@ -75,7 +75,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
             <PathMap
               lang={{ slug: l.slug, name: l.name, tts: l.tts, glyph: l.glyph }}
               units={units.map((u) => ({ id: u.id, title: u.title, level: u.level, words: unitVocab(l, u.id).length }))}
-              stories={stories.map((s) => ({ after: storyAfter(s.level), id: s.id, title: s.title, level: s.level }))}
+              stories={stories.map((s) => ({ after: s.afterUnit ? units.findIndex((u) => u.id === s.afterUnit) : storyAfter(s.level), id: s.id, title: s.title, level: s.level, dialog: s.dialog }))}
             />
           </Suspense>
         </div>
