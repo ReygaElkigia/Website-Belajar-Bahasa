@@ -138,6 +138,39 @@ It is in that space that I have, at last, learned to feel at home.`,
 매일 밤 그날의 경험을 일기에 썼어요. | maeil bam geunarui gyeongheomeul ilgie sseosseoyo.
 돌아가기 전에 가족에게 줄 기념품을 샀어요. | doragagi jeone gajogege jul ginyeompumeul sasseoyo.
 내년에 다시 갈 거라서 지금은 매일 한국어를 공부해요. | naenyeone dasi gal georaseo jigeumeun maeil hangugeoreul gongbuhaeyo.`,
+    sari: `
+지난달 사리 씨는 부산에 있는 IT 회사의 데이터 분석가 자리에 지원했다. | jinandal Sari ssineun Busane inneun aiti hoesaui deiteo bunseokga jarie jiwonhaetda.
+서류 전형에 합격해서 월요일 면접에 초대되었다. | seoryu jeonhyeonge hapgyeokaeseo woryoil myeonjeobe chodaedoeeotda.
+면접관은 왜 지금 직장을 그만두려고 하는지 물었다. | myeonjeopgwaneun wae jigeum jikjangeul geumanduryeogo haneunji mureotda.
+사리 씨는 더 큰 책임과 성장할 기회를 찾고 있다고 대답했다. | Sari ssineun deo keun chaegimgwa seongjanghal gihoereul chatgo itdago daedaphaetda.
+이어서 실패한 프로젝트에 대해 설명해 달라는 요청을 받았다. | ieoseo silpaehan peurojekteue daehae seolmyeonghae dallaneun yocheongeul badatda.
+긴장했지만 그녀는 자신의 실수를 인정하고 그 경험에서 배운 점을 설명했다. | ginjanghaetjiman geunyeoneun jasinui silsureul injeonghago geu gyeongheomeseo baeun jeomeul seolmyeonghaetda.
+일주일 후 회사는 그 자리가 이미 다른 사람으로 채워졌다고 알려 왔다. | iljuil hu hoesaneun geu jariga imi dareun sarameuro chaewojyeotdago allyeo watda.
+하지만 다른 팀에서 6개월 계약을 제안했다. | hajiman dareun timeseo yukgaewol gyeyageul jeanhaetda.
+실패에 대해 솔직하게 말하지 않았더라면 그 제안을 받지 못했을지도 모른다. | silpaee daehae soljikage malhaji anatdeoramyeon geu jeaneul batji motaesseuljido moreunda.
+사리 씨는 그 제안을 받아들였고, 지금은 그 면접을 소중한 경험으로 여긴다. | Sari ssineun geu jeaneul badadeuryeotgo, jigeumeun geu myeonjeobeul sojunghan gyeongheomeuro yeoginda.`,
+    kota: `
+재택근무가 일상이 된 이후로 부산 도심의 많은 사무실 건물이 반쯤 비어 있다. | jaetaekgeunmuga ilsangi doen ihuro Busan dosimui maneun samusil geonmuri banjjeum bieo itda.
+주변 식당과 가게 주인들에게 직장인의 감소는 수입의 상당 부분을 잃는 것을 의미한다. | jubyeon sikdanggwa gage judeurege jikjanginui gamsoneun suibui sangdang bubuneul illeun geoseul uimihanda.
+그러나 흔히 간과되는 것은 이 변화가 가져오는 기회이다. | geureona heunhi ganggwadoeneun geoseun i byeonhwaga gajyeooneun gihoeida.
+몇몇 도시는 빈 사무실을 주택으로 바꾸어 도심에 다시 주민을 불러들이고 있다. | myeonmyeot dosineun bin samusireul jutaegeuro bakkueo dosime dasi jumineul bulleodeurigo itda.
+이러한 정책은 물론 비용이 많이 들고 건축 규제의 변경도 필요하다. | ireohan jeongchaegeun mullon biyongi mani deulgo geonchuk gyujeui byeongyeongdo piryohada.
+게다가 모든 건물이 주택으로 전환하기에 적합한 것도 아니다. | gedaga modeun geonmuri jutaegeuro jeonhwanhagie jeokapan geotdo anida.
+비판적인 사람들은 정부가 직원들의 출근을 장려해야 한다고 주장한다. | bipanjeogin saramdeureun jeongbuga jigwondeurui chulgeuneul jangnyeohaeya handago jujanghanda.
+그러나 사람들을 억지로 예전 방식으로 되돌리는 것이 장기적인 해결책이 되기는 어려워 보인다. | geureona saramdeureul eokjiro yejeon bangsigeuro doedollineun geosi janggijeogin haegyeolchaegi doegineun eoryeowo boinda.
+필요한 것은 주거와 일, 공공 공간을 결합한 도시 계획이다. | piryohan geoseun jugeowa il, gonggong gongganeul gyeolhapan dosi gyehoegida.
+그래야만 도심은 유연한 근무의 시대에도 살아남을 수 있을 것이다. | geuraeyaman dosimeun yuyeonhan geunmuui sidaeedo saranameul su isseul geosida.`,
+    bahasa: `
+새로운 언어를 배우는 것은 새로운 영혼을 얻는 것이라는 말이 있다. | saeroun eoneoreul baeuneun geoseun saeroun yeonghoneul eonneun geosiraneun mari itda.
+아름다운 말이지만, 어쩌면 조금 지나치게 단순한지도 모른다. | areumdaun marijiman, eojjeomyeon jogeum jinachige dansunhanjido moreunda.
+부산에서 산 지 십 년이 지나자, 나는 한국어로 꿈을 꾸기 시작했다. | Busaneseo san ji sip nyeoni jinaja, naneun hangugeoro kkumeul kkugi sijakaetda.
+그런데 어머니께 전화할 때마다 어떤 단어들이 갑자기 혀끝에서 낯설게 느껴진다. | geureonde eomeonikke jeonhwahal ttaemada eotteon daneodeuri gapjagi hyeokkeuteseo natseolge neukkyeojinda.
+언어가 기억과 얼마나 깊이 얽혀 있는지, 그 기억이 흐려지기 전까지는 미처 몰랐다. | eoneoga gieokgwa eolmana gipi eolkyeo inneunji, geu gieogi heuryeojigi jeonkkajineun micheo mollatda.
+두 번째 언어는 내게 다른 사람이 될 자유를 주었다. 더 솔직하고, 때로는 더 대담한 사람이. | du beonjjae eoneoneun naege dareun sarami doel jayureul jueotda. deo soljikago, ttaeroneun deo daedamhan sarami.
+하지만 그 자유에는 대가가 있었다. 어린 시절의 언어와 조금씩 멀어진 것이다. | hajiman geu jayueneun daegaga isseotda. eorin sijeorui eoneowa jogeumssik meoreojin geosida.
+어쩌면 정체성이란 가지고 있는 것이 아니라 끊임없이 번역해 가는 것인지도 모른다. | eojjeomyeon jeongcheseongiran gajigo inneun geosi anira kkeunimeopsi beonyeokae ganeun geosinjido moreunda.
+두 언어 사이에는 어느 쪽에도 온전히 속하지 않는 공간이 있다. | du eoneo saieneun eoneu jjogedo onjeonhi sokaji anneun gonggani itda.
+바로 그 공간에서 나는 마침내 내 자리를 찾았다. | baro geu gongganeseo naneun machimnae nae jarireul chajatda.`,
   },
 
   mandarin: {

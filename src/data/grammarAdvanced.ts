@@ -225,6 +225,110 @@ If you haven't read the report, please do so before Monday. | Kalau Anda belum m
       },
     ],
   },
+  korea: {
+    B2: [
+      {
+        title: "Kalimat tidak langsung: -다고 하다, -냐고 하다",
+        body: "Untuk melaporkan ucapan orang lain, kalimat pernyataan memakai -다고/-ㄴ다고 하다, pertanyaan -냐고 하다, ajakan -자고 하다, dan perintah -(으)라고 하다. Dalam percakapan sering disingkat: -대요, -냬요, -재요, -래요.",
+        examples: `
+친구가 내일 바쁘다고 했어요. | chinguga naeil bappeudago haesseoyo. | Teman saya bilang besok dia sibuk.
+선생님이 언제 오냐고 물어보셨어요. | seonsaengnimi eonje onyago mureobosyeosseoyo. | Guru bertanya kapan saya datang.
+엄마가 일찍 자라고 하셨어요. | eommaga iljjik jarago hasyeosseoyo. | Ibu menyuruh saya tidur lebih awal.`,
+      },
+      {
+        title: "Pasif: -이/히/리/기- dan -아/어지다",
+        body: "Banyak kata kerja punya bentuk pasif dengan sisipan -이/히/리/기- (보다 → 보이다, 잡다 → 잡히다, 열다 → 열리다, 안다 → 안기다). Kata kerja lain memakai -아/어지다. Pelaku ditandai -에게/-에 의해.",
+        examples: `
+창문이 바람에 열렸어요. | changmuni barame yeollyeosseoyo. | Jendela terbuka oleh angin.
+도둑이 경찰에게 잡혔어요. | dodugi gyeongchalege japyeosseoyo. | Pencuri itu ditangkap polisi.
+이 건물은 100년 전에 지어졌어요. | i geonmureun baengnyeon jeone jieojyeosseoyo. | Gedung ini dibangun 100 tahun lalu.`,
+      },
+      {
+        title: "Pengandaian masa lalu: -았/었더라면",
+        body: "-았/었더라면 … -았/었을 거예요 menyatakan pengandaian tentang masa lalu yang tidak terjadi, sering untuk penyesalan.",
+        examples: `
+일찍 출발했더라면 기차를 놓치지 않았을 거예요. | iljjik chulbalhaetdeoramyeon gichareul nochiji anasseul geoyeyo. | Kalau berangkat lebih awal, saya tidak akan ketinggalan kereta.
+그때 열심히 공부했더라면 좋았을 텐데요. | geuttae yeolsimhi gongbuhaetdeoramyeon joasseul tendeyo. | Andai waktu itu saya belajar dengan giat.
+네가 말해 줬더라면 도와줬을 거야. | nega malhae jwotdeoramyeon dowajwosseul geoya. | Kalau kamu bilang, aku pasti membantu.`,
+      },
+      {
+        title: "Perbandingan: -(으)ㄴ/는 반면(에)",
+        body: "-(으)ㄴ/는 반면(에) mempertentangkan dua sisi dari satu hal: sementara …, di sisi lain. Lebih resmi daripada -지만.",
+        examples: `
+이 동네는 교통이 편리한 반면에 집값이 비싸요. | i dongneneun gyotongi pyeollihan banmyeone jipgapsi bissayo. | Lingkungan ini transportasinya mudah, tetapi harga rumahnya mahal.
+형은 활발한 반면 동생은 조용해요. | hyeongeun hwalbalhan banmyeon dongsaengeun joyonghaeyo. | Kakaknya lincah, sementara adiknya pendiam.
+재택근무는 편한 반면에 외로울 수 있어요. | jaetaekgeunmuneun pyeonhan banmyeone oeroul su isseoyo. | Kerja dari rumah memang nyaman, tetapi bisa terasa sepi.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Gaya tulis -(ㄴ/는)다",
+        body: "Koran, esai, dan tulisan akademik memakai bentuk -다/-ㄴ다/-는다, bukan -요 atau -습니다. Soal menulis TOPIK 53–54 juga wajib memakai gaya ini.",
+        examples: `
+저출산 문제는 사회 전체의 과제이다. | jeochulsan munjeneun sahoe jeonchaeui gwajeida. | Masalah rendahnya angka kelahiran adalah tantangan seluruh masyarakat.
+많은 사람들이 재택근무를 선호한다. | maneun saramdeuri jaetaekgeunmureul seonhohanda. | Banyak orang lebih menyukai kerja dari rumah.
+이 결과는 시사하는 바가 크다. | i gyeolgwaneun sisahaneun baga keuda. | Hasil ini sangat bermakna.`,
+      },
+      {
+        title: "-(으)ㅁ에도 불구하고 dan -기는 하지만",
+        body: "-(으)ㅁ에도 불구하고 (meskipun …) adalah konsesi resmi dengan kata benda bentuk -(으)ㅁ. -기는 하지만 mengakui satu hal lalu membantah sebagian.",
+        examples: `
+비가 왔음에도 불구하고 많은 사람이 모였다. | biga wasseumedo bulguhago maneun sarami moyeotda. | Meskipun hujan, banyak orang berkumpul.
+노력했음에도 불구하고 결과가 좋지 않았다. | noryeokaesseumedo bulguhago gyeolgwaga jochi anatda. | Meskipun sudah berusaha, hasilnya tidak baik.
+비싸기는 하지만 품질이 좋다. | bissagineun hajiman pumjiri jota. | Memang mahal, tetapi kualitasnya bagus.`,
+      },
+      {
+        title: "Merujuk sumber: -에 따르면, -에 의하면",
+        body: "Tulisan resmi menyebut sumber dengan -에 따르면/-에 의하면 (menurut) dan menutup kalimat dengan bentuk tidak langsung -다고 한다 atau -(으)ㄴ/는 것으로 나타났다 (diketahui bahwa).",
+        examples: `
+조사에 따르면 청년층의 독서량이 줄었다고 한다. | josae ttareumyeon cheongnyeoncheungui dokseoryangi jureotdago handa. | Menurut survei, jumlah bacaan anak muda menurun.
+연구 결과 수면 시간이 짧을수록 집중력이 떨어지는 것으로 나타났다. | yeongu gyeolgwa sumyeon sigani jjalbeulsurok jipjungnyeogi tteoreojineun geoseuro natanatda. | Penelitian menunjukkan bahwa makin singkat tidur, makin turun konsentrasi.
+보도에 의하면 회담이 연기되었다. | bodoe uihamyeon hoedami yeongidoeeotda. | Menurut laporan, perundingan itu ditunda.`,
+      },
+      {
+        title: "-기 마련이다 dan -(으)ㄹ 수밖에 없다",
+        body: "-기 마련이다 menyatakan sesuatu yang wajar atau pasti terjadi. -(으)ㄹ 수밖에 없다 berarti mau tidak mau, tidak ada pilihan lain.",
+        examples: `
+처음에는 누구나 실수하기 마련이다. | cheoeumeneun nuguna silsuhagi maryeonida. | Di awal, siapa pun wajar berbuat salah.
+예산이 부족해서 계획을 바꿀 수밖에 없었다. | yesani bujokaeseo gyehoegeul bakkul subakke eopseotda. | Karena anggaran kurang, rencananya terpaksa diubah.
+시간이 지나면 잊히기 마련이다. | sigani jinamyeon ichigi maryeonida. | Seiring waktu, semuanya pasti terlupakan.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Bahasa surat resmi: -하오니, -하시기 바랍니다",
+        body: "Surat dan pengumuman resmi memakai ungkapan baku: -하오니 (karena …, maka), -하시기 바랍니다 (dimohon), -하여 주시기 바랍니다, dan penutup 감사합니다 atau 이상입니다.",
+        examples: `
+행사가 취소되었사오니 양해하여 주시기 바랍니다. | haengsaga chwisodoeeotsaoni yanghaehayeo jusigi baramnida. | Acara dibatalkan, mohon pengertiannya.
+자세한 내용은 첨부 파일을 참고하시기 바랍니다. | jasehan naeyongeun cheombu paireul chamgohasigi baramnida. | Untuk rinciannya, mohon lihat berkas terlampir.
+문의 사항이 있으시면 연락 주시기 바랍니다. | munui sahangi isseusimyeon yeollak jusigi baramnida. | Bila ada pertanyaan, mohon hubungi kami.`,
+      },
+      {
+        title: "Ungkapan halus: -(으)ㄹ 듯하다, -지 않을까 싶다",
+        body: "Penutur mahir memperhalus pendapat: -(으)ㄹ 듯하다 (tampaknya), -지 않을까 싶다 (saya kira jangan-jangan), -는 게 어떨까 싶다 (bagaimana kalau). Ini terdengar sopan dan berhati-hati.",
+        examples: `
+이번 계획은 다시 검토하는 게 어떨까 싶습니다. | ibeon gyehoegeun dasi geomtohaneun ge eotteolkka sipseumnida. | Mungkin sebaiknya rencana ini ditinjau ulang.
+오히려 제도 자체에 문제가 있지 않을까 싶다. | ohiryeo jedo jachee munjega itji aneulkka sipda. | Jangan-jangan justru sistem itu sendiri yang bermasalah.
+곧 비가 올 듯하다. | got biga ol deutada. | Tampaknya sebentar lagi akan hujan.`,
+      },
+      {
+        title: "Kosakata Sino-Korea untuk register tinggi",
+        body: "Banyak kata asli Korea punya padanan Sino-Korea (한자어) yang terdengar lebih resmi: 알아보다 → 조사하다, 바꾸다 → 변경하다, 늦추다 → 연기하다. Tulisan C2 memilih register yang tepat sesuai konteks.",
+        examples: `
+원인을 알아봐야 해요. | woinneul arabwaya haeyo. | Kita harus mencari tahu penyebabnya. (santai)
+원인을 조사할 필요가 있다. | woinneul josahal piryoga itda. | Penyebabnya perlu diselidiki. (resmi)
+회의가 다음 주로 연기되었습니다. | hoeuiga daeum juro yeongidoeeotseumnida. | Rapat ditunda ke minggu depan.`,
+      },
+      {
+        title: "Sajaseong-eo (사자성어) dan peribahasa",
+        body: "Ungkapan empat suku kata dari aksara Han (사자성어) sering muncul di tulisan dan pidato: 일석이조 (sekali dayung dua pulau), 유비무환 (sedia payung sebelum hujan), 동문서답 (jawaban yang tidak nyambung).",
+        examples: `
+자전거 출퇴근은 운동도 되고 돈도 아끼니 일석이조이다. | jajeongeo chultoegeuneun undongdo doego dondo akkini ilseogijoida. | Bersepeda ke kantor itu olahraga sekaligus hemat: sekali dayung dua pulau.
+유비무환이라고, 미리 보험에 가입해 두었다. | yubimuhwanirago, miri boheome gaiphae dueotda. | Sedia payung sebelum hujan, jadi saya sudah ikut asuransi.
+질문과 상관없는 동문서답을 했다. | jilmungwa sanggwaneomneun dongmunseodabeul haetda. | Dia memberi jawaban yang tidak nyambung dengan pertanyaannya.`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {
