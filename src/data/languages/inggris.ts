@@ -176,6 +176,138 @@ sudah | already
 belum | not yet | | di akhir kalimat: yet
 mulai | to start | | juga: to begin
 selesai | to finish
+# ---------- B2: karier
+wawancara | interview | | job interview = wawancara kerja
+gaji | salary | | juga: wage (upah per jam)
+rapat | meeting
+tenggat | deadline
+rekankerja | colleague | | juga: co-worker
+tanggungjawab | responsibility | | be responsible for = bertanggung jawab atas
+kontrak | contract
+pengalamankerja | work experience
+melamar | to apply (for a job) | | apply for a position
+mengundurkan | to resign | | juga: to quit (informal)
+# ---------- B2: media
+berita | news | | tak terhitung: the news is…
+internet | internet
+data | data | | sering diperlakukan tak terhitung
+privasi | privacy
+aplikasi | app | | formal: application
+iklan | advertisement | | singkat: ad
+sumber | source
+ai | artificial intelligence | | singkatan: AI
+mengunduh | to download
+menyebarkan | to spread | | menyebarkan berita palsu = spread fake news
+# ---------- B2: lingkungan
+polusi | pollution
+iklim | climate change
+energi | renewable energy
+sampah | waste | | AmE: trash, BrE: rubbish
+penduduk | population | | warga: resident
+kebijakan | policy
+sukarelawan | volunteer
+daurulang | to recycle
+menghemat | to save | | menghemat energi = save energy
+melindungi | to protect
+# ---------- B2: diskusi
+namun | however
+olehkarena | therefore
+selainitu | moreover | | juga: furthermore, in addition
+meskipun | although | | juga: even though
+menurutsaya | in my view | | juga: in my opinion
+sebaliknya | on the contrary
+alasan | reason
+kesimpulan | conclusion | | in conclusion = sebagai kesimpulan
+sudutpandang | point of view | | juga: perspective
+membuktikan | to prove
+# ---------- C1: ekonomi
+pasar | market
+investasi | investment
+inflasi | inflation
+pertumbuhan | growth
+krisis | crisis | | jamak: crises
+keuntungan | profit
+pajak | tax
+negosiasi | negotiation
+strategi | strategy
+persaingan | competition
+# ---------- C1: ilmu
+penelitian | research | | tak terhitung: a piece of research
+hipotesis | hypothesis | | jamak: hypotheses
+analisis | analysis | | jamak: analyses
+bukti | evidence | | tak terhitung; proof = bukti mutlak
+teori | theory
+percobaan | experiment
+metode | method
+temuan | finding | | biasanya jamak: findings
+menyimpulkan | to conclude
+mengutip | to cite | | juga: to quote (kutipan langsung)
+# ---------- C1: hukum
+pemerintah | government
+pemilu | general election
+undangundang | law | | rancangan undang-undang = bill
+ham | human rights
+pengadilan | court
+demokrasi | democracy
+kebebasan | freedom | | juga: liberty
+korupsi | corruption
+warganegara | citizen
+reformasi | reform
+# ---------- C1: budaya
+karyaseni | work of art | | juga: artwork
+pameran | exhibition
+sastra | literature
+tradisi | tradition
+warisan | cultural heritage
+penonton | audience
+kritikus | critic
+inspirasi | inspiration
+keberagaman | diversity
+ekspresi | to express
+# ---------- C2: abstrak
+kesadaran | consciousness | | kesadaran akan sesuatu: awareness
+keadilan | justice
+identitas | identity
+nilai | value | | nilai-nilai moral = moral values
+makna | meaning
+etika | ethics
+paradoks | paradox
+prasangka | prejudice
+kebijaksanaan | wisdom
+keberadaan | existence
+# ---------- C2: formal
+sehubungan | with regard to | | juga: further to (surat)
+denganhormat | Dear Sir or Madam | | pembuka surat resmi
+demikian | Yours faithfully | | penutup bila nama penerima tidak diketahui; jika diketahui: Yours sincerely
+terlampir | attached | | Please find attached…
+sesuai | in accordance with
+mempertimbangkan | to take into consideration
+menindaklanjuti | to follow up (on)
+mengusulkan | to propose
+kesepakatan | agreement
+delegasi | delegation
+# ---------- C2: wacana
+menegaskan | to assert
+menyiratkan | to imply
+mengakui | to acknowledge | | mengakui kesalahan: admit
+membantah | to refute | | menyangkal: deny
+menyoroti | to highlight
+konteks | context
+nuansa | nuance
+ironi | irony
+retorika | rhetoric
+implikasi | implication
+# ---------- C2: kiasan
+peribahasa | proverb
+kiasan | figure of speech
+perumpamaan | simile | | metafora: metaphor
+sindiran | sarcasm
+pepatah | saying
+majas | figurative language
+amanat | moral (of a story)
+harfiah | literal
+tersirat | implicit
+tersurat | explicit
 `,
   phrases: `
 s1 | How are you?
@@ -237,6 +369,54 @@ r1 | When I was a child, I lived in a village.
 r2 | I have never been on a plane.
 r3 | Next year I will study abroad.
 r4 | If I have time, I want to learn another language.
+kr1 | I would like to apply for this position.
+kr2 | When is the deadline for this project?
+kr3 | Could we reschedule the meeting?
+kr4 | I'm responsible for the marketing team.
+md1 | Where does this news come from?
+md2 | Don't spread information that hasn't been checked.
+md3 | This app collects too much data.
+md4 | Artificial intelligence is changing the way we work.
+lg1 | We need to cut down on plastic waste.
+lg2 | Climate change affects everyone.
+lg3 | The government needs a better energy policy.
+lg4 | I volunteer every month.
+ds1 | In my view, there is another reason.
+ds2 | Even so, I still disagree.
+ds3 | Therefore, we need evidence.
+ds4 | What is the conclusion of this discussion?
+ek1 | Inflation this year is higher than expected.
+ek2 | The company is investing in Southeast Asia.
+ek3 | The negotiations took longer than anticipated.
+ek4 | Competition in this market is fierce.
+il1 | The results of this study support our hypothesis.
+il2 | We need more evidence.
+il3 | The method is described in the second section.
+il4 | These findings need to be re-examined.
+hk1 | Every citizen has the right to vote.
+hk2 | The new law has drawn a lot of criticism.
+hk3 | The court ruled on the case yesterday.
+hk4 | Freedom of the press is a pillar of democracy.
+bd1 | This exhibition showcases the work of young artists.
+bd2 | This tradition has been passed down from generation to generation.
+bd3 | Critics praised the novel.
+bd4 | Diversity is our strength.
+ab1 | What do you think is the meaning of life?
+ab2 | Justice does not always mean equality.
+ab3 | Our identity is shaped by our experiences.
+ab4 | Prejudice often stems from ignorance.
+fm1 | Dear Sir or Madam, we would like to inform you of the following.
+fm2 | With regard to your letter, we would like to propose a meeting.
+fm3 | Please find the requested documents attached.
+fm4 | We will follow up on this agreement as soon as possible.
+wc1 | The author implies that the policy has failed.
+wc2 | We need to look at the context first.
+wc3 | He admitted his mistake but denied the accusation.
+wc4 | Ironically, the solution only created new problems.
+ks1 | Little strokes fell great oaks. | | padanan: sedikit demi sedikit, lama-lama menjadi bukit
+ks2 | There's a snake in the grass. | | ada maksud tersembunyi
+ks3 | Empty vessels make the most noise. | | padanan: air beriak tanda tak dalam
+ks4 | There's no use crying over spilt milk. | | padanan: nasi sudah menjadi bubur
 `,
   alphabet: {
     title: "Alfabet dan bunyi",

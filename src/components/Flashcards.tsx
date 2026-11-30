@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { RotateCcw, Volume2 } from "lucide-react";
-import { concepts, languages, units, getLanguage } from "@/data";
+import { concepts, languages, getLanguage } from "@/data";
+import { unitsFor } from "@/data/curriculum";
 import { BOX_DAYS, getProgress, reviewCard, useProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
@@ -257,7 +258,7 @@ export function Flashcards() {
             }}
           >
             <option value="semua">Semua unit</option>
-            {units.map((u) => (
+            {unitsFor(lang.slug).map((u) => (
               <option key={u.id} value={u.id}>
                 {u.title}
               </option>

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { BookOpenText, Brush, Clapperboard, Compass, ListOrdered, Route, Type } from "lucide-react";
-import { units } from "@/data/curriculum";
+import { unitsFor } from "@/data/curriculum";
 import { PASS, useProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
 import type { LangMeta } from "@/lib/currentLang";
@@ -18,6 +18,7 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
   const path = usePathname() ?? "";
   const progress = useProgress();
   const base = `/bahasa/${lang.slug}/`;
+  const units = unitsFor(lang.slug);
   const rest = path.startsWith(base) ? path.slice(base.length).replace(/\/$/, "") : "";
   const unitIdx = units.findIndex((u) => u.id === rest.split("/")[0]);
   const done = units.filter((u) => (progress.done[lang.slug]?.[u.id] ?? 0) >= PASS).length;

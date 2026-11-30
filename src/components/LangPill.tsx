@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, ChevronDown, Play } from "lucide-react";
 import { setCurrentLang, slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 import { PASS, useProgress } from "@/lib/progress";
-import { units } from "@/data/curriculum";
+import { unitsFor } from "@/data/curriculum";
 import { themeFor } from "@/data/themes";
 import { Flag } from "@/components/Flag";
 import { UnitIcon } from "@/components/UnitIcon";
@@ -51,7 +51,11 @@ export function LangPill({ langs }: { langs: LangMeta[] }) {
   }, [open]);
 
   const passed = (s: string) => Object.values(progress.done[s] ?? {}).filter((x) => x >= PASS).length;
-  const nextUnit = (s: string) => units.find((u) => (progress.done[s]?.[u.id] ?? 0) < PASS) ?? units[units.length - 1];
+  const nextUnit = (s: string) => {
+    const us = unitsFor(s);
+    return us.find((u) => (progress.done[s]?.[u.id] ?? 0) < PASS) ?? us[us.length - 1];
+  };
+  const units = unitsFor(lang?.slug);
 
   if (!mounted) return <div className="lang-pill-slot" aria-hidden />;
 
@@ -109,7 +113,7 @@ export function LangPill({ langs }: { langs: LangMeta[] }) {
                   <span className="unit-badge">
                     <UnitIcon id={nextUnit(lang.slug).id} size={16} />
                   </span>
-                  Unit {units.indexOf(nextUnit(lang.slug)) + 1}: {nextUnit(lang.slug).title}
+                  Unit {units.findIndex((u) => u.id === nextUnit(lang.slug).id) + 1}: {nextUnit(lang.slug).title}
                 </strong>
                 <span className="lang-menu-bar" aria-hidden>
                   <i style={{ width: `${pct}%` }} />
@@ -139,7 +143,7 @@ export function LangPill({ langs }: { langs: LangMeta[] }) {
                     <Flag slug={l.slug} size={30} />
                     <span className="lang-menu-name">
                       {l.name}
-                      <span className="tiny muted">{d ? `${d}/${units.length} unit` : lt.name}</span>
+                      <span className="tiny muted">{d ? `${d}/${unitsFor(l.slug).length} unit` : lt.name}</span>
                     </span>
                     {l.slug === slug && <Check size={16} aria-label="Sedang dipelajari" />}
                   </Link>

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { getLanguage, languages, unitVocab, units } from "@/data";
+import { getLanguage, languages, unitVocab } from "@/data";
+import { unitsFor } from "@/data/curriculum";
 import { readingsFor } from "@/data/readings";
 import { themeFor } from "@/data/themes";
 import { PathMap } from "@/components/path/PathMap";
@@ -34,8 +35,10 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
   if (!l) notFound();
   const t = themeFor(l.slug);
   const stories = readingsFor(l.slug, l.name);
-  // Cerita A2 setelah unit 12, cerita B1 setelah unit terakhir.
-  const storyAfter = [11, units.length - 1];
+  const units = unitsFor(l.slug);
+  const top = units[units.length - 1].level;
+  // Cerita A2 setelah unit 12; cerita level lain setelah unit terakhir di levelnya.
+  const storyAfter = (level: string) => (level === "A2" ? 11 : Math.max(0, units.map((u) => u.level as string).lastIndexOf(level)));
 
   return (
     <Themed slug={l.slug}>
@@ -43,7 +46,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
         <div className="path-hero">
           <div className="stack">
             <span className="path-hero-kicker">
-              Dunia {t.name} · {units.length} unit · A1 sampai B1
+              Dunia {t.name} · {units.length} unit · A1 sampai {top}
             </span>
             <div className="lang-title">
               <h1>Bahasa {l.name}</h1>
@@ -72,7 +75,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
             <PathMap
               lang={{ slug: l.slug, name: l.name, tts: l.tts, glyph: l.glyph }}
               units={units.map((u) => ({ id: u.id, title: u.title, level: u.level, words: unitVocab(l, u.id).length }))}
-              stories={stories.map((s, i) => ({ after: storyAfter[i] ?? units.length - 1, id: s.id, title: s.title, level: s.level }))}
+              stories={stories.map((s) => ({ after: storyAfter(s.level), id: s.id, title: s.title, level: s.level }))}
             />
           </Suspense>
         </div>

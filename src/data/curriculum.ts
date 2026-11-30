@@ -17,7 +17,33 @@ export const units: Unit[] = [
   { id: "perjalanan", title: "Perjalanan dan liburan", summary: "Memesan penginapan, meminta rekomendasi, dan menceritakan liburan.", level: "B1" },
   { id: "perasaan", title: "Perasaan dan pendapat", summary: "Mengungkapkan perasaan, setuju atau tidak, dan membandingkan.", level: "B1" },
   { id: "cerita", title: "Cerita masa lalu dan rencana", summary: "Menceritakan pengalaman, kebiasaan dulu, dan rencana ke depan.", level: "B1" },
+  // Tingkat lanjut. Hanya muncul di bahasa yang datanya sudah lengkap (lihat LEVELS_READY).
+  { id: "karier", title: "Karier dan dunia kerja", summary: "Melamar kerja, rapat, tenggat, dan tanggung jawab di kantor.", level: "B2" },
+  { id: "media", title: "Media dan teknologi", summary: "Berita, privasi data, aplikasi, dan kecerdasan buatan.", level: "B2" },
+  { id: "lingkungan", title: "Lingkungan dan masyarakat", summary: "Perubahan iklim, energi, sampah, dan kebijakan publik.", level: "B2" },
+  { id: "diskusi", title: "Diskusi dan argumen", summary: "Kata penghubung untuk berpendapat, membantah, dan menyimpulkan.", level: "B2" },
+  { id: "ekonomi", title: "Ekonomi dan bisnis", summary: "Pasar, investasi, inflasi, negosiasi, dan persaingan.", level: "C1" },
+  { id: "ilmu", title: "Sains dan dunia akademik", summary: "Penelitian, hipotesis, bukti, metode, dan temuan.", level: "C1" },
+  { id: "hukum", title: "Politik dan hukum", summary: "Pemerintahan, undang-undang, hak, dan demokrasi.", level: "C1" },
+  { id: "budaya", title: "Seni dan budaya", summary: "Karya seni, sastra, tradisi, dan keberagaman.", level: "C1" },
+  { id: "abstrak", title: "Gagasan abstrak", summary: "Keadilan, identitas, makna, etika, dan kebijaksanaan.", level: "C2" },
+  { id: "formal", title: "Bahasa formal dan surat resmi", summary: "Ungkapan baku untuk surat, rapat resmi, dan diplomasi.", level: "C2" },
+  { id: "wacana", title: "Wacana dan retorika", summary: "Menegaskan, menyiratkan, membantah, dan membaca nuansa.", level: "C2" },
+  { id: "kiasan", title: "Peribahasa dan kiasan", summary: "Peribahasa, perumpamaan, dan makna yang tidak harfiah.", level: "C2" },
 ];
+
+/** Level lanjut yang datanya sudah lengkap per bahasa. Diisi bertahap. */
+export const LEVELS_READY: Record<string, ("B2" | "C1" | "C2")[]> = {
+  inggris: ["B2", "C1", "C2"],
+};
+
+const CORE_LEVELS = new Set(["A1", "A2", "B1"]);
+
+/** Unit yang tersedia untuk satu bahasa: inti A1–B1, ditambah level lanjut yang sudah siap. */
+export function unitsFor(slug: string | undefined): Unit[] {
+  const ready = new Set<string>(slug ? (LEVELS_READY[slug] ?? []) : []);
+  return units.filter((u) => CORE_LEVELS.has(u.level) || ready.has(u.level));
+}
 
 const c = (unit: Concept["unit"], pos: string, list: [string, string][]): Concept[] =>
   list.map(([id, word]) => ({ id, word, pos, unit }));
@@ -257,6 +283,174 @@ export const concepts: Concept[] = [
     ["mulai", "mulai"],
     ["selesai", "selesai"],
   ]),
+
+  /* ---------- B2 ---------- */
+  ...c("karier", "nomina", [
+    ["wawancara", "wawancara"],
+    ["gaji", "gaji"],
+    ["rapat", "rapat"],
+    ["tenggat", "tenggat waktu"],
+    ["rekankerja", "rekan kerja"],
+    ["tanggungjawab", "tanggung jawab"],
+    ["kontrak", "kontrak"],
+    ["pengalamankerja", "pengalaman kerja"],
+  ]),
+  ...c("karier", "verba", [
+    ["melamar", "melamar (pekerjaan)"],
+    ["mengundurkan", "mengundurkan diri"],
+  ]),
+  ...c("media", "nomina", [
+    ["berita", "berita"],
+    ["internet", "internet"],
+    ["data", "data"],
+    ["privasi", "privasi"],
+    ["aplikasi", "aplikasi"],
+    ["iklan", "iklan"],
+    ["sumber", "sumber (informasi)"],
+    ["ai", "kecerdasan buatan"],
+  ]),
+  ...c("media", "verba", [
+    ["mengunduh", "mengunduh"],
+    ["menyebarkan", "menyebarkan"],
+  ]),
+  ...c("lingkungan", "nomina", [
+    ["polusi", "polusi"],
+    ["iklim", "perubahan iklim"],
+    ["energi", "energi terbarukan"],
+    ["sampah", "sampah"],
+    ["penduduk", "penduduk"],
+    ["kebijakan", "kebijakan"],
+    ["sukarelawan", "sukarelawan"],
+  ]),
+  ...c("lingkungan", "verba", [
+    ["daurulang", "mendaur ulang"],
+    ["menghemat", "menghemat"],
+    ["melindungi", "melindungi"],
+  ]),
+  ...c("diskusi", "penghubung", [
+    ["namun", "namun"],
+    ["olehkarena", "oleh karena itu"],
+    ["selainitu", "selain itu"],
+    ["meskipun", "meskipun"],
+    ["menurutsaya", "menurut saya"],
+    ["sebaliknya", "sebaliknya"],
+  ]),
+  ...c("diskusi", "nomina", [
+    ["alasan", "alasan"],
+    ["kesimpulan", "kesimpulan"],
+    ["sudutpandang", "sudut pandang"],
+  ]),
+  ...c("diskusi", "verba", [["membuktikan", "membuktikan"]]),
+
+  /* ---------- C1 ---------- */
+  ...c("ekonomi", "nomina", [
+    ["pasar", "pasar (ekonomi)"],
+    ["investasi", "investasi"],
+    ["inflasi", "inflasi"],
+    ["pertumbuhan", "pertumbuhan"],
+    ["krisis", "krisis"],
+    ["keuntungan", "keuntungan"],
+    ["pajak", "pajak"],
+    ["negosiasi", "negosiasi"],
+    ["strategi", "strategi"],
+    ["persaingan", "persaingan"],
+  ]),
+  ...c("ilmu", "nomina", [
+    ["penelitian", "penelitian"],
+    ["hipotesis", "hipotesis"],
+    ["analisis", "analisis"],
+    ["bukti", "bukti"],
+    ["teori", "teori"],
+    ["percobaan", "percobaan"],
+    ["metode", "metode"],
+    ["temuan", "temuan"],
+  ]),
+  ...c("ilmu", "verba", [
+    ["menyimpulkan", "menyimpulkan"],
+    ["mengutip", "mengutip"],
+  ]),
+  ...c("hukum", "nomina", [
+    ["pemerintah", "pemerintah"],
+    ["pemilu", "pemilihan umum"],
+    ["undangundang", "undang-undang"],
+    ["ham", "hak asasi manusia"],
+    ["pengadilan", "pengadilan"],
+    ["demokrasi", "demokrasi"],
+    ["kebebasan", "kebebasan"],
+    ["korupsi", "korupsi"],
+    ["warganegara", "warga negara"],
+    ["reformasi", "reformasi"],
+  ]),
+  ...c("budaya", "nomina", [
+    ["karyaseni", "karya seni"],
+    ["pameran", "pameran"],
+    ["sastra", "sastra"],
+    ["tradisi", "tradisi"],
+    ["warisan", "warisan budaya"],
+    ["penonton", "penonton"],
+    ["kritikus", "kritikus"],
+    ["inspirasi", "inspirasi"],
+    ["keberagaman", "keberagaman"],
+  ]),
+  ...c("budaya", "verba", [["ekspresi", "mengekspresikan"]]),
+
+  /* ---------- C2 ---------- */
+  ...c("abstrak", "nomina", [
+    ["kesadaran", "kesadaran"],
+    ["keadilan", "keadilan"],
+    ["identitas", "identitas"],
+    ["nilai", "nilai (moral)"],
+    ["makna", "makna"],
+    ["etika", "etika"],
+    ["paradoks", "paradoks"],
+    ["prasangka", "prasangka"],
+    ["kebijaksanaan", "kebijaksanaan"],
+    ["keberadaan", "keberadaan (eksistensi)"],
+  ]),
+  ...c("formal", "ungkapan", [
+    ["sehubungan", "sehubungan dengan"],
+    ["denganhormat", "dengan hormat"],
+    ["demikian", "demikian (penutup surat)"],
+    ["terlampir", "terlampir"],
+    ["sesuai", "sesuai dengan"],
+  ]),
+  ...c("formal", "verba", [
+    ["mempertimbangkan", "mempertimbangkan"],
+    ["menindaklanjuti", "menindaklanjuti"],
+    ["mengusulkan", "mengusulkan"],
+  ]),
+  ...c("formal", "nomina", [
+    ["kesepakatan", "kesepakatan"],
+    ["delegasi", "delegasi"],
+  ]),
+  ...c("wacana", "verba", [
+    ["menegaskan", "menegaskan"],
+    ["menyiratkan", "menyiratkan"],
+    ["mengakui", "mengakui"],
+    ["membantah", "membantah"],
+    ["menyoroti", "menyoroti"],
+  ]),
+  ...c("wacana", "nomina", [
+    ["konteks", "konteks"],
+    ["nuansa", "nuansa"],
+    ["ironi", "ironi"],
+    ["retorika", "retorika"],
+    ["implikasi", "implikasi"],
+  ]),
+  ...c("kiasan", "nomina", [
+    ["peribahasa", "peribahasa"],
+    ["kiasan", "kiasan"],
+    ["perumpamaan", "perumpamaan"],
+    ["sindiran", "sindiran"],
+    ["pepatah", "pepatah"],
+    ["majas", "gaya bahasa"],
+    ["amanat", "pesan moral"],
+  ]),
+  ...c("kiasan", "adjektiva", [
+    ["harfiah", "harfiah"],
+    ["tersirat", "tersirat"],
+    ["tersurat", "tersurat"],
+  ]),
 ];
 
 const p = (unit: PhraseConcept["unit"], list: [string, string][]): PhraseConcept[] =>
@@ -353,6 +547,79 @@ export const phraseConcepts: PhraseConcept[] = [
     ["r2", "Saya belum pernah naik pesawat."],
     ["r3", "Tahun depan saya akan kuliah di luar negeri."],
     ["r4", "Kalau ada waktu, saya ingin belajar bahasa lain."],
+  ]),
+  ...p("karier", [
+    ["kr1", "Saya ingin melamar posisi ini."],
+    ["kr2", "Kapan tenggat waktu proyek ini?"],
+    ["kr3", "Bisakah kita menjadwalkan ulang rapatnya?"],
+    ["kr4", "Saya bertanggung jawab atas tim pemasaran."],
+  ]),
+  ...p("media", [
+    ["md1", "Dari mana sumber berita ini?"],
+    ["md2", "Jangan menyebarkan informasi yang belum diperiksa."],
+    ["md3", "Aplikasi ini mengumpulkan terlalu banyak data."],
+    ["md4", "Kecerdasan buatan mengubah cara kita bekerja."],
+  ]),
+  ...p("lingkungan", [
+    ["lg1", "Kita harus mengurangi sampah plastik."],
+    ["lg2", "Perubahan iklim memengaruhi semua orang."],
+    ["lg3", "Pemerintah perlu kebijakan energi yang lebih baik."],
+    ["lg4", "Saya menjadi sukarelawan setiap bulan."],
+  ]),
+  ...p("diskusi", [
+    ["ds1", "Menurut saya, ada alasan lain."],
+    ["ds2", "Meskipun begitu, saya tetap tidak setuju."],
+    ["ds3", "Oleh karena itu, kita memerlukan bukti."],
+    ["ds4", "Apa kesimpulan dari diskusi ini?"],
+  ]),
+  ...p("ekonomi", [
+    ["ek1", "Inflasi tahun ini lebih tinggi dari perkiraan."],
+    ["ek2", "Perusahaan itu berinvestasi di Asia Tenggara."],
+    ["ek3", "Negosiasinya berlangsung lebih lama dari dugaan."],
+    ["ek4", "Persaingan di pasar ini sangat ketat."],
+  ]),
+  ...p("ilmu", [
+    ["il1", "Hasil penelitian ini mendukung hipotesis kami."],
+    ["il2", "Kita memerlukan lebih banyak bukti."],
+    ["il3", "Metodenya dijelaskan di bagian kedua."],
+    ["il4", "Temuan ini perlu dikaji ulang."],
+  ]),
+  ...p("hukum", [
+    ["hk1", "Setiap warga negara berhak memilih."],
+    ["hk2", "Undang-undang baru itu menuai banyak kritik."],
+    ["hk3", "Pengadilan memutuskan perkara itu kemarin."],
+    ["hk4", "Kebebasan pers adalah pilar demokrasi."],
+  ]),
+  ...p("budaya", [
+    ["bd1", "Pameran ini menampilkan karya seniman muda."],
+    ["bd2", "Tradisi ini diwariskan turun-temurun."],
+    ["bd3", "Para kritikus memuji novel itu."],
+    ["bd4", "Keberagaman adalah kekayaan kita."],
+  ]),
+  ...p("abstrak", [
+    ["ab1", "Apa makna hidup menurutmu?"],
+    ["ab2", "Keadilan tidak selalu berarti kesamaan."],
+    ["ab3", "Identitas kita dibentuk oleh pengalaman."],
+    ["ab4", "Prasangka sering lahir dari ketidaktahuan."],
+  ]),
+  ...p("formal", [
+    ["fm1", "Dengan hormat, kami ingin menyampaikan hal berikut."],
+    ["fm2", "Sehubungan dengan surat Anda, kami mengusulkan sebuah pertemuan."],
+    ["fm3", "Dokumen yang diminta kami lampirkan."],
+    ["fm4", "Kami akan menindaklanjuti kesepakatan ini secepatnya."],
+  ]),
+  ...p("wacana", [
+    ["wc1", "Penulis menyiratkan bahwa kebijakan itu gagal."],
+    ["wc2", "Kita harus melihat konteksnya terlebih dahulu."],
+    ["wc3", "Ia mengakui kesalahannya, tetapi membantah tuduhan itu."],
+    ["wc4", "Ironisnya, solusi itu justru menimbulkan masalah baru."],
+  ]),
+  // Peribahasa: setiap bahasa memakai padanan peribahasanya sendiri.
+  ...p("kiasan", [
+    ["ks1", "Sedikit demi sedikit, lama-lama menjadi bukit."],
+    ["ks2", "Ada udang di balik batu."],
+    ["ks3", "Air beriak tanda tak dalam."],
+    ["ks4", "Nasi sudah menjadi bubur."],
   ]),
 ];
 

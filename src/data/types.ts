@@ -14,13 +14,25 @@ export type UnitId =
   | "hobi"
   | "perjalanan"
   | "perasaan"
-  | "cerita";
+  | "cerita"
+  | "karier"
+  | "media"
+  | "lingkungan"
+  | "diskusi"
+  | "ekonomi"
+  | "ilmu"
+  | "hukum"
+  | "budaya"
+  | "abstrak"
+  | "formal"
+  | "wacana"
+  | "kiasan";
 
 export interface Unit {
   id: UnitId;
   title: string;
   summary: string;
-  level: "A1" | "A2" | "B1";
+  level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 }
 
 export interface Concept {

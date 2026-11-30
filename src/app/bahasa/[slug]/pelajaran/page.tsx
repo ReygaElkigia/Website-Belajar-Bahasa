@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { getLanguage, languages, unitPhrases, unitVocab, units } from "@/data";
+import { getLanguage, languages, unitPhrases, unitVocab } from "@/data";
+import { unitsFor } from "@/data/curriculum";
 import { LessonRunner } from "@/components/lesson/LessonRunner";
 import { Themed } from "@/components/anime/Themed";
 import type { UnitPack } from "@/lib/lessons";
@@ -22,7 +23,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
   const { slug } = await params;
   const l = getLanguage(slug);
   if (!l) notFound();
-  const packs: UnitPack[] = units.map((u) => ({
+  const packs: UnitPack[] = unitsFor(l.slug).map((u) => ({
     id: u.id,
     title: u.title,
     level: u.level,

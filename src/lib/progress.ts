@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { BADGES, XP, levelInfo, type BadgeFacts } from "@/data/gamify";
-import { units } from "@/data/curriculum";
+import { unitsFor } from "@/data/curriculum";
 
 /**
  * Progres belajar disimpan di perangkat pengguna (localStorage).
@@ -160,10 +160,11 @@ function withToday(s: ProgressState): ProgressState {
 export function badgeFacts(s: ProgressState): BadgeFacts {
   const langs = Object.keys(s.done);
   const passed = langs.map((l) => Object.values(s.done[l]).filter((x) => x >= PASS).length);
+  const full = langs.some((l) => unitsFor(l).every((u) => (s.done[l]?.[u.id] ?? 0) >= PASS));
   return {
     unitsPassed: passed.reduce((a, b) => a + b, 0),
     languagesWithUnit: passed.filter((n) => n > 0).length,
-    fullLanguage: passed.some((n) => n >= units.length),
+    fullLanguage: full,
     perfectUnit: langs.some((l) => Object.values(s.done[l]).some((x) => x >= 100)),
     wordsLearned: Object.keys(s.cards).reduce((n, l) => n + learnedCount(s, l), 0),
     cardsReviewed: s.reviews,

@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { concepts, languages, units } from "@/data";
+import { concepts, languages } from "@/data";
+import { unitsFor } from "@/data/curriculum";
 import { PASS, learnedCount, resetProgress, setGoal, streak, today, useProgress } from "@/lib/progress";
 import { BADGES, GOALS, levelInfo } from "@/data/gamify";
 import { Mascot } from "./mascot/Mascot";
@@ -178,10 +179,10 @@ export function ProgressView() {
                       <td>
                         <div className="row" style={{ flexWrap: "nowrap" }}>
                           <div className="bar" style={{ flex: 1, minWidth: 80 }}>
-                            <i style={{ width: `${(done / units.length) * 100}%` }} />
+                            <i style={{ width: `${(done / unitsFor(l.slug).length) * 100}%` }} />
                           </div>
                           <span className="tiny" style={{ whiteSpace: "nowrap" }}>
-                            {done} / {units.length}
+                            {done} / {unitsFor(l.slug).length}
                           </span>
                         </div>
                       </td>

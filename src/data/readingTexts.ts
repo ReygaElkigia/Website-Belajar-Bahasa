@@ -4,7 +4,7 @@
  * Dimas laki-laki dan Rina perempuan; bentuk kata mengikuti itu.
  */
 
-export const readingTexts: Record<string, { city: string; dimas: string; rina: string }> = {
+export const readingTexts: Record<string, { city: string; dimas: string; rina: string; sari?: string; kota?: string; bahasa?: string }> = {
   inggris: {
     city: "London",
     dimas: `
@@ -26,6 +26,39 @@ In Rina's opinion, the food at the market was the best.
 Every evening, she wrote about her experiences in her diary.
 Before going home, she bought souvenirs for her family.
 She will go back next year, so now she studies English every day.`,
+    sari: `
+Last month, Sari applied for a data analyst position at a tech company in London.
+Her application was accepted, and she was invited to an interview on Monday.
+The interviewer asked why she wanted to leave her current job.
+Sari replied that she was looking for greater responsibility and room to grow.
+Then she was asked to describe a project that had failed.
+Although she was nervous, she admitted her mistake and explained what she had learned.
+A week later, the company told her that the position had been filled by someone else.
+However, they offered her a six-month contract in another team.
+If she hadn't been honest about her failure, she might not have received that offer.
+Sari accepted the offer and now sees the interview as a valuable experience.`,
+    kota: `
+Since remote work became the norm, many office buildings in central London have been left half-empty.
+For the owners of nearby restaurants and shops, the decline in office workers has meant the loss of much of their income.
+What is often overlooked, however, is the opportunity this change presents.
+Several cities have converted empty offices into flats, bringing residents back to the city centre.
+Such policies are admittedly expensive and require changes to building regulations.
+Moreover, not every building is suitable for conversion into housing.
+Critics argue that the government should be encouraging workers to return to the office.
+Forcing people back into old patterns, however, hardly seems a long-term solution.
+What is needed is urban planning that combines housing, work and public space.
+Only then will city centres survive in an era of more flexible work.`,
+    bahasa: `
+People often say that learning a new language means gaining a new soul.
+It is a beautiful phrase, but perhaps a little too simple.
+After ten years in London, I began to dream in English.
+Yet every time I call my mother, certain words suddenly feel foreign on my tongue.
+Rarely did I realise how closely language is bound to memory until those memories began to fade.
+My second language gave me the freedom to be someone different: more direct, at times braver.
+That freedom, however, came at a price: a distance slowly growing from the language of my childhood.
+Perhaps identity is not something we possess, but something we keep translating.
+Between two languages there is a space that belongs entirely to neither.
+It is in that space that I have, at last, learned to feel at home.`,
   },
 
   jepang: {

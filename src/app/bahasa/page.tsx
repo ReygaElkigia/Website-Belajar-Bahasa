@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { LanguageIndex } from "@/components/LanguageIndex";
 import { WorldPicker } from "@/components/WorldPicker";
-import { onlineLanguages, units } from "@/data";
+import { onlineLanguages } from "@/data";
+import { unitsFor } from "@/data/curriculum";
 import { languageSummaries } from "@/lib/summaries";
 import { LESSONS_PER_UNIT } from "@/lib/lessons";
 
@@ -16,8 +17,8 @@ export default function LanguagesPage() {
     <>
       <WorldPicker
         items={items.map((l) => ({ slug: l.slug, name: l.name, native: l.native, tts: l.tts, challengeLabel: l.challengeLabel }))}
-        units={units.length}
-        lessons={units.length * LESSONS_PER_UNIT}
+        units={unitsFor(undefined).length}
+        lessons={unitsFor(undefined).length * LESSONS_PER_UNIT}
       />
       <section className="section" id="daftar">
         <div className="wrap">
@@ -25,7 +26,7 @@ export default function LanguagesPage() {
             <h2>Semua bahasa</h2>
             <p className="muted">Bandingkan aksara, jumlah penutur, dan tingkat tantangannya.</p>
           </div>
-          <LanguageIndex items={items} totalUnits={units.length} withFilter />
+          <LanguageIndex items={items} totalUnits={unitsFor(undefined).length} withFilter />
           <p className="small muted mt-6">
             Mencari bahasa lain, seperti Belanda, Turki, atau Vietnam? Kamus Tutur bisa menerjemahkan online ke {onlineLanguages.length} bahasa
             sambil kurikulumnya kami tambah.

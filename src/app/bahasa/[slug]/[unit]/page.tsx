@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { concepts, getLanguage, languages, unitById, unitPhrases, unitVocab, units } from "@/data";
+import { concepts, getLanguage, languages, unitById, unitPhrases, unitVocab } from "@/data";
+import { unitsFor } from "@/data/curriculum";
 import { Quiz, type QuizItem } from "@/components/Quiz";
 import { SpeakButton } from "@/components/Speak";
 import { TermView } from "@/components/Term";
@@ -16,7 +17,7 @@ import { Flag } from "@/components/Flag";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return languages.flatMap((l) => units.map((u) => ({ slug: l.slug, unit: u.id })));
+  return languages.flatMap((l) => unitsFor(l.slug).map((u) => ({ slug: l.slug, unit: u.id })));
 }
 
 type Params = Promise<{ slug: string; unit: string }>;
@@ -37,6 +38,7 @@ export default async function UnitPage({ params }: { params: Params }) {
   const l = getLanguage(slug);
   const u = unitById[unit];
   if (!l || !u) notFound();
+  const units = unitsFor(l.slug);
 
   const idx = units.findIndex((x) => x.id === u.id);
   const next = units[idx + 1];

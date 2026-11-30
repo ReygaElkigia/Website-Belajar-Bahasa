@@ -18,8 +18,8 @@ export interface ReadingQuestion {
 }
 
 export interface Reading {
-  id: "dimas" | "rina";
-  level: "A2" | "B1";
+  id: "dimas" | "rina" | "sari" | "kota" | "bahasa";
+  level: "A2" | "B1" | "B2" | "C1" | "C2";
   title: string;
   summary: string;
   focus: string[];
@@ -88,13 +88,91 @@ const STORIES: Story[] = [
       { q: "Mengapa sekarang Rina belajar setiap hari?", options: ["Karena ada ujian", "Karena dia akan kembali tahun depan", "Karena disuruh nenek itu", "Karena dia pindah kerja"], answer: 1, line: 10 },
     ],
   },
+  {
+    id: "sari",
+    level: "B2",
+    title: "Wawancara kerja Sari",
+    summary: "Sari melamar pekerjaan di perusahaan teknologi, menghadapi pertanyaan sulit, dan belajar dari hasilnya.",
+    focus: ["Kalimat pasif", "Kalimat tidak langsung", "Pengandaian tentang masa lalu", "Kosakata dunia kerja"],
+    lines: [
+      "Bulan lalu, Sari melamar posisi analis data di sebuah perusahaan teknologi di {kota}.",
+      "Lamarannya diterima, dan dia diundang ke wawancara pada hari Senin.",
+      "Pewawancara bertanya mengapa dia ingin meninggalkan pekerjaannya yang sekarang.",
+      "Sari menjawab bahwa dia mencari tanggung jawab yang lebih besar dan kesempatan untuk berkembang.",
+      "Kemudian dia diminta menjelaskan sebuah proyek yang gagal.",
+      "Meskipun gugup, dia mengakui kesalahannya dan menjelaskan apa yang telah dia pelajari.",
+      "Seminggu kemudian, perusahaan itu memberi tahu bahwa posisi tersebut telah diisi orang lain.",
+      "Namun, mereka menawarinya kontrak enam bulan di tim lain.",
+      "Seandainya dia tidak jujur tentang kegagalannya, mungkin dia tidak akan mendapat tawaran itu.",
+      "Sari menerima tawaran itu dan sekarang menganggap wawancara tersebut sebagai pengalaman berharga.",
+    ],
+    questions: [
+      { q: "Posisi apa yang dilamar Sari?", options: ["Analis data", "Manajer pemasaran", "Guru bahasa", "Desainer grafis"], answer: 0, line: 1 },
+      { q: "Apa alasan Sari ingin pindah kerja?", options: ["Gajinya terlalu kecil", "Mencari tanggung jawab lebih besar dan kesempatan berkembang", "Kantornya terlalu jauh", "Rekan kerjanya tidak ramah"], answer: 1, line: 4 },
+      { q: "Bagaimana Sari menjawab pertanyaan tentang proyek yang gagal?", options: ["Menyalahkan atasannya", "Menolak menjawab", "Mengakui kesalahan dan menjelaskan pelajarannya", "Mengganti topik"], answer: 2, line: 6 },
+      { q: "Apa hasil wawancaranya?", options: ["Dia mendapat posisi analis data", "Dia ditolak sepenuhnya", "Dia diminta wawancara ulang", "Dia ditawari kontrak enam bulan di tim lain"], answer: 3, line: 8 },
+      { q: "Menurut teks, mengapa Sari mendapat tawaran itu?", options: ["Karena dia jujur tentang kegagalannya", "Karena dia kenal direkturnya", "Karena tidak ada pelamar lain", "Karena dia meminta gaji rendah"], answer: 0, line: 9 },
+    ],
+  },
+  {
+    id: "kota",
+    level: "C1",
+    title: "Kota setelah kantor kosong",
+    summary: "Artikel opini tentang bagaimana kerja jarak jauh mengubah pusat kota, dan mengapa jawabannya tidak sederhana.",
+    focus: ["Nominalisasi", "Kalimat cleft untuk penekanan", "Penghubung argumen", "Kosakata ekonomi dan kebijakan"],
+    lines: [
+      "Sejak kerja jarak jauh menjadi hal biasa, banyak gedung perkantoran di pusat {kota} setengah kosong.",
+      "Bagi pemilik restoran dan toko di sekitarnya, penurunan jumlah pekerja kantor berarti hilangnya sebagian besar pendapatan.",
+      "Namun, yang sering luput dari perhatian adalah peluang yang muncul dari perubahan ini.",
+      "Beberapa kota telah mengubah gedung kantor yang kosong menjadi apartemen, sehingga pusat kota kembali dihuni.",
+      "Kebijakan semacam ini memang mahal dan memerlukan perubahan aturan bangunan.",
+      "Selain itu, tidak semua gedung cocok diubah menjadi tempat tinggal.",
+      "Para kritikus berpendapat bahwa pemerintah seharusnya mendorong pekerja kembali ke kantor.",
+      "Akan tetapi, memaksa orang kembali ke pola lama tampaknya bukan solusi jangka panjang.",
+      "Yang dibutuhkan adalah perencanaan kota yang menggabungkan tempat tinggal, kerja, dan ruang publik.",
+      "Hanya dengan cara itulah pusat kota bisa bertahan di era kerja yang lebih fleksibel.",
+    ],
+    questions: [
+      { q: "Apa dampak kerja jarak jauh bagi toko dan restoran di pusat kota?", options: ["Pendapatan mereka menurun", "Pelanggan mereka bertambah", "Mereka pindah ke pinggiran", "Tidak ada dampak"], answer: 0, line: 2 },
+      { q: "Peluang apa yang disebut penulis?", options: ["Membangun lebih banyak kantor", "Mengubah kantor kosong menjadi apartemen", "Menutup pusat kota", "Menaikkan sewa kantor"], answer: 1, line: 4 },
+      { q: "Apa kelemahan kebijakan itu menurut teks?", options: ["Tidak ada yang mau tinggal di pusat kota", "Melanggar hukum", "Mahal dan butuh perubahan aturan bangunan", "Membuat kemacetan"], answer: 2, line: 5 },
+      { q: "Bagaimana sikap penulis terhadap usul memaksa pekerja kembali ke kantor?", options: ["Sangat setuju", "Tidak berpendapat", "Menganggapnya satu-satunya solusi", "Meragukannya sebagai solusi jangka panjang"], answer: 3, line: 8 },
+      { q: "Apa kesimpulan penulis?", options: ["Kota perlu perencanaan yang menggabungkan tempat tinggal, kerja, dan ruang publik", "Kerja jarak jauh harus dilarang", "Gedung kantor harus dirobohkan", "Pusat kota tidak bisa diselamatkan"], answer: 0, line: 9 },
+    ],
+  },
+  {
+    id: "bahasa",
+    level: "C2",
+    title: "Rumah dalam dua bahasa",
+    summary: "Esai reflektif tentang bahasa, identitas, dan apa yang hilang serta ditemukan saat hidup di antara dua bahasa.",
+    focus: ["Gaya esai reflektif", "Hedging dan nuansa", "Inversi dan struktur resmi", "Kosakata gagasan abstrak"],
+    lines: [
+      "Orang sering berkata bahwa belajar bahasa baru berarti mendapatkan jiwa baru.",
+      "Ungkapan itu indah, tetapi barangkali terlalu sederhana.",
+      "Setelah sepuluh tahun tinggal di {kota}, saya mulai bermimpi dalam bahasa {bahasa}.",
+      "Namun, setiap kali saya menelepon ibu saya, ada kata-kata yang tiba-tiba terasa asing di lidah.",
+      "Jarang saya sadari betapa erat bahasa terikat pada kenangan, sampai kenangan itu mulai memudar.",
+      "Bahasa kedua memberi saya kebebasan untuk menjadi orang yang berbeda: lebih lugas, kadang lebih berani.",
+      "Namun, kebebasan itu ada harganya, yaitu jarak yang perlahan tumbuh dari bahasa masa kecil saya.",
+      "Mungkin identitas bukanlah sesuatu yang kita miliki, melainkan sesuatu yang terus kita terjemahkan.",
+      "Di antara dua bahasa, ada ruang yang tidak sepenuhnya milik salah satunya.",
+      "Di ruang itulah, akhirnya, saya belajar merasa betah.",
+    ],
+    questions: [
+      { q: "Bagaimana sikap penulis terhadap ungkapan 'bahasa baru berarti jiwa baru'?", options: ["Menganggapnya indah tetapi terlalu sederhana", "Menolaknya sepenuhnya", "Menganggapnya benar mutlak", "Tidak membahasnya"], answer: 0, line: 2 },
+      { q: "Kapan penulis merasakan kata-kata bahasa ibunya terasa asing?", options: ["Saat bermimpi", "Saat menelepon ibunya", "Saat bekerja", "Saat membaca buku"], answer: 1, line: 4 },
+      { q: "Menurut penulis, apa yang diberikan bahasa kedua?", options: ["Pekerjaan yang lebih baik", "Kenangan masa kecil", "Kebebasan menjadi orang yang berbeda", "Keluarga baru"], answer: 2, line: 6 },
+      { q: "Apa 'harga' dari kebebasan itu?", options: ["Biaya kursus yang mahal", "Kehilangan pekerjaan", "Kesulitan bermimpi", "Jarak yang tumbuh dari bahasa masa kecil"], answer: 3, line: 7 },
+      { q: "Bagaimana penulis memandang identitas?", options: ["Sebagai sesuatu yang terus diterjemahkan", "Sebagai sesuatu yang tetap sejak lahir", "Sebagai hal yang tidak penting", "Sebagai milik satu bahasa saja"], answer: 0, line: 8 },
+    ],
+  },
 ];
 
 export function readingsFor(slug: string, languageName: string): Reading[] {
   const t = readingTexts[slug];
   if (!t) return [];
-  return STORIES.map((s) => {
-    const rows = t[s.id]
+  return STORIES.filter((s) => t[s.id]).map((s) => {
+    const rows = (t[s.id] as string)
       .trim()
       .split("\n")
       .map((l) => l.split("|").map((x) => x.trim()));

@@ -6,7 +6,6 @@ import {
   getLanguage,
   languages,
   unitVocab,
-  units,
 } from "@/data";
 import { ContinueButton, UnitList } from "@/components/UnitList";
 import { ChallengeMeter, formatSpeakers } from "@/components/LangMeta";
@@ -14,10 +13,12 @@ import { SpeakButton } from "@/components/Speak";
 import { VideoCard } from "@/components/VideoCard";
 import { VoiceNotice } from "@/components/VoiceNotice";
 import { examsForLang } from "@/data/exams";
+import { unitsFor } from "@/data/curriculum";
 import { OfflineSave } from "@/components/pwa/OfflineSave";
 import { PageHero, Themed } from "@/components/anime/Themed";
 import { readingsFor } from "@/data/readings";
 import { grammarB1For } from "@/data/grammarB1";
+import { ADVANCED_FOCUS, advancedGrammarLevels, grammarAdvancedFor } from "@/data/grammarAdvanced";
 import { mediaFor } from "@/data/media";
 import type { Grammar, Language } from "@/data/types";
 
@@ -37,7 +38,7 @@ export async function generateMetadata({
   if (!l) return {};
   return {
     title: `Belajar bahasa ${l.name}`,
-    description: `Belajar bahasa ${l.name} dari bahasa Indonesia: ${l.alphabet.title.toLowerCase()}, ${units.length} unit kosakata dan frasa bersuara, tata bahasa, dan video.`,
+    description: `Belajar bahasa ${l.name} dari bahasa Indonesia: ${l.alphabet.title.toLowerCase()}, ${unitsFor(l.slug).length} unit kosakata dan frasa bersuara, tata bahasa, dan video.`,
   };
 }
 
@@ -49,6 +50,7 @@ export default async function LanguagePage({
   const { slug } = await params;
   const l = getLanguage(slug);
   if (!l) notFound();
+  const units = unitsFor(l.slug);
 
   const unitItems = units.map((u) => ({
     ...u,
@@ -268,6 +270,19 @@ export default async function LanguagePage({
           </div>
         </section>
       )}
+
+      {advancedGrammarLevels(l.slug).map((lv) => (
+        <section key={lv} className="section" id={`tata-bahasa-${lv.toLowerCase()}`}>
+          <div className="wrap">
+            <div className="section-head">
+              <span className="level-chip">{lv}</span>
+              <h2>Tata bahasa {lv}</h2>
+              <p className="muted">{ADVANCED_FOCUS[lv]}</p>
+            </div>
+            <GrammarGrid items={grammarAdvancedFor(l.slug, lv)} lang={l} />
+          </div>
+        </section>
+      ))}
 
       {l.videos.length > 0 && (
         <section className="section" id="video">
