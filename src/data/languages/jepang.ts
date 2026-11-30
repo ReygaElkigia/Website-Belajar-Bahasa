@@ -308,6 +308,47 @@ amanat | 教訓 | kyōkun | きょうくん
 harfiah | 文字どおり | mojidōri | もじどおり
 tersirat | 暗黙の | anmoku no | あんもくの
 tersurat | 明示的な | meijiteki na | めいじてきな
+# ---------- C1: profesi
+diagnosis | 診断 | shindan | しんだん
+gejalapenyakit | 症状 | shōjō | しょうじょう
+resep | 処方箋 | shohōsen | しょほうせん
+operasi | 手術 | shujutsu | しゅじゅつ
+pasien | 患者 | kanja | かんじゃ
+perawat | 看護師 | kangoshi | かんごし
+daruratmedis | 救急 | kyūkyū | きゅうきゅう; UGD: 救急外来
+alergi | アレルギー | arerugī
+vaksin | ワクチン | wakuchin
+pemulihan | 回復 | kaifuku | かいふく
+perangkatlunak | ソフトウェア | sofutowea
+basisdata | データベース | dētabēsu
+jaringan | ネットワーク | nettowāku
+keamanansiber | サイバーセキュリティ | saibā sekyuriti
+katasandi | パスワード | pasuwādo
+server | サーバー | sābā
+pembaruan | アップデート | appudēto | juga: 更新 (kōshin)
+cadangan | バックアップ | bakkuappu
+komputasiawan | クラウドコンピューティング | kuraudo konpyūtingu
+memprogram | プログラミングする | puroguramingu suru
+reservasi | 予約 | yoyaku | よやく
+tamuhotel | 宿泊客 | shukuhakukyaku | しゅくはくきゃく
+resepsionis | 受付係 | uketsukegakari | meja depan: フロント
+fasilitas | 設備 | setsubi | せつび
+keluhan | 苦情 | kujō | くじょう; juga: クレーム
+rencanaperjalanan | 旅程 | ryotei | りょてい
+pemanduwisata | ツアーガイド | tsuā gaido
+paketwisata | パックツアー | pakku tsuā
+pembatalan | キャンセル | kyanseru | resmi: 取り消し
+kamarkosong | 空室 | kūshitsu | くうしつ
+pelanggan | 顧客 | kokyaku | こきゃく; sapaan: お客様
+produk | 製品 | seihin | せいひん; juga: 商品 (barang dagangan)
+penjualan | 売上 | uriage | うりあげ
+merek | ブランド | burando
+promosi | 販促 | hansoku | はんそく; juga: プロモーション
+faktur | 請求書 | seikyūsho | せいきゅうしょ
+pengiriman | 配送 | haisō | はいそう
+sasaran | 目標 | mokuhyō | もくひょう
+presentasi | プレゼン | purezen | lengkap: プレゼンテーション
+pangsapasar | 市場シェア | shijō shea | しじょうシェア
 `,
   phrases: `
 s1 | お元気ですか？ | o-genki desu ka?
@@ -417,6 +458,22 @@ ks1 | ちりも積もれば山となる。 | chiri mo tsumoreba yama to naru. | 
 ks2 | 腹に一物がある。 | hara ni ichimotsu ga aru. | menyimpan niat tersembunyi
 ks3 | 空き樽は音が高い。 | akidaru wa oto ga takai. | tong kosong berbunyi nyaring
 ks4 | 覆水盆に返らず。 | fukusui bon ni kaerazu. | air yang tumpah tak kembali ke nampan
+kd1 | 薬のアレルギーはありますか。 | kusuri no arerugī wa arimasu ka.
+kd2 | 患者さんは三日間入院する必要があります。 | kanja-san wa mikkakan nyūin suru hitsuyō ga arimasu.
+kd3 | この薬は一日二回、食後に飲んでください。 | kono kusuri wa ichinichi nikai, shokugo ni nonde kudasai.
+kd4 | 検査の結果は明日出ます。 | kensa no kekka wa ashita demasu.
+ti1 | パスワードは誰にも教えないでください。 | pasuwādo wa dare ni mo oshienaide kudasai.
+ti2 | サーバーはただいまメンテナンス中です。 | sābā wa tadaima mentenansu-chū desu.
+ti3 | 定期的にデータのバックアップを取ってください。 | teikiteki ni dēta no bakkuappu o totte kudasai.
+ti4 | このアップデートでセキュリティの脆弱性が修正されます。 | kono appudēto de sekyuriti no zeijakusei ga shūsei saremasu.
+pw1 | 二名で一部屋予約したいのですが。 | nimei de hitoheya yoyaku shitai no desu ga.
+pw2 | 朝食は付いていますか。 | chōshoku wa tsuite imasu ka.
+pw3 | ご不便をおかけして申し訳ございません。 | go-fuben o okake shite mōshiwake gozaimasen. | keigo pelayanan
+pw4 | ガイドが八時にお迎えに参ります。 | gaido ga hachiji ni o-mukae ni mairimasu.
+pm1 | お客様第一をモットーにしております。 | o-kyakusama daiichi o motto ni shite orimasu.
+pm2 | 今月の売上は10パーセント増えました。 | kongetsu no uriage wa juppāsento fuemashita.
+pm3 | 来年、新製品を発売する予定です。 | rainen, shinseihin o hatsubai suru yotei desu.
+pm4 | 請求書はメールでお送りします。 | seikyūsho wa mēru de o-okuri shimasu.
 `,
   alphabet: {
     title: "Hiragana dan katakana",

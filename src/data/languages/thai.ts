@@ -308,6 +308,47 @@ amanat | ข้อคิด | kho khit | juga: คติสอนใจ
 harfiah | ตามตัวอักษร | tam tua akson
 tersirat | โดยนัย | doi nai
 tersurat | อย่างชัดแจ้ง | yang chat chaeng
+# ---------- C1: profesi
+diagnosis | การวินิจฉัย | kan winitchai
+gejalapenyakit | อาการ | akan
+resep | ใบสั่งยา | bai sang ya
+operasi | การผ่าตัด | kan pha tat
+pasien | ผู้ป่วย | phu puai | santai: คนไข้
+perawat | พยาบาล | phayaban
+daruratmedis | ฉุกเฉิน | chuk choen | UGD: ห้องฉุกเฉิน
+alergi | ภูมิแพ้ | phum phae | alergi obat: แพ้ยา
+vaksin | วัคซีน | wakkhasin
+pemulihan | การฟื้นตัว | kan fuen tua
+perangkatlunak | ซอฟต์แวร์ | sopwae
+basisdata | ฐานข้อมูล | than khomun
+jaringan | เครือข่าย | khruea khai
+keamanansiber | ความปลอดภัยทางไซเบอร์ | khwam plot phai thang saibo
+katasandi | รหัสผ่าน | rahat phan
+server | เซิร์ฟเวอร์ | soefwoe
+pembaruan | การอัปเดต | kan apdet
+cadangan | การสำรองข้อมูล | kan samrong khomun
+komputasiawan | คลาวด์คอมพิวติง | khlao khomphiwting
+memprogram | เขียนโปรแกรม | khian prokraem
+reservasi | การจอง | kan chong
+tamuhotel | แขก | khaek | resmi: ผู้เข้าพัก
+resepsionis | พนักงานต้อนรับ | phanakngan ton rap | meja depan: แผนกต้อนรับ
+fasilitas | สิ่งอำนวยความสะดวก | sing amnuai khwam saduak
+keluhan | ข้อร้องเรียน | kho rong rian
+rencanaperjalanan | แผนการเดินทาง | phaen kan doen thang
+pemanduwisata | มัคคุเทศก์ | makkhuthet | santai: ไกด์
+paketwisata | แพ็กเกจทัวร์ | phaekket thua
+pembatalan | การยกเลิก | kan yok loek
+kamarkosong | ห้องว่าง | hong wang
+pelanggan | ลูกค้า | luk kha
+produk | ผลิตภัณฑ์ | phalittaphan | santai: สินค้า
+penjualan | ยอดขาย | yot khai
+merek | แบรนด์ | braen | juga: ยี่ห้อ
+promosi | โปรโมชั่น | promochan
+faktur | ใบแจ้งหนี้ | bai chaeng ni
+pengiriman | การจัดส่ง | kan chat song
+sasaran | เป้าหมาย | pao mai
+presentasi | การนำเสนอ | kan nam sanoe
+pangsapasar | ส่วนแบ่งตลาด | suan baeng talat
 `,
   phrases: `
 s1 | สบายดีไหม | sabai di mai?
@@ -417,6 +458,22 @@ ks1 | น้ำหยดลงหินทุกวัน หินมันย�
 ks2 | ปากหวานก้นเปรี้ยว | pak wan kon priao. | mulut manis, tetapi tindakannya tidak sesuai ucapan
 ks3 | ถังเปล่าเสียงดัง | thang plao siang dang. | tong kosong bunyinya nyaring
 ks4 | น้ำผึ้งหยดเดียว | nam phueng yot diao. | setetes madu (masalah kecil yang berbuntut besar)
+kd1 | คุณแพ้ยาอะไรไหมคะ | khun phae ya arai mai kha? | penutur pria: ครับ
+kd2 | ผู้ป่วยต้องนอนโรงพยาบาลสามวัน | phu puai tong non rongphayaban sam wan.
+kd3 | ทานยานี้วันละสองครั้งหลังอาหาร | than ya ni wan la song khrang lang ahan.
+kd4 | ผลตรวจจะออกพรุ่งนี้ | phon truat cha ok phrung ni.
+ti1 | อย่าบอกรหัสผ่านให้ใครรู้ | ya bok rahat phan hai khrai ru.
+ti2 | เซิร์ฟเวอร์กำลังปิดปรับปรุง | soefwoe kamlang pit prap prung.
+ti3 | สำรองข้อมูลเป็นประจำ | samrong khomun pen pracham.
+ti4 | การอัปเดตนี้แก้ไขช่องโหว่ด้านความปลอดภัย | kan apdet ni kaekhai chong wo dan khwam plot phai.
+pw1 | ฉันอยากจองห้องสำหรับสองคนค่ะ | chan yak chong hong samrap song khon kha. | penutur pria: ผม…ครับ
+pw2 | รวมอาหารเช้าไหมคะ | ruam ahan chao mai kha?
+pw3 | ขออภัยในความไม่สะดวก | kho aphai nai khwam mai saduak.
+pw4 | ไกด์จะไปรับคุณตอนแปดโมง | kai cha pai rap khun ton paet mong.
+pm1 | ลูกค้าคือสิ่งสำคัญที่สุดของเรา | luk kha khue sing samkhan thi sut khong rao.
+pm2 | ยอดขายเดือนนี้เพิ่มขึ้นสิบเปอร์เซ็นต์ | yot khai duean ni phoem khuen sip poesen.
+pm3 | ปีหน้าเราจะเปิดตัวผลิตภัณฑ์ใหม่ | pi na rao cha poet tua phalittaphan mai.
+pm4 | เราจะส่งใบแจ้งหนี้ทางอีเมล | rao cha song bai chaeng ni thang imel.
 `,
   alphabet: {
     title: "Aksara Thai",

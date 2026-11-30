@@ -308,6 +308,47 @@ amanat | la morale
 harfiah | littéral
 tersirat | implicite
 tersurat | explicite
+# ---------- C1: profesi
+diagnosis | le diagnostic
+gejalapenyakit | le symptôme
+resep | l'ordonnance (f)
+operasi | l'opération (f)
+pasien | le patient | | perempuan: la patiente
+perawat | l'infirmier | | perempuan: l'infirmière
+daruratmedis | l'urgence (f) | | UGD: les urgences
+alergi | l'allergie (f) | | alergi terhadap = allergique à
+vaksin | le vaccin
+pemulihan | la guérison | | juga: le rétablissement
+perangkatlunak | le logiciel
+basisdata | la base de données
+jaringan | le réseau
+keamanansiber | la cybersécurité
+katasandi | le mot de passe
+server | le serveur
+pembaruan | la mise à jour
+cadangan | la sauvegarde
+komputasiawan | l'informatique en nuage (f) | | sehari-hari: le cloud
+memprogram | programmer | | santai: coder
+reservasi | la réservation
+tamuhotel | le client | | juga: l'hôte (f) di bahasa formal
+resepsionis | le réceptionniste | | meja depan: la réception
+fasilitas | les équipements
+keluhan | la réclamation | | juga: la plainte
+rencanaperjalanan | l'itinéraire (m)
+pemanduwisata | le guide touristique
+paketwisata | le voyage organisé | | juga: le forfait
+pembatalan | l'annulation (f)
+kamarkosong | la chambre disponible
+pelanggan | le client | | perempuan: la cliente
+produk | le produit
+penjualan | les ventes
+merek | la marque
+promosi | la promotion
+faktur | la facture
+pengiriman | la livraison
+sasaran | l'objectif (m)
+presentasi | la présentation
+pangsapasar | la part de marché
 `,
   phrases: `
 s1 | Comment ça va ?
@@ -417,6 +458,22 @@ ks1 | Petit à petit, l'oiseau fait son nid. | | sedikit demi sedikit, burung me
 ks2 | Il y a anguille sous roche. | | ada belut di bawah batu: ada maksud tersembunyi
 ks3 | Ce sont les tonneaux vides qui font le plus de bruit. | | tong kosong nyaring bunyinya
 ks4 | Ce qui est fait est fait. | | nasi sudah menjadi bubur
+kd1 | Êtes-vous allergique à certains médicaments ?
+kd2 | Le patient doit être hospitalisé pendant trois jours.
+kd3 | Prenez ce médicament deux fois par jour après les repas.
+kd4 | Les résultats des examens seront disponibles demain.
+ti1 | Ne communique ton mot de passe à personne.
+ti2 | Le serveur est en cours de maintenance.
+ti3 | Sauvegarde tes données régulièrement.
+ti4 | Cette mise à jour corrige une faille de sécurité.
+pw1 | Je voudrais réserver une chambre pour deux personnes.
+pw2 | Le petit-déjeuner est-il compris ?
+pw3 | Veuillez nous excuser pour la gêne occasionnée.
+pw4 | Le guide viendra vous chercher à huit heures.
+pm1 | La satisfaction de nos clients est notre priorité.
+pm2 | Les ventes ont augmenté de dix pour cent ce mois-ci.
+pm3 | Nous lancerons un nouveau produit l'année prochaine.
+pm4 | La facture vous sera envoyée par e-mail.
 `,
   alphabet: {
     title: "Aksen dan bunyi",

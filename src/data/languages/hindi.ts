@@ -308,6 +308,47 @@ amanat | सीख | sīkh | juga: नैतिक शिक्षा
 harfiah | शाब्दिक | śābdik
 tersirat | निहित | nihit
 tersurat | स्पष्ट | spaṣṭ
+# ---------- C1: profesi
+diagnosis | निदान | nidān | santai: डायग्नोसिस
+gejalapenyakit | लक्षण | lakṣaṇ
+resep | नुस्ख़ा | nuskhā | santai: पर्ची
+operasi | ऑपरेशन | ŏpareśan | baku: शल्य चिकित्सा
+pasien | मरीज़ | marīz | baku: रोगी
+perawat | नर्स | nars
+daruratmedis | आपातकाल | āpātkāl | UGD: इमरजेंसी
+alergi | एलर्जी | elarjī | alergi terhadap = ...से एलर्जी
+vaksin | टीका | ṭīkā | juga: वैक्सीन
+pemulihan | स्वास्थ्य लाभ | svāsthya lābh | santai: ठीक होना
+perangkatlunak | सॉफ़्टवेयर | sŏfṭveyar
+basisdata | डेटाबेस | ḍeṭābes
+jaringan | नेटवर्क | neṭvark
+keamanansiber | साइबर सुरक्षा | sāibar surakṣā
+katasandi | पासवर्ड | pāsvarḍ
+server | सर्वर | sarvar
+pembaruan | अपडेट | apḍeṭ
+cadangan | बैकअप | baikap
+komputasiawan | क्लाउड कंप्यूटिंग | klāuḍ kampyūṭiṅg
+memprogram | प्रोग्रामिंग करना | progrāmiṅg karnā
+reservasi | बुकिंग | bukiṅg | baku: आरक्षण
+tamuhotel | मेहमान | mehmān | baku: अतिथि
+resepsionis | रिसेप्शनिस्ट | risepśanisṭ
+fasilitas | सुविधाएँ | suvidhāeṃ
+keluhan | शिकायत | śikāyat
+rencanaperjalanan | यात्रा कार्यक्रम | yātrā kāryakram
+pemanduwisata | टूर गाइड | ṭūr gāiḍ | baku: पर्यटक गाइड
+paketwisata | टूर पैकेज | ṭūr paikej
+pembatalan | रद्दीकरण | raddīkaraṇ | santai: कैंसल
+kamarkosong | ख़ाली कमरा | khālī kamrā
+pelanggan | ग्राहक | grāhak
+produk | उत्पाद | utpād | santai: प्रोडक्ट
+penjualan | बिक्री | bikrī
+merek | ब्रांड | brāṇḍ
+promosi | प्रचार | pracār
+faktur | बिल | bil | resmi: चालान
+pengiriman | डिलीवरी | ḍilīvarī
+sasaran | लक्ष्य | lakṣya
+presentasi | प्रस्तुति | prastuti | santai: प्रेज़ेंटेशन
+pangsapasar | बाज़ार हिस्सेदारी | bāzār hissedārī
 `,
   phrases: `
 s1 | आप कैसे हैं? | āp kaise haiṃ?
@@ -417,6 +458,22 @@ ks1 | बूँद-बूँद से घड़ा भरता है। | bū
 ks2 | दाल में कुछ काला है। | dāl meṃ kuch kālā hai. | ada yang hitam di dalam kari kacang: ada yang tidak beres
 ks3 | अधजल गगरी छलकत जाय। | adhjal gagrī chalkat jāy. | tempayan setengah isi paling banyak tumpah
 ks4 | अब पछताए होत क्या जब चिड़िया चुग गई खेत। | ab pachtāe hot kyā jab ciṛiyā cug gaī khet. | apa gunanya menyesal setelah burung menghabiskan ladang
+kd1 | क्या आपको किसी दवा से एलर्जी है? | kyā āpko kisī davā se elarjī hai?
+kd2 | मरीज़ को तीन दिन अस्पताल में भर्ती रहना होगा। | marīz ko tīn din aspatāl meṃ bhartī rahnā hogā.
+kd3 | यह दवा दिन में दो बार खाने के बाद लीजिए। | yah davā din meṃ do bār khāne ke bād lījie.
+kd4 | जाँच के नतीजे कल आएँगे। | jāṃc ke natīje kal āeṃge.
+ti1 | अपना पासवर्ड किसी को मत बताओ। | apnā pāsvarḍ kisī ko mat batāo.
+ti2 | सर्वर का रखरखाव चल रहा है। | sarvar kā rakhrakhāv cal rahā hai.
+ti3 | अपने डेटा का नियमित रूप से बैकअप लो। | apne ḍeṭā kā niyamit rūp se baikap lo.
+ti4 | यह अपडेट एक सुरक्षा खामी को ठीक करता है। | yah apḍeṭ ek surakṣā khāmī ko ṭhīk kartā hai.
+pw1 | मैं दो लोगों के लिए एक कमरा बुक करना चाहता हूँ। | maiṃ do logoṃ ke lie ek kamrā buk karnā cāhtā hūṃ. | penutur perempuan: चाहती
+pw2 | क्या नाश्ता शामिल है? | kyā nāśtā śāmil hai?
+pw3 | असुविधा के लिए हमें खेद है। | asuvidhā ke lie hameṃ khed hai.
+pw4 | गाइड आपको आठ बजे लेने आएगा। | gāiḍ āpko āṭh baje lene āegā.
+pm1 | हमारे ग्राहक हमारी सबसे बड़ी प्राथमिकता हैं। | hamāre grāhak hamārī sabse baṛī prāthmiktā haiṃ.
+pm2 | इस महीने बिक्री दस प्रतिशत बढ़ी है। | is mahīne bikrī das pratiśat baṛhī hai.
+pm3 | हम अगले साल एक नया उत्पाद लॉन्च करेंगे। | ham agle sāl ek nayā utpād lŏnc kareṃge.
+pm4 | बिल ईमेल से भेजा जाएगा। | bil īmel se bhejā jāegā.
 `,
   alphabet: {
     title: "Aksara Dewanagari",

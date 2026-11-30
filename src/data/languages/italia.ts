@@ -308,6 +308,47 @@ amanat | la morale
 harfiah | letterale
 tersirat | implicito
 tersurat | esplicito
+# ---------- C1: profesi
+diagnosis | la diagnosi
+gejalapenyakit | il sintomo
+resep | la ricetta
+operasi | l'operazione (f) | | juga: l'intervento chirurgico
+pasien | il paziente | | perempuan: la paziente
+perawat | l'infermiere | | perempuan: l'infermiera
+daruratmedis | l'emergenza (f) | | UGD: il pronto soccorso
+alergi | l'allergia (f) | | alergi terhadap = allergico a
+vaksin | il vaccino
+pemulihan | la guarigione
+perangkatlunak | il software
+basisdata | la banca dati | | juga: il database
+jaringan | la rete
+keamanansiber | la sicurezza informatica
+katasandi | la password
+server | il server
+pembaruan | l'aggiornamento (m)
+cadangan | il backup | | juga: la copia di sicurezza
+komputasiawan | il cloud computing
+memprogram | programmare
+reservasi | la prenotazione
+tamuhotel | l'ospite
+resepsionis | il receptionist | | meja depan: la reception
+fasilitas | i servizi
+keluhan | il reclamo
+rencanaperjalanan | l'itinerario (m)
+pemanduwisata | la guida turistica
+paketwisata | il viaggio organizzato | | juga: il pacchetto turistico
+pembatalan | la cancellazione | | juga: la disdetta
+kamarkosong | la camera libera
+pelanggan | il cliente | | perempuan: la cliente
+produk | il prodotto
+penjualan | le vendite
+merek | il marchio
+promosi | la promozione
+faktur | la fattura
+pengiriman | la consegna | | juga: la spedizione
+sasaran | l'obiettivo (m)
+presentasi | la presentazione
+pangsapasar | la quota di mercato
 `,
   phrases: `
 s1 | Come stai?
@@ -417,6 +458,22 @@ ks1 | A goccia a goccia si scava la pietra. | | setetes demi setetes, batu pun b
 ks2 | Qui gatta ci cova. | | ada kucing yang mengeram di sini: ada maksud tersembunyi
 ks3 | Le botti vuote fanno più rumore. | | tong kosong nyaring bunyinya
 ks4 | Cosa fatta capo ha. | | yang sudah terjadi tidak bisa diubah
+kd1 | È allergico a qualche farmaco?
+kd2 | Il paziente deve restare ricoverato per tre giorni.
+kd3 | Prenda questo farmaco due volte al giorno dopo i pasti.
+kd4 | I risultati degli esami saranno pronti domani.
+ti1 | Non condividere la tua password con nessuno.
+ti2 | Il server è in manutenzione.
+ti3 | Fai regolarmente il backup dei tuoi dati.
+ti4 | Questo aggiornamento corregge una vulnerabilità di sicurezza.
+pw1 | Vorrei prenotare una camera per due persone.
+pw2 | La colazione è inclusa?
+pw3 | Ci scusiamo per il disagio.
+pw4 | La guida verrà a prenderla alle otto.
+pm1 | I clienti sono la nostra priorità assoluta.
+pm2 | Le vendite sono aumentate del dieci per cento questo mese.
+pm3 | Lanceremo un nuovo prodotto l'anno prossimo.
+pm4 | La fattura le sarà inviata per email.
 `,
   alphabet: {
     title: "Alfabet dan bunyi",

@@ -308,6 +308,47 @@ amanat | la moraleja
 harfiah | literal
 tersirat | implícito
 tersurat | explícito
+# ---------- C1: profesi
+diagnosis | el diagnóstico
+gejalapenyakit | el síntoma
+resep | la receta
+operasi | la operación | | juga: la cirugía
+pasien | el paciente | | perempuan: la paciente
+perawat | el enfermero | | perempuan: la enfermera
+daruratmedis | la emergencia | | UGD: urgencias
+alergi | la alergia | | alergi terhadap = alérgico a
+vaksin | la vacuna
+pemulihan | la recuperación
+perangkatlunak | el software
+basisdata | la base de datos
+jaringan | la red
+keamanansiber | la ciberseguridad
+katasandi | la contraseña
+server | el servidor
+pembaruan | la actualización
+cadangan | la copia de seguridad
+komputasiawan | la computación en la nube
+memprogram | programar
+reservasi | la reserva
+tamuhotel | el huésped
+resepsionis | el recepcionista | | meja depan: la recepción
+fasilitas | las instalaciones
+keluhan | la queja | | resmi: la reclamación
+rencanaperjalanan | el itinerario
+pemanduwisata | el guía turístico | | perempuan: la guía
+paketwisata | el paquete turístico
+pembatalan | la cancelación
+kamarkosong | la habitación libre
+pelanggan | el cliente | | perempuan: la clienta
+produk | el producto
+penjualan | las ventas
+merek | la marca
+promosi | la promoción
+faktur | la factura
+pengiriman | el envío | | juga: la entrega
+sasaran | el objetivo
+presentasi | la presentación
+pangsapasar | la cuota de mercado
 `,
   phrases: `
 s1 | ¿Cómo estás?
@@ -417,6 +458,22 @@ ks1 | Grano a grano, llena la gallina el buche. | | butir demi butir, ayam menge
 ks2 | Hay gato encerrado. | | ada kucing terkurung: ada maksud tersembunyi
 ks3 | Perro ladrador, poco mordedor. | | anjing yang menggonggong jarang menggigit
 ks4 | A lo hecho, pecho. | | yang sudah terjadi, hadapi dengan dada tegak
+kd1 | ¿Es usted alérgico a algún medicamento?
+kd2 | El paciente tiene que quedar ingresado tres días.
+kd3 | Tome este medicamento dos veces al día después de las comidas.
+kd4 | Los resultados de las pruebas estarán mañana.
+ti1 | No compartas tu contraseña con nadie.
+ti2 | El servidor está en mantenimiento.
+ti3 | Haz copias de seguridad de tus datos con regularidad.
+ti4 | Esta actualización corrige una vulnerabilidad de seguridad.
+pw1 | Quisiera reservar una habitación para dos personas.
+pw2 | ¿Está incluido el desayuno?
+pw3 | Disculpe las molestias.
+pw4 | El guía lo recogerá a las ocho.
+pm1 | Nuestros clientes son nuestra máxima prioridad.
+pm2 | Las ventas han subido un diez por ciento este mes.
+pm3 | Lanzaremos un nuevo producto el año que viene.
+pm4 | La factura se enviará por correo electrónico.
 `,
   alphabet: {
     title: "Alfabet dan bunyi",

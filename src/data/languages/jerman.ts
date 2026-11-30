@@ -308,6 +308,47 @@ amanat | die Moral (der Geschichte)
 harfiah | wörtlich
 tersirat | implizit | | juga: unausgesprochen
 tersurat | explizit
+# ---------- C1: profesi
+diagnosis | die Diagnose
+gejalapenyakit | das Symptom
+resep | das Rezept
+operasi | die Operation
+pasien | der Patient | | perempuan: die Patientin
+perawat | die Pflegekraft | | laki-laki: der Krankenpfleger
+daruratmedis | der Notfall | | UGD: die Notaufnahme
+alergi | die Allergie | | alergi terhadap = allergisch gegen
+vaksin | der Impfstoff
+pemulihan | die Genesung
+perangkatlunak | die Software
+basisdata | die Datenbank
+jaringan | das Netzwerk
+keamanansiber | die Cybersicherheit
+katasandi | das Passwort
+server | der Server
+pembaruan | das Update | | juga: die Aktualisierung
+cadangan | die Sicherungskopie | | juga: das Backup
+komputasiawan | das Cloud-Computing
+memprogram | programmieren
+reservasi | die Reservierung | | juga: die Buchung
+tamuhotel | der Gast
+resepsionis | die Rezeption | | petugas: der Rezeptionist
+fasilitas | die Ausstattung
+keluhan | die Beschwerde
+rencanaperjalanan | der Reiseplan
+pemanduwisata | der Reiseleiter | | perempuan: die Reiseleiterin
+paketwisata | die Pauschalreise
+pembatalan | die Stornierung
+kamarkosong | das freie Zimmer
+pelanggan | der Kunde | | perempuan: die Kundin
+produk | das Produkt
+penjualan | der Umsatz | | aktivitas: der Verkauf
+merek | die Marke
+promosi | die Werbeaktion
+faktur | die Rechnung
+pengiriman | die Lieferung
+sasaran | das Ziel
+presentasi | die Präsentation
+pangsapasar | der Marktanteil
 `,
   phrases: `
 s1 | Wie geht's?
@@ -417,6 +458,22 @@ ks1 | Kleinvieh macht auch Mist. | | hal kecil pun lama-lama berarti
 ks2 | Da steckt etwas dahinter. | | ada udang di balik batu
 ks3 | Leere Fässer klingen am lautesten. | | tong kosong nyaring bunyinya
 ks4 | Was geschehen ist, ist geschehen. | | nasi sudah menjadi bubur
+kd1 | Sind Sie gegen bestimmte Medikamente allergisch?
+kd2 | Der Patient muss drei Tage stationär bleiben.
+kd3 | Nehmen Sie dieses Medikament zweimal täglich nach dem Essen.
+kd4 | Die Untersuchungsergebnisse liegen morgen vor.
+ti1 | Gib dein Passwort niemandem weiter.
+ti2 | Der Server wird gerade gewartet.
+ti3 | Sichere deine Daten regelmäßig.
+ti4 | Dieses Update schließt eine Sicherheitslücke.
+pw1 | Ich möchte ein Doppelzimmer reservieren.
+pw2 | Ist das Frühstück inbegriffen?
+pw3 | Wir bitten die Unannehmlichkeiten zu entschuldigen.
+pw4 | Der Reiseleiter holt Sie um acht Uhr ab.
+pm1 | Unsere Kunden haben für uns oberste Priorität.
+pm2 | Der Umsatz ist diesen Monat um zehn Prozent gestiegen.
+pm3 | Wir bringen nächstes Jahr ein neues Produkt auf den Markt.
+pm4 | Die Rechnung wird Ihnen per E-Mail zugeschickt.
 `,
   alphabet: {
     title: "Alfabet dan aturan bunyi",

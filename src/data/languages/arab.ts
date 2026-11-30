@@ -308,6 +308,47 @@ amanat | العبرة | al-ʿibra
 harfiah | حرفي | ḥarfī
 tersirat | ضمني | ḍimnī
 tersurat | صريح | ṣarīḥ
+# ---------- C1: profesi
+diagnosis | تشخيص | tashkhīṣ
+gejalapenyakit | عَرَض | ʿaraḍ | jamak: أعراض
+resep | وصفة طبية | waṣfa ṭibbiyya
+operasi | عملية جراحية | ʿamaliyya jirāḥiyya
+pasien | مريض | marīḍ
+perawat | ممرّض | mumarriḍ | perempuan: ممرّضة
+daruratmedis | طوارئ | ṭawāriʾ | UGD: قسم الطوارئ
+alergi | حساسية | ḥasāsiyya | alergi terhadap = حساسية من
+vaksin | لقاح | liqāḥ
+pemulihan | تعافٍ | taʿāfin | juga: شفاء
+perangkatlunak | برمجيات | barmajiyyāt
+basisdata | قاعدة بيانات | qāʿidat bayānāt
+jaringan | شبكة | shabaka
+keamanansiber | الأمن السيبراني | al-amn as-saybarānī
+katasandi | كلمة المرور | kalimat al-murūr
+server | خادم | khādim
+pembaruan | تحديث | taḥdīth
+cadangan | نسخة احتياطية | nuskha iḥtiyāṭiyya
+komputasiawan | الحوسبة السحابية | al-ḥawsaba as-saḥābiyya
+memprogram | برمج | barmaja | bentuk kini: يبرمج
+reservasi | حجز | ḥajz
+tamuhotel | نزيل | nazīl | umum: ضيف
+resepsionis | موظف الاستقبال | muwaẓẓaf al-istiqbāl
+fasilitas | مرافق | marāfiq
+keluhan | شكوى | shakwā
+rencanaperjalanan | خط سير الرحلة | khaṭṭ sayr ar-riḥla
+pemanduwisata | مرشد سياحي | murshid siyāḥī
+paketwisata | رحلة شاملة | riḥla shāmila
+pembatalan | إلغاء | ilghāʾ
+kamarkosong | غرفة شاغرة | ghurfa shāghira
+pelanggan | عميل | ʿamīl | jamak: عملاء
+produk | منتج | muntaj
+penjualan | مبيعات | mabīʿāt
+merek | علامة تجارية | ʿalāma tijāriyya
+promosi | عرض ترويجي | ʿarḍ tarwījī
+faktur | فاتورة | fātūra
+pengiriman | توصيل | tawṣīl | juga: شحن
+sasaran | هدف | hadaf
+presentasi | عرض تقديمي | ʿarḍ taqdīmī
+pangsapasar | حصة سوقية | ḥiṣṣa sūqiyya
 `,
   phrases: `
 s1 | كيف حالك؟ | kayfa ḥāluk?
@@ -417,6 +458,22 @@ ks1 | قطرة قطرة يمتلئ الكأس. | qaṭra qaṭra yamtaliʾ al-ka
 ks2 | تحت السواهي دواهي. | taḥta as-sawāhī dawāhī. | di balik yang tenang tersimpan bahaya
 ks3 | الطبل الأجوف يعلو صوته. | aṭ-ṭabl al-ajwaf yaʿlū ṣawtuh. | gendang kosong paling nyaring
 ks4 | سبق السيف العذل. | sabaqa as-sayfu al-ʿadhal. | pedang sudah lebih dulu dari celaan; sudah terlambat
+kd1 | هل لديك حساسية من أي دواء؟ | hal ladayka ḥasāsiyya min ayy dawāʾ?
+kd2 | يحتاج المريض إلى البقاء في المستشفى ثلاثة أيام. | yaḥtāju al-marīḍu ilā al-baqāʾ fī al-mustashfā thalāthata ayyām.
+kd3 | تناول هذا الدواء مرتين يوميًا بعد الأكل. | tanāwal hādhā ad-dawāʾ marratayni yawmiyyan baʿda al-akl.
+kd4 | ستظهر نتائج الفحوصات غدًا. | sa-taẓharu natāʾiju al-fuḥūṣāt ghadan.
+ti1 | لا تشارك كلمة المرور مع أي شخص. | lā tushārik kalimat al-murūr maʿa ayy shakhṣ.
+ti2 | الخادم قيد الصيانة حاليًا. | al-khādimu qayda aṣ-ṣiyāna ḥāliyyan.
+ti3 | احتفظ بنسخة احتياطية من بياناتك بانتظام. | iḥtafiẓ bi-nuskha iḥtiyāṭiyya min bayānātika bi-intiẓām.
+ti4 | هذا التحديث يعالج ثغرة أمنية. | hādhā at-taḥdīth yuʿāliju thaghra amniyya.
+pw1 | أريد حجز غرفة لشخصين. | urīdu ḥajz ghurfa li-shakhṣayn.
+pw2 | هل الفطور مشمول؟ | hal al-fuṭūr mashmūl?
+pw3 | نعتذر عن الإزعاج. | naʿtadhiru ʿan al-izʿāj.
+pw4 | سيصطحبك المرشد السياحي في الساعة الثامنة. | sa-yaṣṭaḥibuka al-murshid as-siyāḥī fī as-sāʿa ath-thāmina.
+pm1 | عملاؤنا هم أولويتنا الأولى. | ʿumalāʾunā hum awlawiyyatunā al-ūlā.
+pm2 | ارتفعت المبيعات بنسبة عشرة في المئة هذا الشهر. | irtafaʿat al-mabīʿāt bi-nisbat ʿashara fī al-miʾa hādhā ash-shahr.
+pm3 | سنطلق منتجًا جديدًا العام المقبل. | sa-nuṭliqu muntajan jadīdan al-ʿām al-muqbil.
+pm4 | سيتم إرسال الفاتورة عبر البريد الإلكتروني. | sa-yatimmu irsāl al-fātūra ʿabra al-barīd al-iliktrūnī.
 `,
   alphabet: {
     title: "Huruf hijaiyah",

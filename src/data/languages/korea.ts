@@ -308,6 +308,47 @@ amanat | 교훈 | gyohun
 harfiah | 문자 그대로의 | munja geudaeroui
 tersirat | 함축적인 | hamchukjeogin
 tersurat | 명시적인 | myeongsijeogin
+# ---------- C1: profesi
+diagnosis | 진단 | jindan
+gejalapenyakit | 증상 | jeungsang
+resep | 처방전 | cheobangjeon
+operasi | 수술 | susul
+pasien | 환자 | hwanja
+perawat | 간호사 | ganhosa
+daruratmedis | 응급 | eunggeup | UGD: 응급실
+alergi | 알레르기 | allereugi
+vaksin | 백신 | baeksin
+pemulihan | 회복 | hoebok
+perangkatlunak | 소프트웨어 | sopeuteuweeo
+basisdata | 데이터베이스 | deiteobeiseu
+jaringan | 네트워크 | neteuwokeu
+keamanansiber | 사이버 보안 | saibeo boan
+katasandi | 비밀번호 | bimilbeonho
+server | 서버 | seobeo
+pembaruan | 업데이트 | eopdeiteu
+cadangan | 백업 | baegeop
+komputasiawan | 클라우드 컴퓨팅 | keullaudeu keompyuting
+memprogram | 프로그래밍하다 | peurogeuraeminghada | santai: 코딩하다
+reservasi | 예약 | yeyak
+tamuhotel | 투숙객 | tusukgaek
+resepsionis | 접수 담당자 | jeopsu damdangja | meja depan: 프런트
+fasilitas | 시설 | siseol
+keluhan | 불만 | bulman | resmi: 민원
+rencanaperjalanan | 여행 일정 | yeohaeng iljeong
+pemanduwisata | 관광 가이드 | gwangwang gaideu
+paketwisata | 패키지여행 | paekijiyeohaeng
+pembatalan | 취소 | chwiso
+kamarkosong | 빈방 | binbang
+pelanggan | 고객 | gogaek
+produk | 제품 | jepum | juga: 상품
+penjualan | 매출 | maechul | aktivitas menjual: 판매
+merek | 브랜드 | beuraendeu
+promosi | 판촉 | panchok | juga: 프로모션
+faktur | 청구서 | cheongguseo
+pengiriman | 배송 | baesong
+sasaran | 목표 | mokpyo
+presentasi | 발표 | balpyo | juga: 프레젠테이션
+pangsapasar | 시장 점유율 | sijang jeomyuyul
 `,
   phrases: `
 s1 | 잘 지내세요? | jal jinaeseyo?
@@ -417,6 +458,22 @@ ks1 | 티끌 모아 태산. | tikkeul moa taesan. | debu dikumpulkan jadi gunung
 ks2 | 웃음 속에 칼이 있다. | useum soge kari itda. | ada pisau di balik senyum
 ks3 | 빈 수레가 요란하다. | bin surega yoranhada. | gerobak kosong paling berisik
 ks4 | 엎질러진 물이다. | eopjilleojin murida. | air yang sudah tumpah
+kd1 | 특정 약에 알레르기가 있으세요? | teukjeong yage allereugiga isseuseyo?
+kd2 | 환자는 사흘 동안 입원해야 합니다. | hwanjaneun saheul dongan ibwonhaeya hamnida.
+kd3 | 이 약은 하루 두 번 식후에 드세요. | i yageun haru du beon sikhue deuseyo.
+kd4 | 검사 결과는 내일 나옵니다. | geomsa gyeolgwaneun naeil naomnida.
+ti1 | 비밀번호를 아무에게도 알려 주지 마세요. | bimilbeonhoreul amuegedo allyeo juji maseyo.
+ti2 | 서버가 점검 중입니다. | seobeoga jeomgeom jungimnida.
+ti3 | 데이터를 정기적으로 백업하세요. | deiteoreul jeonggijeogeuro baegeophaseyo.
+ti4 | 이번 업데이트는 보안 취약점을 수정합니다. | ibeon eopdeiteuneun boan chwiyakjeomeul sujeonghamnida.
+pw1 | 두 명이 묵을 방을 예약하고 싶어요. | du myeongi mugeul bangeul yeyakago sipeoyo.
+pw2 | 조식이 포함되어 있나요? | josigi pohamdoeeo innayo?
+pw3 | 불편을 드려 죄송합니다. | bulpyeoneul deuryeo joesonghamnida.
+pw4 | 가이드가 여덟 시에 모시러 갈 겁니다. | gaideuga yeodeol sie mosireo gal geomnida.
+pm1 | 고객은 저희의 최우선입니다. | gogaegeun jeohuiui choeuseonimnida.
+pm2 | 이번 달 매출이 10퍼센트 올랐습니다. | ibeon dal maechuri sip peosenteu ollatseumnida.
+pm3 | 내년에 신제품을 출시할 예정입니다. | naenyeone sinjepumeul chulsihal yejeongimnida.
+pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun imeillo bonae deurigetseumnida.
 `,
   alphabet: {
     title: "Hangul",

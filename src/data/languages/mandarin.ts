@@ -308,6 +308,47 @@ amanat | 寓意 | yùyì
 harfiah | 字面上的 | zìmiàn shang de
 tersirat | 隐含的 | yǐnhán de
 tersurat | 明确的 | míngquè de
+# ---------- C1: profesi
+diagnosis | 诊断 | zhěnduàn
+gejalapenyakit | 症状 | zhèngzhuàng
+resep | 处方 | chǔfāng
+operasi | 手术 | shǒushù
+pasien | 病人 | bìngrén | resmi: 患者 (huànzhě)
+perawat | 护士 | hùshi
+daruratmedis | 急诊 | jízhěn | UGD: 急诊室
+alergi | 过敏 | guòmǐn
+vaksin | 疫苗 | yìmiáo
+pemulihan | 康复 | kāngfù
+perangkatlunak | 软件 | ruǎnjiàn
+basisdata | 数据库 | shùjùkù
+jaringan | 网络 | wǎngluò
+keamanansiber | 网络安全 | wǎngluò ānquán
+katasandi | 密码 | mìmǎ
+server | 服务器 | fúwùqì
+pembaruan | 更新 | gēngxīn
+cadangan | 备份 | bèifèn
+komputasiawan | 云计算 | yún jìsuàn
+memprogram | 编程 | biānchéng
+reservasi | 预订 | yùdìng
+tamuhotel | 住客 | zhùkè | juga: 客人
+resepsionis | 前台接待 | qiántái jiēdài
+fasilitas | 设施 | shèshī
+keluhan | 投诉 | tóusù
+rencanaperjalanan | 行程 | xíngchéng
+pemanduwisata | 导游 | dǎoyóu
+paketwisata | 跟团游 | gēntuányóu | juga: 旅游套餐
+pembatalan | 取消 | qǔxiāo
+kamarkosong | 空房 | kòngfáng
+pelanggan | 客户 | kèhù | juga: 顾客
+produk | 产品 | chǎnpǐn
+penjualan | 销售 | xiāoshòu | omzet: 销售额
+merek | 品牌 | pǐnpái
+promosi | 促销 | cùxiāo
+faktur | 发票 | fāpiào
+pengiriman | 配送 | pèisòng | juga: 发货
+sasaran | 目标 | mùbiāo
+presentasi | 演示 | yǎnshì | juga: 汇报
+pangsapasar | 市场份额 | shìchǎng fèn'é
 `,
   phrases: `
 s1 | 你好吗？ | nǐ hǎo ma?
@@ -417,6 +458,22 @@ ks1 | 积少成多。 | jī shǎo chéng duō. | yang sedikit dikumpulkan jadi b
 ks2 | 醉翁之意不在酒。 | zuìwēng zhī yì bú zài jiǔ. | maksud si pemabuk tua bukan pada araknya
 ks3 | 满瓶不响，半瓶叮当。 | mǎn píng bù xiǎng, bàn píng dīngdāng. | botol penuh tak berbunyi, setengah isi berdenting
 ks4 | 覆水难收。 | fù shuǐ nán shōu. | air yang tumpah sulit dikumpulkan
+kd1 | 您对什么药物过敏吗？ | nín duì shénme yàowù guòmǐn ma?
+kd2 | 病人需要住院三天。 | bìngrén xūyào zhùyuàn sān tiān.
+kd3 | 这种药每天吃两次，饭后服用。 | zhè zhǒng yào měitiān chī liǎng cì, fàn hòu fúyòng.
+kd4 | 检查结果明天出来。 | jiǎnchá jiéguǒ míngtiān chūlái.
+ti1 | 不要把密码告诉任何人。 | bú yào bǎ mìmǎ gàosu rènhé rén.
+ti2 | 服务器正在维护中。 | fúwùqì zhèngzài wéihù zhōng.
+ti3 | 请定期备份数据。 | qǐng dìngqī bèifèn shùjù.
+ti4 | 这次更新修复了一个安全漏洞。 | zhè cì gēngxīn xiūfù le yí ge ānquán lòudòng.
+pw1 | 我想预订一间双人房。 | wǒ xiǎng yùdìng yì jiān shuāngrénfáng.
+pw2 | 含早餐吗？ | hán zǎocān ma?
+pw3 | 给您带来不便，非常抱歉。 | gěi nín dàilái búbiàn, fēicháng bàoqiàn.
+pw4 | 导游八点来接您。 | dǎoyóu bā diǎn lái jiē nín.
+pm1 | 客户永远是我们的第一位。 | kèhù yǒngyuǎn shì wǒmen de dì-yī wèi.
+pm2 | 这个月的销售额增长了百分之十。 | zhège yuè de xiāoshòu'é zēngzhǎng le bǎi fēn zhī shí.
+pm3 | 我们明年将推出新产品。 | wǒmen míngnián jiāng tuīchū xīn chǎnpǐn.
+pm4 | 发票会通过电子邮件发送。 | fāpiào huì tōngguò diànzǐ yóujiàn fāsòng.
 `,
   alphabet: {
     title: "Pinyin, nada, dan karakter",

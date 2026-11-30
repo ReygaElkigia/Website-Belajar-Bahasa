@@ -308,6 +308,47 @@ amanat | мораль | moral'
 harfiah | буквальный | bukval'nyy
 tersirat | скрытый | skrytyy
 tersurat | явный | yavnyy
+# ---------- C1: profesi
+diagnosis | диагноз | diagnoz
+gejalapenyakit | симптом | simptom
+resep | рецепт | retsept
+operasi | операция | operatsiya
+pasien | пациент | patsiyent | sehari-hari: больной
+perawat | медсестра | medsestra | laki-laki: медбрат
+daruratmedis | неотложная помощь | neotlozhnaya pomoshch' | ambulans: скорая помощь
+alergi | аллергия | allergiya | alergi terhadap = аллергия на + Akk.
+vaksin | вакцина | vaktsina
+pemulihan | выздоровление | vyzdorovleniye
+perangkatlunak | программное обеспечение | programmnoye obespecheniye | singkatan: ПО
+basisdata | база данных | baza dannykh
+jaringan | сеть | set'
+keamanansiber | кибербезопасность | kiberbezopasnost'
+katasandi | пароль | parol'
+server | сервер | server
+pembaruan | обновление | obnovleniye
+cadangan | резервная копия | rezervnaya kopiya
+komputasiawan | облачные вычисления | oblachnyye vychisleniya
+memprogram | программировать | programmirovat'
+reservasi | бронирование | bronirovaniye
+tamuhotel | гость | gost'
+resepsionis | администратор | administrator | meja depan: ресепшен
+fasilitas | удобства | udobstva
+keluhan | жалоба | zhaloba
+rencanaperjalanan | маршрут | marshrut
+pemanduwisata | экскурсовод | ekskursovod | juga: гид
+paketwisata | турпакет | turpaket | juga: путёвка
+pembatalan | отмена | otmena
+kamarkosong | свободный номер | svobodnyy nomer
+pelanggan | клиент | kliyent | pembeli: покупатель
+produk | продукт | produkt | barang: товар
+penjualan | продажи | prodazhi
+merek | бренд | brend | juga: марка
+promosi | акция | aktsiya | juga: продвижение
+faktur | счёт | schyot | resmi: счёт-фактура
+pengiriman | доставка | dostavka
+sasaran | цель | tsel'
+presentasi | презентация | prezentatsiya
+pangsapasar | доля рынка | dolya rynka
 `,
   phrases: `
 s1 | Как дела? | kak dela?
@@ -417,6 +458,22 @@ ks1 | С миру по нитке — голому рубашка. | s miru po n
 ks2 | Тут что-то нечисто. | tut chto-to nechisto. | ada sesuatu yang tidak beres
 ks3 | Пустая бочка пуще гремит. | pustaya bochka pushche gremit. | tong kosong lebih nyaring
 ks4 | Что сделано, то сделано. | chto sdelano, to sdelano. | yang sudah terjadi, terjadilah
+kd1 | У вас есть аллергия на какие-нибудь лекарства? | u vas yest' allergiya na kakiye-nibud' lekarstva?
+kd2 | Пациенту нужно пробыть в больнице три дня. | patsiyentu nuzhno probyt' v bol'nitse tri dnya.
+kd3 | Принимайте это лекарство два раза в день после еды. | prinimayte eto lekarstvo dva raza v den' posle yedy.
+kd4 | Результаты анализов будут готовы завтра. | rezul'taty analizov budut gotovy zavtra.
+ti1 | Никому не сообщай свой пароль. | nikomu ne soobshchay svoy parol'.
+ti2 | На сервере идут технические работы. | na servere idut tekhnicheskiye raboty.
+ti3 | Регулярно делай резервные копии данных. | regulyarno delay rezervnyye kopii dannykh.
+ti4 | Это обновление устраняет уязвимость в системе безопасности. | eto obnovleniye ustranyayet uyazvimost' v sisteme bezopasnosti.
+pw1 | Я хотел бы забронировать номер на двоих. | ya khotel by zabronirovat' nomer na dvoikh. | penutur perempuan: хотела бы
+pw2 | Завтрак включён? | zavtrak vklyuchyon?
+pw3 | Приносим извинения за неудобства. | prinosim izvineniya za neudobstva.
+pw4 | Гид заедет за вами в восемь. | gid zayedet za vami v vosem'.
+pm1 | Клиенты — наш главный приоритет. | kliyenty — nash glavnyy prioritet.
+pm2 | В этом месяце продажи выросли на десять процентов. | v etom mesyatse prodazhi vyrosli na desyat' protsentov.
+pm3 | В следующем году мы выпустим новый продукт. | v sleduyushchem godu my vypustim novyy produkt.
+pm4 | Счёт будет отправлен по электронной почте. | schyot budet otpravlen po elektronnoy pochte.
 `,
   alphabet: {
     title: "Alfabet Kiril",

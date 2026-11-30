@@ -308,6 +308,47 @@ amanat | moral (of a story)
 harfiah | literal
 tersirat | implicit
 tersurat | explicit
+# ---------- C1: profesi
+diagnosis | diagnosis | | jamak: diagnoses
+gejalapenyakit | symptom
+resep | prescription
+operasi | surgery | | satu tindakan: an operation
+pasien | patient
+perawat | nurse
+daruratmedis | emergency | | UGD: the emergency room (AmE), A&E (BrE)
+alergi | allergy | | alergi terhadap = allergic to
+vaksin | vaccine
+pemulihan | recovery
+perangkatlunak | software
+basisdata | database
+jaringan | network
+keamanansiber | cybersecurity
+katasandi | password
+server | server
+pembaruan | update
+cadangan | backup
+komputasiawan | cloud computing
+memprogram | to code | | juga: to program
+reservasi | reservation | | juga: booking
+tamuhotel | guest
+resepsionis | receptionist | | meja depan: front desk
+fasilitas | facilities
+keluhan | complaint
+rencanaperjalanan | itinerary
+pemanduwisata | tour guide
+paketwisata | package tour
+pembatalan | cancellation
+kamarkosong | vacancy | | papan: No vacancies = penuh
+pelanggan | customer | | klien jasa: client
+produk | product
+penjualan | sales
+merek | brand
+promosi | promotion
+faktur | invoice
+pengiriman | delivery | | juga: shipping
+sasaran | target
+presentasi | presentation
+pangsapasar | market share
 `,
   phrases: `
 s1 | How are you?
@@ -417,6 +458,22 @@ ks1 | Little strokes fell great oaks. | | padanan: sedikit demi sedikit, lama-la
 ks2 | There's a snake in the grass. | | ada maksud tersembunyi
 ks3 | Empty vessels make the most noise. | | padanan: air beriak tanda tak dalam
 ks4 | There's no use crying over spilt milk. | | padanan: nasi sudah menjadi bubur
+kd1 | Are you allergic to any medication?
+kd2 | The patient needs to be admitted for three days.
+kd3 | Take this medicine twice a day after meals.
+kd4 | The test results will be ready tomorrow.
+ti1 | Don't share your password with anyone.
+ti2 | The server is undergoing maintenance.
+ti3 | Back up your data regularly.
+ti4 | This update fixes a security vulnerability.
+pw1 | I'd like to book a room for two people.
+pw2 | Is breakfast included?
+pw3 | We apologise for the inconvenience.
+pw4 | The tour guide will pick you up at eight.
+pm1 | Our customers are our top priority.
+pm2 | Sales are up ten percent this month.
+pm3 | We will launch a new product next year.
+pm4 | The invoice will be sent by email.
 `,
   alphabet: {
     title: "Alfabet dan bunyi",
