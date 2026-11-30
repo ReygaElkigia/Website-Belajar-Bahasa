@@ -14,6 +14,7 @@ import { EXTRA_2 } from "./extra2";
 import { EXTRA_3 } from "./extra3";
 import { EXTRA_4 } from "./extra4";
 import { EXTRA_5 } from "./extra5";
+import { EXTRA_6 } from "./extra6";
 import type { PracticePart } from "./types";
 
 /** Level lanjutan diletakkan tepat setelah level dasarnya. */
@@ -35,7 +36,7 @@ export const baseExams: Exam[] = [...inggrisExams, ...asiaExams, ...eropaExams];
 export const exams: Exam[] = [...inggrisExams, ...withLevels(asiaExams), ...withLevels(eropaExams)];
 
 // Bagian latihan tambahan (minimal 15 soal per ujian).
-const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXTRA_4, EXTRA_5];
+const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXTRA_4, EXTRA_5, EXTRA_6];
 for (const e of exams) for (const x of EXTRAS) if (x[e.id]) e.parts.push(...x[e.id].filter((p) => !e.parts.some((q) => q.id === p.id)));
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));

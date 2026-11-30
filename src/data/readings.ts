@@ -1,6 +1,7 @@
 import type { Example } from "./types";
 import { readingTexts } from "./readingTexts";
 import { readingTextsPro } from "./readingTextsPro";
+import { readingTextsPro2 } from "./readingTextsPro2";
 
 /**
  * Bacaan bertingkat: cerita yang sama untuk semua bahasa, ditulis ulang oleh
@@ -19,7 +20,7 @@ export interface ReadingQuestion {
 }
 
 export interface Reading {
-  id: "dimas" | "rina" | "sari" | "kota" | "klinik" | "hotel" | "rapat" | "bahasa";
+  id: "dimas" | "rina" | "sari" | "kota" | "klinik" | "hotel" | "server" | "rapat" | "panel" | "bahasa";
   level: "A2" | "B1" | "B2" | "C1" | "C2";
   title: string;
   summary: string;
@@ -201,6 +202,32 @@ const STORIES: Story[] = [
     ],
   },
   {
+    id: "server",
+    level: "C1",
+    title: "Gangguan di hari promosi",
+    summary: "Manajer dan teknisi menangani situs yang mati karena lonjakan pengunjung: penyebab, keamanan data, dan langkah berikutnya.",
+    focus: ["Melaporkan masalah teknis dengan jelas", "Bertanya tentang dampak dan waktu", "Kalimat pasif dan proses yang sedang berlangsung", "Kosakata teknologi informasi"],
+    afterUnit: "teknologi",
+    speakers: ["Manajer", "Teknisi", "Manajer", "Teknisi", "Manajer", "Teknisi", "Manajer", "Teknisi"],
+    lines: [
+      "Situs kita tidak bisa diakses sejak pukul sembilan. Apa yang terjadi?",
+      "Server utama kelebihan beban karena jumlah pengunjung naik tiga kali lipat setelah promosi.",
+      "Apakah ada data pelanggan yang hilang atau bocor?",
+      "Tidak. Datanya aman, dan cadangan terakhir dibuat tadi malam.",
+      "Berapa lama sampai situsnya pulih?",
+      "Kami sedang memindahkan sebagian beban ke server awan; kira-kira tiga puluh menit lagi.",
+      "Baik. Saya akan memberi tahu pelanggan lewat media sosial.",
+      "Setelah ini, kita perlu menguji sistem dengan beban yang lebih besar sebelum promosi berikutnya.",
+    ],
+    questions: [
+      { q: "Sejak kapan situs tidak bisa diakses?", options: ["Sejak pukul sembilan", "Sejak tadi malam", "Sejak minggu lalu", "Sejak promosi diumumkan kemarin"], answer: 0, line: 1 },
+      { q: "Apa penyebab gangguannya?", options: ["Serangan peretas", "Jumlah pengunjung naik tiga kali lipat", "Listrik padam", "Kata sandi bocor"], answer: 1, line: 2 },
+      { q: "Bagaimana keadaan data pelanggan?", options: ["Sebagian hilang", "Bocor ke publik", "Aman, dan ada cadangan dari tadi malam", "Belum diketahui"], answer: 2, line: 4 },
+      { q: "Apa yang sedang dilakukan teknisi?", options: ["Mematikan semua server", "Menghubungi pelanggan", "Membeli server baru", "Memindahkan sebagian beban ke server awan"], answer: 3, line: 6 },
+      { q: "Apa usul teknisi untuk ke depan?", options: ["Menguji sistem dengan beban lebih besar sebelum promosi berikutnya", "Menghentikan semua promosi", "Pindah ke perusahaan lain", "Menghapus data lama"], answer: 0, line: 8 },
+    ],
+  },
+  {
     id: "rapat",
     level: "C1",
     title: "Rapat penjualan kuartal",
@@ -224,6 +251,32 @@ const STORIES: Story[] = [
       { q: "Apa penyebab penurunan itu?", options: ["Produknya rusak", "Promosinya terlalu sedikit", "Pesaing menawarkan pengiriman gratis", "Harga bahan naik"], answer: 2, line: 5 },
       { q: "Kapan analisisnya akan siap?", options: ["Hari ini juga", "Bulan depan", "Setelah presentasi", "Sebelum presentasi hari Jumat"], answer: 3, line: 7 },
       { q: "Apa target perusahaan tahun ini?", options: ["Menjadi merek nomor satu di wilayah itu", "Membuka toko di luar negeri", "Mengurangi biaya pengiriman", "Meluncurkan sepuluh produk"], answer: 0, line: 8 },
+    ],
+  },
+  {
+    id: "panel",
+    level: "C2",
+    title: "Diskusi panel: mesin dan bahasa",
+    summary: "Seorang ahli bahasa dan seorang insinyur berdebat: apakah penerjemah mesin membuat belajar bahasa tidak lagi perlu?",
+    focus: ["Menyanggah dengan sopan", "Konsesi: mengakui lalu membantah", "Hedging dan kesimpulan bernuansa", "Kosakata wacana abstrak"],
+    afterUnit: "wacana",
+    speakers: ["Moderator", "Ahli bahasa", "Insinyur", "Ahli bahasa", "Moderator", "Ahli bahasa", "Insinyur", "Moderator"],
+    lines: [
+      "Apakah penerjemah mesin akan membuat belajar bahasa asing tidak lagi perlu?",
+      "Saya ragu. Menerjemahkan kata tidak sama dengan memahami cara orang lain berpikir.",
+      "Namun harus diakui, untuk sebagian besar kebutuhan sehari-hari, mesin sudah lebih dari cukup.",
+      "Justru di situlah masalahnya: yang \"cukup\" pelan-pelan menggantikan yang \"mendalam\".",
+      "Jadi, menurut Anda, kemudahan itu ada harganya?",
+      "Tentu. Bahasa bukan sekadar alat, melainkan pintu menuju sebuah budaya.",
+      "Saya setuju sebagian, tetapi teknologi juga bisa menjadi pintu pertama bagi orang yang tidak pernah berani mulai belajar.",
+      "Barangkali jawabannya bukan memilih salah satu, melainkan memakai keduanya dengan bijak.",
+    ],
+    questions: [
+      { q: "Pertanyaan apa yang dibahas dalam diskusi?", options: ["Apakah mesin membuat belajar bahasa tidak perlu lagi", "Bahasa apa yang paling sulit", "Berapa harga penerjemah mesin", "Siapa penemu penerjemah mesin"], answer: 0, line: 1 },
+      { q: "Apa argumen utama ahli bahasa?", options: ["Mesin terlalu mahal", "Menerjemahkan kata tidak sama dengan memahami cara orang berpikir", "Mesin sering rusak", "Belajar bahasa membuang waktu"], answer: 1, line: 2 },
+      { q: "Apa yang diakui insinyur?", options: ["Mesin tidak berguna", "Belajar bahasa tidak penting", "Mesin sudah cukup untuk kebutuhan sehari-hari", "Ahli bahasa benar sepenuhnya"], answer: 2, line: 3 },
+      { q: "Menurut ahli bahasa, bahasa itu …", options: ["hanya alat komunikasi", "milik para ahli saja", "akan segera hilang", "pintu menuju sebuah budaya"], answer: 3, line: 6 },
+      { q: "Apa kesimpulan moderator?", options: ["Memakai keduanya dengan bijak", "Memilih mesin saja", "Kembali ke kamus kertas", "Melarang penerjemah mesin"], answer: 0, line: 8 },
     ],
   },
   {
@@ -257,7 +310,7 @@ const STORIES: Story[] = [
 export function readingsFor(slug: string, languageName: string): Reading[] {
   const base = readingTexts[slug];
   if (!base) return [];
-  const t: Record<string, string | undefined> = { ...base, ...readingTextsPro[slug] };
+  const t: Record<string, string | undefined> = { ...base, ...readingTextsPro[slug], ...readingTextsPro2[slug] };
   return STORIES.filter((s) => t[s.id]).map((s) => {
     const rows = (t[s.id] as string)
       .trim()

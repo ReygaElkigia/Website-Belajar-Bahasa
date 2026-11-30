@@ -1,6 +1,7 @@
 import type { Exam, PracticePart } from "./exams/types";
 import { mc } from "./exams/build";
 import { workTexts } from "./workTexts";
+import { workTexts2 } from "./workTexts2";
 
 /** Panjang minimal email, disesuaikan dengan cara tiap aksara dihitung. */
 const LENGTH: Record<string, { min: number; unit: "kata" | "karakter" }> = {
@@ -12,10 +13,11 @@ const LENGTH: Record<string, { min: number; unit: "kata" | "karakter" }> = {
 
 export type WorkPractice = Pick<Exam, "id" | "lang" | "parts">;
 
-/** Latihan bahasa kerja tingkat B2–C1: email resmi, presentasi singkat, dan menangani keluhan. */
+/** Latihan bahasa kerja tingkat B2–C1: email resmi, presentasi, keluhan, wawancara kerja, dan negosiasi. */
 export function workPracticeFor(slug: string): WorkPractice | null {
   const t = workTexts[slug];
-  if (!t) return null;
+  const w = workTexts2[slug];
+  if (!t || !w) return null;
   const len = LENGTH[slug] ?? { min: 60, unit: "kata" as const };
 
   const surel: PracticePart = {
@@ -103,5 +105,56 @@ export function workPracticeFor(slug: string): WorkPractice | null {
     ],
   };
 
-  return { id: `kerja-${slug}`, lang: slug, parts: [surel, presentasi, keluhan] };
+  const wawancara: PracticePart = {
+    id: "wawancara",
+    section: "Berbicara",
+    title: "Wawancara kerja",
+    instructions: "Anda melamar posisi staf pemasaran. Jawab pertanyaan pewawancara secara lisan, lalu bandingkan dengan contoh jawaban.",
+    minutes: 6,
+    questions: [
+      {
+        type: "speak",
+        task: "Memperkenalkan diri",
+        prompt:
+          "Pewawancara berkata: \"Ceritakan sedikit tentang diri Anda.\" Sebutkan pendidikan (komunikasi), pengalaman (tiga tahun di agensi digital), satu pencapaian (kampanye yang menaikkan penjualan klien 20%), dan alasan Anda cocok.",
+        prepSeconds: 30,
+        speakSeconds: 60,
+        checklist: ["Latar belakang pendidikan", "Pengalaman kerja", "Satu pencapaian dengan angka", "Kaitan dengan posisi yang dilamar", "Bahasa sopan dan percaya diri"],
+        model: w.intro,
+      },
+      {
+        type: "speak",
+        task: "Pertanyaan sulit",
+        prompt: "Pewawancara bertanya: \"Apa kelemahan terbesar Anda?\" Jawab dengan jujur, beri contoh, dan jelaskan apa yang sudah Anda lakukan untuk memperbaikinya.",
+        prepSeconds: 30,
+        speakSeconds: 60,
+        checklist: ["Kelemahan yang nyata tetapi tidak fatal", "Contoh atau akibatnya", "Langkah perbaikan yang konkret", "Penutup positif"],
+        model: w.weakness,
+      },
+      mc({ task: "Strategi", prompt: "Pewawancara bertanya mengapa Anda ingin bekerja di perusahaannya. Jawaban mana yang paling baik?", opts: w.why, explain: "Jawaban terbaik mengaitkan minat Anda dengan perusahaan dan kontribusi yang bisa Anda berikan, bukan keuntungan pribadi." }),
+    ],
+  };
+
+  const negosiasi: PracticePart = {
+    id: "negosiasi",
+    section: "Berbicara · Register",
+    title: "Negosiasi harga",
+    instructions: "Anda membeli 1.000 unit barang dari pemasok. Pilih ungkapan yang diplomatis, lalu tawar secara lisan.",
+    minutes: 5,
+    questions: [
+      mc({ task: "Register", prompt: "Pemasok menawarkan harga yang terlalu tinggi. Cara paling diplomatis untuk menolaknya adalah:", opts: w.decline, explain: "Dalam negosiasi, berterima kasih dulu lalu menyebut alasan objektif (anggaran) menjaga hubungan tetap baik." }),
+      mc({ task: "Register", prompt: "Kalimat mana yang mengusulkan jalan tengah?", opts: w.compromise, explain: "Usulan jalan tengah menawarkan sesuatu sebagai imbalan, misalnya pembayaran di muka." }),
+      {
+        type: "speak",
+        task: "Menawar",
+        prompt: "Anda meminta diskon 10%, tetapi pemasok hanya memberi 5%. Tanggapi dengan sopan dan usulkan jalan tengah: diskon 8% dengan pembayaran di muka dan kontrak satu tahun.",
+        prepSeconds: 30,
+        speakSeconds: 60,
+        checklist: ["Berterima kasih atas tawaran", "Menyatakan tawaran belum sesuai, tanpa menyinggung", "Menyebut minat kerja sama jangka panjang", "Usulan 8% beserta imbalannya", "Manfaat bagi pemasok"],
+        model: w.nego,
+      },
+    ],
+  };
+
+  return { id: `kerja-${slug}`, lang: slug, parts: [surel, presentasi, keluhan, wawancara, negosiasi] };
 }

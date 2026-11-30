@@ -180,7 +180,7 @@ export function Reader({ reading, langSlug, tts, dir }: Props) {
                 </span>
                 <div className="reader-body">
                   {s.speaker && (
-                    <span className="reader-speaker" data-turn={s.speaker === reading.sentences[0].speaker ? "a" : "b"}>
+                    <span className="reader-speaker" data-turn={"abc"[Math.min(2, [...new Set(reading.sentences.map((x) => x.speaker))].indexOf(s.speaker))]}>
                       {s.speaker}
                     </span>
                   )}

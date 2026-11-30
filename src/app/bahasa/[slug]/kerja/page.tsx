@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Bahasa ${l.name} untuk kerja`,
-    description: `Latihan menulis email resmi, presentasi singkat, dan menangani keluhan dalam bahasa ${l.name}, dengan contoh jawaban dan daftar periksa.`,
+    description: `Latihan email resmi, presentasi, menangani keluhan, wawancara kerja, dan negosiasi dalam bahasa ${l.name}, dengan contoh jawaban dan daftar periksa.`,
   };
 }
 
@@ -42,7 +42,7 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
           </nav>
           <h1>Bahasa {l.name} untuk kerja</h1>
           <p className="lead">
-            Latihan B2–C1 untuk situasi kantor: menulis email resmi, presentasi satu menit, dan menanggapi keluhan dengan sopan. Kerjakan
+            Latihan B2–C1 untuk situasi kantor: menulis email resmi, presentasi satu menit, menanggapi keluhan, wawancara kerja, dan negosiasi harga. Kerjakan
             dulu, lalu bandingkan dengan contoh jawaban dan nilai sendiri dengan daftar periksa.
           </p>
           <VoiceNotice tts={l.tts} name={l.name} />

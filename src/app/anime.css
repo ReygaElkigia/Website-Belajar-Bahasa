@@ -1801,6 +1801,12 @@ h3 {
   color: var(--on-pen, #fff);
 }
 
+.reader-speaker[data-turn="c"] {
+  background: var(--highlight);
+  border-color: var(--stroke);
+  color: var(--ink);
+}
+
 .reader-sentence {
   padding: 0;
   border: 0;
