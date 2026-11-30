@@ -250,6 +250,39 @@ It is in that space that I have, at last, learned to feel at home.`,
 كل مساء، كانت تكتب تجاربها في مذكراتها. | kulla masāʾ, kānat taktubu tajāribahā fī mudhakkirātihā.
 قبل العودة، اشترت هدايا تذكارية لعائلتها. | qabla al-ʿawda, ishtarat hadāyā tidhkāriyya li-ʿāʾilatihā.
 ستعود في السنة القادمة، لذلك تدرس العربية الآن كل يوم. | sa-taʿūdu fī as-sana al-qādima, li-dhālika tadrusu al-ʿarabiyya al-āna kulla yawm.`,
+    sari: `
+في الشهر الماضي، تقدمت ساري لوظيفة محللة بيانات في شركة تقنية في القاهرة. | fī ash-shahr al-māḍī, taqaddamat Sārī li-waẓīfat muḥallilat bayānāt fī sharika tiqniyya fī al-qāhira.
+قُبل طلبها، ودُعيت إلى مقابلة يوم الإثنين. | qubila ṭalabuhā, wa-duʿiyat ilā muqābala yawm al-ithnayn.
+سألها المحاور لماذا تريد ترك عملها الحالي. | saʾalahā al-muḥāwir limādhā turīd tark ʿamalihā al-ḥālī.
+أجابت ساري بأنها تبحث عن مسؤولية أكبر وفرصة للنمو. | ajābat Sārī bi-annahā tabḥath ʿan masʾūliyya akbar wa-furṣa li-n-numuww.
+ثم طُلب منها أن تشرح مشروعا فشل. | thumma ṭuliba minhā an tashraḥa mashrūʿan fashil.
+على الرغم من توترها، اعترفت بخطئها وشرحت ما تعلمته منه. | ʿalā ar-raghm min tawatturihā, iʿtarafat bi-khaṭaʾihā wa-sharaḥat mā taʿallamathu minh.
+بعد أسبوع، أبلغتها الشركة بأن الوظيفة قد شغلها شخص آخر. | baʿda usbūʿ, ablaghat-hā ash-sharika bi-anna al-waẓīfa qad shaghalahā shakhṣ ākhar.
+لكنهم عرضوا عليها عقدا لمدة ستة أشهر في فريق آخر. | lākinnahum ʿaraḍū ʿalayhā ʿaqdan li-muddat sittat ashhur fī farīq ākhar.
+لو لم تكن صادقة بشأن فشلها، لربما لم تحصل على ذلك العرض. | law lam takun ṣādiqa bi-shaʾn fashalihā, la-rubbamā lam taḥṣul ʿalā dhālika al-ʿarḍ.
+قبلت ساري العرض، وهي الآن ترى تلك المقابلة تجربة قيّمة. | qabilat Sārī al-ʿarḍ, wa-hiya al-āna tarā tilka al-muqābala tajriba qayyima.`,
+    kota: `
+منذ أن أصبح العمل عن بعد أمرا عاديا، صارت مبانٍ مكتبية كثيرة في وسط القاهرة نصف فارغة. | mundhu an aṣbaḥa al-ʿamal ʿan buʿd amran ʿādiyyan, ṣārat mabānin maktabiyya kathīra fī wasaṭ al-qāhira niṣf fārigha.
+بالنسبة لأصحاب المطاعم والمتاجر المجاورة، يعني تراجع عدد الموظفين فقدان جزء كبير من دخلهم. | bi-n-nisba li-aṣḥāb al-maṭāʿim wa-l-matājir al-mujāwira, yaʿnī tarājuʿ ʿadad al-muwaẓẓafīn fuqdān juzʾ kabīr min dakhlihim.
+غير أنّ ما يُغفَل عنه كثيرا هو الفرص التي يحملها هذا التغيير. | ghayra anna mā yughfal ʿanhu kathīran huwa al-furaṣ allatī yaḥmiluhā hādhā at-taghyīr.
+فقد حوّلت بعض المدن المكاتب الفارغة إلى شقق سكنية، فأعادت السكان إلى وسط المدينة. | fa-qad ḥawwalat baʿḍ al-mudun al-makātib al-fārigha ilā shuqaq sakaniyya, fa-aʿādat as-sukkān ilā wasaṭ al-madīna.
+لا شك أن هذه السياسات مكلفة، وتتطلب تعديل أنظمة البناء. | lā shakka anna hādhihi as-siyāsāt mukallifa, wa-tataṭallab taʿdīl anẓimat al-bināʾ.
+بالإضافة إلى ذلك، ليست كل المباني صالحة للتحويل إلى مساكن. | bi-l-iḍāfa ilā dhālika, laysat kull al-mabānī ṣāliḥa li-t-taḥwīl ilā masākin.
+ويرى المنتقدون أن على الحكومة تشجيع الموظفين على العودة إلى المكاتب. | wa-yarā al-muntaqidūn anna ʿalā al-ḥukūma tashjīʿ al-muwaẓẓafīn ʿalā al-ʿawda ilā al-makātib.
+إلا أنّ إجبار الناس على العودة إلى الأنماط القديمة لا يبدو حلا طويل الأمد. | illā anna ijbār an-nās ʿalā al-ʿawda ilā al-anmāṭ al-qadīma lā yabdū ḥallan ṭawīl al-amad.
+إنّ ما نحتاج إليه هو تخطيط عمراني يجمع بين السكن والعمل والفضاء العام. | inna mā naḥtāju ilayhi huwa takhṭīṭ ʿumrānī yajmaʿ bayna as-sakan wa-l-ʿamal wa-l-faḍāʾ al-ʿāmm.
+وبهذا وحده يمكن لوسط المدينة أن يصمد في عصر العمل المرن. | wa-bi-hādhā waḥdahu yumkin li-wasaṭ al-madīna an yaṣmuda fī ʿaṣr al-ʿamal al-marin.`,
+    bahasa: `
+يقال كثيرا إن تعلم لغة جديدة يمنحك روحا جديدة. | yuqālu kathīran inna taʿallum lugha jadīda yamnaḥuka rūḥan jadīda.
+إنها عبارة جميلة، لكنها ربما بسيطة أكثر من اللازم. | innahā ʿibāra jamīla, lākinnahā rubbamā basīṭa akthar min al-lāzim.
+بعد عشر سنوات في القاهرة، بدأت أحلم بالعربية. | baʿda ʿashr sanawāt fī al-qāhira, badaʾtu aḥlumu bi-l-ʿarabiyya.
+ومع ذلك، كلما اتصلت بأمي بدت لي بعض الكلمات غريبة على لساني فجأة. | wa-maʿa dhālika, kullamā ittaṣaltu bi-ummī badat lī baʿḍ al-kalimāt gharība ʿalā lisānī fajʾa.
+لم أدرك مدى ارتباط اللغة بالذاكرة إلا حين بدأت تلك الذكريات تتلاشى. | lam udrik madā irtibāṭ al-lugha bi-dh-dhākira illā ḥīna badaʾat tilka adh-dhikrayāt tatalāshā.
+منحتني لغتي الثانية حرية أن أكون شخصا آخر: أكثر صراحة، وأحيانا أكثر جرأة. | manaḥatnī lughatī ath-thāniya ḥurriyyat an akūna shakhṣan ākhar: akthar ṣarāḥa, wa-aḥyānan akthar juraʾa.
+لكن لتلك الحرية ثمنا: مسافة تنمو ببطء بيني وبين لغة طفولتي. | lākin li-tilka al-ḥurriyya thamanan: masāfa tanmū bi-buṭʾ baynī wa-bayna lughat ṭufūlatī.
+لعل الهوية ليست شيئا نملكه، بل شيئا نواصل ترجمته. | laʿalla al-huwiyya laysat shayʾan namlikuh, bal shayʾan nuwāṣilu tarjamatah.
+بين لغتين، ثمة مساحة لا تنتمي كليا إلى أي منهما. | bayna lughatayn, thamma misāḥa lā tantamī kulliyyan ilā ayyin minhumā.
+وفي تلك المساحة تحديدا تعلمت أخيرا أن أشعر بأنني في بيتي. | wa-fī tilka al-misāḥa taḥdīdan taʿallamtu akhīran an ashʿura bi-annanī fī baytī.`,
   },
 
   jerman: {

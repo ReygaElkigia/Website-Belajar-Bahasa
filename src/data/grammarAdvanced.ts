@@ -433,6 +433,110 @@ If you haven't read the report, please do so before Monday. | Kalau Anda belum m
       },
     ],
   },
+  arab: {
+    B2: [
+      {
+        title: "Pasif: الفعل المبني للمجهول",
+        body: "Pasif dibentuk dengan mengubah vokal kata kerja: lampau فُعِلَ (kutiba), kini يُفْعَلُ (yuktabu). Pelaku biasanya tidak disebut. Berita sering memilih pasif atau تمّ + masdar (tamma iftitāḥ = telah dibuka).",
+        examples: `
+كُتِبَ التقرير أمس. | kutiba at-taqrīr ams. | Laporan itu ditulis kemarin.
+يُعقَد الاجتماع كل أسبوع. | yuʿqadu al-ijtimāʿ kull usbūʿ. | Rapat diadakan setiap minggu.
+تمّ افتتاح المعرض رسميا. | tamma iftitāḥ al-maʿraḍ rasmiyyan. | Pameran itu telah dibuka secara resmi.`,
+      },
+      {
+        title: "Kalimat pengandaian: إذا, إن, لو",
+        body: "إذا untuk syarat yang mungkin terjadi, إن lebih resmi dan diikuti bentuk jussive, sedangkan لو untuk pengandaian yang tidak nyata, dengan jawaban yang diawali لَـ.",
+        examples: `
+إذا درستَ جيدا نجحتَ. | idhā darasta jayyidan najaḥta. | Kalau kamu belajar dengan baik, kamu akan lulus.
+إن تجتهدْ تنجحْ. | in tajtahid tanjaḥ. | Jika engkau bersungguh-sungguh, engkau berhasil.
+لو كان عندي وقت لسافرتُ معك. | law kāna ʿindī waqt la-sāfartu maʿak. | Seandainya saya punya waktu, saya pasti pergi bersamamu.`,
+      },
+      {
+        title: "Kata sambung relatif: الذي, التي, الذين",
+        body: "Kata ganti relatif menyesuaikan jenis dan jumlah kata benda: الذي (lk), التي (pr), الذان/اللتان (dual), الذين (jamak lk), اللواتي (jamak pr). Hanya dipakai bila kata bendanya definit; jika tidak definit, kata sambung dihilangkan.",
+        examples: `
+الزميل الذي ساعدني من القاهرة. | az-zamīl alladhī sāʿadanī min al-qāhira. | Rekan kerja yang membantu saya berasal dari Kairo.
+قرأت الرواية التي نصحتني بها. | qaraʾtu ar-riwāya allatī naṣaḥtanī bihā. | Saya membaca novel yang kamu sarankan.
+رأيت رجلا يقرأ كتابا. | raʾaytu rajulan yaqraʾu kitāban. | Saya melihat seorang laki-laki yang sedang membaca buku.`,
+      },
+      {
+        title: "Kalimat tidak langsung: قال إنّ dan سأل عن/إذا",
+        body: "Setelah قال dipakai إنّ (dengan kasra), setelah kata kerja lain seperti ذكر, أكد, أعلن dipakai أنّ. Pertanyaan tidak langsung memakai سأل + هل/إذا atau kata tanya.",
+        examples: `
+قال إنه متعب. | qāla innahu mutʿab. | Dia bilang bahwa dia lelah.
+أعلنت الوزارة أنّ المدارس ستُغلق. | aʿlanat al-wizāra anna al-madāris sa-tughlaq. | Kementerian mengumumkan bahwa sekolah akan ditutup.
+سألني أين أسكن. | saʾalanī ayna askun. | Dia bertanya di mana saya tinggal.`,
+      },
+    ],
+    C1: [
+      {
+        title: "Masdar dalam gaya resmi",
+        body: "Bahasa Arab resmi (fuṣḥā media) sangat bergantung pada masdar (kata benda verbal) untuk membuat kalimat padat: من أجل تحسين (demi perbaikan), بهدف تعزيز (dengan tujuan memperkuat).",
+        examples: `
+اتخذت الحكومة إجراءات من أجل تحسين التعليم. | ittakhadhat al-ḥukūma ijrāʾāt min ajl taḥsīn at-taʿlīm. | Pemerintah mengambil langkah demi perbaikan pendidikan.
+عُقد المؤتمر بهدف تعزيز التعاون. | ʿuqida al-muʾtamar bi-hadaf taʿzīz at-taʿāwun. | Konferensi diadakan dengan tujuan memperkuat kerja sama.
+يجب العمل على حماية البيئة. | yajib al-ʿamal ʿalā ḥimāyat al-bīʾa. | Harus diupayakan perlindungan lingkungan.`,
+      },
+      {
+        title: "Penghubung argumen: إذ, حيث, بينما, غير أنّ",
+        body: "Tulisan argumentatif memakai إذ dan حيث (karena, sebab), بينما (sementara), غير أنّ dan إلا أنّ (namun), ومن ثَمّ (oleh karena itu).",
+        examples: `
+لم يحضر الاجتماع، إذ كان مريضا. | lam yaḥḍur al-ijtimāʿ, idh kāna marīḍan. | Dia tidak menghadiri rapat, sebab sedang sakit.
+تحسن الاقتصاد، غير أنّ البطالة ما زالت مرتفعة. | taḥassana al-iqtiṣād, ghayra anna al-baṭāla mā zālat murtafiʿa. | Ekonomi membaik, namun pengangguran masih tinggi.
+ارتفعت الأسعار، ومن ثَمّ انخفض الاستهلاك. | irtafaʿat al-asʿār, wa-min thamma inkhafaḍa al-istihlāk. | Harga naik, oleh karena itu konsumsi menurun.`,
+      },
+      {
+        title: "Kata kerja kāna dan saudara-saudaranya",
+        body: "كان dan saudaranya (أصبح, ما زال, ليس, صار) membuat predikat menjadi akusatif (manṣūb). Dipakai untuk menyatakan perubahan keadaan, kelanjutan, dan penyangkalan.",
+        examples: `
+أصبح الوضع أكثر تعقيدا. | aṣbaḥa al-waḍʿ akthar taʿqīdan. | Keadaannya menjadi lebih rumit.
+ما زال الطريق طويلا. | mā zāla aṭ-ṭarīq ṭawīlan. | Jalannya masih panjang.
+ليس الحل سهلا. | laysa al-ḥall sahlan. | Solusinya tidak mudah.`,
+      },
+      {
+        title: "Inna dan saudara-saudaranya untuk penekanan",
+        body: "إنّ, أنّ, لكنّ, لعلّ, كأنّ membuat subjek menjadi akusatif. إنّ di awal kalimat memberi penekanan, sering dipakai dalam pidato dan tulisan resmi.",
+        examples: `
+إنّ التعليم أساس التقدم. | inna at-taʿlīma asās at-taqaddum. | Sesungguhnya pendidikan adalah dasar kemajuan.
+لعلّ الحل قريب. | laʿalla al-ḥalla qarīb. | Semoga (barangkali) solusinya dekat.
+كأنّ الزمن توقف. | kaʾanna az-zamana tawaqqaf. | Seakan-akan waktu berhenti.`,
+      },
+    ],
+    C2: [
+      {
+        title: "Surat resmi dan bahasa diplomasi",
+        body: "Surat resmi Arab punya rumus tetap: تحية طيبة وبعد di pembuka, يسرّنا أن (dengan senang hati kami), نودّ إحاطتكم علما (kami ingin memberitahukan), dan وتفضلوا بقبول فائق الاحترام di penutup.",
+        examples: `
+يسرّنا أن ندعوكم لحضور حفل الافتتاح. | yasurrunā an nadʿūkum li-ḥuḍūr ḥafl al-iftitāḥ. | Dengan senang hati kami mengundang Anda menghadiri upacara pembukaan.
+نودّ إحاطتكم علما بأن الموعد قد تغيّر. | nawaddu iḥāṭatakum ʿilman bi-anna al-mawʿid qad taghayyar. | Kami ingin memberitahukan bahwa jadwalnya telah berubah.
+وتفضلوا بقبول فائق الاحترام والتقدير. | wa-tafaḍḍalū bi-qabūl fāʾiq al-iḥtirām wa-t-taqdīr. | Terimalah hormat dan penghargaan kami yang setinggi-tingginya.`,
+      },
+      {
+        title: "Balāgha: tasybih, istiʿārah, dan kināyah",
+        body: "Ilmu balāgha membedakan tasybih (perumpamaan dengan alat seperti كـ), istiʿārah (metafora tanpa alat perbandingan), dan kināyah (sindiran halus tentang sifat). Ini kunci membaca sastra dan pidato Arab.",
+        examples: `
+العلم كالنور. | al-ʿilmu ka-n-nūr. | Ilmu bagaikan cahaya. (tasybih)
+رأيت أسدا يخطب في الناس. | raʾaytu asadan yakhṭubu fī an-nās. | Saya melihat seekor singa berpidato di depan orang banyak. (istiʿārah: orang pemberani)
+فلان كثير الرماد. | fulān kathīr ar-ramād. | Si fulan banyak abunya. (kināyah: sangat dermawan, sering memasak untuk tamu)`,
+      },
+      {
+        title: "Kalimat penekanan: ما … إلا dan إنما",
+        body: "Pola ما … إلا (tidak lain hanyalah) dan إنما (sesungguhnya hanya) membatasi makna (qaṣr), sangat khas dalam bahasa Arab resmi dan Al-Qur'an.",
+        examples: `
+ما النجاح إلا ثمرة الجهد. | mā an-najāḥ illā thamarat al-juhd. | Keberhasilan tidak lain adalah buah dari usaha.
+إنما الأعمال بالنيات. | innamā al-aʿmāl bi-n-niyyāt. | Sesungguhnya amal itu tergantung niatnya.
+لا يفهم هذا إلا المتخصصون. | lā yafham hādhā illā al-mutakhaṣṣiṣūn. | Hanya para spesialis yang memahami ini.`,
+      },
+      {
+        title: "Fuṣḥā dan ʿāmmiyya: memilih register",
+        body: "Penutur mahir berpindah antara fuṣḥā (bahasa baku) dan ʿāmmiyya (dialek) sesuai situasi. Contohnya ingin: أريد (fuṣḥā), عايز (Mesir), بدّي (Syam). Tulisan resmi selalu fuṣḥā.",
+        examples: `
+أريد أن أذهب إلى السوق. | urīdu an adhhaba ilā as-sūq. | Saya ingin pergi ke pasar. (fuṣḥā)
+عايز أروح السوق. | ʿāyiz arūḥ is-sūʾ. | Saya mau ke pasar. (dialek Mesir)
+بدّي روح عالسوق. | biddī rūḥ ʿa-s-sūʾ. | Saya mau ke pasar. (dialek Syam)`,
+      },
+    ],
+  },
 };
 
 export function grammarAdvancedFor(slug: string, level: AdvancedLevel): Grammar[] {

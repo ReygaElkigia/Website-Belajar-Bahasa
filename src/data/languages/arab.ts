@@ -176,6 +176,138 @@ sudah | قد | qad | di depan kata kerja lampau: قد ذهب = dia sudah pergi
 belum | لم ... بعد | lam ... baʿdu | لم أذهب بعد = saya belum pergi
 mulai | يبدأ | yabdaʾu | kata dasar: بدأ (badaʾa)
 selesai | ينتهي | yantahī | kata dasar: انتهى (intahā)
+# ---------- B2: karier
+wawancara | مقابلة | muqābala | مقابلة عمل = wawancara kerja
+gaji | راتب | rātib | jamak: رواتب
+rapat | اجتماع | ijtimāʿ
+tenggat | موعد نهائي | mawʿid nihāʾī
+rekankerja | زميل | zamīl | perempuan: زميلة
+tanggungjawab | مسؤولية | masʾūliyya
+kontrak | عقد | ʿaqd
+pengalamankerja | خبرة عملية | khibra ʿamaliyya
+melamar | يتقدم لوظيفة | yataqaddam li-waẓīfa | kata dasar: تقدّم
+mengundurkan | يستقيل | yastaqīl | kata dasar: استقال
+# ---------- B2: media
+berita | أخبار | akhbār | tunggal: خبر
+internet | الإنترنت | al-intarnit
+data | بيانات | bayānāt
+privasi | الخصوصية | al-khuṣūṣiyya
+aplikasi | تطبيق | taṭbīq
+iklan | إعلان | iʿlān
+sumber | مصدر | maṣdar | jamak: مصادر
+ai | الذكاء الاصطناعي | adh-dhakāʾ al-iṣṭināʿī
+mengunduh | يحمّل | yuḥammil | kata dasar: حمّل
+menyebarkan | ينشر | yanshur | kata dasar: نشر
+# ---------- B2: lingkungan
+polusi | تلوث | talawwuth
+iklim | تغير المناخ | taghayyur al-munākh
+energi | الطاقة المتجددة | aṭ-ṭāqa al-mutajaddida
+sampah | نفايات | nifāyāt
+penduduk | سكان | sukkān
+kebijakan | سياسة | siyāsa
+sukarelawan | متطوع | mutaṭawwiʿ
+daurulang | يعيد التدوير | yuʿīd at-tadwīr
+menghemat | يوفّر | yuwaffir
+melindungi | يحمي | yaḥmī | kata dasar: حمى
+# ---------- B2: diskusi
+namun | لكنّ | lākinna | lebih resmi: غير أنّ
+olehkarena | لذلك | li-dhālika | resmi: ولذا
+selainitu | بالإضافة إلى ذلك | bi-l-iḍāfa ilā dhālika
+meskipun | على الرغم من | ʿalā ar-raghm min
+menurutsaya | في رأيي | fī raʾyī
+sebaliknya | على العكس | ʿalā al-ʿaks
+alasan | سبب | sabab
+kesimpulan | خلاصة | khulāṣa | juga: استنتاج
+sudutpandang | وجهة نظر | wijhat naẓar
+membuktikan | يثبت | yuthbit | kata dasar: أثبت
+# ---------- C1: ekonomi
+pasar | سوق | sūq
+investasi | استثمار | istithmār
+inflasi | تضخم | taḍakhkhum
+pertumbuhan | نمو | numuww
+krisis | أزمة | azma
+keuntungan | ربح | ribḥ | jamak: أرباح
+pajak | ضريبة | ḍarība
+negosiasi | مفاوضات | mufāwaḍāt
+strategi | استراتيجية | istrātījiyya
+persaingan | منافسة | munāfasa
+# ---------- C1: ilmu
+penelitian | بحث | baḥth | jamak: أبحاث
+hipotesis | فرضية | faraḍiyya
+analisis | تحليل | taḥlīl
+bukti | دليل | dalīl | jamak: أدلة
+teori | نظرية | naẓariyya
+percobaan | تجربة | tajriba
+metode | منهج | manhaj | juga: طريقة
+temuan | نتائج | natāʾij | tunggal: نتيجة
+menyimpulkan | يستنتج | yastantij
+mengutip | يقتبس | yaqtabis
+# ---------- C1: hukum
+pemerintah | حكومة | ḥukūma
+pemilu | انتخابات | intikhābāt
+undangundang | قانون | qānūn
+ham | حقوق الإنسان | ḥuqūq al-insān
+pengadilan | محكمة | maḥkama
+demokrasi | ديمقراطية | dīmuqrāṭiyya
+kebebasan | حرية | ḥurriyya
+korupsi | فساد | fasād
+warganegara | مواطن | muwāṭin
+reformasi | إصلاح | iṣlāḥ
+# ---------- C1: budaya
+karyaseni | عمل فني | ʿamal fannī
+pameran | معرض | maʿraḍ
+sastra | أدب | adab
+tradisi | تقليد | taqlīd | jamak: تقاليد
+warisan | التراث الثقافي | at-turāth ath-thaqāfī
+penonton | جمهور | jumhūr
+kritikus | ناقد | nāqid
+inspirasi | إلهام | ilhām
+keberagaman | التنوع | at-tanawwuʿ
+ekspresi | يعبّر | yuʿabbir | kata dasar: عبّر عن
+# ---------- C2: abstrak
+kesadaran | وعي | waʿy
+keadilan | عدالة | ʿadāla
+identitas | هوية | huwiyya
+nilai | قيمة | qīma | jamak: قيم
+makna | معنى | maʿnā
+etika | أخلاقيات | akhlāqiyyāt
+paradoks | مفارقة | mufāraqa
+prasangka | تحيز | taḥayyuz | juga: حكم مسبق
+kebijaksanaan | حكمة | ḥikma
+keberadaan | وجود | wujūd
+# ---------- C2: formal
+sehubungan | بالإشارة إلى | bi-l-ishāra ilā
+denganhormat | السيد المحترم | as-sayyid al-muḥtaram | pembuka: تحية طيبة وبعد
+demikian | وتفضلوا بقبول فائق الاحترام | wa-tafaḍḍalū bi-qabūl fāʾiq al-iḥtirām | penutup surat resmi
+terlampir | مرفق | murfaq
+sesuai | وفقا لـ | wafqan li-
+mempertimbangkan | يأخذ بعين الاعتبار | yaʾkhudh bi-ʿayn al-iʿtibār
+menindaklanjuti | يتابع | yutābiʿ
+mengusulkan | يقترح | yaqtariḥ
+kesepakatan | اتفاق | ittifāq | juga: اتفاقية (perjanjian)
+delegasi | وفد | wafd
+# ---------- C2: wacana
+menegaskan | يؤكد | yuʾakkid
+menyiratkan | يلمّح | yulammiḥ
+mengakui | يعترف | yaʿtarif
+membantah | يفنّد | yufannid | menyangkal: ينفي
+menyoroti | يسلط الضوء على | yusalliṭ aḍ-ḍawʾ ʿalā
+konteks | سياق | siyāq
+nuansa | فارق دقيق | fāriq daqīq
+ironi | سخرية | sukhriyya | ironi situasi: مفارقة
+retorika | بلاغة | balāgha
+implikasi | دلالة | dalāla | dampak: تبعات
+# ---------- C2: kiasan
+peribahasa | مثل | mathal | jamak: أمثال
+kiasan | مجاز | majāz
+perumpamaan | تشبيه | tashbīh | metafora: استعارة
+sindiran | تهكم | tahakkum
+pepatah | حكمة | ḥikma | juga: قول مأثور
+majas | الصور البلاغية | aṣ-ṣuwar al-balāghiyya
+amanat | العبرة | al-ʿibra
+harfiah | حرفي | ḥarfī
+tersirat | ضمني | ḍimnī
+tersurat | صريح | ṣarīḥ
 `,
   phrases: `
 s1 | كيف حالك؟ | kayfa ḥāluk?
@@ -237,6 +369,54 @@ r1 | عندما كنت صغيرا، كنت أسكن في قرية. | ʿindamā k
 r2 | لم يسبق لي أن ركبت طائرة. | lam yasbiq lī an rakibtu ṭāʾira.
 r3 | في السنة القادمة سأدرس في الخارج. | fī as-sana al-qādima sa-adrusu fī al-khārij.
 r4 | إذا كان عندي وقت، أريد أن أتعلم لغة أخرى. | idhā kāna ʿindī waqt, urīdu an ataʿallama lugha ukhrā.
+kr1 | أودّ التقدم لهذه الوظيفة. | awaddu at-taqaddum li-hādhihi al-waẓīfa.
+kr2 | متى الموعد النهائي لهذا المشروع؟ | matā al-mawʿid an-nihāʾī li-hādhā al-mashrūʿ?
+kr3 | هل يمكننا تغيير موعد الاجتماع؟ | hal yumkinunā taghyīr mawʿid al-ijtimāʿ?
+kr4 | أنا مسؤول عن فريق التسويق. | anā masʾūl ʿan farīq at-taswīq.
+md1 | ما مصدر هذا الخبر؟ | mā maṣdar hādhā al-khabar?
+md2 | لا تنشر معلومات لم يتم التحقق منها. | lā tanshur maʿlūmāt lam yatimm at-taḥaqquq minhā.
+md3 | هذا التطبيق يجمع بيانات كثيرة جدا. | hādhā at-taṭbīq yajmaʿ bayānāt kathīra jiddan.
+md4 | الذكاء الاصطناعي يغيّر طريقة عملنا. | adh-dhakāʾ al-iṣṭināʿī yughayyir ṭarīqat ʿamalinā.
+lg1 | يجب أن نقلل النفايات البلاستيكية. | yajib an nuqallil an-nifāyāt al-blāstīkiyya.
+lg2 | تغير المناخ يؤثر على الجميع. | taghayyur al-munākh yuʾaththir ʿalā al-jamīʿ.
+lg3 | تحتاج الحكومة إلى سياسة طاقة أفضل. | taḥtāj al-ḥukūma ilā siyāsat ṭāqa afḍal.
+lg4 | أتطوع كل شهر. | ataṭawwaʿ kull shahr.
+ds1 | في رأيي، هناك سبب آخر. | fī raʾyī, hunāka sabab ākhar.
+ds2 | ومع ذلك، ما زلت لا أوافق. | wa-maʿa dhālika, mā ziltu lā uwāfiq.
+ds3 | لذلك، نحتاج إلى أدلة. | li-dhālika, naḥtāj ilā adilla.
+ds4 | ما خلاصة هذا النقاش؟ | mā khulāṣat hādhā an-niqāsh?
+ek1 | التضخم هذا العام أعلى من المتوقع. | at-taḍakhkhum hādhā al-ʿām aʿlā min al-mutawaqqaʿ.
+ek2 | تستثمر تلك الشركة في جنوب شرق آسيا. | tastathmir tilka ash-sharika fī janūb sharq āsiyā.
+ek3 | استغرقت المفاوضات وقتا أطول مما توقعنا. | istaghraqat al-mufāwaḍāt waqtan aṭwal mimmā tawaqqaʿnā.
+ek4 | المنافسة في هذا السوق شديدة جدا. | al-munāfasa fī hādhā as-sūq shadīda jiddan.
+il1 | نتائج هذا البحث تدعم فرضيتنا. | natāʾij hādhā al-baḥth tadʿam faraḍiyyatanā.
+il2 | نحتاج إلى مزيد من الأدلة. | naḥtāj ilā mazīd min al-adilla.
+il3 | المنهج موضّح في القسم الثاني. | al-manhaj muwaḍḍaḥ fī al-qism ath-thānī.
+il4 | هذه النتائج تحتاج إلى مراجعة. | hādhihi an-natāʾij taḥtāj ilā murājaʿa.
+hk1 | لكل مواطن الحق في التصويت. | li-kull muwāṭin al-ḥaqq fī at-taṣwīt.
+hk2 | تعرض القانون الجديد لانتقادات كثيرة. | taʿarraḍa al-qānūn al-jadīd li-intiqādāt kathīra.
+hk3 | أصدرت المحكمة حكمها في القضية أمس. | aṣdarat al-maḥkama ḥukmahā fī al-qaḍiyya ams.
+hk4 | حرية الصحافة ركيزة من ركائز الديمقراطية. | ḥurriyyat aṣ-ṣaḥāfa rakīza min rakāʾiz ad-dīmuqrāṭiyya.
+bd1 | يعرض هذا المعرض أعمال فنانين شباب. | yaʿriḍ hādhā al-maʿraḍ aʿmāl fannānīn shabāb.
+bd2 | توارثت الأجيال هذا التقليد. | tawārathat al-ajyāl hādhā at-taqlīd.
+bd3 | أشاد النقاد بتلك الرواية. | ashāda an-nuqqād bi-tilka ar-riwāya.
+bd4 | التنوع مصدر غنانا. | at-tanawwuʿ maṣdar ghinānā.
+ab1 | ما معنى الحياة في رأيك؟ | mā maʿnā al-ḥayāh fī raʾyik?
+ab2 | العدالة لا تعني دائما المساواة. | al-ʿadāla lā taʿnī dāʾiman al-musāwāh.
+ab3 | تتشكل هويتنا من خلال تجاربنا. | tatashakkal huwiyyatunā min khilāl tajāribinā.
+ab4 | كثيرا ما ينشأ التحيز من الجهل. | kathīran mā yansha'u at-taḥayyuz min al-jahl.
+fm1 | تحية طيبة وبعد، نود إحاطتكم علما بما يلي. | taḥiyya ṭayyiba wa-baʿd, nawaddu iḥāṭatakum ʿilman bimā yalī.
+fm2 | بالإشارة إلى رسالتكم، نقترح عقد اجتماع. | bi-l-ishāra ilā risālatikum, naqtariḥ ʿaqd ijtimāʿ.
+fm3 | تجدون الوثائق المطلوبة مرفقة. | tajidūna al-wathāʾiq al-maṭlūba murfaqa.
+fm4 | سنتابع هذا الاتفاق في أقرب وقت ممكن. | sa-nutābiʿ hādhā al-ittifāq fī aqrab waqt mumkin.
+wc1 | يلمّح الكاتب إلى أن تلك السياسة قد فشلت. | yulammiḥ al-kātib ilā anna tilka as-siyāsa qad fashilat.
+wc2 | علينا أن ننظر إلى السياق أولا. | ʿalaynā an nanẓur ilā as-siyāq awwalan.
+wc3 | اعترف بخطئه لكنه نفى الاتهام. | iʿtarafa bi-khaṭaʾihi lākinnahu nafā al-ittihām.
+wc4 | ومن المفارقة أن ذلك الحل أدى إلى مشكلات جديدة. | wa-min al-mufāraqa anna dhālika al-ḥall addā ilā mushkilāt jadīda.
+ks1 | قطرة قطرة يمتلئ الكأس. | qaṭra qaṭra yamtaliʾ al-kaʾs. | tetes demi tetes gelas pun penuh
+ks2 | تحت السواهي دواهي. | taḥta as-sawāhī dawāhī. | di balik yang tenang tersimpan bahaya
+ks3 | الطبل الأجوف يعلو صوته. | aṭ-ṭabl al-ajwaf yaʿlū ṣawtuh. | gendang kosong paling nyaring
+ks4 | سبق السيف العذل. | sabaqa as-sayfu al-ʿadhal. | pedang sudah lebih dulu dari celaan; sudah terlambat
 `,
   alphabet: {
     title: "Huruf hijaiyah",
