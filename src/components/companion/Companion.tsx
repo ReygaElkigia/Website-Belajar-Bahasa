@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeftRight, EyeOff, Lightbulb, MoreHorizontal, Volume2, VolumeX, X } from "lucide-react";

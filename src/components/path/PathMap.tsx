@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, BookOpenText, Check, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, RotateCcw, Trophy, Type, Volume2, VolumeX } from "lucide-react";

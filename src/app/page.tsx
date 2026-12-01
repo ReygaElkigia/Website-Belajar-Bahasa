@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { conceptById, concepts, languages, onlineLanguages, phraseConcepts } from "@/data";
 import { unitsInEveryLanguage } from "@/data/curriculum";
 import { HeroGreeting, type Greeting } from "@/components/HeroGreeting";

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Flame } from "lucide-react";
 import { levelInfo } from "@/data/gamify";
 import { streak, today, useProgress } from "@/lib/progress";

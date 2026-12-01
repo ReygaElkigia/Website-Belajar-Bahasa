@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowRight, Volume2 } from "lucide-react";
 import { themeFor, themeVars } from "@/data/themes";
@@ -68,11 +68,13 @@ export function WorldPicker({ items, units, lessons, top }: { items: WorldItem[]
     <section className="anime-hero world-picker themed" style={themeVars(t)} aria-label="Pilih bahasa yang ingin dipelajari">
       <Parallax>
         <div className="scene-stack">
-          <div key={`p-${pt.id}`}>
-            <SceneBackdrop theme={pt} id={`wp-prev-${pt.id}`} />
-          </div>
+          {pt.id !== t.id && (
+            <div key={`p-${pt.id}`}>
+              <SceneBackdrop theme={pt} id={`wp-prev-${pt.id}`} still />
+            </div>
+          )}
           <div key={`c-${t.id}`} className="scene-fade">
-            <SceneBackdrop theme={t} id={`wp-${t.id}`} />
+            <SceneBackdrop theme={t} id={`wp-${t.id}`} still />
           </div>
         </div>
         <Particles key={t.id} kind={t.particle} seed={i + 3} />

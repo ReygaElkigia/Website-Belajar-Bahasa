@@ -1,14 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/nunito";
-import "@fontsource/m-plus-rounded-1c/700.css";
-import "@fontsource/m-plus-rounded-1c/800.css";
+import "@fontsource/m-plus-rounded-1c/latin-700.css";
+import "@fontsource/m-plus-rounded-1c/latin-800.css";
 import "./globals.css";
 import "./anime.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { GameLayer } from "@/components/mascot/GameLayer";
 import { PwaBoot } from "@/components/pwa/PwaBoot";
-import { Companion } from "@/components/companion/Companion";
+import { LazyCompanion } from "@/components/companion/LazyCompanion";
 import { FxLayer } from "@/components/fx/FxLayer";
 import { WorldTransition } from "@/components/fx/WorldTransition";
 import { languages } from "@/data";
@@ -50,7 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteFooter />
         <TabBar />
         <GameLayer />
-        <Companion />
+        <LazyCompanion />
         <FxLayer />
         <WorldTransition langs={languages.map((l) => ({ slug: l.slug, name: l.name, native: l.native, glyph: l.glyph, tts: l.tts }))} />
         <PwaBoot />

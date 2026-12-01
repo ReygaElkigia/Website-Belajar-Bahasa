@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useCallback, useEffect, useState } from "react";
 import { Check, RotateCcw, Volume2, X } from "lucide-react";
 import { speak, useVoiceStatus } from "@/lib/speech";

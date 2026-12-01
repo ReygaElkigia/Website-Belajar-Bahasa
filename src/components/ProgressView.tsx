@@ -1,8 +1,7 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useState } from "react";
-import { concepts, languages } from "@/data";
 import { unitsFor } from "@/data/curriculum";
 import { PASS, learnedCount, resetProgress, setGoal, streak, today, useProgress } from "@/lib/progress";
 import { BADGES, GOALS, levelInfo } from "@/data/gamify";
@@ -16,7 +15,13 @@ import { READING_IDS, WORK_PART_IDS, WRITING_PART_IDS, workExamId, writingExamId
 
 const DAYS = 28;
 
-export function ProgressView() {
+export interface LangLite {
+  slug: string;
+  name: string;
+}
+
+/** Data bahasa dikirim ringkas dari server agar halaman ini tidak memuat seluruh kosakata. */
+export function ProgressView({ languages, conceptCount }: { languages: LangLite[]; conceptCount: number }) {
   const p = useProgress();
   const [confirm, setConfirm] = useState(false);
   // Isi halaman bergantung pada tanggal dan penyimpanan perangkat, jadi hanya dirender di peramban.
@@ -200,7 +205,7 @@ export function ProgressView() {
                         </div>
                       </td>
                       <td className="num">
-                        {learnedCount(p, l.slug)} / {concepts.length}
+                        {learnedCount(p, l.slug)} / {conceptCount}
                       </td>
                       <td className="num">
                         <Link href={`/bahasa/${l.slug}/bacaan/`}>
@@ -229,7 +234,7 @@ export function ProgressView() {
         )}
       </section>
 
-      <AppPanel />
+      <AppPanel langs={languages} />
 
       <TuuSettingsPanel compact />
 

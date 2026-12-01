@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { onGameEvent, type GameEvent } from "@/lib/progress";

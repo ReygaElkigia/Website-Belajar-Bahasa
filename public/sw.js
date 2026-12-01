@@ -1,7 +1,7 @@
 /* Service worker Tutur.
  * - Kerangka aplikasi disimpan saat dipasang.
  * - Halaman: jaringan dulu, lalu cache, lalu halaman offline.
- * - Aset _next, font, ikon: cache dulu (namanya sudah berversi).
+ * - Aset _next, font, ikon, poster latar: cache dulu.
  * - Rekaman Wikimedia yang pernah diputar disimpan agar bisa didengar offline.
  * - Pengingat harian lewat Periodic Background Sync (bila peramban mendukung).
  * VERSION diganti oleh scripts/postbuild.mjs setiap build.
@@ -77,7 +77,9 @@ self.addEventListener("fetch", (event) => {
   }
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
 
-  if (url.pathname.includes("/_next/static/") || url.pathname.includes("/icons/")) {
+  // Poster latar (.webp) jarang berubah dan dipakai di banyak halaman. Video .mp4
+  // sengaja tidak disimpan di sini karena diputar dengan permintaan Range.
+  if (url.pathname.includes("/_next/static/") || url.pathname.includes("/icons/") || (url.pathname.includes("/video/") && url.pathname.endsWith(".webp"))) {
     event.respondWith(cacheFirst(req, ASSETS));
     return;
   }

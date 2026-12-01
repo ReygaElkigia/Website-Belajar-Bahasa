@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { CircleCheck } from "lucide-react";
 import { PASS, useProgress } from "@/lib/progress";
 import { UnitIcon } from "@/components/UnitIcon";

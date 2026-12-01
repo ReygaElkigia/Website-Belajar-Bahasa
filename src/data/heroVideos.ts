@@ -3,7 +3,7 @@
  * pemandangan SVG diganti video; bila tidak, pemandangan SVG tetap dipakai.
  *
  * Berkas disimpan di public/video/<id>.mp4 (maks. ±1,5 MB, 960 px, tanpa suara)
- * beserta gambar poster public/video/<id>.jpg untuk mode hemat dan gerak minimal.
+ * beserta gambar poster public/video/<id>.webp untuk mode hemat dan gerak minimal.
  * Kredit wajib dicantumkan sesuai lisensi sumbernya (lihat halaman Kredit).
  */
 export interface HeroVideo {
@@ -20,7 +20,7 @@ export interface HeroVideo {
 export const heroVideos: Record<string, HeroVideo> = {
   default: {
     src: "/video/default.mp4",
-    poster: "/video/default.jpg",
+    poster: "/video/default.webp",
     focus: "40% 50%",
     author: "Stepleton",
     source: "Lenticular cloud over Longs Peak, Colorado (time lapse)",
@@ -29,7 +29,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   inggris: {
     src: "/video/inggris.mp4",
-    poster: "/video/inggris.jpg",
+    poster: "/video/inggris.webp",
     focus: "32% 50%",
     author: "nabs",
     source: "Timelapse from Waterloo Bridge, London",
@@ -38,7 +38,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   jepang: {
     src: "/video/jepang.mp4",
-    poster: "/video/jepang.jpg",
+    poster: "/video/jepang.webp",
     focus: "45% 50%",
     author: "Stefan Lins",
     source: "JP Park Sakura C 20180330",
@@ -47,7 +47,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   korea: {
     src: "/video/korea.mp4",
-    poster: "/video/korea.jpg",
+    poster: "/video/korea.webp",
     focus: "80% 50%",
     author: "Nesnad",
     source: "View-of-Seoul-from63-Building-2019-7-27",
@@ -56,7 +56,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   mandarin: {
     src: "/video/mandarin.mp4",
-    poster: "/video/mandarin.jpg",
+    poster: "/video/mandarin.webp",
     focus: "36% 50%",
     author: "Yigang Yu",
     source: "Shanghai Bund, Lujiazui Skyline Timelapse",
@@ -65,7 +65,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   arab: {
     src: "/video/arab.mp4",
-    poster: "/video/arab.jpg",
+    poster: "/video/arab.webp",
     focus: "50% 50%",
     author: "blmcalifornia",
     source: "Mojave Desert Sunset (40480403760)",
@@ -74,7 +74,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   jerman: {
     src: "/video/jerman.mp4",
-    poster: "/video/jerman.jpg",
+    poster: "/video/jerman.webp",
     focus: "78% 50%",
     author: "André Götzmann",
     source: "Deutsche Welle - Daily Drone - Burg Gleichen",
@@ -83,7 +83,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   prancis: {
     src: "/video/prancis.mp4",
-    poster: "/video/prancis.jpg",
+    poster: "/video/prancis.webp",
     focus: "50% 50%",
     author: "Yann Caradec",
     source: "Timelapse Tour Eiffel à Paris",
@@ -92,7 +92,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   spanyol: {
     src: "/video/spanyol.mp4",
-    poster: "/video/spanyol.jpg",
+    poster: "/video/spanyol.webp",
     focus: "52% 50%",
     author: "Jynus",
     source: "Patio de los Leones",
@@ -101,7 +101,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   rusia: {
     src: "/video/rusia.mp4",
-    poster: "/video/rusia.jpg",
+    poster: "/video/rusia.webp",
     focus: "50% 50%",
     author: "Incola",
     source: "Snow timelapse 2014",
@@ -110,7 +110,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   italia: {
     src: "/video/italia.mp4",
-    poster: "/video/italia.jpg",
+    poster: "/video/italia.webp",
     focus: "45% 50%",
     author: "Deror avi",
     source: "Canal Grande MVI 0763",
@@ -119,7 +119,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   thai: {
     src: "/video/thai.mp4",
-    poster: "/video/thai.jpg",
+    poster: "/video/thai.webp",
     focus: "40% 50%",
     author: "Don Ramey Logan",
     source: "Silom Sunset Timelapse by Don Ramey Logan",
@@ -128,7 +128,7 @@ export const heroVideos: Record<string, HeroVideo> = {
   },
   hindi: {
     src: "/video/hindi.mp4",
-    poster: "/video/hindi.jpg",
+    poster: "/video/hindi.webp",
     focus: "42% 50%",
     author: "ZDF/Terra X/interscience film/Faber Courtial/Gero von Boehm",
     source: "Taj Mahal - Mausoleum der Liebe (CC BY-SA 4.0)",

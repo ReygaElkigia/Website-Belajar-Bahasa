@@ -6474,3 +6474,23 @@ button.world-flag[aria-current="true"] {
 .sim-panel > div {
   flex: 1 1 280px;
 }
+
+/* Latar diam yang berganti: gerak perlahan agar tetap hidup tanpa mengunduh video */
+img.scene-video {
+  animation: still-drift 9s var(--ease) both;
+}
+
+@keyframes still-drift {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  img.scene-video {
+    animation: none;
+  }
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ProgressView } from "@/components/ProgressView";
+import { concepts, languages } from "@/data";
 import { PageHero } from "@/components/anime/Themed";
 
 export const metadata: Metadata = {
@@ -18,7 +19,7 @@ export default function ProgressPage() {
       </PageHero>
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="wrap">
-          <ProgressView />
+          <ProgressView languages={languages.map((l) => ({ slug: l.slug, name: l.name }))} conceptCount={concepts.length} />
         </div>
       </section>
     </>

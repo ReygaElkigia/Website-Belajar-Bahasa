@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { languages } from "@/data";
 import { exams, questionCount } from "@/data/exams";
 import { PageHero } from "@/components/anime/Themed";

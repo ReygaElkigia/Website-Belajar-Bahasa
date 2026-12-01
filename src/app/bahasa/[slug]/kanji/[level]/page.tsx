@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { kanjiIndex } from "@/data/kanji";
 import { KANJI_LEVELS, LEVEL_INFO, type KanjiLevel } from "@/data/kanji/meta";

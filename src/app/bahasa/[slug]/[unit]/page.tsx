@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { concepts, getLanguage, languages, unitById, unitPhrases, unitVocab } from "@/data";
 import { unitsFor } from "@/data/curriculum";

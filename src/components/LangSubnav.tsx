@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { BookOpenText, Briefcase, Brush, PenLine, Clapperboard, Compass, ListOrdered, Route, Type } from "lucide-react";

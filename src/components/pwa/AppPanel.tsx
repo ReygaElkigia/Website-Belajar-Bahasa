@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { Bell, BellOff, Download, Share, SquarePlus } from "lucide-react";
-import { languages } from "@/data";
 import {
   canPromptInstall,
   disableReminders,
@@ -18,7 +17,7 @@ import {
 const REM_KEY = "tutur:reminders";
 
 /** Panel di halaman progres: pasang aplikasi, pengingat, dan daftar bahasa offline. */
-export function AppPanel() {
+export function AppPanel({ langs }: { langs: { slug: string; name: string }[] }) {
   const [mounted, setMounted] = useState(false);
   const [, force] = useState(0);
   const [rem, setRem] = useState<string>("off");
@@ -37,7 +36,7 @@ export function AppPanel() {
   if (!mounted) return null;
   const standalone = isStandalone();
   const saved = savedLanguages();
-  const savedNames = languages.filter((l) => saved[l.slug]).map((l) => l.name);
+  const savedNames = langs.filter((l) => saved[l.slug]).map((l) => l.name);
 
   const toggleRem = async () => {
     setMsg(null);

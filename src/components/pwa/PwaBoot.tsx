@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useMemo, useState } from "react";
 import { WifiOff, X } from "lucide-react";
 import { registerServiceWorker, writeReminderMeta } from "@/lib/pwa";

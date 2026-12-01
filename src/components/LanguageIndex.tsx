@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useState } from "react";
 import { unitsDone, useProgress } from "@/lib/progress";
 import { themeFor, themeVars } from "@/data/themes";

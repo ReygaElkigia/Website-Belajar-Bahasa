@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play, Volume2 } from "lucide-react";
 import { speak } from "@/lib/speech";
@@ -66,11 +66,13 @@ export function HeroGreeting({ items, title, lead }: { items: Greeting[]; title:
     <section className="anime-hero home-hero themed" style={themeVars(t)} aria-label="Sapaan dalam berbagai bahasa">
       <Parallax>
         <div className="scene-stack">
-          <div key={`p-${pt.id}`}>
-            <SceneBackdrop theme={pt} id={`home-prev-${pt.id}`} />
-          </div>
+          {pt.id !== t.id && (
+            <div key={`p-${pt.id}`}>
+              <SceneBackdrop theme={pt} id={`home-prev-${pt.id}`} still />
+            </div>
+          )}
           <div key={`c-${t.id}`} className="scene-fade">
-            <SceneBackdrop theme={t} id={`home-${t.id}`} />
+            <SceneBackdrop theme={t} id={`home-${t.id}`} still />
           </div>
         </div>
         <Particles key={t.id} kind={t.particle} seed={i + 5} />
