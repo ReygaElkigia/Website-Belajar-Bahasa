@@ -5664,24 +5664,6 @@ button.world-flag[aria-current="true"] {
   }
 }
 
-/* Video latar: memenuhi area seperti pemandangan SVG */
-.scene-video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  pointer-events: none;
-}
-
-/* Dunia dengan video asli tidak memakai partikel kartun di atasnya */
-.anime-hero:has(.scene-fade .scene-video) .particles,
-.page-anime-head .anime-hero:has(.scene-video) .particles,
-.world-warp:has(.scene-video) .particles {
-  display: none;
-}
-
 /* Tuu di layar sempit: pesan otomatis diringkas jadi tombol kecil selama
    pengunjung masih di bagian atas halaman, agar judul dan tombol Mulai tetap
    terlihat. Balon terbuka saat diketuk atau setelah halaman digulir. */
@@ -6519,26 +6501,6 @@ button.world-flag[aria-current="true"] {
   flex: 1 1 280px;
 }
 
-/* Latar diam yang berganti: gerak perlahan agar tetap hidup tanpa mengunduh video */
-img.scene-video {
-  animation: still-drift 9s var(--ease) both;
-}
-
-@keyframes still-drift {
-  from {
-    transform: scale(1.08);
-  }
-  to {
-    transform: scale(1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  img.scene-video {
-    animation: none;
-  }
-}
-
 /* Catatan tata bahasa per level, bisa dibuka-tutup */
 .grammar-levels {
   display: grid;
@@ -7131,4 +7093,757 @@ img.scene-video {
   gap: 6px;
   margin: 0;
   padding-left: 20px;
+}
+
+/* =========================================================
+   Beranda (tata letak 2026-12): hero dua kolom, kartu bahasa
+   ringkas di layar sempit, kartu fitur, dan kartu ujian.
+   ========================================================= */
+
+/* Hero: di layar lebar judul dan tombol di kiri, sapaan di kanan, sehingga
+   tombol Mulai terlihat tanpa menggulir di laptop 1366x768. */
+.home-hero {
+  min-height: 0;
+}
+
+.home-hero-inner {
+  grid-template-areas: "greet" "tabs" "copy";
+  padding-block: 40px 56px;
+}
+
+.home-hero .hero-greet {
+  grid-area: greet;
+  min-width: 0;
+  container-type: inline-size;
+}
+
+/* Sapaan selalu satu baris. Ukurannya dihitung dari lebar kolom dikurangi
+   maskot, bantalan balon, dan tombol dengar (--chrome), dibagi perkiraan
+   lebar kata (--w, dalam em, diisi oleh komponen). */
+.home-hero .bubble .hero-say {
+  --chrome: 190px;
+  font-size: clamp(26px, calc((100cqi - var(--chrome)) / var(--w, 5)), 68px) !important;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+@media (min-width: 641px) {
+  .home-hero .bubble .hero-say {
+    --chrome: 250px;
+  }
+}
+
+.home-hero .hero-tabs {
+  grid-area: tabs;
+  margin-top: 0;
+}
+
+.home-hero .home-hero-copy {
+  grid-area: copy;
+}
+
+.home-hero .hero-meta {
+  margin-top: 30px;
+}
+
+.hero-cta {
+  gap: 10px;
+}
+
+.hero-cta .flag {
+  flex: none;
+}
+
+/* Progres pengunjung yang kembali */
+.hero-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  color: var(--ink-2);
+  font-weight: 700;
+}
+
+.hero-progress-bar {
+  flex: 0 0 120px;
+  height: 8px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet);
+  overflow: hidden;
+}
+
+.hero-progress-bar > span {
+  display: block;
+  height: 100%;
+  min-width: 6px;
+  background: var(--pen);
+}
+
+/* Angka ringkas di bawah tombol */
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 20px 0 0;
+  padding-top: 16px;
+  border-top: 1.5px dashed color-mix(in srgb, var(--stroke) 35%, transparent);
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  min-width: 0;
+}
+
+.hero-stats dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.hero-stats dt {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+@media (min-width: 960px) {
+  .home-hero-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    grid-template-areas:
+      "copy greet"
+      "copy tabs";
+    column-gap: 48px;
+    row-gap: 22px;
+    align-items: center;
+    padding-block: 48px 64px;
+  }
+
+  .home-hero .home-hero-copy {
+    align-self: center;
+    max-width: 560px;
+  }
+
+  .home-hero .hero-greet {
+    align-self: end;
+  }
+
+  .home-hero .hero-tabs {
+    align-self: start;
+  }
+
+  .home-hero .hero-mascot {
+    width: 96px;
+    height: 96px;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-hero-inner {
+    padding-block: 20px 40px;
+    gap: 18px;
+  }
+
+  .home-hero .hero-meta {
+    margin-top: 16px;
+  }
+
+  .home-hero-copy .hero-progress {
+    order: 2;
+  }
+
+  .home-hero-copy .hero-stats {
+    order: 4;
+  }
+
+  .hero-stats dd {
+    font-size: 18px;
+  }
+
+  .hero-stats dt {
+    font-size: 12px;
+  }
+
+  .home-hero .btn-row .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .hide-narrow {
+    display: none;
+  }
+
+  .hero-progress-bar {
+    flex-basis: 72px;
+  }
+}
+
+/* Bagian di bawah layar pertama baru digambar saat mendekati layar. */
+.section-lazy {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+
+/* Kartu bahasa ringkas di layar sempit: dua kolom, pemandangan lebih pendek,
+   dan keterangan sekunder disembunyikan. 12 kartu muat dalam sekitar 3 layar. */
+@media (max-width: 640px) {
+  .lang-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .lang-grid > li {
+    contain-intrinsic-size: auto 230px;
+  }
+
+  .lang-card-scene {
+    height: 84px;
+  }
+
+  .lang-card-theme,
+  .lang-card .lang-meta {
+    display: none;
+  }
+
+  .lang-card-flag {
+    left: 10px;
+    bottom: -16px;
+  }
+
+  .lang-card-flag .flag {
+    width: 34px;
+    height: 34px;
+  }
+
+  .lang-card-body {
+    gap: 2px;
+    padding: 22px 12px 12px;
+  }
+
+  .lang-card-body .lang-name {
+    display: grid;
+    gap: 0;
+  }
+
+  .lang-card-body .lang-name strong {
+    font-size: 17px;
+  }
+
+  .lang-card-body .lang-native {
+    font-size: 13px;
+  }
+
+  .lang-card-foot {
+    margin-top: 4px;
+    font-size: 12px;
+  }
+}
+
+/* Kartu fitur */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.feature-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  height: 100%;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  box-shadow: var(--hard);
+  color: inherit;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 220ms var(--ease), box-shadow 220ms var(--ease);
+}
+
+.feature-card:hover {
+  color: inherit;
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--stroke);
+}
+
+.feature-sample {
+  display: grid;
+  place-items: center;
+  height: 96px;
+  border-bottom: 2px solid var(--stroke);
+  background:
+    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--stroke) 14%, transparent) 1px, transparent 0) 0 0 / 14px 14px,
+    color-mix(in srgb, var(--pen) 10%, var(--sheet));
+}
+
+.feature-body {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding: 16px 18px 18px;
+}
+
+.feature-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.feature-title svg {
+  flex: none;
+  color: var(--pen);
+}
+
+/* Contoh mini di kartu fitur */
+.feat-path {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.feat-path i {
+  width: 34px;
+  height: 34px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke);
+}
+
+.feat-path i[data-s] {
+  background: var(--pen);
+}
+
+.feat-path i:nth-child(2) {
+  transform: translateY(-10px);
+}
+
+.feat-path i:nth-child(3) {
+  transform: translateY(6px);
+}
+
+.feat-glyphs {
+  display: flex;
+  gap: 10px;
+}
+
+.feat-glyphs b {
+  --guide: color-mix(in srgb, #e5484d 35%, transparent);
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background:
+    linear-gradient(var(--guide), var(--guide)) center / 1px 100% no-repeat,
+    linear-gradient(var(--guide), var(--guide)) center / 100% 1px no-repeat,
+    var(--sheet);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.feat-levels {
+  display: flex;
+  gap: 6px;
+}
+
+.feat-levels b {
+  padding: 4px 8px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 8px;
+  background: var(--sheet);
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.feat-levels b[data-on] {
+  background: var(--pen);
+  color: var(--on-pen, #fff);
+  transform: translateY(-4px);
+  box-shadow: 0 3px 0 var(--stroke);
+}
+
+.feat-dialog {
+  display: grid;
+  gap: 6px;
+  width: min(80%, 240px);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.feat-dialog span {
+  justify-self: start;
+  padding: 4px 10px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 12px 12px 12px 4px;
+  background: var(--sheet);
+}
+
+.feat-dialog span + span {
+  justify-self: end;
+  border-radius: 12px 12px 4px 12px;
+  background: color-mix(in srgb, var(--pen) 22%, var(--sheet));
+}
+
+.feat-mail {
+  display: grid;
+  gap: 7px;
+  width: min(70%, 200px);
+  padding: 10px 12px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 8px;
+  background: var(--sheet);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.feat-mail span:not(:first-child) {
+  height: 6px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--stroke) 16%, transparent);
+}
+
+.feat-mail span:last-child {
+  width: 60%;
+}
+
+.feat-cards {
+  position: relative;
+  width: 70px;
+  height: 60px;
+}
+
+.feat-cards span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--stroke);
+  border-radius: 6px;
+  background: var(--sheet);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.feat-cards span:nth-child(1) {
+  transform: rotate(-10deg) translate(-10px, 2px);
+}
+
+.feat-cards span:nth-child(2) {
+  transform: rotate(6deg) translate(8px, 0);
+}
+
+/* Kartu ujian di beranda */
+.home-exams {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-exam {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  padding: 12px 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 200ms var(--ease);
+}
+
+.home-exam:hover {
+  color: inherit;
+  transform: translate(-2px, -2px);
+}
+
+.home-exam .flag {
+  flex: none;
+}
+
+.home-exam-body {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.home-exam-body .small {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.home-exam-count {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--tone);
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-card,
+  .home-exam {
+    transition: none;
+  }
+}
+
+/* Beranda di layar sempit: kartu fitur mendatar, kartu ujian tanpa nama
+   penyelenggara, dan video digeser ke samping, agar halaman tidak terlalu panjang. */
+@media (max-width: 640px) {
+  .feature-grid {
+    gap: 12px;
+  }
+
+  .feature-card {
+    grid-template-rows: none;
+    grid-template-columns: 92px minmax(0, 1fr);
+  }
+
+  .feature-sample {
+    height: auto;
+    border-bottom: 0;
+    border-right: 2px solid var(--stroke);
+    overflow: hidden;
+  }
+
+  .feature-sample > * {
+    transform: scale(0.62);
+  }
+
+  .feature-sample > .feat-dialog,
+  .feature-sample > .feat-mail {
+    flex: none;
+    width: 150px;
+  }
+
+  .feature-body {
+    padding: 12px 14px;
+    gap: 4px;
+  }
+
+  .feature-title {
+    font-size: 16px;
+  }
+
+  .feature-body .small {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .home-exams {
+    gap: 8px;
+  }
+
+  .home-exam {
+    padding: 10px 12px;
+  }
+
+  .home-exam-body .small {
+    display: none;
+  }
+
+  .home-videos {
+    display: flex;
+    gap: 14px;
+    margin-inline: calc(-1 * var(--gutter, 16px));
+    padding: 4px var(--gutter, 16px) 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .home-videos > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+}
+
+/* =========================================================
+   Kalimat nyata (Tatoeba): daftar di halaman unit dan latihan
+   ========================================================= */
+
+.sentences .term-word {
+  font-size: 19px;
+  line-height: 1.9;
+}
+
+/* Furigana: bacaan kecil di atas kanji */
+.sentence-text ruby {
+  ruby-position: over;
+}
+
+.sentence-text rt {
+  font-size: 0.5em;
+  font-weight: 600;
+  color: var(--ink-2);
+  letter-spacing: 0;
+}
+
+.sentence-src {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+.sentence-src:hover {
+  color: var(--pen);
+}
+
+.kalimat-start {
+  display: grid;
+  gap: 18px;
+}
+
+.kalimat-start .select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+}
+
+.kalimat-modes {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kalimat-modes li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 15px;
+}
+
+.kalimat-modes svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--pen);
+}
+
+.kalimat-prompt {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.kalimat-prompt .big {
+  flex: 1 1 260px;
+}
+
+.kalimat-answer,
+.kalimat-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 58px;
+  padding: 10px;
+}
+
+.kalimat-answer {
+  align-items: center;
+  margin-top: 16px;
+  border-bottom: 2px dashed color-mix(in srgb, var(--stroke) 40%, transparent);
+}
+
+.kalimat-answer[data-state="right"] {
+  border-bottom-color: var(--ok);
+}
+
+.kalimat-answer[data-state="wrong"] {
+  border-bottom-color: var(--margin);
+}
+
+.kalimat-bank {
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.kalimat-chip {
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke);
+  color: var(--ink);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 120ms var(--ease);
+}
+
+.kalimat-chip:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.kalimat-chip:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--stroke);
+}
+
+.kalimat-chip[data-used] {
+  visibility: hidden;
+}
+
+.kalimat-chip:disabled {
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kalimat-chip {
+    transition: none;
+  }
+}
+
+/* Contoh mini kartu "Kalimat nyata": kepingan kata seperti di latihan */
+.feat-chips {
+  display: flex;
+  gap: 6px;
+}
+
+.feat-chips b {
+  padding: 6px 10px;
+  border: 2px solid var(--stroke);
+  border-radius: 10px;
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.feat-chips b[data-ghost] {
+  border-style: dashed;
+  box-shadow: none;
+  color: var(--ink-2);
+  transform: translateY(8px);
 }

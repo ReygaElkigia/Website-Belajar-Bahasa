@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import { conceptById, languages } from "@/data";
 import { creditsFor, recordingCount } from "@/data/audioCredits";
 import { PageHero } from "@/components/anime/Themed";
-import { heroVideos } from "@/data/heroVideos";
 import { KANJI_SOURCES } from "@/data/kanji";
-import { themes } from "@/data/themes";
 
 export const metadata: Metadata = {
   title: "Kredit dan lisensi",
@@ -81,41 +79,23 @@ export default function CreditsPage() {
             })}
           </section>
 
-          {Object.keys(heroVideos).length > 0 && (
-            <section>
-              <h2 style={{ marginBottom: 8 }}>Video latar</h2>
-              <p className="muted" style={{ marginBottom: 20 }}>
-                Latar bergerak setiap dunia bahasa adalah potongan video dari Wikimedia Commons yang kami pendekkan, kecilkan, dan buat
-                berulang. Hasil olahan karya berlisensi CC BY-SA dibagikan dengan lisensi yang sama.
-              </p>
-              <div style={{ overflowX: "auto" }}>
-                <table className="progress-table">
-                  <thead>
-                    <tr>
-                      <th scope="col">Dunia</th>
-                      <th scope="col">Video</th>
-                      <th scope="col">Pembuat</th>
-                      <th scope="col">Lisensi</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {Object.entries(heroVideos).map(([id, v]) => (
-                      <tr key={id}>
-                        <td>{themes[id]?.name ?? id}</td>
-                        <td>
-                          <a href={v.url} target="_blank" rel="noreferrer">
-                            {v.source}
-                          </a>
-                        </td>
-                        <td>{v.author}</td>
-                        <td>{v.license}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </section>
-          )}
+          <section>
+            <h2 style={{ marginBottom: 8 }}>Kalimat nyata</h2>
+            <p className="muted">
+              Contoh kalimat di halaman unit dan latihan kalimat berasal dari{" "}
+              <a href="https://tatoeba.org" target="_blank" rel="noreferrer">
+                Tatoeba
+              </a>
+              , kumpulan kalimat dan terjemahan yang ditulis sukarelawan, dipakai sesuai lisensi{" "}
+              <a href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noreferrer">
+                CC BY 2.0 FR
+              </a>
+              . Furigana bahasa Jepang dan pinyin bahasa Mandarin juga dari transkripsi Tatoeba; romanisasi bahasa Korea dan Rusia dibuat
+              otomatis oleh Tutur. Kalimat dipilih dan dicocokkan dengan kosakata tiap unit oleh skrip <code>scripts/tatoeba</code>; sebagian
+              terjemahan disambungkan lewat kalimat bahasa Inggris. Setiap kalimat menautkan ke halamannya di Tatoeba, tempat nama penulis dan
+              riwayatnya tercantum.
+            </p>
+          </section>
 
           <section>
             <h2 style={{ marginBottom: 8 }}>Kanji JLPT</h2>

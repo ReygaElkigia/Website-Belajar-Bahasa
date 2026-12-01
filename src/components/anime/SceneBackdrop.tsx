@@ -1,17 +1,14 @@
 import type { AnimeTheme } from "@/data/themes";
-import { heroVideos } from "@/data/heroVideos";
 import { Scene } from "./Scene";
-import { BgStill, BgVideo } from "./BgVideo";
 
 /**
- * Latar sebuah dunia: video loop bila tersedia, selain itu pemandangan SVG.
- * `still` memakai gambar poster saja, untuk latar yang sering berganti.
+ * Latar sebuah dunia: pemandangan SVG berlapis. Gambar vektor tetap tajam di
+ * layar selebar apa pun (video dan poster lama hanya 960 px sehingga tampak
+ * blur saat ditarik penuh layar) dan jauh lebih ringan untuk diunduh.
+ *
+ * `still` dipertahankan agar pemanggil lama tetap jalan; pemandangan SVG sudah
+ * ringan sehingga tidak perlu versi gambar diam terpisah.
  */
-export function SceneBackdrop({ theme, compact, id, still }: { theme: AnimeTheme; compact?: boolean; id?: string; still?: boolean }) {
-  const v = heroVideos[theme.id];
-  if (v && still) return <BgStill poster={v.poster} focus={v.focus} className="scene" />;
-  if (v) return <BgVideo src={v.src} poster={v.poster} focus={v.focus} className="scene" />;
+export function SceneBackdrop({ theme, compact, id }: { theme: AnimeTheme; compact?: boolean; id?: string; still?: boolean }) {
   return <Scene theme={theme} className="scene" compact={compact} id={id} />;
 }
-
-export const hasVideo = (theme: AnimeTheme) => !!heroVideos[theme.id];

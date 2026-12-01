@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/nunito";
 import "@fontsource/m-plus-rounded-1c/latin-700.css";
-import "@fontsource/m-plus-rounded-1c/latin-800.css";
 import "./globals.css";
 import "./anime.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";

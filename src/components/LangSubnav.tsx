@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-import { BookOpenText, Briefcase, Brush, PenLine, Clapperboard, Compass, ListOrdered, Route, Type } from "lucide-react";
+import { BookOpenText, Briefcase, Brush, PenLine, Clapperboard, Compass, ListOrdered, MessageSquareQuote, Route, Type } from "lucide-react";
 import { unitsFor } from "@/data/curriculum";
 import { PASS, useProgress } from "@/lib/progress";
 import { preloadReadings, speak } from "@/lib/speech";
@@ -33,6 +33,7 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
     ...(lang.slug === "jepang" ? [{ href: `${base}kanji/`, label: "Kanji", icon: Brush, on: rest === "kanji" || rest.startsWith("kanji/") }] : []),
     { href: `${base}${units[0].id}/`, label: "Unit", icon: ListOrdered, on: unitIdx >= 0 },
     { href: `${base}bacaan/`, label: "Bacaan", icon: BookOpenText, on: rest === "bacaan" },
+    { href: `${base}kalimat/`, label: "Kalimat", icon: MessageSquareQuote, on: rest === "kalimat" },
     { href: `${base}menulis/`, label: "Menulis", icon: PenLine, on: rest === "menulis" },
     { href: `${base}kerja/`, label: "Kerja", icon: Briefcase, on: rest === "kerja" },
     { href: `${base}tonton/`, label: "Tonton", icon: Clapperboard, on: rest === "tonton" },

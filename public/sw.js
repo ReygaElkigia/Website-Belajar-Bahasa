@@ -1,7 +1,7 @@
 /* Service worker Tutur.
  * - Kerangka aplikasi disimpan saat dipasang.
  * - Halaman: jaringan dulu, lalu cache, lalu halaman offline.
- * - Aset _next, font, ikon, poster latar, data urutan goresan: cache dulu.
+ * - Aset _next, font, ikon, data urutan goresan: cache dulu.
  * - Rekaman Wikimedia yang pernah diputar disimpan agar bisa didengar offline.
  * - Pengingat harian lewat Periodic Background Sync (bila peramban mendukung).
  * VERSION diganti oleh scripts/postbuild.mjs setiap build.
@@ -77,10 +77,13 @@ self.addEventListener("fetch", (event) => {
   }
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
 
-  // Poster latar (.webp) jarang berubah dan dipakai di banyak halaman. Video .mp4
-  // sengaja tidak disimpan di sini karena diputar dengan permintaan Range.
-  if (url.pathname.includes("/_next/static/") || url.pathname.includes("/icons/") || (url.pathname.includes("/video/") && url.pathname.endsWith(".webp")) || url.pathname.includes("/strokes/")) {
+  if (url.pathname.includes("/_next/static/") || url.pathname.includes("/icons/") || url.pathname.includes("/strokes/")) {
     event.respondWith(cacheFirst(req, ASSETS));
+    return;
+  }
+  // Data kalimat Tatoeba: jaringan dulu agar pembaruan data langsung terpakai, cache untuk offline.
+  if (url.pathname.includes("/kalimat/") && url.pathname.endsWith(".json")) {
+    event.respondWith(networkFirst(req, PAGES));
     return;
   }
   // Halaman HTML dan muatan RSC (index.txt) untuk navigasi di dalam aplikasi.

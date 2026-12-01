@@ -408,7 +408,7 @@ mark,
   inset: auto 0 0 0;
   z-index: 20;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   background: var(--sheet);
   border-top: 1px solid var(--rule);
   padding-bottom: env(safe-area-inset-bottom);

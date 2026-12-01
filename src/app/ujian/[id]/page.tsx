@@ -35,6 +35,8 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
       <PageHero slug={e.lang} height={360} overlap={96}>
         <div className="stack">
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/ujian/">Ujian</Link>
             <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>

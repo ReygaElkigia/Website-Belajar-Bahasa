@@ -42,6 +42,8 @@ export default async function EntryPage({ params }: { params: Promise<{ id: stri
       <PageHero height={300} overlap={90}>
         <div className="stack">
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/kamus/">Kamus</Link>
             <span aria-hidden>/</span>
             <span>{c.word}</span>
