@@ -7904,3 +7904,140 @@ button.world-flag[aria-current="true"] {
   background: var(--lp, var(--pen));
   color: #fff;
 }
+
+/* =========================================================
+   Pemandangan 3D (2.5D): lapisan SVG terpisah dalam ruang 3D
+   ========================================================= */
+
+.scene3d {
+  overflow: hidden;
+  perspective: 900px;
+  perspective-origin: 50% 40%;
+}
+
+/* Kamera: miring sedikit mengikuti kursor/ponsel, dan bergoyang pelan saat diam. */
+.scene3d-stage {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform: rotateX(calc(var(--my, 0) * -1.4deg)) rotateY(calc(var(--mx, 0) * 2deg));
+  animation: cam-drift 18s ease-in-out infinite alternate;
+}
+
+@keyframes cam-drift {
+  from {
+    translate: -8px 2px;
+    scale: 1.015;
+  }
+  to {
+    translate: 8px -4px;
+    scale: 1.045;
+  }
+}
+
+/* Setiap lapisan sedikit lebih besar dari bingkai agar tepinya tidak terlihat
+   saat digeser. Koefisien --dx/--dy (kursor) dan --ds (scroll) per kedalaman. */
+.s3d {
+  position: absolute;
+  left: -4%;
+  top: -5%;
+  width: 108%;
+  height: 110%;
+  display: block;
+  pointer-events: none;
+  will-change: transform;
+  transform: translate3d(
+    calc(var(--mx, 0) * var(--dx, 0) * -1px),
+    calc(var(--my, 0) * var(--dy, 0) * -1px + var(--sy, 0) * var(--ds, 0) * 1px),
+    0
+  );
+}
+
+.s3d-sky {
+  --dx: 2;
+  --dy: 1;
+  --ds: 70;
+}
+
+.s3d-sun {
+  --dx: 6;
+  --dy: 4;
+  --ds: 60;
+}
+
+.s3d-clouds {
+  --dx: 12;
+  --dy: 5;
+  --ds: 52;
+}
+
+.s3d-far {
+  --dx: 18;
+  --dy: 6;
+  --ds: 38;
+}
+
+.s3d-mid {
+  --dx: 30;
+  --dy: 9;
+  --ds: 22;
+}
+
+.s3d-near {
+  --dx: 48;
+  --dy: 13;
+  --ds: 8;
+}
+
+.s3d-fx {
+  --dx: 74;
+  --dy: 20;
+  --ds: -14;
+}
+
+/* Sinar matahari berputar sangat pelan (hanya di mode 3D: lapisannya terpisah,
+   jadi tidak memaksa seluruh pemandangan digambar ulang). */
+.scene3d .rays {
+  transform-box: view-box;
+  animation: rays-turn 90s linear infinite;
+}
+
+@keyframes rays-turn {
+  to {
+    rotate: 360deg;
+  }
+}
+
+/* Di HP: goyangan kamera lebih kecil dan bokeh lebih tipis. */
+@media (max-width: 640px) {
+  .s3d-fx {
+    opacity: 0.7;
+  }
+
+  @keyframes cam-drift {
+    from {
+      translate: -4px 1px;
+      scale: 1.02;
+    }
+    to {
+      translate: 4px -2px;
+      scale: 1.035;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene3d-stage {
+    animation: none;
+    transform: none;
+  }
+
+  .s3d {
+    transform: none;
+    will-change: auto;
+  }
+
+  .scene3d .rays {
+    animation: none;
+  }
+}

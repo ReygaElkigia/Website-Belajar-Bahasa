@@ -3,8 +3,17 @@ import type { AnimeTheme } from "@/data/themes";
 
 /**
  * Pemandangan anime berlapis dalam SVG: langit bergradasi, matahari/bulan,
- * awan, lalu lapisan jauh, tengah (landmark), dan dekat. Setiap lapisan diberi
- * kelas agar bisa digeser pelan (parallax) oleh CSS.
+ * awan, lalu lapisan jauh, tengah (landmark), dan dekat.
+ *
+ * Dua cara gambar:
+ * - satu SVG (kartu bahasa, kartu hafalan): ringan, tanpa gerak 3D;
+ * - `depth`: setiap lapisan SVG terpisah yang ditumpuk dalam ruang 3D CSS dan
+ *   digeser oleh GPU mengikuti kursor, kemiringan ponsel, dan scroll, tanpa
+ *   menggambar ulang pemandangan.
+ *
+ * Volume datang dari gradasi cahaya per bentuk, kabut udara di kaki lapisan
+ * jauh, garis tepi bercahaya, sinar matahari atau halo bulan, dan bokeh di
+ * lapisan depan.
  */
 
 const W = 1440;
@@ -14,6 +23,18 @@ function rng(seed: number) {
   let s = seed % 2147483647;
   if (s <= 0) s += 2147483646;
   return () => (s = (s * 16807) % 2147483647) / 2147483647;
+}
+
+/** Campur dua warna hex; t = 0 memberi a, t = 1 memberi b. */
+function mix(a: string, b: string, t: number) {
+  const p = (h: string) => {
+    const x = h.replace("#", "");
+    const v = x.length === 3 ? x.split("").map((c) => c + c).join("") : x.slice(0, 6);
+    return [0, 2, 4].map((i) => parseInt(v.slice(i, i + 2), 16));
+  };
+  const [ca, cb] = [p(a), p(b)];
+  if (ca.some(Number.isNaN) || cb.some(Number.isNaN)) return a;
+  return `#${ca.map((c, i) => Math.round(c + (cb[i] - c) * t).toString(16).padStart(2, "0")).join("")}`;
 }
 
 /* ---------- Bentuk dasar ---------- */
@@ -128,13 +149,17 @@ function dome(cx: number, base: number, r: number, fill: string, key?: string) {
   );
 }
 
-function cloud(x: number, y: number, s: number, fill: string, op: number, key: string) {
+/** Awan bervolume: badan, bayangan bawah, dan sorotan di puncak. */
+function cloud(x: number, y: number, s: number, fill: string, op: number, key: string, shade = fill, light = "#FFFFFF") {
   return (
     <g key={key} transform={`translate(${x} ${y}) scale(${s})`} opacity={op}>
       <ellipse cx={0} cy={0} rx={90} ry={34} fill={fill} />
       <ellipse cx={-50} cy={-14} rx={46} ry={34} fill={fill} />
       <ellipse cx={30} cy={-34} rx={60} ry={50} fill={fill} />
       <ellipse cx={86} cy={-6} rx={46} ry={30} fill={fill} />
+      <ellipse cx={14} cy={18} rx={104} ry={16} fill={shade} opacity={0.55} />
+      <ellipse cx={22} cy={-58} rx={34} ry={16} fill={light} opacity={0.7} />
+      <ellipse cx={-56} cy={-32} rx={22} ry={10} fill={light} opacity={0.5} />
     </g>
   );
 }
@@ -561,60 +586,259 @@ function sceneLayers(t: AnimeTheme): Layers {
   }
 }
 
-export function Scene({ theme, className, compact = false, id }: { theme: AnimeTheme; className?: string; compact?: boolean; id?: string }) {
-  const uid = id ?? theme.id;
+
+/* ---------- Penyusunan pemandangan ---------- */
+
+/** Bintang empat sudut untuk langit malam. */
+function sparkle(x: number, y: number, s: number, key: string, delay: number) {
+  return (
+    <path
+      key={key}
+      className="twinkle"
+      style={{ animationDelay: `${delay.toFixed(2)}s` }}
+      d={`M${x} ${y - s} Q${x + s * 0.18} ${y - s * 0.18} ${x + s} ${y} Q${x + s * 0.18} ${y + s * 0.18} ${x} ${y + s} Q${x - s * 0.18} ${y + s * 0.18} ${x - s} ${y} Q${x - s * 0.18} ${y - s * 0.18} ${x} ${y - s} Z`}
+      fill="#FFFFFF"
+    />
+  );
+}
+
+interface SceneProps {
+  theme: AnimeTheme;
+  className?: string;
+  /** Potong di tengah (kartu dan kepala halaman) alih-alih menempel ke bawah. */
+  compact?: boolean;
+  id?: string;
+  /** Tumpuk lapisan sebagai SVG terpisah dalam ruang 3D (untuk latar besar). */
+  depth?: boolean;
+}
+
+export function Scene({ theme, className, compact = false, id, depth = false }: SceneProps) {
+  const uid = (id ?? theme.id).replace(/[^a-zA-Z0-9_-]/g, "");
   const r = rng(theme.id.length * 97 + 13);
-  const stars = theme.night
-    ? Array.from({ length: 36 }, (_, i) => (
-        // Hanya sebagian bintang yang berkedip: animasi SVG mahal di perangkat lemah.
-        <circle key={i} cx={r() * W} cy={r() * H * 0.55} r={0.6 + r() * 1.6} fill="#FFFFFF" className={i % 3 === 0 ? "twinkle" : undefined} style={i % 3 === 0 ? { animationDelay: `${(r() * 4).toFixed(2)}s` } : undefined} />
-      ))
+  const night = theme.night;
+  // Cahaya utama: matahari di siang hari, cahaya kota/lentera (pop) di malam hari.
+  const light = night ? mix(theme.pop, "#FFFFFF", 0.35) : theme.sun;
+  const horizon = theme.sky[2];
+
+  const sunX = theme.scene === "desert" ? 1160 : night ? 260 : 300;
+  const sunY = night ? 120 : theme.scene === "sky" ? 150 : 210;
+  const cloudOp = night ? 0.14 : 0.9;
+  const cloudShade = night ? "#FFFFFF" : mix(theme.sky[1], theme.far, 0.45);
+
+  // Lapisan memakai gradasi cahaya per bentuk (objectBoundingBox): terang di atas, gelap di kaki.
+  const g = (name: string) => `url(#${name}-${uid})`;
+  const shaded: AnimeTheme = { ...theme, far: g("gfar"), mid: g("gmid"), near: g("gnear") };
+  const L = sceneLayers(shaded);
+
+  const stars = night
+    ? [
+        // Kartu kecil cukup sedikit bintang; latar besar mendapat langit penuh.
+        ...Array.from({ length: depth ? 64 : 22 }, (_, i) => (
+          <circle
+            key={`s${i}`}
+            cx={r() * W}
+            cy={r() * H * 0.6}
+            r={0.5 + r() * (i % 9 === 0 ? 2.2 : 1.3)}
+            fill="#FFFFFF"
+            opacity={0.45 + r() * 0.55}
+            className={i % 4 === 0 ? "twinkle" : undefined}
+            style={i % 4 === 0 ? { animationDelay: `${(r() * 4).toFixed(2)}s` } : undefined}
+          />
+        )),
+        ...Array.from({ length: depth ? 6 : 2 }, (_, i) => sparkle(120 + r() * 1200, 30 + r() * 220, 5 + r() * 5, `k${i}`, r() * 4)),
+      ]
     : null;
-  const L = sceneLayers(theme);
-  const sunX = theme.scene === "desert" ? 1160 : theme.night ? 260 : 300;
-  const sunY = theme.night ? 120 : theme.scene === "sky" ? 150 : 210;
-  const cloudFill = theme.night ? "#FFFFFF" : "#FFFFFF";
-  const cloudOp = theme.night ? 0.12 : 0.85;
+
+  const defs = (
+    <defs>
+      <linearGradient id={`sky-${uid}`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor={theme.sky[0]} />
+        <stop offset="0.58" stopColor={theme.sky[1]} />
+        <stop offset="1" stopColor={theme.sky[2]} />
+      </linearGradient>
+      <radialGradient id={`glow-${uid}`}>
+        <stop offset="0" stopColor={theme.sun} stopOpacity="0.9" />
+        <stop offset="0.35" stopColor={theme.sun} stopOpacity="0.35" />
+        <stop offset="1" stopColor={theme.sun} stopOpacity="0" />
+      </radialGradient>
+      {/* Cahaya cakrawala: langit paling terang tepat di atas garis bumi */}
+      <radialGradient id={`hz-${uid}`} cx="0.5" cy="1" r="0.75" fx="0.5" fy="1">
+        <stop offset="0" stopColor={light} stopOpacity={night ? 0.32 : 0.5} />
+        <stop offset="1" stopColor={light} stopOpacity="0" />
+      </radialGradient>
+      {[
+        ["gfar", theme.far, 0.3, 0.06],
+        ["gmid", theme.mid, 0.26, 0.16],
+        ["gnear", theme.near, 0.18, 0.28],
+      ].map(([name, base, lit, dark]) => (
+        <linearGradient key={name as string} id={`${name}-${uid}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={mix(base as string, light, lit as number)} />
+          <stop offset="0.55" stopColor={base as string} />
+          <stop offset="1" stopColor={mix(base as string, "#000000", dark as number)} />
+        </linearGradient>
+      ))}
+      {/* Kabut udara: lapisan jauh memudar ke warna cakrawala di kakinya */}
+      <linearGradient id={`haze-${uid}`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor={horizon} stopOpacity="0" />
+        <stop offset="1" stopColor={horizon} stopOpacity={night ? 0.35 : 0.6} />
+      </linearGradient>
+      <linearGradient id={`haze2-${uid}`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor={horizon} stopOpacity="0" />
+        <stop offset="1" stopColor={horizon} stopOpacity={night ? 0.18 : 0.3} />
+      </linearGradient>
+      <radialGradient id={`ray-${uid}`} cx={sunX} cy={sunY} r="900" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stopColor={theme.sun} stopOpacity="0.5" />
+        <stop offset="1" stopColor={theme.sun} stopOpacity="0" />
+      </radialGradient>
+      <radialGradient id={`bokeh-${uid}`}>
+        <stop offset="0" stopColor={light} stopOpacity="0.55" />
+        <stop offset="0.6" stopColor={light} stopOpacity="0.18" />
+        <stop offset="1" stopColor={light} stopOpacity="0" />
+      </radialGradient>
+      <radialGradient id={`vig-${uid}`} cx="0.5" cy="0.45" r="0.75">
+        <stop offset="0.55" stopColor={theme.near} stopOpacity="0" />
+        <stop offset="1" stopColor={theme.near} stopOpacity="0.38" />
+      </radialGradient>
+      {night && (
+        <radialGradient id={`milky-${uid}`}>
+          <stop offset="0" stopColor="#FFFFFF" stopOpacity="0.16" />
+          <stop offset="1" stopColor="#FFFFFF" stopOpacity="0" />
+        </radialGradient>
+      )}
+      <mask id={`moon-${uid}`}>
+        <rect width={W} height={H} fill="#fff" />
+        <circle cx={sunX + 22} cy={sunY - 10} r={44} fill="#000" />
+      </mask>
+    </defs>
+  );
+
+  const sky = (
+    <>
+      <rect width={W} height={H} fill={`url(#sky-${uid})`} />
+      <rect y={H * 0.35} width={W} height={H * 0.65} fill={`url(#hz-${uid})`} />
+      {night && depth && <ellipse cx={W * 0.62} cy={H * 0.22} rx={W * 0.55} ry={70} fill={`url(#milky-${uid})`} transform={`rotate(-14 ${W * 0.62} ${H * 0.22})`} />}
+      {stars}
+    </>
+  );
+
+  // Siang: berkas sinar berputar pelan dari matahari. Malam: halo bulan berlapis.
+  const rays = !night ? (
+    <g className="rays" style={{ transformOrigin: `${sunX}px ${sunY}px` }} opacity={0.55}>
+      {[-70, -40, -12, 18, 46, 78, 110, 140].map((a, i) => {
+        const w = i % 2 ? 5 : 8;
+        const p = (deg: number) => {
+          const rad = (deg * Math.PI) / 180;
+          return `${(sunX + Math.cos(rad) * 1100).toFixed(0)} ${(sunY + Math.sin(rad) * 1100).toFixed(0)}`;
+        };
+        return <path key={a} d={`M${sunX} ${sunY} L${p(a - w / 2)} L${p(a + w / 2)} Z`} fill={`url(#ray-${uid})`} />;
+      })}
+    </g>
+  ) : (
+    <g>
+      {[80, 120, 170].map((rad, i) => (
+        <circle key={rad} cx={sunX} cy={sunY} r={rad} fill="none" stroke={theme.sun} strokeOpacity={0.14 - i * 0.035} strokeWidth={i === 0 ? 10 : 6} />
+      ))}
+    </g>
+  );
+
+  const sun = (
+    <>
+      {rays}
+      <circle cx={sunX} cy={sunY} r={compact ? 160 : 220} fill={`url(#glow-${uid})`} />
+      {theme.scene === "desert" ? (
+        <circle cx={sunX} cy={sunY} r={48} fill={theme.sun} mask={`url(#moon-${uid})`} />
+      ) : (
+        <>
+          <circle cx={sunX} cy={sunY} r={night ? 34 : 56} fill={theme.sun} />
+          {night && (
+            // Kawah tipis di bulan
+            <g fill="#000000" opacity={0.06}>
+              <circle cx={sunX - 10} cy={sunY - 8} r={7} />
+              <circle cx={sunX + 9} cy={sunY + 6} r={5} />
+              <circle cx={sunX + 2} cy={sunY - 16} r={3.5} />
+            </g>
+          )}
+        </>
+      )}
+    </>
+  );
+
+  const clouds = (
+    <g className="drift">
+      {cloud(980, 130, 1.1, "#FFFFFF", cloudOp, "c1", cloudShade)}
+      {cloud(520, 90, 0.7, "#FFFFFF", cloudOp * 0.8, "c2", cloudShade)}
+      {cloud(1300, 230, 0.6, "#FFFFFF", cloudOp * 0.7, "c3", cloudShade)}
+      {cloud(160, 250, 0.55, "#FFFFFF", cloudOp * 0.6, "c4", cloudShade)}
+    </g>
+  );
+
+  const far = (
+    <>
+      {L.far}
+      <rect y={300} width={W} height={300} fill={`url(#haze-${uid})`} />
+    </>
+  );
+
+  // Garis tepi bercahaya pada landmark, seperti garis tinta ilustrasi anime.
+  const mid = (
+    <>
+      <g stroke={light} strokeOpacity={0.3} strokeWidth={1.4} strokeLinejoin="round">
+        {L.mid}
+      </g>
+      <rect y={420} width={W} height={180} fill={`url(#haze2-${uid})`} />
+    </>
+  );
+
+  const near = L.near;
+
+  // Bokeh: lingkaran cahaya kabur di depan lensa, bergerak paling jauh saat parallax.
+  const rb = rng(theme.id.length * 31 + 7);
+  const fx = (
+    <>
+      {Array.from({ length: 9 }, (_, i) => {
+        const left = i % 2 === 0;
+        const x = left ? rb() * 360 : W - rb() * 360;
+        return <circle key={i} cx={x} cy={80 + rb() * 420} r={18 + rb() * 46} fill={`url(#bokeh-${uid})`} opacity={0.35 + rb() * 0.4} />;
+      })}
+      <rect width={W} height={H} fill={`url(#vig-${uid})`} />
+    </>
+  );
+
+  const vb = `0 0 ${W} ${H}`;
+  const par = compact ? "xMidYMid slice" : "xMidYMax slice";
+
+  if (!depth) {
+    return (
+      <svg className={className} viewBox={vb} preserveAspectRatio={par} aria-hidden focusable="false">
+        {defs}
+        {sky}
+        <g className="layer layer-sun">{sun}</g>
+        <g className="layer layer-clouds">{clouds}</g>
+        <g className="layer layer-far">{far}</g>
+        <g className="layer layer-mid">{mid}</g>
+        <g className="layer layer-near">{near}</g>
+      </svg>
+    );
+  }
+
+  const layer = (name: string, content: ReactNode, withDefs = false) => (
+    <svg className={`s3d s3d-${name}`} viewBox={vb} preserveAspectRatio={par} aria-hidden focusable="false">
+      {withDefs && defs}
+      {content}
+    </svg>
+  );
 
   return (
-    <svg className={className} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio={compact ? "xMidYMid slice" : "xMidYMax slice"} aria-hidden focusable="false">
-      <defs>
-        <linearGradient id={`sky-${uid}`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor={theme.sky[0]} />
-          <stop offset="0.58" stopColor={theme.sky[1]} />
-          <stop offset="1" stopColor={theme.sky[2]} />
-        </linearGradient>
-        <radialGradient id={`glow-${uid}`}>
-          <stop offset="0" stopColor={theme.sun} stopOpacity="0.9" />
-          <stop offset="0.35" stopColor={theme.sun} stopOpacity="0.35" />
-          <stop offset="1" stopColor={theme.sun} stopOpacity="0" />
-        </radialGradient>
-        <mask id={`moon-${uid}`}>
-          <rect width={W} height={H} fill="#fff" />
-          <circle cx={sunX + 22} cy={sunY - 10} r={44} fill="#000" />
-        </mask>
-      </defs>
-      <rect width={W} height={H} fill={`url(#sky-${uid})`} />
-      {stars}
-      <g className="layer layer-sun">
-        <circle cx={sunX} cy={sunY} r={compact ? 160 : 220} fill={`url(#glow-${uid})`} />
-        {theme.scene === "desert" ? (
-          <circle cx={sunX} cy={sunY} r={48} fill={theme.sun} mask={`url(#moon-${uid})`} />
-        ) : (
-          <circle cx={sunX} cy={sunY} r={theme.night ? 34 : 56} fill={theme.sun} />
-        )}
-      </g>
-      <g className="layer layer-clouds">
-        <g className="drift">
-          {cloud(980, 130, 1.1, cloudFill, cloudOp, "c1")}
-          {cloud(520, 90, 0.7, cloudFill, cloudOp * 0.8, "c2")}
-          {cloud(1300, 230, 0.6, cloudFill, cloudOp * 0.7, "c3")}
-          {cloud(160, 250, 0.55, cloudFill, cloudOp * 0.6, "c4")}
-        </g>
-      </g>
-      <g className="layer layer-far">{L.far}</g>
-      <g className="layer layer-mid">{L.mid}</g>
-      <g className="layer layer-near">{L.near}</g>
-    </svg>
+    <div className={`${className ?? ""} scene3d`} aria-hidden>
+      <div className="scene3d-stage">
+        {layer("sky", sky, true)}
+        {layer("sun", sun)}
+        {layer("clouds", clouds)}
+        {layer("far", far)}
+        {layer("mid", mid)}
+        {layer("near", near)}
+        {layer("fx", fx)}
+      </div>
+    </div>
   );
 }
