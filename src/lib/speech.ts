@@ -35,17 +35,28 @@ export function hasVoiceFor(lang: string) {
 /* ---------- Rekaman penutur asli ---------- */
 
 const COMMONS = "https://upload.wikimedia.org/wikipedia/commons/";
-type AudioIndex = Record<string, Record<string, string>>;
-let indexPromise: Promise<AudioIndex> | null = null;
-let indexCache: AudioIndex | null = null;
+type LangIndex = Record<string, string>;
+const indexCache = new Map<string, LangIndex>();
+const indexPromise = new Map<string, Promise<LangIndex>>();
 let current: HTMLAudioElement | null = null;
 
-/** Indeks rekaman dimuat sekali, terpisah dari bundel utama. */
-function loadIndex() {
-  indexPromise ??= import("@/data/audio-index.json")
-    .then((m) => (indexCache = m.default as AudioIndex))
-    .catch(() => (indexCache = {}));
-  return indexPromise;
+/**
+ * Indeks rekaman penutur asli per bahasa (public/audio/<kode>.json, dibuat oleh
+ * scripts/audio/build-audio-index.mjs). Hanya bahasa yang dibuka yang diunduh.
+ */
+function loadIndex(lang: string) {
+  let p = indexPromise.get(lang);
+  if (!p) {
+    p = fetch(`${BASE}/audio/${lang}.json`)
+      .then((r) => (r.ok ? (r.json() as Promise<LangIndex>) : {}))
+      .catch(() => ({}))
+      .then((m) => {
+        indexCache.set(lang, m);
+        return m;
+      });
+    indexPromise.set(lang, p);
+  }
+  return p;
 }
 
 /**
@@ -54,22 +65,42 @@ function loadIndex() {
  * setelah jeda asinkron dari klik.
  */
 export function preloadNativeAudio(lang?: string) {
-  if (typeof window === "undefined") return;
-  void loadIndex();
-  if (lang) preloadReadings(lang);
+  if (typeof window === "undefined" || !lang) return;
+  void loadIndex(lang);
+  preloadReadings(lang);
 }
 
 /** Ada rekaman asli untuk teks ini? (null bila indeks belum dimuat) */
 export function hasNativeAudio(text: string, lang: string) {
-  return indexCache ? !!indexCache[lang]?.[text] : null;
+  const idx = indexCache.get(lang);
+  return idx ? !!idx[text] : null;
+}
+
+/**
+ * URL yang dicoba berurutan untuk satu berkas Commons. Rekaman Lingua Libre
+ * berformat WAV; Commons menyediakan salinan MP3 yang 4-5 kali lebih kecil.
+ */
+function sources(path: string) {
+  if (path.startsWith("http")) return [path];
+  const name = path.split("/").pop() ?? "";
+  return /\.wav$/i.test(path) ? [`${COMMONS}transcoded/${path}/${name}.mp3`, COMMONS + path] : [COMMONS + path];
 }
 
 function playPath(path: string, text: string, lang: string, opts: { slow?: boolean; onEnd?: () => void }) {
-  const audio = new Audio(path.startsWith("http") ? path : COMMONS + path);
+  const urls = sources(path);
+  const audio = new Audio(urls[0]);
   current = audio;
+  let attempt = 0;
   let fellBack = false;
+  // MP3 gagal: coba berkas asli; semuanya gagal: suara perangkat.
   const fallback = () => {
     if (fellBack || current !== audio) return;
+    attempt++;
+    if (attempt < urls.length) {
+      audio.src = urls[attempt];
+      audio.play().catch(fallback);
+      return;
+    }
     fellBack = true;
     speakTts(text, lang, opts);
   };
@@ -137,16 +168,17 @@ export function speak(text: string, lang: string, opts: SpeakOpts = {}) {
   stopAll();
   tuu({ type: "listen" });
   if (opts.slow) return speakTts(text, lang, opts);
-  const run = (idx: AudioIndex) => {
+  const run = (idx: LangIndex) => {
     // Urutan: indeks bawaan situs, lalu temuan peramban (Lingua Libre), lalu suara perangkat.
-    const path = idx[lang]?.[text] ?? cachedNative(lang, text)?.url;
+    const path = idx[text] ?? cachedNative(lang, text)?.url;
     if (path) playPath(path, text, lang, opts);
     else speakTts(text, lang, opts);
   };
   // Jalur sinkron bila indeks sudah ada: tetap di dalam gestur klik pengguna.
-  const ready = indexCache && (!isJa(lang) || jaCache);
-  if (ready) run(indexCache!);
-  else Promise.all([loadIndex(), isJa(lang) ? loadJa() : null]).then(([idx]) => run(idx));
+  const idx = indexCache.get(lang);
+  const ready = idx && (!isJa(lang) || jaCache);
+  if (ready) run(idx);
+  else Promise.all([loadIndex(lang), isJa(lang) ? loadJa() : null]).then(([i]) => run(i));
   return true;
 }
 

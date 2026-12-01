@@ -1,19 +1,18 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { cachedNative, onNativeUpdate, prefetchNative } from "@/lib/nativeAudio";
+import { cachedNative, onNativeUpdate } from "@/lib/nativeAudio";
 import { NativeBadge } from "./NativeBadge";
 
-/** Mencari rekaman penutur asli untuk kata-kata di halaman, saat peramban senggang. */
-export function NativePrefetch({ tts, items }: { tts: string; items: { word: string; note?: string }[] }) {
-  const key = items.map((i) => i.word).join("|");
-  useEffect(() => {
-    const run = () => void prefetchNative(tts, items);
-    const w = window as Window & { requestIdleCallback?: (cb: () => void) => number };
-    if (w.requestIdleCallback) w.requestIdleCallback(run);
-    else window.setTimeout(run, 300);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [tts, key]);
+/**
+ * Dulu mencari rekaman Lingua Libre dari peramban pengunjung untuk kata yang
+ * belum ada di indeks. Sekarang indeks build (scripts/audio/) sudah memeriksa
+ * perekam yang sama untuk ke-12 bahasa, jadi pencarian di peramban hanya
+ * menambah panggilan API di perangkat pengunjung. Dibiarkan sebagai komponen
+ * kosong agar pemanggil lama tetap jalan; rekaman yang pernah ditemukan tetap
+ * dipakai dari cache (cachedNative).
+ */
+export function NativePrefetch(_props: { tts: string; items: { word: string; note?: string }[] }) {
   return null;
 }
 
