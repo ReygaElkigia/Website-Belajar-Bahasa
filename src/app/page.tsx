@@ -1,3 +1,4 @@
+import { READING_IDS } from "@/data/progressMeta";
 import Link from "@/components/Link";
 import { conceptById, concepts, languages, onlineLanguages, phraseConcepts } from "@/data";
 import { unitsInEveryLanguage } from "@/data/curriculum";
@@ -34,7 +35,7 @@ export default function Home() {
       <HeroGreeting
         items={greetings}
         title="Belajar bahasa dunia, langsung dari bahasa Indonesia."
-        lead={`${languages.length} bahasa, masing-masing dengan dunianya sendiri: huruf, ${concepts.length} kosakata bersuara, ${phraseConcepts.length} frasa, bacaan bertingkat A2–B1, belajar dari anime dan drama, kamus, video, kuis, dan latihan ujian resmi. Gratis dan tanpa daftar.`}
+        lead={`${languages.length} bahasa dari A1 sampai C2, masing-masing dengan dunianya sendiri: ${concepts.length} kosakata bersuara, ${phraseConcepts.length} frasa, ${READING_IDS.length} bacaan dan dialog, latihan menulis, bahasa untuk kerja, dan ${exams.length} latihan ujian resmi. Gratis dan tanpa daftar.`}
       />
 
       <section className="section">

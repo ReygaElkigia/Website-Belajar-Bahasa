@@ -18,6 +18,7 @@ import { OfflineSave } from "@/components/pwa/OfflineSave";
 import { PageHero, Themed } from "@/components/anime/Themed";
 import { readingsFor } from "@/data/readings";
 import { grammarB1For } from "@/data/grammarB1";
+import { OpenDetailsOnHash } from "@/components/OpenDetailsOnHash";
 import { ADVANCED_FOCUS, advancedGrammarLevels, grammarAdvancedFor } from "@/data/grammarAdvanced";
 import { mediaFor } from "@/data/media";
 import type { Grammar, Language } from "@/data/types";
@@ -98,7 +99,7 @@ export default async function LanguagePage({
                   </Link>
                 )}
                 <Link className="btn" href={`/bahasa/${l.slug}/bacaan/`}>
-                  Bacaan A2–B1
+                  Bacaan A2–C2
                 </Link>
                 <Link
                   className="btn btn-quiet"
@@ -243,46 +244,48 @@ export default async function LanguagePage({
           <div className="section-head">
             <h2>Catatan tata bahasa</h2>
             <p className="muted">
-              Hal-hal yang paling berbeda dari bahasa Indonesia, dijelaskan
-              dengan contoh.
+              Hal-hal yang paling berbeda dari bahasa Indonesia, dijelaskan dengan contoh. Buka level yang sedang Anda pelajari.
             </p>
           </div>
-          <GrammarGrid items={l.grammar} lang={l} />
+          <OpenDetailsOnHash />
+          <div className="grammar-levels">
+            <details className="grammar-level" id="tata-bahasa-a1" open>
+              <summary>
+                <span className="level-chip">A1</span>
+                <span className="grammar-level-text">
+                  <strong>Dasar</strong>
+                  <span className="small muted">Susunan kalimat, kata ganti, dan pola yang pertama kali ditemui.</span>
+                </span>
+              </summary>
+              <GrammarGrid items={l.grammar} lang={l} />
+            </details>
+            {grammarB1.length > 0 && (
+              <details className="grammar-level" id="tata-bahasa-lanjut">
+                <summary>
+                  <span className="level-chip">A2–B1</span>
+                  <span className="grammar-level-text">
+                    <strong>Bercerita dan membandingkan</strong>
+                    <span className="small muted">Masa lalu, rencana, dan perbandingan. Dipakai di unit Hobi sampai Cerita dan di bacaan bertingkat.</span>
+                  </span>
+                </summary>
+                <GrammarGrid items={grammarB1} lang={l} />
+              </details>
+            )}
+            {advancedGrammarLevels(l.slug).map((lv) => (
+              <details key={lv} className="grammar-level" id={`tata-bahasa-${lv.toLowerCase()}`}>
+                <summary>
+                  <span className="level-chip">{lv}</span>
+                  <span className="grammar-level-text">
+                    <strong>Tata bahasa {lv}</strong>
+                    <span className="small muted">{ADVANCED_FOCUS[lv]}</span>
+                  </span>
+                </summary>
+                <GrammarGrid items={grammarAdvancedFor(l.slug, lv)} lang={l} />
+              </details>
+            ))}
+          </div>
         </div>
       </section>
-
-      {grammarB1.length > 0 && (
-        <section className="section" id="tata-bahasa-lanjut">
-          <div className="wrap">
-            <div className="section-head">
-              <span className="level-chip">A2–B1</span>
-              <h2>Tata bahasa lanjutan</h2>
-              <p className="muted">
-                Pola untuk bercerita tentang masa lalu, membuat rencana, dan
-                membandingkan. Dipakai di unit Hobi sampai Cerita dan di{" "}
-                <Link href={`/bahasa/${l.slug}/bacaan/`}>
-                  bacaan bertingkat
-                </Link>
-                .
-              </p>
-            </div>
-            <GrammarGrid items={grammarB1} lang={l} />
-          </div>
-        </section>
-      )}
-
-      {advancedGrammarLevels(l.slug).map((lv) => (
-        <section key={lv} className="section" id={`tata-bahasa-${lv.toLowerCase()}`}>
-          <div className="wrap">
-            <div className="section-head">
-              <span className="level-chip">{lv}</span>
-              <h2>Tata bahasa {lv}</h2>
-              <p className="muted">{ADVANCED_FOCUS[lv]}</p>
-            </div>
-            <GrammarGrid items={grammarAdvancedFor(l.slug, lv)} lang={l} />
-          </div>
-        </section>
-      ))}
 
       {l.videos.length > 0 && (
         <section className="section" id="video">

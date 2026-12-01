@@ -80,7 +80,7 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
           <div className="panel row between">
             <div>
               <h3 style={{ marginBottom: 4 }}>Ingin tahu pola kalimatnya?</h3>
-              <p className="small muted">Bentuk lampau, masa depan, dan perbandingan dijelaskan di catatan tata bahasa A2–B1.</p>
+              <p className="small muted">Pola kalimat tiap level, dari A1 sampai C2, dijelaskan di catatan tata bahasa.</p>
             </div>
             <Link className="btn btn-primary" href={`/bahasa/${l.slug}/#tata-bahasa-lanjut`}>
               Buka catatan tata bahasa

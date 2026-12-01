@@ -32,6 +32,16 @@ export function HeroGreeting({ items, title, lead }: { items: Greeting[]; title:
   const [{ i, prev }, setPos] = useState({ i: 1, prev: 1 });
   const [auto, setAuto] = useState(false);
   const [speaking, setSpeaking] = useState(false);
+  const tabs = useRef<HTMLUListElement>(null);
+
+  // Di layar sempit deretan bahasa bisa digeser; jaga bahasa aktif tetap terlihat tanpa menggulir halaman.
+  useEffect(() => {
+    const box = tabs.current;
+    const el = box?.children[i] as HTMLElement | undefined;
+    if (box && el && box.scrollWidth > box.clientWidth) {
+      box.scrollTo({ left: el.offsetLeft - box.clientWidth / 2 + el.clientWidth / 2, behavior: "smooth" });
+    }
+  }, [i]);
   const timer = useRef<number | null>(null);
 
   useEffect(() => {
@@ -121,7 +131,7 @@ export function HeroGreeting({ items, title, lead }: { items: Greeting[]; title:
           </div>
         </div>
 
-        <ul className="hero-tabs anime" aria-label="Pilih bahasa">
+        <ul ref={tabs} className="hero-tabs anime" aria-label="Pilih bahasa">
           {items.map((it, idx) => (
             <li key={it.slug}>
               <button type="button" lang={it.tts} aria-pressed={idx === i} onClick={() => say(idx)}>
