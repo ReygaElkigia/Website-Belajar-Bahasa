@@ -2,6 +2,7 @@
 // 1. Beri versi pada service worker sesuai build, agar cache lama diganti.
 // 2. Tulis out/offline-manifest.json: daftar berkas yang perlu disimpan
 //    untuk memakai satu bahasa tanpa internet.
+// 3. Sisipkan alamat kanonik dan og:url di setiap halaman.
 import { readFileSync, readdirSync, statSync, writeFileSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -23,6 +24,22 @@ function walk(dir) {
 
 const pageFiles = (dir) => walk(dir).filter((f) => f.endsWith(".html") || f.endsWith(".txt"));
 const rel = (f) => relative(out, f).split("\\").join("/");
+
+// 3. Alamat kanonik dan og:url di setiap halaman, agar mesin pencari tahu alamat
+//    utama tiap halaman (tanpa ?q=, #, atau varian lain). Diisi setelah build
+//    karena Next.js tidak membuatnya otomatis per halaman.
+const site = new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").href.replace(/\/$/, "");
+let canon = 0;
+for (const f of walk(out).filter((x) => x.endsWith("index.html"))) {
+  const dir = rel(f).replace(/index\.html$/, "");
+  if (dir.split("/").some((part) => part.startsWith("__")) || dir === "offline/") continue;
+  const html = readFileSync(f, "utf8");
+  if (html.includes('rel="canonical"')) continue;
+  const url = `${site}/${dir}`;
+  const tags = `<link rel="canonical" href="${url}"/>${html.includes('property="og:url"') ? "" : `<meta property="og:url" content="${url}"/>`}`;
+  writeFileSync(f, html.replace("</head>", `${tags}</head>`));
+  canon++;
+}
 
 function assetsOf(htmlFiles) {
   const set = new Set();
@@ -46,7 +63,8 @@ for (const f of ["inggris", "asia", "eropa", "jlpt", "hsk", "topik", "goethe", "
 }
 
 const manifest = { version: buildId, languages: {} };
-for (const slug of readdirSync(join(out, "bahasa")).filter((d) => statSync(join(out, "bahasa", d)).isDirectory())) {
+// Folder internal Next.js (mis. __next.bahasa) bukan bahasa.
+for (const slug of readdirSync(join(out, "bahasa")).filter((d) => !d.startsWith("__") && statSync(join(out, "bahasa", d)).isDirectory())) {
   const files = [
     ...core,
     ...pageFiles(join(out, "bahasa", slug)),
@@ -60,4 +78,4 @@ for (const slug of readdirSync(join(out, "bahasa")).filter((d) => statSync(join(
   manifest.languages[slug] = { files: all, bytes };
 }
 writeFileSync(join(out, "offline-manifest.json"), JSON.stringify(manifest));
-console.log(`sw.js versi ${buildId}; manifest offline untuk ${Object.keys(manifest.languages).length} bahasa`);
+console.log(`sw.js versi ${buildId}; manifest offline untuk ${Object.keys(manifest.languages).length} bahasa; canonical di ${canon} halaman`);
