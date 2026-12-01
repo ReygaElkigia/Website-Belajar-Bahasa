@@ -148,6 +148,8 @@ export function Companion() {
   const [nearTop, setNearTop] = useState(false);
   /** Layar sempit dan pengunjung sedang membaca (sudah scroll melewati pembuka). */
   const [reading, setReading] = useState(false);
+  /** Layar lebar dan pengunjung sedang membaca: balon diringkas agar tidak menutupi isi halaman. */
+  const [deskReading, setDeskReading] = useState(false);
   /** Posisi scroll saat Tuu dipanggil keluar dari tepi; null = Tuu boleh bersembunyi. */
   const [awakeAt, setAwakeAt] = useState<number | null>(null);
   const awakeRef = useRef<number | null>(null);
@@ -194,6 +196,7 @@ export function Companion() {
       const y = window.scrollY;
       setNearTop(narrow.matches && y < 240);
       setReading(narrow.matches && y >= 240);
+      setDeskReading(!narrow.matches && y >= 240);
       // Setelah dipanggil, Tuu kembali ke tepi begitu pengunjung lanjut membaca.
       if (awakeRef.current !== null && Math.abs(y - awakeRef.current) > 160) setAwakeAt(null);
     };
@@ -271,7 +274,7 @@ export function Companion() {
 
   const dismiss = () => showNext();
 
-  const collapsed = !!msg?.peek && nearTop && opened !== msg.id;
+  const collapsed = !!msg && ((!!msg.peek && nearTop) || deskReading) && opened !== msg.id;
   /** Di layar sempit saat membaca, Tuu mengintip dari tepi agar tidak menutupi tombol dengar. */
   const tucked = reading && awakeAt === null && !menu && !dragPos;
   /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas atau Tuu bersembunyi. */
