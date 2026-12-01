@@ -325,9 +325,13 @@ export function SentencePractice({
           <span className="stack" style={{ gap: 4 }}>
             <SentenceText s={q.s} tts={tts} dir={dir} />
             <span className="small">&ldquo;{q.s.ind}&rdquo;</span>
-            <a className="tiny muted" href={tatoebaUrl(q.s.id)} target="_blank" rel="noreferrer">
-              Tatoeba #{q.s.id}
-            </a>
+            {q.s.src === "tutur" ? (
+              <span className="tiny muted">Contoh Tutur · belum diperiksa penutur asli</span>
+            ) : (
+              <a className="tiny muted" href={tatoebaUrl(q.s.id)} target="_blank" rel="noreferrer">
+                Tatoeba #{q.s.id}
+              </a>
+            )}
           </span>
           <button type="button" className="btn btn-primary btn-sm" onClick={next} autoFocus>
             {n + 1 === round.length ? "Lihat hasil" : "Soal berikutnya"}

@@ -24,7 +24,7 @@ export default function DictionaryPage() {
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="wrap">
           <Suspense fallback={<div style={{ minHeight: 400 }} />}>
-            <Dictionary />
+            <Dictionary langs={languages.map(({ slug, name, tts, dir }) => ({ slug, name, tts, dir }))} />
           </Suspense>
         </div>
       </section>

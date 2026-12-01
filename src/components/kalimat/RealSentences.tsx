@@ -42,8 +42,8 @@ export function RealSentences({ slug, unit, tts, dir, langName }: { slug: string
         Kalimat nyata
       </h2>
       <p className="small muted" style={{ marginBottom: 20 }}>
-        Contoh pemakaian kata di unit ini, ditulis dan diterjemahkan oleh penutur di Tatoeba. Dengarkan, lalu tutup terjemahannya dan coba
-        pahami sendiri.
+        Contoh pemakaian kata di unit ini, sebagian besar ditulis dan diterjemahkan oleh penutur di Tatoeba. Dengarkan, lalu tutup
+        terjemahannya dan coba pahami sendiri.
       </p>
 
       {error && <p className="small muted">Kalimat belum bisa dimuat. Periksa koneksi lalu muat ulang halaman.</p>}
@@ -60,11 +60,17 @@ export function RealSentences({ slug, unit, tts, dir, langName }: { slug: string
                 <SentenceText s={s} tts={tts} dir={dir} />
                 <span className="vocab-meaning">
                   <span style={{ fontWeight: 600 }}>{s.ind}</span>
-                  <a className="sentence-src tiny" href={tatoebaUrl(s.id)} target="_blank" rel="noreferrer" title="Lihat di Tatoeba">
-                    Tatoeba #{s.id}
-                    {s.via ? " · lewat bahasa Inggris" : ""}
-                    <ExternalLink size={11} aria-hidden />
-                  </a>
+                  {s.src === "tutur" ? (
+                    <span className="sentence-src sentence-own tiny" title="Ditulis Tutur karena Tatoeba belum punya kalimat yang cocok untuk unit ini">
+                      Contoh Tutur · belum diperiksa penutur asli
+                    </span>
+                  ) : (
+                    <a className="sentence-src tiny" href={tatoebaUrl(s.id)} target="_blank" rel="noreferrer" title="Lihat di Tatoeba">
+                      Tatoeba #{s.id}
+                      {s.via ? " · lewat bahasa Inggris" : ""}
+                      <ExternalLink size={11} aria-hidden />
+                    </a>
+                  )}
                 </span>
                 <SpeakButton text={s.t} lang={tts} />
               </li>

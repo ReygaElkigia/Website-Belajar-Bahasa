@@ -22,6 +22,8 @@ export interface Kalimat {
   via?: boolean;
   /** Konsep kosakata unit yang muncul di kalimat */
   k: string[];
+  /** "tutur": contoh tulisan Tutur untuk unit yang belum punya kalimat Tatoeba (belum diperiksa penutur asli). */
+  src?: "tutur";
 }
 
 export interface KalimatData {

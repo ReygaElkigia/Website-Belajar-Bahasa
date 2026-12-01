@@ -7952,3 +7952,11 @@ button.world-flag[aria-current="true"] {
     transform: none;
   }
 }
+
+/* Kalimat tulisan Tutur (bukan dari Tatoeba): label kecil berbingkai putus-putus */
+.sentence-own {
+  align-self: start;
+  padding: 1px 8px;
+  border: 1px dashed color-mix(in srgb, var(--stroke) 45%, transparent);
+  border-radius: 999px;
+}

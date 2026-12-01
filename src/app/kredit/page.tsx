@@ -93,7 +93,9 @@ export default function CreditsPage() {
               . Furigana bahasa Jepang dan pinyin bahasa Mandarin juga dari transkripsi Tatoeba; romanisasi bahasa Korea dan Rusia dibuat
               otomatis oleh Tutur. Kalimat dipilih dan dicocokkan dengan kosakata tiap unit oleh skrip <code>scripts/tatoeba</code>; sebagian
               terjemahan disambungkan lewat kalimat bahasa Inggris. Setiap kalimat menautkan ke halamannya di Tatoeba, tempat nama penulis dan
-              riwayatnya tercantum.
+              riwayatnya tercantum. Untuk unit yang belum punya cukup kalimat di Tatoeba (kebanyakan topik lanjut dalam bahasa Korea, Thai,
+              dan Hindi), Tutur menulis contoh sendiri; kalimat ini diberi label &ldquo;Contoh Tutur&rdquo; karena belum diperiksa penutur
+              asli.
             </p>
           </section>
 
