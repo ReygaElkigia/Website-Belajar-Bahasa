@@ -34,7 +34,11 @@ node scripts/tatoeba/fetch-tatoeba.mjs .tmp/tatoeba
 #   https://downloads.tatoeba.org/exports/per_language/{jpn,cmn}/{jpn,cmn}_transcriptions.tsv.bz2
 # 3. Pilih kalimat per unit
 node scripts/tatoeba/build-kalimat.mjs .tmp/tatoeba .tmp/vocab.json public/kalimat
+# 4. Lengkapi unit yang kalimatnya kurang dari 3 dengan contoh tulisan Tutur
+node scripts/tatoeba/tambah-kalimat.mjs
 ```
+
+Contoh tulisan Tutur ada di `scripts/tatoeba/tambahan/<slug>.tsv` (`unit | kalimat | romanisasi | terjemahan`). Kalimat ini ditandai `src: "tutur"` dan tampil dengan label "Contoh Tutur · belum diperiksa penutur asli". Penutur asli yang ingin memeriksa cukup menyunting berkas TSV itu lalu menjalankan langkah 4 lagi.
 
 Cara memilih: pasangan langsung Indonesia–bahasa sasaran diutamakan, lalu pasangan lewat kalimat bahasa Inggris. Kalimat disaring agar pendek (maks. 10 kata, atau 24 huruf untuk bahasa tanpa spasi), lalu dicocokkan dengan kosakata unit di kedua sisi (bahasa sasaran dan Indonesia). Bahasa Jepang memakai furigana dan bahasa Mandarin memakai pinyin dari transkripsi Tatoeba; romanisasi Korea (Revised Romanization) dan Rusia dibuat oleh `scripts/tatoeba/romanize.mjs`.
 
