@@ -35,11 +35,13 @@ const ARTICLES = {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// POST, bukan GET: 50 judul berkas beraksara Kiril/Devanagari/Thai bisa membuat
+// URL melewati batas panjang dan server membalas halaman galat HTML.
 async function api(params) {
-  const url = `${API}?${new URLSearchParams({ ...params, format: "json", formatversion: "2", maxlag: "5" })}`;
+  const body = new URLSearchParams({ ...params, format: "json", formatversion: "2", maxlag: "5" });
   for (let attempt = 0; attempt < 5; attempt++) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": UA } });
+      const res = await fetch(API, { method: "POST", body, headers: { "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded" } });
       if (res.status === 429 || res.status >= 500) throw new Error(`HTTP ${res.status}`);
       const body = await res.json();
       if (body.error?.code === "maxlag") throw new Error("maxlag");
