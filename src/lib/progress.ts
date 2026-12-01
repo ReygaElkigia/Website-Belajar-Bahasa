@@ -30,6 +30,8 @@ export interface ProgressState {
   path: Record<string, Record<string, PathNode>>; // lang -> "unit:n" -> hasil pelajaran jalur
   hearts: { n: number; at: number }; // nyawa jalur belajar dan waktu terakhir terisi
   relaxed: boolean; // mode santai: tanpa batas hati
+  mistakes: Record<string, Record<string, number>>; // lang -> id kata/frasa -> berapa kali salah
+  placed: Record<string, string>; // lang -> unit awal hasil tes penempatan
 }
 
 export interface PathNode {
@@ -57,6 +59,8 @@ const EMPTY: ProgressState = {
   path: {},
   hearts: { n: MAX_HEARTS, at: 0 },
   relaxed: false,
+  mistakes: {},
+  placed: {},
 };
 
 /* ---------- Peristiwa permainan (untuk maskot dan notifikasi) ---------- */
@@ -350,3 +354,42 @@ export function completeLesson(lang: string, key: string, accuracy: number, xp: 
   commitWithXp(next, xp, "Pelajaran selesai", lang);
   return node;
 }
+
+/* ---------- Kesalahan dan tes penempatan ---------- */
+
+const MAX_MISTAKES = 60;
+
+/** Mencatat kata atau frasa yang dijawab salah, untuk diulang di sesi "Ulangi kesalahan". */
+export function noteMistake(lang: string, id: string) {
+  ensureLoaded();
+  const cur = { ...(state.mistakes[lang] ?? {}) };
+  delete cur[id];
+  cur[id] = (state.mistakes[lang]?.[id] ?? 0) + 1;
+  // Simpan yang terbaru saja agar daftar tetap ringkas.
+  const keys = Object.keys(cur);
+  for (const k of keys.slice(0, Math.max(0, keys.length - MAX_MISTAKES))) delete cur[k];
+  commit({ ...state, mistakes: { ...state.mistakes, [lang]: cur } });
+}
+
+/** Menghapus kata dari daftar kesalahan setelah dijawab benar di sesi ulangan. */
+export function clearMistake(lang: string, id: string) {
+  ensureLoaded();
+  if (!state.mistakes[lang]?.[id]) return;
+  const cur = { ...state.mistakes[lang] };
+  delete cur[id];
+  commit({ ...state, mistakes: { ...state.mistakes, [lang]: cur } });
+}
+
+export function mistakeIds(s: ProgressState, lang: string) {
+  return Object.keys(s.mistakes?.[lang] ?? {});
+}
+
+/** Menyimpan hasil tes penempatan: unit tempat jalur dimulai. Unit sebelumnya tetap terbuka untuk diulang. */
+export function setPlacement(lang: string, unit: string | null) {
+  ensureLoaded();
+  const placed = { ...state.placed };
+  if (unit) placed[lang] = unit;
+  else delete placed[lang];
+  commit({ ...state, placed });
+}
+

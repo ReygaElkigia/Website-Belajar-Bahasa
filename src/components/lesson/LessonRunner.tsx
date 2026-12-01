@@ -6,8 +6,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
 import { Flame, Heart, Infinity as InfinityIcon, Lightbulb, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
-import { buildLesson, buildPractice, checkBuild, checkTyped, lessonDefs, type Exercise, type Item, type UnitPack } from "@/lib/lessons";
-import { completeLesson, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, PASS, setRelaxed, useProgress } from "@/lib/progress";
+import { buildLesson, buildPractice, buildReview, checkBuild, checkTyped, lessonDefs, type Exercise, type Item, type UnitPack } from "@/lib/lessons";
+import { clearMistake, completeLesson, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
@@ -63,7 +63,9 @@ function LessonScreen({ lang, units }: Props) {
   const progress = useProgress();
   const unitId = params.get("u") ?? units[0].id;
   const n = Number(params.get("l") ?? "1");
-  const practice = params.get("mode") === "latihan";
+  const review = params.get("mode") === "kesalahan";
+  // Sesi ulangan kesalahan diperlakukan seperti latihan: tanpa hati dan tanpa mengubah jalur.
+  const practice = params.get("mode") === "latihan" || review;
   const unit = units.find((u) => u.id === unitId) ?? units[0];
   const def = lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0];
   const allItems = useMemo<Item[]>(() => units.flatMap((u) => [...u.words, ...u.phrases]), [units]);
@@ -96,7 +98,11 @@ function LessonScreen({ lang, units }: Props) {
     setSound(sfxOn());
     const canSpeak = speechSupported();
     let ex: Exercise[];
-    if (practice) {
+    if (review) {
+      const ids = new Set(mistakeIds(getProgress(), lang.slug));
+      const picked = allItems.filter((i) => ids.has(i.id));
+      ex = picked.length ? buildReview(picked, allItems, lang.tts) : buildPractice(allItems.slice(0, 20), lang.tts, canSpeak);
+    } else if (practice) {
       const opened = units.filter((u) => Object.keys(getProgress().path[lang.slug] ?? {}).some((k) => k.startsWith(`${u.id}:`)));
       const src = (opened.length ? opened : units.slice(0, 2)).flatMap((u) => [...u.words, ...u.phrases]);
       ex = buildPractice(src, lang.tts, canSpeak);
@@ -115,7 +121,7 @@ function LessonScreen({ lang, units }: Props) {
     const p = getProgress();
     setPhase(!practice && !p.relaxed && heartsNow(p).n <= 0 ? "nohearts" : "play");
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [unit.id, def.n, practice]);
+  }, [unit.id, def.n, practice, review]);
 
   // Kunci scroll halaman di belakang pelajaran
   useEffect(() => {
@@ -163,6 +169,12 @@ function LessonScreen({ lang, units }: Props) {
       if (!slot) return;
       setResult(a);
       tuu({ type: "answer", correct: a.ok, source: "quiz" });
+      // Catat kata yang salah; di sesi ulangan, jawaban benar menghapusnya dari daftar.
+      const it = "item" in slot.ex ? slot.ex.item : null;
+      if (it && slot.ex.type !== "intro" && slot.ex.type !== "speak") {
+        if (!a.ok) noteMistake(lang.slug, it.id);
+        else if (review && !slot.retry) clearMistake(lang.slug, it.id);
+      }
       if (a.ok) {
         const c = hint ? combo : combo + 1;
         setCombo(c);
@@ -183,7 +195,7 @@ function LessonScreen({ lang, units }: Props) {
       }
       if (a.say) window.setTimeout(() => speak(a.say!.split(" / ")[0], lang.tts), a.ok ? 150 : 350);
     },
-    [slot, combo, practice, lang.tts, hint],
+    [slot, combo, practice, review, lang.slug, lang.tts, hint],
   );
 
   const check = useCallback(() => {
@@ -250,7 +262,7 @@ function LessonScreen({ lang, units }: Props) {
 
   /* ---------- Layar selesai ---------- */
   if (phase === "done" && summary) {
-    const title = practice ? "Latihan selesai!" : !summary.passed ? "Hampir lulus!" : summary.acc === 100 ? "Sempurna!" : "Pelajaran selesai!";
+    const title = review ? "Ulangan selesai!" : practice ? "Latihan selesai!" : !summary.passed ? "Hampir lulus!" : summary.acc === 100 ? "Sempurna!" : "Pelajaran selesai!";
     return (
       <div className="lesson lesson-done">
         <div className="lesson-done-inner">

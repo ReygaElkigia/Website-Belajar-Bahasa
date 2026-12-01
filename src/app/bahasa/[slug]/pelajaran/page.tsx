@@ -32,6 +32,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
   }));
   return (
     <Themed slug={l.slug}>
+      <h1 className="sr-only">Pelajaran bahasa {l.name}</h1>
       <Suspense>
         <LessonRunner lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} units={packs} />
       </Suspense>

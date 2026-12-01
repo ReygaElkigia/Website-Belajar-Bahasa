@@ -4,7 +4,7 @@ import Link from "@/components/Link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, BookOpenText, Check, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, RotateCcw, Trophy, Type, Volume2, VolumeX } from "lucide-react";
-import { heartsNow, MAX_HEARTS, PASS, setRelaxed, streak, today, useProgress } from "@/lib/progress";
+import { heartsNow, MAX_HEARTS, mistakeIds, PASS, setPlacement, setRelaxed, streak, today, useProgress } from "@/lib/progress";
 import { lessonDefs, type LessonDef } from "@/lib/lessons";
 import { sfxOn, setSfx } from "@/lib/sfx";
 import { TuuSprite } from "../companion/TuuSprite";
@@ -59,10 +59,15 @@ export function PathMap({ lang, units, stories }: Props) {
   }, []);
 
   const flat = useMemo(() => units.flatMap((u) => lessonDefs(u.id).map((d) => ({ unit: u, def: d }))), [units]);
-  const currentKey = flat.find((f) => !results[f.def.key])?.def.key ?? null;
+  // Hasil tes penempatan: jalur dimulai dari unit itu, unit sebelumnya tetap terbuka untuk diulang.
+  const placedUnit = mounted ? p.placed?.[lang.slug] : undefined;
+  const startIdx = Math.max(0, placedUnit ? flat.findIndex((f) => f.unit.id === placedUnit) : 0);
+  const currentKey = flat.find((f, k) => k >= startIdx && !results[f.def.key])?.def.key ?? flat.find((f) => !results[f.def.key])?.def.key ?? null;
+  const flatIdx = useMemo(() => new Map(flat.map((f, k) => [f.def.key, k])), [flat]);
   const stateOf = (key: string): NodeState => {
     if (results[key]) return "done";
     if (key === currentKey) return "current";
+    if ((flatIdx.get(key) ?? 0) < startIdx) return "open";
     return "locked";
   };
 
@@ -102,6 +107,7 @@ export function PathMap({ lang, units, stories }: Props) {
   const goalPct = Math.min(100, Math.round((todayXp / p.goal) * 100));
   const doneCount = Object.keys(results).length;
   const totalCount = flat.length;
+  const mistakes = mistakeIds(p, lang.slug).length;
   const unitsPassed = units.filter((u) => (p.done[lang.slug]?.[u.id] ?? 0) >= PASS).length;
 
   const icon = (d: LessonDef, st: NodeState) => {
@@ -276,6 +282,11 @@ export function PathMap({ lang, units, stories }: Props) {
             <Link className="btn btn-sm" href={`/bahasa/${lang.slug}/pelajaran/?mode=latihan`}>
               <Heart size={16} aria-hidden /> Latihan isi hati
             </Link>
+            {mounted && mistakes > 0 && (
+              <Link className="btn btn-sm" href={`/bahasa/${lang.slug}/pelajaran/?mode=kesalahan`}>
+                <RotateCcw size={16} aria-hidden /> Ulangi kesalahan ({mistakes})
+              </Link>
+            )}
           </div>
           <label className="tuu-switch mt-3">
             <input type="checkbox" checked={mounted && p.relaxed} onChange={(e) => setRelaxed(e.target.checked)} />

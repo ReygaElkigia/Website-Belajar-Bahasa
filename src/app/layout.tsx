@@ -12,6 +12,7 @@ import { LazyCompanion } from "@/components/companion/LazyCompanion";
 import { FxLayer } from "@/components/fx/FxLayer";
 import { WorldTransition } from "@/components/fx/WorldTransition";
 import { languages } from "@/data";
+import { SITE_URL, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
@@ -19,13 +20,21 @@ export const metadata: Metadata = {
     template: "%s | Tutur",
   },
   description:
-    "Belajar 12 bahasa dunia dari bahasa Indonesia: huruf, kosakata dengan suara, frasa sehari-hari, kamus multibahasa, video, dan latihan. Gratis, tanpa daftar.",
+    "Belajar 12 bahasa dunia dari bahasa Indonesia, A1 sampai C2: jalur belajar bersuara, bacaan, menulis, bahasa kerja, kamus, dan latihan ujian resmi. Gratis, tanpa daftar.",
   manifest: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/manifest.webmanifest`,
   icons: {
     icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icons/favicon-32.png`,
     apple: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icons/apple-touch-icon.png`,
   },
   appleWebApp: { capable: true, title: "Tutur", statusBarStyle: "default" },
+  metadataBase: new URL(`${SITE_URL}/`),
+  openGraph: {
+    type: "website",
+    siteName: "Tutur",
+    locale: "id_ID",
+    images: [{ url: siteUrl("og/tutur.jpg"), width: 1200, height: 630, alt: "Tutur: belajar 12 bahasa dunia dari bahasa Indonesia" }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

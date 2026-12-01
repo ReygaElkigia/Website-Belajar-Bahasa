@@ -8,6 +8,7 @@ import { BADGES, GOALS, levelInfo } from "@/data/gamify";
 import { Mascot } from "./mascot/Mascot";
 import { BadgeIcon } from "./mascot/BadgeIcon";
 import { AppPanel } from "./pwa/AppPanel";
+import { BackupPanel } from "./BackupPanel";
 import { CountUp } from "./fx/CountUp";
 import { TuuSettingsPanel } from "./companion/TuuSettingsPanel";
 import { Flag } from "@/components/Flag";
@@ -241,10 +242,13 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
       <section className="panel">
         <h3>Data Anda</h3>
         <p className="small muted">
-          Progres disimpan di peramban perangkat ini saja. Membersihkan data situs atau berganti perangkat akan memulai dari
-          nol.
+          Progres disimpan di peramban perangkat ini saja, tanpa akun. Unduh cadangan secara berkala, lalu pulihkan file itu
+          bila berganti HP, berganti peramban, atau setelah data situs terhapus.
         </p>
-        <div className="btn-row mt-4">
+        <div className="mt-4">
+          <BackupPanel />
+        </div>
+        <div className="btn-row mt-5">
           {confirm ? (
             <>
               <button

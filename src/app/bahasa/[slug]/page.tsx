@@ -101,6 +101,9 @@ export default async function LanguagePage({
                 <Link className="btn" href={`/bahasa/${l.slug}/bacaan/`}>
                   Bacaan A2–C2
                 </Link>
+                <Link className="btn btn-quiet" href={`/bahasa/${l.slug}/penempatan/`}>
+                  Tes penempatan
+                </Link>
                 <Link
                   className="btn btn-quiet"
                   href={`/latihan/?bahasa=${l.slug}`}

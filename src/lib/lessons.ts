@@ -182,6 +182,25 @@ export function buildPractice(items: Item[], locale: string, canSpeak: boolean):
   return ex;
 }
 
+/**
+ * Sesi "Ulangi kesalahan": setiap kata atau frasa yang pernah salah muncul
+ * sekali lagi dengan jenis latihan yang berganti-ganti.
+ */
+export function buildReview(items: Item[], pool: Item[], locale: string): Exercise[] {
+  const words = pool.filter((i) => i.kind === "word");
+  const phrases = pool.filter((i) => i.kind === "phrase");
+  const ex: Exercise[] = shuffle(items)
+    .slice(0, 12)
+    .map((it, k): Exercise => {
+      if (it.kind === "phrase") return buildExercise(it, k % 2 ? "to-target" : "to-id", locale, phrases.length >= 4 ? phrases : pool);
+      const mode = k % 3;
+      if (mode === 0) return { type: "meaning", item: it, options: options(it, words) };
+      if (mode === 1) return { type: "listen", item: it, options: options(it, words) };
+      return { type: "type", item: it };
+    });
+  return interleave(ex);
+}
+
 function interleave(ex: Exercise[]) {
   // Hindari dua latihan bertipe sama berturut-turut bila memungkinkan.
   const out: Exercise[] = [];
