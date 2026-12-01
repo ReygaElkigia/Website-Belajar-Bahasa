@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { VideoLibrary } from "@/components/VideoLibrary";
 import { PageHero } from "@/components/anime/Themed";
+import { languages } from "@/data";
 
 export const metadata: Metadata = {
   title: "Video belajar bahasa",
@@ -21,7 +22,7 @@ export default function VideoPage() {
       </PageHero>
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="wrap">
-          <VideoLibrary />
+          <VideoLibrary languages={languages.map(({ slug, name, videos }) => ({ slug, name, videos }))} />
         </div>
       </section>
     </>

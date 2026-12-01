@@ -23,6 +23,8 @@ export default function KanjiHome() {
       <PageHero slug="jepang" height={340} overlap={96}>
         <div className="stack">
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/bahasa/">Bahasa</Link>
             <span aria-hidden>/</span>
             <Link href="/bahasa/jepang/">Jepang</Link>

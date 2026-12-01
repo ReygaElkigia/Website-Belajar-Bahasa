@@ -30,6 +30,8 @@ export default async function KanjiLevelPage({ params }: { params: Promise<{ lev
       <PageHero slug="jepang" height={320} overlap={96}>
         <div className="stack">
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/bahasa/jepang/">Jepang</Link>
             <span aria-hidden>/</span>
             <Link href="/bahasa/jepang/kanji/">Kanji</Link>

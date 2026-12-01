@@ -66,6 +66,8 @@ export default async function LanguagePage({
       <PageHero slug={l.slug} height={460} overlap={130}>
         <div>
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/bahasa/">Bahasa</Link>
             <span aria-hidden>/</span>
             <span>{l.name}</span>

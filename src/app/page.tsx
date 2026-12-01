@@ -1,16 +1,36 @@
-import { READING_IDS } from "@/data/progressMeta";
+import fs from "node:fs";
+import path from "node:path";
 import Link from "@/components/Link";
-import { conceptById, concepts, languages, onlineLanguages, phraseConcepts } from "@/data";
+import { conceptById, languages, onlineLanguages } from "@/data";
 import { unitsInEveryLanguage } from "@/data/curriculum";
 import { HeroGreeting, type Greeting } from "@/components/HeroGreeting";
 import { LanguageIndex } from "@/components/LanguageIndex";
+import { FeatureShowcase } from "@/components/FeatureShowcase";
 import { SpeakButton } from "@/components/Speak";
 import { TermView } from "@/components/Term";
 import { VideoCard } from "@/components/VideoCard";
+import { Flag } from "@/components/Flag";
 import { languageSummaries } from "@/lib/summaries";
-import { baseExams, exams } from "@/data/exams";
+import { baseExams, exams, questionCount } from "@/data/exams";
 
 const SAMPLE_WORD = "terimakasih";
+
+/** Jumlah kalimat Tatoeba di public/kalimat, dihitung saat build. */
+function sentenceCount(slugs: string[]) {
+  let n = 0;
+  for (const slug of slugs) {
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public", "kalimat", `${slug}.json`), "utf8")) as { unit: Record<string, unknown[]> };
+      n += Object.values(data.unit).reduce((a, list) => a + list.length, 0);
+    } catch {
+      /* berkas belum dibuat: lewati */
+    }
+  }
+  return n;
+}
+
+/** Ujian yang ditampilkan sebagai kartu di beranda; sisanya lewat halaman Ujian. */
+const FEATURED_EXAMS = ["ielts", "toefl", "jlpt-n5", "topik-1", "hsk-1", "toafl", "goethe-a1", "delf-a1", "dele-a1"];
 
 export default function Home() {
   const greetings: Greeting[] = languages.map((l) => ({
@@ -23,113 +43,97 @@ export default function Home() {
     roman: l.vocab.halo.roman,
   }));
 
-  const ja = languages.find((l) => l.slug === "jepang")!;
+  const totalUnits = unitsInEveryLanguage(languages.map((l) => l.slug)).length;
   const sample = conceptById[SAMPLE_WORD];
   const featured = ["jepang", "korea", "spanyol"].map((s) => {
     const l = languages.find((x) => x.slug === s)!;
     return { v: l.videos[l.videos.length > 1 ? 1 : 0], l };
   });
+  const langName = Object.fromEntries(languages.map((l) => [l.slug, l.name]));
+  const examCards = FEATURED_EXAMS.map((id) => baseExams.find((e) => e.id === id)).filter((e) => e !== undefined);
+  const shownExams = examCards.length >= 4 ? examCards : baseExams.slice(0, 6);
 
   return (
     <>
       <HeroGreeting
         items={greetings}
+        totalUnits={totalUnits}
         title="Belajar bahasa dunia, langsung dari bahasa Indonesia."
-        lead={`${languages.length} bahasa dari A1 sampai C2, masing-masing dengan dunianya sendiri: ${concepts.length} kosakata bersuara, ${phraseConcepts.length} frasa, ${READING_IDS.length} bacaan dan dialog, latihan menulis, bahasa untuk kerja, dan ${exams.length} latihan ujian resmi. Gratis dan tanpa daftar.`}
+        lead="Pelajaran pendek bersuara, latihan menulis huruf, bacaan, dan latihan ujian resmi dalam satu tempat. Gratis, tanpa daftar, dan progresmu tersimpan di perangkat ini."
+        stats={[
+          { value: String(languages.length), label: "bahasa" },
+          { value: "A1–C2", label: "level" },
+          { value: sentenceCount(languages.map((l) => l.slug)).toLocaleString("id-ID"), label: "kalimat nyata" },
+          { value: String(exams.length), label: "latihan ujian" },
+        ]}
       />
 
-      <section className="section">
+      <section className="section section-lazy">
         <div className="wrap">
           <div className="section-head split">
             <div className="stack">
-              <h2>Mulai dari bahasa yang ingin Anda kuasai</h2>
+              <h2>Mau belajar bahasa apa?</h2>
               <p className="muted">
-                Tingkat tantangan diukur dari sudut pandang penutur bahasa Indonesia: huruf, bunyi, dan seberapa jauh tata
-                bahasanya dari bahasa kita.
+                Tingkat tantangan diukur dari sudut pandang penutur bahasa Indonesia: huruf, bunyi, dan seberapa jauh tata bahasanya dari
+                bahasa kita.
               </p>
             </div>
+            <Link className="btn" href="/bahasa/">
+              Bandingkan semua bahasa
+            </Link>
           </div>
-          <LanguageIndex items={languageSummaries()} totalUnits={unitsInEveryLanguage(languages.map((l) => l.slug)).length} />
+          <LanguageIndex items={languageSummaries()} totalUnits={totalUnits} />
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-lazy">
         <div className="wrap">
           <div className="section-head">
-            <h2>Satu unit, empat langkah</h2>
-            <p className="muted">Setiap bahasa punya {unitsInEveryLanguage(languages.map((l) => l.slug)).length} unit dengan urutan yang sama. Contoh di bawah diambil dari bahasa Jepang.</p>
+            <h2>Lebih dari hafalan kata</h2>
+            <p className="muted">Setiap bahasa punya {totalUnits} unit dengan urutan yang sama, ditambah latihan berikut.</p>
           </div>
-          <ol className="steps">
-            <li className="step">
-              <span className="step-num">Langkah 1</span>
-              <h3>Kenali hurufnya</h3>
-              <p className="small muted">Tabel huruf yang bisa diketuk untuk mendengar bunyinya.</p>
-              <span className="step-sample">
-                <b lang="ja-JP">あ い う</b> a, i, u
-              </span>
-            </li>
-            <li className="step">
-              <span className="step-num">Langkah 2</span>
-              <h3>Hafalkan kosakata</h3>
-              <p className="small muted">Sepuluh kata per unit, lengkap dengan romanisasi dan suara.</p>
-              <span className="step-sample">
-                <b lang="ja-JP">{ja.vocab.air.word}</b> {ja.vocab.air.roman}, air
-              </span>
-            </li>
-            <li className="step">
-              <span className="step-num">Langkah 3</span>
-              <h3>Pakai dalam frasa</h3>
-              <p className="small muted">Kalimat yang benar-benar Anda perlukan saat bepergian.</p>
-              <span className="step-sample">
-                <b lang="ja-JP" style={{ fontSize: 17 }}>
-                  {ja.phrases.m2.word}
-                </b>
-              </span>
-            </li>
-            <li className="step">
-              <span className="step-num">Langkah 4</span>
-              <h3>Uji diri</h3>
-              <p className="small muted">Kuis pilihan ganda dan tebak dari suara. Skor 70 menandai unit selesai.</p>
-              <span className="step-sample">Lalu ulangi lewat kartu hafalan berjadwal.</span>
-            </li>
-          </ol>
+          <FeatureShowcase names={langName} />
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-lazy">
         <div className="wrap">
           <div className="section-head split">
             <div className="stack">
               <h2>Siap untuk ujian resmi</h2>
               <p className="muted">
-                Latihan dengan jenis soal seperti ujian aslinya: True/False/Not Given di IELTS, Re-order Paragraphs dan
-                dikte di PTE, soal ★ di JLPT, sampai i&apos;rab di TOAFL. Format diambil dari situs penyelenggara resmi.
+                Latihan dengan jenis soal seperti ujian aslinya: True/False/Not Given di IELTS, soal ★ di JLPT, sampai i&apos;rab di TOAFL.
+                Format diambil dari situs penyelenggara resmi.
               </p>
             </div>
             <Link className="btn" href="/ujian/">
-              Semua ujian
+              Semua {exams.length} ujian
             </Link>
           </div>
-          <div className="chips">
-            {baseExams.map((e) => (
-              <Link key={e.id} className="chip" href={`/ujian/${e.id}/`}>
-                {e.name}
-              </Link>
+          <ul className="home-exams">
+            {shownExams.map((e) => (
+              <li key={e.id}>
+                <Link className="home-exam" href={`/ujian/${e.id}/`}>
+                  <Flag slug={e.lang} size={30} />
+                  <span className="home-exam-body">
+                    <strong>{e.name}</strong>
+                    <span className="small muted">{e.org}</span>
+                  </span>
+                  <span className="home-exam-count small">{questionCount(e)} soal</span>
+                </Link>
+              </li>
             ))}
-            <Link className="chip" href="/ujian/">
-              +{exams.length - baseExams.length} level lanjutan
-            </Link>
-          </div>
+          </ul>
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-lazy">
         <div className="wrap grid-2">
           <div className="stack">
             <h2>Kamus yang menjawab dalam dua belas bahasa sekaligus</h2>
             <p className="muted">
-              Cari dalam bahasa Indonesia atau bahasa apa pun yang Anda kenal. Setiap entri menampilkan padanan, cara baca,
-              dan suara untuk semua bahasa di Tutur. Kata di luar kamus bisa diterjemahkan online ke {onlineLanguages.length} bahasa.
+              Cari dalam bahasa Indonesia atau bahasa apa pun yang kamu kenal. Setiap entri menampilkan padanan, cara baca, dan suara untuk
+              semua bahasa di Tutur. Kata di luar kamus bisa diterjemahkan online ke {onlineLanguages.length} bahasa.
             </p>
             <div className="btn-row">
               <Link className="btn btn-primary" href="/kamus/">
@@ -161,7 +165,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-lazy">
         <div className="wrap">
           <div className="section-head split">
             <div className="stack">
@@ -172,7 +176,7 @@ export default function Home() {
               Semua video
             </Link>
           </div>
-          <div className="video-grid">
+          <div className="video-grid home-videos">
             {featured.map(({ v, l }) => (
               <VideoCard key={v.id} video={v} langName={l.name} />
             ))}

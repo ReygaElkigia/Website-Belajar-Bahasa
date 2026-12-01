@@ -1,13 +1,19 @@
 "use client";
 
 import { useState } from "react";
-import { languages } from "@/data";
-import type { VideoKind } from "@/data/types";
+import type { Video, VideoKind } from "@/data/types";
 import { VideoCard } from "./VideoCard";
 
 const kinds: VideoKind[] = ["Huruf", "Frasa", "Percakapan"];
 
-export function VideoLibrary() {
+/** Hanya data yang dipakai pustaka video, agar halaman ini tidak mengunduh seluruh kosakata 12 bahasa. */
+export interface VideoLang {
+  slug: string;
+  name: string;
+  videos: Video[];
+}
+
+export function VideoLibrary({ languages }: { languages: VideoLang[] }) {
   const [lang, setLang] = useState("semua");
   const [kind, setKind] = useState<VideoKind | "semua">("semua");
 

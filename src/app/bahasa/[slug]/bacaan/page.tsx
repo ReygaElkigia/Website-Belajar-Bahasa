@@ -34,6 +34,8 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
       <PageHero slug={l.slug} height={360} overlap={96}>
         <div className="stack">
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/bahasa/">Bahasa</Link>
             <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>

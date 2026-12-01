@@ -15,6 +15,28 @@ Situs belajar bahasa dunia dari bahasa Indonesia: huruf, kosakata bersuara, fras
 - **Video**: video YouTube pilihan per bahasa, dimuat hanya saat diputar.
 - **Latihan ujian resmi**: 14 ujian (IELTS, PTE, TOEFL iBT 2026, JLPT N5, TOPIK I, HSK 1, TOAFL, Goethe A1, DELF A1, DELE A1, ТРКИ, CILS A1, CU-TFL, Hindi A1). Info format bersumber dari situs penyelenggara resmi (tautan di tiap halaman); soal latihan ditulis sendiri meniru jenis tugas aslinya (True/False/Not Given, Re-order Paragraphs, Write from Dictation, soal ★ JLPT, i'rab TOAFL, dan lainnya). Data ada di `src/data/exams/`.
 - **Kartu hafalan**: sistem Leitner 5 kotak; progres, runtunan hari, dan skor tersimpan di `localStorage`, tanpa akun.
+- **Kalimat nyata**: sekitar 3.000 kalimat asli dari [Tatoeba](https://tatoeba.org) beserta terjemahan bahasa Indonesia, dipilih per unit sesuai kosakatanya. Tampil di setiap halaman unit dan punya halaman latihan sendiri (`/bahasa/<slug>/kalimat/`: susun kalimat dan dengar lalu pilih arti). Lihat [Kalimat nyata dari Tatoeba](#kalimat-nyata-dari-tatoeba).
+
+## Kalimat nyata dari Tatoeba
+
+Data ada di `public/kalimat/<slug>.json` (16–63 KB per bahasa) dan baru diunduh saat halaman unit atau latihan kalimat dibuka. Lisensi Tatoeba adalah CC BY 2.0 FR; setiap kalimat menautkan ke halamannya di Tatoeba, dan atribusinya ada di `/kredit/`.
+
+Membangun ulang data (butuh Node, `bunzip2`, dan `tsc` dari `npm install`):
+
+```bash
+# 1. Ekspor kosakata dari src/data ke JSON
+npx tsc src/data/index.ts --outDir .tmp/datajs --module commonjs --target es2022 --skipLibCheck --esModuleInterop --resolveJsonModule --rootDir src/data --ignoreConfig
+node -e "const d=require('./.tmp/datajs/index.js');require('fs').writeFileSync('.tmp/vocab.json',JSON.stringify({units:d.units,concepts:d.concepts,phraseConcepts:d.phraseConcepts,languages:d.languages.map(l=>({slug:l.slug,tts:l.tts,code:l.code,vocab:l.vocab,phrases:l.phrases}))}))"
+# 2. Unduh ekspor Tatoeba (±100 MB), lalu ekstrak
+node scripts/tatoeba/fetch-tatoeba.mjs .tmp/tatoeba
+(cd .tmp/tatoeba && bunzip2 -k *.bz2)
+# Transkripsi untuk furigana dan pinyin
+#   https://downloads.tatoeba.org/exports/per_language/{jpn,cmn}/{jpn,cmn}_transcriptions.tsv.bz2
+# 3. Pilih kalimat per unit
+node scripts/tatoeba/build-kalimat.mjs .tmp/tatoeba .tmp/vocab.json public/kalimat
+```
+
+Cara memilih: pasangan langsung Indonesia–bahasa sasaran diutamakan, lalu pasangan lewat kalimat bahasa Inggris. Kalimat disaring agar pendek (maks. 10 kata, atau 24 huruf untuk bahasa tanpa spasi), lalu dicocokkan dengan kosakata unit di kedua sisi (bahasa sasaran dan Indonesia). Bahasa Jepang memakai furigana dan bahasa Mandarin memakai pinyin dari transkripsi Tatoeba; romanisasi Korea (Revised Romanization) dan Rusia dibuat oleh `scripts/tatoeba/romanize.mjs`.
 
 ## Suara
 

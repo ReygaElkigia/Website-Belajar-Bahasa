@@ -111,6 +111,8 @@ export default async function WritingScriptPage({ params }: { params: Promise<{ 
       <PageHero slug={l.slug} height={320} overlap={96}>
         <div className="stack">
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/bahasa/">Bahasa</Link>
             <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>

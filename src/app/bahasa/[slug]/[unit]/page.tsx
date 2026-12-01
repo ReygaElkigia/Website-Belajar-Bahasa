@@ -13,6 +13,7 @@ import { creditFor } from "@/data/audioCredits";
 import { PageHero, Themed } from "@/components/anime/Themed";
 import { UnitIcon } from "@/components/UnitIcon";
 import { Flag } from "@/components/Flag";
+import { RealSentences } from "@/components/kalimat/RealSentences";
 
 export const dynamicParams = false;
 
@@ -57,6 +58,8 @@ export default async function UnitPage({ params }: { params: Params }) {
       <PageHero slug={l.slug} height={360} overlap={96}>
         <div className="stack">
           <nav className="crumbs" aria-label="Lokasi">
+            <Link href="/">Beranda</Link>
+            <span aria-hidden>/</span>
             <Link href="/bahasa/">Bahasa</Link>
             <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/jalur/`} className="flag-label">
@@ -131,6 +134,8 @@ export default async function UnitPage({ params }: { params: Params }) {
                 </li>
               ))}
             </ul>
+
+            <RealSentences slug={l.slug} unit={u.id} tts={l.tts} dir={l.dir} langName={l.name} />
 
             <h2 className="mt-7" style={{ marginBottom: 24 }} id="kuis">
               Kuis
