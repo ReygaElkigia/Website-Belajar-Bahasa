@@ -4,8 +4,9 @@ import Link from "@/components/Link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { RotateCcw, Volume2 } from "lucide-react";
-import { concepts, languages, getLanguage } from "@/data";
-import { unitsFor } from "@/data/curriculum";
+// Hanya modul ringan: kosakata bahasa terpilih diunduh terpisah (loadLexicon).
+import { concepts, unitsFor } from "@/data/curriculum";
+import { loadLexicon, type LangInfo, type Lexicon } from "@/lib/lexicon";
 import { BOX_DAYS, getProgress, reviewCard, useProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
@@ -13,19 +14,34 @@ import { themeFor, themeVars } from "@/data/themes";
 import { Scene } from "./anime/Scene";
 import { Particles } from "./anime/Particles";
 import { Mascot, type MascotMood } from "./mascot/Mascot";
-import { NativePrefetch } from "./NativeLive";
 
 const SESSION = 12;
 
 type Direction = "target" | "id";
 
-export function Flashcards() {
+export function Flashcards({ langs }: { langs: LangInfo[] }) {
   const params = useSearchParams();
   const router = useRouter();
   const progress = useProgress();
+  const languages = langs;
 
   const slug = params.get("bahasa") ?? languages[0].slug;
-  const lang = getLanguage(slug) ?? languages[0];
+  const meta = languages.find((l) => l.slug === slug) ?? languages[0];
+  // Kosakata hanya untuk bahasa yang sedang dipilih.
+  const [lexicon, setLexicon] = useState<{ slug: string; data: Lexicon } | null>(null);
+  const [lexError, setLexError] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    setLexError(false);
+    loadLexicon(meta.slug)
+      .then((data) => alive && setLexicon({ slug: meta.slug, data }))
+      .catch(() => alive && setLexError(true));
+    return () => {
+      alive = false;
+    };
+  }, [meta.slug]);
+  const vocab = lexicon?.slug === meta.slug ? lexicon.data.vocab : null;
+  const lang = useMemo(() => ({ ...meta, vocab: vocab ?? {} }), [meta, vocab]);
   const [unit, setUnit] = useState<string>(params.get("unit") ?? "semua");
   const [dir, setDir] = useState<Direction>("target");
   const [round, setRound] = useState(0);
@@ -36,8 +52,15 @@ export function Flashcards() {
 
   // Susun sesi: kartu yang jatuh tempo dulu, lalu kartu baru, lalu sisanya.
   // Deck dibekukan per putaran supaya urutan tidak berubah saat kartu dinilai.
-  const [deck, setDeck] = useState<typeof concepts | null>(null);
+  const [deckState, setDeck] = useState<{ slug: string; cards: typeof concepts } | null>(null);
+  // Deck hanya dipakai bila milik bahasa yang sedang dipilih dan kosakatanya sudah termuat;
+  // saat berganti bahasa, deck lama tidak boleh dibaca dengan kosakata bahasa baru.
+  const deck = vocab && deckState?.slug === lang.slug ? deckState.cards : null;
   useEffect(() => {
+    if (!vocab) {
+      setDeck(null);
+      return;
+    }
     const cards = getProgress().cards[lang.slug] ?? {};
     const now = Date.now();
     const pool = concepts.filter((c) => (unit === "semua" || c.unit === unit) && lang.vocab[c.id]);
@@ -46,8 +69,8 @@ export function Flashcards() {
     const later = pool
       .filter((c) => cards[c.id] && cards[c.id].due > now)
       .sort((a, b) => cards[a.id].due - cards[b.id].due);
-    setDeck([...due, ...fresh, ...later].slice(0, SESSION));
-  }, [lang, unit, round]);
+    setDeck({ slug: lang.slug, cards: [...due, ...fresh, ...later].slice(0, SESSION) });
+  }, [lang, vocab, unit, round]);
 
   const card = deck?.[i];
   const term = card ? lang.vocab[card.id] : undefined;
@@ -120,17 +143,23 @@ export function Flashcards() {
 
   return (
     <div className="two-col themed" style={themeVars(theme)}>
-      {deck && <NativePrefetch tts={lang.tts} items={deck.map((c) => ({ word: lang.vocab[c.id].word, note: lang.vocab[c.id].note }))} />}
       <div>
         {deck === null ? (
-          <div className="flash-stage" aria-busy="true">
-            {stage}
-            <div className="card-stage">
-              <div className="flashcard">
-                <div className="card-face ruled with-margin" />
+          <>
+            {lexError && (
+              <p className="small muted" style={{ marginBottom: 16 }} aria-live="polite">
+                Kosakata bahasa {lang.name} belum bisa dimuat. Periksa koneksi lalu muat ulang halaman.
+              </p>
+            )}
+            <div className="flash-stage" aria-busy={!lexError}>
+              {stage}
+              <div className="card-stage">
+                <div className="flashcard">
+                  <div className="card-face ruled with-margin" />
+                </div>
               </div>
             </div>
-          </div>
+          </>
         ) : !done && card && term ? (
           <>
             <p className="muted small" style={{ marginBottom: 16 }}>
