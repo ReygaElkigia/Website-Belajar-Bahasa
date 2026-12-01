@@ -46,7 +46,14 @@ Cara memilih: pasangan langsung Indonesia–bahasa sasaran diutamakan, lalu pasa
 
 Tombol dengar mencoba tiga sumber berurutan:
 
-1. **Indeks rekaman bawaan** (`src/data/audio-index.json`): rekaman penutur asli dari [Lingua Libre](https://lingualibre.org) di Wikimedia Commons, dikumpulkan saat build dengan `scripts/fetch_native_audio.py` lalu `scripts/build_audio_index.py`. Saat ini berisi 108 kata bahasa Inggris.
+1. **Indeks rekaman bawaan** (`public/audio/<kode-tts>.json`, satu berkas per bahasa yang baru diunduh saat bahasa itu dibuka): rekaman penutur asli dari [Lingua Libre](https://lingualibre.org) di Wikimedia Commons. Diputar sebagai salinan MP3 dari Commons (4–5 kali lebih kecil dari WAV aslinya), dengan WAV sebagai cadangan. Jumlah rekaman per bahasa tercantum di halaman `/kredit/`.
+
+   Membangun ulang (±30 menit, sopan terhadap batas laju API Commons; bisa dilanjutkan bila terputus):
+
+   ```bash
+   node scripts/audio/fetch-native-audio.mjs .tmp/audio-raw.json        # semua bahasa, atau tambahkan slug: ... jepang korea
+   node scripts/audio/build-audio-index.mjs .tmp/audio-raw.json         # menulis public/audio/*.json dan src/data/audio-credits.json
+   ```
 2. **Pencarian dari peramban** (`src/lib/nativeAudio.ts`): untuk kata yang belum ada di indeks, peramban pengunjung mencari perekam Lingua Libre teratas dan nama file persisnya lewat API Commons, lalu menyimpan hasilnya di `localStorage`.
 3. **Suara perangkat** (Web Speech API) bila rekaman tidak ada atau gagal dimuat.
 

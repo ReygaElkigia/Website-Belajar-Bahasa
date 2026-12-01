@@ -81,8 +81,8 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(cacheFirst(req, ASSETS));
     return;
   }
-  // Data kalimat Tatoeba: jaringan dulu agar pembaruan data langsung terpakai, cache untuk offline.
-  if (url.pathname.includes("/kalimat/") && url.pathname.endsWith(".json")) {
+  // Data kalimat Tatoeba dan indeks rekaman: jaringan dulu agar pembaruan langsung terpakai, cache untuk offline.
+  if ((url.pathname.includes("/kalimat/") || url.pathname.includes("/audio/")) && url.pathname.endsWith(".json")) {
     event.respondWith(networkFirst(req, PAGES));
     return;
   }

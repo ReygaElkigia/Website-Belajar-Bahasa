@@ -62,6 +62,12 @@ for (const f of ["inggris", "asia", "eropa", "jlpt", "hsk", "topik", "goethe", "
   for (const m of src.matchAll(/id: "([a-z0-9-]+)",\s*\n\s*lang: "([a-z]+)"/g)) (examsByLang[m[2]] ??= []).push(m[1]);
 }
 
+/** Kode suara (mis. "ja-JP") sebuah bahasa, dibaca dari berkas datanya. */
+function ttsOf(slug) {
+  const f = join(root, "src/data/languages", `${slug}.ts`);
+  return existsSync(f) ? (/tts: "([^"]+)"/.exec(readFileSync(f, "utf8"))?.[1] ?? "") : "";
+}
+
 const manifest = { version: buildId, languages: {} };
 // Folder internal Next.js (mis. __next.bahasa) bukan bahasa.
 for (const slug of readdirSync(join(out, "bahasa")).filter((d) => !d.startsWith("__") && statSync(join(out, "bahasa", d)).isDirectory())) {
@@ -71,6 +77,8 @@ for (const slug of readdirSync(join(out, "bahasa")).filter((d) => !d.startsWith(
     ...(examsByLang[slug] ?? []).flatMap((id) => pageFiles(join(out, "ujian", id))),
     // Data kanji (rincian dan urutan goresan) untuk bahasa Jepang.
     ...(slug === "jepang" ? walk(join(out, "kanji")).filter((f) => f.endsWith(".json")) : []),
+    // Kalimat nyata Tatoeba dan indeks rekaman penutur asli bahasa ini.
+    ...[join(out, "kalimat", `${slug}.json`), join(out, "audio", `${ttsOf(slug)}.json`)].filter(existsSync),
   ];
   const assets = assetsOf(files);
   const all = [...new Set([...files.map(rel), ...assets])];
