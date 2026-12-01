@@ -136,6 +136,219 @@ datang | आना | ānā
 kantor | दफ़्तर | daftar | juga ऑफ़िस
 sekolah | स्कूल | skūl | juga विद्यालय (vidyālay)
 libur | छुट्टी | chhuṭṭī
+musik | संगीत | saṅgīt
+film | फ़िल्म | film
+olahraga | खेल | khel
+berenang | तैरना | tairnā
+memasak | खाना बनाना | khānā banānā
+bernyanyi | गाना | gānā | juga berarti 'lagu'
+menonton | देखना | dekhnā
+bermain | खेलना | khelnā
+akhirpekan | सप्ताहांत | saptāhānt | sehari-hari: वीकेंड
+suka | पसंद करना | pasand karnā | मुझे … पसंद है = Saya suka …
+paspor | पासपोर्ट | pāsporṭ
+koper | सूटकेस | sūṭkes
+pantai | समुद्र तट | samudra taṭ | sehari-hari: बीच
+peta | नक़्शा | naqshā
+pemesanan | बुकिंग | buking | formal: आरक्षण (ārakṣaṇ)
+turis | पर्यटक | paryaṭak
+oleholeh | सुवेनियर | suveniyar
+pemandangan | नज़ारा | nazārā | juga दृश्य
+pengalaman | अनुभव | anubhav
+mengunjungi | घूमने जाना | ghūmne jānā | mengunjungi orang: मिलने जाना
+senang | ख़ुश | khush
+sedih | उदास | udās | juga दुखी
+marah | ग़ुस्सा | ghussā | मुझे ग़ुस्सा आया = Saya marah.
+takut | डर | ḍar | मुझे डर लगता है = Saya takut.
+lelah | थका हुआ | thakā huā | perempuan: थकी हुई
+khawatir | चिंतित | cintit | मुझे चिंता है = Saya khawatir.
+menarik | दिलचस्प | dilcasp
+membosankan | उबाऊ | ubāū
+setuju | सहमत होना | sahmat honā
+pendapat | राय | rāy
+dulu | पहले | pahle
+nanti | बाद में | bād meṃ
+rencana | योजना | yojnā | sehari-hari: प्लान
+mimpi | सपना | sapnā
+masadepan | भविष्य | bhaviṣya
+pernah | कभी | kabhī | क्या आप कभी … गए हैं? = Pernahkah Anda pergi …?
+sudah | पहले ही | pahle hī
+belum | अभी तक नहीं | abhī tak nahīṃ
+mulai | शुरू करना | shurū karnā
+selesai | ख़त्म करना | khatm karnā | juga पूरा करना
+# ---------- B2: karier
+wawancara | साक्षात्कार | sākṣātkār | santai: इंटरव्यू
+gaji | वेतन | vetan | santai: तनख़्वाह
+rapat | बैठक | baiṭhak | santai: मीटिंग
+tenggat | समय सीमा | samay sīmā | santai: डेडलाइन
+rekankerja | सहकर्मी | sahkarmī
+tanggungjawab | ज़िम्मेदारी | zimmedārī
+kontrak | अनुबंध | anubandh | santai: कॉन्ट्रैक्ट
+pengalamankerja | कार्य अनुभव | kārya anubhav
+melamar | आवेदन करना | āvedan karnā
+mengundurkan | इस्तीफ़ा देना | istīfā denā
+# ---------- B2: media
+berita | समाचार | samācār | santai: ख़बर
+internet | इंटरनेट | inṭarneṭ
+data | डेटा | ḍeṭā | baku: आँकड़े
+privasi | निजता | nijtā
+aplikasi | ऐप | aip
+iklan | विज्ञापन | vijñāpan
+sumber | स्रोत | srot
+ai | कृत्रिम बुद्धिमत्ता | kṛtrim buddhimattā | santai: एआई
+mengunduh | डाउनलोड करना | ḍāunloḍ karnā
+menyebarkan | फैलाना | phailānā
+# ---------- B2: lingkungan
+polusi | प्रदूषण | pradūṣaṇ
+iklim | जलवायु परिवर्तन | jalvāyu parivartan
+energi | नवीकरणीय ऊर्जा | navīkaraṇīya ūrjā
+sampah | कचरा | kacrā
+penduduk | जनसंख्या | jansaṅkhyā
+kebijakan | नीति | nīti
+sukarelawan | स्वयंसेवक | svayaṃsevak
+daurulang | पुनर्चक्रण करना | punarcakraṇ karnā | santai: रीसायकल करना
+menghemat | बचाना | bacānā
+melindungi | रक्षा करना | rakṣā karnā
+# ---------- B2: diskusi
+namun | परंतु | parantu | santai: लेकिन
+olehkarena | इसलिए | islie
+selainitu | इसके अलावा | iske alāvā
+meskipun | हालाँकि | hālāṃki
+menurutsaya | मेरे विचार में | mere vicār meṃ | santai: मेरे ख़याल से
+sebaliknya | इसके विपरीत | iske viparīt
+alasan | कारण | kāraṇ | juga: वजह
+kesimpulan | निष्कर्ष | niṣkarṣ
+sudutpandang | दृष्टिकोण | dṛṣṭikoṇ
+membuktikan | साबित करना | sābit karnā | baku: सिद्ध करना
+# ---------- C1: ekonomi
+pasar | बाज़ार | bāzār
+investasi | निवेश | niveś
+inflasi | मुद्रास्फीति | mudrāsphīti | santai: महँगाई
+pertumbuhan | वृद्धि | vṛddhi
+krisis | संकट | saṅkaṭ
+keuntungan | लाभ | lābh | santai: मुनाफ़ा
+pajak | कर | kar | santai: टैक्स
+negosiasi | वार्ता | vārtā | juga: मोलभाव (tawar-menawar)
+strategi | रणनीति | raṇnīti
+persaingan | प्रतिस्पर्धा | pratispardhā
+# ---------- C1: ilmu
+penelitian | शोध | śodh | juga: अनुसंधान
+hipotesis | परिकल्पना | parikalpanā
+analisis | विश्लेषण | viśleṣaṇ
+bukti | प्रमाण | pramāṇ | juga: सबूत
+teori | सिद्धांत | siddhānt
+percobaan | प्रयोग | prayog
+metode | पद्धति | paddhati
+temuan | निष्कर्ष | niṣkarṣ | penemuan: खोज
+menyimpulkan | निष्कर्ष निकालना | niṣkarṣ nikālnā
+mengutip | उद्धृत करना | uddhṛt karnā
+# ---------- C1: hukum
+pemerintah | सरकार | sarkār
+pemilu | चुनाव | cunāv
+undangundang | क़ानून | qānūn
+ham | मानवाधिकार | mānavādhikār
+pengadilan | न्यायालय | nyāyālay | santai: अदालत
+demokrasi | लोकतंत्र | loktantra
+kebebasan | स्वतंत्रता | svatantratā | juga: आज़ादी
+korupsi | भ्रष्टाचार | bhraṣṭācār
+warganegara | नागरिक | nāgrik
+reformasi | सुधार | sudhār
+# ---------- C1: budaya
+karyaseni | कलाकृति | kalākṛti
+pameran | प्रदर्शनी | pradarśanī
+sastra | साहित्य | sāhitya
+tradisi | परंपरा | paramparā
+warisan | सांस्कृतिक विरासत | sāṃskṛtik virāsat
+penonton | दर्शक | darśak
+kritikus | आलोचक | ālocak
+inspirasi | प्रेरणा | preraṇā
+keberagaman | विविधता | vividhtā
+ekspresi | व्यक्त करना | vyakt karnā
+# ---------- C2: abstrak
+kesadaran | चेतना | cetnā
+keadilan | न्याय | nyāy
+identitas | पहचान | pahcān
+nilai | मूल्य | mūlya
+makna | अर्थ | arth
+etika | नैतिकता | naitiktā
+paradoks | विरोधाभास | virodhābhās
+prasangka | पूर्वाग्रह | pūrvāgrah
+kebijaksanaan | विवेक | vivek | juga: बुद्धिमानी
+keberadaan | अस्तित्व | astitva
+# ---------- C2: formal
+sehubungan | के संबंध में | ke sambandh meṃ
+denganhormat | महोदय | mahoday | perempuan: महोदया
+demikian | भवदीय | bhavdīya | penutup surat resmi
+terlampir | संलग्न | saṃlagn
+sesuai | के अनुसार | ke anusār
+mempertimbangkan | विचार करना | vicār karnā
+menindaklanjuti | आगे की कार्रवाई करना | āge kī kārravāī karnā
+mengusulkan | प्रस्ताव रखना | prastāv rakhnā
+kesepakatan | समझौता | samjhautā
+delegasi | प्रतिनिधिमंडल | pratinidhimaṇḍal
+# ---------- C2: wacana
+menegaskan | ज़ोर देना | zor denā | menyatakan tegas: दावा करना
+menyiratkan | संकेत करना | saṅket karnā
+mengakui | स्वीकार करना | svīkār karnā
+membantah | खंडन करना | khaṇḍan karnā | menyangkal: इनकार करना
+menyoroti | उजागर करना | ujāgar karnā
+konteks | संदर्भ | sandarbh
+nuansa | बारीकी | bārīkī
+ironi | विडंबना | viḍambanā
+retorika | वाक्पटुता | vākpaṭutā
+implikasi | निहितार्थ | nihitārth
+# ---------- C2: kiasan
+peribahasa | कहावत | kahāvat
+kiasan | मुहावरा | muhāvrā
+perumpamaan | उपमा | upmā | metafora: रूपक
+sindiran | व्यंग्य | vyaṅgya | juga: ताना
+pepatah | सूक्ति | sūkti
+majas | अलंकार | alaṅkār
+amanat | सीख | sīkh | juga: नैतिक शिक्षा
+harfiah | शाब्दिक | śābdik
+tersirat | निहित | nihit
+tersurat | स्पष्ट | spaṣṭ
+# ---------- C1: profesi
+diagnosis | निदान | nidān | santai: डायग्नोसिस
+gejalapenyakit | लक्षण | lakṣaṇ
+resep | नुस्ख़ा | nuskhā | santai: पर्ची
+operasi | ऑपरेशन | ŏpareśan | baku: शल्य चिकित्सा
+pasien | मरीज़ | marīz | baku: रोगी
+perawat | नर्स | nars
+daruratmedis | आपातकाल | āpātkāl | UGD: इमरजेंसी
+alergi | एलर्जी | elarjī | alergi terhadap = ...से एलर्जी
+vaksin | टीका | ṭīkā | juga: वैक्सीन
+pemulihan | स्वास्थ्य लाभ | svāsthya lābh | santai: ठीक होना
+perangkatlunak | सॉफ़्टवेयर | sŏfṭveyar
+basisdata | डेटाबेस | ḍeṭābes
+jaringan | नेटवर्क | neṭvark
+keamanansiber | साइबर सुरक्षा | sāibar surakṣā
+katasandi | पासवर्ड | pāsvarḍ
+server | सर्वर | sarvar
+pembaruan | अपडेट | apḍeṭ
+cadangan | बैकअप | baikap
+komputasiawan | क्लाउड कंप्यूटिंग | klāuḍ kampyūṭiṅg
+memprogram | प्रोग्रामिंग करना | progrāmiṅg karnā
+reservasi | बुकिंग | bukiṅg | baku: आरक्षण
+tamuhotel | मेहमान | mehmān | baku: अतिथि
+resepsionis | रिसेप्शनिस्ट | risepśanisṭ
+fasilitas | सुविधाएँ | suvidhāeṃ
+keluhan | शिकायत | śikāyat
+rencanaperjalanan | यात्रा कार्यक्रम | yātrā kāryakram
+pemanduwisata | टूर गाइड | ṭūr gāiḍ | baku: पर्यटक गाइड
+paketwisata | टूर पैकेज | ṭūr paikej
+pembatalan | रद्दीकरण | raddīkaraṇ | santai: कैंसल
+kamarkosong | ख़ाली कमरा | khālī kamrā
+pelanggan | ग्राहक | grāhak
+produk | उत्पाद | utpād | santai: प्रोडक्ट
+penjualan | बिक्री | bikrī
+merek | ब्रांड | brāṇḍ
+promosi | प्रचार | pracār
+faktur | बिल | bil | resmi: चालान
+pengiriman | डिलीवरी | ḍilīvarī
+sasaran | लक्ष्य | lakṣya
+presentasi | प्रस्तुति | prastuti | santai: प्रेज़ेंटेशन
+pangsapasar | बाज़ार हिस्सेदारी | bāzār hissedārī
 `,
   phrases: `
 s1 | आप कैसे हैं? | āp kaise haiṃ?
@@ -181,6 +394,86 @@ c3 | मौसम अच्छा है। | mausam achchhā hai.
 g1 | मैं दफ़्तर में काम करता हूँ। | maiṃ daftar meṃ kām kartā hūṃ. | penutur perempuan: करती हूँ
 g2 | मैं हर दिन पढ़ाई करता हूँ। | maiṃ har din paṛhāī kartā hūṃ. | penutur perempuan: करती हूँ
 g3 | आपके शौक़ क्या हैं? | āpke shauq kyā haiṃ?
+o1 | मुझे संगीत सुनना पसंद है। | mujhe saṅgīt sunnā pasand hai.
+o2 | आप सप्ताहांत में क्या करते हैं? | āp saptāhānt meṃ kyā karte haiṃ?
+o3 | मैं हफ़्ते में दो बार फ़ुटबॉल खेलता हूँ। | maiṃ hafte meṃ do bār fuṭbôl kheltā hūṃ. | penutur perempuan: खेलती
+o4 | क्या हम साथ में फ़िल्म देखें? | kyā ham sāth meṃ film dekheṃ?
+j1 | मैंने दो रातों के लिए कमरा बुक किया है। | maiṃne do rātoṃ ke lie kamrā buk kiyā hai.
+j2 | पिछले साल मैं अपने परिवार के साथ बाली गया था। | pichhle sāl maiṃ apne parivār ke sāth Bālī gayā thā. | penutur perempuan: गई थी
+j3 | क्या आप कोई दिलचस्प जगह सुझा सकते हैं? | kyā āp koī dilcasp jagah sujhā sakte haiṃ?
+j4 | नज़ारा मेरी सोच से भी ज़्यादा सुंदर है। | nazārā merī soc se bhī zyādā sundar hai.
+e1 | मेरी राय में यह विचार बहुत अच्छा है। | merī rāy meṃ yah vicār bahut achchhā hai.
+e2 | मैं आपकी राय से सहमत नहीं हूँ। | maiṃ āpkī rāy se sahmat nahīṃ hūṃ.
+e3 | कल मेरी परीक्षा है, इसलिए मैं चिंतित हूँ। | kal merī parīkṣā hai, islie maiṃ cintit hūṃ.
+e4 | यह फ़िल्म किताब से ज़्यादा दिलचस्प है। | yah film kitāb se zyādā dilcasp hai.
+r1 | बचपन में मैं एक गाँव में रहता था। | bacpan meṃ maiṃ ek gāṃv meṃ rahtā thā. | penutur perempuan: रहती थी
+r2 | मैं कभी हवाई जहाज़ में नहीं बैठा। | maiṃ kabhī havāī jahāz meṃ nahīṃ baiṭhā. | penutur perempuan: बैठी
+r3 | अगले साल मैं विदेश में पढ़ाई करूँगा। | agle sāl maiṃ videsh meṃ paṛhāī karūṃgā. | penutur perempuan: करूँगी
+r4 | अगर समय मिला, तो मैं एक और भाषा सीखना चाहता हूँ। | agar samay milā, to maiṃ ek aur bhāṣā sīkhnā cāhtā hūṃ. | penutur perempuan: चाहती
+kr1 | मैं इस पद के लिए आवेदन करना चाहता हूँ। | maiṃ is pad ke lie āvedan karnā cāhtā hūṃ. | penutur perempuan: चाहती
+kr2 | इस प्रोजेक्ट की समय सीमा कब है? | is projekṭ kī samay sīmā kab hai?
+kr3 | क्या हम बैठक का समय बदल सकते हैं? | kyā ham baiṭhak kā samay badal sakte haiṃ?
+kr4 | मैं मार्केटिंग टीम का ज़िम्मेदार हूँ। | maiṃ mārkeṭiṅg ṭīm kā zimmedār hūṃ.
+md1 | इस ख़बर का स्रोत क्या है? | is khabar kā srot kyā hai?
+md2 | बिना जाँची हुई जानकारी मत फैलाइए। | binā jāṃcī huī jānkārī mat phailāie.
+md3 | यह ऐप बहुत ज़्यादा डेटा इकट्ठा करता है। | yah aip bahut zyādā ḍeṭā ikaṭṭhā kartā hai.
+md4 | कृत्रिम बुद्धिमत्ता हमारे काम करने का तरीक़ा बदल रही है। | kṛtrim buddhimattā hamāre kām karne kā tarīqā badal rahī hai.
+lg1 | हमें प्लास्टिक का कचरा कम करना होगा। | hameṃ plāsṭik kā kacrā kam karnā hogā.
+lg2 | जलवायु परिवर्तन सब पर असर डालता है। | jalvāyu parivartan sab par asar ḍāltā hai.
+lg3 | सरकार को बेहतर ऊर्जा नीति की ज़रूरत है। | sarkār ko behtar ūrjā nīti kī zarūrat hai.
+lg4 | मैं हर महीने स्वयंसेवा करता हूँ। | maiṃ har mahīne svayaṃsevā kartā hūṃ. | penutur perempuan: करती
+ds1 | मेरे विचार में, एक और कारण भी है। | mere vicār meṃ, ek aur kāraṇ bhī hai.
+ds2 | फिर भी, मैं अब भी सहमत नहीं हूँ। | phir bhī, maiṃ ab bhī sahmat nahīṃ hūṃ.
+ds3 | इसलिए, हमें प्रमाण चाहिए। | islie, hameṃ pramāṇ cāhie.
+ds4 | इस चर्चा का निष्कर्ष क्या है? | is carcā kā niṣkarṣ kyā hai?
+ek1 | इस साल महँगाई उम्मीद से ज़्यादा है। | is sāl mahaṃgāī ummīd se zyādā hai.
+ek2 | वह कंपनी दक्षिण-पूर्व एशिया में निवेश कर रही है। | vah kampanī dakṣiṇ-pūrv eśiyā meṃ niveś kar rahī hai.
+ek3 | वार्ता उम्मीद से ज़्यादा लंबी चली। | vārtā ummīd se zyādā lambī calī.
+ek4 | इस बाज़ार में प्रतिस्पर्धा बहुत कड़ी है। | is bāzār meṃ pratispardhā bahut kaṛī hai.
+il1 | इस शोध के परिणाम हमारी परिकल्पना का समर्थन करते हैं। | is śodh ke pariṇām hamārī parikalpanā kā samarthan karte haiṃ.
+il2 | हमें और प्रमाण चाहिए। | hameṃ aur pramāṇ cāhie.
+il3 | पद्धति का वर्णन दूसरे खंड में किया गया है। | paddhati kā varṇan dūsre khaṇḍ meṃ kiyā gayā hai.
+il4 | इन निष्कर्षों की दोबारा जाँच ज़रूरी है। | in niṣkarṣoṃ kī dobārā jāṃc zarūrī hai.
+hk1 | हर नागरिक को वोट देने का अधिकार है। | har nāgrik ko voṭ dene kā adhikār hai.
+hk2 | नए क़ानून की काफ़ी आलोचना हो रही है। | nae qānūn kī kāfī ālocnā ho rahī hai.
+hk3 | अदालत ने कल उस मामले में फ़ैसला सुनाया। | adālat ne kal us māmle meṃ faislā sunāyā.
+hk4 | प्रेस की स्वतंत्रता लोकतंत्र का स्तंभ है। | pres kī svatantratā loktantra kā stambh hai.
+bd1 | इस प्रदर्शनी में युवा कलाकारों की कृतियाँ दिखाई गई हैं। | is pradarśanī meṃ yuvā kalākāroṃ kī kṛtiyāṃ dikhāī gaī haiṃ.
+bd2 | यह परंपरा पीढ़ी दर पीढ़ी चली आ रही है। | yah paramparā pīṛhī dar pīṛhī calī ā rahī hai.
+bd3 | आलोचकों ने उस उपन्यास की बहुत तारीफ़ की। | ālocakoṃ ne us upanyās kī bahut tārīf kī.
+bd4 | विविधता हमारी ताक़त है। | vividhtā hamārī tāqat hai.
+ab1 | आपके लिए जीवन का अर्थ क्या है? | āpke lie jīvan kā arth kyā hai?
+ab2 | न्याय का मतलब हमेशा समानता नहीं होता। | nyāy kā matlab hameśā samāntā nahīṃ hotā.
+ab3 | हमारी पहचान हमारे अनुभवों से बनती है। | hamārī pahcān hamāre anubhavoṃ se bantī hai.
+ab4 | पूर्वाग्रह अक्सर अज्ञान से पैदा होते हैं। | pūrvāgrah aksar ajñān se paidā hote haiṃ.
+fm1 | महोदय, आपको सूचित किया जाता है कि… | mahoday, āpko sūcit kiyā jātā hai ki…
+fm2 | आपके पत्र के संबंध में, हम एक बैठक का प्रस्ताव रखते हैं। | āpke patra ke sambandh meṃ, ham ek baiṭhak kā prastāv rakhte haiṃ.
+fm3 | माँगे गए दस्तावेज़ संलग्न हैं। | māṃge gae dastāvez saṃlagn haiṃ.
+fm4 | हम इस समझौते पर शीघ्र आगे की कार्रवाई करेंगे। | ham is samjhaute par śīghra āge kī kārravāī kareṃge.
+wc1 | लेखक संकेत करता है कि वह नीति विफल रही। | lekhak saṅket kartā hai ki vah nīti viphal rahī.
+wc2 | पहले हमें संदर्भ देखना होगा। | pahle hameṃ sandarbh dekhnā hogā.
+wc3 | उसने अपनी ग़लती स्वीकार की, लेकिन आरोप से इनकार किया। | usne apnī galtī svīkār kī, lekin ārop se inkār kiyā.
+wc4 | विडंबना यह है कि उस समाधान ने नई समस्याएँ पैदा कर दीं। | viḍambanā yah hai ki us samādhān ne naī samasyāeṃ paidā kar dīṃ.
+ks1 | बूँद-बूँद से घड़ा भरता है। | būṃd-būṃd se ghaṛā bhartā hai. | tetes demi tetes, tempayan pun penuh
+ks2 | दाल में कुछ काला है। | dāl meṃ kuch kālā hai. | ada yang hitam di dalam kari kacang: ada yang tidak beres
+ks3 | अधजल गगरी छलकत जाय। | adhjal gagrī chalkat jāy. | tempayan setengah isi paling banyak tumpah
+ks4 | अब पछताए होत क्या जब चिड़िया चुग गई खेत। | ab pachtāe hot kyā jab ciṛiyā cug gaī khet. | apa gunanya menyesal setelah burung menghabiskan ladang
+kd1 | क्या आपको किसी दवा से एलर्जी है? | kyā āpko kisī davā se elarjī hai?
+kd2 | मरीज़ को तीन दिन अस्पताल में भर्ती रहना होगा। | marīz ko tīn din aspatāl meṃ bhartī rahnā hogā.
+kd3 | यह दवा दिन में दो बार खाने के बाद लीजिए। | yah davā din meṃ do bār khāne ke bād lījie.
+kd4 | जाँच के नतीजे कल आएँगे। | jāṃc ke natīje kal āeṃge.
+ti1 | अपना पासवर्ड किसी को मत बताओ। | apnā pāsvarḍ kisī ko mat batāo.
+ti2 | सर्वर का रखरखाव चल रहा है। | sarvar kā rakhrakhāv cal rahā hai.
+ti3 | अपने डेटा का नियमित रूप से बैकअप लो। | apne ḍeṭā kā niyamit rūp se baikap lo.
+ti4 | यह अपडेट एक सुरक्षा खामी को ठीक करता है। | yah apḍeṭ ek surakṣā khāmī ko ṭhīk kartā hai.
+pw1 | मैं दो लोगों के लिए एक कमरा बुक करना चाहता हूँ। | maiṃ do logoṃ ke lie ek kamrā buk karnā cāhtā hūṃ. | penutur perempuan: चाहती
+pw2 | क्या नाश्ता शामिल है? | kyā nāśtā śāmil hai?
+pw3 | असुविधा के लिए हमें खेद है। | asuvidhā ke lie hameṃ khed hai.
+pw4 | गाइड आपको आठ बजे लेने आएगा। | gāiḍ āpko āṭh baje lene āegā.
+pm1 | हमारे ग्राहक हमारी सबसे बड़ी प्राथमिकता हैं। | hamāre grāhak hamārī sabse baṛī prāthmiktā haiṃ.
+pm2 | इस महीने बिक्री दस प्रतिशत बढ़ी है। | is mahīne bikrī das pratiśat baṛhī hai.
+pm3 | हम अगले साल एक नया उत्पाद लॉन्च करेंगे। | ham agle sāl ek nayā utpād lŏnc kareṃge.
+pm4 | बिल ईमेल से भेजा जाएगा। | bil īmel se bhejā jāegā.
 `,
   alphabet: {
     title: "Aksara Dewanagari",

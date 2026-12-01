@@ -2,8 +2,44 @@ import type { Exam } from "./types";
 import { inggrisExams } from "./inggris";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
+import { jlptHigher } from "./jlpt";
+import { hskHigher } from "./hsk";
+import { topik2 } from "./topik";
+import { goetheHigher } from "./goethe";
+import { delfHigher } from "./delf";
+import { deleHigher } from "./dele";
+import { cilsHigher, torflHigher } from "./torflcils";
+import { EXTRA_1 } from "./extra1";
+import { EXTRA_2 } from "./extra2";
+import { EXTRA_3 } from "./extra3";
+import { EXTRA_4 } from "./extra4";
+import { EXTRA_5 } from "./extra5";
+import { EXTRA_6 } from "./extra6";
+import { EXTRA_7 } from "./extra7";
+import { EXTRA_8 } from "./extra8";
+import type { PracticePart } from "./types";
 
-export const exams: Exam[] = [...inggrisExams, ...asiaExams, ...eropaExams];
+/** Level lanjutan diletakkan tepat setelah level dasarnya. */
+const after: Record<string, Exam[]> = {
+  "jlpt-n5": jlptHigher,
+  "topik-1": [topik2],
+  "hsk-1": hskHigher,
+  "goethe-a1": goetheHigher,
+  "delf-a1": delfHigher,
+  "dele-a1": deleHigher,
+  "trki-teu": torflHigher,
+  "cils-a1": cilsHigher,
+};
+const withLevels = (list: Exam[]) => list.flatMap((e) => [e, ...(after[e.id] ?? [])]);
+
+/** Satu ujian per keluarga (level pertama), untuk daftar ringkas. */
+export const baseExams: Exam[] = [...inggrisExams, ...asiaExams, ...eropaExams];
+
+export const exams: Exam[] = [...inggrisExams, ...withLevels(asiaExams), ...withLevels(eropaExams)];
+
+// Bagian latihan tambahan (minimal 15 soal per ujian).
+const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXTRA_4, EXTRA_5, EXTRA_6, EXTRA_7, EXTRA_8];
+for (const e of exams) for (const x of EXTRAS) if (x[e.id]) e.parts.push(...x[e.id].filter((p) => !e.parts.some((q) => q.id === p.id)));
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));
 

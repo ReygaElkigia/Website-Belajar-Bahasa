@@ -136,6 +136,219 @@ datang | 오다 | oda
 kantor | 회사 | hoesa | arti harfiah: perusahaan; ruang kantor: 사무실
 sekolah | 학교 | hakgyo
 libur | 휴가 | hyuga | hari libur: 휴일
+musik | 음악 | eumak
+film | 영화 | yeonghwa
+olahraga | 운동 | undong | cabang olahraga: 스포츠
+berenang | 수영하다 | suyeonghada
+memasak | 요리하다 | yorihada
+bernyanyi | 노래하다 | noraehada
+menonton | 보다 | boda
+bermain | 놀다 | nolda | bermain olahraga: (운동)하다
+akhirpekan | 주말 | jumal
+suka | 좋아하다 | joahada
+paspor | 여권 | yeogwon
+koper | 여행 가방 | yeohaeng gabang | juga 캐리어
+pantai | 해변 | haebyeon
+peta | 지도 | jido
+pemesanan | 예약 | yeyak
+turis | 관광객 | gwangwanggaek
+oleholeh | 기념품 | ginyeompum
+pemandangan | 경치 | gyeongchi
+pengalaman | 경험 | gyeongheom
+mengunjungi | 방문하다 | bangmunhada
+senang | 기쁘다 | gippeuda | bahagia: 행복하다
+sedih | 슬프다 | seulpeuda
+marah | 화가 나다 | hwaga nada
+takut | 무섭다 | museopda
+lelah | 피곤하다 | pigonhada
+khawatir | 걱정하다 | geokjeonghada
+menarik | 재미있다 | jaemiitda
+membosankan | 지루하다 | jiruhada
+setuju | 동의하다 | donguihada
+pendapat | 의견 | uigyeon
+dulu | 예전에 | yejeone
+nanti | 나중에 | najunge
+rencana | 계획 | gyehoek
+mimpi | 꿈 | kkum
+masadepan | 미래 | mirae | juga 장래
+pernah | 〜(으)ㄴ 적이 있다 | -(eu)n jeogi itda | pola: 가 본 적이 있다 = pernah pergi
+sudah | 벌써 | beolsseo | juga 이미
+belum | 아직 | ajik | 아직 안 했어요 = belum melakukan
+mulai | 시작하다 | sijakhada
+selesai | 끝나다 | kkeunnada | menyelesaikan: 끝내다
+# ---------- B2: karier
+wawancara | 면접 | myeonjeop
+gaji | 월급 | wolgeup | formal: 급여 (geubyeo)
+rapat | 회의 | hoeui
+tenggat | 마감 | magam | juga: 마감일
+rekankerja | 동료 | dongnyo
+tanggungjawab | 책임 | chaegim
+kontrak | 계약 | gyeyak
+pengalamankerja | 경력 | gyeongnyeok
+melamar | 지원하다 | jiwonhada
+mengundurkan | 사직하다 | sajikhada | santai: 회사를 그만두다
+# ---------- B2: media
+berita | 뉴스 | nyuseu | formal: 보도
+internet | 인터넷 | inteonet
+data | 데이터 | deiteo
+privasi | 사생활 | sasaenghwal | juga: 프라이버시
+aplikasi | 앱 | aep | formal: 애플리케이션
+iklan | 광고 | gwanggo
+sumber | 출처 | chulcheo
+ai | 인공지능 | ingongjineung
+mengunduh | 다운로드하다 | daunnodeuhada | juga: 내려받다
+menyebarkan | 퍼뜨리다 | peotteurida | menyebar (pasif): 퍼지다
+# ---------- B2: lingkungan
+polusi | 오염 | oyeom
+iklim | 기후 변화 | gihu byeonhwa
+energi | 재생 에너지 | jaesaeng eneoji
+sampah | 쓰레기 | sseuregi
+penduduk | 인구 | ingu | warga: 주민
+kebijakan | 정책 | jeongchaek
+sukarelawan | 자원봉사자 | jawonbongsaja
+daurulang | 재활용하다 | jaehwaryonghada
+menghemat | 절약하다 | jeoryakada
+melindungi | 보호하다 | bohohada | juga: 지키다
+# ---------- B2: diskusi
+namun | 그러나 | geureona | santai: 하지만
+olehkarena | 따라서 | ttaraseo | juga: 그러므로
+selainitu | 게다가 | gedaga | formal: 또한
+meskipun | -에도 불구하고 | -edo bulguhago | santai: -지만
+menurutsaya | 제 생각에는 | je saenggageneun
+sebaliknya | 반대로 | bandaero
+alasan | 이유 | iyu
+kesimpulan | 결론 | gyeollon
+sudutpandang | 관점 | gwanjeom
+membuktikan | 증명하다 | jeungmyeonghada
+# ---------- C1: ekonomi
+pasar | 시장 | sijang
+investasi | 투자 | tuja
+inflasi | 인플레이션 | inpeulleisyeon | juga: 물가 상승
+pertumbuhan | 성장 | seongjang
+krisis | 위기 | wigi
+keuntungan | 이익 | iik | juga: 수익
+pajak | 세금 | segeum
+negosiasi | 협상 | hyeopsang
+strategi | 전략 | jeollyak
+persaingan | 경쟁 | gyeongjaeng
+# ---------- C1: ilmu
+penelitian | 연구 | yeongu
+hipotesis | 가설 | gaseol
+analisis | 분석 | bunseok
+bukti | 증거 | jeunggeo | dasar argumen: 근거
+teori | 이론 | iron
+percobaan | 실험 | silheom
+metode | 방법 | bangbeop | ilmiah: 방법론
+temuan | 연구 결과 | yeongu gyeolgwa | juga: 발견
+menyimpulkan | 결론을 내리다 | gyeolloneul naerida
+mengutip | 인용하다 | inyonghada
+# ---------- C1: hukum
+pemerintah | 정부 | jeongbu
+pemilu | 선거 | seongeo | pemilu nasional: 총선
+undangundang | 법률 | beomnyul
+ham | 인권 | ingwon
+pengadilan | 법원 | beobwon
+demokrasi | 민주주의 | minjujuui
+kebebasan | 자유 | jayu
+korupsi | 부패 | bupae
+warganegara | 국민 | gungmin | juga: 시민
+reformasi | 개혁 | gaehyeok
+# ---------- C1: budaya
+karyaseni | 예술 작품 | yesul jakpum
+pameran | 전시회 | jeonsihoe
+sastra | 문학 | munhak
+tradisi | 전통 | jeontong
+warisan | 문화유산 | munhwayusan
+penonton | 관객 | gwangaek
+kritikus | 평론가 | pyeongnonga
+inspirasi | 영감 | yeonggam
+keberagaman | 다양성 | dayangseong
+ekspresi | 표현하다 | pyohyeonhada
+# ---------- C2: abstrak
+kesadaran | 의식 | uisik
+keadilan | 정의 | jeongui
+identitas | 정체성 | jeongcheseong
+nilai | 가치관 | gachigwan
+makna | 의미 | uimi
+etika | 윤리 | yulli
+paradoks | 역설 | yeokseol
+prasangka | 편견 | pyeongyeon
+kebijaksanaan | 지혜 | jihye
+keberadaan | 존재 | jonjae
+# ---------- C2: formal
+sehubungan | -와/과 관련하여 | -wa/gwa gwallyeonhayeo
+denganhormat | 귀하 | gwiha | sapaan resmi kepada penerima surat
+demikian | 이상입니다 | isangimnida | penutup laporan resmi
+terlampir | 첨부 | cheombu | 첨부 파일 = berkas terlampir
+sesuai | -에 따라 | -e ttara
+mempertimbangkan | 검토하다 | geomtohada
+menindaklanjuti | 후속 조치를 하다 | husok jochireul hada
+mengusulkan | 제안하다 | jeanhada
+kesepakatan | 합의 | habui
+delegasi | 대표단 | daepyodan
+# ---------- C2: wacana
+menegaskan | 강조하다 | gangjohada | juga: 단언하다
+menyiratkan | 암시하다 | amsihada
+mengakui | 인정하다 | injeonghada
+membantah | 반박하다 | banbakada | menyangkal: 부인하다
+menyoroti | 부각하다 | bugakada
+konteks | 맥락 | maengnak
+nuansa | 뉘앙스 | nwiangseu
+ironi | 아이러니 | aireoni | sindiran: 반어
+retorika | 수사법 | susabeop
+implikasi | 함의 | hamui
+# ---------- C2: kiasan
+peribahasa | 속담 | sokdam
+kiasan | 비유 | biyu
+perumpamaan | 직유 | jigyu | metafora: 은유
+sindiran | 풍자 | pungja | sarkasme: 비꼼
+pepatah | 격언 | gyeogeon
+majas | 수사적 표현 | susajeok pyohyeon
+amanat | 교훈 | gyohun
+harfiah | 문자 그대로의 | munja geudaeroui
+tersirat | 함축적인 | hamchukjeogin
+tersurat | 명시적인 | myeongsijeogin
+# ---------- C1: profesi
+diagnosis | 진단 | jindan
+gejalapenyakit | 증상 | jeungsang
+resep | 처방전 | cheobangjeon
+operasi | 수술 | susul
+pasien | 환자 | hwanja
+perawat | 간호사 | ganhosa
+daruratmedis | 응급 | eunggeup | UGD: 응급실
+alergi | 알레르기 | allereugi
+vaksin | 백신 | baeksin
+pemulihan | 회복 | hoebok
+perangkatlunak | 소프트웨어 | sopeuteuweeo
+basisdata | 데이터베이스 | deiteobeiseu
+jaringan | 네트워크 | neteuwokeu
+keamanansiber | 사이버 보안 | saibeo boan
+katasandi | 비밀번호 | bimilbeonho
+server | 서버 | seobeo
+pembaruan | 업데이트 | eopdeiteu
+cadangan | 백업 | baegeop
+komputasiawan | 클라우드 컴퓨팅 | keullaudeu keompyuting
+memprogram | 프로그래밍하다 | peurogeuraeminghada | santai: 코딩하다
+reservasi | 예약 | yeyak
+tamuhotel | 투숙객 | tusukgaek
+resepsionis | 접수 담당자 | jeopsu damdangja | meja depan: 프런트
+fasilitas | 시설 | siseol
+keluhan | 불만 | bulman | resmi: 민원
+rencanaperjalanan | 여행 일정 | yeohaeng iljeong
+pemanduwisata | 관광 가이드 | gwangwang gaideu
+paketwisata | 패키지여행 | paekijiyeohaeng
+pembatalan | 취소 | chwiso
+kamarkosong | 빈방 | binbang
+pelanggan | 고객 | gogaek
+produk | 제품 | jepum | juga: 상품
+penjualan | 매출 | maechul | aktivitas menjual: 판매
+merek | 브랜드 | beuraendeu
+promosi | 판촉 | panchok | juga: 프로모션
+faktur | 청구서 | cheongguseo
+pengiriman | 배송 | baesong
+sasaran | 목표 | mokpyo
+presentasi | 발표 | balpyo | juga: 프레젠테이션
+pangsapasar | 시장 점유율 | sijang jeomyuyul
 `,
   phrases: `
 s1 | 잘 지내세요? | jal jinaeseyo?
@@ -181,6 +394,86 @@ c3 | 날씨가 좋아요. | nalssiga joayo.
 g1 | 저는 회사에서 일해요. | jeoneun hoesa-eseo ilhaeyo.
 g2 | 저는 매일 공부해요. | jeoneun maeil gongbuhaeyo.
 g3 | 취미가 뭐예요? | chwimiga mwoyeyo?
+o1 | 음악 듣는 것을 좋아해요. | eumak deunneun geoseul joahaeyo.
+o2 | 주말에 뭐 해요? | jumare mwo haeyo?
+o3 | 일주일에 두 번 축구를 해요. | iljuire du beon chukgureul haeyo.
+o4 | 같이 영화 볼래요? | gachi yeonghwa bollaeyo?
+j1 | 이틀 밤 방을 예약했어요. | iteul bam bangeul yeyakhaesseoyo.
+j2 | 작년에 가족과 발리에 갔어요. | jangnyeone gajokgwa Ballie gasseoyo.
+j3 | 재미있는 곳을 추천해 주실 수 있어요? | jaemiinneun goseul chucheonhae jusil su isseoyo?
+j4 | 경치가 생각했던 것보다 더 아름다워요. | gyeongchiga saenggakhaetdeon geotboda deo areumdawoyo.
+e1 | 제 생각에는 그 아이디어가 아주 좋아요. | je saenggageneun geu aidieoga aju joayo.
+e2 | 그 의견에 동의하지 않아요. | geu uigyeone donguihaji anayo.
+e3 | 내일 시험이 있어서 걱정돼요. | naeil siheomi isseoseo geokjeongdwaeyo.
+e4 | 그 영화는 책보다 더 재미있어요. | geu yeonghwaneun chaekboda deo jaemiisseoyo.
+r1 | 어렸을 때 시골에서 살았어요. | eoryeosseul ttae sigoreseo sarasseoyo.
+r2 | 비행기를 타 본 적이 없어요. | bihaenggireul ta bon jeogi eopseoyo.
+r3 | 내년에 유학을 갈 거예요. | naenyeone yuhageul gal geoyeyo.
+r4 | 시간이 있으면 다른 언어도 배우고 싶어요. | sigani isseumyeon dareun eoneodo baeugo sipeoyo.
+kr1 | 이 직무에 지원하고 싶습니다. | i jikmue jiwonhago sipseumnida.
+kr2 | 이 프로젝트 마감이 언제예요? | i peurojekteu magami eonjeyeyo?
+kr3 | 회의 일정을 다시 잡을 수 있을까요? | hoeui iljeongeul dasi jabeul su isseulkkayo?
+kr4 | 저는 마케팅 팀을 맡고 있습니다. | jeoneun maketing timeul matgo itseumnida.
+md1 | 이 뉴스의 출처가 어디예요? | i nyuseuui chulcheoga eodiyeyo?
+md2 | 확인되지 않은 정보를 퍼뜨리지 마세요. | hwagindoeji aneun jeongboreul peotteuriji maseyo.
+md3 | 이 앱은 데이터를 너무 많이 수집해요. | i aebeun deiteoreul neomu mani sujiphaeyo.
+md4 | 인공지능이 우리가 일하는 방식을 바꾸고 있어요. | ingongjineungi uriga ilhaneun bangsigeul bakkugo isseoyo.
+lg1 | 플라스틱 쓰레기를 줄여야 해요. | peullaseutik sseuregireul juryeoya haeyo.
+lg2 | 기후 변화는 모든 사람에게 영향을 줘요. | gihu byeonhwaneun modeun saramege yeonghyangeul jwoyo.
+lg3 | 정부는 더 나은 에너지 정책이 필요해요. | jeongbuneun deo naeun eneoji jeongchaegi piryohaeyo.
+lg4 | 저는 매달 자원봉사를 해요. | jeoneun maedal jawonbongsareul haeyo.
+ds1 | 제 생각에는 다른 이유도 있어요. | je saenggageneun dareun iyudo isseoyo.
+ds2 | 그렇더라도 저는 여전히 동의하지 않아요. | geureoteorado jeoneun yeojeonhi donguihaji anayo.
+ds3 | 따라서 증거가 필요합니다. | ttaraseo jeunggeoga piryohamnida.
+ds4 | 이 토론의 결론은 무엇인가요? | i toronui gyeolloneun mueosingayo?
+ek1 | 올해 인플레이션은 예상보다 높아요. | olhae inpeulleisyeoneun yesangboda nopayo.
+ek2 | 그 회사는 동남아시아에 투자하고 있어요. | geu hoesaneun dongnamasiae tujahago isseoyo.
+ek3 | 협상이 예상보다 오래 걸렸어요. | hyeopsangi yesangboda orae geollyeosseoyo.
+ek4 | 이 시장은 경쟁이 매우 치열해요. | i sijangeun gyeongjaengi maeu chiyeolhaeyo.
+il1 | 이 연구 결과는 우리의 가설을 뒷받침합니다. | i yeongu gyeolgwaneun uriui gaseoreul dwitbatchimhamnida.
+il2 | 더 많은 증거가 필요합니다. | deo maneun jeunggeoga piryohamnida.
+il3 | 방법은 두 번째 장에 설명되어 있습니다. | bangbeobeun du beonjjae jange seolmyeongdoeeo itseumnida.
+il4 | 이 결과는 다시 검토할 필요가 있습니다. | i gyeolgwaneun dasi geomtohal piryoga itseumnida.
+hk1 | 모든 국민은 투표할 권리가 있습니다. | modeun gungmineun tupyohal gwolliga itseumnida.
+hk2 | 그 새 법률은 많은 비판을 받고 있어요. | geu sae beomnyureun maneun bipaneul batgo isseoyo.
+hk3 | 법원은 어제 그 사건에 대해 판결을 내렸습니다. | beobwoneun eoje geu sageone daehae pangyeoreul naeryeotseumnida.
+hk4 | 언론의 자유는 민주주의의 기둥입니다. | eollonui jayuneun minjujuuiui gidungimnida.
+bd1 | 이 전시회에서는 젊은 작가들의 작품을 보여 줍니다. | i jeonsihoeeseoneun jeolmeun jakgadeurui jakpumeul boyeo jumnida.
+bd2 | 이 전통은 대대로 이어져 왔습니다. | i jeontongeun daedaero ieojyeo watseumnida.
+bd3 | 평론가들은 그 소설을 극찬했습니다. | pyeongnongadeureun geu soseoreul geukchanhaetseumnida.
+bd4 | 다양성은 우리의 힘입니다. | dayangseongeun uriui himimnida.
+ab1 | 당신에게 삶의 의미란 무엇인가요? | dangsinege salmui uimiran mueosingayo?
+ab2 | 정의가 항상 평등을 뜻하는 것은 아닙니다. | jeonguiga hangsang pyeongdeungeul tteuthaneun geoseun animnida.
+ab3 | 우리의 정체성은 경험을 통해 형성됩니다. | uriui jeongcheseongeun gyeongheomeul tonghae hyeongseongdoemnida.
+ab4 | 편견은 흔히 무지에서 비롯됩니다. | pyeongyeoneun heunhi mujieseo birotdoemnida.
+fm1 | 귀하께 다음과 같이 알려 드립니다. | gwihakke daeumgwa gachi allyeo deurimnida.
+fm2 | 보내 주신 서신과 관련하여 회의를 제안드립니다. | bonae jusin seosingwa gwallyeonhayeo hoeuireul jeandeurimnida.
+fm3 | 요청하신 서류를 첨부하였습니다. | yocheonghasin seoryureul cheombuhayeotseumnida.
+fm4 | 이번 합의에 대해 신속히 후속 조치를 하겠습니다. | ibeon habuie daehae sinsokhi husok jochireul hagetseumnida.
+wc1 | 필자는 그 정책이 실패했다고 암시하고 있다. | piljaneun geu jeongchaegi silpaehaetdago amsihago itda.
+wc2 | 먼저 맥락을 살펴볼 필요가 있다. | meonjeo maengnageul salpyeobol piryoga itda.
+wc3 | 그는 실수를 인정했지만 그 비난은 반박했다. | geuneun silsureul injeonghaetjiman geu binaneun banbakaetda.
+wc4 | 아이러니하게도 그 해결책이 오히려 새로운 문제를 낳았다. | aireonihagedo geu haegyeolchaegi ohiryeo saeroun munjereul naatda.
+ks1 | 티끌 모아 태산. | tikkeul moa taesan. | debu dikumpulkan jadi gunung besar
+ks2 | 웃음 속에 칼이 있다. | useum soge kari itda. | ada pisau di balik senyum
+ks3 | 빈 수레가 요란하다. | bin surega yoranhada. | gerobak kosong paling berisik
+ks4 | 엎질러진 물이다. | eopjilleojin murida. | air yang sudah tumpah
+kd1 | 특정 약에 알레르기가 있으세요? | teukjeong yage allereugiga isseuseyo?
+kd2 | 환자는 사흘 동안 입원해야 합니다. | hwanjaneun saheul dongan ibwonhaeya hamnida.
+kd3 | 이 약은 하루 두 번 식후에 드세요. | i yageun haru du beon sikhue deuseyo.
+kd4 | 검사 결과는 내일 나옵니다. | geomsa gyeolgwaneun naeil naomnida.
+ti1 | 비밀번호를 아무에게도 알려 주지 마세요. | bimilbeonhoreul amuegedo allyeo juji maseyo.
+ti2 | 서버가 점검 중입니다. | seobeoga jeomgeom jungimnida.
+ti3 | 데이터를 정기적으로 백업하세요. | deiteoreul jeonggijeogeuro baegeophaseyo.
+ti4 | 이번 업데이트는 보안 취약점을 수정합니다. | ibeon eopdeiteuneun boan chwiyakjeomeul sujeonghamnida.
+pw1 | 두 명이 묵을 방을 예약하고 싶어요. | du myeongi mugeul bangeul yeyakago sipeoyo.
+pw2 | 조식이 포함되어 있나요? | josigi pohamdoeeo innayo?
+pw3 | 불편을 드려 죄송합니다. | bulpyeoneul deuryeo joesonghamnida.
+pw4 | 가이드가 여덟 시에 모시러 갈 겁니다. | gaideuga yeodeol sie mosireo gal geomnida.
+pm1 | 고객은 저희의 최우선입니다. | gogaegeun jeohuiui choeuseonimnida.
+pm2 | 이번 달 매출이 10퍼센트 올랐습니다. | ibeon dal maechuri sip peosenteu ollatseumnida.
+pm3 | 내년에 신제품을 출시할 예정입니다. | naenyeone sinjepumeul chulsihal yejeongimnida.
+pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun imeillo bonae deurigetseumnida.
 `,
   alphabet: {
     title: "Hangul",
@@ -249,7 +542,7 @@ g3 | 취미가 뭐예요? | chwimiga mwoyeyo?
   ],
   videos: [
     { id: "85qJXvyFrIc", title: "Learn Hangeul 한글 (Korean Alphabet) in 30 minutes", kind: "Huruf", about: "Konsonan, vokal, dan cara membaca kata dalam 30 menit." },
-    { id: "NNUtndjjWj0", title: "Learn 20 Essential Korean Phrases For Beginners", kind: "Frasa", about: "Dua puluh frasa yang paling sering dipakai sehari-hari." },
+    { id: "JrACvLMZIXs", title: "30 Daily Korean Phrases for Beginners", kind: "Frasa", about: "Talk To Me In Korean: tiga puluh frasa sehari-hari untuk pemula." },
     { id: "6HFzeknPi2A", title: "Slow & Basic Korean Conversation Practice", kind: "Percakapan", about: "Percakapan dasar dengan tempo pelan untuk latihan menyimak." },
   ],
 });

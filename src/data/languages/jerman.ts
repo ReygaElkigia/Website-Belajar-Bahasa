@@ -136,6 +136,219 @@ datang | kommen
 kantor | das Büro
 sekolah | die Schule
 libur | der Urlaub | | libur sekolah: die Ferien
+musik | die Musik
+film | der Film
+olahraga | der Sport
+berenang | schwimmen
+memasak | kochen
+bernyanyi | singen
+menonton | anschauen | | menonton TV: fernsehen
+bermain | spielen
+akhirpekan | das Wochenende
+suka | mögen | | melakukan dengan senang: gern + kata kerja
+paspor | der Reisepass
+koper | der Koffer
+pantai | der Strand
+peta | die Karte | | peta kota: der Stadtplan
+pemesanan | die Reservierung | | juga: die Buchung
+turis | der Tourist | | perempuan: die Touristin
+oleholeh | das Souvenir | | juga: das Mitbringsel
+pemandangan | die Aussicht
+pengalaman | die Erfahrung | | pengalaman yang dialami: das Erlebnis
+mengunjungi | besuchen
+senang | froh | | bahagia: glücklich
+sedih | traurig
+marah | wütend | | lisan: sauer
+takut | ängstlich | | Ich habe Angst. = Saya takut.
+lelah | müde
+khawatir | besorgt | | Ich mache mir Sorgen. = Saya khawatir.
+menarik | interessant
+membosankan | langweilig
+setuju | zustimmen | | Ich bin einverstanden. = Saya setuju.
+pendapat | die Meinung
+dulu | früher
+nanti | später
+rencana | der Plan
+mimpi | der Traum
+masadepan | die Zukunft
+pernah | schon einmal | | Warst du schon einmal …? = Pernahkah kamu ke …?
+sudah | schon | | juga: bereits
+belum | noch nicht
+mulai | anfangen | | juga: beginnen
+selesai | fertig sein | | berakhir: enden
+# ---------- B2: karier
+wawancara | das Vorstellungsgespräch
+gaji | das Gehalt | | jamak: die Gehälter
+rapat | die Besprechung | | juga: die Sitzung
+tenggat | die Frist | | juga: der Abgabetermin
+rekankerja | der Kollege | | perempuan: die Kollegin
+tanggungjawab | die Verantwortung
+kontrak | der Vertrag
+pengalamankerja | die Berufserfahrung
+melamar | sich bewerben | | sich um eine Stelle bewerben
+mengundurkan | kündigen | | resmi: zurücktreten (dari jabatan)
+# ---------- B2: media
+berita | die Nachrichten | | bentuk jamak
+internet | das Internet
+data | die Daten | | bentuk jamak
+privasi | die Privatsphäre | | perlindungan data: der Datenschutz
+aplikasi | die App
+iklan | die Werbung | | satu iklan: die Anzeige
+sumber | die Quelle
+ai | die künstliche Intelligenz | | singkatan: KI
+mengunduh | herunterladen | | lampau: heruntergeladen
+menyebarkan | verbreiten
+# ---------- B2: lingkungan
+polusi | die Verschmutzung | | polusi udara: die Luftverschmutzung
+iklim | der Klimawandel
+energi | die erneuerbare Energie
+sampah | der Müll | | juga: der Abfall
+penduduk | die Bevölkerung
+kebijakan | die Politik | | satu kebijakan: die Maßnahme
+sukarelawan | der Freiwillige | | perempuan: die Freiwillige
+daurulang | recyceln
+menghemat | sparen | | Energie sparen = menghemat energi
+melindungi | schützen
+# ---------- B2: diskusi
+namun | jedoch | | juga: allerdings
+olehkarena | deshalb | | resmi: daher
+selainitu | außerdem | | resmi: darüber hinaus
+meskipun | obwohl | | kata kerja ke akhir kalimat
+menurutsaya | meiner Meinung nach
+sebaliknya | im Gegenteil
+alasan | der Grund
+kesimpulan | das Fazit | | juga: die Schlussfolgerung
+sudutpandang | der Standpunkt | | juga: die Perspektive
+membuktikan | beweisen
+# ---------- C1: ekonomi
+pasar | der Markt
+investasi | die Investition
+inflasi | die Inflation
+pertumbuhan | das Wachstum
+krisis | die Krise
+keuntungan | der Gewinn
+pajak | die Steuer
+negosiasi | die Verhandlung
+strategi | die Strategie
+persaingan | der Wettbewerb | | juga: die Konkurrenz
+# ---------- C1: ilmu
+penelitian | die Forschung | | satu studi: die Studie
+hipotesis | die Hypothese
+analisis | die Analyse
+bukti | der Beweis | | bukti ilmiah: der Beleg
+teori | die Theorie
+percobaan | das Experiment | | juga: der Versuch
+metode | die Methode
+temuan | die Erkenntnis | | jamak: die Erkenntnisse
+menyimpulkan | folgern | | juga: schließen
+mengutip | zitieren
+# ---------- C1: hukum
+pemerintah | die Regierung
+pemilu | die Wahl | | pemilu parlemen: die Bundestagswahl
+undangundang | das Gesetz
+ham | die Menschenrechte | | bentuk jamak
+pengadilan | das Gericht
+demokrasi | die Demokratie
+kebebasan | die Freiheit
+korupsi | die Korruption
+warganegara | der Bürger | | perempuan: die Bürgerin
+reformasi | die Reform
+# ---------- C1: budaya
+karyaseni | das Kunstwerk
+pameran | die Ausstellung
+sastra | die Literatur
+tradisi | die Tradition
+warisan | das Kulturerbe
+penonton | das Publikum
+kritikus | der Kritiker | | perempuan: die Kritikerin
+inspirasi | die Inspiration
+keberagaman | die Vielfalt
+ekspresi | ausdrücken | | sich ausdrücken = mengungkapkan diri
+# ---------- C2: abstrak
+kesadaran | das Bewusstsein
+keadilan | die Gerechtigkeit
+identitas | die Identität
+nilai | der Wert | | nilai-nilai: die Werte
+makna | der Sinn | | juga: die Bedeutung
+etika | die Ethik
+paradoks | das Paradox
+prasangka | das Vorurteil
+kebijaksanaan | die Weisheit
+keberadaan | das Dasein | | juga: die Existenz
+# ---------- C2: formal
+sehubungan | bezüglich | | + Genitiv; juga: in Bezug auf
+denganhormat | Sehr geehrte Damen und Herren
+demikian | Mit freundlichen Grüßen | | penutup surat resmi
+terlampir | anbei | | im Anhang = di lampiran
+sesuai | gemäß | | + Dativ
+mempertimbangkan | berücksichtigen
+menindaklanjuti | weiterverfolgen | | juga: nachfassen
+mengusulkan | vorschlagen
+kesepakatan | die Vereinbarung
+delegasi | die Delegation
+# ---------- C2: wacana
+menegaskan | betonen | | menyatakan dengan tegas: behaupten
+menyiratkan | andeuten
+mengakui | einräumen | | mengakui kesalahan: zugeben
+membantah | widerlegen | | menyangkal: bestreiten
+menyoroti | hervorheben
+konteks | der Kontext | | juga: der Zusammenhang
+nuansa | die Nuance
+ironi | die Ironie
+retorika | die Rhetorik
+implikasi | die Implikation | | dampak: die Folge
+# ---------- C2: kiasan
+peribahasa | das Sprichwort
+kiasan | die Redewendung
+perumpamaan | der Vergleich | | metafora: die Metapher
+sindiran | der Sarkasmus | | sindiran halus: die Anspielung
+pepatah | der Spruch
+majas | das Stilmittel
+amanat | die Moral (der Geschichte)
+harfiah | wörtlich
+tersirat | implizit | | juga: unausgesprochen
+tersurat | explizit
+# ---------- C1: profesi
+diagnosis | die Diagnose
+gejalapenyakit | das Symptom
+resep | das Rezept
+operasi | die Operation
+pasien | der Patient | | perempuan: die Patientin
+perawat | die Pflegekraft | | laki-laki: der Krankenpfleger
+daruratmedis | der Notfall | | UGD: die Notaufnahme
+alergi | die Allergie | | alergi terhadap = allergisch gegen
+vaksin | der Impfstoff
+pemulihan | die Genesung
+perangkatlunak | die Software
+basisdata | die Datenbank
+jaringan | das Netzwerk
+keamanansiber | die Cybersicherheit
+katasandi | das Passwort
+server | der Server
+pembaruan | das Update | | juga: die Aktualisierung
+cadangan | die Sicherungskopie | | juga: das Backup
+komputasiawan | das Cloud-Computing
+memprogram | programmieren
+reservasi | die Reservierung | | juga: die Buchung
+tamuhotel | der Gast
+resepsionis | die Rezeption | | petugas: der Rezeptionist
+fasilitas | die Ausstattung
+keluhan | die Beschwerde
+rencanaperjalanan | der Reiseplan
+pemanduwisata | der Reiseleiter | | perempuan: die Reiseleiterin
+paketwisata | die Pauschalreise
+pembatalan | die Stornierung
+kamarkosong | das freie Zimmer
+pelanggan | der Kunde | | perempuan: die Kundin
+produk | das Produkt
+penjualan | der Umsatz | | aktivitas: der Verkauf
+merek | die Marke
+promosi | die Werbeaktion
+faktur | die Rechnung
+pengiriman | die Lieferung
+sasaran | das Ziel
+presentasi | die Präsentation
+pangsapasar | der Marktanteil
 `,
   phrases: `
 s1 | Wie geht's?
@@ -181,6 +394,86 @@ c3 | Das Wetter ist schön.
 g1 | Ich arbeite in einem Büro.
 g2 | Ich lerne jeden Tag.
 g3 | Was sind deine Hobbys?
+o1 | Ich höre gern Musik.
+o2 | Was machst du am Wochenende?
+o3 | Ich spiele zweimal pro Woche Fußball.
+o4 | Wollen wir zusammen einen Film anschauen?
+j1 | Ich habe ein Zimmer für zwei Nächte reserviert.
+j2 | Letztes Jahr habe ich mit meiner Familie Bali besucht.
+j3 | Können Sie mir einen interessanten Ort empfehlen?
+j4 | Die Aussicht ist schöner, als ich gedacht habe.
+e1 | Meiner Meinung nach ist die Idee sehr gut.
+e2 | Ich bin nicht deiner Meinung.
+e3 | Ich mache mir Sorgen, weil ich morgen eine Prüfung habe.
+e4 | Der Film ist interessanter als das Buch.
+r1 | Als Kind habe ich in einem Dorf gewohnt.
+r2 | Ich bin noch nie geflogen.
+r3 | Nächstes Jahr werde ich im Ausland studieren.
+r4 | Wenn ich Zeit habe, möchte ich noch eine Sprache lernen.
+kr1 | Ich möchte mich um diese Stelle bewerben.
+kr2 | Wann ist die Frist für dieses Projekt?
+kr3 | Könnten wir die Besprechung verschieben?
+kr4 | Ich bin für das Marketingteam verantwortlich.
+md1 | Woher stammt diese Nachricht?
+md2 | Verbreite keine Informationen, die nicht überprüft wurden.
+md3 | Diese App sammelt zu viele Daten.
+md4 | Künstliche Intelligenz verändert, wie wir arbeiten.
+lg1 | Wir müssen Plastikmüll reduzieren.
+lg2 | Der Klimawandel betrifft alle.
+lg3 | Die Regierung braucht eine bessere Energiepolitik.
+lg4 | Ich engagiere mich jeden Monat ehrenamtlich.
+ds1 | Meiner Meinung nach gibt es noch einen anderen Grund.
+ds2 | Trotzdem bin ich nicht einverstanden.
+ds3 | Deshalb brauchen wir Beweise.
+ds4 | Was ist das Fazit dieser Diskussion?
+ek1 | Die Inflation ist dieses Jahr höher als erwartet.
+ek2 | Das Unternehmen investiert in Südostasien.
+ek3 | Die Verhandlungen dauerten länger als gedacht.
+ek4 | Der Wettbewerb auf diesem Markt ist sehr hart.
+il1 | Die Ergebnisse dieser Studie stützen unsere Hypothese.
+il2 | Wir brauchen mehr Belege.
+il3 | Die Methode wird im zweiten Abschnitt beschrieben.
+il4 | Diese Erkenntnisse müssen überprüft werden.
+hk1 | Jeder Bürger hat das Recht zu wählen.
+hk2 | Das neue Gesetz wird heftig kritisiert.
+hk3 | Das Gericht hat gestern in dem Fall entschieden.
+hk4 | Die Pressefreiheit ist eine Säule der Demokratie.
+bd1 | Die Ausstellung zeigt Werke junger Künstler.
+bd2 | Diese Tradition wird von Generation zu Generation weitergegeben.
+bd3 | Die Kritiker lobten den Roman.
+bd4 | Vielfalt ist unser Reichtum.
+ab1 | Was ist für dich der Sinn des Lebens?
+ab2 | Gerechtigkeit bedeutet nicht immer Gleichheit.
+ab3 | Unsere Identität wird durch unsere Erfahrungen geprägt.
+ab4 | Vorurteile entstehen oft aus Unwissenheit.
+fm1 | Sehr geehrte Damen und Herren, hiermit möchten wir Ihnen Folgendes mitteilen.
+fm2 | Bezüglich Ihres Schreibens schlagen wir ein Treffen vor.
+fm3 | Die angeforderten Unterlagen finden Sie im Anhang.
+fm4 | Wir werden diese Vereinbarung schnellstmöglich weiterverfolgen.
+wc1 | Der Autor deutet an, dass die Politik gescheitert ist.
+wc2 | Zuerst müssen wir den Kontext betrachten.
+wc3 | Er gab seinen Fehler zu, bestritt aber den Vorwurf.
+wc4 | Ironischerweise hat diese Lösung neue Probleme geschaffen.
+ks1 | Kleinvieh macht auch Mist. | | hal kecil pun lama-lama berarti
+ks2 | Da steckt etwas dahinter. | | ada udang di balik batu
+ks3 | Leere Fässer klingen am lautesten. | | tong kosong nyaring bunyinya
+ks4 | Was geschehen ist, ist geschehen. | | nasi sudah menjadi bubur
+kd1 | Sind Sie gegen bestimmte Medikamente allergisch?
+kd2 | Der Patient muss drei Tage stationär bleiben.
+kd3 | Nehmen Sie dieses Medikament zweimal täglich nach dem Essen.
+kd4 | Die Untersuchungsergebnisse liegen morgen vor.
+ti1 | Gib dein Passwort niemandem weiter.
+ti2 | Der Server wird gerade gewartet.
+ti3 | Sichere deine Daten regelmäßig.
+ti4 | Dieses Update schließt eine Sicherheitslücke.
+pw1 | Ich möchte ein Doppelzimmer reservieren.
+pw2 | Ist das Frühstück inbegriffen?
+pw3 | Wir bitten die Unannehmlichkeiten zu entschuldigen.
+pw4 | Der Reiseleiter holt Sie um acht Uhr ab.
+pm1 | Unsere Kunden haben für uns oberste Priorität.
+pm2 | Der Umsatz ist diesen Monat um zehn Prozent gestiegen.
+pm3 | Wir bringen nächstes Jahr ein neues Produkt auf den Markt.
+pm4 | Die Rechnung wird Ihnen per E-Mail zugeschickt.
 `,
   alphabet: {
     title: "Alfabet dan aturan bunyi",

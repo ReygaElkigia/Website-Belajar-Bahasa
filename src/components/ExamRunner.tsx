@@ -4,15 +4,21 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowDown, ArrowUp, Check, Mic, RotateCcw, Square, Timer, Turtle, Volume2, X } from "lucide-react";
 import type { PracticePart, Question } from "@/data/exams/types";
 import { speak } from "@/lib/speech";
-import { saveExamPart } from "@/lib/progress";
+import { gainXp, saveExamPart } from "@/lib/progress";
+import { tuu } from "@/lib/companion";
+import { CHEER_WRONG, PRAISE, XP } from "@/data/gamify";
+import { Mascot, MascotSays } from "./mascot/Mascot";
 import { countWords, scoreMulti, scoreOrder, scoreTyped, scoreWords } from "@/lib/examScore";
 
 interface Props {
   examId: string;
+  langSlug: string;
   part: PracticePart;
   tts: string;
   dir: "ltr" | "rtl";
   onExit: () => void;
+  /** Batas waktu total dalam detik (mode simulasi). Soal yang belum dijawab saat waktu habis dihitung 0. */
+  timeLimit?: number;
 }
 
 /** Hasil satu soal: skor 0..1 dan apakah dinilai otomatis. */
@@ -34,19 +40,30 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-export function ExamRunner({ examId, part, tts, dir, onExit }: Props) {
+export function ExamRunner({ examId, langSlug, part, tts, dir, onExit, timeLimit }: Props) {
   const [i, setI] = useState(0);
-  const [results, setResults] = useState<Result[]>([]);
+  const [answered, setResults] = useState<Result[]>([]);
+  const [timedOut, setTimedOut] = useState(false);
+  const [run, setRun] = useState(0);
   const q = part.questions[i];
-  const done = i >= part.questions.length;
+  const done = timedOut || i >= part.questions.length;
+  // Saat waktu habis, soal yang belum dijawab dihitung 0 seperti di ujian sungguhan.
+  const results = useMemo(
+    () => (timedOut ? part.questions.map((x, k) => answered[k] ?? { score: 0, auto: isAuto(x) }) : answered),
+    [timedOut, part.questions, answered],
+  );
+  const missed = timedOut ? part.questions.length - answered.filter(Boolean).length : 0;
 
   const record = useCallback((r: Result) => {
+    const xp = r.auto ? Math.round(XP.correct * r.score) : XP.selfCheck;
+    if (xp > 0) gainXp(xp, r.auto ? "Soal ujian" : "Penilaian diri", langSlug);
+    if (r.auto) tuu({ type: "answer", correct: r.score >= 0.5, source: "exam" });
     setResults((rs) => {
       const next = [...rs];
       next[i] = r;
       return next;
     });
-  }, [i]);
+  }, [i, langSlug]);
 
   const autoResults = results.filter((r) => r?.auto);
   const selfResults = results.filter((r) => r && !r.auto);
@@ -58,18 +75,24 @@ export function ExamRunner({ examId, part, tts, dir, onExit }: Props) {
     const all = results.filter(Boolean);
     if (!all.length) return;
     const pct = Math.round((all.reduce((s, r) => s + r.score, 0) / all.length) * 100);
-    saveExamPart(examId, part.id, pct);
-  }, [done, results, examId, part.id]);
+    saveExamPart(examId, part.id, pct, langSlug);
+    tuu({ type: "finish", source: "exam", score: pct });
+  }, [done, results, examId, part.id, langSlug]);
 
   const restart = () => {
     setI(0);
     setResults([]);
+    setTimedOut(false);
+    setRun((r) => r + 1);
   };
 
   if (done) {
     return (
       <div className="panel" aria-live="polite">
-        <p className="muted small">Selesai: {part.title}</p>
+        <div className="row" style={{ gap: 14, flexWrap: "nowrap" }}>
+          <Mascot mood={(autoPct ?? selfPct ?? 0) >= 70 ? "cheer" : "think"} size={80} />
+          <p className="muted small">Selesai: {part.title}. Bonus +{XP.examPart} XP untuk bagian yang pertama kali selesai.</p>
+        </div>
         <dl className="stats mt-4" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
           <div>
             <dt>Dinilai otomatis</dt>
@@ -80,6 +103,11 @@ export function ExamRunner({ examId, part, tts, dir, onExit }: Props) {
             <dd>{selfPct === null ? "–" : `${selfPct}%`}</dd>
           </div>
         </dl>
+        {timedOut && (
+          <p className="small mt-4" style={{ color: "var(--margin)" }}>
+            Waktu habis. {missed} dari {part.questions.length} soal belum dijawab dan dihitung salah.
+          </p>
+        )}
         <p className="small muted mt-5">
           Persentase ini hanya gambaran latihan dan tidak dikonversi ke skor resmi ujian, karena setiap penyelenggara
           memakai skala dan pembobotan sendiri.
@@ -104,9 +132,12 @@ export function ExamRunner({ examId, part, tts, dir, onExit }: Props) {
           {part.section}. Soal {i + 1} dari {part.questions.length}
           {q.task ? <> · <span lang={tts}>{q.task}</span></> : null}
         </p>
-        <button type="button" className="btn btn-quiet btn-sm" onClick={onExit}>
-          Keluar
-        </button>
+        <span className="row" style={{ gap: 8 }}>
+          {timeLimit ? <Countdown key={run} seconds={timeLimit} label="Sisa waktu" onDone={() => setTimedOut(true)} /> : null}
+          <button type="button" className="btn btn-quiet btn-sm" onClick={onExit}>
+            Keluar
+          </button>
+        </span>
       </div>
       <div className="quiz-progress" aria-hidden>
         <i style={{ width: `${(i / part.questions.length) * 100}%` }} />
@@ -117,6 +148,7 @@ export function ExamRunner({ examId, part, tts, dir, onExit }: Props) {
         tts={tts}
         dir={dir}
         result={results[i]}
+        langSlug={langSlug}
         onResult={record}
         onNext={() => setI((x) => x + 1)}
         last={i + 1 === part.questions.length}
@@ -127,6 +159,7 @@ export function ExamRunner({ examId, part, tts, dir, onExit }: Props) {
 
 interface QProps {
   q: Question;
+  langSlug: string;
   tts: string;
   dir: "ltr" | "rtl";
   result?: Result;
@@ -135,7 +168,7 @@ interface QProps {
   last: boolean;
 }
 
-function QuestionView({ q, tts, dir, result, onResult, onNext, last }: QProps) {
+function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug }: QProps) {
   const checked = !!result;
   return (
     <div className="exam-q">
@@ -155,6 +188,13 @@ function QuestionView({ q, tts, dir, result, onResult, onNext, last }: QProps) {
 
       {checked && (
         <div className="feedback" data-ok={result.auto ? result.score >= 0.99 : true} aria-live="polite">
+          <MascotSays mood={!result.auto || result.score >= 0.99 ? "happy" : result.score > 0 ? "think" : "sad"} size={60}>
+            {!result.auto || result.score >= 0.99 ? (
+              <b lang={PRAISE[langSlug]?.tts}>{PRAISE[langSlug]?.text}</b>
+            ) : (
+              CHEER_WRONG[q.prompt.length % CHEER_WRONG.length]
+            )}
+          </MascotSays>
           <span>
             <strong>
               {result.auto
@@ -178,11 +218,49 @@ function QuestionView({ q, tts, dir, result, onResult, onNext, last }: QProps) {
 
 /* ---------- Audio ---------- */
 
+/**
+ * Memecah naskah dialog berlabel ("男：…女：…", "Woman: … Man: …") menjadi
+ * giliran bicara. Label tidak ikut dibacakan; tiap pembicara mendapat nada
+ * suara berbeda, seperti dua pengisi suara di ujian asli. Naskah dengan kurang
+ * dari dua label dibacakan apa adanya.
+ */
+const LABEL = /(?:^|(?<=[\s。．.!?！？؟]))([\p{L}\p{M}][\p{L}\p{M}'’\-]*)\s?[:：]\s*/gu;
+const PITCHES = [0.85, 1.2, 1.0];
+
+function splitDialogue(text: string): { text: string; pitch?: number }[] {
+  const hits = [...text.matchAll(LABEL)].filter((m) => m[1].length <= 24);
+  if (hits.length < 2) return [{ text }];
+  const who: string[] = [];
+  const turns: { text: string; pitch?: number }[] = [];
+  const head = text.slice(0, hits[0].index).trim();
+  if (head) turns.push({ text: head });
+  hits.forEach((m, k) => {
+    const start = (m.index ?? 0) + m[0].length;
+    const end = k + 1 < hits.length ? hits[k + 1].index : text.length;
+    const said = text.slice(start, end).trim();
+    if (!said) return;
+    if (!who.includes(m[1])) who.push(m[1]);
+    turns.push({ text: said, pitch: PITCHES[who.indexOf(m[1]) % PITCHES.length] });
+  });
+  return turns;
+}
+
 function AudioPlayer({ text, tts }: { text: string; tts: string }) {
   const [plays, setPlays] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const run = useRef(0);
+  const turns = useMemo(() => splitDialogue(text), [text]);
   const play = (slow = false) => {
-    const ok = speak(text, tts, { slow, onEnd: () => setPlaying(false) });
+    const id = ++run.current;
+    const say = (k: number): boolean => {
+      if (id !== run.current) return false;
+      if (k >= turns.length) {
+        setPlaying(false);
+        return false;
+      }
+      return speak(turns[k].text, tts, { slow, pitch: turns[k].pitch, onEnd: () => window.setTimeout(() => say(k + 1), 250) });
+    };
+    const ok = say(0);
     if (ok) {
       setPlaying(true);
       setPlays((n) => n + 1);
@@ -216,8 +294,9 @@ interface TypeProps<T extends Question> {
 }
 
 function Prompt({ text, tts, dir }: { text: string; tts: string; dir: "ltr" | "rtl" }) {
+  // Perintah soal bisa berbahasa Indonesia meski bahasanya RTL; arahnya mengikuti huruf pertama.
   return (
-    <p className="exam-prompt" lang={tts} dir={dir}>
+    <p className="exam-prompt" lang={tts} dir={dir === "rtl" ? "auto" : dir}>
       {text}
     </p>
   );
@@ -627,7 +706,8 @@ function Write({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
   const [text, setText] = useState("");
   const [started, setStarted] = useState(false);
   const [submitted, setSubmitted] = useState(false);
-  const words = countWords(text);
+  const unit = q.unit ?? "kata";
+  const words = unit === "karakter" ? [...text.replace(/\n/g, "")].length : countWords(text);
   const under = q.minWords ? words < q.minWords : false;
   const over = q.maxWords ? words > q.maxWords : false;
 
@@ -658,8 +738,8 @@ function Write({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
       )}
       <div className="row between mt-4">
         <span className="small muted">
-          {q.minWords ? `Minimal ${q.minWords} kata` : ""}
-          {q.maxWords ? `${q.minWords ? ", maksimal" : "Maksimal"} ${q.maxWords} kata` : ""}
+          {q.minWords ? `Minimal ${q.minWords} ${unit}` : ""}
+          {q.maxWords ? `${q.minWords ? ", maksimal" : "Maksimal"} ${q.maxWords} ${unit}` : ""}
           {q.minutes ? `. Waktu ${q.minutes} menit.` : ""}
         </span>
         {started && q.minutes && !submitted ? <Countdown seconds={q.minutes * 60} label="Sisa" /> : null}
@@ -680,7 +760,7 @@ function Write({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
         placeholder="Mulai menulis di sini. Waktu berjalan sejak Anda mengetik."
       />
       <p className="small mt-2" style={{ color: under || over ? "var(--margin)" : "var(--ink-2)" }}>
-        {words} kata{under ? `, kurang ${q.minWords! - words}` : ""}
+        {words} {unit}{under ? `, kurang ${q.minWords! - words}` : ""}
         {over ? `, lebih ${words - q.maxWords!}` : ""}
       </p>
       {!submitted ? (

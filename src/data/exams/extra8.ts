@@ -1,0 +1,192 @@
+import type { PracticePart, Question } from "./types";
+import { mc } from "./build";
+
+/** Latihan lanjutan untuk ujian yang soalnya masih sedikit: B1 dan C1 Eropa, IELTS, TOEFL, PTE, CU-TFL, TOAFL, dan Hindi A1. */
+
+const part = (section: string, minutes: number, instructions: string, questions: Question[]): PracticePart[] => [
+  { id: "lanjut", section, title: "Latihan lanjutan: kosakata, tata bahasa, membaca, menyimak", instructions, minutes, questions },
+];
+
+export const EXTRA_8: Record<string, PracticePart[]> = {
+  "goethe-b1": part("Lesen · Hören · Sprachbausteine", 16, "Wählen Sie die richtige Lösung.", [
+    mc({ task: "Sprachbausteine", prompt: "Ich freue mich schon ___ die Ferien.", opts: ["auf", "an", "für", "mit"], explain: "sich freuen auf: menanti sesuatu yang akan datang." }),
+    mc({ task: "Sprachbausteine", prompt: "Wenn ich Zeit habe, ___ ich dich.", opts: ["besuche", "besuchen", "besucht", "zu besuchen"] }),
+    mc({ task: "Sprachbausteine", prompt: "Das ist die Frau, ___ Auto gestohlen wurde.", opts: ["deren", "die", "dessen", "der"] }),
+    mc({ task: "Sprachbausteine", prompt: "Ich habe vergessen, die Tür ___.", opts: ["abzuschließen", "abschließen", "abgeschlossen", "schließt ab"] }),
+    mc({ task: "Sprachbausteine", prompt: "Nachdem er gegessen ___, ging er spazieren.", opts: ["hatte", "hat", "war", "ist"] }),
+    mc({ task: "Lesen", passage: "Sprachkurs Spanisch für Anfänger: dienstags 18–20 Uhr, 10 Termine, 120 €. Anmeldung bis 15. März.", prompt: "Was ist richtig?", opts: ["Der Kurs hat zehn Termine.", "Der Kurs ist kostenlos.", "Man kann sich bis Ende März anmelden.", "Der Kurs ist für Fortgeschrittene."] }),
+    mc({ task: "Lesen", passage: "Ich arbeite seit einem Jahr im Homeoffice. Ich spare viel Zeit, aber mir fehlen die Gespräche mit den Kollegen.", prompt: "Wie findet die Person das Homeoffice?", opts: ["Es hat Vor- und Nachteile.", "Nur positiv.", "Nur negativ.", "Sie arbeitet nicht im Homeoffice."] }),
+    mc({ task: "Hören", audio: "Liebe Fahrgäste, wegen Bauarbeiten hält dieser Zug heute nicht in Rosenheim. Bitte steigen Sie in München um.", prompt: "Wo sollen die Fahrgäste umsteigen?", opts: ["in München", "in Rosenheim", "in Salzburg", "gar nicht"] }),
+    mc({ task: "Hören", audio: "Frau: Ich hätte gern einen Termin beim Zahnarzt. Rezeption: Morgen um 10 Uhr oder Donnerstag um 15 Uhr? Frau: Donnerstag passt besser.", prompt: "Wann hat die Frau ihren Termin?", opts: ["Donnerstag um 15 Uhr", "morgen um 10 Uhr", "Donnerstag um 10 Uhr", "morgen um 15 Uhr"] }),
+    mc({ task: "Hören", audio: "Mann: Ich habe mir ein Elektroauto gekauft. Das Laden dauert zwar länger, aber ich spare viel Geld beim Tanken.", prompt: "Welchen Vorteil nennt der Mann?", opts: ["Er spart Geld.", "Das Laden geht schnell.", "Das Auto war billig.", "Das Auto ist schneller."] }),
+  ]),
+
+  "goethe-c1": part("Lesen · Hören · Wortschatz und Strukturen", 20, "Wählen Sie die richtige Lösung.", [
+    mc({ task: "Strukturen", prompt: "___ der hohen Kosten wurde das Projekt fortgesetzt.", opts: ["Trotz", "Wegen", "Dank", "Statt"] }),
+    mc({ task: "Strukturen", prompt: "Je früher man anfängt, ___ besser sind die Ergebnisse.", opts: ["desto", "als", "wie", "dann"] }),
+    mc({ task: "Strukturen", prompt: "Der Vorschlag stieß ___ breite Zustimmung.", opts: ["auf", "an", "bei", "zu"] }),
+    mc({ task: "Strukturen", prompt: "Es ist fraglich, ___ das Gesetz noch in diesem Jahr verabschiedet wird.", opts: ["ob", "dass", "wenn", "weil"] }),
+    mc({ task: "Wortschatz", prompt: "„Etwas in Kauf nehmen“ bedeutet:", opts: ["einen Nachteil akzeptieren", "etwas einkaufen", "etwas verkaufen", "etwas ablehnen"] }),
+    mc({ task: "Nominalstil", prompt: "„Man hat die Preise erhöht.“ → „die ___ der Preise“", opts: ["Erhöhung", "Erhöhen", "Höhe", "Erhebung"] }),
+    mc({ task: "Leseverstehen", passage: "Studien zeigen, dass Menschen, die regelmäßig ehrenamtlich tätig sind, zufriedener sind. Unklar bleibt jedoch, ob das Engagement glücklich macht oder ob glückliche Menschen sich eher engagieren.", prompt: "Was bleibt laut Text unklar?", opts: ["in welche Richtung der Zusammenhang wirkt", "ob es Ehrenamt gibt", "ob Studien durchgeführt wurden", "wie viele Menschen arbeiten"] }),
+    mc({ task: "Stil", prompt: "Welcher Satz passt in eine formelle E-Mail an eine Behörde?", opts: ["Ich bitte Sie, mir die erforderlichen Unterlagen zuzusenden.", "Schick mir mal die Papiere.", "Hey, ich brauch die Unterlagen.", "Unterlagen her!"] }),
+    mc({ task: "Hören", audio: "Moderator: Sollten Städte Autos aus der Innenstadt verbannen? Expertin: Ein generelles Verbot halte ich für verfrüht. Zunächst muss der Nahverkehr ausgebaut werden.", prompt: "Was meint die Expertin?", opts: ["Erst muss der Nahverkehr ausgebaut werden.", "Autos sollten sofort verboten werden.", "Autos sind kein Problem.", "Der Nahverkehr reicht schon aus."] }),
+    mc({ task: "Hören", audio: "Mann: Hast du gehört, dass die Firma Stellen abbaut? Frau: Ja, aber angeblich nur in der Verwaltung, nicht in der Produktion.", prompt: "Was hat die Frau gehört?", opts: ["Stellen werden nur in der Verwaltung abgebaut.", "Stellen werden in der Produktion abgebaut.", "Überall werden Stellen abgebaut.", "Es werden neue Stellen geschaffen."] }),
+  ]),
+
+  "delf-b1": part("Compréhension · Langue", 16, "Choisissez la bonne réponse.", [
+    mc({ task: "Grammaire", prompt: "Si j'ai le temps, je ___ te voir.", opts: ["viendrai", "viendrais", "venais", "suis venu"] }),
+    mc({ task: "Grammaire", prompt: "Il faut que nous ___ à l'heure.", opts: ["partions", "partons", "partirons", "partirions"] }),
+    mc({ task: "Grammaire", prompt: "J'ai vu le film ___ tu m'as parlé.", opts: ["dont", "que", "où", "qui"] }),
+    mc({ task: "Grammaire", prompt: "Je n'ai ___ compris à son explication.", opts: ["rien", "personne", "aucun", "nul"] }),
+    mc({ task: "Grammaire", prompt: "Depuis combien de temps ___-tu le français ?", opts: ["apprends", "appris", "apprendras", "apprendre"] }),
+    mc({ task: "Compréhension écrite", passage: "Cherche colocataire pour appartement près de l'université. Loyer : 400 €/mois, charges comprises. Non-fumeur.", prompt: "Qu'est-ce qui est vrai ?", opts: ["Les charges sont incluses dans le loyer.", "Les fumeurs sont acceptés.", "L'appartement est loin de l'université.", "Le loyer est de 400 € par semaine."] }),
+    mc({ task: "Compréhension écrite", passage: "Madame, je souhaiterais obtenir des informations sur vos cours du soir. Pourriez-vous m'indiquer les tarifs ?", prompt: "Pourquoi la personne écrit-elle ?", opts: ["pour connaître les tarifs", "pour annuler un cours", "pour se plaindre", "pour remercier"] }),
+    mc({ task: "Compréhension orale", audio: "En raison de travaux, la bibliothèque sera fermée du 1er au 15 août. Les livres peuvent être rendus dans la boîte extérieure.", prompt: "Comment rendre les livres pendant la fermeture ?", opts: ["dans la boîte extérieure", "à l'accueil", "par la poste", "c'est impossible"] }),
+    mc({ task: "Compréhension orale", audio: "Femme : Tu as trouvé un appartement ? Homme : Oui, il est un peu petit, mais il est juste à côté de mon travail.", prompt: "Qu'est-ce que l'homme apprécie ?", opts: ["la proximité de son travail", "la taille", "le prix", "le jardin"] }),
+    mc({ task: "Compréhension orale", audio: "Homme : Je voudrais réserver une table pour quatre, samedi soir. Femme : Désolée, samedi c'est complet. Je peux vous proposer dimanche midi.", prompt: "Que propose la femme ?", opts: ["dimanche midi", "samedi midi", "samedi soir", "vendredi soir"] }),
+  ]),
+
+  "dalf-c1": part("Compréhension · Langue", 20, "Choisissez la bonne réponse.", [
+    mc({ task: "Grammaire", prompt: "___ qu'il soit compétent, il manque d'expérience.", opts: ["Bien", "Puisque", "Dès", "Alors"] }),
+    mc({ task: "Grammaire", prompt: "Il a démissionné, ___ ses collègues ont été très surpris.", opts: ["ce dont", "ce que", "ce qui", "lequel"], explain: "être surpris de quelque chose → ce dont." }),
+    mc({ task: "Expressions", prompt: "« Prendre du recul » signifie :", opts: ["considérer une situation avec distance", "reculer physiquement", "démissionner", "perdre du temps"] }),
+    mc({ task: "Connecteurs", prompt: "Les résultats sont encourageants ; ___, il serait prématuré d'en tirer des conclusions.", opts: ["néanmoins", "par conséquent", "ainsi", "c'est pourquoi"] }),
+    mc({ task: "Nominalisation", prompt: "« Le gouvernement a réformé les retraites » → « ___ des retraites »", opts: ["La réforme", "Le réformage", "La réformation", "Le réformé"] }),
+    mc({ task: "Registre", prompt: "Quelle phrase convient à une lettre administrative ?", opts: ["Je me permets de solliciter un rendez-vous afin d'examiner ma situation.", "Je veux un rendez-vous.", "Tu peux me caser un rdv ?", "Rendez-vous, vite."] }),
+    mc({ task: "Compréhension écrite", passage: "Le télétravail a réduit les trajets quotidiens, mais il a aussi favorisé l'étalement urbain : des salariés s'installent plus loin et, les jours de présence au bureau, parcourent des distances plus longues.", prompt: "Quel effet paradoxal du télétravail le texte souligne-t-il ?", opts: ["des trajets plus longs les jours de bureau", "moins d'étalement urbain", "la fin des trajets", "des loyers plus élevés en ville"] }),
+    mc({ task: "Compréhension écrite", passage: "Des salariés s'installent plus loin des villes, ce qui étend les zones urbaines.", prompt: "Quel terme désigne ce phénomène ?", opts: ["l'étalement urbain", "l'exode rural", "la gentrification", "la désindustrialisation"] }),
+    mc({ task: "Compréhension orale", audio: "Journaliste : Faut-il interdire les écrans aux moins de trois ans ? Pédiatre : Une interdiction stricte est difficile à appliquer ; il vaut mieux informer les parents et proposer des alternatives.", prompt: "Quelle est la position du pédiatre ?", opts: ["informer plutôt qu'interdire", "interdire strictement", "les écrans sont sans danger", "laisser les enfants libres"] }),
+    mc({ task: "Compréhension orale", audio: "Femme : Le conseil municipal a voté la gratuité des transports. Homme : C'est généreux, mais qui va payer ? Les impôts locaux risquent d'augmenter.", prompt: "Que craint l'homme ?", opts: ["une hausse des impôts locaux", "la fin des transports", "des retards", "une grève"] }),
+  ]),
+
+  "dele-b1": part("Comprensión · Gramática", 16, "Elija la opción correcta.", [
+    mc({ task: "Gramática", prompt: "Espero que mañana ___ buen tiempo.", opts: ["haga", "hace", "hará", "hacía"] }),
+    mc({ task: "Gramática", prompt: "Si ___ tiempo, iré a verte.", opts: ["tengo", "tuviera", "tendré", "tenga"] }),
+    mc({ task: "Gramática", prompt: "Llevo tres años ___ español.", opts: ["estudiando", "estudiar", "estudiado", "estudio"] }),
+    mc({ task: "Gramática", prompt: "Cuando ___ pequeño, jugaba en la calle.", opts: ["era", "fui", "soy", "sea"] }),
+    mc({ task: "Gramática", prompt: "¿Me ___ la sal, por favor?", opts: ["pasas", "pasar", "pasado", "pasando"] }),
+    mc({ task: "Comprensión de lectura", passage: "Curso de fotografía para principiantes. Martes y jueves, de 19:00 a 21:00. Plazas limitadas. Inscripción en la web.", prompt: "¿Cómo hay que inscribirse?", opts: ["en la web", "por teléfono", "en persona", "no hace falta"] }),
+    mc({ task: "Comprensión de lectura", passage: "Desde que vivo en el campo duermo mejor, aunque echo de menos los cines y los conciertos.", prompt: "¿Qué echa de menos esta persona?", opts: ["la oferta cultural de la ciudad", "dormir bien", "el campo", "el silencio"] }),
+    mc({ task: "Comprensión auditiva", audio: "Debido a obras, la línea 3 de metro estará cerrada este fin de semana. Habrá autobuses gratuitos entre las estaciones afectadas.", prompt: "¿Qué alternativa hay?", opts: ["autobuses gratuitos", "taxis", "la línea 3", "ninguna"] }),
+    mc({ task: "Comprensión auditiva", audio: "Mujer: ¿Qué tal el piso nuevo? Hombre: Es pequeño, pero tiene mucha luz y está al lado del parque.", prompt: "¿Qué le gusta al hombre del piso?", opts: ["la luz y la ubicación", "el tamaño", "el precio", "los vecinos"] }),
+    mc({ task: "Comprensión auditiva", audio: "Hombre: Quería reservar una mesa para cuatro el sábado por la noche. Mujer: Lo siento, estamos completos. ¿Le va bien el domingo a mediodía?", prompt: "¿Qué propone la mujer?", opts: ["el domingo a mediodía", "el sábado a mediodía", "el viernes", "otro restaurante"] }),
+  ]),
+
+  "dele-c1": part("Comprensión · Uso de la lengua", 20, "Elija la opción correcta.", [
+    mc({ task: "Gramática", prompt: "___ que no lo sabes, te lo explico.", opts: ["Puesto", "Por", "Pese", "Mientras"] }),
+    mc({ task: "Gramática", prompt: "Le pedí que me ___ antes de venir.", opts: ["llamara", "llama", "llamará", "llamaba"] }),
+    mc({ task: "Expresiones", prompt: "«Echar leña al fuego» significa:", opts: ["empeorar una situación", "cocinar", "encender la chimenea", "resolver un conflicto"] }),
+    mc({ task: "Conectores", prompt: "Los datos son positivos; ___, conviene ser prudentes.", opts: ["no obstante", "por consiguiente", "así pues", "de ahí que"] }),
+    mc({ task: "Nominalización", prompt: "«Han aumentado los precios» → «___ de los precios»", opts: ["El aumento", "La aumentación", "El aumentado", "Lo aumentado"] }),
+    mc({ task: "Registro", prompt: "¿Qué frase es adecuada para un escrito formal?", opts: ["Por la presente le comunico mi decisión de renunciar al cargo.", "Te digo que lo dejo.", "Me piro.", "Ya no curro aquí."] }),
+    mc({ task: "Comprensión de lectura", passage: "Las ciudades que han ampliado sus aceras y carriles bici han visto aumentar las ventas del pequeño comercio. Paradójicamente, muchos comerciantes se opusieron al principio a estas medidas.", prompt: "¿Qué resulta paradójico según el texto?", opts: ["Que los comerciantes se opusieran a medidas que luego les beneficiaron.", "Que bajaran las ventas.", "Que no hubiera carriles bici.", "Que los ciclistas no compren."] }),
+    mc({ task: "Comprensión de lectura", passage: "Las ciudades que han ampliado sus aceras y carriles bici han visto aumentar las ventas del pequeño comercio.", prompt: "¿Qué efecto tuvo ampliar aceras y carriles bici?", opts: ["Aumentaron las ventas del pequeño comercio.", "Cerraron tiendas.", "Hubo más tráfico.", "Bajaron los alquileres."] }),
+    mc({ task: "Comprensión auditiva", audio: "Periodista: ¿Debería reducirse la jornada laboral a cuatro días? Economista: Depende del sector. En la industria puede funcionar; en la sanidad, sin más personal, es inviable.", prompt: "¿Qué opina el economista?", opts: ["Depende del sector.", "Es inviable siempre.", "Funciona en todos los sectores.", "La sanidad es el sector ideal."] }),
+    mc({ task: "Comprensión auditiva", audio: "Mujer: Han subido otra vez el alquiler. Hombre: Pues yo estoy pensando en irme a las afueras, aunque tarde más en llegar al trabajo.", prompt: "¿Qué está pensando hacer el hombre?", opts: ["mudarse a las afueras", "cambiar de trabajo", "comprar un piso", "quejarse al casero"] }),
+  ]),
+
+  "cils-uno-b1": part("Comprensione · Strutture", 16, "Scegli la risposta corretta.", [
+    mc({ task: "Strutture", prompt: "Spero che domani ___ bel tempo.", opts: ["faccia", "fa", "farà", "faceva"] }),
+    mc({ task: "Strutture", prompt: "Se ho tempo, ___ a trovarti.", opts: ["verrò", "verrei", "venivo", "sono venuto"] }),
+    mc({ task: "Strutture", prompt: "Studio italiano ___ due anni.", opts: ["da", "fa", "tra", "a"] }),
+    mc({ task: "Strutture", prompt: "Quando ero piccolo, ___ in campagna.", opts: ["vivevo", "ho vissuto", "vivrò", "vivo"] }),
+    mc({ task: "Strutture", prompt: "Mi ___ il sale, per favore?", opts: ["passi", "passare", "passato", "passando"] }),
+    mc({ task: "Lettura", passage: "Corso di fotografia per principianti, martedì e giovedì 19–21. Posti limitati. Iscrizioni online.", prompt: "Come ci si iscrive?", opts: ["online", "per telefono", "di persona", "non serve iscriversi"] }),
+    mc({ task: "Lettura", passage: "Da quando vivo in campagna dormo meglio, anche se mi mancano i cinema e i concerti.", prompt: "Che cosa manca alla persona?", opts: ["l'offerta culturale della città", "il sonno", "la campagna", "il silenzio"] }),
+    mc({ task: "Ascolto", audio: "Per lavori, la linea B della metropolitana sarà chiusa questo fine settimana. Sono previsti autobus sostitutivi gratuiti.", prompt: "Quale alternativa c'è?", opts: ["autobus sostitutivi gratuiti", "taxi", "la linea B", "nessuna"] }),
+    mc({ task: "Ascolto", audio: "Donna: Com'è la casa nuova? Uomo: È piccola, ma luminosa e vicina al parco.", prompt: "Che cosa piace all'uomo della casa?", opts: ["la luce e la posizione", "la grandezza", "il prezzo", "i vicini"] }),
+    mc({ task: "Ascolto", audio: "Uomo: Vorrei prenotare un tavolo per quattro sabato sera. Donna: Mi dispiace, siamo al completo. Le va bene domenica a pranzo?", prompt: "Che cosa propone la donna?", opts: ["domenica a pranzo", "sabato a pranzo", "venerdì sera", "un altro ristorante"] }),
+  ]),
+
+  "trki-1": part("Лексика. Грамматика · Чтение · Аудирование", 16, "Выберите правильный вариант.", [
+    mc({ task: "Грамматика", prompt: "Я надеюсь, что завтра ___ хорошая погода.", opts: ["будет", "была", "есть", "быть"] }),
+    mc({ task: "Грамматика", prompt: "Если у меня будет время, я ___ к тебе.", opts: ["приду", "приходил", "прийти", "прихожу"] }),
+    mc({ task: "Грамматика", prompt: "Я изучаю русский язык уже два ___.", opts: ["года", "год", "лет", "году"] }),
+    mc({ task: "Грамматика", prompt: "Когда я был маленьким, я ___ в деревне.", opts: ["жил", "живу", "буду жить", "поживу"] }),
+    mc({ task: "Лексика", prompt: "Передайте мне соль, ___.", opts: ["пожалуйста", "спасибо", "извините", "здравствуйте"] }),
+    mc({ task: "Чтение", passage: "Курсы фотографии для начинающих. Вторник и четверг, 19:00–21:00. Количество мест ограничено. Запись на сайте.", prompt: "Как записаться на курсы?", opts: ["на сайте", "по телефону", "лично", "записываться не нужно"] }),
+    mc({ task: "Чтение", passage: "С тех пор как я живу за городом, я лучше сплю, хотя мне не хватает театров и концертов.", prompt: "Чего не хватает этому человеку?", opts: ["театров и концертов", "сна", "природы", "тишины"] }),
+    mc({ task: "Аудирование", audio: "В связи с ремонтом третья линия метро будет закрыта в эти выходные. Будут работать бесплатные автобусы.", prompt: "Какая есть альтернатива?", opts: ["бесплатные автобусы", "такси", "третья линия", "никакой"] }),
+    mc({ task: "Аудирование", audio: "Женщина: Как новая квартира? Мужчина: Небольшая, зато светлая и рядом с парком.", prompt: "Что нравится мужчине в квартире?", opts: ["свет и расположение", "размер", "цена", "соседи"] }),
+    mc({ task: "Аудирование", audio: "Мужчина: Я хотел бы заказать столик на четверых на субботу вечером. Женщина: Извините, всё занято. Может быть, в воскресенье днём?", prompt: "Что предлагает женщина?", opts: ["воскресенье днём", "субботу днём", "пятницу вечером", "другой ресторан"] }),
+  ]),
+
+  ielts: part("Listening · Reading · Writing · Speaking", 18, "Choose the best answer.", [
+    mc({ task: "Listening: form completion", audio: "Woman: I'd like to join the library. Man: Certainly. Can I have your postcode? Woman: Yes, it's C B 2, 1 T N.", prompt: "What is the woman's postcode?", opts: ["CB2 1TN", "CB2 1TM", "CP2 1TN", "CB1 2TN"] }),
+    mc({ task: "Listening", audio: "The museum is open from ten until five every day, except on Mondays, when it's closed all day.", prompt: "When is the museum closed?", opts: ["on Mondays", "every evening", "at weekends", "on Fridays"] }),
+    mc({ task: "Listening: lecture", audio: "Bees are essential pollinators, but their numbers have fallen sharply, largely because of pesticide use and the loss of natural habitats.", prompt: "According to the speaker, why have bee numbers fallen?", opts: ["pesticides and habitat loss", "cold winters", "disease alone", "over-harvesting of honey"] }),
+    mc({ task: "Reading: True / False / Not Given", passage: "The city's first public library opened in 1852 and was funded entirely by local donations.", prompt: "Statement: The library received money from the government.", opts: ["FALSE", "TRUE", "NOT GIVEN"], explain: "'Funded entirely by local donations' contradicts government funding." }),
+    mc({ task: "Reading: True / False / Not Given", passage: "Researchers found that participants who slept fewer than six hours performed worse on memory tests.", prompt: "Statement: All the participants were university students.", opts: ["NOT GIVEN", "TRUE", "FALSE"], explain: "The text does not say who the participants were." }),
+    mc({ task: "Reading: matching headings", passage: "Although solar panels are now cheaper than ever, storing the energy they produce remains a challenge, since sunlight is not available at night.", prompt: "Choose the best heading for this paragraph.", opts: ["The problem of energy storage", "A short history of solar power", "Why solar panels are expensive", "Solar power at night"] }),
+    mc({ task: "Reading: vocabulary", prompt: "\"The government plans to curb carbon emissions.\" In this sentence, curb means:", opts: ["limit", "increase", "measure", "ignore"] }),
+    mc({ task: "Writing Task 1: language", prompt: "Which sentence best describes a trend in a line graph?", opts: ["Sales rose steadily from 2010 to 2015, before levelling off.", "Sales was going up very much.", "I think the sales are good.", "Sales rise and fall always."] }),
+    mc({ task: "Speaking Part 3", prompt: "Examiner: \"Do you think people read less nowadays?\" Which answer is most effective?", opts: ["To some extent, yes. People read fewer books, but arguably they read more short texts online.", "Yes.", "I like reading.", "No idea, sorry."] }),
+    mc({ task: "Cohesion", prompt: "The plan was expensive. ___, it was approved by the council.", opts: ["Nevertheless", "Therefore", "Moreover", "For example"] }),
+  ]),
+
+  toefl: part("Reading · Listening · Writing · Speaking", 18, "Choose the best answer.", [
+    mc({ task: "Reading: factual information", passage: "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species.", prompt: "According to the passage, coral reefs are notable because they:", opts: ["support many species despite their small area", "cover most of the ocean floor", "contain very few species", "are found only in cold water"] }),
+    mc({ task: "Reading: vocabulary", prompt: "\"The findings were corroborated by later studies.\" The word corroborated is closest in meaning to:", opts: ["confirmed", "contradicted", "ignored", "delayed"] }),
+    mc({ task: "Reading: inference", passage: "Unlike earlier models, the new engine requires no cooling system.", prompt: "What can be inferred from the sentence?", opts: ["Earlier models required a cooling system.", "The new engine often overheats.", "Cooling systems are cheap.", "Earlier engines were faster."] }),
+    mc({ task: "Listening: conversation", audio: "Student: I'd like to change my major to biology. Advisor: That's possible, but you'll need to complete introductory chemistry first; it's a prerequisite.", prompt: "What must the student do first?", opts: ["complete introductory chemistry", "meet the dean", "pay a fee", "change dormitories"] }),
+    mc({ task: "Listening: lecture", audio: "Professor: Many people assume deserts are always hot, but the Gobi Desert can drop to minus forty degrees Celsius in winter.", prompt: "What point does the professor make?", opts: ["Deserts are not always hot.", "The Gobi is the hottest desert.", "Deserts have no winter.", "All deserts are near the equator."] }),
+    mc({ task: "Listening: conversation", audio: "Student: Is the library open on Sunday? Librarian: Only the study rooms, from noon to six.", prompt: "What is available on Sunday?", opts: ["the study rooms, from noon to six", "the whole library", "nothing", "the computer lab all day"] }),
+    mc({ task: "Writing: academic discussion", prompt: "Which sentence makes the strongest contribution to a class discussion on online learning?", opts: ["While online classes offer flexibility, I believe in-person discussion encourages deeper engagement, because students can respond to each other immediately.", "Online classes good.", "I agree with everyone.", "This topic is boring."] }),
+    mc({ task: "Grammar", prompt: "The number of international students ___ increased this year.", opts: ["has", "have", "are", "were"] }),
+    mc({ task: "Grammar", prompt: "Neither the teacher nor the students ___ aware of the change.", opts: ["were", "was", "is", "be"], explain: "With neither … nor, the verb agrees with the nearer subject (students)." }),
+    mc({ task: "Speaking: independent", prompt: "Question: \"Do you prefer studying alone or in a group?\" Which opening is most effective?", opts: ["I prefer studying in a group, for two main reasons.", "Group.", "Maybe yes, maybe no.", "I don't really study."] }),
+  ]),
+
+  pte: part("Speaking & Writing · Reading · Listening", 16, "Choose the best answer.", [
+    mc({ task: "Reading: fill in the blanks", prompt: "The company has decided to ___ its operations into Asia.", opts: ["expand", "expend", "expect", "explain"] }),
+    mc({ task: "Reading: fill in the blanks", prompt: "Despite the heavy rain, the match went ___ as planned.", opts: ["ahead", "forward", "along", "over"] }),
+    mc({ task: "Reading: multiple choice", passage: "Urban gardens not only provide fresh produce but also strengthen community ties, as neighbours work together on shared plots.", prompt: "According to the text, urban gardens:", opts: ["strengthen community ties", "are expensive to run", "reduce fresh produce", "replace public parks"] }),
+    mc({ task: "Reading: re-order paragraphs", prompt: "Which sentence should come first in the paragraph?", opts: ["Many cities are now investing in cycling infrastructure.", "As a result, traffic in the centre has decreased.", "However, some drivers oppose the changes.", "This includes new lanes and secure parking."] }),
+    mc({ task: "Listening: highlight correct summary", audio: "Recent research suggests that taking short breaks during study sessions improves concentration and helps students remember information for longer.", prompt: "Which summary is most accurate?", opts: ["Short breaks during study improve focus and memory.", "Studying without breaks is most effective.", "Breaks make students forget information.", "The research was about sleep."] }),
+    mc({ task: "Listening: select missing word", audio: "Because of the severe storm, all flights from the airport have been …", prompt: "Which word most likely completes the recording?", opts: ["cancelled", "painted", "cooked", "invited"] }),
+    mc({ task: "Listening: multiple choice", audio: "The professor explained that the experiment failed because the samples had been contaminated before testing.", prompt: "Why did the experiment fail?", opts: ["The samples were contaminated.", "There was no funding.", "The weather was bad.", "There were too few participants."] }),
+    mc({ task: "Vocabulary", prompt: "\"Inevitable\" means:", opts: ["certain to happen", "impossible", "easy to avoid", "unexpected"] }),
+    mc({ task: "Grammar", prompt: "If I ___ earlier, I would have caught the train.", opts: ["had left", "left", "have left", "would leave"] }),
+    mc({ task: "Listening: write from dictation", prompt: "Which sentence is written correctly?", opts: ["The research was published in an international journal.", "The research were published in a international journal.", "The research is publish in an international journal.", "The researches was published on a international journal."] }),
+  ]),
+
+  "cu-tfl": part("การฟัง · การอ่าน · ไวยากรณ์", 14, "Pilih jawaban yang paling tepat.", [
+    mc({ task: "ไวยากรณ์", prompt: "ฉัน ___ รถไฟฟ้าไปทำงานทุกวัน", opts: ["นั่ง", "กิน", "อ่าน", "เขียน"] }),
+    mc({ task: "ลักษณนาม", prompt: "ฉันซื้อหนังสือสาม ___", opts: ["เล่ม", "ตัว", "คน", "คัน"] }),
+    mc({ task: "ไวยากรณ์", prompt: "ร้านนี้อาหารอร่อย ___ ราคาไม่แพง", opts: ["และ", "แต่", "หรือ", "เพราะ"] }),
+    mc({ task: "ไวยากรณ์", prompt: "เขา ___ ไปญี่ปุ่นมาแล้วสองครั้ง", opts: ["เคย", "กำลัง", "จะ", "ยัง"] }),
+    mc({ task: "ไวยากรณ์", prompt: "ถ้าพรุ่งนี้ฝนตก ฉัน ___ ไม่ไป", opts: ["ก็จะ", "กำลัง", "เคย", "ได้"] }),
+    mc({ task: "การอ่าน: ป้าย", passage: "ห้ามจอดรถ", prompt: "Apa arti tanda ini?", opts: ["Dilarang parkir", "Dilarang merokok", "Dilarang masuk", "Dilarang berenang"] }),
+    mc({ task: "การอ่าน: ประกาศ", passage: "ร้านปิดปรับปรุงวันที่ 1–5 มีนาคม เปิดบริการตามปกติวันที่ 6 มีนาคม", prompt: "Kapan toko buka lagi?", opts: ["6 Maret", "1 Maret", "5 Maret", "15 Maret"] }),
+    mc({ task: "การฟัง", audio: "ผู้หญิง: ห้องน้ำอยู่ที่ไหนคะ ผู้ชาย: ชั้นสอง ข้างลิฟต์ครับ", prompt: "ห้องน้ำอยู่ที่ไหน", opts: ["ชั้นสอง ข้างลิฟต์", "ชั้นหนึ่ง", "ข้างบันได", "นอกอาคาร"] }),
+    mc({ task: "การฟัง", audio: "ผู้ชาย: เสื้อตัวนี้ราคาเท่าไรครับ ผู้หญิง: สามร้อยห้าสิบบาทค่ะ", prompt: "เสื้อราคาเท่าไร", opts: ["350 บาท", "530 บาท", "300 บาท", "150 บาท"] }),
+    mc({ task: "การฟัง: ประกาศ", audio: "รถไฟขบวนที่เจ็ดไปเชียงใหม่จะออกช้ากว่ากำหนดสามสิบนาที", prompt: "Apa isi pengumuman ini?", opts: ["Kereta ke Chiang Mai terlambat 30 menit", "Kereta ke Chiang Mai dibatalkan", "Kereta berangkat lebih awal", "Kereta pindah peron"] }),
+  ]),
+
+  toafl: part("الاستماع · التراكيب · القراءة", 16, "Pilih jawaban yang paling tepat.", [
+    mc({ task: "التراكيب", prompt: "كان الجوُّ ______ أمسِ.", opts: ["جميلًا", "جميلٌ", "جميلٍ", "جميلان"], explain: "Khabar kāna manshūb." }),
+    mc({ task: "التراكيب", prompt: "رأيتُ ______ في السوق.", opts: ["صديقَك", "صديقُك", "صديقِك", "صديقاك"], explain: "Maf'ūl bih manshūb." }),
+    mc({ task: "التراكيب", prompt: "الطالباتُ ______ في المكتبة.", opts: ["يدرسْنَ", "يدرسون", "يدرسُ", "تدرسُ"] }),
+    mc({ task: "التراكيب", prompt: "هذا هو ______ الذي أخبرتُك عنه.", opts: ["الكتابُ", "الكتابَ", "الكتابِ", "كتابًا"] }),
+    mc({ task: "تحديد الخطأ", prompt: "اختر الجملة الصحيحة:", opts: ["ذهبتْ فاطمةُ إلى الجامعة.", "ذهبَ فاطمةُ إلى الجامعة.", "ذهبتْ فاطمةَ إلى الجامعة.", "ذهبتْ فاطمةِ إلى الجامعة."] }),
+    mc({ task: "القراءة", passage: "يُعدّ التمر من أهم الأغذية في البلاد العربية، فهو غنيّ بالسكريات والألياف، ويُقدَّم غالبًا مع القهوة عند استقبال الضيوف.", prompt: "متى يُقدَّم التمر غالبًا؟", opts: ["عند استقبال الضيوف مع القهوة", "في الصباح فقط", "مع اللحم", "بعد النوم"] }),
+    mc({ task: "القراءة", passage: "فهو غنيّ بالسكريات والألياف.", prompt: "ما معنى «غنيّ» في هذه الجملة؟", opts: ["يحتوي على كثير من", "فقير", "غالي الثمن", "لذيذ"] }),
+    mc({ task: "الاستماع", audio: "رجل: متى يبدأ الدرس؟ امرأة: في الساعة التاسعة صباحًا، لكن الأستاذ طلب أن نحضر قبل ذلك بعشر دقائق.", prompt: "متى يجب أن يحضر الطلاب؟", opts: ["الساعة التاسعة إلا عشر دقائق", "الساعة التاسعة", "الساعة العاشرة", "الساعة التاسعة وعشر دقائق"] }),
+    mc({ task: "الاستماع", audio: "امرأة: هل ستسافر إلى مكة هذا العام؟ رجل: نعم، إن شاء الله، بعد انتهاء الامتحانات.", prompt: "متى سيسافر الرجل؟", opts: ["بعد الامتحانات", "قبل الامتحانات", "غدًا", "لن يسافر"] }),
+    mc({ task: "الاستماع", audio: "تُغلق المكتبة يوم الجمعة، وتفتح بقية أيام الأسبوع من الثامنة صباحًا حتى الثامنة مساءً.", prompt: "متى تُغلق المكتبة؟", opts: ["يوم الجمعة", "يوم السبت", "كل مساء", "يوم الأحد"] }),
+  ]),
+
+  "hindi-a1": part("भाषा संरचना · पठन · श्रवण", 12, "Pilih jawaban yang paling tepat.", [
+    mc({ task: "भाषा संरचना", prompt: "यह मेरी ___ है।", opts: ["किताब", "किताबें", "किताबों", "किताबो"] }),
+    mc({ task: "भाषा संरचना", prompt: "वह लड़का बहुत ___ है।", opts: ["अच्छा", "अच्छी", "अच्छे", "अच्छों"] }),
+    mc({ task: "भाषा संरचना", prompt: "हम कल दिल्ली ___।", opts: ["जाएँगे", "जाएगा", "जाती", "गया"] }),
+    mc({ task: "भाषा संरचना", prompt: "मुझे चाय ___ है।", opts: ["पसंद", "पसंदें", "पसंदी", "पसंदा"] }),
+    mc({ task: "भाषा संरचना", prompt: "आप कहाँ ___ हैं?", opts: ["रहते", "रहना", "रहो", "रहा"] }),
+    mc({ task: "शब्दावली", prompt: "Mana yang bukan anggota keluarga?", opts: ["मेज़", "माँ", "भाई", "बहन"] }),
+    mc({ task: "पठन", passage: "सूचना: दुकान रविवार को बंद रहती है।", prompt: "Kapan toko tutup?", opts: ["hari Minggu", "hari Senin", "hari Sabtu", "setiap hari"] }),
+    mc({ task: "पठन", passage: "राहुल, मैं स्टेशन के पास कैफ़े में हूँ। आ जाओ! – प्रिया", prompt: "प्रिया कहाँ है?", opts: ["स्टेशन के पास कैफ़े में", "घर पर", "दफ़्तर में", "पार्क में"] }),
+    mc({ task: "श्रवण", audio: "महिला: ये आम कितने के हैं? आदमी: पचास रुपये किलो।", prompt: "आम कितने के हैं?", opts: ["पचास रुपये किलो", "पंद्रह रुपये किलो", "पाँच सौ रुपये किलो", "पचास पैसे"] }),
+    mc({ task: "श्रवण", audio: "मुंबई जाने वाली ट्रेन प्लेटफ़ॉर्म नंबर तीन से जाएगी।", prompt: "ट्रेन किस प्लेटफ़ॉर्म से जाएगी?", opts: ["तीन", "तेरह", "एक", "तीस"] }),
+  ]),
+};

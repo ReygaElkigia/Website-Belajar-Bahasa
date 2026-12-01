@@ -1,5 +1,5 @@
 import type { Alphabet, Example, Glyph, GlyphSection, Grammar, Language, Term, Video } from "./types";
-import { concepts, phraseConcepts } from "./curriculum";
+import { concepts, phraseConcepts, unitsFor } from "./curriculum";
 
 /**
  * Data bahasa ditulis dalam format baris yang ringkas agar mudah diperiksa
@@ -57,13 +57,13 @@ export function defineLanguage(input: LanguageInput): Language {
   const vocab = parseTerms(input.vocab);
   const phrases = parseTerms(input.phrases);
 
-  if (process.env.NODE_ENV !== "production") {
-    const missing = [
-      ...concepts.filter((c) => !vocab[c.id]).map((c) => c.id),
-      ...phraseConcepts.filter((p) => !phrases[p.id]).map((p) => p.id),
-    ];
-    if (missing.length) console.warn(`[${input.slug}] belum ada terjemahan: ${missing.join(", ")}`);
-  }
+  // Unit yang tampil untuk bahasa ini wajib lengkap; build gagal bila ada yang hilang.
+  const shown = new Set(unitsFor(input.slug).map((u) => u.id));
+  const missing = [
+    ...concepts.filter((c) => shown.has(c.unit) && !vocab[c.id]).map((c) => c.id),
+    ...phraseConcepts.filter((p) => shown.has(p.unit) && !phrases[p.id]).map((p) => p.id),
+  ];
+  if (missing.length) throw new Error(`[${input.slug}] belum ada terjemahan: ${missing.join(", ")}`);
 
   const alphabet: Alphabet = {
     title: input.alphabet.title,

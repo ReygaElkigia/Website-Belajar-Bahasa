@@ -1,12 +1,14 @@
-import Link from "next/link";
-import { conceptById, concepts, languages, onlineLanguages, phraseConcepts, units } from "@/data";
+import { READING_IDS } from "@/data/progressMeta";
+import Link from "@/components/Link";
+import { conceptById, concepts, languages, onlineLanguages, phraseConcepts } from "@/data";
+import { unitsInEveryLanguage } from "@/data/curriculum";
 import { HeroGreeting, type Greeting } from "@/components/HeroGreeting";
 import { LanguageIndex } from "@/components/LanguageIndex";
 import { SpeakButton } from "@/components/Speak";
 import { TermView } from "@/components/Term";
 import { VideoCard } from "@/components/VideoCard";
 import { languageSummaries } from "@/lib/summaries";
-import { exams } from "@/data/exams";
+import { baseExams, exams } from "@/data/exams";
 
 const SAMPLE_WORD = "terimakasih";
 
@@ -30,26 +32,11 @@ export default function Home() {
 
   return (
     <>
-      <section className="hero ruled with-margin">
-        <div className="hero-inner">
-          <HeroGreeting items={greetings} />
-          <div className="hero-copy">
-            <h1>Belajar bahasa dunia, langsung dari bahasa Indonesia.</h1>
-            <p className="lead">
-              {languages.length} bahasa, masing-masing dengan huruf, {concepts.length} kosakata inti bersuara,{" "}
-              {phraseConcepts.length} frasa sehari-hari, kamus, video, dan kuis. Gratis dan tanpa daftar.
-            </p>
-            <div className="btn-row">
-              <Link className="btn btn-primary" href="/bahasa/">
-                Pilih bahasa
-              </Link>
-              <Link className="btn" href="/kamus/">
-                Buka kamus
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <HeroGreeting
+        items={greetings}
+        title="Belajar bahasa dunia, langsung dari bahasa Indonesia."
+        lead={`${languages.length} bahasa dari A1 sampai C2, masing-masing dengan dunianya sendiri: ${concepts.length} kosakata bersuara, ${phraseConcepts.length} frasa, ${READING_IDS.length} bacaan dan dialog, latihan menulis, bahasa untuk kerja, dan ${exams.length} latihan ujian resmi. Gratis dan tanpa daftar.`}
+      />
 
       <section className="section">
         <div className="wrap">
@@ -62,7 +49,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <LanguageIndex items={languageSummaries()} totalUnits={units.length} />
+          <LanguageIndex items={languageSummaries()} totalUnits={unitsInEveryLanguage(languages.map((l) => l.slug)).length} />
         </div>
       </section>
 
@@ -70,7 +57,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <h2>Satu unit, empat langkah</h2>
-            <p className="muted">Setiap bahasa punya {units.length} unit dengan urutan yang sama. Contoh di bawah diambil dari bahasa Jepang.</p>
+            <p className="muted">Setiap bahasa punya {unitsInEveryLanguage(languages.map((l) => l.slug)).length} unit dengan urutan yang sama. Contoh di bawah diambil dari bahasa Jepang.</p>
           </div>
           <ol className="steps">
             <li className="step">
@@ -124,11 +111,14 @@ export default function Home() {
             </Link>
           </div>
           <div className="chips">
-            {exams.map((e) => (
+            {baseExams.map((e) => (
               <Link key={e.id} className="chip" href={`/ujian/${e.id}/`}>
                 {e.name}
               </Link>
             ))}
+            <Link className="chip" href="/ujian/">
+              +{exams.length - baseExams.length} level lanjutan
+            </Link>
           </div>
         </div>
       </section>

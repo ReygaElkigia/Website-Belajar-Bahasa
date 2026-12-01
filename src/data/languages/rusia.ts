@@ -136,6 +136,219 @@ datang | приходить | prikhodit'
 kantor | офис | ofis
 sekolah | школа | shkola
 libur | отпуск | otpusk | libur sekolah: каникулы
+musik | музыка | muzyka
+film | фильм | fil'm
+olahraga | спорт | sport
+berenang | плавать | plavat'
+memasak | готовить | gotovit'
+bernyanyi | петь | pet'
+menonton | смотреть | smotret'
+bermain | играть | igrat'
+akhirpekan | выходные | vykhodnyye
+suka | нравиться | nravit'sya | Мне нравится … = Saya suka …
+paspor | паспорт | pasport
+koper | чемодан | chemodan
+pantai | пляж | plyazh
+peta | карта | karta
+pemesanan | бронирование | bronirovaniye
+turis | турист | turist
+oleholeh | сувенир | suvenir
+pemandangan | вид | vid
+pengalaman | опыт | opyt
+mengunjungi | посещать | poseshchat'
+senang | рад | rad | bahagia: счастливый
+sedih | грустный | grustnyy
+marah | сердитый | serdityy
+takut | бояться | boyat'sya | Я боюсь. = Saya takut.
+lelah | усталый | ustalyy | Я устал. = Saya lelah.
+khawatir | волноваться | volnovat'sya | Я волнуюсь. = Saya khawatir.
+menarik | интересный | interesnyy
+membosankan | скучный | skuchnyy
+setuju | соглашаться | soglashat'sya | Я согласен. = Saya setuju.
+pendapat | мнение | mneniye
+dulu | раньше | ran'she
+nanti | потом | potom | juga: позже
+rencana | план | plan
+mimpi | мечта | mechta | mimpi saat tidur: сон
+masadepan | будущее | budushcheye
+pernah | когда-нибудь | kogda-nibud' | Ты когда-нибудь …? = Pernahkah kamu …?
+sudah | уже | uzhe
+belum | ещё не | yeshchyo ne
+mulai | начинать | nachinat'
+selesai | заканчивать | zakanchivat'
+# ---------- B2: karier
+wawancara | собеседование | sobesedovaniye
+gaji | зарплата | zarplata
+rapat | совещание | soveshchaniye | santai: встреча
+tenggat | срок | srok | tenggat akhir: крайний срок
+rekankerja | коллега | kollega
+tanggungjawab | ответственность | otvetstvennost'
+kontrak | договор | dogovor | juga: контракт
+pengalamankerja | опыт работы | opyt raboty
+melamar | подавать заявку | podavat' zayavku | melamar kerja: устраиваться на работу
+mengundurkan | увольняться | uvol'nyat'sya | perfektif: уволиться
+# ---------- B2: media
+berita | новости | novosti
+internet | интернет | internet
+data | данные | dannyye
+privasi | конфиденциальность | konfidentsial'nost' | kehidupan pribadi: частная жизнь
+aplikasi | приложение | prilozheniye
+iklan | реклама | reklama
+sumber | источник | istochnik
+ai | искусственный интеллект | iskusstvennyy intellekt | singkatan: ИИ
+mengunduh | скачивать | skachivat' | perfektif: скачать
+menyebarkan | распространять | rasprostranyat'
+# ---------- B2: lingkungan
+polusi | загрязнение | zagryazneniye
+iklim | изменение климата | izmeneniye klimata
+energi | возобновляемая энергия | vozobnovlyayemaya energiya
+sampah | мусор | musor | resmi: отходы
+penduduk | население | naseleniye
+kebijakan | политика | politika
+sukarelawan | волонтёр | volontyor
+daurulang | перерабатывать | pererabatyvat'
+menghemat | экономить | ekonomit'
+melindungi | защищать | zashchishchat'
+# ---------- B2: diskusi
+namun | однако | odnako
+olehkarena | поэтому | poetomu | resmi: следовательно
+selainitu | кроме того | krome togo
+meskipun | хотя | khotya | resmi: несмотря на то что
+menurutsaya | по-моему | po-moyemu | resmi: на мой взгляд
+sebaliknya | наоборот | naoborot
+alasan | причина | prichina
+kesimpulan | вывод | vyvod
+sudutpandang | точка зрения | tochka zreniya
+membuktikan | доказывать | dokazyvat' | perfektif: доказать
+# ---------- C1: ekonomi
+pasar | рынок | rynok
+investasi | инвестиция | investitsiya | juga: вложение
+inflasi | инфляция | inflyatsiya
+pertumbuhan | рост | rost
+krisis | кризис | krizis
+keuntungan | прибыль | pribyl'
+pajak | налог | nalog
+negosiasi | переговоры | peregovory
+strategi | стратегия | strategiya
+persaingan | конкуренция | konkurentsiya
+# ---------- C1: ilmu
+penelitian | исследование | issledovaniye
+hipotesis | гипотеза | gipoteza
+analisis | анализ | analiz
+bukti | доказательство | dokazatel'stvo
+teori | теория | teoriya
+percobaan | эксперимент | eksperiment | juga: опыт
+metode | метод | metod
+temuan | результаты | rezul'taty | penemuan: открытие
+menyimpulkan | делать вывод | delat' vyvod
+mengutip | цитировать | tsitirovat'
+# ---------- C1: hukum
+pemerintah | правительство | pravitel'stvo
+pemilu | выборы | vybory
+undangundang | закон | zakon
+ham | права человека | prava cheloveka
+pengadilan | суд | sud
+demokrasi | демократия | demokratiya
+kebebasan | свобода | svoboda
+korupsi | коррупция | korruptsiya
+warganegara | гражданин | grazhdanin | perempuan: гражданка
+reformasi | реформа | reforma
+# ---------- C1: budaya
+karyaseni | произведение искусства | proizvedeniye iskusstva
+pameran | выставка | vystavka
+sastra | литература | literatura
+tradisi | традиция | traditsiya
+warisan | культурное наследие | kul'turnoye naslediye
+penonton | зрители | zriteli | bentuk jamak
+kritikus | критик | kritik
+inspirasi | вдохновение | vdokhnoveniye
+keberagaman | разнообразие | raznoobraziye
+ekspresi | выражать | vyrazhat'
+# ---------- C2: abstrak
+kesadaran | сознание | soznaniye
+keadilan | справедливость | spravedlivost'
+identitas | идентичность | identichnost'
+nilai | ценность | tsennost'
+makna | смысл | smysl
+etika | этика | etika
+paradoks | парадокс | paradoks
+prasangka | предрассудок | predrassudok
+kebijaksanaan | мудрость | mudrost'
+keberadaan | бытие | bytiye | juga: существование
+# ---------- C2: formal
+sehubungan | в связи с | v svyazi s | + bentuk instrumental
+denganhormat | Уважаемый господин | uvazhayemyy gospodin | perempuan: Уважаемая госпожа
+demikian | С уважением | s uvazheniyem | penutup surat resmi
+terlampir | прилагается | prilagayetsya | dalam lampiran: в приложении
+sesuai | в соответствии с | v sootvetstvii s
+mempertimbangkan | принимать во внимание | prinimat' vo vnimaniye
+menindaklanjuti | принимать меры по | prinimat' mery po
+mengusulkan | предлагать | predlagat'
+kesepakatan | соглашение | soglasheniye
+delegasi | делегация | delegatsiya
+# ---------- C2: wacana
+menegaskan | утверждать | utverzhdat' | menekankan: подчёркивать
+menyiratkan | намекать | namekat'
+mengakui | признавать | priznavat'
+membantah | опровергать | oprovergat' | menyangkal: отрицать
+menyoroti | освещать | osveshchat' | juga: выделять
+konteks | контекст | kontekst
+nuansa | нюанс | nyuans
+ironi | ирония | ironiya
+retorika | риторика | ritorika
+implikasi | подтекст | podtekst | dampak: последствия
+# ---------- C2: kiasan
+peribahasa | пословица | poslovitsa
+kiasan | образное выражение | obraznoye vyrazheniye
+perumpamaan | сравнение | sravneniye | metafora: метафора
+sindiran | сарказм | sarkazm | sindiran halus: намёк
+pepatah | поговорка | pogovorka
+majas | художественный приём | khudozhestvennyy priyom
+amanat | мораль | moral'
+harfiah | буквальный | bukval'nyy
+tersirat | скрытый | skrytyy
+tersurat | явный | yavnyy
+# ---------- C1: profesi
+diagnosis | диагноз | diagnoz
+gejalapenyakit | симптом | simptom
+resep | рецепт | retsept
+operasi | операция | operatsiya
+pasien | пациент | patsiyent | sehari-hari: больной
+perawat | медсестра | medsestra | laki-laki: медбрат
+daruratmedis | неотложная помощь | neotlozhnaya pomoshch' | ambulans: скорая помощь
+alergi | аллергия | allergiya | alergi terhadap = аллергия на + Akk.
+vaksin | вакцина | vaktsina
+pemulihan | выздоровление | vyzdorovleniye
+perangkatlunak | программное обеспечение | programmnoye obespecheniye | singkatan: ПО
+basisdata | база данных | baza dannykh
+jaringan | сеть | set'
+keamanansiber | кибербезопасность | kiberbezopasnost'
+katasandi | пароль | parol'
+server | сервер | server
+pembaruan | обновление | obnovleniye
+cadangan | резервная копия | rezervnaya kopiya
+komputasiawan | облачные вычисления | oblachnyye vychisleniya
+memprogram | программировать | programmirovat'
+reservasi | бронирование | bronirovaniye
+tamuhotel | гость | gost'
+resepsionis | администратор | administrator | meja depan: ресепшен
+fasilitas | удобства | udobstva
+keluhan | жалоба | zhaloba
+rencanaperjalanan | маршрут | marshrut
+pemanduwisata | экскурсовод | ekskursovod | juga: гид
+paketwisata | турпакет | turpaket | juga: путёвка
+pembatalan | отмена | otmena
+kamarkosong | свободный номер | svobodnyy nomer
+pelanggan | клиент | kliyent | pembeli: покупатель
+produk | продукт | produkt | barang: товар
+penjualan | продажи | prodazhi
+merek | бренд | brend | juga: марка
+promosi | акция | aktsiya | juga: продвижение
+faktur | счёт | schyot | resmi: счёт-фактура
+pengiriman | доставка | dostavka
+sasaran | цель | tsel'
+presentasi | презентация | prezentatsiya
+pangsapasar | доля рынка | dolya rynka
 `,
   phrases: `
 s1 | Как дела? | kak dela?
@@ -181,6 +394,86 @@ c3 | Хорошая погода. | khoroshaya pogoda.
 g1 | Я работаю в офисе. | ya rabotayu v ofise.
 g2 | Я учусь каждый день. | ya uchus' kazhdyy den'.
 g3 | Какое у тебя хобби? | kakoye u tebya khobbi?
+o1 | Я люблю слушать музыку. | ya lyublyu slushat' muzyku.
+o2 | Что ты делаешь на выходных? | chto ty delayesh' na vykhodnykh?
+o3 | Я играю в футбол два раза в неделю. | ya igrayu v futbol dva raza v nedelyu.
+o4 | Давай вместе посмотрим фильм? | davay vmeste posmotrim fil'm?
+j1 | Я забронировал номер на две ночи. | ya zabroniroval nomer na dve nochi. | penutur perempuan: забронировала
+j2 | В прошлом году я ездил на Бали с семьёй. | v proshlom godu ya yezdil na Bali s sem'yoy. | penutur perempuan: ездила
+j3 | Не могли бы вы посоветовать интересное место? | ne mogli by vy posovetovat' interesnoye mesto?
+j4 | Вид красивее, чем я представлял. | vid krasiveye, chem ya predstavlyal. | penutur perempuan: представляла
+e1 | По-моему, эта идея очень хорошая. | po-moyemu, eta ideya ochen' khoroshaya.
+e2 | Я не согласен с тобой. | ya ne soglasen s toboy. | penutur perempuan: согласна
+e3 | Я волнуюсь, потому что завтра у меня экзамен. | ya volnuyus', potomu chto zavtra u menya ekzamen.
+e4 | Фильм интереснее, чем книга. | fil'm interesneye, chem kniga.
+r1 | В детстве я жил в деревне. | v detstve ya zhil v derevne. | penutur perempuan: жила
+r2 | Я никогда не летал на самолёте. | ya nikogda ne letal na samolyote. | penutur perempuan: летала
+r3 | В следующем году я буду учиться за границей. | v sleduyushchem godu ya budu uchit'sya za granitsey.
+r4 | Если будет время, я хочу выучить ещё один язык. | yesli budet vremya, ya khochu vyuchit' yeshchyo odin yazyk.
+kr1 | Я хотел бы подать заявку на эту должность. | ya khotel by podat' zayavku na etu dolzhnost'. | penutur perempuan: хотела бы
+kr2 | Какой срок у этого проекта? | kakoy srok u etogo proyekta?
+kr3 | Не могли бы мы перенести совещание? | ne mogli by my perenesti soveshchaniye?
+kr4 | Я отвечаю за отдел маркетинга. | ya otvechayu za otdel marketinga.
+md1 | Откуда эта новость? | otkuda eta novost'?
+md2 | Не распространяй непроверенную информацию. | ne rasprostranyay neproverennuyu informatsiyu.
+md3 | Это приложение собирает слишком много данных. | eto prilozheniye sobirayet slishkom mnogo dannykh.
+md4 | Искусственный интеллект меняет то, как мы работаем. | iskusstvennyy intellekt menyayet to, kak my rabotayem.
+lg1 | Нам нужно сократить количество пластикового мусора. | nam nuzhno sokratit' kolichestvo plastikovogo musora.
+lg2 | Изменение климата касается всех. | izmeneniye klimata kasayetsya vsekh.
+lg3 | Правительству нужна более разумная энергетическая политика. | pravitel'stvu nuzhna boleye razumnaya energeticheskaya politika.
+lg4 | Я каждый месяц работаю волонтёром. | ya kazhdyy mesyats rabotayu volontyorom.
+ds1 | По-моему, есть и другая причина. | po-moyemu, yest' i drugaya prichina.
+ds2 | И всё же я не согласен. | i vsyo zhe ya ne soglasen.
+ds3 | Поэтому нам нужны доказательства. | poetomu nam nuzhny dokazatel'stva.
+ds4 | Какой вывод можно сделать из этой дискуссии? | kakoy vyvod mozhno sdelat' iz etoy diskussii?
+ek1 | Инфляция в этом году выше, чем ожидалось. | inflyatsiya v etom godu vyshe, chem ozhidalos'.
+ek2 | Компания инвестирует в Юго-Восточную Азию. | kompaniya investiruyet v Yugo-Vostochnuyu Aziyu.
+ek3 | Переговоры заняли больше времени, чем предполагалось. | peregovory zanyali bol'she vremeni, chem predpolagalos'.
+ek4 | Конкуренция на этом рынке очень жёсткая. | konkurentsiya na etom rynke ochen' zhyostkaya.
+il1 | Результаты исследования подтверждают нашу гипотезу. | rezul'taty issledovaniya podtverzhdayut nashu gipotezu.
+il2 | Нам нужно больше доказательств. | nam nuzhno bol'she dokazatel'stv.
+il3 | Метод описан во втором разделе. | metod opisan vo vtorom razdele.
+il4 | Эти результаты необходимо перепроверить. | eti rezul'taty neobkhodimo pereproverit'.
+hk1 | Каждый гражданин имеет право голосовать. | kazhdyy grazhdanin imeyet pravo golosovat'.
+hk2 | Новый закон вызвал много критики. | novyy zakon vyzval mnogo kritiki.
+hk3 | Вчера суд вынес решение по этому делу. | vchera sud vynes resheniye po etomu delu.
+hk4 | Свобода прессы — опора демократии. | svoboda pressy — opora demokratii.
+bd1 | На выставке представлены работы молодых художников. | na vystavke predstavleny raboty molodykh khudozhnikov.
+bd2 | Эта традиция передаётся из поколения в поколение. | eta traditsiya peredayotsya iz pokoleniya v pokoleniye.
+bd3 | Критики высоко оценили этот роман. | kritiki vysoko otsenili etot roman.
+bd4 | Разнообразие — наше богатство. | raznoobraziye — nashe bogatstvo.
+ab1 | В чём, по-твоему, смысл жизни? | v chyom, po-tvoyemu, smysl zhizni?
+ab2 | Справедливость не всегда означает равенство. | spravedlivost' ne vsegda oznachayet ravenstvo.
+ab3 | Наша идентичность формируется опытом. | nasha identichnost' formiruyetsya opytom.
+ab4 | Предрассудки часто рождаются из невежества. | predrassudki chasto rozhdayutsya iz nevezhestva.
+fm1 | Уважаемые господа! Настоящим сообщаем вам следующее. | uvazhayemyye gospoda! nastoyashchim soobshchayem vam sleduyushcheye.
+fm2 | В связи с вашим письмом предлагаем провести встречу. | v svyazi s vashim pis'mom predlagayem provesti vstrechu.
+fm3 | Запрошенные документы прилагаются. | zaproshennyye dokumenty prilagayutsya.
+fm4 | Мы в кратчайшие сроки примем меры по этому соглашению. | my v kratchayshiye sroki primem mery po etomu soglasheniyu.
+wc1 | Автор намекает, что эта политика провалилась. | avtor namekayet, chto eta politika provalilas'.
+wc2 | Сначала нужно рассмотреть контекст. | snachala nuzhno rassmotret' kontekst.
+wc3 | Он признал свою ошибку, но отверг обвинение. | on priznal svoyu oshibku, no otverg obvineniye.
+wc4 | По иронии судьбы это решение создало новые проблемы. | po ironii sud'by eto resheniye sozdalo novyye problemy.
+ks1 | С миру по нитке — голому рубашка. | s miru po nitke — golomu rubashka. | sehelai benang dari tiap orang jadi kemeja bagi yang telanjang
+ks2 | Тут что-то нечисто. | tut chto-to nechisto. | ada sesuatu yang tidak beres
+ks3 | Пустая бочка пуще гремит. | pustaya bochka pushche gremit. | tong kosong lebih nyaring
+ks4 | Что сделано, то сделано. | chto sdelano, to sdelano. | yang sudah terjadi, terjadilah
+kd1 | У вас есть аллергия на какие-нибудь лекарства? | u vas yest' allergiya na kakiye-nibud' lekarstva?
+kd2 | Пациенту нужно пробыть в больнице три дня. | patsiyentu nuzhno probyt' v bol'nitse tri dnya.
+kd3 | Принимайте это лекарство два раза в день после еды. | prinimayte eto lekarstvo dva raza v den' posle yedy.
+kd4 | Результаты анализов будут готовы завтра. | rezul'taty analizov budut gotovy zavtra.
+ti1 | Никому не сообщай свой пароль. | nikomu ne soobshchay svoy parol'.
+ti2 | На сервере идут технические работы. | na servere idut tekhnicheskiye raboty.
+ti3 | Регулярно делай резервные копии данных. | regulyarno delay rezervnyye kopii dannykh.
+ti4 | Это обновление устраняет уязвимость в системе безопасности. | eto obnovleniye ustranyayet uyazvimost' v sisteme bezopasnosti.
+pw1 | Я хотел бы забронировать номер на двоих. | ya khotel by zabronirovat' nomer na dvoikh. | penutur perempuan: хотела бы
+pw2 | Завтрак включён? | zavtrak vklyuchyon?
+pw3 | Приносим извинения за неудобства. | prinosim izvineniya za neudobstva.
+pw4 | Гид заедет за вами в восемь. | gid zayedet za vami v vosem'.
+pm1 | Клиенты — наш главный приоритет. | kliyenty — nash glavnyy prioritet.
+pm2 | В этом месяце продажи выросли на десять процентов. | v etom mesyatse prodazhi vyrosli na desyat' protsentov.
+pm3 | В следующем году мы выпустим новый продукт. | v sleduyushchem godu my vypustim novyy produkt.
+pm4 | Счёт будет отправлен по электронной почте. | schyot budet otpravlen po elektronnoy pochte.
 `,
   alphabet: {
     title: "Alfabet Kiril",

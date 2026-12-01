@@ -10,13 +10,33 @@ export type UnitId =
   | "transportasi"
   | "kesehatan"
   | "cuaca"
-  | "kegiatan";
+  | "kegiatan"
+  | "hobi"
+  | "perjalanan"
+  | "perasaan"
+  | "cerita"
+  | "karier"
+  | "media"
+  | "lingkungan"
+  | "diskusi"
+  | "ekonomi"
+  | "ilmu"
+  | "hukum"
+  | "budaya"
+  | "medis"
+  | "teknologi"
+  | "pariwisata"
+  | "pemasaran"
+  | "abstrak"
+  | "formal"
+  | "wacana"
+  | "kiasan";
 
 export interface Unit {
   id: UnitId;
   title: string;
   summary: string;
-  level: "A1" | "A2";
+  level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 }
 
 export interface Concept {

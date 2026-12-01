@@ -136,6 +136,219 @@ datang | 来 | lái
 kantor | 办公室 | bàngōngshì
 sekolah | 学校 | xuéxiào
 libur | 假期 | jiàqī | berlibur: 放假 (fàngjià)
+musik | 音乐 | yīnyuè
+film | 电影 | diànyǐng
+olahraga | 运动 | yùndòng
+berenang | 游泳 | yóuyǒng
+memasak | 做饭 | zuòfàn
+bernyanyi | 唱歌 | chànggē
+menonton | 看 | kàn
+bermain | 玩 | wán | olahraga: 打 / 踢, alat musik: 弹
+akhirpekan | 周末 | zhōumò
+suka | 喜欢 | xǐhuan
+paspor | 护照 | hùzhào
+koper | 行李箱 | xínglixiāng
+pantai | 海滩 | hǎitān
+peta | 地图 | dìtú
+pemesanan | 预订 | yùdìng
+turis | 游客 | yóukè
+oleholeh | 纪念品 | jìniànpǐn | oleh-oleh makanan khas: 特产 (tèchǎn)
+pemandangan | 风景 | fēngjǐng
+pengalaman | 经验 | jīngyàn | pengalaman yang dialami: 经历 (jīnglì)
+mengunjungi | 参观 | cānguān | mengunjungi orang: 拜访 (bàifǎng)
+senang | 高兴 | gāoxìng
+sedih | 难过 | nánguò | juga 伤心 (shāngxīn)
+marah | 生气 | shēngqì
+takut | 害怕 | hàipà
+lelah | 累 | lèi
+khawatir | 担心 | dānxīn
+menarik | 有意思 | yǒu yìsi | juga 有趣 (yǒuqù)
+membosankan | 无聊 | wúliáo
+setuju | 同意 | tóngyì
+pendapat | 看法 | kànfǎ | juga 意见 (yìjiàn)
+dulu | 以前 | yǐqián
+nanti | 以后 | yǐhòu | sebentar lagi: 等一下
+rencana | 计划 | jìhuà
+mimpi | 梦想 | mèngxiǎng | mimpi saat tidur: 梦 (mèng)
+masadepan | 未来 | wèilái | juga 将来 (jiānglái)
+pernah | 过 | guo | pola: 去过 = pernah pergi
+sudah | 已经 | yǐjīng
+belum | 还没 | hái méi
+mulai | 开始 | kāishǐ
+selesai | 结束 | jiéshù | selesai mengerjakan: 完 (wán)
+# ---------- B2: karier
+wawancara | 面试 | miànshì
+gaji | 工资 | gōngzī | juga: 薪水 (xīnshui)
+rapat | 会议 | huìyì
+tenggat | 截止日期 | jiézhǐ rìqī
+rekankerja | 同事 | tóngshì
+tanggungjawab | 责任 | zérèn
+kontrak | 合同 | hétong
+pengalamankerja | 工作经验 | gōngzuò jīngyàn
+melamar | 申请 | shēnqǐng | melamar kerja: 应聘 (yìngpìn)
+mengundurkan | 辞职 | cízhí
+# ---------- B2: media
+berita | 新闻 | xīnwén
+internet | 互联网 | hùliánwǎng | santai: 网络 (wǎngluò)
+data | 数据 | shùjù
+privasi | 隐私 | yǐnsī
+aplikasi | 应用 | yìngyòng | santai: APP
+iklan | 广告 | guǎnggào
+sumber | 来源 | láiyuán
+ai | 人工智能 | réngōng zhìnéng
+mengunduh | 下载 | xiàzài
+menyebarkan | 传播 | chuánbō
+# ---------- B2: lingkungan
+polusi | 污染 | wūrǎn
+iklim | 气候变化 | qìhòu biànhuà
+energi | 可再生能源 | kě zàishēng néngyuán
+sampah | 垃圾 | lājī
+penduduk | 人口 | rénkǒu | warga: 居民 (jūmín)
+kebijakan | 政策 | zhèngcè
+sukarelawan | 志愿者 | zhìyuànzhě
+daurulang | 回收 | huíshōu | daur ulang: 循环利用
+menghemat | 节约 | jiéyuē
+melindungi | 保护 | bǎohù
+# ---------- B2: diskusi
+namun | 然而 | rán'ér | santai: 但是
+olehkarena | 因此 | yīncǐ
+selainitu | 此外 | cǐwài | juga: 而且
+meskipun | 尽管 | jǐnguǎn | santai: 虽然
+menurutsaya | 在我看来 | zài wǒ kànlái
+sebaliknya | 相反 | xiāngfǎn
+alasan | 理由 | lǐyóu | juga: 原因 (sebab)
+kesimpulan | 结论 | jiélùn
+sudutpandang | 观点 | guāndiǎn | juga: 角度
+membuktikan | 证明 | zhèngmíng
+# ---------- C1: ekonomi
+pasar | 市场 | shìchǎng
+investasi | 投资 | tóuzī
+inflasi | 通货膨胀 | tōnghuò péngzhàng | singkat: 通胀
+pertumbuhan | 增长 | zēngzhǎng
+krisis | 危机 | wēijī
+keuntungan | 利润 | lìrùn
+pajak | 税 | shuì | pajak penghasilan: 所得税
+negosiasi | 谈判 | tánpàn
+strategi | 战略 | zhànlüè | juga: 策略 (cèlüè)
+persaingan | 竞争 | jìngzhēng
+# ---------- C1: ilmu
+penelitian | 研究 | yánjiū
+hipotesis | 假设 | jiǎshè
+analisis | 分析 | fēnxī
+bukti | 证据 | zhèngjù
+teori | 理论 | lǐlùn
+percobaan | 实验 | shíyàn
+metode | 方法 | fāngfǎ
+temuan | 发现 | fāxiàn | juga: 研究结果
+menyimpulkan | 得出结论 | déchū jiélùn
+mengutip | 引用 | yǐnyòng
+# ---------- C1: hukum
+pemerintah | 政府 | zhèngfǔ
+pemilu | 选举 | xuǎnjǔ
+undangundang | 法律 | fǎlǜ
+ham | 人权 | rénquán
+pengadilan | 法院 | fǎyuàn
+demokrasi | 民主 | mínzhǔ
+kebebasan | 自由 | zìyóu
+korupsi | 腐败 | fǔbài
+warganegara | 公民 | gōngmín
+reformasi | 改革 | gǎigé
+# ---------- C1: budaya
+karyaseni | 艺术作品 | yìshù zuòpǐn
+pameran | 展览 | zhǎnlǎn
+sastra | 文学 | wénxué
+tradisi | 传统 | chuántǒng
+warisan | 文化遗产 | wénhuà yíchǎn
+penonton | 观众 | guānzhòng
+kritikus | 评论家 | pínglùnjiā
+inspirasi | 灵感 | línggǎn
+keberagaman | 多样性 | duōyàngxìng
+ekspresi | 表达 | biǎodá
+# ---------- C2: abstrak
+kesadaran | 意识 | yìshí
+keadilan | 正义 | zhèngyì | kewajaran: 公平
+identitas | 身份认同 | shēnfèn rèntóng
+nilai | 价值观 | jiàzhíguān
+makna | 意义 | yìyì
+etika | 伦理 | lúnlǐ
+paradoks | 悖论 | bèilùn
+prasangka | 偏见 | piānjiàn
+kebijaksanaan | 智慧 | zhìhuì
+keberadaan | 存在 | cúnzài
+# ---------- C2: formal
+sehubungan | 关于 | guānyú | resmi: 就……事宜
+denganhormat | 尊敬的 | zūnjìng de | pembuka: 尊敬的……先生/女士
+demikian | 此致敬礼 | cǐzhì jìnglǐ | penutup surat resmi
+terlampir | 附件 | fùjiàn | 详见附件 = rincian terlampir
+sesuai | 根据 | gēnjù | juga: 按照
+mempertimbangkan | 考虑 | kǎolǜ
+menindaklanjuti | 跟进 | gēnjìn
+mengusulkan | 提议 | tíyì | juga: 建议
+kesepakatan | 协议 | xiéyì
+delegasi | 代表团 | dàibiǎotuán
+# ---------- C2: wacana
+menegaskan | 强调 | qiángdiào
+menyiratkan | 暗示 | ànshì
+mengakui | 承认 | chéngrèn
+membantah | 反驳 | fǎnbó | menyangkal: 否认
+menyoroti | 凸显 | tūxiǎn
+konteks | 语境 | yǔjìng | juga: 背景
+nuansa | 细微差别 | xìwēi chābié
+ironi | 讽刺 | fěngcì
+retorika | 修辞 | xiūcí
+implikasi | 含义 | hányì | dampak: 影响
+# ---------- C2: kiasan
+peribahasa | 谚语 | yànyǔ
+kiasan | 比喻 | bǐyù
+perumpamaan | 明喻 | míngyù | metafora: 暗喻
+sindiran | 挖苦 | wāku | satire: 讽刺
+pepatah | 格言 | géyán
+majas | 修辞手法 | xiūcí shǒufǎ
+amanat | 寓意 | yùyì
+harfiah | 字面上的 | zìmiàn shang de
+tersirat | 隐含的 | yǐnhán de
+tersurat | 明确的 | míngquè de
+# ---------- C1: profesi
+diagnosis | 诊断 | zhěnduàn
+gejalapenyakit | 症状 | zhèngzhuàng
+resep | 处方 | chǔfāng
+operasi | 手术 | shǒushù
+pasien | 病人 | bìngrén | resmi: 患者 (huànzhě)
+perawat | 护士 | hùshi
+daruratmedis | 急诊 | jízhěn | UGD: 急诊室
+alergi | 过敏 | guòmǐn
+vaksin | 疫苗 | yìmiáo
+pemulihan | 康复 | kāngfù
+perangkatlunak | 软件 | ruǎnjiàn
+basisdata | 数据库 | shùjùkù
+jaringan | 网络 | wǎngluò
+keamanansiber | 网络安全 | wǎngluò ānquán
+katasandi | 密码 | mìmǎ
+server | 服务器 | fúwùqì
+pembaruan | 更新 | gēngxīn
+cadangan | 备份 | bèifèn
+komputasiawan | 云计算 | yún jìsuàn
+memprogram | 编程 | biānchéng
+reservasi | 预订 | yùdìng
+tamuhotel | 住客 | zhùkè | juga: 客人
+resepsionis | 前台接待 | qiántái jiēdài
+fasilitas | 设施 | shèshī
+keluhan | 投诉 | tóusù
+rencanaperjalanan | 行程 | xíngchéng
+pemanduwisata | 导游 | dǎoyóu
+paketwisata | 跟团游 | gēntuányóu | juga: 旅游套餐
+pembatalan | 取消 | qǔxiāo
+kamarkosong | 空房 | kòngfáng
+pelanggan | 客户 | kèhù | juga: 顾客
+produk | 产品 | chǎnpǐn
+penjualan | 销售 | xiāoshòu | omzet: 销售额
+merek | 品牌 | pǐnpái
+promosi | 促销 | cùxiāo
+faktur | 发票 | fāpiào
+pengiriman | 配送 | pèisòng | juga: 发货
+sasaran | 目标 | mùbiāo
+presentasi | 演示 | yǎnshì | juga: 汇报
+pangsapasar | 市场份额 | shìchǎng fèn'é
 `,
   phrases: `
 s1 | 你好吗？ | nǐ hǎo ma?
@@ -181,6 +394,86 @@ c3 | 天气很好。 | tiānqì hěn hǎo.
 g1 | 我在办公室工作。 | wǒ zài bàngōngshì gōngzuò.
 g2 | 我每天学习。 | wǒ měitiān xuéxí.
 g3 | 你的爱好是什么？ | nǐ de àihào shì shénme?
+o1 | 我喜欢听音乐。 | wǒ xǐhuan tīng yīnyuè.
+o2 | 你周末做什么？ | nǐ zhōumò zuò shénme?
+o3 | 我每周踢两次足球。 | wǒ měi zhōu tī liǎng cì zúqiú.
+o4 | 要不要一起去看电影？ | yào bu yào yìqǐ qù kàn diànyǐng?
+j1 | 我已经预订了两个晚上的房间。 | wǒ yǐjīng yùdìng le liǎng ge wǎnshang de fángjiān.
+j2 | 去年我和家人去了巴厘岛。 | qùnián wǒ hé jiārén qù le Bālídǎo.
+j3 | 你能推荐一个有意思的地方吗？ | nǐ néng tuījiàn yí ge yǒu yìsi de dìfang ma?
+j4 | 这里的风景比我想象的还要美。 | zhèlǐ de fēngjǐng bǐ wǒ xiǎngxiàng de hái yào měi.
+e1 | 我觉得这个主意很好。 | wǒ juéde zhège zhǔyi hěn hǎo. | 我觉得 = menurut saya
+e2 | 我不同意你的看法。 | wǒ bù tóngyì nǐ de kànfǎ.
+e3 | 明天有考试，所以我很担心。 | míngtiān yǒu kǎoshì, suǒyǐ wǒ hěn dānxīn.
+e4 | 这部电影比原著更有意思。 | zhè bù diànyǐng bǐ yuánzhù gèng yǒu yìsi. | 原著 = buku aslinya
+r1 | 我小时候住在农村。 | wǒ xiǎoshíhou zhù zài nóngcūn.
+r2 | 我从来没坐过飞机。 | wǒ cónglái méi zuò guo fēijī.
+r3 | 明年我要去国外留学。 | míngnián wǒ yào qù guówài liúxué.
+r4 | 如果有时间，我想学另一种语言。 | rúguǒ yǒu shíjiān, wǒ xiǎng xué lìng yì zhǒng yǔyán.
+kr1 | 我想申请这个职位。 | wǒ xiǎng shēnqǐng zhège zhíwèi.
+kr2 | 这个项目的截止日期是什么时候？ | zhège xiàngmù de jiézhǐ rìqī shì shénme shíhou?
+kr3 | 我们可以把会议改个时间吗？ | wǒmen kěyǐ bǎ huìyì gǎi ge shíjiān ma?
+kr4 | 我负责市场营销团队。 | wǒ fùzé shìchǎng yíngxiāo tuánduì.
+md1 | 这条新闻的来源是哪里？ | zhè tiáo xīnwén de láiyuán shì nǎlǐ?
+md2 | 不要传播未经核实的信息。 | bú yào chuánbō wèi jīng héshí de xìnxī.
+md3 | 这个应用收集了太多数据。 | zhège yìngyòng shōují le tài duō shùjù.
+md4 | 人工智能正在改变我们的工作方式。 | réngōng zhìnéng zhèngzài gǎibiàn wǒmen de gōngzuò fāngshì.
+lg1 | 我们必须减少塑料垃圾。 | wǒmen bìxū jiǎnshǎo sùliào lājī.
+lg2 | 气候变化影响着每一个人。 | qìhòu biànhuà yǐngxiǎng zhe měi yí ge rén.
+lg3 | 政府需要更好的能源政策。 | zhèngfǔ xūyào gèng hǎo de néngyuán zhèngcè.
+lg4 | 我每个月都做志愿者。 | wǒ měi ge yuè dōu zuò zhìyuànzhě.
+ds1 | 在我看来，还有别的理由。 | zài wǒ kànlái, hái yǒu bié de lǐyóu.
+ds2 | 尽管如此，我还是不同意。 | jǐnguǎn rúcǐ, wǒ háishi bù tóngyì.
+ds3 | 因此，我们需要证据。 | yīncǐ, wǒmen xūyào zhèngjù.
+ds4 | 这次讨论的结论是什么？ | zhè cì tǎolùn de jiélùn shì shénme?
+ek1 | 今年的通货膨胀比预期更高。 | jīnnián de tōnghuò péngzhàng bǐ yùqī gèng gāo.
+ek2 | 那家公司正在东南亚投资。 | nà jiā gōngsī zhèngzài Dōngnányà tóuzī.
+ek3 | 谈判比预想的时间更长。 | tánpàn bǐ yùxiǎng de shíjiān gèng cháng.
+ek4 | 这个市场的竞争非常激烈。 | zhège shìchǎng de jìngzhēng fēicháng jīliè.
+il1 | 这项研究的结果支持了我们的假设。 | zhè xiàng yánjiū de jiéguǒ zhīchí le wǒmen de jiǎshè.
+il2 | 我们需要更多的证据。 | wǒmen xūyào gèng duō de zhèngjù.
+il3 | 研究方法在第二部分有详细说明。 | yánjiū fāngfǎ zài dì-èr bùfen yǒu xiángxì shuōmíng.
+il4 | 这些发现需要重新审视。 | zhèxiē fāxiàn xūyào chóngxīn shěnshì.
+hk1 | 每个公民都有选举权。 | měi ge gōngmín dōu yǒu xuǎnjǔquán.
+hk2 | 这部新法律受到了很多批评。 | zhè bù xīn fǎlǜ shòudào le hěn duō pīpíng.
+hk3 | 法院昨天对此案作出了判决。 | fǎyuàn zuótiān duì cǐ àn zuòchū le pànjué.
+hk4 | 新闻自由是民主的支柱。 | xīnwén zìyóu shì mínzhǔ de zhīzhù.
+bd1 | 这次展览展出了年轻艺术家的作品。 | zhè cì zhǎnlǎn zhǎnchū le niánqīng yìshùjiā de zuòpǐn.
+bd2 | 这个传统世世代代流传下来。 | zhège chuántǒng shìshìdàidài liúchuán xiàlái.
+bd3 | 评论家们对那部小说赞不绝口。 | pínglùnjiāmen duì nà bù xiǎoshuō zàn bù jué kǒu.
+bd4 | 多样性是我们的财富。 | duōyàngxìng shì wǒmen de cáifù.
+ab1 | 你认为人生的意义是什么？ | nǐ rènwéi rénshēng de yìyì shì shénme?
+ab2 | 公正并不总是意味着平等。 | gōngzhèng bìng bù zǒngshì yìwèizhe píngděng.
+ab3 | 我们的身份认同是由经历塑造的。 | wǒmen de shēnfèn rèntóng shì yóu jīnglì sùzào de.
+ab4 | 偏见往往源于无知。 | piānjiàn wǎngwǎng yuányú wúzhī.
+fm1 | 尊敬的先生/女士：现将有关事项通知如下。 | zūnjìng de xiānsheng/nǚshì: xiàn jiāng yǒuguān shìxiàng tōngzhī rúxià.
+fm2 | 关于您的来信，我们提议召开一次会议。 | guānyú nín de láixìn, wǒmen tíyì zhàokāi yí cì huìyì.
+fm3 | 所需文件已作为附件发送。 | suǒ xū wénjiàn yǐ zuòwéi fùjiàn fāsòng.
+fm4 | 我们将尽快跟进此项协议。 | wǒmen jiāng jǐnkuài gēnjìn cǐ xiàng xiéyì.
+wc1 | 作者暗示这项政策已经失败。 | zuòzhě ànshì zhè xiàng zhèngcè yǐjīng shībài.
+wc2 | 我们首先要看语境。 | wǒmen shǒuxiān yào kàn yǔjìng.
+wc3 | 他承认了错误，但反驳了那项指控。 | tā chéngrèn le cuòwù, dàn fǎnbó le nà xiàng zhǐkòng.
+wc4 | 讽刺的是，那个解决办法反而带来了新问题。 | fěngcì de shì, nàge jiějué bànfǎ fǎn'ér dàilái le xīn wèntí.
+ks1 | 积少成多。 | jī shǎo chéng duō. | yang sedikit dikumpulkan jadi banyak
+ks2 | 醉翁之意不在酒。 | zuìwēng zhī yì bú zài jiǔ. | maksud si pemabuk tua bukan pada araknya
+ks3 | 满瓶不响，半瓶叮当。 | mǎn píng bù xiǎng, bàn píng dīngdāng. | botol penuh tak berbunyi, setengah isi berdenting
+ks4 | 覆水难收。 | fù shuǐ nán shōu. | air yang tumpah sulit dikumpulkan
+kd1 | 您对什么药物过敏吗？ | nín duì shénme yàowù guòmǐn ma?
+kd2 | 病人需要住院三天。 | bìngrén xūyào zhùyuàn sān tiān.
+kd3 | 这种药每天吃两次，饭后服用。 | zhè zhǒng yào měitiān chī liǎng cì, fàn hòu fúyòng.
+kd4 | 检查结果明天出来。 | jiǎnchá jiéguǒ míngtiān chūlái.
+ti1 | 不要把密码告诉任何人。 | bú yào bǎ mìmǎ gàosu rènhé rén.
+ti2 | 服务器正在维护中。 | fúwùqì zhèngzài wéihù zhōng.
+ti3 | 请定期备份数据。 | qǐng dìngqī bèifèn shùjù.
+ti4 | 这次更新修复了一个安全漏洞。 | zhè cì gēngxīn xiūfù le yí ge ānquán lòudòng.
+pw1 | 我想预订一间双人房。 | wǒ xiǎng yùdìng yì jiān shuāngrénfáng.
+pw2 | 含早餐吗？ | hán zǎocān ma?
+pw3 | 给您带来不便，非常抱歉。 | gěi nín dàilái búbiàn, fēicháng bàoqiàn.
+pw4 | 导游八点来接您。 | dǎoyóu bā diǎn lái jiē nín.
+pm1 | 客户永远是我们的第一位。 | kèhù yǒngyuǎn shì wǒmen de dì-yī wèi.
+pm2 | 这个月的销售额增长了百分之十。 | zhège yuè de xiāoshòu'é zēngzhǎng le bǎi fēn zhī shí.
+pm3 | 我们明年将推出新产品。 | wǒmen míngnián jiāng tuīchū xīn chǎnpǐn.
+pm4 | 发票会通过电子邮件发送。 | fāpiào huì tōngguò diànzǐ yóujiàn fāsòng.
 `,
   alphabet: {
     title: "Pinyin, nada, dan karakter",
