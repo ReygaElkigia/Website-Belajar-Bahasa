@@ -8,6 +8,9 @@ import { PageHero, Themed } from "@/components/anime/Themed";
 
 export const dynamicParams = false;
 
+/** Bahasa beraksara non-Latin yang punya halaman latihan menulis huruf. */
+const WRITE = new Set(["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"]);
+
 export function generateStaticParams() {
   return languages.map((l) => ({ slug: l.slug }));
 }
@@ -38,6 +41,13 @@ export default async function AlphabetPage({ params }: { params: Promise<{ slug:
           <h1>{l.alphabet.title}</h1>
           <p className="lead">{l.alphabet.intro}</p>
           <p className="small muted">Ketuk setiap huruf untuk mendengar bunyinya.</p>
+          {WRITE.has(l.slug) && (
+            <div className="btn-row">
+              <Link className="btn btn-primary" href={`/bahasa/${l.slug}/huruf/tulis/`}>
+                Latihan menulis dan urutan goresan
+              </Link>
+            </div>
+          )}
           <VoiceNotice tts={l.tts} name={l.name} />
         </div>
       </PageHero>

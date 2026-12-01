@@ -44,6 +44,11 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
             Enam tugas menulis bahasa {l.name}, satu untuk tiap level: dari memperkenalkan diri di A1 sampai esai reflektif di C2. Tulis
             jawaban Anda dulu, lalu bandingkan dengan contoh dan nilai sendiri dengan daftar periksa.
           </p>
+          {["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"].includes(l.slug) && (
+            <p className="small">
+              Belum lancar menulis hurufnya? Mulai dari <Link href={`/bahasa/${l.slug}/huruf/tulis/`}>latihan menulis huruf dengan urutan goresan</Link>.
+            </p>
+          )}
         </div>
       </PageHero>
 

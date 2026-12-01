@@ -6707,3 +6707,384 @@ img.scene-video {
     align-items: flex-start;
   }
 }
+
+/* ---------- Latihan menulis huruf (urutan goresan) ---------- */
+.sp {
+  display: grid;
+  gap: 18px;
+}
+
+.sp-note {
+  margin: 0;
+}
+
+.sp-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sp-select select {
+  padding: 8px 12px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+}
+
+.sp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sp-tile {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 4px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--sheet);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: var(--hard-sm);
+  transition: transform 140ms var(--ease);
+}
+
+.sp-tile:hover {
+  transform: translateY(-2px);
+}
+
+.sp-tile[aria-pressed="true"] {
+  background: var(--pen);
+  color: var(--on-pen, #fff);
+}
+
+.sp-tile-char {
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.sp-tile-roman {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.75;
+}
+
+.sp-panel {
+  display: grid;
+  gap: 20px;
+}
+
+.sp-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.sp-big {
+  flex: none;
+  width: min(300px, 100%);
+  aspect-ratio: 1;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+  overflow: hidden;
+}
+
+.sp-side {
+  flex: 1 1 240px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.sp-char {
+  margin: 0;
+  font-size: 56px;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.sp-char-roman {
+  margin-left: 12px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+
+.sp-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.sp-guide {
+  fill: none;
+  stroke: var(--rule-strong);
+  stroke-width: 0.6%;
+  stroke-dasharray: 2% 2%;
+  vector-effect: non-scaling-stroke;
+}
+
+.sp-svg .sp-guide {
+  stroke-width: 1;
+}
+
+.sp-svg .sp-guide-main {
+  stroke: color-mix(in srgb, var(--pen) 45%, var(--rule-strong));
+  stroke-dasharray: none;
+}
+
+.sp-shadow path {
+  fill: color-mix(in srgb, var(--ink) 10%, transparent);
+}
+
+.sp-shadow-line path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 10%, transparent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sp-line,
+.sp-line-now,
+.sp-ink {
+  fill: none;
+  stroke: var(--ink);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sp-line-now {
+  stroke: var(--pen);
+}
+
+.sp-fill {
+  fill: var(--ink);
+}
+
+.sp-fill-now {
+  fill: var(--pen);
+}
+
+.sp-ink,
+.sp-ink-median {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: sp-draw linear forwards;
+}
+
+.sp-ink-median {
+  fill: none;
+  stroke: var(--ink);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@keyframes sp-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.sp-num circle {
+  fill: var(--margin, #e0445b);
+}
+
+.sp-num text {
+  fill: #fff;
+  font-family: var(--font-sans);
+  font-weight: 800;
+}
+
+.sp-animate .sp-num {
+  opacity: 0;
+  animation: sp-num-in 200ms ease forwards;
+}
+
+@keyframes sp-num-in {
+  to {
+    opacity: 1;
+  }
+}
+
+.sp-ghost .sp-line,
+.sp-ghost .sp-shadow-line path {
+  stroke: color-mix(in srgb, var(--ink) 16%, transparent);
+}
+
+.sp-ghost .sp-fill,
+.sp-ghost .sp-shadow path {
+  fill: color-mix(in srgb, var(--ink) 16%, transparent);
+}
+
+.sp-font {
+  font-size: 64px;
+  fill: var(--ink);
+}
+
+.sp-ghost .sp-font {
+  fill: color-mix(in srgb, var(--ink) 18%, transparent);
+}
+
+.sp-frames {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sp-frames li {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  width: 62px;
+}
+
+.sp-frames .sp-svg {
+  width: 62px;
+  height: 62px;
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 10px;
+  background: var(--sheet);
+}
+
+.sp-frames span {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+
+.sp-h {
+  margin: 0;
+  font-size: 18px;
+}
+
+.sp-row {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.sp-cell {
+  position: relative;
+  aspect-ratio: 1;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background: var(--sheet);
+  overflow: hidden;
+}
+
+.sp-write canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+  color: var(--pen-strong);
+}
+
+@media (max-width: 640px) {
+  .sp-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .sp-big {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-ink,
+  .sp-ink-median {
+    animation-duration: 1ms !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* Lembar latihan untuk dicetak */
+.sp-print {
+  display: none;
+}
+
+@media print {
+  /* Lembar latihan dipasang langsung di <body>; selebihnya disembunyikan saat dicetak. */
+  body:has(> .sp-print) > :not(.sp-print) {
+    display: none !important;
+  }
+  body:has(> .sp-print) {
+    background: #fff !important;
+  }
+  .sp-print {
+    display: block;
+    width: 100%;
+    color: #000;
+    background: #fff;
+  }
+  .sp-print h1 {
+    font-size: 16pt;
+    margin: 0 0 4pt;
+  }
+  .sp-print p {
+    font-size: 10pt;
+    margin: 0 0 10pt;
+  }
+  .sp-print-row {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 0;
+    break-inside: avoid;
+  }
+  .sp-print .sp-cell {
+    border: 0.6pt solid #888;
+    border-radius: 0;
+    background: #fff;
+  }
+  .sp-print .sp-line,
+  .sp-print .sp-ink {
+    stroke: #000;
+  }
+  .sp-print .sp-fill {
+    fill: #000;
+  }
+  .sp-print .sp-guide {
+    stroke: #bbb;
+  }
+  .sp-print .sp-font {
+    fill: #000;
+  }
+  .sp-print .sp-ghost .sp-line,
+  .sp-print .sp-ghost .sp-shadow-line path {
+    stroke: #c9c9c9;
+  }
+  .sp-print .sp-ghost .sp-fill,
+  .sp-print .sp-ghost .sp-shadow path,
+  .sp-print .sp-ghost .sp-font {
+    fill: #c9c9c9;
+  }
+  .sp-print .sp-full .sp-shadow path,
+  .sp-print .sp-full .sp-shadow-line path {
+    fill: none;
+    stroke: none;
+  }
+}
+
+.sp-rules {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 20px;
+}

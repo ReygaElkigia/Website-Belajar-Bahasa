@@ -29,7 +29,7 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
   const items = [
     { href: `${base}jalur/`, label: "Jalur", icon: Route, on: rest === "jalur" || rest === "pelajaran" },
     { href: base, label: "Tentang", icon: Compass, on: rest === "" },
-    { href: `${base}huruf/`, label: "Huruf", icon: Type, on: rest === "huruf" },
+    { href: `${base}huruf/`, label: "Huruf", icon: Type, on: rest === "huruf" || rest.startsWith("huruf/") },
     ...(lang.slug === "jepang" ? [{ href: `${base}kanji/`, label: "Kanji", icon: Brush, on: rest === "kanji" || rest.startsWith("kanji/") }] : []),
     { href: `${base}${units[0].id}/`, label: "Unit", icon: ListOrdered, on: unitIdx >= 0 },
     { href: `${base}bacaan/`, label: "Bacaan", icon: BookOpenText, on: rest === "bacaan" },

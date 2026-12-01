@@ -141,6 +141,44 @@ export default function CreditsPage() {
           </section>
 
           <section>
+            <h2 style={{ marginBottom: 8 }}>Urutan goresan huruf</h2>
+            <p className="muted" style={{ marginBottom: 12 }}>
+              Data urutan goresan di halaman latihan menulis huruf. Berkas data turunannya ada di folder <code>/strokes/</code> situs ini, beserta
+              teks lisensinya.
+            </p>
+            <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
+              <li>
+                Hiragana dan katakana:{" "}
+                <a href="https://kanjivg.tagaini.net" target="_blank" rel="noreferrer">
+                  KanjiVG
+                </a>{" "}
+                oleh Ulrich Apel <span className="muted small">(CC BY-SA 3.0; data turunan dibagikan dengan lisensi yang sama)</span>
+              </li>
+              <li>
+                Hangul:{" "}
+                <a href="https://github.com/mirodn/hangul-writer" target="_blank" rel="noreferrer">
+                  Hangul Writer
+                </a>{" "}
+                oleh Miro, berdasarkan Hanzi Writer oleh David Chanin <span className="muted small">(MIT;{" "}
+                <a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/strokes/LICENSE-hangul-writer.txt`}>teks lisensi</a>)</span>
+              </li>
+              <li>
+                Hanzi:{" "}
+                <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">
+                  Make Me a Hanzi
+                </a>{" "}
+                melalui{" "}
+                <a href="https://github.com/chanind/hanzi-writer-data" target="_blank" rel="noreferrer">
+                  hanzi-writer-data
+                </a>
+                , berasal dari fon Arphic <span className="muted small">(Arphic Public License;{" "}
+                <a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/strokes/LICENSE-hanzi-arphic.txt`}>teks lisensi</a>)</span>
+              </li>
+              <li>Huruf Kiril cetak: disusun oleh Tutur.</li>
+            </ul>
+          </section>
+
+          <section>
             <h2 style={{ marginBottom: 8 }}>Video</h2>
             <p className="muted" style={{ marginBottom: 12 }}>
               Video diputar langsung dari YouTube dan tetap milik kanalnya masing-masing.
