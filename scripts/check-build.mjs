@@ -1,0 +1,103 @@
+// Uji asap hasil build (folder out/). Tanpa dependensi tambahan, berjalan di CI
+// sebelum deploy dan di setiap pull request.
+//
+// Memeriksa: halaman-halaman penting ada dan berisi penanda yang diharapkan,
+// setiap bahasa punya halaman intinya, dan semua berkas data JSON valid.
+// Pemakaian: node scripts/check-build.mjs [folder-out]
+import fs from "node:fs";
+import path from "node:path";
+
+const out = path.resolve(process.argv[2] ?? "out");
+const errors = [];
+const fail = (msg) => errors.push(msg);
+const read = (rel) => {
+  const f = path.join(out, rel);
+  if (!fs.existsSync(f)) {
+    fail(`hilang: ${rel}`);
+    return "";
+  }
+  return fs.readFileSync(f, "utf8");
+};
+
+if (!fs.existsSync(out)) {
+  console.error(`Folder ${out} tidak ada. Jalankan "npm run build" dulu.`);
+  process.exit(1);
+}
+
+// Halaman umum: [jalur, penanda teks yang wajib ada]
+const pages = [
+  ["index.html", "Belajar bahasa dunia"],
+  ["bahasa/index.html", "Semua bahasa"],
+  ["kamus/index.html", "Kamus"],
+  ["latihan/index.html", "Kartu hafalan"],
+  ["ujian/index.html", "Ujian"],
+  ["video/index.html", "Video"],
+  ["progres/index.html", "Progres"],
+  ["kredit/index.html", "Kredit"],
+  ["offline/index.html", "<html"],
+  ["404.html", "<html"],
+];
+for (const [rel, marker] of pages) {
+  const html = read(rel);
+  if (html && !html.includes(marker)) fail(`${rel}: penanda "${marker}" tidak ditemukan`);
+}
+
+// Tautan Beranda harus ada di setiap halaman isi (navigasi atas).
+for (const rel of ["index.html", "kamus/index.html", "bahasa/jepang/index.html", "bahasa/jepang/salam/index.html"]) {
+  const html = read(rel);
+  if (html && !html.includes(">Beranda</a>")) fail(`${rel}: tautan Beranda tidak ada`);
+  if (html && !html.includes(`rel="canonical"`)) fail(`${rel}: tag canonical tidak ada`);
+}
+
+// Setiap bahasa: halaman inti, kalimat nyata, dan kosakata.
+const langs = fs.existsSync(path.join(out, "bahasa"))
+  ? fs.readdirSync(path.join(out, "bahasa")).filter((d) => !d.startsWith("__") && fs.statSync(path.join(out, "bahasa", d)).isDirectory())
+  : [];
+if (langs.length < 12) fail(`hanya ${langs.length} bahasa di out/bahasa (harus 12)`);
+for (const slug of langs) {
+  for (const sub of ["", "jalur/", "huruf/", "bacaan/", "kalimat/", "salam/"]) read(`bahasa/${slug}/${sub}index.html`);
+}
+
+// Semua berkas data JSON harus valid dan tidak kosong.
+let jsonCount = 0;
+for (const dir of ["kalimat", "data/kosakata", "audio", "speech"]) {
+  const d = path.join(out, dir);
+  if (!fs.existsSync(d)) continue;
+  for (const f of fs.readdirSync(d).filter((x) => x.endsWith(".json"))) {
+    jsonCount++;
+    try {
+      const v = JSON.parse(fs.readFileSync(path.join(d, f), "utf8"));
+      if (!v || typeof v !== "object" || !Object.keys(v).length) fail(`${dir}/${f}: kosong`);
+    } catch (e) {
+      fail(`${dir}/${f}: JSON tidak valid (${e.message})`);
+    }
+  }
+}
+for (const slug of langs) {
+  const k = path.join(out, "kalimat", `${slug}.json`);
+  if (fs.existsSync(path.join(out, "kalimat")) && !fs.existsSync(k)) fail(`kalimat/${slug}.json hilang`);
+}
+
+// Service worker dan manifest offline.
+const sw = read("sw.js");
+if (sw.includes("__BUILD__")) fail("sw.js: versi build belum diisi (postbuild tidak berjalan?)");
+const manifest = read("offline-manifest.json");
+if (manifest) {
+  try {
+    const m = JSON.parse(manifest);
+    if (Object.keys(m.languages ?? {}).length < 12) fail("offline-manifest.json: kurang dari 12 bahasa");
+  } catch {
+    fail("offline-manifest.json: JSON tidak valid");
+  }
+}
+
+const htmlCount = (function count(d) {
+  return fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : e.name.endsWith(".html") ? 1 : 0), 0);
+})(out);
+
+if (errors.length) {
+  console.error(`Uji asap GAGAL (${errors.length} masalah):`);
+  for (const e of errors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+console.log(`Uji asap lolos: ${htmlCount} halaman HTML, ${langs.length} bahasa, ${jsonCount} berkas data JSON.`);
