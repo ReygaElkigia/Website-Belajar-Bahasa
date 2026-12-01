@@ -57,6 +57,12 @@ function mountain(cx: number, peakY: number, half: number, baseY = H) {
   return `M${cx - half} ${baseY} L${cx - half * 0.12} ${peakY + 18} Q${cx} ${peakY - 6} ${cx + half * 0.12} ${peakY + 18} L${cx + half} ${baseY} Z`;
 }
 
+/**
+ * Kepadatan jendela gedung. Kartu kecil memakai lebih sedikit jendela: tidak
+ * terlihat bedanya, tetapi jumlah elemen SVG turun banyak.
+ */
+let windowChance = 0.38;
+
 function buildings(x0: number, x1: number, base: number, minH: number, maxH: number, seed: number, fill: string, windows?: string) {
   const r = rng(seed);
   const out: ReactNode[] = [];
@@ -69,7 +75,7 @@ function buildings(x0: number, x1: number, base: number, minH: number, maxH: num
     if (windows) {
       for (let wy = base - h + 12; wy < base - 14; wy += 18) {
         for (let wx = x + 7; wx < x + w - 8; wx += 13) {
-          if (r() > 0.62) out.push(<rect key={`w${k}-${wx}-${wy}`} x={wx} y={wy} width={5} height={7} fill={windows} opacity={0.55 + r() * 0.45} />);
+          if (r() < windowChance) out.push(<rect key={`w${k}-${wx}-${wy}`} x={wx} y={wy} width={5} height={7} fill={windows} opacity={0.55 + r() * 0.45} />);
         }
       }
     }
@@ -431,7 +437,7 @@ function sceneLayers(t: AnimeTheme): Layers {
                 <path d="M-34 60 L-22 -70 L22 -70 L34 60 Z" fill={mid} />
                 <path d="M-28 -70 L0 -100 L28 -70 Z" fill={mid} />
                 <rect x={-8} y={10} width={16} height={30} rx={8} fill={pop} opacity={0.5} />
-                <g className="spin" style={{ animationDuration: `${8 + i * 3}s` }}>
+                <g transform={`rotate(${12 + i * 25})`}>
                   {[0, 90, 180, 270].map((a) => (
                     <g key={a} transform={`rotate(${a})`}>
                       <rect x={-3} y={-150} width={6} height={150} fill={mid} />
@@ -590,12 +596,10 @@ function sceneLayers(t: AnimeTheme): Layers {
 /* ---------- Penyusunan pemandangan ---------- */
 
 /** Bintang empat sudut untuk langit malam. */
-function sparkle(x: number, y: number, s: number, key: string, delay: number) {
+function sparkle(x: number, y: number, s: number, key: string) {
   return (
     <path
       key={key}
-      className="twinkle"
-      style={{ animationDelay: `${delay.toFixed(2)}s` }}
       d={`M${x} ${y - s} Q${x + s * 0.18} ${y - s * 0.18} ${x + s} ${y} Q${x + s * 0.18} ${y + s * 0.18} ${x} ${y + s} Q${x - s * 0.18} ${y + s * 0.18} ${x - s} ${y} Q${x - s * 0.18} ${y - s * 0.18} ${x} ${y - s} Z`}
       fill="#FFFFFF"
     />
@@ -628,7 +632,9 @@ export function Scene({ theme, className, compact = false, id, depth = false }: 
   // Lapisan memakai gradasi cahaya per bentuk (objectBoundingBox): terang di atas, gelap di kaki.
   const g = (name: string) => `url(#${name}-${uid})`;
   const shaded: AnimeTheme = { ...theme, far: g("gfar"), mid: g("gmid"), near: g("gnear") };
+  windowChance = depth ? 0.24 : 0.12;
   const L = sceneLayers(shaded);
+  windowChance = 0.38;
 
   const stars = night
     ? [
@@ -641,11 +647,9 @@ export function Scene({ theme, className, compact = false, id, depth = false }: 
             r={0.5 + r() * (i % 9 === 0 ? 2.2 : 1.3)}
             fill="#FFFFFF"
             opacity={0.45 + r() * 0.55}
-            className={i % 4 === 0 ? "twinkle" : undefined}
-            style={i % 4 === 0 ? { animationDelay: `${(r() * 4).toFixed(2)}s` } : undefined}
           />
         )),
-        ...Array.from({ length: depth ? 6 : 2 }, (_, i) => sparkle(120 + r() * 1200, 30 + r() * 220, 5 + r() * 5, `k${i}`, r() * 4)),
+        ...Array.from({ length: depth ? 6 : 2 }, (_, i) => sparkle(120 + r() * 1200, 30 + r() * 220, 5 + r() * 5, `k${i}`)),
       ]
     : null;
 
@@ -723,7 +727,7 @@ export function Scene({ theme, className, compact = false, id, depth = false }: 
 
   // Siang: berkas sinar berputar pelan dari matahari. Malam: halo bulan berlapis.
   const rays = !night ? (
-    <g className="rays" style={{ transformOrigin: `${sunX}px ${sunY}px` }} opacity={0.55}>
+    <g opacity={0.55}>
       {[-70, -40, -12, 18, 46, 78, 110, 140].map((a, i) => {
         const w = i % 2 ? 5 : 8;
         const p = (deg: number) => {
@@ -764,7 +768,7 @@ export function Scene({ theme, className, compact = false, id, depth = false }: 
   );
 
   const clouds = (
-    <g className="drift">
+    <g>
       {cloud(980, 130, 1.1, "#FFFFFF", cloudOp, "c1", cloudShade)}
       {cloud(520, 90, 0.7, "#FFFFFF", cloudOp * 0.8, "c2", cloudShade)}
       {cloud(1300, 230, 0.6, "#FFFFFF", cloudOp * 0.7, "c3", cloudShade)}
@@ -821,6 +825,8 @@ export function Scene({ theme, className, compact = false, id, depth = false }: 
     );
   }
 
+  // Empat lapisan saja: belakang (langit, matahari, awan), jauh, tengah, dan dekat (+ bokeh).
+  // Semua isinya diam; kedalaman hanya bergerak mengikuti kursor, kemiringan ponsel, atau scroll.
   const layer = (name: string, content: ReactNode, withDefs = false) => (
     <svg className={`s3d s3d-${name}`} viewBox={vb} preserveAspectRatio={par} aria-hidden focusable="false">
       {withDefs && defs}
@@ -831,13 +837,24 @@ export function Scene({ theme, className, compact = false, id, depth = false }: 
   return (
     <div className={`${className ?? ""} scene3d`} aria-hidden>
       <div className="scene3d-stage">
-        {layer("sky", sky, true)}
-        {layer("sun", sun)}
-        {layer("clouds", clouds)}
+        {layer(
+          "back",
+          <>
+            {sky}
+            {sun}
+            {clouds}
+          </>,
+          true,
+        )}
         {layer("far", far)}
         {layer("mid", mid)}
-        {layer("near", near)}
-        {layer("fx", fx)}
+        {layer(
+          "near",
+          <>
+            {near}
+            {fx}
+          </>,
+        )}
       </div>
     </div>
   );

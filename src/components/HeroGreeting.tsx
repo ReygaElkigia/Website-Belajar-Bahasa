@@ -8,7 +8,6 @@ import { useCurrentLang } from "@/lib/currentLang";
 import { unitsDone, useProgress } from "@/lib/progress";
 import { themeFor, themeVars } from "@/data/themes";
 import { Particles } from "./anime/Particles";
-import { Parallax } from "./anime/Parallax";
 import { Mascot } from "./mascot/Mascot";
 import { Flag } from "@/components/Flag";
 import { SceneBackdrop } from "./anime/SceneBackdrop";
@@ -106,6 +105,15 @@ export function HeroGreeting({
   const t = themeFor(g.slug);
   const pt = themeFor(items[prev].slug);
 
+  // Pemandangan sebelumnya dibuang begitu pudar silang (1,1 detik) selesai.
+  const [fading, setFading] = useState(false);
+  useEffect(() => {
+    if (prev === i) return;
+    setFading(true);
+    const t = window.setTimeout(() => setFading(false), 1200);
+    return () => window.clearTimeout(t);
+  }, [i, prev]);
+
   const say = (idx: number) => {
     const item = items[idx];
     if (idx !== i) go(idx);
@@ -146,19 +154,21 @@ export function HeroGreeting({
 
   return (
     <section className="anime-hero home-hero themed" style={themeVars(t)} aria-label="Beranda Tutur">
-      <Parallax>
+      {/* Pemandangan beranda berganti tiap beberapa detik, jadi cukup satu SVG
+          diam (tanpa lapisan 3D). Pemandangan lama hanya ada selama pudar silang. */}
+      <div style={{ position: "absolute", inset: 0 }}>
         <div className="scene-stack">
-          {pt.id !== t.id && (
+          {fading && pt.id !== t.id && (
             <div key={`p-${pt.id}`}>
-              <SceneBackdrop theme={pt} id={`home-prev-${pt.id}`} />
+              <SceneBackdrop theme={pt} id={`home-prev-${pt.id}`} still />
             </div>
           )}
           <div key={`c-${t.id}`} className="scene-fade">
-            <SceneBackdrop theme={t} id={`home-${t.id}`} />
+            <SceneBackdrop theme={t} id={`home-${t.id}`} still />
           </div>
         </div>
-        <Particles key={t.id} kind={t.particle} seed={i + 5} />
-      </Parallax>
+        <Particles key={t.id} kind={t.particle} seed={i + 5} density={0.6} />
+      </div>
 
       <div className="wrap home-hero-inner">
         <div className="home-hero-copy">

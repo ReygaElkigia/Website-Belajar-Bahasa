@@ -8,18 +8,18 @@ import type { ParticleKind } from "@/data/themes";
 
 const COUNTS: Record<ParticleKind, number> = {
   cloud: 0,
-  rain: 46,
-  petal: 26,
-  firefly: 22,
-  lantern: 14,
-  star: 18,
-  leaf: 16,
-  bubble: 16,
-  confetti: 30,
-  snow: 40,
-  sparkle: 18,
-  lotus: 14,
-  powder: 18,
+  rain: 22,
+  petal: 12,
+  firefly: 10,
+  lantern: 8,
+  star: 9,
+  leaf: 8,
+  bubble: 8,
+  confetti: 14,
+  snow: 18,
+  sparkle: 9,
+  lotus: 7,
+  powder: 9,
 };
 
 const POWDER = ["#FF3D9A", "#FFC233", "#38C7FF", "#7CFF6B", "#B06CFF", "#FF7A3D"];
