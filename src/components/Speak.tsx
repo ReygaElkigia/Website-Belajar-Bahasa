@@ -14,7 +14,7 @@ interface Props {
 
 export function SpeakButton({ text, lang, label, size = "md", slow }: Props) {
   const [playing, setPlaying] = useState(false);
-  useEffect(preloadNativeAudio, []);
+  useEffect(() => preloadNativeAudio(lang), [lang]);
   return (
     <button
       type="button"

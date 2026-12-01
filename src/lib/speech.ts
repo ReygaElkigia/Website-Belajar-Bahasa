@@ -53,8 +53,10 @@ function loadIndex() {
  * pertama bisa langsung memutar audio. Safari memblokir play() yang terjadi
  * setelah jeda asinkron dari klik.
  */
-export function preloadNativeAudio() {
-  if (typeof window !== "undefined") void loadIndex();
+export function preloadNativeAudio(lang?: string) {
+  if (typeof window === "undefined") return;
+  void loadIndex();
+  if (lang) preloadReadings(lang);
 }
 
 /** Ada rekaman asli untuk teks ini? (null bila indeks belum dimuat) */
@@ -81,6 +83,36 @@ export interface SpeakOpts {
   /** Nada suara perangkat (0..2), untuk membedakan tokoh dalam dialog. */
   pitch?: number;
   onEnd?: () => void;
+}
+
+/* ---------- Bacaan kana untuk bahasa Jepang ---------- */
+
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+let jaPromise: Promise<Record<string, string>> | null = null;
+let jaCache: Record<string, string> | null = null;
+const isJa = (lang: string) => lang.toLowerCase().startsWith("ja");
+
+/**
+ * Suara perangkat sering salah menebak bacaan kanji tanpa konteks (一 dibaca
+ * "hito", 十分 dibaca "jūbun"). Peta ini memberi bacaan hiragana yang pasti,
+ * dibuat saat build dari romaji yang sama dengan yang tampil di layar.
+ */
+function loadJa() {
+  jaPromise ??= fetch(`${BASE}/speech/ja.json`)
+    .then((r) => (r.ok ? (r.json() as Promise<Record<string, string>>) : {}))
+    .catch(() => ({}))
+    .then((m) => (jaCache = m));
+  return jaPromise;
+}
+
+/** Muat bacaan Jepang lebih awal agar klik pertama langsung bersuara dengan benar. */
+export function preloadReadings(lang: string) {
+  if (typeof window !== "undefined" && isJa(lang)) void loadJa();
+}
+
+/** Teks yang dikirim ke suara perangkat: bacaan kana bila tersedia. */
+function ttsText(text: string, lang: string) {
+  return isJa(lang) ? (jaCache?.[text] ?? jaCache?.[text.trim()] ?? text) : text;
 }
 
 /** Hentikan rekaman atau suara perangkat yang sedang diputar. */
@@ -112,8 +144,9 @@ export function speak(text: string, lang: string, opts: SpeakOpts = {}) {
     else speakTts(text, lang, opts);
   };
   // Jalur sinkron bila indeks sudah ada: tetap di dalam gestur klik pengguna.
-  if (indexCache) run(indexCache);
-  else loadIndex().then(run);
+  const ready = indexCache && (!isJa(lang) || jaCache);
+  if (ready) run(indexCache!);
+  else Promise.all([loadIndex(), isJa(lang) ? loadJa() : null]).then(([idx]) => run(idx));
   return true;
 }
 
@@ -124,7 +157,7 @@ function speakTts(text: string, lang: string, opts: SpeakOpts = {}) {
   }
   const synth = window.speechSynthesis;
   synth.cancel();
-  const u = new SpeechSynthesisUtterance(text);
+  const u = new SpeechSynthesisUtterance(ttsText(text, lang));
   u.lang = lang;
   const voice = pickVoice(lang);
   if (voice) u.voice = voice;
@@ -142,6 +175,7 @@ function speakTts(text: string, lang: string, opts: SpeakOpts = {}) {
 export function useVoiceStatus(lang: string) {
   const [status, setStatus] = useState<"ok" | "missing" | "unsupported" | null>(null);
   useEffect(() => {
+    preloadReadings(lang);
     if (!canSpeak()) {
       setStatus("unsupported");
       return;

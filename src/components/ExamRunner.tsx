@@ -218,11 +218,49 @@ function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug }:
 
 /* ---------- Audio ---------- */
 
+/**
+ * Memecah naskah dialog berlabel ("男：…女：…", "Woman: … Man: …") menjadi
+ * giliran bicara. Label tidak ikut dibacakan; tiap pembicara mendapat nada
+ * suara berbeda, seperti dua pengisi suara di ujian asli. Naskah dengan kurang
+ * dari dua label dibacakan apa adanya.
+ */
+const LABEL = /(?:^|(?<=[\s。．.!?！？؟]))([\p{L}\p{M}][\p{L}\p{M}'’\-]*)\s?[:：]\s*/gu;
+const PITCHES = [0.85, 1.2, 1.0];
+
+function splitDialogue(text: string): { text: string; pitch?: number }[] {
+  const hits = [...text.matchAll(LABEL)].filter((m) => m[1].length <= 24);
+  if (hits.length < 2) return [{ text }];
+  const who: string[] = [];
+  const turns: { text: string; pitch?: number }[] = [];
+  const head = text.slice(0, hits[0].index).trim();
+  if (head) turns.push({ text: head });
+  hits.forEach((m, k) => {
+    const start = (m.index ?? 0) + m[0].length;
+    const end = k + 1 < hits.length ? hits[k + 1].index : text.length;
+    const said = text.slice(start, end).trim();
+    if (!said) return;
+    if (!who.includes(m[1])) who.push(m[1]);
+    turns.push({ text: said, pitch: PITCHES[who.indexOf(m[1]) % PITCHES.length] });
+  });
+  return turns;
+}
+
 function AudioPlayer({ text, tts }: { text: string; tts: string }) {
   const [plays, setPlays] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const run = useRef(0);
+  const turns = useMemo(() => splitDialogue(text), [text]);
   const play = (slow = false) => {
-    const ok = speak(text, tts, { slow, onEnd: () => setPlaying(false) });
+    const id = ++run.current;
+    const say = (k: number): boolean => {
+      if (id !== run.current) return false;
+      if (k >= turns.length) {
+        setPlaying(false);
+        return false;
+      }
+      return speak(turns[k].text, tts, { slow, pitch: turns[k].pitch, onEnd: () => window.setTimeout(() => say(k + 1), 250) });
+    };
+    const ok = say(0);
     if (ok) {
       setPlaying(true);
       setPlays((n) => n + 1);

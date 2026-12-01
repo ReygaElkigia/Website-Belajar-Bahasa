@@ -6,7 +6,7 @@ import { useEffect, useRef } from "react";
 import { BookOpenText, Briefcase, Brush, PenLine, Clapperboard, Compass, ListOrdered, Route, Type } from "lucide-react";
 import { unitsFor } from "@/data/curriculum";
 import { PASS, useProgress } from "@/lib/progress";
-import { speak } from "@/lib/speech";
+import { preloadReadings, speak } from "@/lib/speech";
 import type { LangMeta } from "@/lib/currentLang";
 import { Flag } from "@/components/Flag";
 
@@ -15,6 +15,8 @@ import { Flag } from "@/components/Flag";
  * dipelajari, bagian yang sedang dibuka, dan progres unit.
  */
 export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: string; pop: string }) {
+  // Bacaan kana bahasa Jepang dimuat lebih awal agar suara pertama sudah benar.
+  useEffect(() => preloadReadings(lang.tts), [lang.tts]);
   const path = usePathname() ?? "";
   const progress = useProgress();
   const base = `/bahasa/${lang.slug}/`;
