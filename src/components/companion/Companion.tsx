@@ -146,6 +146,12 @@ export function Companion() {
   const [dragPos, setDragPos] = useState<{ x: number; y: number } | null>(null);
   /** Layar sempit dan pengunjung masih di bagian atas halaman (pembuka dan tombol utama terlihat). */
   const [nearTop, setNearTop] = useState(false);
+  /** Layar sempit dan pengunjung sedang membaca (sudah scroll melewati pembuka). */
+  const [reading, setReading] = useState(false);
+  /** Posisi scroll saat Tuu dipanggil keluar dari tepi; null = Tuu boleh bersembunyi. */
+  const [awakeAt, setAwakeAt] = useState<number | null>(null);
+  const awakeRef = useRef<number | null>(null);
+  awakeRef.current = awakeAt;
   const [opened, setOpened] = useState(0);
 
   const root = useRef<HTMLDivElement>(null);
@@ -184,7 +190,13 @@ export function Companion() {
 
   useEffect(() => {
     const narrow = window.matchMedia("(max-width: 859px)");
-    const check = () => setNearTop(narrow.matches && window.scrollY < 240);
+    const check = () => {
+      const y = window.scrollY;
+      setNearTop(narrow.matches && y < 240);
+      setReading(narrow.matches && y >= 240);
+      // Setelah dipanggil, Tuu kembali ke tepi begitu pengunjung lanjut membaca.
+      if (awakeRef.current !== null && Math.abs(y - awakeRef.current) > 160) setAwakeAt(null);
+    };
     check();
     window.addEventListener("scroll", check, { passive: true });
     narrow.addEventListener("change", check);
@@ -260,10 +272,14 @@ export function Companion() {
   const dismiss = () => showNext();
 
   const collapsed = !!msg?.peek && nearTop && opened !== msg.id;
+  /** Di layar sempit saat membaca, Tuu mengintip dari tepi agar tidak menutupi tombol dengar. */
+  const tucked = reading && awakeAt === null && !menu && !dragPos;
+  /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas atau Tuu bersembunyi. */
+  const held = collapsed || tucked;
 
   // Efek mesin ketik (menunggu sampai balon dibuka)
   useEffect(() => {
-    if (!msg || collapsed) return;
+    if (!msg || held) return;
     if (reducedMotion()) {
       setTyped(msg.text.length);
       return;
@@ -278,14 +294,14 @@ export function Companion() {
       });
     }, 22);
     return () => window.clearInterval(t);
-  }, [msg, collapsed]);
+  }, [msg, held]);
 
-  // Balon hilang sendiri setelah dibaca; selama masih diringkas, waktunya belum berjalan.
+  // Balon hilang sendiri setelah dibaca; selama masih ditahan, waktunya belum berjalan.
   useEffect(() => {
-    if (!msg || msg.sticky || collapsed) return;
+    if (!msg || msg.sticky || held) return;
     hideTimer.current = window.setTimeout(showNext, msg.ms);
     return () => window.clearTimeout(hideTimer.current);
-  }, [msg, collapsed, showNext]);
+  }, [msg, held, showNext]);
 
   /* ---------- Ingatan dan sapaan pertama ---------- */
 
@@ -736,7 +752,16 @@ export function Companion() {
       const side = e.clientX < window.innerWidth / 2 ? "left" : "right";
       setTuuSettings({ side });
       say(L.pick(L.DRAG.drop), { mood: "happy", priority: 1, ms: 2200 });
-    } else pet();
+    } else tap();
+  };
+
+  /** Ketukan pertama saat Tuu bersembunyi hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
+  const tap = () => {
+    if (tucked) {
+      setAwakeAt(window.scrollY);
+      return;
+    }
+    pet();
   };
 
   // Tutup menu dengan Escape atau klik di luar
@@ -792,6 +817,8 @@ export function Companion() {
       className="tuu-dock"
       data-side={settings.side}
       data-dragging={dragPos ? "" : undefined}
+      data-tucked={tucked ? "" : undefined}
+      data-unread={tucked && msg ? "" : undefined}
       style={
         {
           ...(accent ? { "--pen": accent.accent, "--pop": accent.pop } : {}),
@@ -799,7 +826,7 @@ export function Companion() {
         } as React.CSSProperties
       }
     >
-      {msg && !dragPos && !menu && collapsed && (
+      {msg && !dragPos && !menu && !tucked && collapsed && (
         <button type="button" className="tuu-nudge" key={`nudge-${msg.id}`} onClick={() => setOpened(msg.id)} aria-label="Buka pesan dari Tuu">
           <span className="tuu-nudge-dots" aria-hidden>
             <i />
@@ -809,7 +836,7 @@ export function Companion() {
           Pesan dari Tuu
         </button>
       )}
-      {msg && !dragPos && !menu && !collapsed && (
+      {msg && !dragPos && !menu && !held && (
         <div className="tuu-bubble" role="status" aria-live="polite" key={msg.id}>
           <button type="button" className="tuu-bubble-x" onClick={dismiss} aria-label="Tutup pesan Tuu">
             <X size={14} />
@@ -902,7 +929,13 @@ export function Companion() {
           ref={spriteBox}
           type="button"
           className="tuu-btn"
-          aria-label="Tuu, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
+          aria-label={
+            tucked
+              ? msg
+                ? "Tuu punya pesan. Ketuk untuk memanggil Tuu."
+                : "Tuu sedang bersembunyi. Ketuk untuk memanggil Tuu."
+              : "Tuu, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
+          }
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={onPointerUp}
@@ -913,7 +946,7 @@ export function Companion() {
           onKeyDown={(e) => {
             if (e.key === "Enter" || e.key === " ") {
               e.preventDefault();
-              pet();
+              tap();
             }
           }}
         >

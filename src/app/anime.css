@@ -1012,7 +1012,9 @@ h3 {
   .steps > li {
     animation: reveal linear both;
     animation-timeline: view();
-    animation-range: entry 0% entry 60%;
+    /* Jarak tetap, bukan persen tinggi elemen: elemen tinggi (panel samping
+       yang sticky, kolom utama) tetap tampil penuh setelah masuk 180px. */
+    animation-range: entry 0% entry 180px;
   }
 
   @keyframes reveal {
@@ -2255,6 +2257,48 @@ h3 {
 .tuu-stage {
   position: relative;
   pointer-events: auto;
+  transition: transform 280ms var(--ease), opacity 280ms ease;
+}
+
+/* Saat membaca di layar sempit, Tuu mengintip dari tepi layar agar tidak
+   menutupi tombol dengar dan konten di sisi kanan/kiri. */
+.tuu-dock[data-tucked] .tuu-stage {
+  --tuu-tuck: calc(var(--tuu-size) * 0.6 + 12px);
+  transform: translateX(var(--tuu-tuck));
+  opacity: 0.92;
+}
+
+.tuu-dock[data-tucked][data-side="left"] .tuu-stage {
+  transform: translateX(calc(-1 * var(--tuu-tuck)));
+}
+
+.tuu-dock[data-tucked] .tuu-more {
+  display: none;
+}
+
+/* Titik penanda: ada pesan dari Tuu yang menunggu dibuka. */
+.tuu-dock[data-unread] .tuu-stage::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--sheet);
+  border-radius: 50%;
+  background: var(--pen);
+  pointer-events: none;
+}
+
+.tuu-dock[data-unread][data-side="left"] .tuu-stage::after {
+  left: auto;
+  right: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tuu-stage {
+    transition: none;
+  }
 }
 
 .tuu-btn {
