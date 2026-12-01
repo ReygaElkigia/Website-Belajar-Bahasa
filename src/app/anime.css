@@ -412,29 +412,9 @@ h3 {
   transition: transform 900ms var(--ease);
 }
 
-/* Parallax hanya mengikuti kursor di perangkat dengan mouse. Parallax saat
-   scroll dihapus: memaksa pemandangan SVG digambar ulang di setiap frame. */
-@media (hover: hover) and (pointer: fine) {
-  .scene .layer-sun {
-    transform: translate(calc(var(--mx, 0) * -4px), calc(var(--my, 0) * -3px));
-  }
-
-  .scene .layer-clouds {
-    transform: translateX(calc(var(--mx, 0) * -10px));
-  }
-
-  .scene .layer-far {
-    transform: translate(calc(var(--mx, 0) * -14px), calc(var(--my, 0) * -4px));
-  }
-
-  .scene .layer-mid {
-    transform: translate(calc(var(--mx, 0) * -24px), calc(var(--my, 0) * -6px));
-  }
-
-  .scene .layer-near {
-    transform: translate(calc(var(--mx, 0) * -40px), calc(var(--my, 0) * -8px));
-  }
-}
+/* Parallax untuk pemandangan satu SVG sengaja tidak ada: menggeser bagian di
+   dalam SVG memaksa seluruh gambar digambar ulang. Latar besar memakai mode 3D
+   berlapis (.scene3d) yang digeser GPU. */
 
 .scene .drift {
   animation: drift 70s ease-in-out infinite alternate;
@@ -7906,7 +7886,10 @@ button.world-flag[aria-current="true"] {
 }
 
 /* =========================================================
-   Pemandangan 3D (2.5D): lapisan SVG terpisah dalam ruang 3D
+   Pemandangan 3D (2.5D): empat lapisan SVG terpisah dalam ruang 3D.
+   Isinya diam (tanpa animasi di dalam SVG, yang memaksa gambar ulang
+   tiap frame). Kedalaman hanya bergerak saat kursor, kemiringan ponsel,
+   atau scroll berubah, dan digeser GPU.
    ========================================================= */
 
 .scene3d {
@@ -7915,24 +7898,11 @@ button.world-flag[aria-current="true"] {
   perspective-origin: 50% 40%;
 }
 
-/* Kamera: miring sedikit mengikuti kursor/ponsel, dan bergoyang pelan saat diam. */
 .scene3d-stage {
   position: absolute;
   inset: 0;
   transform-style: preserve-3d;
-  transform: rotateX(calc(var(--my, 0) * -1.4deg)) rotateY(calc(var(--mx, 0) * 2deg));
-  animation: cam-drift 18s ease-in-out infinite alternate;
-}
-
-@keyframes cam-drift {
-  from {
-    translate: -8px 2px;
-    scale: 1.015;
-  }
-  to {
-    translate: 8px -4px;
-    scale: 1.045;
-  }
+  transform: rotateX(calc(var(--my, 0) * -1.2deg)) rotateY(calc(var(--mx, 0) * 1.8deg));
 }
 
 /* Setiap lapisan sedikit lebih besar dari bingkai agar tepinya tidak terlihat
@@ -7945,7 +7915,6 @@ button.world-flag[aria-current="true"] {
   height: 110%;
   display: block;
   pointer-events: none;
-  will-change: transform;
   transform: translate3d(
     calc(var(--mx, 0) * var(--dx, 0) * -1px),
     calc(var(--my, 0) * var(--dy, 0) * -1px + var(--sy, 0) * var(--ds, 0) * 1px),
@@ -7953,91 +7922,33 @@ button.world-flag[aria-current="true"] {
   );
 }
 
-.s3d-sky {
-  --dx: 2;
-  --dy: 1;
-  --ds: 70;
-}
-
-.s3d-sun {
-  --dx: 6;
-  --dy: 4;
-  --ds: 60;
-}
-
-.s3d-clouds {
-  --dx: 12;
-  --dy: 5;
-  --ds: 52;
+.s3d-back {
+  --dx: 5;
+  --dy: 3;
+  --ds: 64;
 }
 
 .s3d-far {
-  --dx: 18;
-  --dy: 6;
+  --dx: 16;
+  --dy: 5;
   --ds: 38;
 }
 
 .s3d-mid {
-  --dx: 30;
-  --dy: 9;
+  --dx: 28;
+  --dy: 8;
   --ds: 22;
 }
 
 .s3d-near {
-  --dx: 48;
-  --dy: 13;
+  --dx: 46;
+  --dy: 12;
   --ds: 8;
 }
 
-.s3d-fx {
-  --dx: 74;
-  --dy: 20;
-  --ds: -14;
-}
-
-/* Sinar matahari berputar sangat pelan (hanya di mode 3D: lapisannya terpisah,
-   jadi tidak memaksa seluruh pemandangan digambar ulang). */
-.scene3d .rays {
-  transform-box: view-box;
-  animation: rays-turn 90s linear infinite;
-}
-
-@keyframes rays-turn {
-  to {
-    rotate: 360deg;
-  }
-}
-
-/* Di HP: goyangan kamera lebih kecil dan bokeh lebih tipis. */
-@media (max-width: 640px) {
-  .s3d-fx {
-    opacity: 0.7;
-  }
-
-  @keyframes cam-drift {
-    from {
-      translate: -4px 1px;
-      scale: 1.02;
-    }
-    to {
-      translate: 4px -2px;
-      scale: 1.035;
-    }
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .scene3d-stage {
-    animation: none;
-    transform: none;
-  }
-
+  .scene3d-stage,
   .s3d {
     transform: none;
-    will-change: auto;
-  }
-
-  .scene3d .rays {
-    animation: none;
   }
 }
