@@ -116,35 +116,29 @@ export function HeroGreeting({
   };
 
   const learning = current ? items.find((x) => x.slug === current) : undefined;
-  const done = learning ? unitsDone(progress, learning.slug).length : 0;
+  // Bahasa tujuan tombol: yang baru dipilih pengunjung di deretan bahasa; bila belum
+  // memilih, bahasa yang sedang dipelajari.
+  const target = picked ? g : learning;
+  const done = target ? unitsDone(progress, target.slug).length : 0;
+  const started = !!target && (target.slug === current || done > 0);
 
   // "bahasa" disembunyikan di layar sempit agar tombol tetap satu baris.
   let primary: { href: string; label: React.ReactNode; slug?: string };
   let secondary: { href: string; label: string };
-  if (learning) {
+  if (target) {
     primary = {
-      href: `/bahasa/${learning.slug}/jalur/`,
+      href: `/bahasa/${target.slug}/jalur/`,
       label: (
         <>
-          Lanjutkan <span className="hide-narrow">bahasa&nbsp;</span>
-          {learning.name}
+          {started ? "Lanjutkan" : "Mulai"} <span className="hide-narrow">bahasa&nbsp;</span>
+          {target.name}
         </>
       ),
-      slug: learning.slug,
+      slug: target.slug,
     };
-    secondary = { href: "/bahasa/", label: "Ganti bahasa" };
-  } else if (picked) {
-    primary = {
-      href: `/bahasa/${g.slug}/jalur/`,
-      label: (
-        <>
-          Mulai <span className="hide-narrow">bahasa&nbsp;</span>
-          {g.name}
-        </>
-      ),
-      slug: g.slug,
-    };
-    secondary = { href: `/bahasa/${g.slug}/penempatan/`, label: "Sudah bisa? Tes penempatan" };
+    secondary = started
+      ? { href: "/bahasa/", label: "Ganti bahasa" }
+      : { href: `/bahasa/${target.slug}/penempatan/`, label: "Sudah bisa? Tes penempatan" };
   } else {
     primary = { href: "/bahasa/", label: "Pilih bahasa dan mulai" };
     secondary = { href: "/kamus/", label: "Cari di kamus" };
@@ -180,7 +174,7 @@ export function HeroGreeting({
               {secondary.label}
             </Link>
           </div>
-          {learning && (
+          {started && (
             <p className="hero-progress small">
               <span className="hero-progress-bar" aria-hidden>
                 <span style={{ width: `${Math.min(100, (done / Math.max(1, totalUnits)) * 100)}%` }} />
