@@ -5,7 +5,10 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ChevronRight, ExternalLink, Globe, Search } from "lucide-react";
 import { tuu } from "@/lib/companion";
-import { concepts, languages, onlineLanguages, phraseConcepts, unitById } from "@/data";
+// Hanya modul ringan: kosakata 12 bahasa diunduh terpisah (loadLexicon) saat dibutuhkan.
+import { concepts, phraseConcepts, unitById } from "@/data/curriculum";
+import { onlineLanguages } from "@/data/onlineLanguages";
+import { loadLexicon, type LangInfo, type Lexicon } from "@/lib/lexicon";
 import { SpeakButton } from "./Speak";
 import { Flag } from "@/components/Flag";
 
@@ -29,7 +32,9 @@ interface Hit {
   score: number;
 }
 
-function searchAll(query: string, only: string): Hit[] {
+type LangData = LangInfo & Lexicon;
+
+function searchAll(query: string, only: string, languages: LangData[]): Hit[] {
   const q = fold(query);
   if (!q) return [];
   const langs = only === "semua" ? languages : languages.filter((l) => l.slug === only);
@@ -76,11 +81,33 @@ function searchAll(query: string, only: string): Hit[] {
   return hits.sort((a, b) => b.score - a.score).slice(0, 40);
 }
 
-export function Dictionary() {
+export function Dictionary({ langs }: { langs: LangInfo[] }) {
   const params = useSearchParams();
   const router = useRouter();
   const [q, setQ] = useState(params.get("q") ?? "");
   const [only, setOnly] = useState(params.get("bahasa") ?? "semua");
+
+  // Kosakata per bahasa, diunduh saat pengunjung mulai mencari (fokus, mengetik, atau memilih bahasa).
+  const [lex, setLex] = useState<Record<string, Lexicon>>({});
+  const [wanted, setWanted] = useState(false);
+  const [loadError, setLoadError] = useState(false);
+  const want = () => setWanted(true);
+  useEffect(() => {
+    if (!wanted && !q && only === "semua") return;
+    const slugs = only === "semua" ? langs.map((l) => l.slug) : [only];
+    let alive = true;
+    for (const s of slugs) {
+      if (lex[s]) continue;
+      loadLexicon(s)
+        .then((d) => alive && setLex((m) => (m[s] ? m : { ...m, [s]: d })))
+        .catch(() => alive && setLoadError(true));
+    }
+    return () => {
+      alive = false;
+    };
+  }, [wanted, q, only, langs, lex]);
+  const languages: LangData[] = useMemo(() => langs.filter((l) => lex[l.slug]).map((l) => ({ ...l, ...lex[l.slug] })), [langs, lex]);
+  const loading = (only === "semua" ? languages.length < langs.length : !lex[only]) && !loadError;
 
   // Sinkronkan kueri ke URL agar hasil pencarian bisa dibagikan.
   useEffect(() => {
@@ -94,7 +121,7 @@ export function Dictionary() {
     return () => window.clearTimeout(t);
   }, [q, only, router]);
 
-  const hits = useMemo(() => searchAll(q, only), [q, only]);
+  const hits = useMemo(() => searchAll(q, only, languages), [q, only, languages]);
   const preview = only === "semua" ? languages.slice(0, 4) : languages.filter((l) => l.slug === only);
 
   return (
@@ -112,6 +139,8 @@ export function Dictionary() {
               autoComplete="off"
               placeholder="Cari dalam bahasa apa pun: makan, arigatō, 谢谢, merci"
               value={q}
+              onFocus={want}
+              onPointerEnter={want}
               onChange={(e) => {
                 setQ(e.target.value);
                 tuu({ type: "typing" });
@@ -124,8 +153,8 @@ export function Dictionary() {
               Tampilkan
             </label>
             <select id="kamus-lang" className="select" value={only} onChange={(e) => setOnly(e.target.value)}>
-              <option value="semua">Semua 12 bahasa</option>
-              {languages.map((l) => (
+              <option value="semua">Semua {langs.length} bahasa</option>
+              {langs.map((l) => (
                 <option key={l.slug} value={l.slug}>
                   Bahasa {l.name}
                 </option>
@@ -136,6 +165,16 @@ export function Dictionary() {
 
         <div className="mt-6">
           {!q && <Browse />}
+          {q && loading && (
+            <p className="small muted" style={{ marginBottom: 12 }} aria-live="polite">
+              Memuat kosakata {only === "semua" ? `${langs.length} bahasa` : `bahasa ${langs.find((l) => l.slug === only)?.name ?? ""}`}…
+            </p>
+          )}
+          {q && loadError && (
+            <p className="small muted" style={{ marginBottom: 12 }} aria-live="polite">
+              Sebagian kosakata belum bisa dimuat; hasil di bawah mungkin belum lengkap. Periksa koneksi lalu coba lagi.
+            </p>
+          )}
           {q && hits.length > 0 && (
             <>
               <p className="small muted" style={{ marginBottom: 12 }} aria-live="polite">
@@ -143,7 +182,7 @@ export function Dictionary() {
               </p>
               <ul className="results">
                 {hits.map((h) => {
-                  const href = h.type === "word" ? `/kamus/${h.id}/` : `/bahasa/${h.matchedIn ?? preview[0].slug}/${h.unit}/`;
+                  const href = h.type === "word" ? `/kamus/${h.id}/` : `/bahasa/${h.matchedIn ?? preview[0]?.slug ?? langs[0].slug}/${h.unit}/`;
                   return (
                     <li key={`${h.type}-${h.id}`} className="result">
                       <Link href={href}>
@@ -178,12 +217,12 @@ export function Dictionary() {
               </ul>
             </>
           )}
-          {q && hits.length === 0 && (
+          {q && !loading && hits.length === 0 && (
             <div className="empty">
               <h3>&ldquo;{q}&rdquo; belum ada di kamus Tutur</h3>
               <p className="muted small">
-                Kamus Tutur berisi 80 kata inti dan 31 frasa yang sudah diperiksa untuk 12 bahasa. Untuk kata lain, pakai
-                terjemahan online di samping.
+                Kamus Tutur berisi {concepts.length} kata inti dan {phraseConcepts.length} frasa untuk {langs.length} bahasa. Untuk kata
+                lain, pakai terjemahan online di samping.
               </p>
             </div>
           )}

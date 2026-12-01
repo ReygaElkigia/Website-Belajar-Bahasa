@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Flashcards } from "@/components/Flashcards";
 import { PageHero } from "@/components/anime/Themed";
+import { languages } from "@/data";
 
 export const metadata: Metadata = {
   title: "Kartu hafalan",
@@ -23,7 +24,7 @@ export default function PracticePage() {
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="wrap">
           <Suspense fallback={<div style={{ minHeight: 400 }} />}>
-            <Flashcards />
+            <Flashcards langs={languages.map(({ slug, name, tts, dir }) => ({ slug, name, tts, dir }))} />
           </Suspense>
         </div>
       </section>
