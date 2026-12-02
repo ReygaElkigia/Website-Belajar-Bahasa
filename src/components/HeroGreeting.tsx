@@ -62,8 +62,6 @@ export function HeroGreeting({
   const [{ i, prev }, setPos] = useState({ i: 1, prev: 1 });
   const [auto, setAuto] = useState(false);
   const [speaking, setSpeaking] = useState(false);
-  /** Pengunjung sudah memilih bahasa sendiri dengan mengetuk sapaan atau deretan bahasa. */
-  const [picked, setPicked] = useState(false);
   const tabs = useRef<HTMLUListElement>(null);
   const current = useCurrentLang();
   const progress = useProgress();
@@ -118,15 +116,14 @@ export function HeroGreeting({
     const item = items[idx];
     if (idx !== i) go(idx);
     setAuto(false);
-    setPicked(true);
     const ok = speak(item.word, item.tts, { onEnd: () => setSpeaking(false) });
     if (ok) setSpeaking(true);
   };
 
-  const learning = current ? items.find((x) => x.slug === current) : undefined;
-  // Bahasa tujuan tombol: yang baru dipilih pengunjung di deretan bahasa; bila belum
-  // memilih, bahasa yang sedang dipelajari.
-  const target = picked ? g : learning;
+  // Tombol selalu memakai bahasa yang sedang tampil di sapaan, termasuk saat
+  // sapaan berganti sendiri. Pengunjung lama mulai dari bahasa yang sedang
+  // ia pelajari (lihat efek di atas), lalu tombolnya mengikuti pergantian.
+  const target: Greeting | undefined = g;
   const done = target ? unitsDone(progress, target.slug).length : 0;
   const started = !!target && (target.slug === current || done > 0);
 
@@ -145,10 +142,10 @@ export function HeroGreeting({
       slug: target.slug,
     };
     secondary = started
-      ? { href: "/bahasa/", label: "Ganti bahasa" }
+      ? { href: "/#bahasa", label: "Ganti bahasa" }
       : { href: `/bahasa/${target.slug}/penempatan/`, label: "Sudah bisa? Tes penempatan" };
   } else {
-    primary = { href: "/bahasa/", label: "Pilih bahasa dan mulai" };
+    primary = { href: "/#bahasa", label: "Pilih bahasa dan mulai" };
     secondary = { href: "/kamus/", label: "Cari di kamus" };
   }
 
@@ -224,7 +221,10 @@ export function HeroGreeting({
             </div>
           </div>
           <div className="hero-meta" aria-live="polite">
-            <span className="hero-chip">Halo dalam bahasa {g.name}</span>
+            <span className="hero-chip">
+              <span className="hide-narrow">Halo dalam bahasa </span>
+              {g.name}
+            </span>
             {g.roman && (
               <span className="hero-chip" style={{ fontStyle: "italic" }}>
                 {g.roman}

@@ -61,7 +61,7 @@ export function AppPanel({ langs }: { langs: { slug: string; name: string }[] })
       <h3>Aplikasi dan offline</h3>
       <div className="app-grid">
         <div>
-          <p className="small" style={{ fontWeight: 800 }}>
+          <p className="small" style={{ fontWeight: 600 }}>
             Pasang di layar utama
           </p>
           {standalone ? (
@@ -85,7 +85,7 @@ export function AppPanel({ langs }: { langs: { slug: string; name: string }[] })
           )}
         </div>
         <div>
-          <p className="small" style={{ fontWeight: 800 }}>
+          <p className="small" style={{ fontWeight: 600 }}>
             Pengingat harian
           </p>
           <button type="button" className="btn btn-sm mt-2" onClick={toggleRem} disabled={!remindersSupported() && rem === "off" && false}>
@@ -95,7 +95,7 @@ export function AppPanel({ langs }: { langs: { slug: string; name: string }[] })
           {msg && <p className="tiny muted mt-2">{msg}</p>}
         </div>
         <div>
-          <p className="small" style={{ fontWeight: 800 }}>
+          <p className="small" style={{ fontWeight: 600 }}>
             Tersimpan untuk offline
           </p>
           <p className="small muted">

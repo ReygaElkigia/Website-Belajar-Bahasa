@@ -27,7 +27,7 @@ if (!fs.existsSync(out)) {
 // Halaman umum: [jalur, penanda teks yang wajib ada]
 const pages = [
   ["index.html", "Belajar bahasa dunia"],
-  ["bahasa/index.html", "Semua bahasa"],
+  ["bahasa/index.html", "Daftar bahasa sekarang ada di Beranda"],
   ["kamus/index.html", "Kamus"],
   ["latihan/index.html", "Kartu hafalan"],
   ["ujian/index.html", "Ujian"],

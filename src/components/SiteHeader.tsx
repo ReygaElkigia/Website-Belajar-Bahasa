@@ -2,15 +2,15 @@
 
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
-import { BookOpen, ChartColumn, Clapperboard, GraduationCap, House, Languages, Layers } from "lucide-react";
+import { BookOpen, ChartColumn, Clapperboard, GraduationCap, House, Layers } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
 import { GameHud } from "./mascot/GameHud";
 import { LangPill } from "./LangPill";
 import type { LangMeta } from "@/lib/currentLang";
 
 const links = [
+  // Beranda sekaligus tempat memilih bahasa (tidak ada lagi halaman Bahasa terpisah).
   { href: "/", label: "Beranda", icon: House },
-  { href: "/bahasa/", label: "Bahasa", icon: Languages },
   { href: "/kamus/", label: "Kamus", icon: BookOpen },
   { href: "/latihan/", label: "Latihan", icon: Layers },
   { href: "/ujian/", label: "Ujian", icon: GraduationCap },
@@ -20,8 +20,8 @@ const links = [
 
 function useActive() {
   const path = usePathname() ?? "/";
-  // Beranda hanya aktif di "/" persis; tautan lain aktif untuk semua halaman di bawahnya.
-  return (href: string) => ((href === "/" ? path === "/" : path.startsWith(href)) ? "page" : undefined);
+  // Beranda aktif di "/" dan di halaman setiap bahasa; tautan lain aktif untuk semua halaman di bawahnya.
+  return (href: string) => ((href === "/" ? path === "/" || path.startsWith("/bahasa") : path.startsWith(href)) ? "page" : undefined);
 }
 
 export function SiteHeader({ langs }: { langs: LangMeta[] }) {

@@ -27,7 +27,7 @@ export default function NotFound() {
               <Link className="btn" href="/">
                 Beranda
               </Link>
-              <Link className="btn" href="/bahasa/">
+              <Link className="btn" href="/#bahasa">
                 Semua bahasa
               </Link>
               <Link className="btn btn-quiet" href="/ujian/">

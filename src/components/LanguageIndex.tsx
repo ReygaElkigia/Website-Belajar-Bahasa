@@ -88,7 +88,7 @@ export function LanguageIndex({
                   <span className="lang-card-foot">
                     <ChallengeMeter level={l.challenge} label={l.challengeLabel} />
                     {done > 0 && (
-                      <span style={{ color: "var(--ok)", fontWeight: 800 }}>
+                      <span style={{ color: "var(--ok)", fontWeight: 600 }}>
                         {done}/{totalUnits} unit
                       </span>
                     )}

@@ -135,7 +135,7 @@ export function SentencePractice({
   const total = all.length;
   const unitPicker = (
     <div className="stack">
-      <label className="small" htmlFor="kalimat-unit" style={{ fontWeight: 700 }}>
+      <label className="small" htmlFor="kalimat-unit" style={{ fontWeight: 600 }}>
         Pilih unit
       </label>
       <select id="kalimat-unit" className="select" value={unit} onChange={(e) => setUnit(e.target.value)}>
@@ -181,7 +181,7 @@ export function SentencePractice({
         <MascotSays mood={score >= 70 ? "cheer" : "happy"} size={80}>
           {score >= 70 ? "Kalimat-kalimatnya sudah mulai terasa akrab!" : "Bagus untuk permulaan. Ulangi sekali lagi supaya makin lancar."}
         </MascotSays>
-        <p className="mt-4" style={{ fontSize: 22, fontWeight: 800 }}>
+        <p className="mt-4" style={{ fontSize: 22, fontWeight: 600 }}>
           {right} dari {round.length} benar ({score})
         </p>
         <div className="btn-row mt-4">

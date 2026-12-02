@@ -68,21 +68,21 @@ export default function Home() {
         ]}
       />
 
-      <section className="section section-lazy">
+      {/* Satu-satunya tempat memilih bahasa (dulu ada halaman /bahasa/ terpisah). */}
+      <section className="section" id="bahasa">
         <div className="wrap">
-          <div className="section-head split">
-            <div className="stack">
-              <h2>Mau belajar bahasa apa?</h2>
-              <p className="muted">
-                Tingkat tantangan diukur dari sudut pandang penutur bahasa Indonesia: huruf, bunyi, dan seberapa jauh tata bahasanya dari
-                bahasa kita.
-              </p>
-            </div>
-            <Link className="btn" href="/bahasa/">
-              Bandingkan semua bahasa
-            </Link>
+          <div className="section-head">
+            <h2>Mau belajar bahasa apa?</h2>
+            <p className="muted">
+              Tingkat tantangan diukur dari sudut pandang penutur bahasa Indonesia: huruf, bunyi, dan seberapa jauh tata bahasanya dari bahasa
+              kita.
+            </p>
           </div>
-          <LanguageIndex items={languageSummaries()} totalUnits={totalUnits} />
+          <LanguageIndex items={languageSummaries()} totalUnits={totalUnits} withFilter />
+          <p className="small muted mt-6">
+            Mencari bahasa lain, seperti Belanda, Turki, atau Vietnam? Kamus Tutur bisa menerjemahkan online ke {onlineLanguages.length} bahasa
+            sambil kurikulumnya kami tambah.
+          </p>
         </div>
       </section>
 

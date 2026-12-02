@@ -1,40 +1,31 @@
 import type { Metadata } from "next";
-import { LanguageIndex } from "@/components/LanguageIndex";
-import { WorldPicker } from "@/components/WorldPicker";
-import { onlineLanguages } from "@/data";
-import { unitsInEveryLanguage } from "@/data/curriculum";
-import { languageSummaries } from "@/lib/summaries";
-import { LESSONS_PER_UNIT } from "@/lib/lessons";
+import Link from "@/components/Link";
+import { RedirectToLanguages } from "@/components/RedirectToLanguages";
 
+/**
+ * Halaman Bahasa sudah digabung ke Beranda (bagian #bahasa). Alamat lama ini
+ * tetap ada agar tautan dan bookmark lama tidak rusak: pengunjung langsung
+ * dialihkan, dan mesin pencari diarahkan ke Beranda.
+ */
 export const metadata: Metadata = {
-  title: "Semua bahasa",
-  description: "Pilih dari 12 bahasa dunia: Inggris, Jepang, Korea, Mandarin, Arab, Jerman, Prancis, Spanyol, Rusia, Italia, Thai, dan Hindi.",
+  title: "Pilih bahasa",
+  robots: { index: false, follow: true },
+  alternates: { canonical: "/" },
 };
 
-export default function LanguagesPage() {
-  const items = languageSummaries();
-  const common = unitsInEveryLanguage(items.map((l) => l.slug));
+export default function LanguagesRedirectPage() {
   return (
-    <>
-      <WorldPicker
-        items={items.map((l) => ({ slug: l.slug, name: l.name, native: l.native, tts: l.tts, challengeLabel: l.challengeLabel }))}
-        units={common.length}
-        lessons={common.length * LESSONS_PER_UNIT}
-        top={common[common.length - 1].level}
-      />
-      <section className="section" id="daftar">
-        <div className="wrap">
-          <div className="section-head">
-            <h2>Semua bahasa</h2>
-            <p className="muted">Bandingkan aksara, jumlah penutur, dan tingkat tantangannya.</p>
-          </div>
-          <LanguageIndex items={items} totalUnits={common.length} withFilter />
-          <p className="small muted mt-6">
-            Mencari bahasa lain, seperti Belanda, Turki, atau Vietnam? Kamus Tutur bisa menerjemahkan online ke {onlineLanguages.length} bahasa
-            sambil kurikulumnya kami tambah.
-          </p>
-        </div>
-      </section>
-    </>
+    <section className="section">
+      <div className="wrap stack">
+        <RedirectToLanguages />
+        <h1>Pilih bahasa</h1>
+        <p className="muted">Daftar bahasa sekarang ada di Beranda.</p>
+        <p>
+          <Link className="btn btn-primary" href="/#bahasa">
+            Buka daftar bahasa
+          </Link>
+        </p>
+      </div>
+    </section>
   );
 }

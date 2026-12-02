@@ -118,21 +118,21 @@ h3,
 }
 
 h1 {
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.02em;
 }
 
 h2 {
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.015em;
 }
 
 h3 {
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .brand {
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.03em;
 }
 
@@ -182,7 +182,7 @@ h3 {
   border: 2px solid var(--stroke);
   border-radius: 999px;
   box-shadow: var(--hard-sm);
-  font-weight: 800;
+  font-weight: 600;
   transition: transform 160ms var(--ease), box-shadow 160ms var(--ease), background-color 160ms ease;
 }
 
@@ -213,7 +213,7 @@ h3 {
 
 .chip {
   border: 2px solid var(--stroke);
-  font-weight: 800;
+  font-weight: 600;
   transition: transform 160ms var(--ease), background-color 160ms ease;
 }
 
@@ -382,7 +382,7 @@ h3 {
 
 .nav a {
   border-radius: 999px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .nav a[aria-current="page"] {
@@ -492,7 +492,7 @@ h3 {
   background: color-mix(in srgb, var(--sheet) 88%, transparent);
   box-shadow: var(--hard-sm);
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -589,7 +589,7 @@ h3 {
 
 .bubble .hero-say {
   font-family: var(--font-display) !important;
-  font-weight: 800 !important;
+  font-weight: 600 !important;
   font-size: clamp(44px, 9vw, 104px) !important;
   letter-spacing: -0.03em;
 }
@@ -626,7 +626,7 @@ h3 {
   border-radius: 999px;
   background: var(--sheet);
   box-shadow: var(--hard-sm);
-  font-weight: 800;
+  font-weight: 600;
   font-size: 14px;
   color: var(--ink);
 }
@@ -642,7 +642,7 @@ h3 {
   background: color-mix(in srgb, var(--sheet) 90%, transparent);
   box-shadow: 2px 2px 0 var(--stroke);
   color: var(--ink);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.6;
   padding: 4px 12px;
   transition: transform 160ms var(--ease), background-color 160ms ease;
@@ -732,7 +732,7 @@ h3 {
   background: var(--sheet);
   box-shadow: var(--hard-sm);
   font-size: 30px;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--pen);
 }
 
@@ -744,7 +744,7 @@ h3 {
 
 .lang-card-body .lang-name strong {
   font-size: 22px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .lang-card-theme {
@@ -757,7 +757,7 @@ h3 {
   border-radius: 999px;
   background: color-mix(in srgb, var(--sheet) 85%, transparent);
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -1131,7 +1131,7 @@ h3 {
   background: color-mix(in srgb, var(--pop) 30%, var(--sheet));
   color: var(--ink);
   font-size: 11px;
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -1232,7 +1232,7 @@ h3 {
   border-radius: 16px;
   background: var(--sheet);
   box-shadow: 2px 2px 0 var(--stroke);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.45;
 }
 
@@ -1258,7 +1258,7 @@ h3 {
   background: var(--pop);
   color: #1b1f3b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -1278,7 +1278,7 @@ h3 {
   box-shadow: 2px 2px 0 var(--stroke);
   color: var(--ink);
   text-decoration: none;
-  font-weight: 800;
+  font-weight: 600;
   transition: transform 160ms var(--ease);
 }
 
@@ -1359,7 +1359,7 @@ h3 {
   border-radius: 999px;
   background: var(--pop);
   color: #1b1f3b;
-  font-weight: 800;
+  font-weight: 600;
   box-shadow: 2px 2px 0 var(--stroke);
   white-space: nowrap;
   animation: xp-float 1.6s var(--ease) forwards;
@@ -1477,7 +1477,7 @@ h3 {
 .goal-ring span {
   font-family: var(--font-display);
   font-size: 28px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .goal-ring small {
@@ -1588,7 +1588,7 @@ h3 {
   background: var(--pop);
   color: #1b1f3b;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 600;
   box-shadow: var(--hard-sm);
   max-width: calc(100vw - 32px);
 }
@@ -1814,7 +1814,7 @@ h3 {
   background: none;
   color: var(--pen);
   font: inherit;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
   cursor: pointer;
@@ -1897,7 +1897,7 @@ h3 {
   border-radius: 999px;
   background: var(--sheet);
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .cast-dot {
@@ -1933,7 +1933,7 @@ h3 {
   border: 1.5px dashed var(--pen);
   border-radius: var(--r-1);
   background: var(--pen-wash);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .scene-lines {
@@ -2005,7 +2005,7 @@ h3 {
 .speech-note {
   color: var(--pen);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .expr-grid {
@@ -2136,7 +2136,7 @@ h3 {
 }
 
 .catch summary {
-  font-weight: 700;
+  font-weight: 600;
   cursor: pointer;
 }
 
@@ -3045,7 +3045,7 @@ body[data-tuu="right"] .game-layer {
 .lang-pill-label {
   color: var(--ink-2);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .lang-pill-name {
@@ -3056,7 +3056,7 @@ body[data-tuu="right"] .game-layer {
 .lang-pill-native {
   margin-left: 6px;
   color: var(--ink-2);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .lang-pill-chev {
@@ -3125,7 +3125,7 @@ body[data-tuu="right"] .game-layer {
 
 .lang-menu-title {
   margin: 12px 6px 6px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .lang-menu-list {
@@ -3173,7 +3173,7 @@ body[data-tuu="right"] .game-layer {
 
 .lang-menu-name {
   display: grid;
-  font-weight: 800;
+  font-weight: 600;
   font-size: 14px;
   line-height: 1.2;
 }
@@ -3326,7 +3326,7 @@ body:has(.lang-subnav) [id] {
 
 .lang-subnav-name .tiny {
   color: var(--ink-2);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .lang-subnav-tabs {
@@ -3358,7 +3358,7 @@ body:has(.lang-subnav) [id] {
   padding: 8px 12px;
   border-radius: 999px;
   color: var(--ink-2);
-  font-weight: 800;
+  font-weight: 600;
   font-size: 14px;
   text-decoration: none;
   transition: background-color 160ms ease, color 160ms ease;
@@ -3404,7 +3404,7 @@ body:has(.lang-subnav) [id] {
   gap: 8px;
   flex: none;
   color: var(--ink-2);
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .lang-subnav-dots {
@@ -3856,7 +3856,7 @@ body:has(.lang-subnav) [id] {
 
 .path-banner-kicker {
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   opacity: 0.85;
@@ -3872,7 +3872,7 @@ body:has(.lang-subnav) [id] {
   border-radius: 14px;
   color: #fff;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
   transition: background-color 160ms ease;
 }
@@ -4084,7 +4084,7 @@ body:has(.lang-subnav) [id] {
   border-radius: 999px;
   background: var(--sheet);
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 600;
   white-space: nowrap;
   box-shadow: 2px 2px 0 var(--stroke);
   animation: node-bob 1.8s ease-in-out infinite reverse;
@@ -4355,7 +4355,7 @@ body[data-lesson] .tabbar {
   background: #ff8a3d;
   color: #fff;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   animation: combo-pop 420ms var(--ease);
 }
 
@@ -4426,7 +4426,7 @@ body[data-lesson] .tabbar {
   background: var(--pop);
   color: #1b1f3b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -4454,7 +4454,7 @@ body[data-lesson] .tabbar {
 }
 
 .ex-target-id {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .ex-target-text {
@@ -4480,7 +4480,7 @@ body[data-lesson] .tabbar {
 .ex-hint {
   color: var(--pen);
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .ex-speak,
@@ -4808,7 +4808,7 @@ body[data-lesson] .tabbar {
 }
 
 .lesson-praise {
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .lesson-solution {
@@ -4818,7 +4818,7 @@ body[data-lesson] .tabbar {
   gap: 6px;
   margin: 4px 0 0;
   color: #1b1f3b;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 [data-result] .lesson-solution .speak {
@@ -4954,7 +4954,7 @@ body[data-lesson] .tabbar {
   background: var(--lc);
   color: #fff;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -5029,7 +5029,7 @@ body[data-lesson] .tabbar {
   background: var(--pop);
   color: #1b1f3b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.03em;
 }
 
@@ -5059,7 +5059,7 @@ body[data-lesson] .tabbar {
 
 .path-start-sub {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   opacity: 0.9;
 }
 
@@ -5357,7 +5357,7 @@ body[data-lesson] .tabbar {
   border-radius: 999px;
   background: color-mix(in srgb, var(--sheet) 92%, transparent);
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   box-shadow: 2px 2px 0 var(--stroke);
 }
 
@@ -5421,7 +5421,7 @@ body[data-lesson] .tabbar {
 .world-preview-name {
   color: var(--ink-2);
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .world-preview-name > span {
@@ -5448,7 +5448,7 @@ body[data-lesson] .tabbar {
   border-radius: 16px;
   color: #fff;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
   text-shadow: 0 1px 2px rgb(0 0 0 / 0.6);
   transition: transform 220ms var(--ease), background-color 200ms ease, border-color 200ms ease;
@@ -5488,7 +5488,7 @@ body[data-lesson] .tabbar {
   background: var(--sheet);
   color: var(--ink);
   font-size: 14px;
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
   box-shadow: 2px 2px 0 var(--stroke);
 }
@@ -5567,7 +5567,7 @@ button.world-flag[aria-current="true"] {
   margin: -6px 0 -10px;
   color: #fff;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   text-shadow: 0 1px 3px rgb(0 0 0 / 0.65);
 }
 
@@ -5636,7 +5636,7 @@ button.world-flag[aria-current="true"] {
   box-shadow: var(--hard);
   font: inherit;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   cursor: pointer;
   animation: tuu-bubble-in 300ms var(--ease);
 }
@@ -6024,7 +6024,7 @@ button.world-flag[aria-current="true"] {
 .kj-kicker {
   margin: 0 0 6px;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--pen);
 }
 
@@ -6042,7 +6042,7 @@ button.world-flag[aria-current="true"] {
 
 .kj-reads dt {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .kj-reads dd {
@@ -6144,7 +6144,7 @@ button.world-flag[aria-current="true"] {
 
 .kj-quiz-sub {
   margin: 6px 0 0;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .kj-quiz-prompt {
@@ -6235,7 +6235,7 @@ button.world-flag[aria-current="true"] {
 .kj-quiz-score {
   margin: 0;
   font-size: 64px;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--pen);
 }
 
@@ -6278,7 +6278,7 @@ button.world-flag[aria-current="true"] {
   background: var(--pen);
   color: #fff;
   font-size: 20px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .kj-level-text {
@@ -6692,7 +6692,7 @@ button.world-flag[aria-current="true"] {
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .sp-grid {
@@ -6735,7 +6735,7 @@ button.world-flag[aria-current="true"] {
 
 .sp-tile-roman {
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 600;
   opacity: 0.75;
 }
 
@@ -6778,7 +6778,7 @@ button.world-flag[aria-current="true"] {
 .sp-char-roman {
   margin-left: 12px;
   font-size: 22px;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--ink-2);
 }
 
@@ -6864,7 +6864,7 @@ button.world-flag[aria-current="true"] {
 .sp-num text {
   fill: #fff;
   font-family: var(--font-sans);
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .sp-animate .sp-num {
@@ -6923,7 +6923,7 @@ button.world-flag[aria-current="true"] {
 
 .sp-frames span {
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--ink-2);
 }
 
@@ -7116,7 +7116,7 @@ button.world-flag[aria-current="true"] {
   gap: 10px;
   margin-top: 14px;
   color: var(--ink-2);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .hero-progress-bar {
@@ -7154,7 +7154,7 @@ button.world-flag[aria-current="true"] {
 .hero-stats dd {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 600;
   font-size: 22px;
   line-height: 1.1;
   color: var(--ink);
@@ -7349,7 +7349,7 @@ button.world-flag[aria-current="true"] {
   align-items: center;
   gap: 8px;
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 600;
   font-size: 18px;
   color: var(--ink);
 }
@@ -7405,7 +7405,7 @@ button.world-flag[aria-current="true"] {
     linear-gradient(var(--guide), var(--guide)) center / 100% 1px no-repeat,
     var(--sheet);
   font-size: 30px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -7435,7 +7435,7 @@ button.world-flag[aria-current="true"] {
   gap: 6px;
   width: min(80%, 240px);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .feat-dialog span {
@@ -7461,7 +7461,7 @@ button.world-flag[aria-current="true"] {
   border-radius: 8px;
   background: var(--sheet);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .feat-mail span:not(:first-child) {
@@ -7489,7 +7489,7 @@ button.world-flag[aria-current="true"] {
   border-radius: 6px;
   background: var(--sheet);
   font-size: 28px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .feat-cards span:nth-child(1) {
@@ -7551,7 +7551,7 @@ button.world-flag[aria-current="true"] {
   padding: 2px 8px;
   border-radius: 999px;
   background: var(--tone);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink-2);
 }
 
@@ -7793,7 +7793,7 @@ button.world-flag[aria-current="true"] {
   background: var(--sheet);
   box-shadow: 0 3px 0 var(--stroke);
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .feat-chips b[data-ghost] {
@@ -7908,4 +7908,139 @@ html[data-scrolling] .hero-mascot *,
 html[data-scrolling] .stage-mascot,
 html[data-scrolling] .stage-mascot * {
   animation-play-state: paused !important;
+}
+
+/* Contoh mini di kartu fitur tidak boleh terpecah per huruf di kolom sempit (HP). */
+.feat-chips b,
+.feat-glyphs b,
+.feat-levels b {
+  white-space: nowrap;
+  flex: none;
+}
+
+/* =========================================================
+   Lapisan rapi (unslop, mode poles). Merek dipertahankan, hiasannya dikurangi.
+   Produk    : belajar 12 bahasa dunia langsung dari bahasa Indonesia, gratis.
+   Karakter  : sabar, jenaka, penasaran seperti pelancong.
+   Dunia     : kartu pos pixel art dari tiap negara dan stiker bergaris tinta.
+   Momen     : pemandangan pixel di kartu bahasa dan gelembung sapaan di hero.
+   Ciri khas : garis tinta dengan bayangan geser kecil, hanya untuk kartu dan
+               tombol utama. Tombol kecil, chip, dan ikon cukup bergaris.
+   ========================================================= */
+
+:root {
+  --hard: 3px 3px 0 var(--stroke);
+  --hard-sm: 2px 2px 0 var(--stroke);
+  --hard-lg: 4px 4px 0 var(--stroke);
+}
+
+/* Hierarki dari ukuran, bukan ketebalan. */
+h1,
+h2,
+h3 {
+  font-weight: 500;
+}
+
+/* Kontrol kecil tidak ikut berbayang: satu ciri khas, dipakai di tempat yang tepat. */
+.btn:not(.btn-primary),
+.hero-chip,
+.hero-tabs.anime button,
+.chips .chip,
+.lang-pill,
+.hud,
+.speak,
+.flag-circle,
+.home-exam,
+.feat-chips b,
+.feat-glyphs b,
+.feat-levels b {
+  box-shadow: none !important;
+}
+
+.btn:not(.btn-primary):hover,
+.hero-tabs.anime button:hover,
+.home-exam:hover {
+  transform: none;
+  background-color: var(--sheet-2);
+}
+
+.speak:hover {
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  /* Tombol jeda tetap sebaris dengan sapaan; teks yang kepanjangan dipotong rapi. */
+  .home-hero .hero-meta {
+    flex-wrap: nowrap;
+  }
+
+  .home-hero .hero-meta .hero-chip {
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .home-hero .hero-meta .speak {
+    flex: none;
+  }
+
+  /* Kartu fitur di HP: daftar sederhana. Contoh mini yang diperkecil hanya
+     terpotong dan sulit dibaca, jadi disembunyikan; ikon di judul sudah cukup. */
+  .feature-card {
+    grid-template-columns: none;
+    box-shadow: none;
+  }
+
+  .feature-sample {
+    display: none;
+  }
+
+  .feature-body {
+    padding: 16px;
+  }
+
+  /* Bayangan kartu sedikit lebih kecil di layar sempit agar tidak terasa sesak. */
+  .lang-card,
+  .home-hero-copy,
+  .bubble {
+    box-shadow: var(--hard-sm);
+  }
+}
+
+/* Titik pesan Tuu diam: perhatian cukup dari kemunculannya, bukan dari gerak berulang. */
+.tuu-nudge-dots i {
+  animation: none;
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  /* Di HP pesan Tuu cukup berupa tombol titik kecil agar tidak menutupi teks. */
+  .tuu-nudge {
+    min-height: 32px;
+    padding: 6px 10px;
+    box-shadow: var(--hard-sm);
+  }
+
+  .tuu-nudge-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Halaman bahasa di HP: pemandangan cukup sebagai pembuka, judul segera terlihat. */
+  .page-anime-head .anime-hero {
+    height: min(var(--hero-h, 340px), 240px);
+  }
+
+  .page-anime-head .hero-card {
+    margin-top: -48px;
+    padding: 20px;
+  }
 }
