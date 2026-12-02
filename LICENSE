@@ -1,0 +1,68 @@
+Tutur memakai dua lisensi: satu untuk kode, satu untuk materi pelajaran.
+Materi dari pihak lain tetap memakai lisensi aslinya (lihat bagian 3).
+
+======================================================================
+1. Kode sumber: MIT License
+======================================================================
+
+Berlaku untuk kode di folder src/ dan scripts/, berkas konfigurasi, serta
+gaya tampilan (CSS), kecuali yang disebut di bagian 3.
+
+MIT License
+
+Copyright (c) 2026 ReygaElkigia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+2. Materi pelajaran: Creative Commons Attribution-ShareAlike 4.0
+======================================================================
+
+Berlaku untuk materi yang ditulis Tutur: penjelasan, daftar kosakata dan
+frasa, arti dalam bahasa Indonesia, soal latihan, contoh kalimat berlabel
+"Contoh Tutur", serta ilustrasi pemandangan dan maskot Tuu.
+
+Copyright (c) 2026 ReygaElkigia
+Dilisensikan di bawah CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Anda boleh menyalin, membagikan, dan mengubah materi ini, termasuk untuk
+keperluan komersial, selama mencantumkan "Tutur" sebagai sumber dan
+membagikan hasil turunannya dengan lisensi yang sama.
+
+======================================================================
+3. Materi pihak lain
+======================================================================
+
+Materi berikut bukan milik Tutur dan tetap memakai lisensi aslinya. Daftar
+lengkap beserta atribusinya ada di halaman /kredit/ situs ini.
+
+- Rekaman penutur asli dari Lingua Libre (Wikimedia Commons): lisensi per
+  rekaman, umumnya CC BY-SA 4.0. Indeksnya ada di public/audio/.
+- Kalimat dan terjemahan dari Tatoeba: CC BY 2.0 FR. Ada di public/kalimat/.
+- Data kanji dari KANJIDIC2 dan JMdict (EDRDG): lisensi EDRDG, data
+  turunannya CC BY-SA. Ada di public/kanji/.
+- Urutan goresan kana dari KanjiVG: CC BY-SA 3.0.
+- Urutan goresan hangul dari Hangul Writer: MIT
+  (public/strokes/LICENSE-hangul-writer.txt).
+- Urutan goresan hanzi dari Make Me a Hanzi / hanzi-writer-data: Arphic
+  Public License (public/strokes/LICENSE-hanzi-arphic.txt).
+- Fon M PLUS Rounded 1c dan Nunito: SIL Open Font License.
+- Ikon Lucide: ISC.
+- Video YouTube: milik kanalnya masing-masing, hanya disematkan.

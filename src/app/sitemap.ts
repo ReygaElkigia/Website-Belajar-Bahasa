@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("video/", 0.6),
     page("tuu/", 0.3),
     page("kredit/", 0.3),
+    page("privasi/", 0.2),
   ];
   for (const l of languages) {
     const b = `bahasa/${l.slug}/`;

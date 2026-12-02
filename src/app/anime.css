@@ -8044,3 +8044,52 @@ h3 {
     padding: 20px;
   }
 }
+
+/* Ringkasan rekaman per bahasa di halaman kredit */
+.credit-langs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.credit-langs li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* Teks panjang (halaman privasi): lebar baca nyaman dan jarak antarbagian jelas. */
+.prose-block {
+  max-width: 720px;
+}
+
+.prose-block h2 {
+  margin: 40px 0 12px;
+  font-size: 24px;
+}
+
+.prose-block h2:first-child {
+  margin-top: 0;
+}
+
+.prose-block p,
+.prose-block li {
+  line-height: 1.65;
+}
+
+.prose-block p {
+  margin: 0 0 12px;
+}
+
+.prose-block ul {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding-left: 20px;
+}

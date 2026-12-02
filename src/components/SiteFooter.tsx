@@ -55,6 +55,9 @@ export function SiteFooter() {
             <li>
               <Link href="/kredit/">Kredit dan lisensi</Link>
             </li>
+            <li>
+              <Link href="/privasi/">Privasi</Link>
+            </li>
           </ul>
         </div>
       </div>
