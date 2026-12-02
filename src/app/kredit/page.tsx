@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { conceptById, languages } from "@/data";
+import Link from "@/components/Link";
+import { languages } from "@/data";
 import { creditsFor, recordingCount } from "@/data/audioCredits";
 import { PageHero } from "@/components/anime/Themed";
+import { Flag } from "@/components/Flag";
 import { KANJI_SOURCES } from "@/data/kanji";
 
 export const metadata: Metadata = {
@@ -32,51 +34,42 @@ export default function CreditsPage() {
                 ? `${total} rekaman kata berasal dari proyek Lingua Libre dan disimpan di Wikimedia Commons. Setiap rekaman tetap milik perekamnya dan dipakai sesuai lisensinya (umumnya CC BY-SA 4.0). Kata tanpa rekaman dibacakan oleh suara perangkat Anda.`
                 : "Rekaman penutur asli sedang dikumpulkan dari proyek Lingua Libre. Untuk sementara, semua kata dibacakan oleh suara perangkat Anda."}
             </p>
-            {languages.map((l) => {
-              const rows = Object.entries(creditsFor(l.slug));
-              if (!rows.length) return null;
-              return (
-                <details key={l.slug} className="panel" style={{ marginBottom: 12 }}>
-                  <summary style={{ cursor: "pointer", fontWeight: 600 }}>
-                    Bahasa {l.name}: {rows.length} rekaman
-                  </summary>
-                  <div style={{ overflowX: "auto", marginTop: 12 }}>
-                    <table className="progress-table">
-                      <thead>
-                        <tr>
-                          <th scope="col">Kata</th>
-                          <th scope="col">Arti</th>
-                          <th scope="col">Perekam</th>
-                          <th scope="col">Lisensi</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {rows.map(([id, c]) => (
-                          <tr key={id}>
-                            <td lang={l.tts} dir={l.dir}>
-                              <a href={c.page} target="_blank" rel="noreferrer">
-                                {c.word}
-                              </a>
-                            </td>
-                            <td>{conceptById[id]?.word}</td>
-                            <td>{c.artist}</td>
-                            <td>
-                              {c.licenseUrl ? (
-                                <a href={c.licenseUrl} target="_blank" rel="noreferrer">
-                                  {c.license}
-                                </a>
-                              ) : (
-                                c.license
-                              )}
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </details>
-              );
-            })}
+            {/* Tabel lengkap per bahasa ada di /kredit/<bahasa>/ agar halaman ini tetap ringan. */}
+            <ul className="credit-langs">
+              {languages.map((l) => {
+                const n = Object.keys(creditsFor(l.slug)).length;
+                return (
+                  <li key={l.slug}>
+                    {n > 0 ? (
+                      <Link href={`/kredit/${l.slug}/`} className="flag-label">
+                        <Flag slug={l.slug} size={18} /> {l.name}
+                      </Link>
+                    ) : (
+                      <span className="flag-label">
+                        <Flag slug={l.slug} size={18} /> {l.name}
+                      </span>
+                    )}
+                    <span className="muted small">{n > 0 ? `${n} rekaman` : "belum ada rekaman"}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+
+          <section>
+            <h2 style={{ marginBottom: 8 }}>Lisensi Tutur</h2>
+            <p className="muted">
+              Kode sumber Tutur memakai lisensi MIT. Materi pelajaran yang ditulis Tutur (penjelasan, kosakata, frasa, dan
+              contoh kalimat Tutur) dibagikan dengan lisensi{" "}
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.id" target="_blank" rel="noreferrer">
+                CC BY-SA 4.0
+              </a>
+              . Materi dari pihak lain di halaman ini tetap memakai lisensi aslinya. Rincian lengkapnya ada di berkas{" "}
+              <a href="https://github.com/ReygaElkigia/Website-Belajar-Bahasa/blob/main/LICENSE" target="_blank" rel="noreferrer">
+                LICENSE
+              </a>
+              .
+            </p>
           </section>
 
           <section>

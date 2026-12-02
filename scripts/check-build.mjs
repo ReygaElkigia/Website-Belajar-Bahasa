@@ -28,6 +28,8 @@ if (!fs.existsSync(out)) {
 const pages = [
   ["index.html", "Belajar bahasa dunia"],
   ["bahasa/index.html", "Daftar bahasa sekarang ada di Beranda"],
+  ["privasi/index.html", "tidak memakai alat pelacak"],
+  ["kredit/jepang/index.html", "Rekaman bahasa"],
   ["kamus/index.html", "Kamus"],
   ["latihan/index.html", "Kartu hafalan"],
   ["ujian/index.html", "Ujian"],
