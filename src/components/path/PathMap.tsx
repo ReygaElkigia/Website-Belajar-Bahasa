@@ -3,8 +3,8 @@
 import Link from "@/components/Link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, BookOpenText, Check, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, RotateCcw, Trophy, Type, Volume2, VolumeX } from "lucide-react";
-import { heartsNow, MAX_HEARTS, mistakeIds, PASS, setPlacement, setRelaxed, streak, today, useProgress } from "@/lib/progress";
+import { BookOpen, BookOpenText, Check, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, RotateCcw, Timer, Trophy, Type, Volume2, VolumeX } from "lucide-react";
+import { fmtDuration, heartsNow, MAX_HEARTS, mistakeIds, PASS, setPlacement, setRelaxed, streak, today, useProgress } from "@/lib/progress";
 import { lessonDefs, type LessonDef } from "@/lib/lessons";
 import { sfxOn, setSfx } from "@/lib/sfx";
 import { TuuSprite } from "../companion/TuuSprite";
@@ -174,7 +174,7 @@ export function PathMap({ lang, units, stories }: Props) {
                           data-kind={d.icon}
                           data-just={just === d.key || undefined}
                           aria-expanded={open}
-                          aria-label={`${u.title}: ${d.title}. ${st === "done" ? `Selesai, ${r?.stars} bintang` : st === "current" ? "Pelajaran berikutnya" : "Terkunci"}`}
+                          aria-label={`${u.title}: ${d.title}. ${st === "done" ? `Selesai, ${r?.stars} bintang${r?.ms !== undefined ? `, rekor ${fmtDuration(r.ms)}` : ""}` : st === "current" ? "Pelajaran berikutnya" : "Terkunci"}`}
                           onClick={() => setOpenKey(open ? null : d.key)}
                         >
                           <span className="path-node-face">{icon(d, st)}</span>
@@ -188,11 +188,20 @@ export function PathMap({ lang, units, stories }: Props) {
                             ))}
                           </span>
                         )}
+                        {st === "done" && r?.ms !== undefined && (
+                          <span className="path-best" title="Waktu tercepat" aria-hidden>
+                            <Timer size={12} strokeWidth={2} /> {fmtDuration(r.ms)}
+                          </span>
+                        )}
                         {open && (
                           <div className="path-pop" data-state={st} role="dialog" aria-label={d.title}>
                             <strong>{d.title}</strong>
                             <span className="small">{st === "locked" ? "Selesaikan pelajaran sebelumnya untuk membuka ini." : d.about}</span>
-                            {st === "done" && r && <span className="tiny">Akurasi terbaik {r.best}% · {r.times}× dikerjakan</span>}
+                            {st === "done" && r && (
+                              <span className="tiny">
+                                Akurasi terbaik {r.best}%{r.ms !== undefined ? ` · rekor ${fmtDuration(r.ms)}` : ""} · {r.times}× dikerjakan
+                              </span>
+                            )}
                             {st !== "locked" && (
                               <Link className="btn btn-sm path-pop-go" href={`/bahasa/${lang.slug}/pelajaran/?u=${u.id}&l=${d.n}`}>
                                 {st === "done" ? <RotateCcw size={16} aria-hidden /> : <Play size={16} aria-hidden />}
