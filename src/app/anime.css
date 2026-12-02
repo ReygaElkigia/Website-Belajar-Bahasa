@@ -8280,3 +8280,125 @@ h3 {
     transition: none;
   }
 }
+
+/* =========================================================
+   Mao bergerak di banyak tempat (satu kanvas yang berpindah, lib/maoStage)
+   ========================================================= */
+
+/* Potret cadangan mengikuti lebar kotaknya. */
+.mao-live .mao-live-still {
+  width: var(--mao-w, 100%) !important;
+  height: auto !important;
+  aspect-ratio: 1;
+}
+
+/* Dok pojok lebih besar agar Mao jelas terlihat. */
+.tuu-dock {
+  --mao-w: 92px;
+  --mao-h: 116px;
+}
+
+@media (min-width: 860px) {
+  .tuu-dock {
+    --mao-w: 150px;
+    --mao-h: 190px;
+  }
+}
+
+@media (max-width: 859px) {
+  .tuu-dock[data-tucked] {
+    --mao-w: 52px;
+    --mao-h: 52px;
+  }
+}
+
+/* Slot di dalam halaman (kartu hafalan, kuis, jalur, progres, ...). */
+.mao-slot {
+  flex: none;
+}
+
+.mao-slot .mao-live-canvas {
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+}
+
+.mascot-says[data-live] {
+  align-items: end;
+}
+
+/* Pelajaran: Mao berdiri di atas bilah bawah, di sisi kiri. */
+.lesson-foot {
+  position: relative;
+}
+
+.lesson-mao {
+  position: absolute;
+  bottom: calc(100% + 2px);
+  left: 8px;
+  z-index: 2;
+  width: 96px;
+  height: 120px;
+  pointer-events: none;
+}
+
+.lesson-body {
+  padding-bottom: 132px;
+}
+
+.lesson-feedback {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+@media (min-width: 1100px) {
+  .lesson-mao {
+    left: max(16px, calc(50% - 560px));
+    width: 170px;
+    height: 212px;
+  }
+
+  .lesson-body {
+    padding-bottom: 24px;
+  }
+}
+
+/* Layar selesai, hati habis, dan dialog keluar: Mao besar di tengah. */
+.lesson-done-mao {
+  width: 200px;
+  height: 250px;
+}
+
+.lesson-modal-mao {
+  width: 120px;
+  height: 150px;
+}
+
+@media (max-width: 640px) {
+  .lesson-done-mao {
+    width: 150px;
+    height: 188px;
+  }
+
+  /* Hero beranda: Mao bergerak sedikit lebih besar dari potret sebelumnya. */
+  .home-hero .hero-mascot {
+    width: 76px !important;
+    height: 95px !important;
+  }
+}
+
+/* Saat Mao sedang tampil di dalam halaman, dok pojok cukup gagang potret kecil. */
+.tuu-dock .mao-live[data-away] {
+  --mao-w: 56px;
+  width: 56px;
+  height: 56px;
+}
+
+/* Kartu hafalan: Mao berdiri di pojok kanan bawah, di depan kartu. */
+.stage-mascot.mao-live {
+  position: absolute;
+  top: auto;
+  right: 8px;
+  bottom: 0;
+  left: auto;
+  z-index: 4;
+  pointer-events: none;
+}

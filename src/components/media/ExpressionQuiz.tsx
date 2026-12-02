@@ -83,6 +83,8 @@ export function ExpressionQuiz({
       <div className="panel">
         <MascotSays
           mood={score >= 100 ? "cheer" : score >= 70 ? "happy" : "think"}
+          size={110}
+          live
         >
           <strong>
             {right} dari {qs.length} benar.

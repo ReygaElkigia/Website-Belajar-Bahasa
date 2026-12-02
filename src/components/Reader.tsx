@@ -300,6 +300,8 @@ export function Reader({ reading, langSlug, tts, dir }: Props) {
           <div className="panel reader-result" aria-live="polite">
             <MascotSays
               mood={score >= 100 ? "cheer" : score >= PASS ? "happy" : "think"}
+              size={110}
+              live
             >
               <strong>
                 Skor {score}: {right} dari {reading.questions.length} benar.

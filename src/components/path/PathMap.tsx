@@ -163,7 +163,7 @@ export function PathMap({ lang, units, stories }: Props) {
                       <div className="path-node-wrap" ref={st === "current" ? currentRef : undefined}>
                         {st === "current" && (
                           <span className="path-tuu" aria-hidden>
-                            <TuuSprite mood={doneCount === 0 ? "wave" : "happy"} size={74} />
+                            <TuuSprite mood={doneCount === 0 ? "wave" : "happy"} size={84} live />
                             <span className="path-tuu-bubble">{doneCount === 0 ? "Mulai!" : "Ayo lanjut!"}</span>
                           </span>
                         )}

@@ -150,7 +150,7 @@ export function Quiz({ items, pool, langSlug, langName, tts, dir, unitId, nextHr
     return (
       <div className="quiz panel" aria-live="polite">
         <div className="row" style={{ gap: 16, alignItems: "center", flexWrap: "nowrap" }}>
-          <Mascot mood={score >= 100 ? "cheer" : passed ? "happy" : "think"} size={88} />
+          <Mascot mood={score >= 100 ? "cheer" : passed ? "happy" : "sad"} size={120} live />
           <div>
             <p className="muted small">Hasil kuis</p>
             <p className="score mt-2">{score}</p>
@@ -249,7 +249,7 @@ export function Quiz({ items, pool, langSlug, langName, tts, dir, unitId, nextHr
       </ul>
       {picked && (
         <div className="feedback" data-ok={isRight} aria-live="polite">
-          <MascotSays mood={isRight ? "happy" : "sad"} size={64}>
+          <MascotSays mood={isRight ? "happy" : "sad"} size={88} live>
             {isRight ? (
               <>
                 <b lang={PRAISE[langSlug]?.tts}>{PRAISE[langSlug]?.text}</b> {CHEER_RIGHT[n % CHEER_RIGHT.length]} <span className="xp-chip">+{XP.correct} XP</span>

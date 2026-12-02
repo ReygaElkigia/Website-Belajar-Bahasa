@@ -56,7 +56,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
   return (
     <div className="stack" style={{ display: "grid", gap: 64 }}>
       <section className="level-card">
-        <Mascot mood={goalPct >= 100 ? "cheer" : todayXp > 0 ? "happy" : "idle"} size={132} />
+        <Mascot mood={goalPct >= 100 ? "cheer" : todayXp > 0 ? "happy" : "idle"} size={132} live />
         <div className="level-main">
           <p className="small muted">Level {lv.level}</p>
           <h2>{lv.title}</h2>
