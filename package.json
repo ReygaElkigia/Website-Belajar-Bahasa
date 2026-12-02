@@ -12,8 +12,18 @@
   "dependencies": {
     "@fontsource-variable/nunito": "^5.3.0",
     "@fontsource/m-plus-rounded-1c": "^5.3.0",
+    "@pixi/constants": "6.5.10",
+    "@pixi/core": "6.5.10",
+    "@pixi/display": "6.5.10",
+    "@pixi/extensions": "6.5.10",
+    "@pixi/math": "6.5.10",
+    "@pixi/runner": "6.5.10",
+    "@pixi/settings": "6.5.10",
+    "@pixi/ticker": "6.5.10",
+    "@pixi/utils": "6.5.10",
     "lucide-react": "^1.79.0",
     "next": "^16.4.6",
+    "pixi-live2d-display": "0.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

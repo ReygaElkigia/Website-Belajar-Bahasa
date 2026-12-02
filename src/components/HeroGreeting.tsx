@@ -201,7 +201,7 @@ export function HeroGreeting({
 
         <div className="hero-greet">
           <div className="hero-speaker">
-            <Mascot mood={speaking ? "cheer" : "happy"} size={120} className="hero-mascot" title="Tuu, maskot Tutur, sedang menyapa" />
+            <Mascot mood={speaking ? "cheer" : "happy"} size={120} className="hero-mascot" title="Mao, maskot Tutur, sedang menyapa" />
             <div className="bubble">
               <button
                 key={g.slug}

@@ -1,60 +1,54 @@
 import type { Metadata } from "next";
+import Link from "@/components/Link";
 import { PageHero } from "@/components/anime/Themed";
-import { TuuSprite, type TuuMood } from "@/components/companion/TuuSprite";
+import { MaoPortrait, type MaoFace } from "@/components/mao/MaoPortrait";
 import { TuuSettingsPanel } from "@/components/companion/TuuSettingsPanel";
 
+/* Alamat /tuu/ dipertahankan agar tautan lama tetap jalan; pendampingnya kini Mao. */
 export const metadata: Metadata = {
-  title: "Kenalan dengan Tuu",
-  description: "Tuu, maskot pendamping Tutur: ekspresi, reaksi terhadap aktivitas belajar, dan cara mengaturnya.",
+  title: "Kenalan dengan Mao",
+  description: "Mao, pemandu Tutur: ekspresi, reaksi terhadap aktivitas belajar, dan cara mengaturnya.",
 };
 
-const MOODS: { mood: TuuMood; name: string; when: string }[] = [
-  { mood: "wave", name: "Menyapa", when: "Saat kamu datang, membuka dunia bahasa baru, atau kembali setelah lama pergi." },
-  { mood: "idle", name: "Santai", when: "Menemanimu membaca. Matanya mengikuti kursor dan sesekali berkedip." },
-  { mood: "happy", name: "Senang", when: "Setiap jawaban benar dan setiap XP yang kamu dapat." },
-  { mood: "wink", name: "Mengedip", when: "Jawaban benar beruntun, atau saat berbagi fakta unik tentang bahasa." },
-  { mood: "cheer", name: "Bersorak", when: "Combo 3 dan 5 jawaban benar, naik level, dan target harian tercapai." },
-  { mood: "love", name: "Terharu", when: "Nilai sempurna dan combo 10 jawaban benar." },
-  { mood: "proud", name: "Bangga", when: "Lulus kuis atau bacaan, dapat lencana, dan saat membuka halaman progres." },
-  { mood: "shy", name: "Malu-malu", when: "Saat kamu mengetuknya, dan saat mengingatkanmu beristirahat." },
-  { mood: "sad", name: "Sedih", when: "Jawaban salah (sebentar saja) dan saat internet terputus." },
-  { mood: "nervous", name: "Gugup", when: "Tiga jawaban salah berturut-turut, atau runtunan belajarmu terancam putus." },
-  { mood: "think", name: "Berpikir", when: "Saat kamu mengetik di kamus, kuis selesai dengan skor rendah, atau kamu diam cukup lama." },
-  { mood: "focus", name: "Fokus", when: "Selama latihan ujian. Tuu memakai ikat kepala dan tidak banyak bicara." },
-  { mood: "surprised", name: "Kaget", when: "Saat kartu hafalan dibalik, saat diseret, atau saat dibangunkan." },
-  { mood: "listen", name: "Mendengarkan", when: "Setiap kali suara diputar, dan di mode bayangan." },
-  { mood: "read", name: "Membaca", when: "Di halaman bacaan bertingkat." },
-  { mood: "sleep", name: "Tertidur", when: "Kalau kamu tidak melakukan apa-apa hampir dua menit. Gerakkan apa saja untuk membangunkannya." },
-  { mood: "dizzy", name: "Pusing", when: "Kalau diketuk lima kali dengan cepat. Kasihan, kan?" },
+const FACES: { face: MaoFace; name: string; when: string }[] = [
+  { face: "happy", name: "Senang", when: "Saat kamu datang, setiap jawaban benar, dan setiap XP yang kamu dapat." },
+  { face: "idle", name: "Santai", when: "Menemanimu membaca dan mendengarkan. Kepala dan matanya mengikuti kursor atau jarimu." },
+  { face: "cheer", name: "Berbinar", when: "Combo jawaban benar, nilai sempurna, naik level, lencana baru, dan target harian tercapai." },
+  { face: "shy", name: "Malu-malu", when: "Saat kamu mengetuknya, dan saat mengingatkanmu beristirahat." },
+  { face: "sad", name: "Sedih", when: "Jawaban salah (sebentar saja), tiga salah berturut-turut, dan saat internet terputus." },
+  { face: "think", name: "Berpikir", when: "Saat kamu mengetik di kamus, membaca cerita, atau kuis selesai dengan skor rendah." },
+  { face: "surprised", name: "Kaget", when: "Saat kartu hafalan dibalik, saat diseret, atau saat dibangunkan." },
+  { face: "sleep", name: "Tertidur", when: "Kalau kamu tidak melakukan apa-apa hampir dua menit. Gerakkan apa saja untuk membangunkannya." },
+  { face: "pout", name: "Cemberut", when: "Kalau diketuk berkali-kali dengan cepat." },
 ];
 
-export default function TuuPage() {
+export default function MaoPage() {
   return (
     <>
       <PageHero height={300} overlap={90}>
         <div className="tuu-hero">
           <div className="stack">
-            <h1>Kenalan dengan Tuu</h1>
+            <h1>Kenalan dengan Mao</h1>
             <p className="lead">
-              Tuu adalah balon kata kecil yang menemanimu di setiap halaman. Ia memperhatikan apa yang kamu lakukan, ikut senang saat
-              jawabanmu benar, menyemangati saat salah, dan mengingatkan kartu yang perlu diulang. Syalnya berganti warna mengikuti dunia
-              bahasa yang sedang kamu kunjungi.
+              Mao adalah penyihir kecil yang menemanimu di setiap halaman. Ia memperhatikan apa yang kamu lakukan, ikut senang saat
+              jawabanmu benar, menyemangati saat salah, dan mengingatkan kartu yang perlu diulang. Di pojok layar ia bergerak sungguhan:
+              bernapas, berkedip, rambut dan topinya bergoyang, dan kepalanya menoleh mengikuti kursormu.
             </p>
           </div>
-          <TuuSprite mood="wave" size={150} />
+          <MaoPortrait mood="happy" size={150} />
         </div>
       </PageHero>
 
       <section className="section">
         <div className="wrap">
           <div className="section-head">
-            <h2>{MOODS.length} ekspresi Tuu</h2>
-            <p className="muted">Setiap ekspresi punya gerakan dan efeknya sendiri. Ini kapan masing-masing muncul.</p>
+            <h2>{FACES.length} ekspresi Mao</h2>
+            <p className="muted">Ekspresi berganti perlahan sesuai yang sedang terjadi. Ini kapan masing-masing muncul.</p>
           </div>
           <ul className="mood-grid">
-            {MOODS.map((m) => (
-              <li key={m.mood} className="mood-card">
-                <TuuSprite mood={m.mood} size={110} />
+            {FACES.map((m) => (
+              <li key={m.face} className="mood-card">
+                <MaoPortrait mood={m.face} size={110} />
                 <div>
                   <h3>{m.name}</h3>
                   <p className="small muted">{m.when}</p>
@@ -69,7 +63,7 @@ export default function TuuPage() {
         <div className="wrap two-col">
           <div>
             <div className="section-head">
-              <h2>Apa saja yang Tuu perhatikan</h2>
+              <h2>Apa saja yang Mao perhatikan</h2>
             </div>
             <ul className="tuu-list">
               <li>
@@ -77,7 +71,7 @@ export default function TuuPage() {
                 sedang dipelajari, lengkap dengan tombol dengar.
               </li>
               <li>
-                <strong>Jawabanmu.</strong> Kuis unit, kuis ungkapan, bacaan, kartu hafalan, dan latihan ujian. Tuu menghitung jawaban benar
+                <strong>Jawabanmu.</strong> Kuis unit, kuis ungkapan, bacaan, kartu hafalan, dan latihan ujian. Mao menghitung jawaban benar
                 beruntun dan menyemangati setelah beberapa kali salah.
               </li>
               <li>
@@ -95,15 +89,24 @@ export default function TuuPage() {
             <h3 className="mt-6">Cara berinteraksi</h3>
             <ul className="tuu-list">
               <li>
-                <strong>Ketuk Tuu</strong> untuk tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
+                <strong>Ketuk Mao</strong> untuk tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
               </li>
               <li>
-                <strong>Seret Tuu</strong> ke sisi kiri atau kanan layar.
+                <strong>Seret Mao</strong> ke sisi kiri atau kanan layar.
               </li>
               <li>
-                <strong>Tombol ⋯</strong> di samping Tuu membuka menu: tips halaman, mode tenang, pindah sisi, dan sembunyikan.
+                <strong>Tombol ⋯</strong> di samping Mao membuka menu: tips halaman, mode tenang, pindah sisi, dan sembunyikan.
+              </li>
+              <li>
+                <strong>Hemat baterai.</strong> Jika perangkatmu memakai &ldquo;kurangi gerakan&rdquo; atau mode hemat data, Mao tampil sebagai
+                gambar diam.
               </li>
             </ul>
+            <h3 className="mt-6">Tentang karakter ini</h3>
+            <p className="small muted">
+              Mao (Mao Niziiro) adalah karakter sampel resmi Live2D. This content uses sample data owned and copyrighted by Live2D Inc.
+              Rinciannya ada di halaman <Link href="/kredit/">kredit dan lisensi</Link>.
+            </p>
           </div>
           <aside className="aside-sticky">
             <TuuSettingsPanel />

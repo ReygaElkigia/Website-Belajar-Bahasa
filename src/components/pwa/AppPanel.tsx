@@ -53,7 +53,7 @@ export function AppPanel({ langs }: { langs: { slug: string; name: string }[] })
     if (r === "denied") setMsg("Izin notifikasi ditolak. Aktifkan lewat pengaturan situs di peramban.");
     if (r === "unsupported") setMsg("Peramban ini tidak mendukung notifikasi. Pengingat tetap muncul di dalam aplikasi.");
     if (r === "in-app")
-      setMsg("Notifikasi aktif, tetapi pengingat otomatis harian hanya tersedia di Chrome Android untuk aplikasi yang sudah dipasang. Di perangkat ini, Tuu mengingatkan saat aplikasi dibuka.");
+      setMsg("Notifikasi aktif, tetapi pengingat otomatis harian hanya tersedia di Chrome Android untuk aplikasi yang sudah dipasang. Di perangkat ini, Mao mengingatkan saat aplikasi dibuka.");
   };
 
   return (

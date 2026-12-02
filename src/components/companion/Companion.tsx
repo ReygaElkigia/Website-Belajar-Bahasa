@@ -12,6 +12,7 @@ import { themeFor } from "@/data/themes";
 import { unitById } from "@/data/curriculum";
 import * as L from "@/data/tuuLines";
 import { TuuSprite, type TuuMood } from "./TuuSprite";
+import { MaoLive2D } from "../mao/MaoLive2D";
 
 /* ---------- Jenis data ---------- */
 
@@ -129,7 +130,7 @@ function contextFor(path: string, level: number, run: number): Ctx {
 }
 
 /**
- * Tuu, maskot pendamping. Duduk di pojok layar di setiap halaman dan bereaksi
+ * Mao, maskot pendamping. Duduk di pojok layar di setiap halaman dan bereaksi
  * pada apa yang dilakukan pengunjung: halaman yang dibuka, jawaban kuis,
  * kartu hafalan, suara yang diputar, waktu, kebiasaan, bahkan saat
  * pengunjung diam terlalu lama.
@@ -150,7 +151,7 @@ export function Companion() {
   const [reading, setReading] = useState(false);
   /** Layar lebar dan pengunjung sedang membaca: balon diringkas agar tidak menutupi isi halaman. */
   const [deskReading, setDeskReading] = useState(false);
-  /** Posisi scroll saat Tuu dipanggil keluar dari tepi; null = Tuu boleh bersembunyi. */
+  /** Posisi scroll saat Mao dipanggil keluar dari tepi; null = Mao boleh bersembunyi. */
   const [awakeAt, setAwakeAt] = useState<number | null>(null);
   const awakeRef = useRef<number | null>(null);
   awakeRef.current = awakeAt;
@@ -197,7 +198,7 @@ export function Companion() {
       setNearTop(narrow.matches && y < 240);
       setReading(narrow.matches && y >= 240);
       setDeskReading(!narrow.matches && y >= 240);
-      // Setelah dipanggil, Tuu kembali ke tepi begitu pengunjung lanjut membaca.
+      // Setelah dipanggil, Mao kembali ke tepi begitu pengunjung lanjut membaca.
       if (awakeRef.current !== null && Math.abs(y - awakeRef.current) > 160) setAwakeAt(null);
     };
     // Paling banyak sekali per frame, bukan di setiap event scroll.
@@ -285,9 +286,11 @@ export function Companion() {
   const dismiss = () => showNext();
 
   const collapsed = !!msg && ((!!msg.peek && nearTop) || deskReading) && opened !== msg.id;
-  /** Di layar sempit saat membaca, Tuu mengintip dari tepi agar tidak menutupi tombol dengar. */
-  const tucked = reading && awakeAt === null && !menu && !dragPos;
-  /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas atau Tuu bersembunyi. */
+  /** Di layar sempit saat membaca, Mao mengintip dari tepi agar tidak menutupi tombol dengar. */
+  // Di layar sempit Mao selalu bersembunyi di tepi (gagang potret kecil) sampai dipanggil,
+  // agar tidak menutupi isi halaman maupun tombol dengar.
+  const tucked = (reading || nearTop) && awakeAt === null && !menu && !dragPos;
+  /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas atau Mao bersembunyi. */
   const held = collapsed || tucked;
 
   // Efek mesin ketik (menunggu sampai balon dibuka)
@@ -341,7 +344,7 @@ export function Companion() {
             mood: i === 0 ? "wave" : i === 1 ? "happy" : "wink",
             priority: 2,
             sticky: true,
-            peek: i === 0,
+            // Perkenalan langsung tampil sebagai balon: pengunjung baru perlu tahu siapa Mao.
             actions: [
               i < L.INTRO.length - 1
                 ? { label: "Lanjut", run: () => step(i + 1) }
@@ -354,11 +357,15 @@ export function Companion() {
                       }
                       flash("cheer", 1800);
                       showNext();
+                      // Selesai berkenalan: di layar sempit Mao kembali bersembunyi di tepi.
+                      setAwakeAt(null);
                     },
                   },
             ],
           });
         };
+        // Perkenalan pertama: Mao keluar dari tepi agar pengunjung baru melihatnya.
+        setAwakeAt(window.scrollY);
         step(0);
         return;
       }
@@ -638,59 +645,7 @@ export function Companion() {
     return () => window.clearTimeout(t);
   }, [mounted, settings.hidden, pathname, say, showNext]);
 
-  /* ---------- Mata mengikuti kursor dan berkedip ---------- */
-
-  useEffect(() => {
-    if (!mounted || settings.hidden) return;
-    let raf = 0;
-    let px = 0;
-    let py = 0;
-    const apply = () => {
-      raf = 0;
-      const el = spriteBox.current;
-      if (!el) return;
-      const r = el.getBoundingClientRect();
-      const dx = px - (r.left + r.width / 2);
-      const dy = py - (r.top + r.height * 0.42);
-      const d = Math.hypot(dx, dy) || 1;
-      const k = Math.min(1, d / 260);
-      el.style.setProperty("--ex", `${((dx / d) * 4 * k).toFixed(2)}px`);
-      el.style.setProperty("--ey", `${((dy / d) * 3 * k).toFixed(2)}px`);
-    };
-    const move = (e: PointerEvent) => {
-      px = e.clientX;
-      py = e.clientY;
-      if (!raf) raf = requestAnimationFrame(apply);
-    };
-    window.addEventListener("pointermove", move, { passive: true });
-    window.addEventListener("pointerdown", move, { passive: true });
-
-    let blinkT = 0;
-    const blink = () => {
-      const el = spriteBox.current;
-      if (el && !sleeping.current) {
-        el.dataset.blink = "1";
-        window.setTimeout(() => {
-          if (el) delete el.dataset.blink;
-          // Sesekali kedip dua kali
-          if (Math.random() < 0.2) {
-            window.setTimeout(() => {
-              el.dataset.blink = "1";
-              window.setTimeout(() => delete el.dataset.blink, 120);
-            }, 180);
-          }
-        }, 130);
-      }
-      blinkT = window.setTimeout(blink, 2400 + Math.random() * 3800);
-    };
-    blinkT = window.setTimeout(blink, 2000);
-    return () => {
-      window.removeEventListener("pointermove", move);
-      window.removeEventListener("pointerdown", move);
-      cancelAnimationFrame(raf);
-      window.clearTimeout(blinkT);
-    };
-  }, [mounted, settings.hidden]);
+  /* Mata, kedipan, napas, dan arah kepala kini digerakkan model Live2D Mao sendiri (MaoLive2D). */
 
   // Tandai body agar lapisan notifikasi lain memberi ruang.
   useEffect(() => {
@@ -768,10 +723,12 @@ export function Companion() {
     } else tap();
   };
 
-  /** Ketukan pertama saat Tuu bersembunyi hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
+  /** Ketukan pertama saat Mao bersembunyi hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
   const tap = () => {
     if (tucked) {
       setAwakeAt(window.scrollY);
+      // Pesan yang menunggu langsung dibuka, bukan diringkas lagi.
+      if (msgRef.current) setOpened(msgRef.current.id);
       return;
     }
     pet();
@@ -805,8 +762,8 @@ export function Companion() {
           setTuuSettings({ hidden: false });
           window.setTimeout(() => say("Aku kembali! Terima kasih sudah memanggilku.", { mood: "wave", priority: 2 }), 300);
         }}
-        aria-label="Panggil Tuu kembali"
-        title="Panggil Tuu"
+        aria-label="Panggil Mao kembali"
+        title="Panggil Mao"
       >
         <TuuSprite mood="wink" size={40} />
       </button>
@@ -840,22 +797,22 @@ export function Companion() {
       }
     >
       {msg && !dragPos && !menu && !tucked && collapsed && (
-        <button type="button" className="tuu-nudge" key={`nudge-${msg.id}`} onClick={() => setOpened(msg.id)} aria-label="Buka pesan dari Tuu">
+        <button type="button" className="tuu-nudge" key={`nudge-${msg.id}`} onClick={() => setOpened(msg.id)} aria-label="Buka pesan dari Mao">
           <span className="tuu-nudge-dots" aria-hidden>
             <i />
             <i />
             <i />
           </span>
-          <span className="tuu-nudge-label">Pesan dari Tuu</span>
+          <span className="tuu-nudge-label">Pesan dari Mao</span>
         </button>
       )}
       {msg && !dragPos && !menu && !held && (
         <div className="tuu-bubble" role="status" aria-live="polite" key={msg.id}>
-          <button type="button" className="tuu-bubble-x" onClick={dismiss} aria-label="Tutup pesan Tuu">
+          <button type="button" className="tuu-bubble-x" onClick={dismiss} aria-label="Tutup pesan Mao">
             <X size={14} />
           </button>
           <p>
-            <span className="sr-only">Tuu: </span>
+            <span className="sr-only">Mao: </span>
             {text}
             {typed < msg.text.length && <span className="tuu-caret" aria-hidden />}
           </p>
@@ -879,7 +836,7 @@ export function Companion() {
       )}
 
       {menu && (
-        <div className="tuu-menu" role="menu" aria-label="Menu Tuu">
+        <div className="tuu-menu" role="menu" aria-label="Menu Mao">
           <button
             type="button"
             role="menuitem"
@@ -932,7 +889,7 @@ export function Companion() {
               setTuuSettings({ hidden: true });
             }}
           >
-            <EyeOff size={16} aria-hidden /> Sembunyikan Tuu
+            <EyeOff size={16} aria-hidden /> Sembunyikan Mao
           </button>
         </div>
       )}
@@ -945,9 +902,9 @@ export function Companion() {
           aria-label={
             tucked
               ? msg
-                ? "Tuu punya pesan. Ketuk untuk memanggil Tuu."
-                : "Tuu sedang bersembunyi. Ketuk untuk memanggil Tuu."
-              : "Tuu, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
+                ? "Mao punya pesan. Ketuk untuk memanggil Mao."
+                : "Mao sedang bersembunyi. Ketuk untuk memanggil Mao."
+              : "Mao, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
           }
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
@@ -963,13 +920,13 @@ export function Companion() {
             }
           }}
         >
-          <TuuSprite mood={mood} size={92} />
+          <MaoLive2D mood={mood} paused={tucked} />
         </button>
         <button
           type="button"
           className="tuu-more"
           onClick={() => setMenu((v) => !v)}
-          aria-label="Menu Tuu"
+          aria-label="Menu Mao"
           aria-expanded={menu}
           aria-haspopup="menu"
         >

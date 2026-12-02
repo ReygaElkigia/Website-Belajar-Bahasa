@@ -78,7 +78,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
 
   // Latar pixel art ikut cache dulu: kecil dan jarang berubah.
-  if (url.pathname.includes("/_next/static/") || url.pathname.includes("/icons/") || url.pathname.includes("/strokes/") || url.pathname.includes("/scenes/")) {
+  if (url.pathname.includes("/_next/static/") || url.pathname.includes("/icons/") || url.pathname.includes("/strokes/") || url.pathname.includes("/scenes/") || url.pathname.includes("/live2d/") || url.pathname.includes("/mao/")) {
     event.respondWith(cacheFirst(req, ASSETS));
     return;
   }
