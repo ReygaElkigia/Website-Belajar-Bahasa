@@ -8402,3 +8402,52 @@ h3 {
   z-index: 4;
   pointer-events: none;
 }
+
+/* Layar sempit: saat umpan balik tampil, bilah bawah meninggi. Mao pindah ke
+   ruang kosong di kanan atas bilah itu agar tidak menutupi pilihan jawaban. */
+@media (max-width: 1099px) {
+  .lesson-foot[data-result] .lesson-mao {
+    top: -52px;
+    right: 8px;
+    bottom: auto;
+    left: auto;
+  }
+
+  .lesson-foot[data-result] .lesson-feedback > div {
+    padding-right: 96px;
+  }
+}
+
+/* Layar di bawah 1100px: saat menjawab, Mao duduk di tengah bilah bawah (di
+   antara Lewati dan Periksa) dan hanya kepalanya yang menyembul ke atas, jadi
+   soal dan pilihan jawaban tidak tertutup, juga di layar pendek. */
+@media (max-width: 1099px) {
+  .lesson-mao {
+    top: -40px;
+    bottom: auto;
+    left: 50%;
+    width: 76px;
+    height: 95px;
+    transform: translateX(-50%);
+  }
+
+  .lesson-foot[data-result] .lesson-mao {
+    top: -52px;
+    right: 8px;
+    left: auto;
+    width: 96px;
+    height: 120px;
+    transform: none;
+  }
+
+  .lesson-body {
+    padding-bottom: 56px;
+  }
+}
+
+@media (max-width: 1099px) {
+  /* Celah di tengah bilah bawah untuk tempat Mao duduk. */
+  .lesson-foot:not([data-result]) .lesson-foot-inner {
+    column-gap: 88px;
+  }
+}
