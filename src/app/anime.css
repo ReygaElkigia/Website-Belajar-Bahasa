@@ -8093,3 +8093,46 @@ h3 {
   margin: 0 0 16px;
   padding-left: 20px;
 }
+
+/* Rekor waktu tiap pelajaran: label kecil di bawah bintang pada peta jalur. */
+.path-best {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+/* Baris rekor di layar selesai pelajaran. */
+.lesson-record {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 8px 16px;
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 12px;
+  background: var(--sheet);
+  color: var(--ink-2);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lesson-record svg {
+  flex: none;
+}
+
+.lesson-record[data-new] {
+  border-color: var(--stroke);
+  background: var(--highlight);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lesson-card[data-record] strong {
+  color: var(--ink);
+}

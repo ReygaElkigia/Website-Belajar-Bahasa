@@ -5,9 +5,9 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
-import { Flame, Heart, Infinity as InfinityIcon, Lightbulb, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
+import { Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
 import { buildLesson, buildPractice, buildReview, checkBuild, checkTyped, lessonDefs, type Exercise, type Item, type UnitPack } from "@/lib/lessons";
-import { clearMistake, completeLesson, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
+import { clearMistake, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
@@ -34,9 +34,29 @@ interface Slot {
 const RIGHT = ["Benar!", "Hebat!", "Tepat sekali!", "Mantap!", "Sempurna!", "Keren!"];
 const WRONG = ["Belum tepat.", "Hampir!", "Ups, kurang pas."];
 
-function fmtTime(ms: number) {
-  const s = Math.max(0, Math.round(ms / 1000));
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+const fmtTime = fmtDuration;
+
+/** Rekor waktu pelajaran; null untuk latihan bebas yang tidak punya rekor. */
+type Rec = { record: boolean; best?: number; prevMs?: number } | null;
+
+/** Selisih waktu yang mudah dibaca: "8 detik" atau "1:05". */
+function fmtGap(ms: number) {
+  const s = Math.max(1, Math.round(Math.abs(ms) / 1000));
+  return s < 60 ? `${s} detik` : fmtDuration(s * 1000);
+}
+
+function recordText(rec: NonNullable<Rec>, ms: number, acc: number) {
+  if (rec.record) {
+    return rec.prevMs !== undefined
+      ? `Rekor baru, ${fmtGap(rec.prevMs - ms)} lebih cepat dari ${fmtDuration(rec.prevMs)}`
+      : "Rekor pertama untuk pelajaran ini";
+  }
+  if (acc < PASS) {
+    return rec.best !== undefined
+      ? `Rekor ${fmtDuration(rec.best)}. Waktu baru dihitung jika akurasi minimal ${PASS}%`
+      : `Waktu dihitung sebagai rekor jika akurasi minimal ${PASS}%`;
+  }
+  return `Rekor ${fmtDuration(rec.best ?? ms)}, kurang ${fmtGap(ms - (rec.best ?? ms))} lagi`;
 }
 
 /**
@@ -82,7 +102,7 @@ function LessonScreen({ lang, units }: Props) {
   const [phase, setPhase] = useState<Phase>("play");
   const [combo, setCombo] = useState(0);
   const [stats, setStats] = useState({ right: 0, wrong: 0, best: 0 });
-  const [summary, setSummary] = useState<{ xp: number; acc: number; ms: number; stars: number; passed: boolean } | null>(null);
+  const [summary, setSummary] = useState<{ xp: number; acc: number; ms: number; stars: number; passed: boolean; rec: Rec } | null>(null);
   const [sound, setSound] = useState(true);
   const [mounted, setMounted] = useState(false);
   const checker = useRef<(() => Answer) | null>(null);
@@ -146,6 +166,7 @@ function LessonScreen({ lang, units }: Props) {
       let xp: number;
       let stars = acc >= 95 ? 3 : acc >= 80 ? 2 : 1;
       let passed = true;
+      let rec: Rec = null;
       if (practice) {
         xp = 8;
         gainHeart(1);
@@ -154,11 +175,12 @@ function LessonScreen({ lang, units }: Props) {
         const tantangan = def.n === 4;
         passed = !tantangan || acc >= PASS;
         xp = (tantangan ? 15 : 10) + (wrong === 0 ? 5 : 0) + Math.min(6, Math.floor(best / 5) * 2);
-        completeLesson(lang.slug, def.key, acc, xp, tantangan ? { unit: unit.id, score: acc } : undefined);
+        const r = completeLesson(lang.slug, def.key, acc, xp, tantangan ? { unit: unit.id, score: acc } : undefined, ms);
+        rec = { record: r.record, best: r.node.ms, prevMs: r.prevMs };
       }
       tuu({ type: "finish", source: "quiz", score: acc });
       sfx.done();
-      setSummary({ xp, acc, ms, stars, passed });
+      setSummary({ xp, acc, ms, stars, passed, rec });
       setPhase("done");
     },
     [practice, def, lang.slug, unit.id],
@@ -297,8 +319,8 @@ function LessonScreen({ lang, units }: Props) {
                 <Target size={18} aria-hidden /> {summary.acc}%
               </strong>
             </div>
-            <div className="lesson-card" data-tone="time">
-              <span>Waktu</span>
+            <div className="lesson-card" data-tone="time" data-record={summary.rec?.record || undefined}>
+              <span>{summary.rec?.record ? "Waktu rekor" : "Waktu"}</span>
               <strong>
                 <Timer size={18} aria-hidden /> {fmtTime(summary.ms)}
               </strong>
@@ -310,6 +332,12 @@ function LessonScreen({ lang, units }: Props) {
               </strong>
             </div>
           </div>
+          {summary.rec && (
+            <p className="lesson-record" data-new={summary.rec.record || undefined} role="status">
+              <Medal size={18} aria-hidden />
+              {recordText(summary.rec, summary.ms, summary.acc)}
+            </p>
+          )}
           <div className="lesson-done-actions">
             {!summary.passed && (
               <button type="button" className="btn btn-lg" onClick={() => window.location.reload()}>

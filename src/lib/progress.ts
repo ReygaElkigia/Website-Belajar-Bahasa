@@ -38,6 +38,18 @@ export interface PathNode {
   stars: number; // 1..3
   best: number; // akurasi terbaik 0..100
   times: number;
+  /** Waktu tercepat dalam milidetik. Hanya dihitung bila akurasinya minimal PASS,
+      agar rekor tidak bisa didapat dengan melewati semua soal. */
+  ms?: number;
+}
+
+/** Hasil menyimpan satu pelajaran, termasuk apakah waktunya memecahkan rekor. */
+export interface LessonResult {
+  node: PathNode;
+  /** true bila waktu kali ini menjadi rekor (termasuk rekor pertama). */
+  record: boolean;
+  /** Rekor sebelumnya, bila ada. */
+  prevMs?: number;
 }
 
 export const MAX_HEARTS = 5;
@@ -340,19 +352,43 @@ export function setRelaxed(relaxed: boolean) {
   commit({ ...state, relaxed });
 }
 
-/** Simpan hasil satu pelajaran jalur, beri XP, dan tandai unit selesai bila ini tantangan akhir. */
-export function completeLesson(lang: string, key: string, accuracy: number, xp: number, unitScore?: { unit: string; score: number }) {
+/**
+ * Simpan hasil satu pelajaran jalur, beri XP, dan tandai unit selesai bila ini tantangan akhir.
+ * `ms` adalah lama pengerjaan; yang tercepat disimpan sebagai rekor pelajaran itu.
+ */
+export function completeLesson(
+  lang: string,
+  key: string,
+  accuracy: number,
+  xp: number,
+  unitScore?: { unit: string; score: number },
+  ms?: number,
+): LessonResult {
   ensureLoaded();
   const prev = state.path[lang]?.[key];
   const stars = accuracy >= 95 ? 3 : accuracy >= 80 ? 2 : 1;
-  const node: PathNode = { stars: Math.max(prev?.stars ?? 0, stars), best: Math.max(prev?.best ?? 0, accuracy), times: (prev?.times ?? 0) + 1 };
+  const counts = ms !== undefined && ms > 0 && accuracy >= PASS;
+  const record = counts && (prev?.ms === undefined || ms < prev.ms);
+  const fastest = record ? ms : prev?.ms;
+  const node: PathNode = {
+    stars: Math.max(prev?.stars ?? 0, stars),
+    best: Math.max(prev?.best ?? 0, accuracy),
+    times: (prev?.times ?? 0) + 1,
+    ...(fastest !== undefined ? { ms: fastest } : {}),
+  };
   let next: ProgressState = { ...state, path: { ...state.path, [lang]: { ...state.path[lang], [key]: node } } };
   if (unitScore) {
     const p = next.done[lang]?.[unitScore.unit] ?? 0;
     next = { ...next, done: { ...next.done, [lang]: { ...next.done[lang], [unitScore.unit]: Math.max(p, unitScore.score) } } };
   }
   commitWithXp(next, xp, "Pelajaran selesai", lang);
-  return node;
+  return { node, record, prevMs: prev?.ms };
+}
+
+/** Format waktu rekor, mis. 1:05. */
+export function fmtDuration(ms: number) {
+  const s = Math.max(0, Math.round(ms / 1000));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 }
 
 /* ---------- Kesalahan dan tes penempatan ---------- */
