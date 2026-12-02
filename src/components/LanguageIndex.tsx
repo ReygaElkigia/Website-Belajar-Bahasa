@@ -5,7 +5,7 @@ import { useState } from "react";
 import { unitsDone, useProgress } from "@/lib/progress";
 import { themeFor, themeVars } from "@/data/themes";
 import { ChallengeMeter, formatSpeakers } from "./LangMeta";
-import { Scene } from "./anime/Scene";
+import { SceneBackdrop } from "./anime/SceneBackdrop";
 import { Flag } from "@/components/Flag";
 
 export interface LangSummary {
@@ -68,7 +68,7 @@ export function LanguageIndex({
             <li key={l.slug} className="themed" style={themeVars(t)}>
               <Link href={`/bahasa/${l.slug}/jalur/`} className="lang-card">
                 <span className="lang-card-scene">
-                  <Scene theme={t} className="scene" compact id={`card-${l.slug}`} />
+                  <SceneBackdrop theme={t} compact />
                   <span className="lang-card-theme">{t.name}</span>
                   <span className="lang-card-flag">
                     <Flag slug={l.slug} size={46} />

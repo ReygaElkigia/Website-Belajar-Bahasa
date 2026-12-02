@@ -79,6 +79,8 @@ for (const slug of readdirSync(join(out, "bahasa")).filter((d) => !d.startsWith(
     ...(slug === "jepang" ? walk(join(out, "kanji")).filter((f) => f.endsWith(".json")) : []),
     // Kalimat nyata Tatoeba dan indeks rekaman penutur asli bahasa ini.
     ...[join(out, "kalimat", `${slug}.json`), join(out, "audio", `${ttsOf(slug)}.json`)].filter(existsSync),
+    // Latar pixel art bahasa ini dan latar umum.
+    ...[join(out, "scenes", `${slug}.png`), join(out, "scenes", "default.png")].filter(existsSync),
   ];
   const assets = assetsOf(files);
   const all = [...new Set([...files.map(rel), ...assets])];

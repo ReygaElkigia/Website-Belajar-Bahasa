@@ -1,14 +1,31 @@
 import type { AnimeTheme } from "@/data/themes";
-import { Scene } from "./Scene";
+
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 /**
- * Latar sebuah dunia: pemandangan SVG berlapis. Gambar vektor tetap tajam di
- * layar selebar apa pun dan jauh lebih ringan daripada video.
+ * Latar sebuah dunia bahasa bergaya pixel art: satu PNG kecil (±2 KB, 192x80,
+ * 16 warna) yang ditampilkan dengan piksel tajam. Gambar dibuat dari
+ * pemandangan SVG oleh scripts/pixel/build-scenes.mjs.
  *
- * Latar besar memakai mode `depth`: setiap lapisan SVG terpisah dan digeser
- * GPU dalam ruang 3D (lihat Parallax). `still` dipakai untuk latar sekilas
- * (transisi antardunia) sehingga cukup satu SVG tanpa gerak 3D.
+ * Diam (tanpa parallax atau animasi) dan tanpa SVG di HTML, sehingga halaman
+ * ringan saat dimuat maupun digulir.
+ *
+ * `compact` memusatkan gambar (kartu dan kepala halaman); tanpa itu gambar
+ * menempel ke bawah (hero beranda). `id` dan `still` dipertahankan agar
+ * pemanggil lama tetap jalan.
  */
-export function SceneBackdrop({ theme, compact, id, still }: { theme: AnimeTheme; compact?: boolean; id?: string; still?: boolean }) {
-  return <Scene theme={theme} className="scene" compact={compact} id={id} depth={!still} />;
+export function SceneBackdrop({ theme, compact }: { theme: AnimeTheme; compact?: boolean; id?: string; still?: boolean }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      className="scene pixel-scene"
+      src={`${BASE}/scenes/${theme.id}.png`}
+      alt=""
+      aria-hidden
+      decoding="async"
+      width={192}
+      height={80}
+      style={{ objectPosition: compact ? "50% 50%" : "50% 100%" }}
+    />
+  );
 }

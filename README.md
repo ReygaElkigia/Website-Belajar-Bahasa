@@ -42,6 +42,17 @@ Contoh tulisan Tutur ada di `scripts/tatoeba/tambahan/<slug>.tsv` (`unit | kalim
 
 Cara memilih: pasangan langsung Indonesia–bahasa sasaran diutamakan, lalu pasangan lewat kalimat bahasa Inggris. Kalimat disaring agar pendek (maks. 10 kata, atau 24 huruf untuk bahasa tanpa spasi), lalu dicocokkan dengan kosakata unit di kedua sisi (bahasa sasaran dan Indonesia). Bahasa Jepang memakai furigana dan bahasa Mandarin memakai pinyin dari transkripsi Tatoeba; romanisasi Korea (Revised Romanization) dan Rusia dibuat oleh `scripts/tatoeba/romanize.mjs`.
 
+## Latar pixel art
+
+Setiap dunia bahasa punya latar bergaya pixel art di `public/scenes/<id>.png` (192x80 piksel, 16 warna, sekitar 2 KB). Situs menampilkannya dengan `image-rendering: pixelated`, diam di semua halaman (tanpa parallax), sehingga tidak ada SVG pemandangan di HTML dan tidak ada kode yang berjalan saat digulir.
+
+Gambar dibuat dari pemandangan SVG di `src/components/anime/Scene.tsx`. Setelah mengubah pemandangan atau tema:
+
+```bash
+npx tsc src/components/anime/Scene.tsx src/data/themes.ts --outDir .tmp/pixel --rootDir src --module commonjs --target es2022 --jsx react-jsx --skipLibCheck --esModuleInterop --ignoreConfig
+node scripts/pixel/build-scenes.mjs        # PIXEL_W=240 PIXEL_COLORS=24 untuk lebih detail
+```
+
 ## Suara
 
 Tombol dengar mencoba tiga sumber berurutan:
