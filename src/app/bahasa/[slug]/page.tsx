@@ -68,8 +68,6 @@ export default async function LanguagePage({
           <nav className="crumbs" aria-label="Lokasi">
             <Link href="/">Beranda</Link>
             <span aria-hidden>/</span>
-            <Link href="/bahasa/">Bahasa</Link>
-            <span aria-hidden>/</span>
             <span>{l.name}</span>
           </nav>
           <div className="lang-hero">

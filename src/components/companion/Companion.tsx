@@ -846,7 +846,7 @@ export function Companion() {
             <i />
             <i />
           </span>
-          Pesan dari Tuu
+          <span className="tuu-nudge-label">Pesan dari Tuu</span>
         </button>
       )}
       {msg && !dragPos && !menu && !held && (

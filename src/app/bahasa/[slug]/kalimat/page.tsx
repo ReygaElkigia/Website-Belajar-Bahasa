@@ -36,8 +36,6 @@ export default async function SentencePage({ params }: { params: Promise<{ slug:
           <nav className="crumbs" aria-label="Lokasi">
             <Link href="/">Beranda</Link>
             <span aria-hidden>/</span>
-            <Link href="/bahasa/">Bahasa</Link>
-            <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>
             <span aria-hidden>/</span>
             <span>Kalimat</span>

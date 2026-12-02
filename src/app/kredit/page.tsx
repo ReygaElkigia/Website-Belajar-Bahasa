@@ -37,7 +37,7 @@ export default function CreditsPage() {
               if (!rows.length) return null;
               return (
                 <details key={l.slug} className="panel" style={{ marginBottom: 12 }}>
-                  <summary style={{ cursor: "pointer", fontWeight: 800 }}>
+                  <summary style={{ cursor: "pointer", fontWeight: 600 }}>
                     Bahasa {l.name}: {rows.length} rekaman
                   </summary>
                   <div style={{ overflowX: "auto", marginTop: 12 }}>

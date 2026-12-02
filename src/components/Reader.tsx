@@ -228,7 +228,7 @@ export function Reader({ reading, langSlug, tts, dir }: Props) {
             const picked = answers[qi];
             return (
               <li key={q.q} className="panel reader-q">
-                <p style={{ fontWeight: 700 }}>
+                <p style={{ fontWeight: 600 }}>
                   {qi + 1}. {q.q}
                 </p>
                 <ul className="options">

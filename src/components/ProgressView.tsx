@@ -75,7 +75,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
           </p>
         </div>
         <div className="goal-box">
-          <p className="small" style={{ fontWeight: 800 }}>
+          <p className="small" style={{ fontWeight: 600 }}>
             Target harian
           </p>
           <div className="goal-ring" style={{ "--pct": goalPct } as React.CSSProperties}>
@@ -155,7 +155,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
         {active.length === 0 ? (
           <div className="empty">
             <p>Belum ada progres. Selesaikan satu pelajaran, bacaan, latihan menulis atau kerja, atau sesi kartu hafalan, dan hasilnya muncul di sini.</p>
-            <Link className="btn btn-primary" href="/bahasa/">
+            <Link className="btn btn-primary" href="/#bahasa">
               Pilih bahasa
             </Link>
           </div>

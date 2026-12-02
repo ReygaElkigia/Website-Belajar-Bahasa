@@ -14,7 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const page = (path: string, priority: number): MetadataRoute.Sitemap[number] => ({ url: siteUrl(path), lastModified: now, priority });
   const out: MetadataRoute.Sitemap = [
     page("", 1),
-    page("bahasa/", 0.9),
     page("ujian/", 0.8),
     page("kamus/", 0.7),
     page("latihan/", 0.6),

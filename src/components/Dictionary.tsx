@@ -242,7 +242,7 @@ function Browse() {
       <h2 style={{ fontSize: 22 }}>Jelajahi menurut topik</h2>
       {Object.values(unitById).map((u) => (
         <section key={u.id}>
-          <h3 className="small" style={{ fontWeight: 700, marginBottom: 8 }}>
+          <h3 className="small" style={{ fontWeight: 600, marginBottom: 8 }}>
             {u.title}
           </h3>
           <p className="row" style={{ gap: "6px 8px" }}>

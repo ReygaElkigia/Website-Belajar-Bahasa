@@ -60,8 +60,6 @@ export default async function UnitPage({ params }: { params: Params }) {
           <nav className="crumbs" aria-label="Lokasi">
             <Link href="/">Beranda</Link>
             <span aria-hidden>/</span>
-            <Link href="/bahasa/">Bahasa</Link>
-            <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/jalur/`} className="flag-label">
               <Flag slug={l.slug} size={16} /> {l.name}
             </Link>
