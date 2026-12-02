@@ -36,7 +36,7 @@ SOFTWARE.
 
 Berlaku untuk materi yang ditulis Tutur: penjelasan, daftar kosakata dan
 frasa, arti dalam bahasa Indonesia, soal latihan, contoh kalimat berlabel
-"Contoh Tutur", serta ilustrasi pemandangan dan maskot Tuu.
+"Contoh Tutur", serta ilustrasi pemandangan.
 
 Copyright (c) 2026 ReygaElkigia
 Dilisensikan di bawah CC BY-SA 4.0:
@@ -63,6 +63,13 @@ lengkap beserta atribusinya ada di halaman /kredit/ situs ini.
   (public/strokes/LICENSE-hangul-writer.txt).
 - Urutan goresan hanzi dari Make Me a Hanzi / hanzi-writer-data: Arphic
   Public License (public/strokes/LICENSE-hanzi-arphic.txt).
+- Pemandu Mao: model sampel resmi Live2D (public/live2d/mao/) dan potret
+  ekspresinya (public/mao/). This content uses sample data owned and
+  copyrighted by Live2D Inc. Dipakai sesuai Live2D Free Material License;
+  bukan bagian dari lisensi CC BY-SA di atas.
+- Live2D Cubism Core (public/live2d/live2dcubismcore.min.js): Live2D
+  Proprietary Software License.
+- pixi-live2d-display dan PixiJS: MIT.
 - Fon M PLUS Rounded 1c dan Nunito: SIL Open Font License.
 - Ikon Lucide: ISC.
 - Video YouTube: milik kanalnya masing-masing, hanya disematkan.

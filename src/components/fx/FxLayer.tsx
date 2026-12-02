@@ -190,7 +190,23 @@ export function FxLayer() {
   useEffect(() => {
     const html = document.documentElement;
     let timer = 0;
+    // Arah gulir untuk header yang menyingkir di layar sempit (lihat anime.css).
+    // Atribut hanya ditulis saat arahnya berubah.
+    let lastY = window.scrollY;
+    let dir = "";
+    const setDir = (d: string) => {
+      if (d === dir) return;
+      dir = d;
+      if (d) html.dataset.scrollDir = d;
+      else delete html.dataset.scrollDir;
+    };
     const on = () => {
+      const y = window.scrollY;
+      const dy = y - lastY;
+      if (y < 80) setDir("");
+      else if (dy > 8) setDir("down");
+      else if (dy < -8) setDir("up");
+      if (Math.abs(dy) > 8 || y < 80) lastY = y;
       if (!timer) html.dataset.scrolling = "";
       else window.clearTimeout(timer);
       timer = window.setTimeout(() => {
@@ -203,6 +219,7 @@ export function FxLayer() {
       window.removeEventListener("scroll", on);
       window.clearTimeout(timer);
       delete html.dataset.scrolling;
+      delete html.dataset.scrollDir;
     };
   }, []);
 

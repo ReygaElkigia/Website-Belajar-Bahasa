@@ -1,0 +1,64 @@
+/**
+ * Potret Mao, pemandu Tutur. Mao adalah karakter sampel resmi Live2D
+ * ("Mao Niziiro", (C) Live2D Inc.), dipakai sesuai Free Material License.
+ * Potret statis ini diambil dari model Live2D yang sama dengan Mao yang
+ * bergerak di pojok layar (lihat MaoLive2D), satu gambar per ekspresi,
+ * agar halaman yang memuat banyak potret tetap ringan.
+ */
+
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+export type MaoFace = "idle" | "happy" | "cheer" | "sad" | "shy" | "surprised" | "pout" | "sleep" | "think";
+
+/** Suasana hati lama (Tuu dan maskot hero) dipetakan ke ekspresi Mao yang tersedia. */
+const FACE: Record<string, MaoFace> = {
+  idle: "idle",
+  focus: "idle",
+  listen: "idle",
+  wave: "happy",
+  happy: "happy",
+  wink: "happy",
+  cheer: "cheer",
+  proud: "cheer",
+  love: "cheer",
+  shy: "shy",
+  sad: "sad",
+  nervous: "sad",
+  surprised: "surprised",
+  dizzy: "pout",
+  think: "think",
+  read: "think",
+  sleep: "sleep",
+  pout: "pout",
+};
+
+export const faceFor = (mood: string): MaoFace => FACE[mood] ?? "idle";
+
+export const portraitSrc = (face: MaoFace) => `${BASE}/mao/mao-${face}.webp`;
+
+export function MaoPortrait({
+  mood = "idle",
+  size = 96,
+  className,
+  title,
+}: {
+  mood?: string;
+  size?: number;
+  className?: string;
+  title?: string;
+}) {
+  const face = faceFor(mood);
+  return (
+    <span
+      className={`mao-portrait${className ? ` ${className}` : ""}`}
+      data-face={face}
+      style={{ width: size, height: size }}
+      role={title ? "img" : undefined}
+      aria-label={title}
+      aria-hidden={title ? undefined : true}
+    >
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={portraitSrc(face)} alt="" width={size} height={size} decoding="async" draggable={false} />
+    </span>
+  );
+}

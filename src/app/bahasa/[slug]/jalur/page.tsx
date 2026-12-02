@@ -56,7 +56,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
               <SpeakButton text={l.native} lang={l.tts} />
             </div>
             <p className="lead path-hero-lead">
-              Ikuti jalur dari atas ke bawah. Setiap lingkaran adalah pelajaran lima menit yang membuka lingkaran berikutnya. Tuu menunggu di
+              Ikuti jalur dari atas ke bawah. Setiap lingkaran adalah pelajaran lima menit yang membuka lingkaran berikutnya. Mao menunggu di
               pelajaranmu selanjutnya.
             </p>
             <Suspense>

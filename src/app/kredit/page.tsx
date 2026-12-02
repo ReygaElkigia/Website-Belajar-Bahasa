@@ -173,12 +173,51 @@ export default function CreditsPage() {
           </section>
 
           <section>
+            <h2 style={{ marginBottom: 8 }}>Mao, pemandu Tutur</h2>
+            <p className="muted" style={{ marginBottom: 12 }}>
+              This content uses sample data owned and copyrighted by Live2D Inc. Mao (Mao Niziiro) adalah karakter sampel resmi Live2D dan
+              dipakai sesuai{" "}
+              <a href="https://www.live2d.com/eula/live2d-free-material-license-agreement_en.html" target="_blank" rel="noreferrer">
+                Live2D Free Material License
+              </a>{" "}
+              serta{" "}
+              <a href="https://www.live2d.com/en/learn/sample/model-terms/" target="_blank" rel="noreferrer">
+                ketentuan data sampel Live2D Cubism
+              </a>
+              . Karakter ini bukan karakter orisinal Tutur.
+            </p>
+            <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
+              <li>
+                Model dari{" "}
+                <a href="https://github.com/Live2D/CubismWebSamples" target="_blank" rel="noreferrer">
+                  Live2D Cubism Web Samples
+                </a>
+                , tanpa perubahan desain. Potret ekspresi di situs ini diambil dari model yang sama.
+              </li>
+              <li>
+                Live2D Cubism Core, (C) Live2D Inc.,{" "}
+                <a href="https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_en.html" target="_blank" rel="noreferrer">
+                  Live2D Proprietary Software License
+                </a>
+                .
+              </li>
+              <li>
+                Ditampilkan dengan{" "}
+                <a href="https://github.com/guansss/pixi-live2d-display" target="_blank" rel="noreferrer">
+                  pixi-live2d-display
+                </a>{" "}
+                dan PixiJS, keduanya lisensi MIT.
+              </li>
+            </ul>
+          </section>
+
+          <section>
             <h2 style={{ marginBottom: 8 }}>Font, ikon, dan ilustrasi</h2>
             <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
               <li>M PLUS Rounded 1c oleh M+ Fonts Project, SIL Open Font License.</li>
               <li>Nunito oleh Vernon Adams, Cyreal, dan Jacques Le Bailly, SIL Open Font License.</li>
               <li>Ikon Lucide, lisensi ISC.</li>
-              <li>Semua ilustrasi pemandangan dan maskot dibuat khusus untuk Tutur.</li>
+              <li>Semua ilustrasi pemandangan dibuat khusus untuk Tutur.</li>
             </ul>
           </section>
         </div>

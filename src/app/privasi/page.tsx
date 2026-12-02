@@ -37,7 +37,7 @@ export default function PrivacyPage() {
           <ul>
             <li>progres belajar: unit yang selesai, hasil kuis dan ujian latihan, kartu hafalan, dan kanji yang dipelajari</li>
             <li>bahasa yang sedang dipelajari, pilihan tema terang atau gelap, dan pengaturan suara</li>
-            <li>pengaturan dan ingatan Tuu, misalnya pesan yang sudah dibaca</li>
+            <li>pengaturan dan ingatan Mao, misalnya pesan yang sudah dibaca</li>
             <li>jadwal pengingat belajar, jika Anda menyalakannya</li>
             <li>halaman, gambar, dan rekaman yang diunduh untuk dipakai offline</li>
           </ul>

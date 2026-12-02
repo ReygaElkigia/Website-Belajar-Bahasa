@@ -137,7 +137,7 @@ export function Flashcards({ langs }: { langs: LangInfo[] }) {
     <>
       <SceneBackdrop key={theme.id} theme={theme} compact />
       <Particles key={`p-${theme.id}`} kind={theme.particle} seed={7} density={0.6} />
-      <Mascot mood={mood} size={74} className="stage-mascot" title={`Tuu, maskot Tutur, sedang ${mood === "happy" ? "senang" : mood === "think" ? "berpikir" : "menunggu"}`} />
+      <Mascot mood={mood} size={74} className="stage-mascot" title={`Mao, maskot Tutur, sedang ${mood === "happy" ? "senang" : mood === "think" ? "berpikir" : "menunggu"}`} />
     </>
   );
 
