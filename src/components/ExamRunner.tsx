@@ -90,7 +90,7 @@ export function ExamRunner({ examId, langSlug, part, tts, dir, onExit, timeLimit
     return (
       <div className="panel" aria-live="polite">
         <div className="row" style={{ gap: 14, flexWrap: "nowrap" }}>
-          <Mascot mood={(autoPct ?? selfPct ?? 0) >= 70 ? "cheer" : "think"} size={80} />
+          <Mascot mood={(autoPct ?? selfPct ?? 0) >= 70 ? "cheer" : "think"} size={110} live />
           <p className="muted small">Selesai: {part.title}. Bonus +{XP.examPart} XP untuk bagian yang pertama kali selesai.</p>
         </div>
         <dl className="stats mt-4" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
@@ -188,7 +188,7 @@ function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug }:
 
       {checked && (
         <div className="feedback" data-ok={result.auto ? result.score >= 0.99 : true} aria-live="polite">
-          <MascotSays mood={!result.auto || result.score >= 0.99 ? "happy" : result.score > 0 ? "think" : "sad"} size={60}>
+          <MascotSays mood={!result.auto || result.score >= 0.99 ? "happy" : result.score > 0 ? "think" : "sad"} size={84} live>
             {!result.auto || result.score >= 0.99 ? (
               <b lang={PRAISE[langSlug]?.tts}>{PRAISE[langSlug]?.text}</b>
             ) : (

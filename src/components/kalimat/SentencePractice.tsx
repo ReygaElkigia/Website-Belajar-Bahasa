@@ -178,7 +178,7 @@ export function SentencePractice({
     const score = Math.round((right / round.length) * 100);
     return (
       <div className="quiz panel" aria-live="polite">
-        <MascotSays mood={score >= 70 ? "cheer" : "happy"} size={80}>
+        <MascotSays mood={score >= 70 ? "cheer" : "happy"} size={110} live>
           {score >= 70 ? "Kalimat-kalimatnya sudah mulai terasa akrab!" : "Bagus untuk permulaan. Ulangi sekali lagi supaya makin lancar."}
         </MascotSays>
         <p className="mt-4" style={{ fontSize: 22, fontWeight: 600 }}>
@@ -312,7 +312,7 @@ export function SentencePractice({
 
       {checked !== null && (
         <div className="feedback" data-ok={isRight} aria-live="polite">
-          <MascotSays mood={isRight ? "happy" : "sad"} size={64}>
+          <MascotSays mood={isRight ? "happy" : "sad"} size={88} live>
             {isRight ? (
               <>
                 <b lang={PRAISE[slug]?.tts}>{PRAISE[slug]?.text}</b> {CHEER_RIGHT[n % CHEER_RIGHT.length]}{" "}

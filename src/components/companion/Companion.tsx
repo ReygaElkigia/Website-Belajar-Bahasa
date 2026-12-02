@@ -920,7 +920,7 @@ export function Companion() {
             }
           }}
         >
-          <MaoLive2D mood={mood} paused={tucked} />
+          <MaoLive2D mood={mood} paused={tucked} priority={0} />
         </button>
         <button
           type="button"

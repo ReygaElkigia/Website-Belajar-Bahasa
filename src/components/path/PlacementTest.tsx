@@ -113,7 +113,7 @@ export function PlacementTest({ lang, levels }: { lang: { slug: string; name: st
     return (
       <div className="panel placement">
         <div className="row" style={{ gap: 16, flexWrap: "nowrap", alignItems: "center" }}>
-          <Mascot mood="happy" size={84} />
+          <Mascot mood="happy" size={110} live />
           <div>
             <h2 style={{ marginBottom: 6 }}>Sekitar 3 sampai 5 menit</h2>
             <p className="small muted">
@@ -145,7 +145,7 @@ export function PlacementTest({ lang, levels }: { lang: { slug: string; name: st
     return (
       <div className="panel placement" aria-live="polite">
         <div className="row" style={{ gap: 16, flexWrap: "nowrap", alignItems: "center" }}>
-          <Mascot mood={reached ? "cheer" : "think"} size={84} />
+          <Mascot mood={reached ? "cheer" : "think"} size={110} live />
           <div>
             <h2 style={{ marginBottom: 6 }}>{reached ? `Perkiraan level Anda: ${reached}` : "Mulai dari dasar saja"}</h2>
             <p className="small muted">

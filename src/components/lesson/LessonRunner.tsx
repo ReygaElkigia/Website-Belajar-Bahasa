@@ -12,7 +12,8 @@ import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { PRAISE } from "@/data/gamify";
-import { TuuSprite, type TuuMood } from "../companion/TuuSprite";
+import { type TuuMood } from "../companion/TuuSprite";
+import { MaoLive2D } from "../mao/MaoLive2D";
 import { Build, Choice, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
@@ -273,7 +274,25 @@ function LessonScreen({ lang, units }: Props) {
 
   const pct = Math.min(100, Math.round((solved / Math.max(1, total)) * 100));
   const praise = PRAISE[lang.slug];
-  const mood: TuuMood = result ? (result.ok ? (combo >= 5 ? "cheer" : "happy") : "sad") : combo >= 3 ? "wink" : "idle";
+  // Ekspresi Mao mengikuti keadaan: benar, salah, combo, memakai petunjuk, dan hati yang menipis.
+  const lowHearts = !relaxed && !practice && hearts.n <= 1;
+  const mood: TuuMood = result
+    ? result.ok
+      ? combo >= 5
+        ? "cheer"
+        : result.typo
+          ? "surprised"
+          : "happy"
+      : lowHearts
+        ? "nervous"
+        : "sad"
+    : hint > 0
+      ? "think"
+      : lowHearts
+        ? "nervous"
+        : combo >= 3
+          ? "wink"
+          : "idle";
 
   const leave = () => {
     if (phase === "play" && idx > 0) setPhase("quit");
@@ -288,7 +307,7 @@ function LessonScreen({ lang, units }: Props) {
     return (
       <div className="lesson lesson-done">
         <div className="lesson-done-inner">
-          <TuuSprite mood={summary.passed ? (summary.acc === 100 ? "love" : "cheer") : "think"} size={170} />
+          <MaoLive2D mood={summary.passed ? (summary.acc === 100 ? "love" : "cheer") : "sad"} className="lesson-done-mao" />
           <h1>{title}</h1>
           <p className="muted">
             {practice
@@ -358,7 +377,7 @@ function LessonScreen({ lang, units }: Props) {
     return (
       <div className="lesson lesson-done">
         <div className="lesson-done-inner">
-          <TuuSprite mood="sad" size={150} />
+          <MaoLive2D mood="sad" className="lesson-done-mao" />
           <h1>Hatimu habis</h1>
           <p className="muted">
             Hati terisi satu setiap 30 menit{hearts.next ? `, berikutnya dalam ${fmtTime(hearts.next - Date.now())}` : ""}. Sambil menunggu, kerjakan
@@ -465,10 +484,11 @@ function LessonScreen({ lang, units }: Props) {
       </main>
 
       <footer className="lesson-foot" data-result={result ? (result.ok ? "right" : "wrong") : undefined}>
+        {/* Mao berdiri di atas bilah bawah dan bereaksi pada setiap jawaban. */}
+        <MaoLive2D mood={mood} className="lesson-mao" paused={phase === "quit"} />
         <div className="lesson-foot-inner">
           {result ? (
             <div className="lesson-feedback" role="status" aria-live="assertive">
-              <TuuSprite mood={mood} size={64} />
               <div>
                 <strong className="lesson-feedback-title">
                   {result.ok ? (result.typo ? "Benar, perhatikan ejaannya" : RIGHT[(solved + combo) % RIGHT.length]) : WRONG[idx % WRONG.length]}
@@ -509,9 +529,6 @@ function LessonScreen({ lang, units }: Props) {
                   Lewati
                 </button>
               )}
-              <span className="lesson-foot-tuu" aria-hidden>
-                <TuuSprite mood={mood} size={56} />
-              </span>
               {!selfChecking && (
                 <button type="button" className="btn btn-primary btn-lg lesson-go" disabled={!ready} onClick={check}>
                   Periksa
@@ -525,7 +542,7 @@ function LessonScreen({ lang, units }: Props) {
       {phase === "quit" && (
         <div className="lesson-modal" role="dialog" aria-modal="true" aria-labelledby="quit-title">
           <div className="lesson-modal-card">
-            <TuuSprite mood="nervous" size={110} />
+            <MaoLive2D mood="nervous" className="lesson-modal-mao" />
             <h2 id="quit-title">Tunggu, jangan pergi dulu!</h2>
             <p className="muted">Kalau keluar sekarang, progres pelajaran ini akan hilang.</p>
             <button type="button" className="btn btn-primary btn-lg" onClick={() => setPhase("play")} autoFocus>
