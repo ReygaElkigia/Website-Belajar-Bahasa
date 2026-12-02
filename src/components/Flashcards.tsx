@@ -11,7 +11,7 @@ import { BOX_DAYS, getProgress, reviewCard, useProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
 import { themeFor, themeVars } from "@/data/themes";
-import { Scene } from "./anime/Scene";
+import { SceneBackdrop } from "./anime/SceneBackdrop";
 import { Particles } from "./anime/Particles";
 import { Mascot, type MascotMood } from "./mascot/Mascot";
 
@@ -135,7 +135,7 @@ export function Flashcards({ langs }: { langs: LangInfo[] }) {
   const theme = themeFor(lang.slug);
   const stage = (
     <>
-      <Scene key={theme.id} theme={theme} className="scene" compact id={`flash-${theme.id}`} />
+      <SceneBackdrop key={theme.id} theme={theme} compact />
       <Particles key={`p-${theme.id}`} kind={theme.particle} seed={7} density={0.6} />
       <Mascot mood={mood} size={74} className="stage-mascot" title={`Tuu, maskot Tutur, sedang ${mood === "happy" ? "senang" : mood === "think" ? "berpikir" : "menunggu"}`} />
     </>

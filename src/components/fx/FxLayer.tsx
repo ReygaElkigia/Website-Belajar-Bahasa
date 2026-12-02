@@ -152,13 +152,22 @@ export function FxLayer() {
   const pathRef = useRef(path);
   pathRef.current = path;
 
-  /* Bilah progres scroll */
+  /*
+   * Bilah progres scroll. Peramban modern menggerakkannya dengan CSS saja
+   * (animation-timeline: scroll(), lihat .scroll-progress). Cadangan untuk
+   * peramban lain hanya mengubah elemen bilah itu sendiri: menulis variabel
+   * CSS di <html> tiap frame memaksa gaya seluruh halaman dihitung ulang
+   * (31 ms per frame di beranda).
+   */
   useEffect(() => {
+    if (typeof CSS !== "undefined" && CSS.supports("animation-timeline: scroll()")) return;
+    const bar = document.querySelector<HTMLElement>(".scroll-progress");
+    if (!bar) return;
     let raf = 0;
     const set = () => {
       raf = 0;
       const max = document.documentElement.scrollHeight - innerHeight;
-      document.documentElement.style.setProperty("--scroll", String(max > 0 ? Math.min(1, scrollY / max) : 0));
+      bar.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
     };
     const on = () => {
       if (!raf) raf = requestAnimationFrame(set);
@@ -171,10 +180,31 @@ export function FxLayer() {
       window.removeEventListener("resize", on);
       cancelAnimationFrame(raf);
     };
-  }, []);
-  useEffect(() => {
-    document.documentElement.style.setProperty("--scroll", "0");
   }, [path]);
+
+  /*
+   * Selama halaman digulir, animasi hiasan (partikel, maskot) dijeda lewat
+   * html[data-scrolling], agar perangkat fokus pada scroll. Atribut hanya
+   * berubah dua kali per gestur (mulai dan berhenti), bukan tiap frame.
+   */
+  useEffect(() => {
+    const html = document.documentElement;
+    let timer = 0;
+    const on = () => {
+      if (!timer) html.dataset.scrolling = "";
+      else window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        timer = 0;
+        delete html.dataset.scrolling;
+      }, 160);
+    };
+    window.addEventListener("scroll", on, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", on);
+      window.clearTimeout(timer);
+      delete html.dataset.scrolling;
+    };
+  }, []);
 
   /* Hentikan animasi pemandangan yang sedang tidak terlihat (hemat baterai dan CPU) */
   useEffect(() => {

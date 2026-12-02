@@ -200,12 +200,22 @@ export function Companion() {
       // Setelah dipanggil, Tuu kembali ke tepi begitu pengunjung lanjut membaca.
       if (awakeRef.current !== null && Math.abs(y - awakeRef.current) > 160) setAwakeAt(null);
     };
+    // Paling banyak sekali per frame, bukan di setiap event scroll.
+    let raf = 0;
+    const onScroll = () => {
+      if (!raf)
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          check();
+        });
+    };
     check();
-    window.addEventListener("scroll", check, { passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
     narrow.addEventListener("change", check);
     return () => {
-      window.removeEventListener("scroll", check);
+      window.removeEventListener("scroll", onScroll);
       narrow.removeEventListener("change", check);
+      cancelAnimationFrame(raf);
     };
   }, []);
 
