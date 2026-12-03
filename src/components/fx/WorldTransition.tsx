@@ -4,6 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { slugFromPath, type LangMeta } from "@/lib/currentLang";
 import { themeFor } from "@/data/themes";
+import { sfx } from "@/lib/sfx";
 import { Particles } from "../anime/Particles";
 import { Flag } from "@/components/Flag";
 import { SceneBackdrop } from "../anime/SceneBackdrop";
@@ -51,6 +52,7 @@ export function WorldTransition({ langs }: { langs: LangMeta[] }) {
       setOrigin({ x: (e.clientX / window.innerWidth) * 100, y: (e.clientY / window.innerHeight) * 100 });
       setTarget(meta);
       setPhase("in");
+      sfx.magic();
       pending.current = to;
       router.prefetch(p);
       later(() => router.push(p + url.search + url.hash), 650);

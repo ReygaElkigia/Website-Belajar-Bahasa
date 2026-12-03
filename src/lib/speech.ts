@@ -146,6 +146,13 @@ function ttsText(text: string, lang: string) {
   return isJa(lang) ? (jaCache?.[text] ?? jaCache?.[text.trim()] ?? text) : text;
 }
 
+/** Apakah pelafalan (rekaman atau suara perangkat) sedang diputar. */
+export function isSpeaking() {
+  if (typeof window === "undefined") return false;
+  if (current && !current.paused && !current.ended) return true;
+  return canSpeak() && window.speechSynthesis.speaking;
+}
+
 /** Hentikan rekaman atau suara perangkat yang sedang diputar. */
 export function stopSpeaking() {
   if (typeof window !== "undefined") stopAll();

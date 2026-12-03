@@ -11,6 +11,7 @@ import { clearMistake, completeLesson, fmtDuration, gainHeart, getProgress, hear
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
+import { voiceBusyMs } from "@/lib/maoVoice";
 import { PRAISE } from "@/data/gamify";
 import { type TuuMood } from "../companion/TuuSprite";
 import { MaoLive2D } from "../mao/MaoLive2D";
@@ -216,7 +217,8 @@ function LessonScreen({ lang, units }: Props) {
         // Soal yang salah diulang di akhir pelajaran.
         setSlots((ss) => [...ss, { ex: slot.ex, key: ++seq.current, retry: true }]);
       }
-      if (a.say) window.setTimeout(() => speak(a.say!.split(" / ")[0], lang.tts), a.ok ? 150 : 350);
+      // Pelafalan menunggu seruan Mao ("Yatta!") selesai agar tidak bertumpuk.
+      if (a.say) window.setTimeout(() => speak(a.say!.split(" / ")[0], lang.tts), Math.max(a.ok ? 150 : 350, voiceBusyMs() + 80));
     },
     [slot, combo, practice, review, lang.slug, lang.tts, hint],
   );

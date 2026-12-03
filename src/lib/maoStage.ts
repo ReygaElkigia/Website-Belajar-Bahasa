@@ -21,6 +21,7 @@
  */
 
 import { faceFor, type MaoFace } from "@/components/mao/MaoPortrait";
+import { mouthLevel } from "./maoVoice";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 /** Sama dengan Mao.model3.json resmi, hanya teksturnya WebP (lihat Mao.2048/texture_00.webp). */
@@ -233,6 +234,9 @@ async function boot() {
           c.setParameterValueById(p.Id, v);
         }
       }
+      // Sinkron bibir: mulut terbuka mengikuti vokal yang sedang diucapkan Mao.
+      const open = mouthLevel();
+      if (open > 0.01) c.setParameterValueById("ParamA", Math.max(c.getParameterValueById("ParamA"), open));
     });
 
     // Pandangan: mengikuti kursor/jari, kecuali suasana hati yang punya arah pandang sendiri.

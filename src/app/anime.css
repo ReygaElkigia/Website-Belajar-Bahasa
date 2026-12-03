@@ -8505,3 +8505,40 @@ h3 {
     column-gap: 116px;
   }
 }
+
+/* ---------- Menu suara di header ---------- */
+
+.sound-wrap {
+  position: relative;
+}
+
+.sound-wrap > .icon-btn[data-on] {
+  color: var(--pen);
+}
+
+.sound-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  display: grid;
+  gap: 14px;
+  width: min(300px, calc(100vw - 24px));
+  padding: 16px;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.16);
+}
+
+.sound-volume {
+  display: grid;
+  gap: 4px;
+  padding-left: 32px;
+}
+
+.sound-volume input {
+  width: 100%;
+  accent-color: var(--pen);
+}
+
+.sound-volume input:disabled {
+  opacity: 0.45;
+}

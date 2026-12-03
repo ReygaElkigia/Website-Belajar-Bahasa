@@ -7,6 +7,7 @@ import { ArrowLeftRight, EyeOff, Lightbulb, MoreHorizontal, Volume2, VolumeX, X 
 import { onTuu, setTuuSettings, useTuuSettings, type Activity } from "@/lib/companion";
 import { onGameEvent, streak, today, useProgress, getProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
+import { maoSay } from "@/lib/maoVoice";
 import { badgeById, levelInfo, PRAISE } from "@/data/gamify";
 import { themeFor } from "@/data/themes";
 import { unitById } from "@/data/curriculum";
@@ -520,6 +521,7 @@ export function Companion() {
     sleeping.current = false;
     bored.current = false;
     flash("surprised", 1200);
+    maoSay("fuwa");
     say(L.pick(L.IDLE.wake), { mood: "surprised", key: "wake", cooldown: 60_000 });
   }, [flash, say]);
 
@@ -683,9 +685,11 @@ export function Companion() {
     if (clicks.current.length >= 5) {
       clicks.current = [];
       queue.current = [];
+      maoSay("uwa");
       say(L.pick(L.DIZZY), { mood: "dizzy", priority: 1, ms: 2600 });
       return;
     }
+    maoSay("ehehe");
     if (msgRef.current && clicks.current.length > 1) {
       flash("shy", 1200);
       return;
@@ -714,6 +718,7 @@ export function Companion() {
       grab.current = { x: d.offX, y: d.offY };
       e.currentTarget.setPointerCapture(e.pointerId);
       setMenu(false);
+      maoSay("eh");
       say(L.pick(L.DRAG.start), { mood: "surprised", priority: 1, ms: 1600, key: "drag", cooldown: 4000 });
     }
     if (d.moved) setDragPos({ x: e.clientX, y: e.clientY });
@@ -912,6 +917,7 @@ export function Companion() {
           ref={spriteBox}
           type="button"
           className="tuu-btn"
+          data-sfx="off"
           aria-label={
             tucked
               ? msg
