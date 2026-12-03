@@ -4,6 +4,7 @@ import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { BookOpen, ChartColumn, Clapperboard, GraduationCap, House, Layers } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
+import { SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
 import { LangPill } from "./LangPill";
 import type { LangMeta } from "@/lib/currentLang";
@@ -44,6 +45,7 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
         <div className="header-end">
           <LangPill langs={langs} />
           <GameHud />
+          <SoundMenu />
           <ThemeToggle />
         </div>
       </div>

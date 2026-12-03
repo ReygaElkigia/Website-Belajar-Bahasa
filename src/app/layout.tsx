@@ -8,6 +8,7 @@ import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { GameLayer } from "@/components/mascot/GameLayer";
 import { PwaBoot } from "@/components/pwa/PwaBoot";
+import { SoundDirector } from "@/components/sound/SoundDirector";
 import { LazyCompanion } from "@/components/companion/LazyCompanion";
 import { FxLayer } from "@/components/fx/FxLayer";
 import { WorldTransition } from "@/components/fx/WorldTransition";
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <FxLayer />
         <WorldTransition langs={languages.map((l) => ({ slug: l.slug, name: l.name, native: l.native, glyph: l.glyph, tts: l.tts }))} />
         <PwaBoot />
+        <SoundDirector />
       </body>
     </html>
   );
