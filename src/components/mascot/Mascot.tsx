@@ -1,5 +1,5 @@
 import { MaoPortrait } from "../mao/MaoPortrait";
-import { MaoLive2D } from "../mao/MaoLive2D";
+import { liveBox, MaoLive2D } from "../mao/MaoLive2D";
 
 /**
  * Maskot di hero, halaman 404, offline, dan hasil kuis. Dulu menggambar Tuu
@@ -19,7 +19,7 @@ export function Mascot({
   size?: number;
   className?: string;
   title?: string;
-  /** Mao bergerak (Live2D) di kotak setinggi 1,25x ukuran. */
+  /** Mao bergerak (Live2D); kotaknya diperbesar MAO_SCALE dan setinggi 1,25x lebarnya. */
   live?: boolean;
 }) {
   if (live)
@@ -27,7 +27,7 @@ export function Mascot({
       <MaoLive2D
         mood={mood}
         className={`mascot mao-slot mascot-${mood}${className ? ` ${className}` : ""}`}
-        style={{ width: size, height: Math.round(size * 1.25) }}
+        style={liveBox(size)}
       />
     );
   return <MaoPortrait mood={mood} size={size} className={`mascot mascot-${mood}${className ? ` ${className}` : ""}`} title={title} />;

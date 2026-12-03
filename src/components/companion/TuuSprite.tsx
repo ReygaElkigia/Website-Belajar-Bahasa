@@ -1,5 +1,5 @@
 import { MaoPortrait } from "../mao/MaoPortrait";
-import { MaoLive2D } from "../mao/MaoLive2D";
+import { liveBox, MaoLive2D } from "../mao/MaoLive2D";
 
 /**
  * Wajah pendamping di layar pelajaran, jalur, dan kuis. Dulu menggambar Tuu
@@ -27,8 +27,8 @@ export type TuuMood =
   | "listen"
   | "read";
 
-/** `live`: Mao bergerak (Live2D) di kotak setinggi 1,25x ukuran; tanpanya, potret statis. */
+/** `live`: Mao bergerak (Live2D), kotaknya diperbesar MAO_SCALE; tanpanya, potret statis. */
 export function TuuSprite({ mood, size = 96, live = false }: { mood: TuuMood; size?: number; live?: boolean }) {
-  if (live) return <MaoLive2D mood={mood} className="tuu-sprite mao-slot" style={{ width: size, height: Math.round(size * 1.25) }} />;
+  if (live) return <MaoLive2D mood={mood} className="tuu-sprite mao-slot" style={liveBox(size)} />;
   return <MaoPortrait mood={mood} size={size} className="tuu-sprite" />;
 }

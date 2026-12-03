@@ -5,11 +5,24 @@ import { attachSlot, type SlotHandle } from "@/lib/maoStage";
 import { MaoPortrait } from "./MaoPortrait";
 
 /**
+ * Pembesar untuk Mao bergerak di dalam halaman (Mascot dan TuuSprite dengan
+ * `live`): `size` pemakai dikali angka ini, jadi semua tempat ikut membesar
+ * bersama tanpa mengubah tiap pemakainya.
+ */
+export const MAO_SCALE = 1.35;
+
+/** Ukuran kotak Mao bergerak untuk `size` tertentu: lebar x tinggi (4:5). */
+export function liveBox(size: number): React.CSSProperties {
+  const w = Math.round(size * MAO_SCALE);
+  return { width: w, height: Math.round(w * 1.25) };
+}
+
+/**
  * Tempat untuk Mao yang bergerak (Live2D). Semua tempat berbagi satu model dan
  * satu kanvas (lihat lib/maoStage): kanvas pindah ke tempat yang paling akhir
  * muncul, misalnya dari pojok layar ke layar pelajaran lalu kembali lagi.
  * Selama model belum siap, di perangkat tanpa animasi, atau saat kanvas
- * sedang dipakai tempat lain, yang tampil adalah potret statis.
+ * sedang dipakai tempat lain, yang tampil adalah potret statis tanpa bingkai.
  *
  * Ukuran ditentukan CSS (lebar dan tinggi kotak .mao-live).
  */
@@ -19,6 +32,7 @@ export function MaoLive2D({
   className,
   style,
   priority = 1,
+  onAway,
 }: {
   mood: string;
   paused?: boolean;
@@ -26,12 +40,16 @@ export function MaoLive2D({
   style?: React.CSSProperties;
   /** 0 untuk pojok layar; tempat di dalam halaman (1) lebih diutamakan. */
   priority?: number;
+  /** Dikabari saat Mao sedang tampil di tempat lain (true) atau kembali ke sini (false). */
+  onAway?: (away: boolean) => void;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const handle = useRef<SlotHandle | null>(null);
   const [live, setLive] = useState(false);
   const [away, setAway] = useState(false);
   const first = useRef({ mood, paused, priority });
+  const awayCb = useRef(onAway);
+  awayCb.current = onAway;
 
   useEffect(() => {
     if (!box.current) return;
@@ -56,9 +74,13 @@ export function MaoLive2D({
     handle.current?.update(mood, paused);
   }, [mood, paused]);
 
+  useEffect(() => {
+    awayCb.current?.(away);
+  }, [away]);
+
   return (
     <div ref={box} className={`mao-live${className ? ` ${className}` : ""}`} style={style} data-ready={live || undefined} data-away={away || undefined}>
-      {/* Potret: tampil sebelum model siap, di perangkat tanpa animasi, saat kanvas dipakai tempat lain, dan sebagai gagang saat Mao bersembunyi. */}
+      {/* Potret: tampil sebelum model siap, di perangkat tanpa animasi, dan saat kanvas dipakai tempat lain. */}
       <MaoPortrait mood={mood} size={96} className="mao-live-still" />
     </div>
   );
