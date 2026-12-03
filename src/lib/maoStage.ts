@@ -12,12 +12,19 @@
  *
  * Mao adalah karakter sampel resmi Live2D ("Mao Niziiro", (C) Live2D Inc.),
  * dipakai sesuai Live2D Free Material License.
+ *
+ * Agar ringan: tekstur dimuat sebagai WebP (Mao.web.model3.json, ~0,6 MB,
+ * bukan PNG 3 MB), model baru dimuat saat peramban senggang, gambar
+ * digambar ulang paling banyak 30 kali per detik (24 di HP, 10 saat Mao
+ * tidur), dan berhenti total saat tab tersembunyi, halaman digulir, atau
+ * tidak ada tempat Mao yang terlihat.
  */
 
 import { faceFor, type MaoFace } from "@/components/mao/MaoPortrait";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
-const MODEL_URL = `${BASE}/live2d/mao/Mao.model3.json`;
+/** Sama dengan Mao.model3.json resmi, hanya teksturnya WebP (lihat Mao.2048/texture_00.webp). */
+const MODEL_URL = `${BASE}/live2d/mao/Mao.web.model3.json`;
 const CORE_URL = `${BASE}/live2d/live2dcubismcore.min.js`;
 const EXP_URL = (n: number) => `${BASE}/live2d/mao/expressions/exp_0${n}.exp3.json`;
 
@@ -266,8 +273,11 @@ async function boot() {
       },
     };
 
+    // 30 fps sudah halus untuk karakter Live2D (24 fps di HP, seperti anime) dan
+    // separuh beban 60 fps. Saat Mao tidur, cukup 10 fps untuk napas dan kedipan.
     const coarse = window.matchMedia("(pointer: coarse)").matches;
-    const minDt = coarse ? 1000 / 30 : 1000 / 60;
+    const awakeDt = coarse ? 1000 / 24 : 1000 / 30;
+    const sleepDt = 1000 / 10;
     let last = performance.now();
     const tick = (now: number) => {
       requestAnimationFrame(tick);
@@ -278,6 +288,7 @@ async function boot() {
         return;
       }
       const dt = now - last;
+      const minDt = a.mood === "sleep" ? sleepDt : awakeDt;
       if (dt < minDt - 1) return;
       last = now;
       const target = EXP_OF[faceFor(a.mood)] - 1;

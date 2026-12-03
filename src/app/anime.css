@@ -8223,30 +8223,19 @@ h3 {
   opacity: 0;
 }
 
-/* Layar sempit: saat bersembunyi, Mao menjadi gagang potret 44px yang separuhnya
-   keluar dari tepi layar. Kotaknya ikut mengecil agar tidak menghalangi ketukan. */
+/* Layar sempit: saat membaca, Mao mengintip dari bawah. Hanya topi dan wajahnya
+   yang terlihat di atas bilah navigasi, tetap bergerak (bukan potret bulat), dan
+   ia muncul penuh saat diketuk. Bagian yang turun dipotong (clip-path), jadi
+   tidak menutupi apa pun dan tidak menghalangi ketukan di bawahnya. */
 @media (max-width: 859px) {
-  .tuu-dock[data-tucked] {
-    --mao-w: 44px;
-    --mao-h: 44px;
-  }
-
-  .tuu-dock[data-tucked] .tuu-stage {
-    --tuu-tuck: 20px;
+  .tuu-dock[data-tucked] .tuu-stage,
+  .tuu-dock[data-tucked][data-side="left"] .tuu-stage {
+    transform: translateY(var(--mao-peek));
     opacity: 1;
-  }
-
-  .tuu-dock[data-tucked] .mao-live-canvas {
-    opacity: 0;
-  }
-
-  .tuu-dock[data-tucked] .mao-live .mao-live-still {
-    opacity: 1;
-    box-shadow: 0 2px 8px rgb(0 0 0 / 0.18);
   }
 
   .tuu-dock[data-tucked] .tuu-btn {
-    border-radius: 50%;
+    clip-path: inset(0 0 var(--mao-peek) 0);
   }
 
   /* Header dan subnav bahasa menyingkir saat menggulir ke bawah, kembali saat ke atas. */
@@ -8263,10 +8252,10 @@ h3 {
     transform: translateY(-60px);
   }
 
-  /* Hero beranda: potret dan sapaan lebih kecil agar judul dan tombol naik ke layar pertama. */
+  /* Hero beranda: Mao bergerak di samping sapaan, cukup besar untuk terlihat jelas. */
   .home-hero .hero-mascot {
-    width: 56px !important;
-    height: 56px !important;
+    width: 116px !important;
+    height: 145px !important;
   }
 
   .home-hero .bubble .hero-say {
@@ -8292,23 +8281,47 @@ h3 {
   aspect-ratio: 1;
 }
 
-/* Dok pojok lebih besar agar Mao jelas terlihat. */
+/* Dok pojok besar agar Mao jelas terlihat. --mao-peek: seberapa jauh Mao turun
+   saat mengintip di HP (sisanya, topi dan wajah, tetap terlihat). */
 .tuu-dock {
-  --mao-w: 92px;
-  --mao-h: 116px;
+  --mao-w: 124px;
+  --mao-h: 155px;
+  --mao-peek: 36%;
 }
 
 @media (min-width: 860px) {
   .tuu-dock {
-    --mao-w: 150px;
-    --mao-h: 190px;
+    --mao-w: 176px;
+    --mao-h: 220px;
   }
 }
 
-@media (max-width: 859px) {
-  .tuu-dock[data-tucked] {
-    --mao-w: 52px;
-    --mao-h: 52px;
+@media (min-width: 1280px) {
+  .tuu-dock {
+    --mao-w: 204px;
+    --mao-h: 255px;
+  }
+}
+
+.tuu-btn {
+  transition: clip-path 280ms var(--ease);
+}
+
+/* Hanya Mao dan tombol menunya yang menangkap ketukan. Bagian yang terpotong saat
+   mengintip ikut tembus (clip-path juga membatasi area ketuk), jadi bilah navigasi
+   di bawahnya tetap bisa diketuk. */
+.tuu-stage {
+  pointer-events: none;
+}
+
+.tuu-btn,
+.tuu-more {
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tuu-btn {
+    transition: none;
   }
 }
 
@@ -8350,10 +8363,15 @@ h3 {
 }
 
 @media (min-width: 1100px) {
+  /* Mao mengisi ruang kosong di kiri kolom soal (lebar 640px): selebar mungkin
+     sampai 280px, di tengah ruang itu, tanpa menyentuh soal. */
   .lesson-mao {
-    left: max(16px, calc(50% - 560px));
-    width: 170px;
-    height: 212px;
+    --gutter: calc((100% - 640px) / 2);
+    --w: min(280px, calc(var(--gutter) - 32px));
+    left: max(16px, calc((var(--gutter) - var(--w)) / 2));
+    width: var(--w);
+    height: auto;
+    aspect-ratio: 4 / 5;
   }
 
   .lesson-body {
@@ -8363,33 +8381,69 @@ h3 {
 
 /* Layar selesai, hati habis, dan dialog keluar: Mao besar di tengah. */
 .lesson-done-mao {
-  width: 200px;
-  height: 250px;
+  width: 260px;
+  height: 325px;
 }
 
 .lesson-modal-mao {
-  width: 120px;
-  height: 150px;
+  width: 160px;
+  height: 200px;
 }
 
 @media (max-width: 640px) {
   .lesson-done-mao {
-    width: 150px;
-    height: 188px;
+    width: 200px;
+    height: 250px;
   }
 
-  /* Hero beranda: Mao bergerak sedikit lebih besar dari potret sebelumnya. */
+  /* Hero beranda di HP: Mao bergerak di samping sapaan. */
   .home-hero .hero-mascot {
-    width: 76px !important;
-    height: 95px !important;
+    width: 104px !important;
+    height: 130px !important;
   }
 }
 
-/* Saat Mao sedang tampil di dalam halaman, dok pojok cukup gagang potret kecil. */
-.tuu-dock .mao-live[data-away] {
-  --mao-w: 56px;
-  width: 56px;
-  height: 56px;
+/* Layar lebar: sapaan memberi ruang untuk Mao yang lebih besar (lihat --chrome di atas). */
+@media (min-width: 860px) {
+  .home-hero .bubble .hero-say {
+    --chrome: 300px;
+  }
+}
+
+/* Saat Mao sedang tampil bergerak di dalam halaman, dok pojok menyingkir
+   sepenuhnya: tidak ada potret bulat yang mengambang. Kotaknya tetap ada (tak
+   terlihat) agar Mao bisa kembali ke pojok begitu Mao di halaman tergulir
+   keluar layar. Pesan penting tetap tampil di pojok tanpa ekor balon. */
+.tuu-dock[data-away] .tuu-stage {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tuu-dock[data-away][data-side="left"] .tuu-stage {
+  right: auto;
+  left: 0;
+}
+
+.tuu-dock[data-away] .tuu-bubble {
+  border-radius: 18px;
+}
+
+.tuu-dock[data-away] .tuu-bubble::after {
+  display: none;
+}
+
+/* Potret cadangan (sebelum model siap, atau perangkat tanpa animasi): Mao
+   tanpa bingkai bulat, bagian bawahnya memudar seperti Mao yang bergerak. */
+.mao-live .mao-portrait {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
 }
 
 /* Kartu hafalan: Mao berdiri di pojok kanan bawah, di depan kartu. */
@@ -8407,14 +8461,14 @@ h3 {
    ruang kosong di kanan atas bilah itu agar tidak menutupi pilihan jawaban. */
 @media (max-width: 1099px) {
   .lesson-foot[data-result] .lesson-mao {
-    top: -52px;
+    top: -64px;
     right: 8px;
     bottom: auto;
     left: auto;
   }
 
   .lesson-foot[data-result] .lesson-feedback > div {
-    padding-right: 96px;
+    padding-right: 120px;
   }
 }
 
@@ -8423,31 +8477,31 @@ h3 {
    soal dan pilihan jawaban tidak tertutup, juga di layar pendek. */
 @media (max-width: 1099px) {
   .lesson-mao {
-    top: -40px;
+    top: -54px;
     bottom: auto;
     left: 50%;
-    width: 76px;
-    height: 95px;
+    width: 104px;
+    height: 130px;
     transform: translateX(-50%);
   }
 
   .lesson-foot[data-result] .lesson-mao {
-    top: -52px;
+    top: -64px;
     right: 8px;
     left: auto;
-    width: 96px;
-    height: 120px;
+    width: 116px;
+    height: 145px;
     transform: none;
   }
 
   .lesson-body {
-    padding-bottom: 56px;
+    padding-bottom: 72px;
   }
 }
 
 @media (max-width: 1099px) {
   /* Celah di tengah bilah bawah untuk tempat Mao duduk. */
   .lesson-foot:not([data-result]) .lesson-foot-inner {
-    column-gap: 88px;
+    column-gap: 116px;
   }
 }

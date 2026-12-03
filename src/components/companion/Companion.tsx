@@ -156,6 +156,8 @@ export function Companion() {
   const awakeRef = useRef<number | null>(null);
   awakeRef.current = awakeAt;
   const [opened, setOpened] = useState(0);
+  /** Mao sedang tampil bergerak di dalam halaman (hero, pelajaran, kuis, ...): dok pojok menyingkir. */
+  const [away, setAway] = useState(false);
 
   const root = useRef<HTMLDivElement>(null);
   const spriteBox = useRef<HTMLButtonElement>(null);
@@ -180,7 +182,9 @@ export function Companion() {
   const ctxRef = useRef<Ctx>(contextFor("/", 1, 0));
   const settingsRef = useRef(settings);
   settingsRef.current = settings;
-  const dragState = useRef<{ startX: number; startY: number; moved: boolean; id: number } | null>(null);
+  const dragState = useRef<{ startX: number; startY: number; offX: number; offY: number; moved: boolean; id: number } | null>(null);
+  /** Titik pegang saat diseret, agar Mao tidak melompat ke bawah jari. */
+  const grab = useRef({ x: 46, y: 46 });
   const tipIndex = useRef(Math.floor(Math.random() * L.TIPS.length));
 
   const lv = levelInfo(progress.xp);
@@ -286,12 +290,13 @@ export function Companion() {
   const dismiss = () => showNext();
 
   const collapsed = !!msg && ((!!msg.peek && nearTop) || deskReading) && opened !== msg.id;
-  /** Di layar sempit saat membaca, Mao mengintip dari tepi agar tidak menutupi tombol dengar. */
-  // Di layar sempit Mao selalu bersembunyi di tepi (gagang potret kecil) sampai dipanggil,
-  // agar tidak menutupi isi halaman maupun tombol dengar.
+  // Di layar sempit Mao mengintip dari bawah (hanya topi dan wajahnya, tetap bergerak)
+  // sampai dipanggil, agar tidak menutupi isi halaman maupun tombol dengar.
   const tucked = (reading || nearTop) && awakeAt === null && !menu && !dragPos;
-  /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas atau Mao bersembunyi. */
-  const held = collapsed || tucked;
+  /** Selama Mao tampil di dalam halaman, hanya pesan penting yang muncul di pojok. */
+  const awayHold = away && (!msg || msg.priority < 2);
+  /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas, Mao mengintip, atau Mao di dalam halaman. */
+  const held = collapsed || tucked || awayHold;
 
   // Efek mesin ketik (menunggu sampai balon dibuka)
   useEffect(() => {
@@ -698,13 +703,15 @@ export function Companion() {
 
   const onPointerDown = (e: React.PointerEvent<HTMLButtonElement>) => {
     if (e.button !== 0) return;
-    dragState.current = { startX: e.clientX, startY: e.clientY, moved: false, id: e.pointerId };
+    const r = root.current?.getBoundingClientRect();
+    dragState.current = { startX: e.clientX, startY: e.clientY, offX: r ? e.clientX - r.left : 46, offY: r ? e.clientY - r.top : 46, moved: false, id: e.pointerId };
   };
   const onPointerMove = (e: React.PointerEvent<HTMLButtonElement>) => {
     const d = dragState.current;
     if (!d || d.id !== e.pointerId) return;
     if (!d.moved && Math.hypot(e.clientX - d.startX, e.clientY - d.startY) > 8) {
       d.moved = true;
+      grab.current = { x: d.offX, y: d.offY };
       e.currentTarget.setPointerCapture(e.pointerId);
       setMenu(false);
       say(L.pick(L.DRAG.start), { mood: "surprised", priority: 1, ms: 1600, key: "drag", cooldown: 4000 });
@@ -723,7 +730,7 @@ export function Companion() {
     } else tap();
   };
 
-  /** Ketukan pertama saat Mao bersembunyi hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
+  /** Ketukan pertama saat Mao mengintip hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
   const tap = () => {
     if (tucked) {
       setAwakeAt(window.scrollY);
@@ -733,6 +740,11 @@ export function Companion() {
     }
     pet();
   };
+
+  // Mao pindah ke dalam halaman: menu pojok ikut ditutup.
+  useEffect(() => {
+    if (away) setMenu(false);
+  }, [away]);
 
   // Tutup menu dengan Escape atau klik di luar
   useEffect(() => {
@@ -789,14 +801,15 @@ export function Companion() {
       data-dragging={dragPos ? "" : undefined}
       data-tucked={tucked ? "" : undefined}
       data-unread={tucked && msg ? "" : undefined}
+      data-away={away ? "" : undefined}
       style={
         {
           ...(accent ? { "--pen": accent.accent, "--pop": accent.pop } : {}),
-          ...(dragPos ? { left: dragPos.x - 46, top: dragPos.y - 46, right: "auto", bottom: "auto" } : {}),
+          ...(dragPos ? { left: dragPos.x - grab.current.x, top: dragPos.y - grab.current.y, right: "auto", bottom: "auto" } : {}),
         } as React.CSSProperties
       }
     >
-      {msg && !dragPos && !menu && !tucked && collapsed && (
+      {msg && !dragPos && !menu && !tucked && !awayHold && collapsed && (
         <button type="button" className="tuu-nudge" key={`nudge-${msg.id}`} onClick={() => setOpened(msg.id)} aria-label="Buka pesan dari Mao">
           <span className="tuu-nudge-dots" aria-hidden>
             <i />
@@ -903,7 +916,7 @@ export function Companion() {
             tucked
               ? msg
                 ? "Mao punya pesan. Ketuk untuk memanggil Mao."
-                : "Mao sedang bersembunyi. Ketuk untuk memanggil Mao."
+                : "Mao sedang mengintip. Ketuk untuk memanggil Mao."
               : "Mao, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
           }
           onPointerDown={onPointerDown}
@@ -920,7 +933,8 @@ export function Companion() {
             }
           }}
         >
-          <MaoLive2D mood={mood} paused={tucked} priority={0} />
+          {/* Tetap bergerak saat mengintip; kanvasnya berbagi dengan Mao di dalam halaman (lib/maoStage). */}
+          <MaoLive2D mood={mood} priority={0} onAway={setAway} />
         </button>
         <button
           type="button"
