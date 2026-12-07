@@ -73,6 +73,26 @@ export default function CreditsPage() {
           </section>
 
           <section>
+            <h2 style={{ marginBottom: 8 }}>Kosakata</h2>
+            <p className="muted">
+              Terjemahan kosakata tambahan unit A1–B1 diambil dari tabel terjemahan{" "}
+              <a href="https://www.wiktionary.org" target="_blank" rel="noreferrer">
+                Wiktionary
+              </a>{" "}
+              (lisensi{" "}
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.id" target="_blank" rel="noreferrer">
+                CC BY-SA 4.0
+              </a>
+              ) melalui ekstraksi{" "}
+              <a href="https://kaikki.org" target="_blank" rel="noreferrer">
+                kaikki.org
+              </a>{" "}
+              (Wiktextract oleh Tatu Ylönen), termasuk romanisasi Thai versi Royal Institute. Tutur memilih arti yang tepat untuk setiap kata,
+              lalu memeriksa dan menyesuaikan hasilnya ke bentuk yang lazim diajarkan. Daftar kata dalam bahasa Indonesia disusun oleh Tutur.
+            </p>
+          </section>
+
+          <section>
             <h2 style={{ marginBottom: 8 }}>Kalimat nyata</h2>
             <p className="muted">
               Contoh kalimat di halaman unit dan latihan kalimat berasal dari{" "}
