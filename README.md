@@ -7,7 +7,7 @@ Situs belajar bahasa dunia dari bahasa Indonesia: huruf, kosakata bersuara, fras
 - **12 bahasa**: Inggris, Jepang, Korea, Mandarin, Arab, Jerman, Prancis, Spanyol, Rusia, Italia, Thai, Hindi.
 - **Huruf**: tabel hiragana/katakana, hangul, pinyin dan nada, hijaiyah, Kiril, aksara Thai, Dewanagari, dan pola bunyi untuk bahasa berhuruf Latin. Setiap huruf bisa diketuk untuk didengar.
 - **16 unit per bahasa, A1 sampai B1**: 160 kosakata inti dan 59 frasa, dengan romanisasi, catatan pemakaian, suara, dan kuis penutup (pilih arti, pilih kata, tebak dari suara). Empat unit terakhir (Hobi, Perjalanan, Perasaan, Cerita) memakai kalimat yang lebih panjang: bentuk lampau, pengalaman, rencana, dan perbandingan.
-- **Bacaan bertingkat** (`/bahasa/<slug>/bacaan/`): cerita A2 dan B1 yang sama di semua bahasa, ditulis ulang dalam tiap bahasa, dengan suara per kalimat, putar semua, terjemahan yang bisa dibuka per kalimat, dan soal pemahaman yang menunjuk kalimat jawabannya.
+- **Bacaan bertingkat** (`/bahasa/<slug>/bacaan/`): 22 cerita dan dialog dari A1 sampai C2 (tiga sampai empat per level untuk A1–B2) yang sama di semua bahasa, masing-masing ditaruh di jalur setelah unit yang cocok, ditulis ulang dalam tiap bahasa, dengan suara per kalimat, putar semua, terjemahan yang bisa dibuka per kalimat, dan soal pemahaman yang menunjuk kalimat jawabannya.
 - **Belajar dari tontonan** (`/bahasa/<slug>/tonton/`): anime untuk Jepang, drakor untuk Korea, donghua untuk Mandarin, anime dubbing Spacetoon untuk Arab, multfilm untuk Rusia, lakorn untuk Thai, Bollywood untuk Hindi, dan kartun atau animasi untuk bahasa lain. Isinya adegan dialog orisinal bersuara dengan mode bayangan (shadowing), ungkapan khas beserta kuisnya, dan klip dari kanal YouTube resmi (dicek embeddable lewat oEmbed). Klip diputar dengan alat belajar: kecepatan 0,5×/0,75×, mundur 5 detik, ulangi bagian, dan jeda otomatis.
 - **Tata bahasa dan latihannya**: 27–29 topik per bahasa dari A1 sampai C2 (331 topik), masing-masing dengan catatan, contoh bersuara, dan 6 soal latihan (isian, pilih kalimat yang benar, susun kalimat). Total 1.986 soal.
 - **Kamus**: cari dalam bahasa apa pun (aksara asli atau romanisasi); setiap entri menampilkan 12 bahasa sekaligus. Kata di luar kamus diterjemahkan online (MyMemory) ke 40 bahasa.
@@ -118,7 +118,7 @@ Hasil `out/` adalah HTML statis yang bisa diunggah ke GitHub Pages, Netlify, Ver
 
 - `DESIGN.md`: arah desain, token warna, tipografi, dan aturan komponen.
 - `src/data/curriculum.ts`: unit, konsep kosakata, dan frasa (dipakai bersama semua bahasa).
-- `src/data/readings.ts` dan `readingTexts.ts`: cerita bertingkat (kalimat Indonesia dan soal di file pertama, teks tiap bahasa di file kedua).
+- `src/data/readings.ts` dan `readingTexts.ts`: cerita bertingkat (kalimat Indonesia dan soal di file pertama, teks tiap bahasa di file kedua). Cerita A1–B2 tambahan ada di `readingsBasic.ts` dan `readingTextsBasic/<bahasa>.ts`; periksa dengan `node scripts/check-readings.mjs`.
 - `src/data/grammarB1.ts`: catatan tata bahasa A2–B1.
 - `src/data/grammarDrills/<bahasa>.ts`: topik tambahan A1–A2 dan soal latihan tata bahasa, satu baris per soal (format di `parse.ts`). Periksa dengan `node scripts/check-grammar.mjs`.
 - `src/data/media.ts`: adegan, ungkapan, dan klip resmi untuk halaman Tonton.

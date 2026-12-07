@@ -8734,3 +8734,40 @@ h3 {
 [data-result="wrong"] .lesson-go.btn:hover {
   background: #d63a5e;
 }
+
+/* Daftar bacaan per level */
+.reading-index {
+  display: grid;
+  gap: 8px;
+}
+
+.reading-index-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.reading-index-row .level-chip {
+  flex: none;
+  min-width: 34px;
+  justify-content: center;
+}
+
+.reading-index-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+
+.reading-index-links a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 3px;
+}
+
+.reading-index-links a:hover {
+  color: var(--pen-strong);
+  text-decoration-color: currentColor;
+}

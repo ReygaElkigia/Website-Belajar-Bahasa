@@ -203,26 +203,22 @@ export default async function LanguagePage({
                   Cerita pendek bersuara dengan terjemahan per kalimat dan soal
                   pemahaman.
                 </p>
-                <ul
-                  style={{
-                    listStyle: "none",
-                    margin: "12px 0 0",
-                    padding: 0,
-                    display: "grid",
-                    gap: 8,
-                  }}
-                >
-                  {readings.map((r) => (
-                    <li key={r.id}>
-                      <Link
-                        href={`/bahasa/${l.slug}/bacaan/#${r.id}`}
-                        style={{ fontWeight: 600 }}
-                      >
-                        <span className="level-chip">{r.level}</span> {r.title}
-                      </Link>
-                    </li>
+                <div className="reading-index" style={{ marginTop: 12 }}>
+                  {[...new Set(readings.map((r) => r.level))].map((lv) => (
+                    <div key={lv} className="reading-index-row">
+                      <span className="level-chip">{lv}</span>
+                      <span className="reading-index-links">
+                        {readings
+                          .filter((r) => r.level === lv)
+                          .map((r) => (
+                            <Link key={r.id} href={`/bahasa/${l.slug}/bacaan/#${r.id}`}>
+                              {r.title}
+                            </Link>
+                          ))}
+                      </span>
+                    </div>
                   ))}
-                </ul>
+                </div>
               </div>
             )}
             <OfflineSave slug={l.slug} name={l.name} />

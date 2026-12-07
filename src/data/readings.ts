@@ -3,6 +3,8 @@ import { readingTexts } from "./readingTexts";
 import { readingTextsPro } from "./readingTextsPro";
 import { readingTextsPro2 } from "./readingTextsPro2";
 import { READING_IDS } from "./progressMeta";
+import { BASIC_STORIES } from "./readingsBasic";
+import { READING_TEXTS_BASIC } from "./readingTextsBasic";
 
 /**
  * Bacaan bertingkat: cerita yang sama untuk semua bahasa, ditulis ulang oleh
@@ -21,8 +23,8 @@ export interface ReadingQuestion {
 }
 
 export interface Reading {
-  id: "dimas" | "rina" | "sari" | "kota" | "klinik" | "hotel" | "server" | "rapat" | "panel" | "bahasa";
-  level: "A2" | "B1" | "B2" | "C1" | "C2";
+  id: (typeof READING_IDS)[number];
+  level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
   title: string;
   summary: string;
   focus: string[];
@@ -34,7 +36,7 @@ export interface Reading {
   questions: ReadingQuestion[];
 }
 
-interface Story {
+export interface Story {
   id: Reading["id"];
   level: Reading["level"];
   title: string;
@@ -47,7 +49,7 @@ interface Story {
   questions: ReadingQuestion[];
 }
 
-const STORIES: Story[] = [
+const STORIES_MAIN: Story[] = [
   {
     id: "dimas",
     level: "A2",
@@ -308,10 +310,14 @@ const STORIES: Story[] = [
   },
 ];
 
+const LEVELS: Reading["level"][] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+/** Semua cerita, urut per level; di dalam satu level cerita lama lebih dulu. */
+const STORIES: Story[] = [...STORIES_MAIN, ...BASIC_STORIES].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level));
+
 export function readingsFor(slug: string, languageName: string): Reading[] {
   const base = readingTexts[slug];
   if (!base) return [];
-  const t: Record<string, string | undefined> = { ...base, ...readingTextsPro[slug], ...readingTextsPro2[slug] };
+  const t: Record<string, string | undefined> = { ...base, ...readingTextsPro[slug], ...readingTextsPro2[slug], ...READING_TEXTS_BASIC[slug] };
   return STORIES.filter((s) => t[s.id]).map((s) => {
     const rows = (t[s.id] as string)
       .trim()
