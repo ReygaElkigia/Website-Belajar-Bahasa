@@ -28,6 +28,7 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
   const l = getLanguage(slug);
   if (!l) notFound();
   const readings = readingsFor(l.slug, l.name);
+  const levels = [...new Set(readings.map((r) => r.level))];
 
   return (
     <Themed slug={l.slug}>
@@ -42,15 +43,24 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
           </nav>
           <h1>Bacaan bertingkat</h1>
           <p className="lead">
-            {readings.length} bacaan bahasa {l.name} dari {readings[0]?.level} sampai {readings[readings.length - 1]?.level}: dari cerita
-            sehari-hari, wawancara kerja, dialog di klinik, hotel, dan ruang rapat, artikel opini, sampai esai reflektif. Dengarkan, tebak artinya dulu, baru buka terjemahannya.
+            {readings.length} bacaan bahasa {l.name} dari {readings[0]?.level} sampai {readings[readings.length - 1]?.level}: perkenalan dan
+            percakapan di kafe, surat dan cerita keluarga, debat dan berita, sampai dialog di klinik, ruang rapat, dan esai reflektif. Dengarkan,
+            tebak artinya dulu, baru buka terjemahannya.
           </p>
-          <nav className="btn-row" aria-label="Pilih cerita">
-            {readings.map((r) => (
-              <a key={r.id} className="btn btn-sm" href={`#${r.id}`}>
-                <span className="level-chip">{r.level}</span>
-                {r.title}
-              </a>
+          <nav className="reading-index" aria-label="Pilih cerita">
+            {levels.map((lv) => (
+              <div key={lv} className="reading-index-row">
+                <span className="level-chip">{lv}</span>
+                <span className="reading-index-links">
+                  {readings
+                    .filter((r) => r.level === lv)
+                    .map((r) => (
+                      <a key={r.id} href={`#${r.id}`}>
+                        {r.title}
+                      </a>
+                    ))}
+                </span>
+              </div>
             ))}
           </nav>
           <VoiceNotice tts={l.tts} name={l.name} />

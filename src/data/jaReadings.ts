@@ -1,6 +1,6 @@
 import { getLanguage } from "./index";
-import { grammarB1For } from "./grammarB1";
-import { advancedGrammarLevels, grammarAdvancedFor } from "./grammarAdvanced";
+import { grammarTopics } from "./grammarPractice";
+import { fullSentence } from "./grammarDrills/parse";
 import { readingsFor } from "./readings";
 import { mediaFor } from "./media";
 import { hasKanji, romajiToKana } from "@/lib/romajiKana";
@@ -31,8 +31,11 @@ export function buildJaReadings() {
   if (!l) return { map, missing };
   Object.values(l.vocab).forEach((t) => add(t.word, t.roman, t.note));
   Object.values(l.phrases).forEach((t) => add(t.word, t.roman));
-  const grammar = [...l.grammar, ...grammarB1For(l.slug), ...advancedGrammarLevels(l.slug).flatMap((lv) => grammarAdvancedFor(l.slug, lv))];
-  grammar.forEach((g) => g.examples.forEach((e) => add(e.text, e.roman)));
+  // Catatan tata bahasa (A1–C2, termasuk topik tambahan) dan kalimat lengkap soal latihannya.
+  for (const t of grammarTopics(l.slug)) {
+    t.examples.forEach((e) => add(e.text, e.roman));
+    t.drills.forEach((d) => add(fullSentence(d), d.roman));
+  }
   readingsFor(l.slug, l.name).forEach((r) => r.sentences.forEach((s) => add(s.text, s.roman)));
   const media = mediaFor(l.slug);
   media?.scenes.forEach((sc) => sc.lines.forEach((ln) => add(ln.text, ln.roman)));

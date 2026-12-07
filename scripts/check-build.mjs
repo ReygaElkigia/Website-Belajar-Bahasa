@@ -31,6 +31,7 @@ const pages = [
   ["privasi/index.html", "tidak memakai alat pelacak"],
   ["kredit/jepang/index.html", "Rekaman bahasa"],
   ["bahasa/jepang/tata-bahasa/index.html", "Latihan campuran"],
+  ["bahasa/jepang/bacaan/index.html", "Halo, saya Budi"],
   ["kamus/index.html", "Kamus"],
   ["latihan/index.html", "Kartu hafalan"],
   ["ujian/index.html", "Ujian"],
