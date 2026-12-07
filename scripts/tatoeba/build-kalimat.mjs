@@ -15,7 +15,8 @@ const CODE = {
 };
 /** Bahasa tanpa spasi antarkata: panjang diukur per karakter. */
 const NO_SPACE = new Set(["jpn", "cmn", "tha"]);
-const PER_UNIT = 10;
+/** Kalimat per unit: setengah jumlah kata unit, paling sedikit 10 dan paling banyak 20. */
+const perUnit = (n) => Math.min(20, Math.max(10, Math.ceil(n / 2)));
 
 async function eachLine(file, fn) {
   const rl = readline.createInterface({ input: fs.createReadStream(path.join(rawDir, file), "utf8"), crlfDelay: Infinity });
@@ -179,7 +180,8 @@ for (const lang of dump.languages) {
   const unitOut = {};
   let total = 0;
   for (const u of dump.units) {
-    const list = (byUnit[u.id] ?? []).sort((a, b) => b.s - a.s).slice(0, PER_UNIT);
+    const nWords = dump.concepts.filter((c) => c.unit === u.id).length;
+    const list = (byUnit[u.id] ?? []).sort((a, b) => b.s - a.s).slice(0, perUnit(nWords));
     if (!list.length) continue;
     unitOut[u.id] = list.map(({ s, ...rest }) => rest);
     total += list.length;
