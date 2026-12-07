@@ -6,6 +6,7 @@
  */
 
 import { concepts } from "@/data/curriculum";
+import type { Drill, DrillOpt } from "@/data/grammarDrills/parse";
 
 export interface Item {
   id: string;
@@ -32,7 +33,17 @@ export type Exercise =
   | { type: "match"; items: Item[] }
   | { type: "type"; item: Item }
   | { type: "build"; item: Item; dir: "to-id" | "to-target"; tiles: string[]; answer: string[] }
-  | { type: "speak"; item: Item };
+  | { type: "speak"; item: Item }
+  | { type: "gap"; id: string; drill: Drill; options: DrillOpt[] };
+
+/** Bahan satu topik tata bahasa untuk dilatih. */
+export interface GrammarPack {
+  id: string;
+  title: string;
+  level: string;
+  drills: Drill[];
+  examples: { text: string; roman?: string; meaning: string }[];
+}
 
 export interface LessonDef {
   n: number;
@@ -239,6 +250,46 @@ function interleave(ex: Exercise[]) {
     out.push(rest.splice(i === -1 ? 0 : i, 1)[0]);
   }
   return out;
+}
+
+/* ---------- Latihan tata bahasa ---------- */
+
+/** Contoh yang layak disusun ulang: bukan tabel bentuk (→, /) dan panjangnya wajar. */
+function buildable(text: string, locale: string) {
+  if (/→|\s\/\s|…|\.\.\./.test(text)) return false;
+  const n = segment(text, locale).length;
+  return n >= 3 && n <= 9;
+}
+
+/**
+ * Sesi latihan tata bahasa: soal isian dan pilih kalimat benar, ditambah
+ * menyusun kalimat dari contoh catatan. Satu topik memakai semua soalnya;
+ * latihan campuran mengambil soal acak dari beberapa topik.
+ */
+export function buildGrammar(topics: GrammarPack[], locale: string, size = 10): Exercise[] {
+  const single = topics.length === 1;
+  const drills = topics.flatMap((t) => t.drills.map((d, i) => ({ d, id: `${t.id}:${i}` })));
+  const picked = single ? shuffle(drills) : sample(drills, size);
+  const ex: Exercise[] = picked.map(({ d, id }) => ({ type: "gap", id, drill: d, options: shuffle([d.answer, ...d.wrong]) }));
+  const items: Item[] = topics.flatMap((t) =>
+    t.examples.map((e, i) => ({ id: `g:${t.id}:${i}`, word: e.text, roman: e.roman, meaning: e.meaning, kind: "phrase" as const })),
+  );
+  const pool: Item[] = [
+    ...items,
+    ...drills.map(({ d, id }) => ({
+      id: `d:${id}`,
+      word: d.kind === "pick" ? d.answer.text : d.prompt.replace("___", d.answer.text),
+      meaning: d.meaning,
+      kind: "phrase" as const,
+    })),
+  ];
+  const builds = sample(
+    items.filter((it) => buildable(it.word, locale)),
+    2,
+  );
+  // Susun kalimat diselipkan di tengah dan di akhir agar sesi tidak monoton.
+  builds.forEach((b, k) => ex.splice(k === 0 ? Math.min(3, ex.length) : ex.length, 0, buildExercise(b, "to-target", locale, pool)));
+  return ex;
 }
 
 /* ---------- Penilaian ---------- */

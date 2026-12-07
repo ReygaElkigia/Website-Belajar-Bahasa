@@ -8542,3 +8542,195 @@ h3 {
 .sound-volume input:disabled {
   opacity: 0.45;
 }
+
+/* ---------- Tata bahasa: ringkasan, topik, dan latihan ---------- */
+.grammar-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grammar-overview-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  padding: 14px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.grammar-overview-card:hover strong {
+  color: var(--pen-strong);
+}
+
+.grammar-overview-card .grammar-level-text strong {
+  font-size: 16px;
+}
+
+.grammar-level > summary .grammar-group-progress {
+  margin-left: auto;
+}
+
+.grammar-level > summary .grammar-group-progress + * {
+  margin-left: 0;
+}
+
+.grammar-group-progress {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+  font-weight: 600;
+}
+
+.grammar-group-progress[data-all] {
+  background: #dff5e8;
+  color: #127a3e;
+}
+
+.grammar-mix {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin: 0 0 4px;
+  padding-bottom: 0 !important;
+}
+
+.grammar-mix p {
+  margin: 0;
+}
+
+.grammar-item {
+  scroll-margin-top: 130px;
+}
+
+.grammar-unit {
+  justify-self: start;
+  padding: 2px 10px;
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 999px;
+  color: var(--ink-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.grammar-unit:hover {
+  border-color: var(--pen);
+  color: var(--pen-strong);
+}
+
+.grammar-practice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding-top: 12px;
+  border-top: 1.5px dashed var(--rule-strong);
+}
+
+.grammar-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.grammar-status[data-done] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.grammar-stars span {
+  color: var(--rule-strong);
+}
+
+.grammar-stars span[data-on] {
+  color: #f2a900;
+}
+
+.grammar-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--ink-2);
+}
+
+/* Soal isian */
+.ex-gap-target {
+  display: grid;
+  gap: 8px;
+}
+
+.ex-gap-sentence {
+  margin: 0;
+  font-size: clamp(21px, 4vw, 27px);
+  line-height: 1.6;
+}
+
+.ex-gap-slot {
+  display: inline-block;
+  min-width: 3.2em;
+  margin: 0 2px;
+  padding: 0 8px;
+  border-bottom: 3px solid var(--pen);
+  border-radius: 6px 6px 0 0;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.ex-gap-meaning {
+  color: var(--ink-2);
+  font-size: 16px;
+}
+
+.ex-gap-meaning::before {
+  content: "Artinya: ";
+  font-weight: 600;
+}
+
+.ex-options-wide {
+  grid-template-columns: 1fr;
+}
+
+.ex-options-wide .ex-option-text > span:first-child {
+  font-size: 19px;
+}
+
+.lesson-why {
+  max-width: 60ch;
+  margin: 6px 0 0;
+  color: #1b1f3b;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+/* Layar sedang: tombol Lanjut ada di kanan bilah bawah, jadi Mao berdiri di atas bilah, tidak menutupinya. */
+@media (min-width: 641px) and (max-width: 1099px) {
+  .lesson-foot[data-result] .lesson-mao {
+    top: -118px;
+  }
+}
+
+/* Warna tombol Lanjut tetap saat disorot (aturan hover .btn umum sebelumnya menimpanya). */
+[data-result="right"] .lesson-go.btn:hover {
+  background: #279c5c;
+}
+
+[data-result="wrong"] .lesson-go.btn:hover {
+  background: #d63a5e;
+}

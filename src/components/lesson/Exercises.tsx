@@ -5,6 +5,7 @@ import { Lightbulb, Mic, Snail, Volume2 } from "lucide-react";
 import { speak } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
 import { mainForm, speechScore, type Exercise, type Item } from "@/lib/lessons";
+import { GAP } from "@/data/grammarDrills/parse";
 
 export interface Answer {
   ok: boolean;
@@ -14,6 +15,8 @@ export interface Answer {
   solutionRoman?: string;
   /** Teks bahasa target untuk tombol dengar di umpan balik */
   say?: string;
+  /** Penjelasan aturan, ditampilkan baik saat benar maupun salah */
+  note?: string;
 }
 
 export interface ExProps<E extends Exercise> {
@@ -165,6 +168,94 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
               ) : (
                 <span className="ex-option-text">{o.meaning}</span>
               )}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/* ---------- Tata bahasa: isian dan pilih kalimat benar ---------- */
+
+export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extract<Exercise, { type: "gap" }>>) {
+  const [picked, setPicked] = useState<number | null>(null);
+  const d = ex.drill;
+  const pick = d.kind === "pick";
+  const full = pick ? d.answer.text : d.prompt.replace(GAP, d.answer.text);
+  const wrongOrder = useMemo(
+    () =>
+      ex.options
+        .map((o, i) => ({ o, i }))
+        .filter(({ o }) => o.text !== d.answer.text)
+        .sort(() => Math.random() - 0.5)
+        .map(({ i }) => i),
+    [ex, d.answer],
+  );
+  const struck = new Set(wrongOrder.slice(0, hint));
+  const [before, after] = pick ? ["", ""] : d.prompt.split(GAP);
+  const chosen = picked === null ? null : ex.options[picked];
+
+  useEffect(() => {
+    setChecker(
+      chosen
+        ? () => ({ ok: chosen.text === d.answer.text, solution: full, solutionRoman: d.roman, say: full, note: d.why })
+        : null,
+    );
+  }, [chosen, d, full, setChecker]);
+
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => {
+      if (locked || (e.target as HTMLElement)?.tagName === "INPUT") return;
+      const n = Number(e.key);
+      if (n >= 1 && n <= ex.options.length && !struck.has(n - 1)) {
+        setPicked(n - 1);
+        sfx.tap();
+      }
+    };
+    window.addEventListener("keydown", key);
+    return () => window.removeEventListener("keydown", key);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ex.options, locked, hint]);
+
+  return (
+    <div className="ex">
+      <span className="ex-badge">Tata bahasa</span>
+      <h2 className="ex-title">{pick ? "Pilih kalimat yang benar" : "Lengkapi kalimatnya"}</h2>
+      <div className="ex-target ex-gap-target">
+        {!pick && (
+          <p className="ex-gap-sentence" lang={tts} dir={dir}>
+            {before}
+            <span className="ex-gap-slot" data-filled={chosen ? true : undefined}>
+              {chosen ? chosen.text : " "}
+            </span>
+            {after}
+          </p>
+        )}
+        <span className="ex-gap-meaning">{d.meaning}</span>
+      </div>
+      {hint > 0 && <HintNote>{hint === 1 ? "Satu pilihan yang salah sudah dicoret." : "Dua pilihan yang salah sudah dicoret."}</HintNote>}
+      <ul className={`ex-options ex-options-target${pick ? " ex-options-wide" : ""}`}>
+        {ex.options.map((o, i) => (
+          <li key={o.text}>
+            <button
+              type="button"
+              className="ex-option"
+              aria-pressed={picked === i}
+              data-struck={struck.has(i) || undefined}
+              disabled={locked || struck.has(i)}
+              onClick={() => {
+                setPicked(i);
+                sfx.tap();
+              }}
+            >
+              <kbd aria-hidden>{i + 1}</kbd>
+              <span className="ex-option-text">
+                <span lang={tts} dir={dir}>
+                  {o.text}
+                </span>
+                {o.roman && <span className="ex-roman">{o.roman}</span>}
+              </span>
             </button>
           </li>
         ))}

@@ -82,8 +82,8 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
               <h3 style={{ marginBottom: 4 }}>Ingin tahu pola kalimatnya?</h3>
               <p className="small muted">Pola kalimat tiap level, dari A1 sampai C2, dijelaskan di catatan tata bahasa.</p>
             </div>
-            <Link className="btn btn-primary" href={`/bahasa/${l.slug}/#tata-bahasa-lanjut`}>
-              Buka catatan tata bahasa
+            <Link className="btn btn-primary" href={`/bahasa/${l.slug}/tata-bahasa/#b1`}>
+              Buka tata bahasa dan latihan
             </Link>
           </div>
         </div>
