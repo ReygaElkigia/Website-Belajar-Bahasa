@@ -6,8 +6,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
 import { Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
-import { buildLesson, buildPractice, buildReview, checkBuild, checkTyped, lessonDefs, type Exercise, type Item, type UnitPack } from "@/lib/lessons";
-import { clearMistake, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
+import { buildGrammar, buildLesson, buildPractice, buildReview, checkBuild, checkTyped, lessonDefs, type Exercise, type GrammarPack, type Item, type UnitPack } from "@/lib/lessons";
+import { fullSentence } from "@/data/grammarDrills/parse";
+import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
@@ -15,7 +16,7 @@ import { voiceBusyMs } from "@/lib/maoVoice";
 import { PRAISE } from "@/data/gamify";
 import { type TuuMood } from "../companion/TuuSprite";
 import { MaoLive2D } from "../mao/MaoLive2D";
-import { Build, Choice, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
+import { Build, Choice, Gap, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
 export const HINTS_PER_LESSON = 3;
@@ -23,6 +24,19 @@ export const HINTS_PER_LESSON = 3;
 interface Props {
   lang: { slug: string; name: string; tts: string; dir: "ltr" | "rtl" };
   units: UnitPack[];
+  /** Mode latihan tata bahasa: ?t=<id topik> atau ?lv=<kelompok level> untuk latihan campuran. */
+  grammar?: { topics: GrammarPack[]; groups: { key: string; chip: string; ids: string[] }[] };
+}
+
+/** Jawaban benar untuk tombol Lewati. */
+function skipAnswer(ex: Exercise) {
+  if (ex.type === "gap") {
+    const full = fullSentence(ex.drill);
+    return { ok: false, solution: full, solutionRoman: ex.drill.roman, say: full, note: ex.drill.why };
+  }
+  if (!("item" in ex)) return { ok: false, solution: "" };
+  const target = ex.type === "word" || (ex.type === "build" && ex.dir === "to-target");
+  return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: ex.item.word };
 }
 
 type Phase = "play" | "done" | "nohearts" | "quit";
@@ -79,19 +93,32 @@ export function LessonRunner(props: Props) {
   );
 }
 
-function LessonScreen({ lang, units }: Props) {
+function LessonScreen({ lang, units, grammar }: Props) {
   const params = useSearchParams();
   const router = useRouter();
   const progress = useProgress();
   const unitId = params.get("u") ?? units[0].id;
   const n = Number(params.get("l") ?? "1");
   const review = params.get("mode") === "kesalahan";
-  // Sesi ulangan kesalahan diperlakukan seperti latihan: tanpa hati dan tanpa mengubah jalur.
-  const practice = params.get("mode") === "latihan" || review;
+  const topicId = params.get("t");
+  const groupKey = params.get("lv");
+  const gGroup = grammar && !topicId ? (grammar.groups.find((g) => g.key === groupKey) ?? null) : null;
+  const gTopics = useMemo(() => {
+    if (!grammar) return [];
+    if (gGroup) return grammar.topics.filter((t) => gGroup.ids.includes(t.id) && t.drills.length);
+    return [grammar.topics.find((t) => t.id === topicId && t.drills.length) ?? grammar.topics.find((t) => t.drills.length)!].filter(Boolean);
+  }, [grammar, gGroup, topicId]);
+  const gTopic = grammar && !gGroup ? (gTopics[0] ?? null) : null;
+  const gNext = gTopic && grammar ? grammar.topics.slice(grammar.topics.findIndex((t) => t.id === gTopic.id) + 1).find((t) => t.drills.length) : undefined;
+  // Sesi ulangan kesalahan dan latihan tata bahasa diperlakukan seperti latihan: tanpa hati dan tanpa mengubah jalur.
+  const practice = params.get("mode") === "latihan" || review || !!grammar;
   const unit = units.find((u) => u.id === unitId) ?? units[0];
   const def = lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0];
   const allItems = useMemo<Item[]>(() => units.flatMap((u) => [...u.words, ...u.phrases]), [units]);
-  const pathBack = `/bahasa/${lang.slug}/jalur/`;
+  const grammarBase = `/bahasa/${lang.slug}/tata-bahasa/`;
+  const pathBack = grammar
+    ? `${grammarBase}#${gTopic ? gTopic.id : (gGroup?.key ?? "").toLowerCase()}`
+    : `/bahasa/${lang.slug}/jalur/`;
 
   const [slots, setSlots] = useState<Slot[]>([]);
   const [idx, setIdx] = useState(0);
@@ -120,7 +147,9 @@ function LessonScreen({ lang, units }: Props) {
     setSound(sfxOn());
     const canSpeak = speechSupported();
     let ex: Exercise[];
-    if (review) {
+    if (grammar) {
+      ex = buildGrammar(gTopics, lang.tts);
+    } else if (review) {
       const ids = new Set(mistakeIds(getProgress(), lang.slug));
       const picked = allItems.filter((i) => ids.has(i.id));
       ex = picked.length ? buildReview(picked, allItems, lang.tts) : buildPractice(allItems.slice(0, 20), lang.tts, canSpeak);
@@ -143,7 +172,7 @@ function LessonScreen({ lang, units }: Props) {
     const p = getProgress();
     setPhase(!practice && !p.relaxed && heartsNow(p).n <= 0 ? "nohearts" : "play");
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [unit.id, def.n, practice, review]);
+  }, [unit.id, def.n, practice, review, topicId, groupKey]);
 
   // Kunci scroll halaman di belakang pelajaran
   useEffect(() => {
@@ -169,7 +198,11 @@ function LessonScreen({ lang, units }: Props) {
       let stars = acc >= 95 ? 3 : acc >= 80 ? 2 : 1;
       let passed = true;
       let rec: Rec = null;
-      if (practice) {
+      if (grammar) {
+        xp = 10 + (wrong === 0 ? 5 : 0) + Math.min(6, Math.floor(best / 5) * 2);
+        const r = completeGrammar(lang.slug, gTopic ? gTopic.id : `campuran-${gGroup?.key ?? ""}`, acc, xp, ms);
+        rec = { record: r.record, best: r.node.ms, prevMs: r.prevMs };
+      } else if (practice) {
         xp = 8;
         gainHeart(1);
         stars = 0;
@@ -185,7 +218,7 @@ function LessonScreen({ lang, units }: Props) {
       setSummary({ xp, acc, ms, stars, passed, rec });
       setPhase("done");
     },
-    [practice, def, lang.slug, unit.id],
+    [practice, def, lang.slug, unit.id, grammar, gTopic, gGroup],
   );
 
   const applyAnswer = useCallback(
@@ -195,7 +228,7 @@ function LessonScreen({ lang, units }: Props) {
       tuu({ type: "answer", correct: a.ok, source: "quiz" });
       // Catat kata yang salah; di sesi ulangan, jawaban benar menghapusnya dari daftar.
       const it = "item" in slot.ex ? slot.ex.item : null;
-      if (it && slot.ex.type !== "intro" && slot.ex.type !== "speak") {
+      if (it && !grammar && slot.ex.type !== "intro" && slot.ex.type !== "speak") {
         if (!a.ok) noteMistake(lang.slug, it.id);
         else if (review && !slot.retry) clearMistake(lang.slug, it.id);
       }
@@ -220,7 +253,7 @@ function LessonScreen({ lang, units }: Props) {
       // Pelafalan menunggu seruan Mao ("Yatta!") selesai agar tidak bertumpuk.
       if (a.say) window.setTimeout(() => speak(a.say!.split(" / ")[0], lang.tts), Math.max(a.ok ? 150 : 350, voiceBusyMs() + 80));
     },
-    [slot, combo, practice, review, lang.slug, lang.tts, hint],
+    [slot, combo, practice, review, lang.slug, lang.tts, hint, grammar],
   );
 
   const check = useCallback(() => {
@@ -305,20 +338,24 @@ function LessonScreen({ lang, units }: Props) {
 
   /* ---------- Layar selesai ---------- */
   if (phase === "done" && summary) {
-    const title = review ? "Ulangan selesai!" : practice ? "Latihan selesai!" : !summary.passed ? "Hampir lulus!" : summary.acc === 100 ? "Sempurna!" : "Pelajaran selesai!";
+    const title = grammar ? (summary.acc === 100 ? "Sempurna!" : "Latihan selesai!") : review ? "Ulangan selesai!" : practice ? "Latihan selesai!" : !summary.passed ? "Hampir lulus!" : summary.acc === 100 ? "Sempurna!" : "Pelajaran selesai!";
     return (
       <div className="lesson lesson-done">
         <div className="lesson-done-inner">
           <MaoLive2D mood={summary.passed ? (summary.acc === 100 ? "love" : "cheer") : "sad"} className="lesson-done-mao" />
           <h1>{title}</h1>
           <p className="muted">
-            {practice
+            {grammar
+              ? gTopic
+                ? gTopic.title
+                : `Latihan campuran ${gGroup?.chip ?? ""}`
+              : practice
               ? "Satu hati terisi kembali. Terus latih kata-kata yang sudah kamu pelajari."
               : !summary.passed
                 ? "Tantangan unit lulus dengan akurasi 70%. Ulangi sekali lagi, kamu pasti bisa."
                 : `${def.title}, ${unit.title.toLowerCase()}.`}
           </p>
-          {!practice && summary.stars > 0 && (
+          {(!practice || grammar) && summary.stars > 0 && (
             <div className="lesson-stars" aria-label={`${summary.stars} dari 3 bintang`}>
               {[1, 2, 3].map((s) => (
                 <span key={s} data-on={s <= summary.stars || undefined} style={{ animationDelay: `${300 + s * 220}ms` }}>
@@ -360,14 +397,25 @@ function LessonScreen({ lang, units }: Props) {
             </p>
           )}
           <div className="lesson-done-actions">
-            {!summary.passed && (
+            {(!summary.passed || grammar) && (
               <button type="button" className="btn btn-lg" onClick={() => window.location.reload()}>
                 Ulangi
               </button>
             )}
-            <Link className="btn btn-primary btn-lg" href={practice ? pathBack : `${pathBack}?selesai=${encodeURIComponent(def.key)}`}>
-              Lanjut
-            </Link>
+            {grammar && gNext ? (
+              <>
+                <Link className="btn btn-quiet btn-lg" href={pathBack}>
+                  Kembali
+                </Link>
+                <Link className="btn btn-primary btn-lg" href={`${grammarBase}latihan/?t=${gNext.id}`}>
+                  Topik berikutnya
+                </Link>
+              </>
+            ) : (
+              <Link className="btn btn-primary btn-lg" href={practice ? pathBack : `${pathBack}?selesai=${encodeURIComponent(def.key)}`}>
+                Lanjut
+              </Link>
+            )}
           </div>
         </div>
       </div>
@@ -479,6 +527,8 @@ function LessonScreen({ lang, units }: Props) {
             <TypeIn ex={ex} {...common} check={(v) => checkTyped(v, ex.item)} />
           ) : ex.type === "build" ? (
             <Build ex={ex} {...common} check={checkBuild} />
+          ) : ex.type === "gap" ? (
+            <Gap ex={ex} {...common} />
           ) : (
             <Speak ex={ex} {...common} />
           )}
@@ -512,6 +562,7 @@ function LessonScreen({ lang, units }: Props) {
                     )}
                   </p>
                 )}
+                {result.note && <p className="lesson-why">{result.note}</p>}
               </div>
               <button type="button" className="btn btn-lg lesson-go" onClick={next} autoFocus>
                 Lanjut
@@ -525,7 +576,7 @@ function LessonScreen({ lang, units }: Props) {
                   className="btn btn-quiet btn-lg"
                   onClick={() => {
                     if (!slot) return;
-                    applyAnswer({ ok: false, solution: "item" in ex ? (ex.type === "word" ? ex.item.word : ex.type === "build" && ex.dir === "to-target" ? ex.item.word : ex.item.meaning) : "", say: "item" in ex ? ex.item.word : undefined });
+                    applyAnswer(skipAnswer(ex));
                   }}
                 >
                   Lewati

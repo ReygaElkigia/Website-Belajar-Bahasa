@@ -17,11 +17,8 @@ import { unitsFor } from "@/data/curriculum";
 import { OfflineSave } from "@/components/pwa/OfflineSave";
 import { PageHero, Themed } from "@/components/anime/Themed";
 import { readingsFor } from "@/data/readings";
-import { grammarB1For } from "@/data/grammarB1";
-import { OpenDetailsOnHash } from "@/components/OpenDetailsOnHash";
-import { ADVANCED_FOCUS, advancedGrammarLevels, grammarAdvancedFor } from "@/data/grammarAdvanced";
+import { grammarGroups } from "@/data/grammarPractice";
 import { mediaFor } from "@/data/media";
-import type { Grammar, Language } from "@/data/types";
 
 export const dynamicParams = false;
 
@@ -58,7 +55,8 @@ export default async function LanguagePage({
     count: unitVocab(l, u.id).length,
   }));
   const readings = readingsFor(l.slug, l.name);
-  const grammarB1 = grammarB1For(l.slug);
+  const grammar = grammarGroups(l.slug);
+  const grammarTopicCount = grammar.reduce((n, g) => n + g.topics.length, 0);
   const media = mediaFor(l.slug);
 
   return (
@@ -245,48 +243,29 @@ export default async function LanguagePage({
       <section className="section" id="tata-bahasa">
         <div className="wrap">
           <div className="section-head">
-            <h2>Catatan tata bahasa</h2>
+            <h2>Tata bahasa</h2>
             <p className="muted">
-              Hal-hal yang paling berbeda dari bahasa Indonesia, dijelaskan dengan contoh. Buka level yang sedang Anda pelajari.
+              {grammarTopicCount} topik dari A1 sampai C2, dijelaskan dengan contoh bersuara. Setiap topik punya latihan isian dan susun kalimat.
             </p>
           </div>
-          <OpenDetailsOnHash />
-          <div className="grammar-levels">
-            <details className="grammar-level" id="tata-bahasa-a1" open>
-              <summary>
-                <span className="level-chip">A1</span>
-                <span className="grammar-level-text">
-                  <strong>Dasar</strong>
-                  <span className="small muted">Susunan kalimat, kata ganti, dan pola yang pertama kali ditemui.</span>
-                </span>
-              </summary>
-              <GrammarGrid items={l.grammar} lang={l} />
-            </details>
-            {grammarB1.length > 0 && (
-              <details className="grammar-level" id="tata-bahasa-lanjut">
-                <summary>
-                  <span className="level-chip">A2–B1</span>
+          <ul className="grammar-overview">
+            {grammar.map((g) => (
+              <li key={g.key}>
+                <Link className="grammar-overview-card" href={`/bahasa/${l.slug}/tata-bahasa/#${g.key.toLowerCase()}`}>
+                  <span className="level-chip">{g.chip}</span>
                   <span className="grammar-level-text">
-                    <strong>Bercerita dan membandingkan</strong>
-                    <span className="small muted">Masa lalu, rencana, dan perbandingan. Dipakai di unit Hobi sampai Cerita dan di bacaan bertingkat.</span>
+                    <strong>{g.title}</strong>
+                    <span className="small muted">{g.topics.length} topik</span>
                   </span>
-                </summary>
-                <GrammarGrid items={grammarB1} lang={l} />
-              </details>
-            )}
-            {advancedGrammarLevels(l.slug).map((lv) => (
-              <details key={lv} className="grammar-level" id={`tata-bahasa-${lv.toLowerCase()}`}>
-                <summary>
-                  <span className="level-chip">{lv}</span>
-                  <span className="grammar-level-text">
-                    <strong>Tata bahasa {lv}</strong>
-                    <span className="small muted">{ADVANCED_FOCUS[lv]}</span>
-                  </span>
-                </summary>
-                <GrammarGrid items={grammarAdvancedFor(l.slug, lv)} lang={l} />
-              </details>
+                </Link>
+              </li>
             ))}
-          </div>
+          </ul>
+          <p style={{ marginTop: 16 }}>
+            <Link className="btn btn-primary" href={`/bahasa/${l.slug}/tata-bahasa/`}>
+              Buka tata bahasa dan latihan
+            </Link>
+          </p>
         </div>
       </section>
 
@@ -309,35 +288,5 @@ export default async function LanguagePage({
         </section>
       )}
     </Themed>
-  );
-}
-
-function GrammarGrid({ items, lang: l }: { items: Grammar[]; lang: Language }) {
-  return (
-    <div className="grammar grid-2" style={{ alignItems: "start" }}>
-      {items.map((g) => (
-        <article key={g.title} className="grammar-item">
-          <h3>{g.title}</h3>
-          <p className="muted">{g.body}</p>
-          <ul className="example-list">
-            {g.examples.map((e) => (
-              <li key={e.text} className="example">
-                <span className="term">
-                  <span className="term-word" lang={l.tts} dir={l.dir}>
-                    {e.text}
-                  </span>
-                  {e.roman && <span className="term-roman">{e.roman}</span>}
-                  <span className="small">{e.meaning}</span>
-                </span>
-                <SpeakButton
-                  text={e.text.split("→").pop()!.split("/")[0].trim()}
-                  lang={l.tts}
-                />
-              </li>
-            ))}
-          </ul>
-        </article>
-      ))}
-    </div>
   );
 }

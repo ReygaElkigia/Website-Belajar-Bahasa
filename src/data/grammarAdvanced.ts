@@ -453,7 +453,7 @@ If you haven't read the report, please do so before Monday. | Kalau Anda belum m
       },
       {
         title: "Kata sambung relatif: الذي, التي, الذين",
-        body: "Kata ganti relatif menyesuaikan jenis dan jumlah kata benda: الذي (lk), التي (pr), الذان/اللتان (dual), الذين (jamak lk), اللواتي (jamak pr). Hanya dipakai bila kata bendanya definit; jika tidak definit, kata sambung dihilangkan.",
+        body: "Kata ganti relatif menyesuaikan jenis dan jumlah kata benda: الذي (lk), التي (pr), اللذان/اللتان (dual), الذين (jamak lk), اللواتي (jamak pr). Hanya dipakai bila kata bendanya definit; jika tidak definit, kata sambung dihilangkan.",
         examples: `
 الزميل الذي ساعدني من القاهرة. | az-zamīl alladhī sāʿadanī min al-qāhira. | Rekan kerja yang membantu saya berasal dari Kairo.
 قرأت الرواية التي نصحتني بها. | qaraʾtu ar-riwāya allatī naṣaḥtanī bihā. | Saya membaca novel yang kamu sarankan.

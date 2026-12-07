@@ -32,6 +32,7 @@ export interface ProgressState {
   relaxed: boolean; // mode santai: tanpa batas hati
   mistakes: Record<string, Record<string, number>>; // lang -> id kata/frasa -> berapa kali salah
   placed: Record<string, string>; // lang -> unit awal hasil tes penempatan
+  grammar: Record<string, Record<string, PathNode>>; // lang -> id topik tata bahasa -> hasil latihan
 }
 
 export interface PathNode {
@@ -73,6 +74,7 @@ const EMPTY: ProgressState = {
   relaxed: false,
   mistakes: {},
   placed: {},
+  grammar: {},
 };
 
 /* ---------- Peristiwa permainan (untuk maskot dan notifikasi) ---------- */
@@ -382,6 +384,28 @@ export function completeLesson(
     next = { ...next, done: { ...next.done, [lang]: { ...next.done[lang], [unitScore.unit]: Math.max(p, unitScore.score) } } };
   }
   commitWithXp(next, xp, "Pelajaran selesai", lang);
+  return { node, record, prevMs: prev?.ms };
+}
+
+/**
+ * Simpan hasil latihan satu topik tata bahasa: akurasi terbaik, bintang, dan
+ * waktu tercepat (dengan aturan yang sama seperti pelajaran jalur).
+ */
+export function completeGrammar(lang: string, topic: string, accuracy: number, xp: number, ms?: number): LessonResult {
+  ensureLoaded();
+  const prev = state.grammar?.[lang]?.[topic];
+  const stars = accuracy >= 95 ? 3 : accuracy >= 80 ? 2 : 1;
+  const counts = ms !== undefined && ms > 0 && accuracy >= PASS;
+  const record = counts && (prev?.ms === undefined || ms < prev.ms);
+  const fastest = record ? ms : prev?.ms;
+  const node: PathNode = {
+    stars: Math.max(prev?.stars ?? 0, stars),
+    best: Math.max(prev?.best ?? 0, accuracy),
+    times: (prev?.times ?? 0) + 1,
+    ...(fastest !== undefined ? { ms: fastest } : {}),
+  };
+  const grammar = { ...state.grammar, [lang]: { ...state.grammar?.[lang], [topic]: node } };
+  commitWithXp({ ...state, grammar }, xp, "Latihan tata bahasa", lang);
   return { node, record, prevMs: prev?.ms };
 }
 

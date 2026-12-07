@@ -30,6 +30,7 @@ const pages = [
   ["bahasa/index.html", "Daftar bahasa sekarang ada di Beranda"],
   ["privasi/index.html", "tidak memakai alat pelacak"],
   ["kredit/jepang/index.html", "Rekaman bahasa"],
+  ["bahasa/jepang/tata-bahasa/index.html", "Latihan campuran"],
   ["kamus/index.html", "Kamus"],
   ["latihan/index.html", "Kartu hafalan"],
   ["ujian/index.html", "Ujian"],
@@ -57,7 +58,7 @@ const langs = fs.existsSync(path.join(out, "bahasa"))
   : [];
 if (langs.length < 12) fail(`hanya ${langs.length} bahasa di out/bahasa (harus 12)`);
 for (const slug of langs) {
-  for (const sub of ["", "jalur/", "huruf/", "bacaan/", "kalimat/", "salam/"]) read(`bahasa/${slug}/${sub}index.html`);
+  for (const sub of ["", "jalur/", "huruf/", "tata-bahasa/", "tata-bahasa/latihan/", "bacaan/", "kalimat/", "salam/"]) read(`bahasa/${slug}/${sub}index.html`);
 }
 
 // Semua berkas data JSON harus valid dan tidak kosong.
