@@ -181,7 +181,7 @@ export const ROUTE = {
   latihan: ["Kartu hafalan! Jujur saja saat menilai diri sendiri, ya.", "Kartu yang sulit akan muncul lebih sering. Itu cara kerja otak kita."],
   video: ["Video pilihan! Berani tonton tanpa subtitle Indonesia?"],
   progres: ["Level {level}, runtunan {streak} hari. Aku bangga padamu!", "Lihat semua yang sudah kamu capai. Keren, kan?"],
-  kredit: ["Terima kasih untuk para perekam suara Lingua Libre. Suara mereka membuat belajar terasa nyata."],
+  kredit: ["Terima kasih untuk para perekam suara di Lingua Libre dan Wikimedia Commons. Suara mereka membuat belajar terasa nyata."],
   offline: ["Internetnya sedang tidak ada. Halaman yang sudah disimpan tetap bisa dibuka, kok."],
 };
 

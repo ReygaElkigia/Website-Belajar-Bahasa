@@ -56,14 +56,19 @@ node scripts/pixel/build-scenes.mjs        # PIXEL_W=240 PIXEL_COLORS=24 untuk l
 
 Tombol dengar mencoba tiga sumber berurutan:
 
-1. **Indeks rekaman bawaan** (`public/audio/<kode-tts>.json`, satu berkas per bahasa yang baru diunduh saat bahasa itu dibuka): rekaman penutur asli dari [Lingua Libre](https://lingualibre.org) di Wikimedia Commons. Diputar sebagai salinan MP3 dari Commons (4–5 kali lebih kecil dari WAV aslinya), dengan WAV sebagai cadangan. Jumlah rekaman per bahasa tercantum di halaman `/kredit/`.
+1. **Indeks rekaman bawaan** (`public/audio/<kode-tts>.json`, satu berkas per bahasa yang baru diunduh saat bahasa itu dibuka): rekaman penutur asli dari Wikimedia Commons, terutama [Lingua Libre](https://lingualibre.org) dan berkas pelafalan gaya Wiktionary (`Ru-слово.ogg`, termasuk koleksi Shtooka). Diputar sebagai salinan MP3 dari Commons (4–5 kali lebih kecil dari WAV aslinya), dengan WAV sebagai cadangan. Jumlah rekaman per bahasa tercantum di halaman `/kredit/`.
 
    Membangun ulang (±30 menit, sopan terhadap batas laju API Commons; bisa dilanjutkan bila terputus):
 
    ```bash
    node scripts/audio/fetch-native-audio.mjs .tmp/audio-raw.json        # semua bahasa, atau tambahkan slug: ... jepang korea
+   node scripts/audio/fetch-commons-catalog.mjs .tmp/audio-raw.json rusia arab korea thai   # lengkapi dari seluruh kategori pelafalan
    node scripts/audio/build-audio-index.mjs .tmp/audio-raw.json         # menulis public/audio/*.json dan src/data/audio-credits.json
    ```
+
+   `fetch-native-audio.mjs` hanya mengecek 8 perekam Lingua Libre teratas. `fetch-commons-catalog.mjs` mendata seluruh kategori pelafalan suatu bahasa (puluhan ribu berkas untuk Rusia dan Arab), lalu mencocokkan kata dengan aturan ketat: ё harus sama, vokal dan syaddah rekaman Arab berharakat harus sesuai romanisasi, potongan akhiran ditolak, dan berkas Thai bernama Latin dicocokkan lewat deskripsinya. `build-audio-index.mjs` hanya menimpa bahasa yang ada di hasil-fetch; bahasa lain dibiarkan.
+
+   Cakupan saat ini dari 625 kata: Rusia 565, Arab 386, Korea 196, Thai 74. Rekaman bebas berbahasa Korea dan Thai di Commons memang sedikit; kata sisanya dibacakan suara perangkat.
 2. **Pencarian dari peramban** (`src/lib/nativeAudio.ts`): untuk kata yang belum ada di indeks, peramban pengunjung mencari perekam Lingua Libre teratas dan nama file persisnya lewat API Commons, lalu menyimpan hasilnya di `localStorage`.
 3. **Suara perangkat** (Web Speech API) bila rekaman tidak ada atau gagal dimuat.
 

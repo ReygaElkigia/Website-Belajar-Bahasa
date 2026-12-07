@@ -10,7 +10,7 @@ export function NativeBadge({ credit }: { credit: AudioCredit }) {
       href={credit.page}
       target="_blank"
       rel="noreferrer"
-      title={`Rekaman asli oleh ${who} (Lingua Libre, ${credit.license || "lisensi bebas"}). Ketuk untuk melihat berkasnya.`}
+      title={`Rekaman asli oleh ${who} (Wikimedia Commons, ${credit.license || "lisensi bebas"}). Ketuk untuk melihat berkasnya.`}
     >
       <Mic size={12} strokeWidth={2.25} aria-hidden />
       <span>Penutur asli</span>

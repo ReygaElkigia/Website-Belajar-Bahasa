@@ -79,11 +79,13 @@ export function hasNativeAudio(text: string, lang: string) {
 /**
  * URL yang dicoba berurutan untuk satu berkas Commons. Rekaman Lingua Libre
  * berformat WAV; Commons menyediakan salinan MP3 yang 4-5 kali lebih kecil.
+ * Rekaman gaya Wiktionary (Ogg/Opus/FLAC) juga diputar lewat salinan MP3,
+ * karena Safari di iPhone tidak bisa memutar Ogg.
  */
 function sources(path: string) {
   if (path.startsWith("http")) return [path];
   const name = path.split("/").pop() ?? "";
-  return /\.wav$/i.test(path) ? [`${COMMONS}transcoded/${path}/${name}.mp3`, COMMONS + path] : [COMMONS + path];
+  return /\.(wav|ogg|oga|opus|flac)$/i.test(path) ? [`${COMMONS}transcoded/${path}/${name}.mp3`, COMMONS + path] : [COMMONS + path];
 }
 
 function playPath(path: string, text: string, lang: string, opts: { slow?: boolean; onEnd?: () => void }) {
