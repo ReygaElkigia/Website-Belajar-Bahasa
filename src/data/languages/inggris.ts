@@ -349,6 +349,312 @@ pengiriman | delivery | | juga: shipping
 sasaran | target
 presentasi | presentation
 pangsapasar | market share
+# Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
+siang | good afternoon
+selamatdatang | welcome
+tolong | please
+selamat | congratulations
+baik | good
+oke | OK
+tuan | sir
+nyonya | madam
+selamattidur | good night
+sampaijumpa | see you
+ulangtahun | happy birthday
+dia | he
+kami | we
+mereka | they
+siapa | who
+apa | what
+bagaimana | how
+dari | from
+tinggal | to live
+umur | age
+pekerjaan | job
+orang | person
+lakilaki | man
+perempuan | woman
+telepon | telephone
+alamat | address
+kota | city
+mengerti | to understand
+tahu | to know
+menikah | married
+lajang | single
+nol | zero
+sebelas | eleven
+duabelas | twelve
+limabelas | fifteen
+duapuluh | twenty
+tigapuluh | thirty
+empatpuluh | forty
+limapuluh | fifty
+seratus | one hundred
+seribu | one thousand
+sejuta | one million
+pertama | first
+kedua | second
+ketiga | third
+setengah | half
+banyak | many
+sedikit | few
+nomor | number
+menghitung | to count
+semua | all
+orangtua | parents
+bayi | baby
+putra | son
+putri | daughter
+cucu | grandchild
+paman | uncle
+bibi | aunt
+sepupu | cousin
+keponakanlk | nephew
+keponakanpr | niece
+kucing | cat
+anjing | dog
+tinggi | tall
+pendek | short
+muda | young
+tua | old
+cantik | beautiful
+tampan | handsome
+mencintai | to love
+pernikahan | wedding
+sarapan | breakfast
+makansiang | lunch
+makanmalam | dinner
+daging | meat
+sayur | vegetable
+buah | fruit
+apel | apple
+pisang | banana
+telur | egg
+susu | milk
+gula | sugar
+garam | salt
+sup | soup
+mi | noodles
+restoran | restaurant
+piring | plate
+gelas | glass
+sendok | spoon
+lapar | hungry
+haus | thirsty
+manis | sweet
+pedas | spicy
+menit | minute
+detik | second
+siangh | afternoon
+malamh | night
+sore | evening
+senin | Monday
+selasa | Tuesday
+rabu | Wednesday
+kamis | Thursday
+jumat | Friday
+sabtu | Saturday
+hariminggu | Sunday
+terlambat | late
+awal | early
+selalu | always
+kadang | sometimes
+sering | often
+jarang | rarely
+sini | here
+sana | there
+atas | up
+bawah | down
+depan | in front of
+belakang | behind
+utara | north
+selatan | south
+timur | east
+barat | west
+persimpangan | intersection
+jembatan | bridge
+taman | park
+pasarw | market
+bank | bank
+kantorpos | post office
+museum | museum
+belok | to turn
+menyeberang | to cross
+pintu | door
+kamar | room
+lantai | floor (storey)
+baju | clothes
+celana | trousers / pants
+kemeja | shirt
+sepatu | shoe
+tas | bag
+topi | hat
+ukuran | size
+warna | colour / color
+merah | red
+biru | blue
+hijau | green
+kuning | yellow
+hitam | black
+putih | white
+besar | big
+kecil | small
+barua | new
+kartu | card
+diskon | discount
+menjual | to sell
+kasir | cashier
+buka | open
+tutup | closed
+kapal | ship
+motor | motorcycle
+taksi | taxi
+halte | bus stop
+pelabuhan | port
+jadwal | timetable
+kursi | seat
+sopir | driver
+lalulintas | traffic
+kemacetan | traffic jam
+menunggu | to wait
+cepat | fast
+lambat | slow
+bensin | petrol / gasoline
+mengemudi | to drive
+parkir | to park
+tubuh | body
+wajah | face
+hidung | nose
+mulut | mouth
+telinga | ear
+gigi | tooth
+rambut | hair
+jari | finger
+punggung | back
+jantung | heart
+darah | blood
+batuk | cough
+pilek | cold
+luka | wound
+apotek | pharmacy
+sehat | healthy
+istirahat | to rest
+salju | snow
+awan | cloud
+langit | sky
+badai | storm
+petir | lightning
+hangat | warm
+sejuk | cool
+basah | wet
+kering | dry
+bintang | star
+bulanlangit | moon
+hutan | forest
+danau | lake
+pulau | island
+pohon | tree
+bunga | flower
+batu | stone
+musimpanas | summer
+musimdingin | winter
+bangun | to wake up
+mandi | to bathe
+mencuci | to wash
+membersihkan | to clean
+membuka | to open
+menutup | to close
+menelepon | to call
+mengirim | to send
+membantu | to help
+bertanya | to ask
+menjawab | to answer
+mendengarkan | to listen
+berjalan | to walk
+berlari | to run
+duduk | to sit
+berdiri | to stand
+memberi | to give
+mengambil | to take
+melihat | to see
+bertemu | to meet
+buku | book
+lagu | song
+menggambar | to draw
+menari | to dance
+foto | photograph
+kamera | camera
+permainan | game
+sepakbola | football
+catur | chess
+gitar | guitar
+piano | piano
+perpustakaan | library
+konser | concert
+bioskop | cinema
+memancing | to fish
+bersepeda | to cycle
+mendaki | to hike
+kegemaran | hobby
+liburan | holiday / vacation
+visa | visa
+bagasi | luggage
+penerbangan | flight
+tujuan | destination
+perjalananw | trip
+matauang | currency
+menukar | to exchange
+berkemas | to pack
+kedatangan | arrival
+keberangkatan | departure
+perbatasan | border
+beacukai | customs
+asing | foreign
+luarnegeri | abroad
+menginap | to stay
+petualangan | adventure
+budayaw | culture
+kecewa | disappointed
+bangga | proud
+malu | embarrassed
+terkejut | surprised
+bingung | confused
+gugup | nervous
+tenang | calm
+kesepian | lonely
+cemburu | jealous
+bosan | bored
+puas | satisfied
+bersyukur | grateful
+cinta | love
+benci | to hate
+harapan | hope
+perasaanw | feeling
+percaya | to believe
+berpikir | to think
+merasa | to feel
+ide | idea
+kisah | story
+sebelum | before
+sesudah | after
+segera | soon
+akhirnya | finally
+tibatiba | suddenly
+masakecil | childhood
+kenangan | memory
+kejadian | event
+terjadi | to happen
+ingat | to remember
+lupa | to forget
+berubah | to change
+tumbuh | to grow
+pindah | to move (house)
+lulus | to graduate
+mencoba | to try
+memutuskan | to decide
+kesempatan | opportunity
+keputusan | decision
+sejarah | history
 `,
   phrases: `
 s1 | How are you?
