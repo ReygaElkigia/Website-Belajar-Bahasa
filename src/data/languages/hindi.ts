@@ -349,6 +349,312 @@ pengiriman | डिलीवरी | ḍilīvarī
 sasaran | लक्ष्य | lakṣya
 presentasi | प्रस्तुति | prastuti | santai: प्रेज़ेंटेशन
 pangsapasar | बाज़ार हिस्सेदारी | bāzār hissedārī
+# Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
+siang | नमस्ते | namaste
+selamatdatang | स्वागत है | svāgat hai
+tolong | कृपया | kripyā
+selamat | बधाई हो | badhāī ho
+baik | अच्छा | achchhā
+oke | ठीक है | ṭhīk hai
+tuan | श्रीमान | shrīmān
+nyonya | महोदया | mahodyā
+selamattidur | शुभ रात्रि | shubh rātri
+sampaijumpa | फिर मिलेंगे | phir mileṅge
+ulangtahun | जन्मदिन की शुभकामनाएँ | janmadin kī shubhkāmnāeṃ
+dia | वह | vah
+kami | हम | ham
+mereka | वे | ve
+siapa | कौन | kaun
+apa | क्या | kyā
+bagaimana | कैसे | kaise
+dari | से | se
+tinggal | रहना | rahnā
+umur | उम्र | umra
+pekerjaan | नौकरी | naukrī
+orang | व्यक्ति | vyakti
+lakilaki | पुरुष | puruṣ
+perempuan | महिला | mahilā
+telepon | फ़ोन | fon
+alamat | पता | patā
+kota | शहर | shahar
+mengerti | समझना | samajhnā
+tahu | जानना | jānnā
+menikah | विवाहित | vivāhit
+lajang | अविवाहित | avivāhit
+nol | शून्य | shūnya
+sebelas | ग्यारह | gyārah
+duabelas | बारह | bārah
+limabelas | पंद्रह | pandrah
+duapuluh | बीस | bīs
+tigapuluh | तीस | tīs
+empatpuluh | चालीस | chālīs
+limapuluh | पचास | pachās
+seratus | सौ | sau
+seribu | हज़ार | hazār
+sejuta | दस लाख | das lākh
+pertama | पहला | pahlā
+kedua | दूसरा | dūsrā
+ketiga | तीसरा | tīsrā
+setengah | आधा | ādhā
+banyak | बहुत | bahut
+sedikit | कुछ | kuchh
+nomor | नंबर | nambar
+menghitung | गिनना | ginnā
+semua | सब | sab
+orangtua | माता-पिता | mātā-pitā
+bayi | शिशु | shishu
+putra | बेटा | beṭā
+putri | बेटी | beṭī
+cucu | पोता | potā
+paman | चाचा | chāchā
+bibi | बूआ | būā
+sepupu | चचेरा भाई | chacherā bhāī
+keponakanlk | भतीजा | bhatījā
+keponakanpr | भतीजी | bhatījī
+kucing | बिल्ली | billī
+anjing | कुत्ता | kuttā
+tinggi | ऊँचा | ūṃchā
+pendek | नाटा | nāṭā
+muda | युवा | yuvā
+tua | बूढ़ा | būṛhā
+cantik | सुंदर | sundar
+tampan | ख़ूबसूरत | khūbsūrat
+mencintai | प्यार करना | pyār karnā
+pernikahan | विवाह | vivāh
+sarapan | नाश्ता | nāshtā
+makansiang | दोपहर का भोजन | dopahar kā bhojan
+makanmalam | रात का भोजन | rāt kā bhojan
+daging | गोश्त | gosht
+sayur | सब्ज़ी | sabzī
+buah | फल | phal
+apel | सेब | seb
+pisang | केला | kelā
+telur | अंडा | aṇḍā
+susu | दूध | dūdh
+gula | चीनी | chīnī
+garam | नमक | namak
+sup | सूप | sūp
+mi | नूडल | nūḍal
+restoran | रेस्टोरेंट | resṭoreṇṭ
+piring | प्लेट | pleṭ
+gelas | गिलास | gilās
+sendok | चम्मच | chammach
+lapar | भूखा | bhūkhā
+haus | प्यासा | pyāsā
+manis | मीठा | mīṭhā
+pedas | मसालेदार | masāledār
+menit | मिनट | minaṭ
+detik | सेकंड | sekaṇḍ
+siangh | दोपहर | dopahar
+malamh | रात | rāt
+sore | शाम | shām
+senin | सोमवार | somvār
+selasa | मंगलवार | maṅgalvār
+rabu | बुधवार | budhvār
+kamis | गुरुवार | guruvār
+jumat | शुक्रवार | shukravār
+sabtu | शनिवार | shanivār
+hariminggu | रविवार | ravivār
+terlambat | देर | der
+awal | जल्दी | jaldī
+selalu | हमेशा | hameshā
+kadang | कभी कभी | kabhī kabhī
+sering | अक्सर | aksar
+jarang | शायद ही कभी | shāyad hī kabhī
+sini | यहाँ | yahāṃ
+sana | वहाँ | vahāṃ
+atas | ऊपर | ūpar
+bawah | नीचे | nīche
+depan | के सामने | ke sāmne
+belakang | के पीछे | ke pīchhe
+utara | उत्तर | uttar
+selatan | दक्षिण | dakṣiṇ
+timur | पूर्व | pūrv
+barat | पश्चिम | pashchim
+persimpangan | चौराहा | chaurāhā
+jembatan | पुल | pul
+taman | पार्क | pārk
+pasarw | बाज़ार | bāzār
+bank | बैंक | baiṅk
+kantorpos | डाकघर | ḍākghar
+museum | संग्रहालय | saṅgrahālay
+belok | मुड़ना | muṛnā
+menyeberang | पार करना | pār karnā
+pintu | दरवाज़ा | darvāzā
+kamar | कमरा | kamrā
+lantai | मंज़िल | manzil
+baju | कपड़े | kapṛe
+celana | पतलून | patlūn
+kemeja | क़मीज़ | qamīz
+sepatu | जूता | jūtā
+tas | बैग | baig
+topi | टोपी | ṭopī
+ukuran | आकार | ākār
+warna | रंग | raṅg
+merah | लाल | lāl
+biru | नीला | nīlā
+hijau | हरा | harā
+kuning | पीला | pīlā
+hitam | काला | kālā
+putih | सफ़ेद | safed
+besar | बड़ा | baṛā
+kecil | छोटा | chhoṭā
+barua | नया | nayā
+kartu | कार्ड | kārḍ
+diskon | छूट | chhūṭ
+menjual | बेचना | bechnā
+kasir | केशियर | keshiyar
+buka | खुला | khulā
+tutup | बंद | band
+kapal | जहाज़ | jahāz
+motor | मोटरसाइकिल | moṭarsāikil
+taksi | टैक्सी | ṭaiksī
+halte | बस स्टॉप | bas sṭop
+pelabuhan | बंदरगाह | bandargāh
+jadwal | समय-सारणी | samay-sāraṇī
+kursi | सीट | sīṭ
+sopir | चालक | chālak
+lalulintas | यातायात | yātāyāt
+kemacetan | चक्काजाम | chakkājām
+menunggu | प्रतीक्षा करना | pratīkṣā karnā
+cepat | तेज़ | tez
+lambat | धीमा | dhīmā
+bensin | पेट्रोल | peṭrol
+mengemudi | चलाना | chalānā
+parkir | पार्क करना | pārk karnā
+tubuh | शरीर | sharīr
+wajah | चेहरा | chehrā
+hidung | नाक | nāk
+mulut | मुँह | muṃh
+telinga | कान | kān
+gigi | दाँत | dāṃt
+rambut | बाल | bāl
+jari | उंगली | uṅglī
+punggung | पीठ | pīṭh
+jantung | दिल | dil
+darah | ख़ून | khūn
+batuk | खांसी | khānsī
+pilek | ज़ुकाम | zukām
+luka | घाव | ghāv
+apotek | दवाख़ाना | davākhānā
+sehat | स्वस्थ | svasth
+istirahat | आराम करना | ārām karnā
+salju | बर्फ़ | barf
+awan | बादल | bādal
+langit | आकाश | ākāsh
+badai | आंधी | āndhī
+petir | बिजली | bijlī
+hangat | गरम | garam
+sejuk | शीतल | shītal
+basah | गीला | gīlā
+kering | सूखा | sūkhā
+bintang | तारा | tārā
+bulanlangit | चांद | chānd
+hutan | जंगल | jaṅgal
+danau | झील | jhīl
+pulau | द्वीप | dvīp
+pohon | पेड़ | peṛ
+bunga | फूल | phūl
+batu | पत्थर | patthar
+musimpanas | गर्मी | garmī
+musimdingin | सर्दी | sardī
+bangun | जागना | jāgnā
+mandi | स्नान करना | snān karnā
+mencuci | धोना | dhonā
+membersihkan | साफ़ करना | sāf karnā
+membuka | खोलना | kholnā
+menutup | बंद करना | band karnā
+menelepon | फ़ोन करना | fon karnā
+mengirim | भेजना | bhejnā
+membantu | मदद करना | madad karnā
+bertanya | पूछना | pūchhnā
+menjawab | जवाब देना | javāb denā
+mendengarkan | सुनना | sunnā
+berjalan | पैदल चलना | paidal chalnā
+berlari | दौड़ना | dauṛnā
+duduk | बैठना | baiṭhnā
+berdiri | खड़ा होना | khaṛā honā
+memberi | देना | denā
+mengambil | लेना | lenā
+melihat | देखना | dekhnā
+bertemu | मिलना | milnā
+buku | किताब | kitāb
+lagu | गाना | gānā
+menggambar | चित्र बनाना | chitra banānā
+menari | नाचना | nāchnā
+foto | फ़ोटो | foṭo
+kamera | कैमरा | kaimrā
+permainan | खेल | khel
+sepakbola | फ़ुटबॉल | fuṭbol
+catur | शतरंज | shatrañj
+gitar | गिटार | giṭār
+piano | पियानो | piyāno
+perpustakaan | पुस्तकालय | pustakālay
+konser | कॉन्सर्ट | konsarṭ
+bioskop | सिनेमा | sinemā
+memancing | मछली पकड़ना | machhlī pakaṛnā
+bersepeda | साइकिल चलाना | sāikil chalānā
+mendaki | पहाड़ चढ़ना | pahāṛ chaṛhnā
+kegemaran | शौक़ | shauq
+liburan | छुट्टी | chhuṭṭī
+visa | वीज़ा | vīzā
+bagasi | सामान | sāmān
+penerbangan | उड़ान | uṛān
+tujuan | गंतव्य | gantavya
+perjalananw | यात्रा | yātrā
+matauang | मुद्रा | mudrā
+menukar | पैसे बदलना | paise badalnā
+berkemas | सामान बाँधना | sāmān bāṃdhnā
+kedatangan | आगमन | āgman
+keberangkatan | प्रस्थान | prasthān
+perbatasan | सीमा | sīmā
+beacukai | सीमा शुल्क | sīmā shulk
+asing | विदेशी | videshī
+luarnegeri | विदेश में | videsh meṃ
+menginap | ठहरना | ṭhaharnā
+petualangan | रोमांच | romāñch
+budayaw | संस्कृति | sanskriti
+kecewa | निराश | nirāsh
+bangga | गर्वित | garvit
+malu | शर्मिंदा | sharmindā
+terkejut | चकित | chakit
+bingung | भ्रमित | bhramit
+gugup | घबराया हुआ | ghabrāyā huā
+tenang | शांत | shānt
+kesepian | अकेला | akelā
+cemburu | ईर्ष्यालु | īrṣyālu
+bosan | ऊबा हुआ | ūbā huā
+puas | संतुष्ट | santuṣṭ
+bersyukur | आभारी | ābhārī
+cinta | प्यार | pyār
+benci | घृणा करना | ghriṇā karnā
+harapan | आशा | āshā
+perasaanw | भावना | bhāvnā
+percaya | विश्वास करना | vishvās karnā
+berpikir | सोचना | sochnā
+merasa | महसूस करना | mahsūs karnā
+ide | विचार | vichār
+kisah | कहानी | kahānī
+sebelum | ... से पहले | ... se pahle
+sesudah | ... के बाद | ... ke bād
+segera | जल्द ही | jald hī
+akhirnya | अंततः | antataḥ
+tibatiba | अचानक | achānak
+masakecil | बचपन | bachpan
+kenangan | याद | yād
+kejadian | घटना | ghaṭnā
+terjadi | होना | honā
+ingat | याद रखना | yād rakhnā
+lupa | भूलना | bhūlnā
+berubah | बदलना | badalnā
+tumbuh | बढ़ना | baṛhnā
+pindah | घर बदलना | ghar badalnā
+lulus | स्नातक होना | snātak honā
+mencoba | कोशिश करना | koshish karnā
+memutuskan | निर्णय करना | nirṇay karnā
+kesempatan | अवसर | avsar
+keputusan | निर्णय | nirṇay
+sejarah | इतिहास | itihās
 `,
   phrases: `
 s1 | आप कैसे हैं? | āp kaise haiṃ?

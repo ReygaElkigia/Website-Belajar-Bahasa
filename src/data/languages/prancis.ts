@@ -349,6 +349,312 @@ pengiriman | la livraison
 sasaran | l'objectif (m)
 presentasi | la présentation
 pangsapasar | la part de marché
+# Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
+siang | Bonjour | sore hari: Bon après-midi
+selamatdatang | Bienvenue
+tolong | S'il vous plaît | akrab: s'il te plaît
+selamat | Félicitations
+baik | bon
+oke | D'accord | akrab: OK
+tuan | Monsieur
+nyonya | Madame
+selamattidur | Bonne nuit
+sampaijumpa | À plus tard | akrab: À plus
+ulangtahun | Joyeux anniversaire
+dia | il
+kami | nous
+mereka | ils
+siapa | qui
+apa | quoi
+bagaimana | comment
+dari | de
+tinggal | habiter
+umur | l'âge
+pekerjaan | le travail
+orang | la personne
+lakilaki | l'homme
+perempuan | la femme
+telepon | le téléphone
+alamat | l'adresse
+kota | la ville
+mengerti | comprendre
+tahu | savoir
+menikah | marié | perempuan: mariée
+lajang | célibataire
+nol | zéro
+sebelas | onze
+duabelas | douze
+limabelas | quinze
+duapuluh | vingt
+tigapuluh | trente
+empatpuluh | quarante
+limapuluh | cinquante
+seratus | cent
+seribu | mille
+sejuta | un million
+pertama | premier
+kedua | deuxième
+ketiga | troisième
+setengah | la moitié
+banyak | beaucoup de
+sedikit | peu
+nomor | le nombre
+menghitung | compter
+semua | tous | perempuan: toutes
+orangtua | les parents
+bayi | le bébé
+putra | le fils
+putri | la fille
+cucu | le petit-enfant
+paman | l'oncle
+bibi | la tante
+sepupu | le cousin | perempuan: la cousine
+keponakanlk | le neveu
+keponakanpr | la nièce
+kucing | le chat
+anjing | le chien
+tinggi | grand
+pendek | petit
+muda | jeune
+tua | vieux
+cantik | belle | laki-laki: beau
+tampan | beau
+mencintai | aimer
+pernikahan | le mariage
+sarapan | le petit déjeuner
+makansiang | le déjeuner
+makanmalam | le dîner
+daging | la viande
+sayur | le légume
+buah | le fruit
+apel | la pomme
+pisang | la banane
+telur | l'œuf
+susu | le lait
+gula | le sucre
+garam | le sel
+sup | la soupe
+mi | les nouilles
+restoran | le restaurant
+piring | l'assiette
+gelas | le verre
+sendok | la cuillère
+lapar | avoir faim
+haus | avoir soif
+manis | sucré
+pedas | épicé
+menit | la minute
+detik | la seconde
+siangh | l'après-midi
+malamh | la nuit
+sore | le soir
+senin | le lundi
+selasa | le mardi
+rabu | le mercredi
+kamis | le jeudi
+jumat | le vendredi
+sabtu | le samedi
+hariminggu | le dimanche
+terlambat | en retard
+awal | tôt
+selalu | toujours
+kadang | parfois
+sering | souvent
+jarang | rarement
+sini | ici
+sana | là
+atas | en haut
+bawah | en bas
+depan | devant
+belakang | derrière
+utara | le nord
+selatan | le sud
+timur | l'est
+barat | l'ouest
+persimpangan | le carrefour
+jembatan | le pont
+taman | le parc
+pasarw | le marché
+bank | la banque
+kantorpos | le bureau de poste
+museum | le musée
+belok | tourner
+menyeberang | traverser
+pintu | la porte
+kamar | la chambre
+lantai | l'étage
+baju | les vêtements
+celana | le pantalon
+kemeja | la chemise
+sepatu | la chaussure
+tas | le sac
+topi | le chapeau
+ukuran | la taille
+warna | la couleur
+merah | rouge
+biru | bleu
+hijau | vert
+kuning | jaune
+hitam | noir
+putih | blanc
+besar | grand
+kecil | petit
+barua | nouveau
+kartu | la carte
+diskon | la réduction
+menjual | vendre
+kasir | le caissier | perempuan: la caissière
+buka | ouvert
+tutup | fermé
+kapal | le bateau
+motor | la moto
+taksi | le taxi
+halte | l'arrêt de bus
+pelabuhan | le port
+jadwal | l'horaire
+kursi | la place
+sopir | le conducteur | perempuan: la conductrice
+lalulintas | la circulation
+kemacetan | l'embouteillage
+menunggu | attendre
+cepat | rapide
+lambat | lent
+bensin | l'essence
+mengemudi | conduire
+parkir | se garer
+tubuh | le corps
+wajah | le visage
+hidung | le nez
+mulut | la bouche
+telinga | l'oreille
+gigi | la dent
+rambut | les cheveux
+jari | le doigt
+punggung | le dos
+jantung | le cœur
+darah | le sang
+batuk | la toux
+pilek | le rhume
+luka | la blessure
+apotek | la pharmacie
+sehat | en bonne santé
+istirahat | se reposer
+salju | la neige
+awan | le nuage
+langit | le ciel
+badai | l'orage
+petir | l'éclair
+hangat | chaud
+sejuk | frais
+basah | mouillé
+kering | sec
+bintang | l'étoile
+bulanlangit | la lune
+hutan | la forêt
+danau | le lac
+pulau | l'île
+pohon | l'arbre
+bunga | la fleur
+batu | la pierre
+musimpanas | l'été
+musimdingin | l'hiver
+bangun | se réveiller
+mandi | prendre un bain
+mencuci | laver
+membersihkan | nettoyer
+membuka | ouvrir
+menutup | fermer
+menelepon | appeler
+mengirim | envoyer
+membantu | aider
+bertanya | demander
+menjawab | répondre
+mendengarkan | écouter
+berjalan | marcher
+berlari | courir
+duduk | être assis
+berdiri | être debout
+memberi | donner
+mengambil | prendre
+melihat | voir
+bertemu | rencontrer
+buku | le livre
+lagu | la chanson
+menggambar | dessiner
+menari | danser
+foto | la photo
+kamera | l'appareil photo
+permainan | le jeu
+sepakbola | le football
+catur | les échecs
+gitar | la guitare
+piano | le piano
+perpustakaan | la bibliothèque
+konser | le concert
+bioskop | le cinéma
+memancing | pêcher
+bersepeda | faire du vélo
+mendaki | partir en randonnée
+kegemaran | le passe-temps
+liburan | les vacances
+visa | le visa
+bagasi | les bagages
+penerbangan | le vol
+tujuan | la destination
+perjalananw | le voyage
+matauang | la monnaie
+menukar | échanger
+berkemas | faire ses valises
+kedatangan | l'arrivée
+keberangkatan | le départ
+perbatasan | la frontière
+beacukai | la douane
+asing | étranger
+luarnegeri | à l'étranger
+menginap | loger
+petualangan | l'aventure
+budayaw | la culture
+kecewa | déçu
+bangga | fier
+malu | embarrassé
+terkejut | surpris
+bingung | confus
+gugup | nerveux
+tenang | calme
+kesepian | seul
+cemburu | jaloux
+bosan | s'ennuyer
+puas | satisfait
+bersyukur | reconnaissant
+cinta | l'amour
+benci | haïr
+harapan | l'espoir
+perasaanw | le sentiment
+percaya | croire
+berpikir | penser
+merasa | se sentir
+ide | l'idée
+kisah | l'histoire
+sebelum | avant
+sesudah | après
+segera | bientôt
+akhirnya | enfin
+tibatiba | soudainement
+masakecil | l'enfance
+kenangan | le souvenir
+kejadian | l'événement
+terjadi | se passer
+ingat | se rappeler
+lupa | oublier
+berubah | changer
+tumbuh | grandir
+pindah | déménager
+lulus | obtenir son diplôme
+mencoba | essayer
+memutuskan | décider
+kesempatan | l'occasion
+keputusan | la décision
+sejarah | l'histoire
 `,
   phrases: `
 s1 | Comment ça va ?

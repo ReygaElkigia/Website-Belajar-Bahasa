@@ -1,8 +1,11 @@
 /**
- * Penyusun pelajaran jalur belajar. Setiap unit dipecah menjadi empat
- * pelajaran singkat; setiap pelajaran berisi sekitar sepuluh latihan beragam
+ * Penyusun pelajaran jalur belajar. Setiap unit dipecah menjadi pelajaran
+ * singkat: satu pelajaran "Kata baru" untuk setiap lima kata, lalu Frasa dan
+ * Tantangan unit. Setiap pelajaran berisi sekitar sepuluh latihan beragam
  * yang dibuat dari kosakata dan frasa unit itu.
  */
+
+import { concepts } from "@/data/curriculum";
 
 export interface Item {
   id: string;
@@ -39,15 +42,38 @@ export interface LessonDef {
   icon: "book" | "chat" | "trophy";
 }
 
-export const LESSONS_PER_UNIT = 4;
+/** Jumlah kata baru per pelajaran. */
+export const WORDS_PER_LESSON = 5;
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 
+const wordsInUnit = (unit: string) => concepts.filter((c) => c.unit === unit).length;
+
+/**
+ * Pelajaran satu unit, berurutan. Nomor pelajaran (n) dan kuncinya tetap:
+ * 1 dan 2 untuk sepuluh kata pertama, 3 Frasa, 4 Tantangan; kata tambahan
+ * mendapat n = 5, 6, ... dan disisipkan sebelum Frasa. Progres lama tetap cocok.
+ */
 export function lessonDefs(unit: string): LessonDef[] {
+  const chunks = Math.max(2, Math.ceil(wordsInUnit(unit) / WORDS_PER_LESSON));
+  const extra: LessonDef[] = Array.from({ length: chunks - 2 }, (_, k) => ({
+    n: 5 + k,
+    key: `${unit}:${5 + k}`,
+    title: `Kata baru ${ROMAN[2 + k] ?? 3 + k}`,
+    about: "Lima kata berikutnya, plus ulangan kata sebelumnya.",
+    icon: "book",
+  }));
   return [
     { n: 1, key: `${unit}:1`, title: "Kata baru I", about: "Kenali lima kata pertama.", icon: "book" },
     { n: 2, key: `${unit}:2`, title: "Kata baru II", about: "Lima kata berikutnya, plus ulangan.", icon: "book" },
+    ...extra,
     { n: 3, key: `${unit}:3`, title: "Frasa", about: "Susun kalimat dan dengarkan frasa unit.", icon: "chat" },
     { n: 4, key: `${unit}:4`, title: "Tantangan unit", about: "Campuran semua latihan. Lulus dengan akurasi 70% untuk menamatkan unit.", icon: "trophy" },
   ];
+}
+
+/** Pelajaran kata baru ke-berapa (0, 1, 2, ...) untuk nomor pelajaran n; -1 bila bukan pelajaran kata. */
+export function wordLessonIndex(n: number) {
+  return n === 1 || n === 2 ? n - 1 : n >= 5 ? n - 3 : -1;
 }
 
 /* ---------- Utilitas ---------- */
@@ -122,13 +148,15 @@ function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, p
 
 export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale: string, canSpeak: boolean): Exercise[] {
   const words = unit.words;
-  const half = Math.ceil(words.length / 2);
   const ex: Exercise[] = [];
   const pool = allWords.length >= 4 ? allWords : words;
+  const wi = wordLessonIndex(n);
 
-  if (n === 1 || n === 2) {
-    const fresh = n === 1 ? words.slice(0, half) : words.slice(half);
-    const review = n === 2 ? sample(words.slice(0, half), 2) : [];
+  if (wi >= 0) {
+    // Unit lama berisi 10 kata: pelajaran 1 dan 2 masing-masing lima kata, seperti sebelumnya.
+    const start = Math.min(wi * WORDS_PER_LESSON, Math.max(0, words.length - WORDS_PER_LESSON));
+    const fresh = words.slice(start, start + WORDS_PER_LESSON);
+    const review = start > 0 ? sample(words.slice(0, start), 2) : [];
     for (const w of fresh) ex.push({ type: "intro", item: w, options: options(w, pool) });
     const mix = shuffle([...fresh, ...review]);
     mix.slice(0, 3).forEach((w, i) => ex.push(i % 2 ? { type: "listen", item: w, options: options(w, pool) } : { type: "word", item: w, options: options(w, pool) }));

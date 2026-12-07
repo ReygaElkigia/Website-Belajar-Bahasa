@@ -349,6 +349,312 @@ pengiriman | การจัดส่ง | kan chat song
 sasaran | เป้าหมาย | pao mai
 presentasi | การนำเสนอ | kan nam sanoe
 pangsapasar | ส่วนแบ่งตลาด | suan baeng talat
+# Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
+siang | สวัสดี | sawatdi
+selamatdatang | ยินดีต้อนรับ | yindi tonrap
+tolong | กรุณา | karuna
+selamat | ยินดีด้วย | yindi duai
+baik | ดี | di
+oke | โอเค | okhe
+tuan | ท่าน | than
+nyonya | คุณผู้หญิง | khun phu ying
+selamattidur | ราตรีสวัสดิ์ | ratrisawat
+sampaijumpa | เจอกัน | choekan
+ulangtahun | สุขสันต์วันเกิด | suksan wankoet
+dia | เขา | khao
+kami | เรา | rao
+mereka | พวกเขา | phuak khao
+siapa | ใคร | khrai
+apa | อะไร | arai
+bagaimana | ยังไง | yangngai
+dari | จาก | chak
+tinggal | อยู่ | yu
+umur | อายุ | ayu
+pekerjaan | การงาน | kanngan
+orang | คน | khon
+lakilaki | ผู้ชาย | phuchai
+perempuan | ผู้หญิง | phuying
+telepon | โทรศัพท์ | thorasap
+alamat | ที่อยู่ | thiyu
+kota | เมือง | mueang
+mengerti | เข้าใจ | khaochai
+tahu | รู้ | ru
+menikah | แต่งงาน | taengngan
+lajang | โสด | sot
+nol | ศูนย์ | sun
+sebelas | สิบเอ็ด | sipet
+duabelas | สิบสอง | sipsong
+limabelas | สิบห้า | sipha
+duapuluh | ยี่สิบ | yisip
+tigapuluh | สามสิบ | samsip
+empatpuluh | สี่สิบ | sisip
+limapuluh | ห้าสิบ | hasip
+seratus | หนึ่งร้อย | nueng roi
+seribu | หนึ่งพัน | nueng phan
+sejuta | ล้าน | lan
+pertama | ที่หนึ่ง | thinueng
+kedua | ที่สอง | thisong
+ketiga | ที่สาม | thisam
+setengah | ครึ่ง | khrueng
+banyak | มาก | mak
+sedikit | น้อย | noi
+nomor | หมายเลข | mai lek
+menghitung | นับ | nap
+semua | ทั้งหมด | thangmot
+orangtua | พ่อแม่ | phomae
+bayi | ทารก | tharok
+putra | ลูกชาย | lukchai
+putri | ลูกสาว | luksao
+cucu | หลาน | lan
+paman | ลุง | lung
+bibi | ป้า | pa
+sepupu | ลูกพี่ลูกน้อง | lukphiluknong
+keponakanlk | หลานชาย | lanchai
+keponakanpr | หลานสาว | lansao
+kucing | แมว | maeo
+anjing | หมา | ma
+tinggi | สูง | sung
+pendek | เตี้ย | tia
+muda | อายุน้อย | ayu noi
+tua | แก่ | kae
+cantik | สวย | suai
+tampan | หล่อ | lo
+mencintai | รัก | rak
+pernikahan | งานแต่งงาน | ngantaengngan
+sarapan | ข้าวเช้า | khaochao
+makansiang | อาหารกลางวัน | ahanklangwan
+makanmalam | อาหารเย็น | ahan yen
+daging | เนื้อ | nuea
+sayur | ผัก | phak
+buah | ผลไม้ | phonlamai
+apel | แอปเปิล | aeppoen
+pisang | กล้วย | kluai
+telur | ไข่ | khai
+susu | นม | nom
+gula | น้ำตาล | namtan
+garam | เกลือ | kluea
+sup | ซุป | sup
+mi | บะหมี่ | bami
+restoran | ร้านอาหาร | ranahan
+piring | จาน | chan
+gelas | แก้ว | kaeo
+sendok | ช้อน | chon
+lapar | หิว | hio
+haus | หิวน้ำ | hio nam
+manis | หวาน | wan
+pedas | เผ็ด | phet
+menit | นาที | nathi
+detik | วินาที | winathi
+siangh | ตอนบ่าย | tonbai
+malamh | กลางคืน | klangkhuen
+sore | เย็น | yen
+senin | วันจันทร์ | wan chan
+selasa | วันอังคาร | wan angkhan
+rabu | วันพุธ | wan phut
+kamis | วันพฤหัสบดี | wan pharuehatsabodi
+jumat | วันศุกร์ | wan suk
+sabtu | วันเสาร์ | wan sao
+hariminggu | วันอาทิตย์ | wan athit
+terlambat | สาย | sai
+awal | เร็ว | reo
+selalu | เสมอ | samoe
+kadang | บางที | bangthi
+sering | บ่อย | boi
+jarang | นาน ๆ ครั้ง | nan nan khrang
+sini | ที่นี่ | thini
+sana | ที่นั่น | thinan
+atas | ข้างบน | khang bon
+bawah | ข้างล่าง | khang lang
+depan | ข้างหน้า | khang na
+belakang | ข้างหลัง | khanglang
+utara | ทิศเหนือ | thit nuea
+selatan | ทิศใต้ | thit tai
+timur | ทิศตะวันออก | thit tawan ok
+barat | ทิศตะวันตก | thit tawan tok
+persimpangan | สี่แยก | siyaek
+jembatan | สะพาน | saphan
+taman | สวนสาธารณะ | suansatharana
+pasarw | ตลาด | talat
+bank | ธนาคาร | thanakhan
+kantorpos | ที่ทำการไปรษณีย์ | thithamkanpraisani
+museum | พิพิธภัณฑ์ | phiphitthaphan
+belok | เลี้ยว | liao
+menyeberang | ข้าม | kham
+pintu | ประตู | pratu
+kamar | ห้อง | hong
+lantai | ชั้น | chan
+baju | เสื้อผ้า | sueapha
+celana | กางเกง | kangkeng
+kemeja | เสื้อเชิ้ต | sueachoet
+sepatu | รองเท้า | rongthao
+tas | กระเป๋า | krapao
+topi | หมวก | muak
+ukuran | ขนาด | khanat
+warna | สี | si
+merah | แดง | daeng
+biru | น้ำเงิน | namngoen
+hijau | เขียว | khiao
+kuning | เหลือง | lueang
+hitam | ดำ | dam
+putih | ขาว | khao
+besar | ใหญ่ | yai
+kecil | เล็ก | lek
+barua | ใหม่ | mai
+kartu | บัตร | bat
+diskon | ส่วนลด | suanlot
+menjual | ขาย | khai
+kasir | แคชเชียร์ | khaetchia
+buka | เปิด | poet
+tutup | ปิด | pit
+kapal | เรือ | ruea
+motor | จักรยานยนต์ | chakkrayanyon
+taksi | แท็กซี่ | thaeksi
+halte | ป้ายรถเมล์ | pairotme
+pelabuhan | ท่าเรือ | tharuea
+jadwal | ตารางเวลา | tarangwela
+kursi | ที่นั่ง | thinang
+sopir | คนขับรถ | khon khap rot
+lalulintas | จราจร | charachon
+kemacetan | รถติด | rottit
+menunggu | รอ | ro
+cepat | เร็ว | reo
+lambat | ช้า | cha
+bensin | เบนซิน | bensin
+mengemudi | ขับ | khap
+parkir | จอด | chot
+tubuh | ร่างกาย | rangkai
+wajah | หน้า | na
+hidung | จมูก | chamuk
+mulut | ปาก | pak
+telinga | หู | hu
+gigi | ฟัน | fan
+rambut | ผม | phom
+jari | นิ้ว | nio
+punggung | หลัง | lang
+jantung | หัวใจ | huachai
+darah | เลือด | lueat
+batuk | การไอ | kan ai
+pilek | หวัด | wat
+luka | บาดแผล | batphlae
+apotek | ร้านขายยา | rankhaiya
+sehat | แข็งแรง | khaengraeng
+istirahat | พักผ่อน | phakphon
+salju | หิมะ | hima
+awan | เมฆ | mek
+langit | ฟ้า | fa
+badai | พายุ | phayu
+petir | ฟ้าแลบ | falaep
+hangat | อุ่น | un
+sejuk | เย็นสบาย | yen sabai
+basah | เปียก | piak
+kering | แห้ง | haeng
+bintang | ดาว | dao
+bulanlangit | ดวงจันทร์ | duang chan
+hutan | ป่า | pa
+danau | ทะเลสาบ | thale sap
+pulau | เกาะ | ko
+pohon | ต้นไม้ | tonmai
+bunga | ดอกไม้ | dok mai
+batu | หิน | hin
+musimpanas | ฤดูร้อน | rueduron
+musimdingin | ฤดูหนาว | ruedunao
+bangun | ตื่น | tuen
+mandi | อาบน้ำ | ap nam
+mencuci | ล้าง | lang
+membersihkan | ทำความสะอาด | tham khwam saat
+membuka | เปิด | poet
+menutup | ปิด | pit
+menelepon | โทรหา | thoha
+mengirim | ส่ง | song
+membantu | ช่วยเหลือ | chuailuea
+bertanya | ถาม | tham
+menjawab | ตอบ | top
+mendengarkan | ฟัง | fang
+berjalan | เดิน | doen
+berlari | วิ่ง | wing
+duduk | นั่ง | nang
+berdiri | ยืน | yuen
+memberi | ให้ | hai
+mengambil | เอา | ao
+melihat | เห็น | hen
+bertemu | พบ | phop
+buku | หนังสือ | nangsue
+lagu | เพลง | phleng
+menggambar | วาด | wat
+menari | เต้นรำ | tenram
+foto | รูปถ่าย | rupthai
+kamera | กล้องถ่ายรูป | klongthairup
+permainan | เกม | kem
+sepakbola | ฟุตบอล | futbon
+catur | หมากรุก | makruk
+gitar | กีตาร์ | kita
+piano | เปียโน | piano
+perpustakaan | ห้องสมุด | hongsamut
+konser | คอนเสิร์ต | khonsoet
+bioskop | โรงภาพยนตร์ | rongphapphayon
+memancing | ตกปลา | tokpla
+bersepeda | ขี่จักรยาน | khi chakkrayan
+mendaki | ปีนเขา | pin khao
+kegemaran | งานอดิเรก | nganadirek
+liburan | วันหยุด | wanyut
+visa | วีซา | wisa
+bagasi | สัมภาระ | samphara
+penerbangan | เที่ยวบิน | thiaobin
+tujuan | จุดหมาย | chutmai
+perjalananw | การเดินทาง | kandoenthang
+matauang | เงินตรา | ngoentra
+menukar | แลก | laek
+berkemas | เก็บกระเป๋า | kep krapao
+kedatangan | การมาถึง | kanmathueng
+keberangkatan | การออกเดินทาง | kanokdoenthang
+perbatasan | ชายแดน | chaidaen
+beacukai | ศุลกากร | sunlakakon
+asing | ต่างชาติ | tang chat
+luarnegeri | ต่างประเทศ | tang prathet
+menginap | พัก | phak
+petualangan | การผจญภัย | kanphachonphai
+budayaw | วัฒนธรรม | watthanatham
+kecewa | ผิดหวัง | phitwang
+bangga | ภูมิใจ | phumchai
+malu | อาย | ai
+terkejut | ตกใจ | tok chai
+bingung | สับสน | sapson
+gugup | ประหม่า | pramma
+tenang | สงบ | sangop
+kesepian | เหงา | ngao
+cemburu | หึง | hueng
+bosan | เบื่อ | buea
+puas | พอใจ | phochai
+bersyukur | รู้สึกขอบคุณ | ru suek khop khun
+cinta | ความรัก | khwamrak
+benci | เกลียด | kliat
+harapan | ความหวัง | khwamwang
+perasaanw | ความรู้สึก | khwamrusuek
+percaya | เชื่อ | chuea
+berpikir | คิด | khit
+merasa | รู้สึก | rusuek
+ide | ความคิด | khwamkhit
+kisah | เรื่องราว | rueangrao
+sebelum | ก่อน | kon
+sesudah | หลัง | lang
+segera | ในไม่ช้า | nai mai cha
+akhirnya | ในที่สุด | nai thi sut
+tibatiba | จู่ๆ | chu chu
+masakecil | วัยเด็ก | waidek
+kenangan | ความทรงจำ | khwam song cham
+kejadian | เหตุการณ์ | hetkan
+terjadi | เกิด | koet
+ingat | จำได้ | cham dai
+lupa | ลืม | luem
+berubah | เปลี่ยน | plian
+tumbuh | โต | to
+pindah | ย้าย | yai
+lulus | เรียนจบ | rian chop
+mencoba | พยายาม | phayayam
+memutuskan | ตัดสินใจ | tatsinchai
+kesempatan | โอกาส | okat
+keputusan | การตัดสินใจ | kan tatsinchai
+sejarah | ประวัติศาสตร์ | prawattisat
 `,
   phrases: `
 s1 | สบายดีไหม | sabai di mai?

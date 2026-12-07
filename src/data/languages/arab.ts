@@ -349,6 +349,312 @@ pengiriman | توصيل | tawṣīl | juga: شحن
 sasaran | هدف | hadaf
 presentasi | عرض تقديمي | ʿarḍ taqdīmī
 pangsapasar | حصة سوقية | ḥiṣṣa sūqiyya
+# Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
+siang | مساءالخير | masāʾ al-khayr
+selamatdatang | أهلاوسهلا | ʾahlan wa-sahlan
+tolong | منفضلك | min faḍlik
+selamat | مبارك | mubārak
+baik | حسن | ḥasan
+oke | حسنا | ḥasanan
+tuan | سيد | sayyid
+nyonya | سيدة | sayyida
+selamattidur | تصبحعلىخير | tuṣbiḥ ʿalā khayr
+sampaijumpa | أراكقريبا | ʾarāka qarīban
+ulangtahun | عيدميلادسعيد | ʿīd mīlād saʿīd
+dia | هو | huwa
+kami | نحن | naḥnu
+mereka | هم | hum
+siapa | من | man
+apa | ماذا | mādhā
+bagaimana | كيف | kayf
+dari | من | min
+tinggal | سكن | sakana | bentuk kamus (lampau, 'ia telah ...')
+umur | عمر | ʿumr
+pekerjaan | وظيفة | waẓīfa
+orang | شخص | shakhṣ
+lakilaki | رجل | rajul
+perempuan | امرأة | imraʾa
+telepon | هاتف | hātif
+alamat | عنوان | ʿunwān
+kota | مدينة | madīna
+mengerti | فهم | fahima | bentuk kamus (lampau, 'ia telah ...')
+tahu | علم | ʿalima | bentuk kamus (lampau, 'ia telah ...')
+menikah | متزوج | mutazawwij
+lajang | أعزب | ʾaʿzab
+nol | صفر | ṣifr
+sebelas | أحدعشر | ʾaḥad ʿashar
+duabelas | اثناعشر | ithnā ʿashara
+limabelas | خمسةعشر | khamsata ʿashara
+duapuluh | عشرون | ʿishrūna
+tigapuluh | ثلاثون | thalāthūna
+empatpuluh | أربعون | ʾarbaʿūna
+limapuluh | خمسون | khamsūna
+seratus | مئة | miʾa
+seribu | ألف | ʾalf
+sejuta | مليون | milyon
+pertama | أول | ʾawwal
+kedua | ثان | thānin
+ketiga | ثالث | thālith
+setengah | نصف | niṣf
+banyak | كثير | kathīr
+sedikit | قليل | qalīl
+nomor | رقم | raqm
+menghitung | عد | ʿadda | bentuk kamus (lampau, 'ia telah ...')
+semua | كل | kull
+orangtua | الوالدان | al-wālidān
+bayi | رضيع | raḍīʿ
+putra | ابن | ibn
+putri | ابنة | ibna
+cucu | حفيد | ḥafīd
+paman | عم | ʿamm
+bibi | عمة | ʿamma
+sepupu | ابنعم | ibn ʿamm
+keponakanlk | ابنأخ | ibnu ʾakhin
+keponakanpr | بنتأخ | bintu ʾakhin
+kucing | قط | qiṭṭ
+anjing | كلب | kalb
+tinggi | طويل | ṭawīl
+pendek | قصير | qaṣīr
+muda | شاب | shābb
+tua | كبيرالسن | kabīr as-sinn
+cantik | جميل | jamīl
+tampan | وسيم | wasīm
+mencintai | أحب | ʾaḥabba | bentuk kamus (lampau, 'ia telah ...')
+pernikahan | عرس | ʿurs
+sarapan | إفطار | ʾifṭār
+makansiang | غداء | ghadāʾ
+makanmalam | عشاء | ʿashāʾ
+daging | لحم | laḥm
+sayur | خضار | khuḍār
+buah | فاكهة | fākiha
+apel | تفاحة | tuffāḥa
+pisang | موزة | mawza
+telur | بيض | bayḍ
+susu | حليب | ḥalīb
+gula | سكر | sukkar
+garam | ملح | milḥ
+sup | شوربة | shūrba
+mi | نودلز | nūdalz
+restoran | مطعم | maṭʿam
+piring | طبق | ṭabaq
+gelas | كأس | kaʾs
+sendok | ملعقة | milʿaqa
+lapar | جائع | jāʾiʿ
+haus | عطشان | ʿaṭshān
+manis | حلو | ḥulw
+pedas | حار | ḥār
+menit | دقيقة | daqīqa
+detik | ثانية | thāniya
+siangh | بعدالظهر | baʿd aẓ-ẓuhr
+malamh | ليل | layl
+sore | مساء | masāʾ
+senin | الاثنين | al-ithnayn
+selasa | الثلاثاء | ath-thulāthāʾ
+rabu | الأربعاء | al-ʾarbiʿāʾ
+kamis | الخميس | al-khamīs
+jumat | الجمعة | al-jumuʿa
+sabtu | السبت | as-sabt
+hariminggu | الأحد | al-ʾaḥad
+terlambat | متأخر | mutaʾakhkhir
+awal | باكر | bākir
+selalu | دائما | dāʾiman
+kadang | أحيانا | ʾaḥyānan
+sering | كثيرا | kathīran
+jarang | قليلا | qalīlan
+sini | هنا | hunā
+sana | هناك | hunāka
+atas | فوق | fawqa
+bawah | تحت | taḥta
+depan | أمام | ʾamāma
+belakang | وراء | warāʾa
+utara | شمال | shamāl
+selatan | جنوب | janūb
+timur | شرق | sharq
+barat | غرب | gharb
+persimpangan | مفترق | muftaraq
+jembatan | جسر | jisr
+taman | حديقة | ḥadīqa
+pasarw | سوق | sūq
+bank | بنك | bank
+kantorpos | مكتبالبريد | maktab al-barīd
+museum | متحف | matḥaf
+belok | انعطف | inʿaṭafa | bentuk kamus (lampau, 'ia telah ...')
+menyeberang | عبر | ʿabara | bentuk kamus (lampau, 'ia telah ...')
+pintu | باب | bāb
+kamar | غرفة | ghurfa
+lantai | طابق | ṭābiq
+baju | ملابس | malābis
+celana | بنطال | binṭāl
+kemeja | قميص | qamīṣ
+sepatu | حذاء | ḥidhāʾ
+tas | حقيبة | ḥaqība
+topi | قبعة | qubbaʿa
+ukuran | مقاس | maqās
+warna | لون | lawn
+merah | أحمر | ʾaḥmar
+biru | أزرق | ʾazraq
+hijau | أخضر | ʾakhḍar
+kuning | أصفر | ʾaṣfar
+hitam | أسود | ʾaswad
+putih | أبيض | ʾabyaḍ
+besar | كبير | kabīr
+kecil | صغير | ṣaghīr
+barua | جديد | jadīd
+kartu | بطاقة | biṭāqa
+diskon | خصم | khaṣm
+menjual | باع | bāʿa | bentuk kamus (lampau, 'ia telah ...')
+kasir | كاشير | kāsher
+buka | مفتوح | maftūḥ
+tutup | مغلق | mughlaq
+kapal | سفينة | safīna
+motor | موتوسيكل | motosīkil
+taksi | تاكسي | tāksī
+halte | موقفللحافلات | mawqif li-l-ḥāfilāt
+pelabuhan | ميناء | mīnāʾ
+jadwal | جدولمواعيد | jadwal mawāʿīd
+kursi | مقعد | maqʿad
+sopir | سائق | sāʾiq
+lalulintas | مرور | murūr
+kemacetan | ازدحامالمرور | izdiḥām al-murūr
+menunggu | انتظر | intaẓara | bentuk kamus (lampau, 'ia telah ...')
+cepat | سريع | sarīʿ
+lambat | بطيء | baṭīʾ
+bensin | بنزين | banzīn
+mengemudi | قاد | qāda | bentuk kamus (lampau, 'ia telah ...')
+parkir | ركن | rakana | bentuk kamus (lampau, 'ia telah ...')
+tubuh | جسم | jism
+wajah | وجه | wajh
+hidung | أنف | ʾanf
+mulut | فم | fam
+telinga | أذن | ʾudhun
+gigi | سن | sinn
+rambut | شعر | shaʿr
+jari | إصبع | ʾiṣbaʿ
+punggung | ظهر | ẓahr
+jantung | قلب | qalb
+darah | دم | dam
+batuk | سعلة | suʿla
+pilek | زكام | zukām
+luka | جرح | jurḥ
+apotek | صيدلية | ṣaydaliyya
+sehat | بصحةجيدة | bi-ṣiḥḥa jayyida
+istirahat | استراح | istarāḥa | bentuk kamus (lampau, 'ia telah ...')
+salju | ثلج | thalj
+awan | سحاب | saḥāb
+langit | سماء | samāʾ
+badai | عاصفة | ʿāṣifa
+petir | برق | barq
+hangat | دافئ | dāfiʾ
+sejuk | منعش | munʿish
+basah | مبلول | mablūl
+kering | جاف | jāff
+bintang | نجم | najm
+bulanlangit | قمر | qamar
+hutan | غابة | ghāba
+danau | بحيرة | buḥayra
+pulau | جزيرة | jazīra
+pohon | شجرة | shajara
+bunga | زهرة | zahra
+batu | حجر | ḥajar
+musimpanas | صيف | ṣayf
+musimdingin | شتاء | shitāʾ
+bangun | صحا | ṣaḥā | bentuk kamus (lampau, 'ia telah ...')
+mandi | استحم | istaḥamma | bentuk kamus (lampau, 'ia telah ...')
+mencuci | غسل | ghasala | bentuk kamus (lampau, 'ia telah ...')
+membersihkan | نظف | naẓẓafa | bentuk kamus (lampau, 'ia telah ...')
+membuka | فتح | fataḥa | bentuk kamus (lampau, 'ia telah ...')
+menutup | أغلق | ʾaghlaqa | bentuk kamus (lampau, 'ia telah ...')
+menelepon | اتصلب | ittaṣala bi- | bentuk kamus (lampau, 'ia telah ...')
+mengirim | أرسل | ʾarsala | bentuk kamus (lampau, 'ia telah ...')
+membantu | ساعد | sāʿada | bentuk kamus (lampau, 'ia telah ...')
+bertanya | سأل | saʾala | bentuk kamus (lampau, 'ia telah ...')
+menjawab | أجاب | ʾajāba | bentuk kamus (lampau, 'ia telah ...')
+mendengarkan | استمع | istamaʿa | bentuk kamus (lampau, 'ia telah ...')
+berjalan | مشى | mashā | bentuk kamus (lampau, 'ia telah ...')
+berlari | ركض | rakaḍa | bentuk kamus (lampau, 'ia telah ...')
+duduk | جلس | jalasa | bentuk kamus (lampau, 'ia telah ...')
+berdiri | وقف | waqafa | bentuk kamus (lampau, 'ia telah ...')
+memberi | أعطى | ʾaʿṭā | bentuk kamus (lampau, 'ia telah ...')
+mengambil | أخذ | ʾakhadha | bentuk kamus (lampau, 'ia telah ...')
+melihat | رأى | raʾā | bentuk kamus (lampau, 'ia telah ...')
+bertemu | قابل | qābala | bentuk kamus (lampau, 'ia telah ...')
+buku | كتاب | kitāb
+lagu | أغنية | ʾughniyya
+menggambar | رسم | rasama | bentuk kamus (lampau, 'ia telah ...')
+menari | رقص | raqaṣa | bentuk kamus (lampau, 'ia telah ...')
+foto | صورة | ṣūra
+kamera | كاميرا | kāmīrā
+permainan | لعبة | luʿba
+sepakbola | كرةالقدم | kurat al-qadam
+catur | شطرنج | shaṭranj
+gitar | غيتار | ghītār
+piano | بيانو | biyāno
+perpustakaan | مكتبة | maktaba
+konser | حفلةموسيقية | ḥafla mūsīqiyya
+bioskop | سينما | sīnamā
+memancing | صاد | ṣāda | bentuk kamus (lampau, 'ia telah ...')
+bersepeda | يركبالدراجة | yarkabu ad-darrāja
+mendaki | يتسلقالجبل | yatasallaqu al-jabal
+kegemaran | هواية | hiwāya
+liburan | عطلة | ʿuṭla
+visa | تأشيرة | taʾshīra
+bagasi | أمتعة | ʾamtiʿa
+penerbangan | رحلةجوية | riḥla jawwiyya
+tujuan | وجهة | wijha
+perjalananw | رحلة | riḥla
+matauang | عملة | ʿumla
+menukar | صرف | ṣarafa | bentuk kamus (lampau, 'ia telah ...')
+berkemas | وضب | waḍḍaba | bentuk kamus (lampau, 'ia telah ...')
+kedatangan | وصول | wuṣūl
+keberangkatan | رحيل | raḥīl
+perbatasan | حدود | ḥudūd
+beacukai | الجمارك | al-jamārik
+asing | أجنبي | ʾajnabiyy
+luarnegeri | الىالخارج | ilā l-khārij
+menginap | مكث | makatha | bentuk kamus (lampau, 'ia telah ...')
+petualangan | مغامرة | mughāmara
+budayaw | ثقافة | thaqāfa
+kecewa | خائبالأمل | khāʾib al-ʾamal
+bangga | فخور | fakhūr
+malu | محرج | muḥraj
+terkejut | مندهش | mundahish
+bingung | حائر | ḥāʾir
+gugup | عصبي | ʿaṣabiyy
+tenang | هادئ | hādiʾ
+kesepian | وحيد | waḥīd
+cemburu | غيور | ghayūr
+bosan | ملول | malūl
+puas | راض | rāḍin
+bersyukur | ممتن | mumtann
+cinta | حب | ḥubb
+benci | كره | kariha | bentuk kamus (lampau, 'ia telah ...')
+harapan | أمل | ʾamal
+perasaanw | عاطفة | ʿāṭifa
+percaya | صدق | ṣaddaqa | bentuk kamus (lampau, 'ia telah ...')
+berpikir | فكر | fakara | bentuk kamus (lampau, 'ia telah ...')
+merasa | شعر | shaʿara | bentuk kamus (lampau, 'ia telah ...')
+ide | فكرة | fikra
+kisah | قصة | qiṣṣa
+sebelum | قبل | qabla
+sesudah | بعد | baʿda
+segera | قريبا | qarīban
+akhirnya | أخيرا | ʾakhīran
+tibatiba | فجأة | fajʾatan
+masakecil | طفولة | ṭufūla
+kenangan | ذكرى | dhikrā
+kejadian | حدث | ḥadath
+terjadi | حدث | ḥadatha | bentuk kamus (lampau, 'ia telah ...')
+ingat | تذكر | tadhakkara | bentuk kamus (lampau, 'ia telah ...')
+lupa | نسي | nasiya | bentuk kamus (lampau, 'ia telah ...')
+berubah | تغير | taghayyara | bentuk kamus (lampau, 'ia telah ...')
+tumbuh | نما | namā | bentuk kamus (lampau, 'ia telah ...')
+pindah | انتقل | intaqala | bentuk kamus (lampau, 'ia telah ...')
+lulus | تخرج | takharraja | bentuk kamus (lampau, 'ia telah ...')
+mencoba | حاول | ḥāwala | bentuk kamus (lampau, 'ia telah ...')
+memutuskan | قرر | qarrara | bentuk kamus (lampau, 'ia telah ...')
+kesempatan | فرصة | furṣa
+keputusan | قرار | qarār
+sejarah | تاريخ | tārīkh
 `,
   phrases: `
 s1 | كيف حالك؟ | kayfa ḥāluk?

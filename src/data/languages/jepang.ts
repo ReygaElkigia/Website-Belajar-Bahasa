@@ -349,6 +349,312 @@ pengiriman | 配送 | haisō | はいそう
 sasaran | 目標 | mokuhyō | もくひょう
 presentasi | プレゼン | purezen | lengkap: プレゼンテーション
 pangsapasar | 市場シェア | shijō shea | しじょうシェア
+# Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
+siang | こんにちは | konnichiwa
+selamatdatang | ようこそ | yōkoso
+tolong | お願いします | onegai shimasu | おねがいします
+selamat | おめでとう | omedetō
+baik | 良い | yoi | いい / よい
+oke | オーケー | ōkē | akrab: いいよ (ii yo)
+tuan | 〜さん | -san | sangat sopan: 〜様 (-sama)
+nyonya | 奥様 | okusama | おくさま
+selamattidur | おやすみなさい | oyasuminasai
+sampaijumpa | じゃあね | jā ne
+ulangtahun | お誕生日おめでとうございます | o-tanjōbi omedetō gozaimasu | おたんじょうびおめでとうございます
+dia | 彼 | kare | かれ
+kami | 私達 | watashitachi | わたしたち
+mereka | 彼ら | karera | かれら
+siapa | 誰 | dare | だれ
+apa | 何 | nani | なに
+bagaimana | どのように | dono yō ni
+dari | から | kara
+tinggal | 住む | sumu | すむ
+umur | 年齢 | nenrei | ねんれい
+pekerjaan | 仕事 | shigoto | しごと
+orang | 人 | hito | ひと
+lakilaki | 男の人 | otoko no hito | おとこのひと
+perempuan | 女の人 | onna no hito | おんなのひと
+telepon | 電話 | denwa | でんわ
+alamat | 住所 | jūsho | じゅうしょ
+kota | 都市 | toshi | とし
+mengerti | 分かる | wakaru | わかる
+tahu | 知る | shiru | しる
+menikah | 結婚している | kekkon shite iru
+lajang | 独身 | dokushin | どくしん
+nol | ゼロ | zero | juga 零 (rei)
+sebelas | 十一 | jūichi | じゅういち
+duabelas | 十二 | jūni | じゅうに
+limabelas | 十五 | jūgo | じゅうご
+duapuluh | 二十 | nijū | にじゅう
+tigapuluh | 三十 | sanjū | さんじゅう
+empatpuluh | 四十 | yonjū | よんじゅう
+limapuluh | 五十 | gojū | ごじゅう
+seratus | 百 | hyaku | ひゃく
+seribu | 千 | sen | せん
+sejuta | 百万 | hyaku-man | ひゃくまん
+pertama | 一番目 | ichiban-me | いちばんめ
+kedua | 二番目 | niban-me | にばんめ
+ketiga | 三番目 | sanban-me | さんばんめ
+setengah | 半分 | hanbun | はんぶん
+banyak | 多くの | ōkuno | おおくの
+sedikit | 少し | sukoshi | すこし
+nomor | 番号 | bangō | ばんごう
+menghitung | 数える | kazoeru | かぞえる
+semua | 全て | subete | すべて
+orangtua | 親 | oya | おや
+bayi | 赤ちゃん | akachan | あかちゃん
+putra | 息子 | musuko | むすこ
+putri | 娘 | musume | むすめ
+cucu | 孫 | mago | まご
+paman | 伯父 | oji | おじ
+bibi | おば | oba
+sepupu | いとこ | itoko
+keponakanlk | 甥 | oi | おい
+keponakanpr | 姪 | mei | めい
+kucing | 猫 | neko | ねこ
+anjing | 犬 | inu | いぬ
+tinggi | 高い | takai | たかい
+pendek | 低い | hikui | ひくい
+muda | 若い | wakai | わかい
+tua | 年をとった | toshi o totta | としをとった
+cantik | 美しい | utsukushii | うつくしい
+tampan | ハンサムな | hansamu na
+mencintai | 愛する | aisuru | あいする
+pernikahan | 結婚式 | kekkonshiki | けっこんしき
+sarapan | 朝食 | chōshoku | ちょうしょく
+makansiang | 昼食 | chūshoku | ちゅうしょく
+makanmalam | 夕食 | yūshoku | ゆうしょく
+daging | 肉 | niku | にく
+sayur | 野菜 | yasai | やさい
+buah | 果物 | kudamono | くだもの
+apel | りんご | ringo
+pisang | バナナ | banana
+telur | 卵 | tamago | たまご
+susu | 牛乳 | gyūnyū | ぎゅうにゅう
+gula | 砂糖 | satō | さとう
+garam | 塩 | shio | しお
+sup | スープ | sūpu
+mi | 麺 | men | めん
+restoran | レストラン | resutoran
+piring | 皿 | sara | さら
+gelas | グラス | gurasu
+sendok | スプーン | supūn
+lapar | お腹が空いた | onaka ga suita | おなかがすいた
+haus | 喉が渇いた | nodo ga kawaita | のどがかわいた
+manis | 甘い | amai | あまい
+pedas | 辛い | karai | からい
+menit | 分 | fun | ふん
+detik | 秒 | byō
+siangh | 午後 | gogo | ごご
+malamh | 夜 | yoru | よる
+sore | 夕方 | yūgata | ゆうがた
+senin | 月曜日 | getsuyōbi | げつようび
+selasa | 火曜日 | kayōbi | かようび
+rabu | 水曜日 | suiyōbi | すいようび
+kamis | 木曜日 | mokuyōbi | もくようび
+jumat | 金曜日 | kin'yōbi | きんようび
+sabtu | 土曜日 | doyōbi | どようび
+hariminggu | 日曜日 | nichiyōbi | にちようび
+terlambat | 遅れた | okureta | おくれた
+awal | 早い | hayai | はやい
+selalu | いつも | itsumo
+kadang | 時々 | tokidoki | ときどき
+sering | よく | yoku
+jarang | 滅多に…ない | mettani … nai
+sini | ここ | koko
+sana | あそこ | asoko
+atas | 上に | ue ni | うえに
+bawah | 下に | shita ni | したに
+depan | …の前に | … no mae ni | …のまえに
+belakang | …の後ろに | … no ushiro ni | …のうしろに
+utara | 北 | kita | きた
+selatan | 南 | minami | みなみ
+timur | 東 | higashi | ひがし
+barat | 西 | nishi | にし
+persimpangan | 交差点 | kōsaten | こうさてん
+jembatan | 橋 | hashi | はし
+taman | 公園 | kōen | こうえん
+pasarw | 市場 | ichiba | いちば
+bank | 銀行 | ginkō | ぎんこう
+kantorpos | 郵便局 | yūbinkyoku | ゆうびんきょく
+museum | 博物館 | hakubutsukan | はくぶつかん
+belok | 曲がる | magaru | まがる
+menyeberang | 渡る | wataru | わたる
+pintu | ドア | doa
+kamar | 部屋 | heya | へや
+lantai | 階 | kai | かい
+baju | 衣服 | ifuku | いふく
+celana | ズボン | zubon
+kemeja | シャツ | shatsu
+sepatu | 靴 | kutsu | くつ
+tas | かばん | kaban
+topi | 帽子 | bōshi | ぼうし
+ukuran | サイズ | saizu
+warna | 色 | iro | いろ
+merah | 赤い | akai | あかい
+biru | 青い | aoi | あおい
+hijau | 緑の | midori no | みどりの
+kuning | 黄色い | kiiroi | きいろい
+hitam | 黒い | kuroi | くろい
+putih | 白い | shiroi | しろい
+besar | 大きい | ōkii | おおきい
+kecil | 小さい | chiisai | ちいさい
+barua | 新しい | atarashii | あたらしい
+kartu | カード | kādo
+diskon | 割引 | waribiki | わりびき
+menjual | 売る | uru | うる
+kasir | レジ係 | reji-gakari | レジがかり
+buka | 開いている | aite iru | あいている
+tutup | 閉まっている | shimatte iru | しまっている
+kapal | 船 | fune | ふね
+motor | オートバイ | ōtobai
+taksi | タクシー | takushī
+halte | バス停 | basutei | バスてい
+pelabuhan | 港 | minato | みなと
+jadwal | 時刻表 | jikokuhyō | じこくひょう
+kursi | 席 | seki | せき
+sopir | 運転手 | untenshu | うんてんしゅ
+lalulintas | 交通 | kōtsū | こうつう
+kemacetan | 交通渋滞 | kōtsū jūtai | こうつうじゅうたい
+menunggu | 待つ | matsu | まつ
+cepat | 速い | hayai | はやい
+lambat | 遅い | osoi | おそい
+bensin | ガソリン | gasorin
+mengemudi | 運転する | unten suru | うんてんする
+parkir | 駐車する | chūsha suru | ちゅうしゃする
+tubuh | 体 | karada | からだ
+wajah | 顔 | kao | かお
+hidung | 鼻 | hana | はな
+mulut | 口 | kuchi | くち
+telinga | 耳 | mimi | みみ
+gigi | 歯 | ha | は
+rambut | 髪 | kami | かみ
+jari | 指 | yubi | ゆび
+punggung | 背中 | senaka | せなか
+jantung | 心臓 | shinzō | しんぞう
+darah | 血 | chi | ち
+batuk | 咳 | seki | せき
+pilek | 風邪 | kaze | かぜ
+luka | 傷 | kizu | きず
+apotek | 薬局 | yakkyoku | やっきょく
+sehat | 健康な | kenkō na | けんこうな
+istirahat | 休む | yasumu | やすむ
+salju | 雪 | yuki | ゆき
+awan | 雲 | kumo | くも
+langit | 空 | sora | そら
+badai | 嵐 | arashi | あらし
+petir | 稲妻 | inazuma | いなずま
+hangat | 暖かい | atatakai | あたたかい
+sejuk | 涼しい | suzushii | すずしい
+basah | 濡れた | nureta | ぬれた
+kering | 乾いた | kawaita | かわいた
+bintang | 星 | hoshi | ほし
+bulanlangit | 月 | tsuki | つき
+hutan | 森 | mori | もり
+danau | 湖 | mizuumi | みずうみ
+pulau | 島 | shima | しま
+pohon | 木 | ki | き
+bunga | 花 | hana | はな
+batu | 石 | ishi | いし
+musimpanas | 夏 | natsu | なつ
+musimdingin | 冬 | fuyu | ふゆ
+bangun | 目覚める | mezameru | めざめる
+mandi | お風呂に入る | ofuro ni hairu | おふろにはいる
+mencuci | 洗う | arau | あらう
+membersihkan | 掃除する | sōji suru | そうじする
+membuka | 開ける | akeru | あける
+menutup | 閉める | shimeru | しめる
+menelepon | 電話する | denwa suru | でんわする
+mengirim | 送る | okuru | おくる
+membantu | 助ける | tasukeru | たすける
+bertanya | 質問する | shitsumon suru | しつもんする
+menjawab | 答える | kotaeru | こたえる
+mendengarkan | 聞く | kiku | きく
+berjalan | 歩く | aruku | あるく
+berlari | 走る | hashiru | はしる
+duduk | 座る | suwaru | すわる
+berdiri | 立つ | tatsu | たつ
+memberi | 与える | ataeru | あたえる
+mengambil | 取る | toru | とる
+melihat | 見る | miru | みる
+bertemu | 会う | au | あう
+buku | 本 | hon | ほん
+lagu | 歌 | uta | うた
+menggambar | 描く | kaku | かく
+menari | 踊る | odoru | おどる
+foto | 写真 | shashin | しゃしん
+kamera | カメラ | kamera
+permainan | ゲーム | gēmu
+sepakbola | サッカー | sakkā
+catur | チェス | chesu
+gitar | ギター | gitā
+piano | ピアノ | piano
+perpustakaan | 図書館 | toshokan | としょかん
+konser | コンサート | konsāto
+bioskop | 映画館 | eigakan | えいがかん
+memancing | 釣りをする | tsuri o suru | つりをする
+bersepeda | 自転車に乗る | jitensha ni noru | じてんしゃにのる
+mendaki | 登山する | tozan suru | とざんする
+kegemaran | 趣味 | shumi | しゅみ
+liburan | 休暇 | kyūka | きゅうか
+visa | ビザ | biza
+bagasi | 荷物 | nimotsu | にもつ
+penerbangan | フライト | furaito
+tujuan | 目的地 | mokutekichi | もくてきち
+perjalananw | 旅行 | ryokō | りょこう
+matauang | 通貨 | tsūka | つうか
+menukar | 両替する | ryōgae suru | りょうがえする
+berkemas | 荷造りする | nizukuri suru | にづくりする
+kedatangan | 到着 | tōchaku | とうちゃく
+keberangkatan | 出発 | shuppatsu | しゅっぱつ
+perbatasan | 国境 | kokkyō | こっきょう
+beacukai | 税関 | zeikan | ぜいかん
+asing | 外国の | gaikoku no | がいこくの
+luarnegeri | 海外に | kaigai ni | かいがいに
+menginap | 泊まる | tomaru | とまる
+petualangan | 冒険 | bōken | ぼうけん
+budayaw | 文化 | bunka | ぶんか
+kecewa | 失望した | shitsubō shita | しつぼうした
+bangga | 誇らしい | hokorashii | ほこらしい
+malu | 恥ずかしい | hazukashii | はずかしい
+terkejut | びっくりした | bikkuri-shita
+bingung | 混乱した | konran shita | こんらんした
+gugup | 緊張した | kinchō shita | きんちょうした
+tenang | 穏やかな | odayaka na | おだやかな
+kesepian | 寂しい | sabishii | さびしい
+cemburu | 嫉妬した | shitto shita | しっとした
+bosan | 退屈した | taikutsu shita | たいくつした
+puas | 満足した | manzoku shita | まんぞくした
+bersyukur | 感謝している | kansha shite iru | かんしゃしている
+cinta | 愛 | ai | あい
+benci | 憎む | nikumu | にくむ
+harapan | 希望 | kibō | きぼう
+perasaanw | 感情 | kanjō | かんじょう
+percaya | 信じる | shinjiru | しんじる
+berpikir | 考える | kangaeru | かんがえる
+merasa | 感じる | kanjiru | かんじる
+ide | アイデア | aidea
+kisah | 物語 | monogatari | ものがたり
+sebelum | …の前に | … no mae ni | …のまえに
+sesudah | …の後で | … no ato de | …のあとで
+segera | すぐに | sugu ni
+akhirnya | ついに | tsui ni
+tibatiba | 突然 | totsuzen | とつぜん
+masakecil | 子供の頃 | kodomo no koro | こどものころ
+kenangan | 思い出 | omoide | おもいで
+kejadian | 出来事 | dekigoto | できごと
+terjadi | 起こる | okoru | おこる
+ingat | 覚えている | oboete iru | おぼえている
+lupa | 忘れる | wasureru | わすれる
+berubah | 変わる | kawaru | かわる
+tumbuh | 成長する | seichō suru | せいちょうする
+pindah | 引っ越す | hikkosu | ひっこす
+lulus | 卒業する | sotsugyō suru | そつぎょうする
+mencoba | 試す | tamesu | ためす
+memutuskan | 決める | kimeru | きめる
+kesempatan | 機会 | kikai | きかい
+keputusan | 決定 | kettei | けってい
+sejarah | 歴史 | rekishi | れきし
 `,
   phrases: `
 s1 | お元気ですか？ | o-genki desu ka?
