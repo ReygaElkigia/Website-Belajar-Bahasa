@@ -38,9 +38,11 @@ for (const [slug, entries] of Object.entries(raw)) {
   const idx = {};
   const cred = {};
   for (const [key, e] of Object.entries(entries)) {
-    if (key.startsWith("_") || !e?.url?.startsWith(PREFIX) || !words[key]) continue;
-    // Jalur tanpa parameter pelacak (?utm_source=...).
-    const file = e.url.slice(PREFIX.length).split("?")[0];
+    if (key.startsWith("_") || !e?.url?.startsWith("https://") || !words[key]) continue;
+    // Jalur tanpa parameter pelacak (?utm_source=...). Berkas Commons disimpan
+    // relatif (speech.ts menambah salinan MP3-nya); sumber lain (Tatoeba) utuh.
+    const url = e.url.split("?")[0];
+    const file = url.startsWith(PREFIX) ? url.slice(PREFIX.length) : url;
     const full = words[key];
     // Tombol dengar memanggil kata lengkap atau bagian pertama sebelum " / ".
     for (const text of new Set([full, full.split(" / ")[0].trim()])) idx[text] = file;

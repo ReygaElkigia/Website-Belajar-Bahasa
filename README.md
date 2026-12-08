@@ -62,13 +62,16 @@ Tombol dengar mencoba tiga sumber berurutan:
 
    ```bash
    node scripts/audio/fetch-native-audio.mjs .tmp/audio-raw.json        # semua bahasa, atau tambahkan slug: ... jepang korea
-   node scripts/audio/fetch-commons-catalog.mjs .tmp/audio-raw.json rusia arab korea thai   # lengkapi dari seluruh kategori pelafalan
+   node scripts/audio/fetch-commons-catalog.mjs .tmp/audio-raw.json rusia arab korea thai hindi   # lengkapi dari seluruh kategori pelafalan
+   node scripts/audio/fetch-tatoeba-audio.mjs .tmp/audio-raw.json thai  # kalimat beraudio Tatoeba yang sama persis dengan kosakata
    node scripts/audio/build-audio-index.mjs .tmp/audio-raw.json         # menulis public/audio/*.json dan src/data/audio-credits.json
    ```
 
    `fetch-native-audio.mjs` hanya mengecek 8 perekam Lingua Libre teratas. `fetch-commons-catalog.mjs` mendata seluruh kategori pelafalan suatu bahasa (puluhan ribu berkas untuk Rusia dan Arab), lalu mencocokkan kata dengan aturan ketat: ё harus sama, vokal dan syaddah rekaman Arab berharakat harus sesuai romanisasi, potongan akhiran ditolak, dan berkas Thai bernama Latin dicocokkan lewat deskripsinya. `build-audio-index.mjs` hanya menimpa bahasa yang ada di hasil-fetch; bahasa lain dibiarkan.
 
-   Cakupan saat ini dari 625 kata: Rusia 565, Arab 386, Korea 196, Thai 74. Rekaman bebas berbahasa Korea dan Thai di Commons memang sedikit; kata sisanya dibacakan suara perangkat.
+   `fetch-tatoeba-audio.mjs` mengambil kalimat Tatoeba beraudio berlisensi bebas (CC BY / CC0) yang isinya persis satu kosakata, misalnya "ไป" atau "ยินดีต้อนรับ"; URL-nya langsung ke `audio.tatoeba.org` (MP3).
+
+   Cakupan saat ini dari 625 kata: Rusia 565, Arab 386, Hindi 265, Korea 196, Thai 88. Rekaman bebas berbahasa Hindi, Korea, dan Thai di Commons dan Tatoeba sudah habis dicocokkan; kata sisanya dibacakan suara perangkat.
 2. **Pencarian dari peramban** (`src/lib/nativeAudio.ts`): untuk kata yang belum ada di indeks, peramban pengunjung mencari perekam Lingua Libre teratas dan nama file persisnya lewat API Commons, lalu menyimpan hasilnya di `localStorage`.
 3. **Suara perangkat** (Web Speech API) bila rekaman tidak ada atau gagal dimuat.
 

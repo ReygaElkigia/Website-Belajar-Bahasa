@@ -48,6 +48,12 @@ const SOURCES = {
     { cat: "Lingua Libre pronunciation-tha", kind: "ll" },
     { cat: "Thai pronunciation", kind: "wikt", prefix: "Th-", script: /[฀-๿]+/g },
   ],
+  // Berkas "Hi-" berhuruf Latin umumnya nama tempat/tokoh, jadi hanya yang Devanagari dipakai.
+  hindi: [
+    { cat: "Lingua Libre pronunciation-hin", kind: "ll" },
+    { cat: "Hindi pronunciation", kind: "wikt", prefix: "Hi-" },
+    { cat: "Files uploaded by spell4wiki in hi", kind: "wikt", prefix: "Hi-" },
+  ],
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

@@ -71,7 +71,8 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
 
-  if (url.hostname === "upload.wikimedia.org") {
+  // Rekaman penutur asli (Commons dan Tatoeba): cache dulu agar bisa diputar luring.
+  if (url.hostname === "upload.wikimedia.org" || url.hostname === "audio.tatoeba.org") {
     event.respondWith(cacheFirst(req, AUDIO, 600));
     return;
   }

@@ -15,7 +15,7 @@ export function SiteFooter() {
             Tempat belajar bahasa dunia dari bahasa Indonesia. Progres Anda disimpan di perangkat ini saja, tanpa akun.
           </p>
           <p className="tiny">
-            Suara memakai rekaman penutur asli dari Wikimedia Commons (Lingua Libre) bila tersedia, selain itu suara bawaan perangkat. Video
+            Suara memakai rekaman penutur asli dari Wikimedia Commons (Lingua Libre) dan Tatoeba bila tersedia, selain itu suara bawaan perangkat. Video
             milik kreatornya masing-masing dan diputar dari YouTube. Tutur bisa dipasang sebagai aplikasi dan dipakai offline.
           </p>
           <p className="tiny">Pemandu Mao: This content uses sample data owned and copyrighted by Live2D Inc.</p>
