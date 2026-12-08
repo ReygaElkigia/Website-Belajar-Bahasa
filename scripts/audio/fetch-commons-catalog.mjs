@@ -1,0 +1,328 @@
+// Lengkapi rekaman penutur asli dengan mendata SEMUA berkas pelafalan suatu
+// bahasa di Wikimedia Commons, lalu mencocokkannya dengan kosakata Tutur.
+//
+// fetch-native-audio.mjs hanya mengecek 8 perekam Lingua Libre teratas. Untuk
+// bahasa yang perekamnya banyak tetapi masing-masing sedikit (Rusia, Arab,
+// Korea, Thai) itu meninggalkan banyak kata tanpa rekaman. Skrip ini:
+// 1. Mendata isi kategori pelafalan (Lingua Libre dan berkas gaya Wiktionary
+//    seperti "Ru-слово.ogg"), disimpan di .tmp/commons-<slug>.json.
+// 2. Mencocokkan kata (tanpa tanda tekanan Rusia, ё=е, tanpa harakat Arab).
+// 3. Mengambil URL, perekam, dan lisensi berkas terpilih, lalu menambahkannya
+//    ke hasil fetch-native-audio.mjs (rekaman yang sudah ada tidak diganti).
+//
+// Pemakaian: node scripts/audio/fetch-commons-catalog.mjs <hasil-fetch.json> [slug ...]
+// lalu jalankan build-audio-index.mjs seperti biasa.
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..", "..");
+const [OUT, ...only] = process.argv.slice(2);
+if (!OUT) throw new Error("Pemakaian: node fetch-commons-catalog.mjs <hasil-fetch.json> [slug ...]");
+
+const API = "https://commons.wikimedia.org/w/api.php";
+const UA = "TuturBuild/1.0 (educational language-learning site; build script)";
+const DELAY = 3000;
+const AUDIO = /\.(wav|ogg|oga|opus|mp3|flac)$/i;
+
+/**
+ * Kategori per bahasa, urut dari yang paling diutamakan. "ll" = berkas Lingua
+ * Libre ("LL-Qxx (kode)-Perekam-kata.wav"); "wikt" = "Awalan-kata.ogg".
+ * "script": berkas berhuruf Latin ("Th-nguu.ogg") dicari katanya di deskripsi
+ * berkas ('Pronunciation of word "งู (nguu)"').
+ */
+const SOURCES = {
+  rusia: [
+    { cat: "Lingua Libre pronunciation-rus", kind: "ll" },
+    { cat: "Russian pronunciation", kind: "wikt", prefix: "Ru-" },
+  ],
+  arab: [
+    { cat: "Lingua Libre pronunciation-ara", kind: "ll" },
+    { cat: "Arabic pronunciation", kind: "wikt", prefix: "Ar-" },
+  ],
+  korea: [
+    { cat: "Lingua Libre pronunciation-kor", kind: "ll" },
+    { cat: "Pronunciation of Korean words", kind: "wikt", prefix: "Ko-" },
+    { cat: "Korean pronunciation", kind: "wikt", prefix: "Ko-" },
+  ],
+  thai: [
+    { cat: "Lingua Libre pronunciation-tha", kind: "ll" },
+    { cat: "Thai pronunciation", kind: "wikt", prefix: "Th-", script: /[฀-๿]+/g },
+  ],
+};
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function api(params) {
+  const form = new URLSearchParams({ ...params, format: "json", formatversion: "2", maxlag: "5" });
+  for (let attempt = 0; attempt < 6; attempt++) {
+    try {
+      const res = await fetch(API, { method: "POST", body: form, headers: { "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded" } });
+      const text = await res.text();
+      if (res.status === 429 || res.status >= 500 || !text.startsWith("{")) throw new Error(`HTTP ${res.status}`);
+      const body = JSON.parse(text);
+      if (body.error?.code === "maxlag") throw new Error("maxlag");
+      await sleep(DELAY);
+      return body;
+    } catch (e) {
+      const wait = 30_000 * (attempt + 1);
+      console.log(`  ulang dalam ${wait / 1000}s (${String(e.message).slice(0, 80)})`);
+      await sleep(wait);
+    }
+  }
+  throw new Error("API gagal berulang kali");
+}
+
+/** Semua judul berkas audio dalam satu kategori (tanpa subkategori). */
+async function listCategory(cat) {
+  const titles = [];
+  let cont = {};
+  for (;;) {
+    const d = await api({ action: "query", list: "categorymembers", cmtitle: `Category:${cat}`, cmtype: "file", cmlimit: "500", ...cont });
+    for (const m of d.query?.categorymembers ?? []) if (AUDIO.test(m.title)) titles.push(m.title.replace(/^File:/, ""));
+    if (!d.continue) break;
+    cont = d.continue;
+    if (titles.length % 5000 < 500) console.log(`  ${cat}: ${titles.length}…`);
+  }
+  return titles;
+}
+
+async function catalog(slug) {
+  const file = path.join(ROOT, ".tmp", `commons-${slug}.json`);
+  const have = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+  for (const { cat } of SOURCES[slug]) {
+    if (have[cat]) continue;
+    console.log(`  mendata ${cat}`);
+    have[cat] = await listCategory(cat);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, JSON.stringify(have));
+    console.log(`  ${cat}: ${have[cat].length} berkas`);
+  }
+  for (const src of SOURCES[slug]) {
+    const key = `${src.cat}#deskripsi`;
+    if (!src.script || have[key]) continue;
+    const latin = have[src.cat].filter((t) => t.startsWith(src.prefix) && !new RegExp(src.script.source).test(t));
+    have[key] = await descriptions(latin);
+    fs.writeFileSync(file, JSON.stringify(have));
+  }
+  return have;
+}
+
+/** Bentuk pembanding: tanpa tanda tekanan, ё=е, tanpa harakat, tanpa tanda baca. */
+function norm(s) {
+  return s
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/_/g, " ")
+    .replace(/[̀́]/g, "")
+    .replace(/ё/g, "е")
+    .replace(/[ً-ْٰـ]/g, "")
+    .replace(/[.,!?¿¡;:"'«»“”„()…]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** Kata yang diucapkan dalam satu berkas (bisa lebih dari satu untuk homofon). */
+function spoken(title, src, desc) {
+  const base = title.replace(AUDIO, "");
+  if (src.kind === "ll") {
+    // LL-Q7737 (rus)-Perekam-kata
+    const m = /^LL-Q\d+ \([a-z]+\)-([^-]+)-(.+)$/.exec(base);
+    return m ? [{ speaker: m[1], word: m[2] }] : [];
+  }
+  if (!base.startsWith(src.prefix)) return [];
+  // Ru-слово, Ru-слово-2, Ru-слово (2)
+  const word = base.slice(src.prefix.length).replace(/(-\d+| \(\d+\))$/, "");
+  if (!src.script || new RegExp(src.script.source).test(word)) return [{ speaker: "", word }];
+  // Nama berhuruf Latin: ambil kata dari deskripsi 'Pronunciation of word ...'.
+  // Lebih dari satu kata hanya diterima untuk homofon ("ถ้า" or "ท่า"), bukan frasa gabungan.
+  const text = desc?.[title] ?? "";
+  if (!/^Pronunciation of (the )?word/i.test(text)) return [];
+  const found = text.match(src.script) ?? [];
+  if (found.length !== 1 && !/ or /.test(text)) return [];
+  return found.map((w) => ({ speaker: "", word: w }));
+}
+
+/** Deskripsi berkas (teks polos) untuk judul-judul yang diberikan. */
+async function descriptions(titles) {
+  const out = {};
+  for (let i = 0; i < titles.length; i += 50) {
+    const d = await api({
+      action: "query",
+      titles: titles.slice(i, i + 50).map((t) => "File:" + t).join("|"),
+      prop: "imageinfo",
+      iiprop: "extmetadata",
+      iiextmetadatafilter: "ImageDescription",
+    });
+    for (const p of d.query?.pages ?? []) {
+      const v = p.imageinfo?.[0]?.extmetadata?.ImageDescription?.value ?? "";
+      out[p.title.replace(/^File:/, "")] = v.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    }
+  }
+  return out;
+}
+
+/** Kosakata: baris "kunci | kata | romanisasi | catatan". */
+function vocab(slug) {
+  const src = fs.readFileSync(path.join(ROOT, "src", "data", "languages", `${slug}.ts`), "utf8");
+  const block = src.split("vocab: `")[1].split("`")[0];
+  const out = {};
+  for (const raw of block.trim().split(/\r?\n/)) {
+    const parts = raw.split("|").map((s) => s.trim());
+    if (parts.length < 2 || !parts[0] || parts[0].startsWith("#")) continue;
+    out[parts[0]] = { word: parts[1], roman: (parts[2] ?? "").split(" / ")[0] };
+  }
+  return out;
+}
+
+const hasHarakat = (s) => /[ً-ْ]/.test(s);
+/** Berkas Arab dianggap berharakat bila ada fathah, dammah, atau kasrah. */
+const vocalized = (s) => /[َ-ِ]/.test(s);
+const VOWEL = { "َ": "a", "ُ": "u", "ِ": "i", "ً": "a", "ٌ": "u", "ٍ": "i" };
+/** Urutan vokal pendek dari tulisan Arab berharakat: "شُكْرًا" -> "ua". */
+const arabicVowels = (s) => [...s].map((ch) => VOWEL[ch] ?? "").join("");
+/** Urutan vokal dari romanisasi: "shukran" -> "ua", "ṣadīq" -> "ai". */
+const romanVowels = (r) => r.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^aiueo]/g, "");
+/** Huruf Rusia tanpa tanda tekanan, ё tetap. */
+const ruPlain = (s) => s.normalize("NFD").replace(/[̀́]/g, "").normalize("NFC").toLowerCase();
+
+/** Apakah rekaman c benar-benar mengucapkan kata f (dengan romanisasi roman)? */
+function sameWord(slug, f, roman, c) {
+  // Potongan akhiran/awalan ("ـهم") bukan kata yang berdiri sendiri.
+  if (/ـ/.test(c.word) || /^-|-$/.test(c.word)) return false;
+  // все (semua) bukan всё (segalanya); зелёный boleh direkam sebagai зеленый.
+  if (slug === "rusia" && ruPlain(c.word).includes("ё") && !ruPlain(f).includes("ё")) return false;
+  if (slug === "arab") {
+    if (vocalized(c.word)) {
+      // Vokal dan syaddah harus sesuai romanisasi: صَدَقَ (ṣadaqa) bukan صدّق (ṣaddaqa).
+      const plain = roman.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      const doubled = (plain.match(/([^aiueo\W])\1/g) ?? []).length;
+      const shadda = (c.word.match(/ّ/g) ?? []).length;
+      return !!roman && arabicVowels(c.word) === romanVowels(roman) && doubled === shadda;
+    }
+    // Berkas tanpa harakat hanya untuk kosakata yang juga tanpa harakat.
+    return !hasHarakat(f);
+  }
+  return true;
+}
+
+async function fileInfo(titles) {
+  const info = {};
+  for (let i = 0; i < titles.length; i += 50) {
+    const d = await api({
+      action: "query",
+      titles: titles.slice(i, i + 50).map((t) => "File:" + t).join("|"),
+      prop: "imageinfo",
+      iiprop: "url|extmetadata",
+      iiextmetadatafilter: "Artist|Credit|ImageDescription|LicenseShortName|LicenseUrl",
+    });
+    for (const p of d.query?.pages ?? []) {
+      const ii = p.imageinfo?.[0] ?? {};
+      const meta = ii.extmetadata ?? {};
+      info[p.title.replace(/^File:/, "")] = {
+        url: ii.url,
+        page: ii.descriptionurl,
+        artist: author(meta.Artist?.value) || author(meta.Credit?.value) || author(meta.ImageDescription?.value, true),
+        license: meta.LicenseShortName?.value ?? "",
+        licenseUrl: meta.LicenseUrl?.value ?? "",
+      };
+    }
+  }
+  // Sebagian berkas lama tidak punya metadata penulis yang terbaca mesin;
+  // atribusinya hanya tertulis di halaman berkas.
+  const blank = Object.keys(info).filter((t) => !info[t].artist);
+  for (let i = 0; i < blank.length; i += 50) {
+    const d = await api({
+      action: "query",
+      titles: blank.slice(i, i + 50).map((t) => "File:" + t).join("|"),
+      prop: "revisions",
+      rvprop: "content",
+      rvslots: "main",
+    });
+    for (const p of d.query?.pages ?? []) {
+      const text = String(p.revisions?.[0]?.slots?.main?.content ?? "").replace(/\[\[[^\]|]*\|([^\]]+)\]\]/g, "$1");
+      const t = p.title.replace(/^File:/, "");
+      if (info[t]) info[t].artist = author(text, true);
+    }
+  }
+  return info;
+}
+
+const plain = (v) => String(v ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+
+/**
+ * Nama penulis dari teks metadata. Berkas Shtooka menulis atribusinya sebagai
+ * "Audio sample provided by The Shtooka Project."; ambil nama proyeknya saja.
+ * onlyBy: teks bebas (deskripsi, isi halaman) hanya dipakai bila memuat "provided by".
+ */
+function author(v, onlyBy = false) {
+  const text = plain(v);
+  const m = /provided by\s*(.+?)\s*(?:\.(?=\s|$|\{\{)|\{\{|==|$)/i.exec(text);
+  if (m) return m[1].trim();
+  // "The Shtooka Project." -> tanpa titik; inisial seperti "Patsagorn Y." tetap.
+  return onlyBy ? "" : text.replace(/(\S{3,})\.$/, "$1");
+}
+
+const FREE = /^(CC0|CC BY|CC-BY|Public domain|PD)/i;
+
+const result = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : {};
+for (const slug of Object.keys(SOURCES)) {
+  if (only.length && !only.includes(slug)) continue;
+  console.log(`== ${slug}`);
+  const cats = await catalog(slug);
+  const words = vocab(slug);
+  const prev = result[slug] ?? {};
+
+  // Indeks kata -> kandidat, urut: sumber lebih awal, lalu perekam lebih produktif.
+  const index = new Map();
+  for (const src of SOURCES[slug]) {
+    const files = cats[src.cat] ?? [];
+    const per = new Map();
+    const desc = cats[`${src.cat}#deskripsi`];
+    const parsed = files.flatMap((t) => spoken(t, src, desc).map((s) => [t, s]));
+    for (const [, s] of parsed) per.set(s.speaker, (per.get(s.speaker) ?? 0) + 1);
+    parsed.sort((a, b) => (per.get(b[1].speaker) ?? 0) - (per.get(a[1].speaker) ?? 0));
+    for (const [title, s] of parsed) {
+      const k = norm(s.word);
+      if (!k) continue;
+      if (!index.has(k)) index.set(k, []);
+      if (!index.get(k).some((c) => c.title === title)) index.get(k).push({ title, word: s.word });
+    }
+  }
+
+  const chosen = {};
+  let kept = 0;
+  for (const [key, { word: full, roman }] of Object.entries(words)) {
+    if (prev[key]?.url) {
+      kept++;
+      continue;
+    }
+    // Hanya bentuk pertama: tombol dengar memutar "A / B" sebagai A.
+    const first = full.split(" / ")[0].trim();
+    const forms = [first, first.replace(/\s*\(.*?\)\s*/g, " ").trim()].filter(Boolean);
+    for (const f of new Set(forms)) {
+      const cands = (index.get(norm(f)) ?? [])
+        .filter((c) => sameWord(slug, f, roman, c))
+        // Ucapan datar ("да") lebih cocok daripada seruan ("да!").
+        .sort((a, b) => Number(/[!?]/.test(a.word)) - Number(/[!?]/.test(b.word)));
+      if (cands.length) {
+        chosen[key] = cands[0];
+        break;
+      }
+    }
+  }
+  const info = await fileInfo(Object.values(chosen).map((c) => c.title));
+  const out = { ...prev };
+  let added = 0;
+  for (const [key, c] of Object.entries(chosen)) {
+    const meta = info[c.title];
+    if (!meta?.url || !FREE.test(meta.license)) continue;
+    out[key] = { file: c.title, word: c.word, ...meta };
+    added++;
+  }
+  out._done = true;
+  result[slug] = out;
+  fs.writeFileSync(OUT, JSON.stringify(result, null, 1));
+  const total = Object.keys(out).filter((k) => !k.startsWith("_")).length;
+  console.log(`  ${slug}: ${kept} lama + ${added} baru = ${total} dari ${Object.keys(words).length} kata`);
+}
+console.log("SELESAI");

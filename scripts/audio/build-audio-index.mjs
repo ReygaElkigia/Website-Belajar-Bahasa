@@ -27,7 +27,10 @@ function language(slug) {
 
 const outDir = path.join(ROOT, "public", "audio");
 fs.mkdirSync(outDir, { recursive: true });
-const credits = {};
+// Bahasa yang tidak ada di hasil-fetch dibiarkan seperti sebelumnya, sehingga
+// satu bahasa bisa dibangun ulang tanpa menyentuh yang lain.
+const creditsFile = path.join(ROOT, "src", "data", "audio-credits.json");
+const credits = fs.existsSync(creditsFile) ? JSON.parse(fs.readFileSync(creditsFile, "utf8")) : {};
 let total = 0;
 
 for (const [slug, entries] of Object.entries(raw)) {
@@ -54,5 +57,5 @@ for (const [slug, entries] of Object.entries(raw)) {
   console.log(`${slug.padEnd(9)} ${tts.padEnd(6)} ${String(Object.keys(cred).length).padStart(3)} rekaman`);
 }
 
-fs.writeFileSync(path.join(ROOT, "src", "data", "audio-credits.json"), JSON.stringify(credits, null, 1));
-console.log(`total ${total} rekaman`);
+fs.writeFileSync(creditsFile, JSON.stringify(credits, null, 1));
+console.log(`total ${total} rekaman dibangun ulang`);

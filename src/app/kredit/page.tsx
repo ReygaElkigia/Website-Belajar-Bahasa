@@ -31,7 +31,7 @@ export default function CreditsPage() {
             <h2 style={{ marginBottom: 8 }}>Rekaman penutur asli</h2>
             <p className="muted" style={{ marginBottom: 20 }}>
               {total > 0
-                ? `${total} rekaman kata berasal dari proyek Lingua Libre dan disimpan di Wikimedia Commons. Setiap rekaman tetap milik perekamnya dan dipakai sesuai lisensinya (umumnya CC BY-SA 4.0). Kata tanpa rekaman dibacakan oleh suara perangkat Anda.`
+                ? `${total} rekaman kata berasal dari Wikimedia Commons, terutama proyek Lingua Libre dan berkas pelafalan Wiktionary. Setiap rekaman tetap milik perekamnya dan dipakai sesuai lisensinya (umumnya CC BY-SA 4.0). Kata tanpa rekaman dibacakan oleh suara perangkat Anda.`
                 : "Rekaman penutur asli sedang dikumpulkan dari proyek Lingua Libre. Untuk sementara, semua kata dibacakan oleh suara perangkat Anda."}
             </p>
             {/* Tabel lengkap per bahasa ada di /kredit/<bahasa>/ agar halaman ini tetap ringan. */}

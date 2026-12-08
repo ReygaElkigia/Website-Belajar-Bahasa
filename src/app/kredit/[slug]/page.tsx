@@ -50,7 +50,7 @@ export default async function LanguageCreditsPage({ params }: { params: Params }
             <Flag slug={l.slug} size={28} /> Rekaman bahasa {l.name}
           </h1>
           <p className="lead">
-            {rows.length} rekaman dari proyek Lingua Libre, disimpan di Wikimedia Commons. Setiap rekaman tetap milik
+            {rows.length} rekaman dari Wikimedia Commons: proyek Lingua Libre dan berkas pelafalan Wiktionary. Setiap rekaman tetap milik
             perekamnya dan dipakai sesuai lisensi yang tertulis di bawah.
           </p>
         </div>
