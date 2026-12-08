@@ -12,7 +12,7 @@ Situs belajar bahasa dunia dari bahasa Indonesia: huruf, kosakata bersuara, fras
 - **Tata bahasa dan latihannya**: 27–29 topik per bahasa dari A1 sampai C2 (331 topik), masing-masing dengan catatan, contoh bersuara, dan 6 soal latihan (isian, pilih kalimat yang benar, susun kalimat). Total 1.986 soal.
 - **Kamus**: cari dalam bahasa apa pun (aksara asli atau romanisasi); setiap entri menampilkan 12 bahasa sekaligus. Kata di luar kamus diterjemahkan online (MyMemory) ke 40 bahasa.
 - **Video**: video YouTube pilihan per bahasa, dimuat hanya saat diputar.
-- **Latihan ujian resmi**: 14 ujian (IELTS, PTE, TOEFL iBT 2026, JLPT N5, TOPIK I, HSK 1, TOAFL, Goethe A1, DELF A1, DELE A1, ТРКИ, CILS A1, CU-TFL, Hindi A1). Info format bersumber dari situs penyelenggara resmi (tautan di tiap halaman); soal latihan ditulis sendiri meniru jenis tugas aslinya (True/False/Not Given, Re-order Paragraphs, Write from Dictation, soal ★ JLPT, i'rab TOAFL, dan lainnya). Data ada di `src/data/exams/`.
+- **Latihan ujian resmi**: 59 ujian untuk 12 bahasa, dari level dasar sampai mahir: IELTS, PTE, TOEFL iBT 2026, JLPT N5–N1, TOPIK I–II, HSK 1 sampai 7-9, TOAFL dan CIMA A2–C1 (Arab), Goethe A1–C2, DELF/DALF A1–C2, DELE A1–C2, ТРКИ, CILS, CU-TFL Novice–Superior (Thai), dan latihan Hindi A1–C1 yang merujuk program Kendriya Hindi Sansthan. Info format bersumber dari situs penyelenggara resmi (tautan di tiap halaman); soal latihan ditulis sendiri meniru jenis tugas aslinya (True/False/Not Given, Re-order Paragraphs, Write from Dictation, soal ★ JLPT, i'rab TOAFL, pilihan ganda 3 opsi CIMA, dan lainnya). Data ada di `src/data/exams/`.
 - **Kartu hafalan**: sistem Leitner 5 kotak; progres, runtunan hari, dan skor tersimpan di `localStorage`, tanpa akun.
 - **Kalimat nyata**: sekitar 3.000 kalimat asli dari [Tatoeba](https://tatoeba.org) beserta terjemahan bahasa Indonesia, dipilih per unit sesuai kosakatanya. Tampil di setiap halaman unit dan punya halaman latihan sendiri (`/bahasa/<slug>/kalimat/`: susun kalimat dan dengar lalu pilih arti). Lihat [Kalimat nyata dari Tatoeba](#kalimat-nyata-dari-tatoeba).
 
@@ -126,6 +126,12 @@ Hasil `out/` adalah HTML statis yang bisa diunggah ke GitHub Pages, Netlify, Ver
 - `src/data/readings.ts` dan `readingTexts.ts`: cerita bertingkat (kalimat Indonesia dan soal di file pertama, teks tiap bahasa di file kedua). Cerita A1–B2 tambahan ada di `readingsBasic.ts` dan `readingTextsBasic/<bahasa>.ts`; periksa dengan `node scripts/check-readings.mjs`.
 - `src/data/grammarB1.ts`: catatan tata bahasa A2–B1.
 - `src/data/grammarDrills/<bahasa>.ts`: topik tambahan A1–A2 dan soal latihan tata bahasa, satu baris per soal (format di `parse.ts`). Periksa dengan `node scripts/check-grammar.mjs`.
+- `src/data/exams/`: ujian per keluarga (level lanjutan didaftarkan di peta `after` pada `index.ts`). Periksa kunci jawaban, opsi kembar, dan batas kata model jawaban dengan:
+
+  ```bash
+  npx tsc src/data/exams/index.ts --outDir .tmp/exams --rootDir src --module commonjs --target es2022 --skipLibCheck --esModuleInterop --ignoreConfig
+  node scripts/check-exams.mjs            # atau awalan id: cima cu-tfl hindi
+  ```
 - `src/data/media.ts`: adegan, ungkapan, dan klip resmi untuk halaman Tonton.
 - `src/data/languages/*.ts`: satu berkas per bahasa, dalam format baris `kunci | kata | romanisasi | catatan` agar mudah diperiksa penutur asli.
 - `src/app/`: halaman (Next.js App Router, ekspor statis).
