@@ -9,6 +9,9 @@ import { goetheHigher } from "./goethe";
 import { delfHigher } from "./delf";
 import { deleHigher } from "./dele";
 import { cilsHigher, torflHigher } from "./torflcils";
+import { cimaHigher } from "./cima";
+import { cutflHigher } from "./cutflLevels";
+import { hindiHigher } from "./hindiLevels";
 import { EXTRA_1 } from "./extra1";
 import { EXTRA_2 } from "./extra2";
 import { EXTRA_3 } from "./extra3";
@@ -29,6 +32,9 @@ const after: Record<string, Exam[]> = {
   "dele-a1": deleHigher,
   "trki-teu": torflHigher,
   "cils-a1": cilsHigher,
+  toafl: cimaHigher,
+  "cu-tfl": cutflHigher,
+  "hindi-a1": hindiHigher,
 };
 const withLevels = (list: Exam[]) => list.flatMap((e) => [e, ...(after[e.id] ?? [])]);
 

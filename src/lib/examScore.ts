@@ -71,7 +71,18 @@ export function scoreOrder(order: string[], correct: string[]) {
 export function countWords(s: string) {
   const t = s.trim();
   if (!t) return 0;
+  // Bahasa Thai tidak memakai spasi antarkata (spasi hanya pemisah frasa),
+  // jadi kata dipenggal dengan kamus bawaan peramban.
+  if (/[฀-๿]/.test(t)) {
+    if (typeof Intl !== "undefined" && "Segmenter" in Intl) {
+      let n = 0;
+      for (const seg of new Intl.Segmenter("th", { granularity: "word" }).segment(t)) if (seg.isWordLike) n++;
+      return n;
+    }
+    // Peramban lama: rata-rata kata Thai sekitar 4 aksara.
+    return Math.round([...t.replace(/\s/g, "")].length / 4);
+  }
   // Aksara tanpa spasi dihitung per karakter, sebagaimana ujian JLPT/HSK menghitung panjang teks.
-  if (!/\s/.test(t) && /[぀-鿿฀-๿]/.test(t)) return [...t.replace(/[。、！？]/g, "")].length;
+  if (!/\s/.test(t) && /[぀-鿿]/.test(t)) return [...t.replace(/[。、！？]/g, "")].length;
   return t.split(/\s+/).length;
 }
