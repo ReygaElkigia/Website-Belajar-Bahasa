@@ -34923,6 +34923,118 @@
    "artist": "Alifshinobi",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "halo": {
+   "word": "สวัสดี!",
+   "file": "Tatoeba #7784257",
+   "page": "https://tatoeba.org/sentences/show/7784257",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "malam": {
+   "word": "ราตรีสวัสดิ์",
+   "file": "Tatoeba #8676109",
+   "page": "https://tatoeba.org/sentences/show/8676109",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dadah": {
+   "word": "ลาก่อน!",
+   "file": "Tatoeba #7878404",
+   "page": "https://tatoeba.org/sentences/show/7878404",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pergi": {
+   "word": "ไป",
+   "file": "Tatoeba #7784347",
+   "page": "https://tatoeba.org/sentences/show/7784347",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "siang": {
+   "word": "สวัสดี!",
+   "file": "Tatoeba #7784257",
+   "page": "https://tatoeba.org/sentences/show/7784257",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "selamatdatang": {
+   "word": "ยินดีต้อนรับ",
+   "file": "Tatoeba #7878427",
+   "page": "https://tatoeba.org/sentences/show/7878427",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "selamattidur": {
+   "word": "ราตรีสวัสดิ์",
+   "file": "Tatoeba #8676109",
+   "page": "https://tatoeba.org/sentences/show/8676109",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "siapa": {
+   "word": "ใคร?",
+   "file": "Tatoeba #7878433",
+   "page": "https://tatoeba.org/sentences/show/7878433",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "istirahat": {
+   "word": "พักผ่อน",
+   "file": "Tatoeba #7784253",
+   "page": "https://tatoeba.org/sentences/show/7784253",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "bangun": {
+   "word": "ตื่น",
+   "file": "Tatoeba #7784297",
+   "page": "https://tatoeba.org/sentences/show/7784297",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "mandi": {
+   "word": "อาบน้ำ",
+   "file": "Tatoeba #7766180",
+   "page": "https://tatoeba.org/sentences/show/7766180",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "mencuci": {
+   "word": "ล้าง",
+   "file": "Tatoeba #7784311",
+   "page": "https://tatoeba.org/sentences/show/7784311",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "mendengarkan": {
+   "word": "ฟัง",
+   "file": "Tatoeba #7784290",
+   "page": "https://tatoeba.org/sentences/show/7784290",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "berlari": {
+   "word": "วิ่ง",
+   "file": "Tatoeba #8676110",
+   "page": "https://tatoeba.org/sentences/show/8676110",
+   "artist": "ThaiVoice",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   }
  },
  "hindi": {
@@ -36923,6 +37035,126 @@
    "file": "LL-Q1568 (hin)-Mauryaar-पुस्तकालय.wav",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%AA%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A4%AF.wav",
    "artist": "Mauryaar",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "teman": {
+   "word": "दोस्त",
+   "file": "LL-Q1568 (hin)-Sriveenkat-दोस्त.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4.wav",
+   "artist": "Sriveenkat",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sepuluh": {
+   "word": "दस",
+   "file": "Hi-दस.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:Hi-%E0%A4%A6%E0%A4%B8.wav",
+   "artist": "Aryaman Arora",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "besok": {
+   "word": "कल",
+   "file": "LL-Q1568 (hin)-QueerEcofeminist-कल.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%95%E0%A4%B2.wav",
+   "artist": "QueerEcofeminist",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hotel": {
+   "word": "होटल",
+   "file": "LL-Q1568 (hin)-SHUBHAM KR SONI-होटल.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%B9%E0%A5%8B%E0%A4%9F%E0%A4%B2.wav",
+   "artist": "SHUBHAM KR SONI",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "toko": {
+   "word": "दुकान",
+   "file": "LL-Q1568 (hin)-SHUBHAM KR SONI-दुकान.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8.wav",
+   "artist": "SHUBHAM KR SONI",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mobil": {
+   "word": "गाड़ी",
+   "file": "LL-Q1568 (hin)-Sriveenkat-गाड़ी.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%97%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80.wav",
+   "artist": "Sriveenkat",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "membaca": {
+   "word": "पढ़ना",
+   "file": "LL-Q1568 (hin)-SHUBHAM KR SONI-पढ़ना.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%AA%E0%A4%A2%E0%A4%BC%E0%A4%A8%E0%A4%BE.wav",
+   "artist": "SHUBHAM KR SONI",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "menulis": {
+   "word": "लिखना",
+   "file": "LL-Q1568 (hin)-Sriveenkat-लिखना.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%B2%E0%A4%BF%E0%A4%96%E0%A4%A8%E0%A4%BE.wav",
+   "artist": "Sriveenkat",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "khawatir": {
+   "word": "चिंतित",
+   "file": "LL-Q1568 (hin)-Bhuvanaalla-चिंतित.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Bhuvanaalla-%E0%A4%9A%E0%A4%BF%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%A4.wav",
+   "artist": "Bhuvanaalla",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "gaji": {
+   "word": "वेतन",
+   "file": "LL-Q1568 (hin)-Bhuvanaalla-वेतन.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Bhuvanaalla-%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%A8.wav",
+   "artist": "Bhuvanaalla",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "tanggungjawab": {
+   "word": "ज़िम्मेदारी",
+   "file": "LL-Q1568 (hin)-Bhuvanaalla-ज़िम्मेदारी.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Bhuvanaalla-%E0%A4%9C%E0%A4%BC%E0%A4%BF%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%80.wav",
+   "artist": "Bhuvanaalla",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mengerti": {
+   "word": "समझना",
+   "file": "LL-Q1568 (hin)-SHUBHAM KR SONI-समझना.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%B8%E0%A4%AE%E0%A4%9D%E0%A4%A8%E0%A4%BE.wav",
+   "artist": "SHUBHAM KR SONI",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sore": {
+   "word": "शाम",
+   "file": "Hi-शाम.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:Hi-%E0%A4%B6%E0%A4%BE%E0%A4%AE.wav",
+   "artist": "Aryaman Arora",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "barat": {
+   "word": "पश्चिम",
+   "file": "LL-Q1568 (hin)-SHUBHAM KR SONI-पश्चिम.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%AA%E0%A4%B6%E0%A5%8D%E0%A4%9A%E0%A4%BF%E0%A4%AE.wav",
+   "artist": "SHUBHAM KR SONI",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ukuran": {
+   "word": "आकार",
+   "file": "LL-Q1568 (hin)-Bhuvanaalla-आकार.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Bhuvanaalla-%E0%A4%86%E0%A4%95%E0%A4%BE%E0%A4%B0.wav",
+   "artist": "Bhuvanaalla",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }

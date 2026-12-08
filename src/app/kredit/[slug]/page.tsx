@@ -34,6 +34,7 @@ export default async function LanguageCreditsPage({ params }: { params: Params }
   if (!l) notFound();
   const rows = Object.entries(creditsFor(l.slug));
   if (!rows.length) notFound();
+  const tatoeba = rows.filter(([, c]) => c.page.startsWith("https://tatoeba.org/")).length;
 
   return (
     <>
@@ -50,8 +51,10 @@ export default async function LanguageCreditsPage({ params }: { params: Params }
             <Flag slug={l.slug} size={28} /> Rekaman bahasa {l.name}
           </h1>
           <p className="lead">
-            {rows.length} rekaman dari Wikimedia Commons: proyek Lingua Libre dan berkas pelafalan Wiktionary. Setiap rekaman tetap milik
-            perekamnya dan dipakai sesuai lisensi yang tertulis di bawah.
+            {tatoeba
+              ? `${rows.length} rekaman: ${rows.length - tatoeba} dari Wikimedia Commons (proyek Lingua Libre dan berkas pelafalan Wiktionary) dan ${tatoeba} dari kalimat beraudio Tatoeba.`
+              : `${rows.length} rekaman dari Wikimedia Commons: proyek Lingua Libre dan berkas pelafalan Wiktionary.`}{" "}
+            Setiap rekaman tetap milik perekamnya dan dipakai sesuai lisensi yang tertulis di bawah.
           </p>
         </div>
       </PageHero>
