@@ -5,7 +5,8 @@
 // bahasa yang perekamnya banyak tetapi masing-masing sedikit (Rusia, Arab,
 // Korea, Thai) itu meninggalkan banyak kata tanpa rekaman. Skrip ini:
 // 1. Mendata isi kategori pelafalan (Lingua Libre dan berkas gaya Wiktionary
-//    seperti "Ru-слово.ogg"), disimpan di .tmp/commons-<slug>.json.
+//    seperti "Ru-слово.ogg"), ditambah berkas berawalan tertentu yang tidak
+//    masuk kategori ("prefix:Ko-"), disimpan di .tmp/commons-<slug>.json.
 // 2. Mencocokkan kata (tanpa tanda tekanan Rusia, ё=е, tanpa harakat Arab).
 // 3. Mengambil URL, perekam, dan lisensi berkas terpilih, lalu menambahkannya
 //    ke hasil fetch-native-audio.mjs (rekaman yang sudah ada tidak diganti).
@@ -43,6 +44,8 @@ const SOURCES = {
     { cat: "Lingua Libre pronunciation-kor", kind: "ll" },
     { cat: "Pronunciation of Korean words", kind: "wikt", prefix: "Ko-" },
     { cat: "Korean pronunciation", kind: "wikt", prefix: "Ko-" },
+    // Ratusan berkas "Ko-kata.ogg" tidak masuk kategori mana pun; didata dari awalan namanya.
+    { cat: "prefix:Ko-", kind: "wikt", prefix: "Ko-" },
   ],
   thai: [
     { cat: "Lingua Libre pronunciation-tha", kind: "ll" },
@@ -78,13 +81,19 @@ async function api(params) {
   throw new Error("API gagal berulang kali");
 }
 
-/** Semua judul berkas audio dalam satu kategori (tanpa subkategori). */
+/**
+ * Semua judul berkas audio dalam satu kategori (tanpa subkategori), atau
+ * semua berkas yang namanya berawalan tertentu bila cat = "prefix:Ko-".
+ */
 async function listCategory(cat) {
   const titles = [];
   let cont = {};
+  const byPrefix = cat.startsWith("prefix:");
   for (;;) {
-    const d = await api({ action: "query", list: "categorymembers", cmtitle: `Category:${cat}`, cmtype: "file", cmlimit: "500", ...cont });
-    for (const m of d.query?.categorymembers ?? []) if (AUDIO.test(m.title)) titles.push(m.title.replace(/^File:/, ""));
+    const d = byPrefix
+      ? await api({ action: "query", list: "allpages", apnamespace: "6", apprefix: cat.slice(7), aplimit: "500", ...cont })
+      : await api({ action: "query", list: "categorymembers", cmtitle: `Category:${cat}`, cmtype: "file", cmlimit: "500", ...cont });
+    for (const m of d.query?.categorymembers ?? d.query?.allpages ?? []) if (AUDIO.test(m.title)) titles.push(m.title.replace(/^File:/, ""));
     if (!d.continue) break;
     cont = d.continue;
     if (titles.length % 5000 < 500) console.log(`  ${cat}: ${titles.length}…`);
@@ -213,21 +222,25 @@ function sameWord(slug, f, roman, c) {
 
 async function fileInfo(titles) {
   const info = {};
+  const uploader = {};
   for (let i = 0; i < titles.length; i += 50) {
     const d = await api({
       action: "query",
       titles: titles.slice(i, i + 50).map((t) => "File:" + t).join("|"),
       prop: "imageinfo",
-      iiprop: "url|extmetadata",
+      iiprop: "url|user|extmetadata",
       iiextmetadatafilter: "Artist|Credit|ImageDescription|LicenseShortName|LicenseUrl",
     });
     for (const p of d.query?.pages ?? []) {
       const ii = p.imageinfo?.[0] ?? {};
       const meta = ii.extmetadata ?? {};
+      const artist = author(meta.Artist?.value) || author(meta.Credit?.value) || author(meta.ImageDescription?.value, true);
+      uploader[p.title.replace(/^File:/, "")] = ii.user ?? "";
       info[p.title.replace(/^File:/, "")] = {
         url: ii.url,
         page: ii.descriptionurl,
-        artist: author(meta.Artist?.value) || author(meta.Credit?.value) || author(meta.ImageDescription?.value, true),
+        // Berkas {{self}} tanpa nama penulis: pengunggahnya adalah perekamnya.
+        artist: /^own work$/i.test(artist) ? ii.user ?? "" : artist,
         license: meta.LicenseShortName?.value ?? "",
         licenseUrl: meta.LicenseUrl?.value ?? "",
       };
@@ -247,7 +260,7 @@ async function fileInfo(titles) {
     for (const p of d.query?.pages ?? []) {
       const text = String(p.revisions?.[0]?.slots?.main?.content ?? "").replace(/\[\[[^\]|]*\|([^\]]+)\]\]/g, "$1");
       const t = p.title.replace(/^File:/, "");
-      if (info[t]) info[t].artist = author(text, true);
+      if (info[t]) info[t].artist = author(text, true) || (/\{\{\s*self\s*\|/i.test(text) ? uploader[t] : "");
     }
   }
   return info;

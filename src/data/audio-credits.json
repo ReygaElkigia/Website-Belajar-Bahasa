@@ -9115,6 +9115,574 @@
    "artist": "Amanda1970",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kamu": {
+   "word": "당신",
+   "file": "Ko-당신.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%8B%B9%EC%8B%A0.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nama": {
+   "word": "이름",
+   "file": "Ko-이름.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%B4%EB%A6%84.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "teman": {
+   "word": "친구",
+   "file": "Ko-친구.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%B9%9C%EA%B5%AC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "guru": {
+   "word": "선생님",
+   "file": "Ko-선생님.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%84%A0%EC%83%9D%EB%8B%98.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pelajar": {
+   "word": "학생",
+   "file": "Ko-학생.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%ED%95%99%EC%83%9D.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "negara": {
+   "word": "나라",
+   "file": "Ko-나라.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%82%98%EB%9D%BC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "satu": {
+   "word": "일",
+   "file": "Ko-일.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%BC.oga",
+   "artist": "த*உழவன்",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  "delapan": {
+   "word": "팔",
+   "file": "Ko-팔.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%ED%8C%94.ogg",
+   "artist": "Nichetas",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "anak": {
+   "word": "아이",
+   "file": "Ko-아이.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%95%84%EC%9D%B4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "air": {
+   "word": "물",
+   "file": "Ko-물.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%AC%BC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hariini": {
+   "word": "오늘",
+   "file": "Ko-오늘.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%98%A4%EB%8A%98.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sekarang": {
+   "word": "지금",
+   "file": "Ko-지금.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%A7%80%EA%B8%88.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jam": {
+   "word": "시간",
+   "file": "Ko-시간.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%8B%9C%EA%B0%84.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hari": {
+   "word": "날",
+   "file": "Ko-날.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%82%A0.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pagihari": {
+   "word": "아침",
+   "file": "Ko-아침.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%95%84%EC%B9%A8.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dimana": {
+   "word": "어디",
+   "file": "Ko-어디.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%96%B4%EB%94%94.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rumah": {
+   "word": "집",
+   "file": "Ko-집.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%A7%91.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "harga": {
+   "word": "가격",
+   "file": "Ko-가격.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B0%80%EA%B2%A9.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "uang": {
+   "word": "돈",
+   "file": "Ko-돈.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%8F%88.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toko": {
+   "word": "가게",
+   "file": "Ko-가게.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B0%80%EA%B2%8C.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ini": {
+   "word": "이것",
+   "file": "Ko-이것.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%B4%EA%B2%83.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "itu": {
+   "word": "그것",
+   "file": "Ko-그것.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B7%B8%EA%B2%83.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bus": {
+   "word": "버스",
+   "file": "Ko-버스.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%B2%84%EC%8A%A4.ogg",
+   "artist": "masterTOPIK",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "sepeda": {
+   "word": "자전거",
+   "file": "Ko-자전거.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9E%90%EC%A0%84%EA%B1%B0.ogg",
+   "artist": "masterTOPIK",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "jalan": {
+   "word": "길",
+   "file": "Ko-길.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B8%B8.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sekolah": {
+   "word": "학교",
+   "file": "Ko-학교.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%ED%95%99%EA%B5%90.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "film": {
+   "word": "영화",
+   "file": "Ko-영화.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%98%81%ED%99%94.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "olahraga": {
+   "word": "운동",
+   "file": "Ko-운동.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9A%B4%EB%8F%99.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "belum": {
+   "word": "아직",
+   "file": "Ko-아직.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%95%84%EC%A7%81.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kontrak": {
+   "word": "계약",
+   "file": "Ko-계약.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B3%84%EC%95%BD.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "iklan": {
+   "word": "광고",
+   "file": "Ko-광고.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B4%91%EA%B3%A0.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "melindungi": {
+   "word": "보호하다",
+   "file": "Ko-보호하다.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%B3%B4%ED%98%B8%ED%95%98%EB%8B%A4.oga",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "namun": {
+   "word": "그러나",
+   "file": "Ko-그러나.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B7%B8%EB%9F%AC%EB%82%98.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "olehkarena": {
+   "word": "따라서",
+   "file": "Ko-따라서.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%94%B0%EB%9D%BC%EC%84%9C.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "alasan": {
+   "word": "이유",
+   "file": "Ko-이유.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%B4%EC%9C%A0.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pasar": {
+   "word": "시장",
+   "file": "Ko-시장.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%8B%9C%EC%9E%A5.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "persaingan": {
+   "word": "경쟁",
+   "file": "Ko-경쟁.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B2%BD%EC%9F%81.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "penelitian": {
+   "word": "연구",
+   "file": "Ko-연구.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%97%B0%EA%B5%AC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "metode": {
+   "word": "방법",
+   "file": "Ko-방법.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%B0%A9%EB%B2%95.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemerintah": {
+   "word": "정부",
+   "file": "Ko-정부.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%A0%95%EB%B6%80.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemilu": {
+   "word": "선거",
+   "file": "Ko-선거.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%84%A0%EA%B1%B0.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "warganegara": {
+   "word": "국민",
+   "file": "Ko-국민.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B5%AD%EB%AF%BC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sastra": {
+   "word": "문학",
+   "file": "Ko-문학.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%AC%B8%ED%95%99.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "makna": {
+   "word": "의미",
+   "file": "Ko-의미.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%98%EB%AF%B8.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keberadaan": {
+   "word": "존재",
+   "file": "Ko-존재.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%A1%B4%EC%9E%AC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "perawat": {
+   "word": "간호사",
+   "file": "Ko-간호사.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B0%84%ED%98%B8%EC%82%AC.oga",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "baik": {
+   "word": "좋다",
+   "file": "Ko-좋다.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%A2%8B%EB%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tuan": {
+   "word": "선생님",
+   "file": "Ko-선생님.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%84%A0%EC%83%9D%EB%8B%98.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "orang": {
+   "word": "사람",
+   "file": "Ko-사람.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%82%AC%EB%9E%8C.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "putra": {
+   "word": "아들",
+   "file": "Ko-아들.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%95%84%EB%93%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pendek": {
+   "word": "작다",
+   "file": "Ko-작다.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9E%91%EB%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cantik": {
+   "word": "아름답다",
+   "file": "Ko-아름답다.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%95%84%EB%A6%84%EB%8B%B5%EB%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pernikahan": {
+   "word": "결혼식",
+   "file": "Ko-결혼식.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B2%B0%ED%98%BC%EC%8B%9D.oga",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sarapan": {
+   "word": "아침",
+   "file": "Ko-아침.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%95%84%EC%B9%A8.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menit": {
+   "word": "분",
+   "file": "Ko-분.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%B6%84.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pasarw": {
+   "word": "시장",
+   "file": "Ko-시장.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%8B%9C%EC%9E%A5.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kamar": {
+   "word": "방",
+   "file": "Ko-방.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%B0%A9.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kecil": {
+   "word": "작다",
+   "file": "Ko-작다.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9E%91%EB%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kursi": {
+   "word": "자리",
+   "file": "Ko-자리.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9E%90%EB%A6%AC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tubuh": {
+   "word": "몸",
+   "file": "Ko-몸.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%AA%B8.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wajah": {
+   "word": "얼굴",
+   "file": "Ko-얼굴.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%96%BC%EA%B5%B4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "langit": {
+   "word": "하늘",
+   "file": "Ko-하늘.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%ED%95%98%EB%8A%98.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bertemu": {
+   "word": "만나다",
+   "file": "Ko-만나다.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%A7%8C%EB%82%98%EB%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "buku": {
+   "word": "책",
+   "file": "Ko-책.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%B1%85.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "budayaw": {
+   "word": "문화",
+   "file": "Ko-문화.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%AC%B8%ED%99%94.oga",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "merasa": {
+   "word": "느끼다",
+   "file": "Ko-느끼다.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%8A%90%EB%81%BC%EB%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kisah": {
+   "word": "이야기",
+   "file": "Ko-이야기.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%B4%EC%95%BC%EA%B8%B0.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "segera": {
+   "word": "곧",
+   "file": "Ko-곧.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B3%A7.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kejadian": {
+   "word": "사건",
+   "file": "Ko-사건.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%82%AC%EA%B1%B4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "terjadi": {
+   "word": "생기다",
+   "file": "Ko-생기다.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%83%9D%EA%B8%B0%EB%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sejarah": {
+   "word": "역사",
+   "file": "Ko-역사.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%97%AD%EC%82%AC.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  },
  "mandarin": {
