@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { Download, Upload } from "lucide-react";
 
 /** Kunci yang tidak perlu dicadangkan: hanya cache yang bisa dibangun ulang. */
-const SKIP = new Set(["tutur:native:v1"]);
+const SKIP = new Set(["tutur:native:v1", "tutur:native:v2"]);
 const APP = "tutur-cadangan";
 
 interface Backup {

@@ -8154,22 +8154,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "piring": {
-   "word": "皿",
-   "file": "LL-Q5287 (jpn)-I JethroBT-皿.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-I_JethroBT-%E7%9A%BF.wav",
-   "artist": "I JethroBT",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "selatan": {
-   "word": "南",
-   "file": "LL-Q5287 (jpn)-I JethroBT-南.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-I_JethroBT-%E5%8D%97.wav",
-   "artist": "I JethroBT",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "limabelas": {
    "word": "十五",
    "file": "LL-Q5287 (jpn)-LaKoalita-十五.wav",
@@ -8755,14 +8739,6 @@
    "artist": "HappyMidnight",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "gunung": {
-   "word": "산",
-   "file": "LL-Q9176 (kor)-Diahasy-산.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-Diahasy-%EC%82%B0.wav",
-   "artist": "Diahasy",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "halo": {
    "word": "안녕하세요",
@@ -9691,14 +9667,6 @@
    "artist": "HappyMidnight",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "apel": {
-   "word": "사과",
-   "file": "LL-Q9176 (kor)-Diahasy-사과.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-Diahasy-%EC%82%AC%EA%B3%BC.wav",
-   "artist": "Diahasy",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "siang": {
    "word": "안녕하세요",
@@ -10822,502 +10790,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "kamu": {
-   "word": "你",
-   "file": "LL-Q9192 (cmn)-Luilui6666-你.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BD%A0.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "saya": {
-   "word": "我",
-   "file": "LL-Q9192 (cmn)-Luilui6666-我.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%88%91.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "ya": {
-   "word": "是",
-   "file": "LL-Q9192 (cmn)-Luilui6666-是.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%AF.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "delapan": {
-   "word": "八",
-   "file": "LL-Q9192 (cmn)-Luilui6666-八.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%85%AB.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "dua": {
-   "word": "二",
-   "file": "LL-Q9192 (cmn)-Luilui6666-二.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BA%8C.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sembilan": {
-   "word": "九",
-   "file": "LL-Q9192 (cmn)-Luilui6666-九.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B9%9D.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "tujuh": {
-   "word": "七",
-   "file": "LL-Q9192 (cmn)-Luilui6666-七.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B8%83.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sepuluh": {
-   "word": "十",
-   "file": "LL-Q9192 (cmn)-Luilui6666-十.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%8D%81.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "empat": {
-   "word": "四",
-   "file": "LL-Q9192 (cmn)-Luilui6666-四.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%9B%9B.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "lima": {
-   "word": "五",
-   "file": "LL-Q9192 (cmn)-Luilui6666-五.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BA%94.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "minum": {
-   "word": "喝",
-   "file": "LL-Q9192 (cmn)-Luilui6666-喝.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%96%9D.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "berbicara": {
-   "word": "说",
-   "file": "LL-Q9192 (cmn)-Luilui6666-说.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%AF%B4.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "makan": {
-   "word": "吃",
-   "file": "LL-Q9192 (cmn)-Luilui6666-吃.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%90%83.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "ikan": {
-   "word": "鱼",
-   "file": "LL-Q9192 (cmn)-Luilui6666-鱼.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E9%B1%BC.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "teh": {
-   "word": "茶",
-   "file": "LL-Q9192 (cmn)-Luilui6666-茶.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%8C%B6.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "guru": {
-   "word": "老师",
-   "file": "LL-Q9192 (cmn)-Luilui6666-老师.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%80%81%E5%B8%88.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "halo": {
-   "word": "你好",
-   "file": "LL-Q9192 (cmn)-Luilui6666-你好.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BD%A0%E5%A5%BD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "nama": {
-   "word": "名字",
-   "file": "LL-Q9192 (cmn)-Luilui6666-名字.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%90%8D%E5%AD%97.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "tidak": {
-   "word": "不是",
-   "file": "LL-Q9192 (cmn)-Luilui6666-不是.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B8%8D%E6%98%AF.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "pelajar": {
-   "word": "学生",
-   "file": "LL-Q9192 (cmn)-Luilui6666-学生.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%AD%A6%E7%94%9F.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "terimakasih": {
-   "word": "谢谢",
-   "file": "LL-Q9192 (cmn)-Luilui6666-谢谢.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%B0%A2%E8%B0%A2.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "ibu": {
-   "word": "妈妈",
-   "file": "LL-Q9192 (cmn)-Luilui6666-妈妈.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%A6%88%E5%A6%88.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "ayah": {
-   "word": "爸爸",
-   "file": "LL-Q9192 (cmn)-Luilui6666-爸爸.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%88%B8%E7%88%B8.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "teman": {
-   "word": "朋友",
-   "file": "LL-Q9192 (cmn)-Luilui6666-朋友.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%9C%8B%E5%8F%8B.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "hariini": {
-   "word": "今天",
-   "file": "LL-Q9192 (cmn)-Luilui6666-今天.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BB%8A%E5%A4%A9.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "keluarga": {
-   "word": "家人",
-   "file": "LL-Q9192 (cmn)-Luilui6666-家人.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%AE%B6%E4%BA%BA.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "saudaralk": {
-   "word": "哥哥",
-   "file": "LL-Q9192 (cmn)-Luilui6666-哥哥.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%93%A5%E5%93%A5.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "besok": {
-   "word": "明天",
-   "file": "LL-Q9192 (cmn)-Luilui6666-明天.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%8E%E5%A4%A9.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "enak": {
-   "word": "好吃",
-   "file": "LL-Q9192 (cmn)-Luilui6666-好吃.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%A5%BD%E5%90%83.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "anak": {
-   "word": "孩子",
-   "file": "LL-Q9192 (cmn)-Luilui6666-孩子.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%AD%A9%E5%AD%90.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "ayam": {
-   "word": "鸡肉",
-   "file": "LL-Q9192 (cmn)-Luilui6666-鸡肉.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E9%B8%A1%E8%82%89.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kopi": {
-   "word": "咖啡",
-   "file": "LL-Q9192 (cmn)-Luilui6666-咖啡.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%92%96%E5%95%A1.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "maaf": {
-   "word": "对不起",
-   "file": "LL-Q9192 (cmn)-Luilui6666-对不起.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%AF%B9%E4%B8%8D%E8%B5%B7.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "permisi": {
-   "word": "不好意思",
-   "file": "LL-Q9192 (cmn)-Luilui6666-不好意思.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B8%8D%E5%A5%BD%E6%84%8F%E6%80%9D.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "rumah": {
-   "word": "家",
-   "file": "LL-Q9192 (cmn)-Luilui6666-家.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%AE%B6.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "tahun": {
-   "word": "年",
-   "file": "LL-Q9192 (cmn)-Luilui6666-年.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%B9%B4.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "membeli": {
-   "word": "买",
-   "file": "LL-Q9192 (cmn)-Luilui6666-买.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B9%B0.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "panas": {
-   "word": "热",
-   "file": "LL-Q9192 (cmn)-Luilui6666-热.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%83%AD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "mahal": {
-   "word": "贵",
-   "file": "LL-Q9192 (cmn)-Luilui6666-贵.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%B4%B5.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "dimana": {
-   "word": "哪里",
-   "file": "LL-Q9192 (cmn)-Luilui6666-哪里.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%93%AA%E9%87%8C.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sekarang": {
-   "word": "现在",
-   "file": "LL-Q9192 (cmn)-Luilui6666-现在.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%8E%B0%E5%9C%A8.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "minggu": {
-   "word": "星期",
-   "file": "LL-Q9192 (cmn)-Luilui6666-星期.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%9F%E6%9C%9F.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kemarin": {
-   "word": "昨天",
-   "file": "LL-Q9192 (cmn)-Luilui6666-昨天.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%A8%E5%A4%A9.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kereta": {
-   "word": "火车",
-   "file": "LL-Q9192 (cmn)-Luilui6666-火车.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%81%AB%E8%BD%A6.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "murah": {
-   "word": "便宜",
-   "file": "LL-Q9192 (cmn)-Luilui6666-便宜.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BE%BF%E5%AE%9C.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "pagihari": {
-   "word": "早上",
-   "file": "LL-Q9192 (cmn)-Luilui6666-早上.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%97%A9%E4%B8%8A.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sepeda": {
-   "word": "自行车",
-   "file": "LL-Q9192 (cmn)-Luilui6666-自行车.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%87%AA%E8%A1%8C%E8%BD%A6.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "lelah": {
-   "word": "累",
-   "file": "LL-Q9192 (cmn)-Luilui6666-累.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%B4%AF.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "pergi": {
-   "word": "去",
-   "file": "LL-Q9192 (cmn)-Luilui6666-去.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%8E%BB.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "menonton": {
-   "word": "看",
-   "file": "LL-Q9192 (cmn)-Luilui6666-看.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%9C%8B.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "datang": {
-   "word": "来",
-   "file": "LL-Q9192 (cmn)-Luilui6666-来.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%9D%A5.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "pernah": {
-   "word": "过",
-   "file": "LL-Q9192 (cmn)-Luilui6666-过.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%BF%87.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "menulis": {
-   "word": "写",
-   "file": "LL-Q9192 (cmn)-Luilui6666-写.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%86%99.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "olahraga": {
-   "word": "运动",
-   "file": "LL-Q9192 (cmn)-Luilui6666-运动.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%BF%90%E5%8A%A8.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "film": {
-   "word": "电影",
-   "file": "LL-Q9192 (cmn)-Luilui6666-电影.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%94%B5%E5%BD%B1.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "musik": {
-   "word": "音乐",
-   "file": "LL-Q9192 (cmn)-Luilui6666-音乐.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E9%9F%B3%E4%B9%90.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "berenang": {
-   "word": "游泳",
-   "file": "LL-Q9192 (cmn)-Luilui6666-游泳.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%B8%B8%E6%B3%B3.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "suka": {
-   "word": "喜欢",
-   "file": "LL-Q9192 (cmn)-Luilui6666-喜欢.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%96%9C%E6%AC%A2.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sekolah": {
-   "word": "学校",
-   "file": "LL-Q9192 (cmn)-Luilui6666-学校.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%AD%A6%E6%A0%A1.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "tidur": {
-   "word": "睡觉",
-   "file": "LL-Q9192 (cmn)-Luilui6666-睡觉.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%9D%A1%E8%A7%89.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "rekankerja": {
-   "word": "同事",
-   "file": "LL-Q9192 (cmn)-Luilui6666-同事.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%90%8C%E4%BA%8B.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sesuai": {
-   "word": "根据",
-   "file": "LL-Q9192 (cmn)-Luilui6666-根据.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%A0%B9%E6%8D%AE.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "negara": {
    "word": "国家",
    "file": "LL-Q9192 (cmn)-Jouketou-国家.wav",
@@ -11949,390 +11421,6 @@
    "artist": "CanonNi",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "baik": {
-   "word": "好",
-   "file": "LL-Q9192 (cmn)-Luilui6666-好.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%A5%BD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "dia": {
-   "word": "他",
-   "file": "LL-Q9192 (cmn)-Luilui6666-他.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BB%96.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "siapa": {
-   "word": "谁",
-   "file": "LL-Q9192 (cmn)-Luilui6666-谁.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%B0%81.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "nol": {
-   "word": "零",
-   "file": "LL-Q9192 (cmn)-Luilui6666-零.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E9%9B%B6.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "setengah": {
-   "word": "半",
-   "file": "LL-Q9192 (cmn)-Luilui6666-半.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%8D%8A.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kami": {
-   "word": "我们",
-   "file": "LL-Q9192 (cmn)-Luilui6666-我们.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%88%91%E4%BB%AC.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "tahu": {
-   "word": "知道",
-   "file": "LL-Q9192 (cmn)-Luilui6666-知道.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%9F%A5%E9%81%93.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "selamatdatang": {
-   "word": "欢迎",
-   "file": "LL-Q9192 (cmn)-Luilui6666-欢迎.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%AC%A2%E8%BF%8E.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "awal": {
-   "word": "早",
-   "file": "LL-Q9192 (cmn)-Luilui6666-早.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%97%A9.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "anjing": {
-   "word": "狗",
-   "file": "LL-Q9192 (cmn)-Luilui6666-狗.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%8B%97.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "daging": {
-   "word": "肉",
-   "file": "LL-Q9192 (cmn)-Luilui6666-肉.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%82%89.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "manis": {
-   "word": "甜",
-   "file": "LL-Q9192 (cmn)-Luilui6666-甜.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%94%9C.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "lapar": {
-   "word": "饿",
-   "file": "LL-Q9192 (cmn)-Luilui6666-饿.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E9%A5%BF.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "siangh": {
-   "word": "下午",
-   "file": "LL-Q9192 (cmn)-Luilui6666-下午.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B8%8B%E5%8D%88.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "jarang": {
-   "word": "很少",
-   "file": "LL-Q9192 (cmn)-Luilui6666-很少.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%BE%88%E5%B0%91.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "makanmalam": {
-   "word": "晚饭",
-   "file": "LL-Q9192 (cmn)-Luilui6666-晚饭.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%99%9A%E9%A5%AD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sarapan": {
-   "word": "早饭",
-   "file": "LL-Q9192 (cmn)-Luilui6666-早饭.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%97%A9%E9%A5%AD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "makansiang": {
-   "word": "午饭",
-   "file": "LL-Q9192 (cmn)-Luilui6666-午饭.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%8D%88%E9%A5%AD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sana": {
-   "word": "那里",
-   "file": "LL-Q9192 (cmn)-Luilui6666-那里.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E9%82%A3%E9%87%8C.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "depan": {
-   "word": "前面",
-   "file": "LL-Q9192 (cmn)-Luilui6666-前面.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%89%8D%E9%9D%A2.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sini": {
-   "word": "这里",
-   "file": "LL-Q9192 (cmn)-Luilui6666-这里.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%BF%99%E9%87%8C.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "gelas": {
-   "word": "杯子",
-   "file": "LL-Q9192 (cmn)-Luilui6666-杯子.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%9D%AF%E5%AD%90.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "apel": {
-   "word": "苹果",
-   "file": "LL-Q9192 (cmn)-Luilui6666-苹果.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%8B%B9%E6%9E%9C.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sore": {
-   "word": "晚上",
-   "file": "LL-Q9192 (cmn)-Luilui6666-晚上.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%99%9A%E4%B8%8A.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "senin": {
-   "word": "星期一",
-   "file": "LL-Q9192 (cmn)-Luilui6666-星期一.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%9F%E6%9C%9F%E4%B8%80.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "hariminggu": {
-   "word": "星期日",
-   "file": "LL-Q9192 (cmn)-Luilui6666-星期日.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%9F%E6%9C%9F%E6%97%A5.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "jumat": {
-   "word": "星期五",
-   "file": "LL-Q9192 (cmn)-Luilui6666-星期五.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%9F%E6%9C%9F%E4%BA%94.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kamis": {
-   "word": "星期四",
-   "file": "LL-Q9192 (cmn)-Luilui6666-星期四.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%9F%E6%9C%9F%E5%9B%9B.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sabtu": {
-   "word": "星期六",
-   "file": "LL-Q9192 (cmn)-Luilui6666-星期六.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%98%9F%E6%9C%9F%E5%85%AD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "besar": {
-   "word": "大",
-   "file": "LL-Q9192 (cmn)-Luilui6666-大.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%A4%A7.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "barua": {
-   "word": "新",
-   "file": "LL-Q9192 (cmn)-Luilui6666-新.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%96%B0.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "menjual": {
-   "word": "卖",
-   "file": "LL-Q9192 (cmn)-Luilui6666-卖.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%8D%96.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "menyeberang": {
-   "word": "过",
-   "file": "LL-Q9192 (cmn)-Luilui6666-过.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%BF%87.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "taman": {
-   "word": "公园",
-   "file": "LL-Q9192 (cmn)-Luilui6666-公园.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%85%AC%E5%9B%AD.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "mengemudi": {
-   "word": "开车",
-   "file": "LL-Q9192 (cmn)-Luilui6666-开车.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%BC%80%E8%BD%A6.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "merah": {
-   "word": "红色",
-   "file": "LL-Q9192 (cmn)-Luilui6666-红色.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%BA%A2%E8%89%B2.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "ukuran": {
-   "word": "尺寸",
-   "file": "LL-Q9192 (cmn)-Luilui6666-尺寸.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%B0%BA%E5%AF%B8.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "baju": {
-   "word": "衣服",
-   "file": "LL-Q9192 (cmn)-Luilui6666-衣服.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%A1%A3%E6%9C%8D.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "melihat": {
-   "word": "看",
-   "file": "LL-Q9192 (cmn)-Luilui6666-看.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%9C%8B.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "mendengarkan": {
-   "word": "听",
-   "file": "LL-Q9192 (cmn)-Luilui6666-听.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%90%AC.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "memberi": {
-   "word": "给",
-   "file": "LL-Q9192 (cmn)-Luilui6666-给.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%BB%99.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "buku": {
-   "word": "书",
-   "file": "LL-Q9192 (cmn)-Luilui6666-书.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B9%A6.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "bertemu": {
-   "word": "见面",
-   "file": "LL-Q9192 (cmn)-Luilui6666-见面.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E8%A7%81%E9%9D%A2.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "menjawab": {
-   "word": "回答",
-   "file": "LL-Q9192 (cmn)-Luilui6666-回答.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%9B%9E%E7%AD%94.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "berpikir": {
-   "word": "想",
-   "file": "LL-Q9192 (cmn)-Luilui6666-想.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%83%B3.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "memancing": {
-   "word": "钓鱼",
-   "file": "LL-Q9192 (cmn)-Luilui6666-钓鱼.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E9%92%93%E9%B1%BC.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "mendaki": {
-   "word": "爬山",
-   "file": "LL-Q9192 (cmn)-Luilui6666-爬山.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E7%88%AC%E5%B1%B1.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "perpustakaan": {
-   "word": "图书馆",
-   "file": "LL-Q9192 (cmn)-Luilui6666-图书馆.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%9B%BE%E4%B9%A6%E9%A6%86.wav",
-   "artist": "Luilui6666",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "mengerti": {
    "word": "明白",
@@ -13869,6 +12957,734 @@
    "artist": "Wei Gao, Vion Nicolas",
    "license": "CC BY 2.0 fr",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "halo": {
+   "word": "你好",
+   "file": "LL-Q9192 (cmn)-Bakerkobe-你好.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Bakerkobe-%E4%BD%A0%E5%A5%BD.wav",
+   "artist": "Bakerkobe",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "terimakasih": {
+   "word": "谢谢",
+   "file": "Zh-xièxie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A8xie.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "maaf": {
+   "word": "对不起",
+   "file": "Zh-duìbuqǐ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-du%C3%ACbuq%C7%90.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "ya": {
+   "word": "是",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-是.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E6%98%AF.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "saya": {
+   "word": "我",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-我.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E6%88%91.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kamu": {
+   "word": "你",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-你.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%BD%A0.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "nama": {
+   "word": "名字",
+   "file": "Zh-míngzi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C3%ADngzi.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "teman": {
+   "word": "朋友",
+   "file": "Zh-péngyou.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-p%C3%A9ngyou.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "guru": {
+   "word": "老师",
+   "file": "Zh-lǎoshī.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-l%C7%8Eosh%C4%AB.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "berbicara": {
+   "word": "说",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-说.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E8%AF%B4.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "dua": {
+   "word": "二",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-二.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%BA%8C.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "empat": {
+   "word": "四",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-四.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%9B%9B.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "lima": {
+   "word": "五",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-五.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%BA%94.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "tujuh": {
+   "word": "七",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-七.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%B8%83.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "delapan": {
+   "word": "八",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-八.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%85%AB.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sembilan": {
+   "word": "九",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-九.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%B9%9D.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sepuluh": {
+   "word": "十",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-十.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%8D%81.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ayah": {
+   "word": "爸爸",
+   "file": "Zh-bàba.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0ba.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "ibu": {
+   "word": "妈妈",
+   "file": "Zh-māma.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C4%81ma.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "anak": {
+   "word": "孩子",
+   "file": "Zh-háizi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-h%C3%A1izi.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "saudaralk": {
+   "word": "哥哥",
+   "file": "Zh-gēge.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C4%93ge.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "makan": {
+   "word": "吃",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-吃.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%90%83.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "minum": {
+   "word": "喝",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-喝.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%96%9D.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kopi": {
+   "word": "咖啡",
+   "file": "Zh-kāfēi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-k%C4%81f%C4%93i.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "teh": {
+   "word": "茶",
+   "file": "Zh-chá.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A1.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "ikan": {
+   "word": "鱼",
+   "file": "LL-Q9192 (cmn)-雲角-鱼.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E9%B1%BC.wav",
+   "artist": "雲角",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "enak": {
+   "word": "好吃",
+   "file": "Zh-hǎochī.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Eoch%C4%AB.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "hariini": {
+   "word": "今天",
+   "file": "LL-Q9192 (cmn)-Vickylin77amis-今天.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Vickylin77amis-%E4%BB%8A%E5%A4%A9.wav",
+   "artist": "Vickylin77amis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "besok": {
+   "word": "明天",
+   "file": "LL-Q9192 (cmn)-Vickylin77amis-明天.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Vickylin77amis-%E6%98%8E%E5%A4%A9.wav",
+   "artist": "Vickylin77amis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kemarin": {
+   "word": "昨天",
+   "file": "LL-Q9192 (cmn)-Vickylin77amis-昨天.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Vickylin77amis-%E6%98%A8%E5%A4%A9.wav",
+   "artist": "Vickylin77amis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sekarang": {
+   "word": "现在",
+   "file": "Zh-xiànzài.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0nz%C3%A0i.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "minggu": {
+   "word": "星期",
+   "file": "Zh-xīngqī.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABngq%C4%AB.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "tahun": {
+   "word": "年",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-年.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%B9%B4.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "dimana": {
+   "word": "哪里",
+   "file": "LL-Q9192 (cmn)-雲角-哪里.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E5%93%AA%E9%87%8C.wav",
+   "artist": "雲角",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rumah": {
+   "word": "家",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-家.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%AE%B6.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mahal": {
+   "word": "贵",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-贵.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E8%B4%B5.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "murah": {
+   "word": "便宜",
+   "file": "Zh-piányi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-pi%C3%A1nyi.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "membeli": {
+   "word": "买",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-买.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%B9%B0.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kereta": {
+   "word": "火车",
+   "file": "Zh-huǒchē.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-hu%C7%92ch%C4%93.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sepeda": {
+   "word": "自行车",
+   "file": "Zh-zìxíngchē.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-z%C3%ACx%C3%ADngch%C4%93.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "panas": {
+   "word": "热",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-热.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E7%83%AD.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "menulis": {
+   "word": "写",
+   "file": "Zh-xiě.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-xi%C4%9B.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "tidur": {
+   "word": "睡觉",
+   "file": "Zh-shuìjiào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-shu%C3%ACji%C3%A0o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pergi": {
+   "word": "去",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-去.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%8E%BB.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "datang": {
+   "word": "来",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-来.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E6%9D%A5.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sekolah": {
+   "word": "学校",
+   "file": "Zh-xuéxiào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-xu%C3%A9xi%C3%A0o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "musik": {
+   "word": "音乐",
+   "file": "LL-Q9192 (cmn)-Jouketou-音乐.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E9%9F%B3%E4%B9%90.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "film": {
+   "word": "电影",
+   "file": "Zh-diànyǐng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0ny%C7%90ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "olahraga": {
+   "word": "运动",
+   "file": "Zh-yùndòng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%B9nd%C3%B2ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "berenang": {
+   "word": "游泳",
+   "file": "Zh-yóuyǒng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%B3uy%C7%92ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "menonton": {
+   "word": "看",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-看.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E7%9C%8B.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "suka": {
+   "word": "喜欢",
+   "file": "Zh-xǐhuan.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-x%C7%90huan.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "lelah": {
+   "word": "累",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-累.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E7%B4%AF.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pernah": {
+   "word": "过",
+   "file": "LL-Q9192 (cmn)-Jouketou-过.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E8%BF%87.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rekankerja": {
+   "word": "同事",
+   "file": "Zh-tóngshì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-t%C3%B3ngsh%C3%AC.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "selamatdatang": {
+   "word": "欢迎",
+   "file": "LL-Q9192 (cmn)-Jouketou-欢迎.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E6%AC%A2%E8%BF%8E.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "baik": {
+   "word": "好",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-好.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%A5%BD.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "dia": {
+   "word": "他",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-他.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%BB%96.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kami": {
+   "word": "我们",
+   "file": "LL-Q9192 (cmn)-雲角-我们.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E6%88%91%E4%BB%AC.wav",
+   "artist": "雲角",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "siapa": {
+   "word": "谁",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-谁.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E8%B0%81.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "nol": {
+   "word": "零",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-零.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E9%9B%B6.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "setengah": {
+   "word": "半",
+   "file": "LL-Q9192 (cmn)-Jouketou-半.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%8D%8A.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "anjing": {
+   "word": "狗",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-狗.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E7%8B%97.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sarapan": {
+   "word": "早饭",
+   "file": "Zh-zǎofàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-z%C7%8Eof%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "makansiang": {
+   "word": "午饭",
+   "file": "Zh-wǔfàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-w%C7%94f%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "makanmalam": {
+   "word": "晚饭",
+   "file": "Zh-wǎnfàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Enf%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "daging": {
+   "word": "肉",
+   "file": "LL-Q9192 (cmn)-雲角-肉.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E8%82%89.wav",
+   "artist": "雲角",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "apel": {
+   "word": "苹果",
+   "file": "Zh-píngguǒ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-p%C3%ADnggu%C7%92.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "gelas": {
+   "word": "杯子",
+   "file": "Zh-bēizi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-b%C4%93izi.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "lapar": {
+   "word": "饿",
+   "file": "Zh-è.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-%C3%A8.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "manis": {
+   "word": "甜",
+   "file": "LL-Q9192 (cmn)-Jouketou-甜.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E7%94%9C.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "siangh": {
+   "word": "下午",
+   "file": "Zh-xiàwǔ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0w%C7%94.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sore": {
+   "word": "晚上",
+   "file": "Zh-wǎnshang.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Enshang.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "hariminggu": {
+   "word": "星期日",
+   "file": "Zh-xīngqīrì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABngq%C4%ABr%C3%AC.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "awal": {
+   "word": "早",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-早.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E6%97%A9.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sini": {
+   "word": "这里",
+   "file": "LL-Q9192 (cmn)-雲角-这里.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E8%BF%99%E9%87%8C.wav",
+   "artist": "雲角",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sana": {
+   "word": "那里",
+   "file": "LL-Q9192 (cmn)-雲角-那里.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E9%82%A3%E9%87%8C.wav",
+   "artist": "雲角",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "taman": {
+   "word": "公园",
+   "file": "Zh-gōngyuán.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C5%8Dngyu%C3%A1n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "menyeberang": {
+   "word": "过",
+   "file": "LL-Q9192 (cmn)-Jouketou-过.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E8%BF%87.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "baju": {
+   "word": "衣服",
+   "file": "Zh-yīfu.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C4%ABfu.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "besar": {
+   "word": "大",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-大.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%A4%A7.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "barua": {
+   "word": "新",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-新.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E6%96%B0.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "menjual": {
+   "word": "卖",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-卖.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%8D%96.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "menjawab": {
+   "word": "回答",
+   "file": "LL-Q9192 (cmn)-Jouketou-回答.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%9B%9E%E7%AD%94.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mendengarkan": {
+   "word": "听",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-听.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%90%AC.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "memberi": {
+   "word": "给",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-给.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E7%BB%99.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "melihat": {
+   "word": "看",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-看.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E7%9C%8B.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "bertemu": {
+   "word": "见面",
+   "file": "LL-Q9192 (cmn)-Jouketou-见面.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E8%A7%81%E9%9D%A2.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "buku": {
+   "word": "书",
+   "file": "Zh-shū.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-sh%C5%AB.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "perpustakaan": {
+   "word": "图书馆",
+   "file": "Zh-túshūguǎn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-t%C3%BAsh%C5%ABgu%C7%8En.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "berpikir": {
+   "word": "想",
+   "file": "LL-Q9192 (cmn)-Levi Highway (列维劳德)-想.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E6%83%B3.wav",
+   "artist": "Levi Highway",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
  },
  "arab": {
@@ -16496,14 +16312,6 @@
    "license": "CC BY 3.0 us",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
   },
-  "jantung": {
-   "word": "قلب",
-   "file": "LL-Q13955 (ara)-Ov3for-قلب.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Ov3for-%D9%82%D9%84%D8%A8.wav",
-   "artist": "Ov3for",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
   "darah": {
    "word": "دم",
    "file": "Ar-دم.ogg",
@@ -17015,6 +16823,14 @@
    "artist": "Fjmustak",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jantung": {
+   "word": "قلب",
+   "file": "Ar-قلب.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ar-%D9%82%D9%84%D8%A8.ogg",
+   "artist": "Nhaily Mustapha, Vion Nicolas",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
   }
  },
  "jerman": {
@@ -19450,38 +19266,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "belok": {
-   "word": "abbiegen",
-   "file": "LL-Q188 (deu)-Mathieu Kappler-abbiegen.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Mathieu_Kappler-abbiegen.wav",
-   "artist": "Mathieu Kappler",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "menelepon": {
-   "word": "anrufen",
-   "file": "LL-Q188 (deu)-Mathieu Kappler-anrufen.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Mathieu_Kappler-anrufen.wav",
-   "artist": "Mathieu Kappler",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "menjawab": {
-   "word": "antworten",
-   "file": "LL-Q188 (deu)-Mathieu Kappler-antworten.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Mathieu_Kappler-antworten.wav",
-   "artist": "Mathieu Kappler",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "bangun": {
-   "word": "aufwachen",
-   "file": "LL-Q188 (deu)-Mathieu Kappler-aufwachen.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Mathieu_Kappler-aufwachen.wav",
-   "artist": "Mathieu Kappler",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "tinggi": {
    "word": "groß",
    "file": "LL-Q188 (deu)-Ionenlaser-groß.wav",
@@ -21895,6 +21679,38 @@
    "file": "LL-Q188 (deu)-Jeuwre-Umziehen.wav",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Jeuwre-Umziehen.wav",
    "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "belok": {
+   "word": "abbiegen",
+   "file": "LL-Q188 (deu)-Natschoba-abbiegen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-abbiegen.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bangun": {
+   "word": "aufwachen",
+   "file": "LL-Q188 (deu)-Natschoba-aufwachen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-aufwachen.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menelepon": {
+   "word": "anrufen",
+   "file": "LL-Q188 (deu)-Natschoba-anrufen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-anrufen.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menjawab": {
+   "word": "antworten",
+   "file": "LL-Q188 (deu)-Natschoba-antworten.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-antworten.wav",
+   "artist": "Natschoba",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
@@ -33960,86 +33776,6 @@
    "license": "CC BY 2.0 fr",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
   },
-  "nol": {
-   "word": "ноль",
-   "file": "LL-Q7737 (rus)-XANA000-ноль.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BD%D0%BE%D0%BB%D1%8C.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "sebelas": {
-   "word": "одиннадцать",
-   "file": "LL-Q7737 (rus)-XANA000-одиннадцать.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BE%D0%B4%D0%B8%D0%BD%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "duabelas": {
-   "word": "двенадцать",
-   "file": "LL-Q7737 (rus)-XANA000-двенадцать.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%B4%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "limabelas": {
-   "word": "пятнадцать",
-   "file": "LL-Q7737 (rus)-XANA000-пятнадцать.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BF%D1%8F%D1%82%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "duapuluh": {
-   "word": "двадцать",
-   "file": "LL-Q7737 (rus)-XANA000-двадцать.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%B4%D0%B2%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "tigapuluh": {
-   "word": "тридцать",
-   "file": "LL-Q7737 (rus)-XANA000-тридцать.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D1%82%D1%80%D0%B8%D0%B4%D1%86%D0%B0%D1%82%D1%8C.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "empatpuluh": {
-   "word": "сорок",
-   "file": "LL-Q7737 (rus)-XANA000-сорок.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D1%81%D0%BE%D1%80%D0%BE%D0%BA.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "limapuluh": {
-   "word": "пятьдесят",
-   "file": "LL-Q7737 (rus)-XANA000-пятьдесят.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BF%D1%8F%D1%82%D1%8C%D0%B4%D0%B5%D1%81%D1%8F%D1%82.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "seratus": {
-   "word": "сто",
-   "file": "LL-Q7737 (rus)-XANA000-сто.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D1%81%D1%82%D0%BE.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "sejuta": {
-   "word": "миллион",
-   "file": "LL-Q7737 (rus)-XANA000-миллион.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
   "kedua": {
    "word": "второй",
    "file": "Ru-второй.ogg",
@@ -34351,62 +34087,6 @@
    "artist": "The Shtooka Project",
    "license": "CC BY 2.0 fr",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
-  },
-  "senin": {
-   "word": "понедельник",
-   "file": "LL-Q7737 (rus)-XANA000-понедельник.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BF%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "selasa": {
-   "word": "вторник",
-   "file": "LL-Q7737 (rus)-XANA000-вторник.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%BA.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "rabu": {
-   "word": "среда",
-   "file": "LL-Q7737 (rus)-XANA000-среда.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D1%81%D1%80%D0%B5%D0%B4%D0%B0.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "kamis": {
-   "word": "четверг",
-   "file": "LL-Q7737 (rus)-XANA000-четверг.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D1%87%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D0%B3.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "jumat": {
-   "word": "пятница",
-   "file": "LL-Q7737 (rus)-XANA000-пятница.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BF%D1%8F%D1%82%D0%BD%D0%B8%D1%86%D0%B0.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "sabtu": {
-   "word": "суббота",
-   "file": "LL-Q7737 (rus)-XANA000-суббота.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%B0.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "hariminggu": {
-   "word": "воскресенье",
-   "file": "LL-Q7737 (rus)-XANA000-воскресенье.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%B2%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%B5%D0%BD%D1%8C%D0%B5.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "terlambat": {
    "word": "по́здно",
@@ -35016,22 +34696,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "musimpanas": {
-   "word": "лето",
-   "file": "LL-Q7737 (rus)-XANA000-лето.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%BB%D0%B5%D1%82%D0%BE.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "musimdingin": {
-   "word": "зима",
-   "file": "LL-Q7737 (rus)-XANA000-зима.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-XANA000-%D0%B7%D0%B8%D0%BC%D0%B0.wav",
-   "artist": "XANA000",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
   "bangun": {
    "word": "просыпаться",
    "file": "Ru-просыпаться.ogg",
@@ -35599,6 +35263,126 @@
    "artist": "The Shtooka Project",
    "license": "CC BY 2.0 fr",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pergi": {
+   "word": "идти",
+   "file": "Ru-идти.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D0%B8%D0%B4%D1%82%D0%B8.ogg",
+   "artist": "Сергей Сахно, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "nol": {
+   "word": "ноль",
+   "file": "Ru-ноль.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D0%BD%D0%BE%D0%BB%D1%8C.ogg",
+   "artist": "The Shtooka Project",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "tigapuluh": {
+   "word": "тридцать",
+   "file": "Ru-тридцать.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D1%82%D1%80%D0%B8%D0%B4%D1%86%D0%B0%D1%82%D1%8C.ogg",
+   "artist": "The Shtooka Project",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "empatpuluh": {
+   "word": "сорок",
+   "file": "Ru-сорок.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D1%81%D0%BE%D1%80%D0%BE%D0%BA.ogg",
+   "artist": "The Shtooka Project",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "seratus": {
+   "word": "сто",
+   "file": "LL-Q7737 (rus)-DoctorandusManhattan-сто.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-DoctorandusManhattan-%D1%81%D1%82%D0%BE.wav",
+   "artist": "DoctorandusManhattan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sejuta": {
+   "word": "миллион",
+   "file": "Ru-миллион.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD.ogg",
+   "artist": "The Shtooka Project",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "senin": {
+   "word": "понедельник",
+   "file": "LL-Q7737 (rus)-DoctorandusManhattan-понедельник.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-DoctorandusManhattan-%D0%BF%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA.wav",
+   "artist": "DoctorandusManhattan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selasa": {
+   "word": "вторник",
+   "file": "LL-Q7737 (rus)-DoctorandusManhattan-вторник.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-DoctorandusManhattan-%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%BA.wav",
+   "artist": "DoctorandusManhattan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rabu": {
+   "word": "среда",
+   "file": "Ru-среда.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D1%81%D1%80%D0%B5%D0%B4%D0%B0.ogg",
+   "artist": "Tsca.bot",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "kamis": {
+   "word": "четверг",
+   "file": "LL-Q7737 (rus)-DoctorandusManhattan-четверг.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-DoctorandusManhattan-%D1%87%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D0%B3.wav",
+   "artist": "DoctorandusManhattan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jumat": {
+   "word": "пятница",
+   "file": "Ru-пятница.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D0%BF%D1%8F%D1%82%D0%BD%D0%B8%D1%86%D0%B0.ogg",
+   "artist": "Tsca.bot",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sabtu": {
+   "word": "суббота",
+   "file": "Ru-суббота.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%B0.ogg",
+   "artist": "Gulnara Streit",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "hariminggu": {
+   "word": "воскресенье",
+   "file": "Ru-воскресенье.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D0%B2%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%B5%D0%BD%D1%8C%D0%B5.ogg",
+   "artist": "The Shtooka Project",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "musimpanas": {
+   "word": "лето",
+   "file": "LL-Q7737 (rus)-ZarinkaIM-лето.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q7737_(rus)-ZarinkaIM-%D0%BB%D0%B5%D1%82%D0%BE.wav",
+   "artist": "ZarinkaIM",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "musimdingin": {
+   "word": "зима",
+   "file": "Ru-зима.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ru-%D0%B7%D0%B8%D0%BC%D0%B0.ogg",
+   "artist": "Gulnara Streit",
+   "license": "CC BY 3.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/fr/deed.en"
   }
  },
  "italia": {
@@ -39740,54 +39524,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "ayam": {
-   "word": "ไก่",
-   "file": "LL-Q9217 (tha)-咽頭べさ-ไก่.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B9%84%E0%B8%81%E0%B9%88.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "makan": {
-   "word": "กิน",
-   "file": "LL-Q9217 (tha)-咽頭べさ-กิน.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%81%E0%B8%B4%E0%B8%99.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "teman": {
-   "word": "เพื่อน",
-   "file": "LL-Q9217 (tha)-咽頭べさ-เพื่อน.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "uang": {
-   "word": "เงิน",
-   "file": "LL-Q9217 (tha)-咽頭べさ-เงิน.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "laut": {
-   "word": "ทะเล",
-   "file": "LL-Q9217 (tha)-咽頭べさ-ทะเล.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kepala": {
-   "word": "หัว",
-   "file": "LL-Q9217 (tha)-咽頭べさ-หัว.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%AB%E0%B8%B1%E0%B8%A7.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "ikan": {
    "word": "ปลา",
    "file": "LL-Q9217 (tha)-Thas (Thas Tayapongsak)-ปลา.wav",
@@ -39915,94 +39651,6 @@
    "artist": "Patsagorn Y.",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-  },
-  "dia": {
-   "word": "เขา",
-   "file": "LL-Q9217 (tha)-咽頭べさ-เขา.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B9%80%E0%B8%82%E0%B8%B2.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kota": {
-   "word": "เมือง",
-   "file": "LL-Q9217 (tha)-咽頭べさ-เมือง.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "kami": {
-   "word": "เรา",
-   "file": "LL-Q9217 (tha)-咽頭べさ-เรา.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B9%80%E0%B8%A3%E0%B8%B2.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "lakilaki": {
-   "word": "ผู้ชาย",
-   "file": "LL-Q9217 (tha)-咽頭べさ-ผู้ชาย.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "perempuan": {
-   "word": "ผู้หญิง",
-   "file": "LL-Q9217 (tha)-咽頭べさ-ผู้หญิง.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "gula": {
-   "word": "น้ำตาล",
-   "file": "LL-Q9217 (tha)-咽頭べさ-น้ำตาล.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%B2%E0%B8%A5.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "sendok": {
-   "word": "ช้อน",
-   "file": "LL-Q9217 (tha)-咽頭べさ-ช้อน.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%8A%E0%B9%89%E0%B8%AD%E0%B8%99.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "mencintai": {
-   "word": "รัก",
-   "file": "LL-Q9217 (tha)-咽頭べさ-รัก.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%A3%E0%B8%B1%E0%B8%81.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "warna": {
-   "word": "สี",
-   "file": "LL-Q9217 (tha)-咽頭べさ-สี.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%AA%E0%B8%B5.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "telinga": {
-   "word": "หู",
-   "file": "LL-Q9217 (tha)-咽頭べさ-หู.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%AB%E0%B8%B9.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "salju": {
-   "word": "หิมะ",
-   "file": "LL-Q9217 (tha)-咽頭べさ-หิมะ.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9217_(tha)-%E5%92%BD%E9%A0%AD%E3%81%B9%E3%81%95-%E0%B8%AB%E0%B8%B4%E0%B8%A1%E0%B8%B0.wav",
-   "artist": "咽頭べさ",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "orang": {
    "word": "คน",
@@ -40267,6 +39915,22 @@
    "artist": "ThaiVoice",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "ayam": {
+   "word": "ไก่",
+   "file": "Th-gai.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Th-gai.ogg",
+   "artist": "Alifshinobi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "mencintai": {
+   "word": "รัก",
+   "file": "Th-rak.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Th-rak.ogg",
+   "artist": "Alifshinobi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
  },
  "hindi": {
@@ -42270,14 +41934,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "teman": {
-   "word": "दोस्त",
-   "file": "LL-Q1568 (hin)-Sriveenkat-दोस्त.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4.wav",
-   "artist": "Sriveenkat",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "sepuluh": {
    "word": "दस",
    "file": "Hi-दस.wav",
@@ -42310,14 +41966,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "mobil": {
-   "word": "गाड़ी",
-   "file": "LL-Q1568 (hin)-Sriveenkat-गाड़ी.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%97%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80.wav",
-   "artist": "Sriveenkat",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "membaca": {
    "word": "पढ़ना",
    "file": "LL-Q1568 (hin)-SHUBHAM KR SONI-पढ़ना.wav",
@@ -42325,14 +41973,6 @@
    "artist": "SHUBHAM KR SONI",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "menulis": {
-   "word": "लिखना",
-   "file": "LL-Q1568 (hin)-Sriveenkat-लिखना.wav",
-   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%B2%E0%A4%BF%E0%A4%96%E0%A4%A8%E0%A4%BE.wav",
-   "artist": "Sriveenkat",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "khawatir": {
    "word": "चिंतित",

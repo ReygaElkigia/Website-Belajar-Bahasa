@@ -213,6 +213,8 @@ const REGIONAL = {
   fra: ["oci", "bre", "gsw", "frp", "pcd", "wln", "cos"],
   deu: ["gsw", "bar", "nds", "ltz"],
   eng: ["sco", "cym", "gle"],
+  // Ragam bahasa Arab (Maroko, Mesir, Levant, ...): penuturnya penutur asli Arab.
+  ara: ["ary", "arz", "apc", "ajp", "acm", "aeb", "arq", "afb", "ayl", "apd", "acw", "ayn", "ars"],
 };
 const speakerFile = path.join(ROOT, ".tmp", "ll-speakers.json");
 const speakers = fs.existsSync(speakerFile) ? JSON.parse(fs.readFileSync(speakerFile, "utf8")) : {};
@@ -482,7 +484,10 @@ for (const slug of Object.keys(SOURCES)) {
     }
   }
 
-  const chosen = {};
+  // Semua kandidat per kata, urut dari yang paling cocok. Kandidat pertama bisa
+  // gagal (berkas tanpa metadata lisensi, perekam bukan penutur asli); yang
+  // berikutnya lalu dicoba.
+  const options = {};
   let kept = 0;
   for (const [key, { word: full, roman }] of Object.entries(words)) {
     if (prev[key]?.url) {
@@ -490,32 +495,35 @@ for (const slug of Object.keys(SOURCES)) {
       continue;
     }
     const forms = formsOf(slug, full);
+    const list = [];
     for (const f of forms) {
-      const cands = (index.get(norm(f)) ?? [])
-        .filter((c) => sameWord(slug, f, roman, c))
-        // Ucapan datar ("да") lebih cocok daripada seruan ("да!").
-        .sort((a, b) => Number(/[!?]/.test(a.word)) - Number(/[!?]/.test(b.word)));
-      let pick = null;
-      for (const c of cands) if (!c.speaker || (await native(slug, c.speaker))) { pick = c; break; }
-      if (pick) {
-        chosen[key] = pick;
-        break;
-      }
+      list.push(
+        ...(index.get(norm(f)) ?? [])
+          .filter((c) => sameWord(slug, f, roman, c))
+          // Ucapan datar ("да") lebih cocok daripada seruan ("да!").
+          .sort((a, b) => Number(/[!?]/.test(a.word)) - Number(/[!?]/.test(b.word))),
+      );
     }
     // Berkas bernama pinyin: cocokkan romanisasi, catat dengan tulisan kosakata.
-    if (!chosen[key] && roman && SOURCES[slug].some((s) => s.pinyin)) {
-      const c = index.get(pinyinKey(roman))?.[0];
-      if (c) chosen[key] = { title: c.title, word: forms[forms.length - 1] };
+    if (roman && SOURCES[slug].some((s) => s.pinyin)) {
+      for (const c of index.get(pinyinKey(roman)) ?? []) list.push({ title: c.title, word: forms[forms.length - 1] });
     }
+    const seen = new Set();
+    const uniq = list.filter((c) => !seen.has(c.title) && seen.add(c.title));
+    if (uniq.length) options[key] = uniq;
   }
-  const info = await fileInfo(Object.values(chosen).map((c) => c.title));
+  const info = await fileInfo([...new Set(Object.values(options).flat().map((c) => c.title))]);
   const out = { ...prev };
   let added = 0;
-  for (const [key, c] of Object.entries(chosen)) {
-    const meta = info[c.title];
-    if (!meta?.url || !FREE.test(meta.license)) continue;
-    out[key] = { file: c.title, word: c.word, ...meta };
-    added++;
+  for (const [key, list] of Object.entries(options)) {
+    for (const c of list) {
+      const meta = info[c.title];
+      if (!meta?.url || !FREE.test(meta.license)) continue;
+      if (c.speaker && !(await native(slug, c.speaker))) continue;
+      out[key] = { file: c.title, word: c.word, ...meta };
+      added++;
+      break;
+    }
   }
   out._done = true;
   result[slug] = out;
