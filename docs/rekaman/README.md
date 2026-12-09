@@ -11,13 +11,13 @@ Berkas di folder ini dibuat ulang dengan `node scripts/audio/missing-words.mjs`.
 | Korea | 625 | 267 | 352 | [korea.md](korea.md) |
 | Arab | 625 | 393 | 228 | [arab.md](arab.md) |
 | Jepang | 625 | 409 | 214 | [jepang.md](jepang.md) |
-| Jerman | 625 | 426 | 197 | [jerman.md](jerman.md) |
-| Italia | 625 | 438 | 187 | [italia.md](italia.md) |
 | Mandarin | 625 | 443 | 180 | [mandarin.md](mandarin.md) |
-| Spanyol | 625 | 488 | 136 | [spanyol.md](spanyol.md) |
-| Inggris | 625 | 535 | 90 | [inggris.md](inggris.md) |
-| Prancis | 625 | 537 | 87 | [prancis.md](prancis.md) |
+| Italia | 625 | 495 | 130 | [italia.md](italia.md) |
+| Spanyol | 625 | 545 | 80 | [spanyol.md](spanyol.md) |
 | Rusia | 625 | 565 | 59 | [rusia.md](rusia.md) |
+| Prancis | 625 | 602 | 23 | [prancis.md](prancis.md) |
+| Jerman | 625 | 610 | 15 | [jerman.md](jerman.md) |
+| Inggris | 625 | 614 | 11 | [inggris.md](inggris.md) |
 
 ## Cara merekam lewat Lingua Libre
 
