@@ -6,15 +6,15 @@ Berkas di folder ini dibuat ulang dengan `node scripts/audio/missing-words.mjs`.
 
 | Bahasa | Kata | Sudah direkam | Belum | Daftar |
 |---|---:|---:|---:|---|
-| Thai | 625 | 88 | 530 | [thai.md](thai.md) |
-| Hindi | 625 | 265 | 357 | [hindi.md](hindi.md) |
-| Korea | 625 | 267 | 352 | [korea.md](korea.md) |
+| Thai | 625 | 73 | 545 | [thai.md](thai.md) |
+| Hindi | 625 | 262 | 360 | [hindi.md](hindi.md) |
+| Korea | 625 | 265 | 354 | [korea.md](korea.md) |
 | Arab | 625 | 393 | 228 | [arab.md](arab.md) |
-| Jepang | 625 | 409 | 214 | [jepang.md](jepang.md) |
-| Mandarin | 625 | 443 | 180 | [mandarin.md](mandarin.md) |
+| Jepang | 625 | 407 | 216 | [jepang.md](jepang.md) |
+| Mandarin | 625 | 424 | 199 | [mandarin.md](mandarin.md) |
 | Italia | 625 | 495 | 130 | [italia.md](italia.md) |
 | Spanyol | 625 | 545 | 80 | [spanyol.md](spanyol.md) |
-| Rusia | 625 | 565 | 59 | [rusia.md](rusia.md) |
+| Rusia | 625 | 561 | 63 | [rusia.md](rusia.md) |
 | Prancis | 625 | 602 | 23 | [prancis.md](prancis.md) |
 | Jerman | 625 | 610 | 15 | [jerman.md](jerman.md) |
 | Inggris | 625 | 614 | 11 | [inggris.md](inggris.md) |

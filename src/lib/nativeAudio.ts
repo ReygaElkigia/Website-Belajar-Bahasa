@@ -9,7 +9,8 @@
  */
 
 const API = "https://commons.wikimedia.org/w/api.php";
-const KEY = "tutur:native:v1";
+// v2: cache lama bisa berisi rekaman perekam di NOT_NATIVE.
+const KEY = "tutur:native:v2";
 const SPEAKER_TTL = 30 * 86_400_000;
 const MISS_TTL = 14 * 86_400_000;
 
@@ -28,11 +29,29 @@ const META: Record<string, { code: string; qid: string; articles: string[] }> = 
   "ar-SA": { code: "ara", qid: "Q13955", articles: [] },
   "de-DE": { code: "deu", qid: "Q188", articles: ["der ", "die ", "das "] },
   "fr-FR": { code: "fra", qid: "Q150", articles: ["le ", "la ", "les ", "l'"] },
-  "es-ES": { code: "spa", qid: "Q1321", articles: ["el ", "la ", "los ", "las ", "a la "] },
+  // Kata depan ("a presto", "a la derecha") tidak dilepas: artinya berubah.
+  "es-ES": { code: "spa", qid: "Q1321", articles: ["el ", "la ", "los ", "las "] },
   "ru-RU": { code: "rus", qid: "Q7737", articles: [] },
-  "it-IT": { code: "ita", qid: "Q652", articles: ["il ", "lo ", "la ", "i ", "gli ", "le ", "l'", "a "] },
+  "it-IT": { code: "ita", qid: "Q652", articles: ["il ", "lo ", "la ", "i ", "gli ", "le ", "l'"] },
   "th-TH": { code: "tha", qid: "Q9217", articles: [] },
   "hi-IN": { code: "hin", qid: "Q1568", articles: [] },
+};
+
+/**
+ * Perekam produktif yang bukan penutur asli bahasa itu: bahasa yang paling
+ * banyak mereka rekam adalah bahasa lain (dicek dengan aturan yang sama seperti
+ * scripts/audio/fetch-commons-catalog.mjs). Tidak dipakai di sini.
+ */
+const NOT_NATIVE: Record<string, string[]> = {
+  "zh-CN": ["Luilui6666"],
+  "ru-RU": ["XANA000"],
+  "th-TH": ["咽頭べさ"],
+  "de-DE": ["Mathieu Kappler", "Wkrętarka"],
+  "ja-JP": ["I JethroBT"],
+  "ko-KR": ["Diahasy"],
+  "hi-IN": ["Sriveenkat"],
+  "ar-SA": ["Ov3for"],
+  "en-US": ["Dev Jadiya", "Lepticed7"],
 };
 
 type Entry = NativeRec | { miss: number };
@@ -50,6 +69,7 @@ const inflight = new Map<string, Promise<void>>();
 function load(): Cache {
   if (cache) return cache;
   try {
+    localStorage.removeItem("tutur:native:v1");
     cache = JSON.parse(localStorage.getItem(KEY) || "{}") as Cache;
   } catch {
     cache = {};
@@ -112,7 +132,12 @@ async function speakersFor(tts: string): Promise<string[]> {
     const m = re.exec(hit.title);
     if (m) count.set(m[1], (count.get(m[1]) ?? 0) + 1);
   }
-  lc.speakers = [...count.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([s]) => s);
+  const skip = NOT_NATIVE[tts] ?? [];
+  lc.speakers = [...count.entries()]
+    .filter(([s]) => !skip.includes(s))
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6)
+    .map(([s]) => s);
   lc.at = Date.now();
   return lc.speakers;
 }
