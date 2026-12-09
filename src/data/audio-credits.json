@@ -4279,6 +4279,638 @@
    "artist": "Naomi Persephone Amethyst",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pagi": {
+   "word": "good morning",
+   "file": "En-us-good morning.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-good_morning.ogg",
+   "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "malam": {
+   "word": "good evening",
+   "file": "En-us-good evening.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-good_evening.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "terimakasih": {
+   "word": "thank you",
+   "file": "En-uk-thank you.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-thank_you.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "samasama": {
+   "word": "you're welcome",
+   "file": "En-uk-you're welcome.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-you%27re_welcome.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "berapa": {
+   "word": "how much",
+   "file": "En-uk-how much.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-how_much.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "pesawat": {
+   "word": "airplane",
+   "file": "En-us-airplane.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-airplane.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "dulu": {
+   "word": "in the past",
+   "file": "En-us-in the past.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-in_the_past.ogg",
+   "artist": "Steve Shives",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "selainitu": {
+   "word": "moreover",
+   "file": "En-us-moreover.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-moreover.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "kesimpulan": {
+   "word": "conclusion",
+   "file": "En-us-conclusion.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-conclusion.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "investasi": {
+   "word": "investment",
+   "file": "En-us-investment.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-investment.ogg",
+   "artist": "Neskaya",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "reformasi": {
+   "word": "reform",
+   "file": "En-us-reform.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-reform.ogg",
+   "artist": "TreeMama",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "inspirasi": {
+   "word": "inspiration",
+   "file": "En-us-inspiration.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-inspiration.ogg",
+   "artist": "Neskaya",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "keberagaman": {
+   "word": "diversity",
+   "file": "En-uk-diversity.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-diversity.ogg",
+   "artist": "Bosola~commonswiki Jimmy Breck-McKye",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "paradoks": {
+   "word": "paradox",
+   "file": "En-us-paradox.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-paradox.ogg",
+   "artist": "EncycloPetey",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "menegaskan": {
+   "word": "assert",
+   "file": "En-us-assert.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-assert.ogg",
+   "artist": "Neskaya",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "menyiratkan": {
+   "word": "imply",
+   "file": "En-us-imply.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-imply.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "membantah": {
+   "word": "refute",
+   "file": "En-us-refute.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-refute.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "perumpamaan": {
+   "word": "simile",
+   "file": "En-us-simile.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-simile.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "tersirat": {
+   "word": "implicit",
+   "file": "En-us-implicit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-implicit.ogg",
+   "artist": "EncycloPetey",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "resep": {
+   "word": "prescription",
+   "file": "En-us-prescription.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-prescription.ogg",
+   "artist": "Steve Shives",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "vaksin": {
+   "word": "vaccine",
+   "file": "En-us-vaccine.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-vaccine.ogg",
+   "artist": "DroEsperanto",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  "perangkatlunak": {
+   "word": "software",
+   "file": "En-us-software.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-software.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "fasilitas": {
+   "word": "facilities",
+   "file": "En-us-facilities.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-facilities.ogg",
+   "artist": "Neskaya",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "rencanaperjalanan": {
+   "word": "itinerary",
+   "file": "En-us-itinerary.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-itinerary.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "promosi": {
+   "word": "promotion",
+   "file": "En-us-promotion.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-promotion.ogg",
+   "artist": "Neskaya",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "siang": {
+   "word": "good afternoon",
+   "file": "En-us-good afternoon.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-good_afternoon.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "selamattidur": {
+   "word": "good night",
+   "file": "En-us-good night.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-good_night.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  "sampaijumpa": {
+   "word": "see you",
+   "file": "En-uk-see you.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-see_you.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "keponakanpr": {
+   "word": "niece",
+   "file": "En-us-niece.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-niece.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "mi": {
+   "word": "noodles",
+   "file": "En-us-noodles.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-noodles.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  "jarang": {
+   "word": "rarely",
+   "file": "En-us-rarely.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-rarely.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "depan": {
+   "word": "in front of",
+   "file": "En-uk-in front of.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-in_front_of.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "diskon": {
+   "word": "discount",
+   "file": "En-us-discount.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-discount.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "jadwal": {
+   "word": "timetable",
+   "file": "En-us-timetable.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-timetable.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "apotek": {
+   "word": "pharmacy",
+   "file": "En-us-pharmacy.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-pharmacy.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "bangun": {
+   "word": "to wake up",
+   "file": "En-uk-to wake up.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-to_wake_up.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "catur": {
+   "word": "chess",
+   "file": "En-us-chess.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-chess.ogg",
+   "artist": "BirdHopper",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mendaki": {
+   "word": "hike",
+   "file": "En-us-hike.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-hike.ogg",
+   "artist": "Sylvanmoon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tujuan": {
+   "word": "destination",
+   "file": "En-us-destination.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-destination.ogg",
+   "artist": "Neskaya",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "kedatangan": {
+   "word": "arrival",
+   "file": "En-us-arrival.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-arrival.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "beacukai": {
+   "word": "customs",
+   "file": "En-us-customs.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-customs.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "metode": {
+   "word": "method",
+   "file": "En-us-method.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-method.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "sayur": {
+   "word": "vegetable",
+   "file": "En-us-vegetable.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-vegetable.ogg",
+   "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "bensin": {
+   "word": "petrol",
+   "file": "En-us-petrol.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-petrol.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "sepeda": {
+   "word": "bicycle",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-bicycle.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-bicycle.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "libur": {
+   "word": "holiday",
+   "file": "LL-Q1860 (eng)-Nattes à chat-holiday.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Nattes_%C3%A0_chat-holiday.wav",
+   "artist": "Nattes à chat",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "koper": {
+   "word": "suitcase",
+   "file": "LL-Q1860 (eng)-Rachlel-suitcase.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Rachlel-suitcase.wav",
+   "artist": "Rachlel",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pemesanan": {
+   "word": "reservation",
+   "file": "LL-Q1860 (eng)-Vealhurl-reservation.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-reservation.wav",
+   "artist": "Vealhurl",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "melamar": {
+   "word": "apply",
+   "file": "LL-Q1860 (eng)-Vealhurl-apply.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-apply.wav",
+   "artist": "Vealhurl",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "aplikasi": {
+   "word": "App",
+   "file": "LL-Q1860 (eng)-Back ache-App.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Back_ache-App.wav",
+   "artist": "Back ache",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ai": {
+   "word": "artificial intelligence",
+   "file": "LL-Q1860 (eng)-Vininn126-artificial intelligence.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vininn126-artificial_intelligence.wav",
+   "artist": "Vininn126",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sukarelawan": {
+   "word": "volunteer",
+   "file": "LL-Q1860 (eng)-Samuel Muldoon (Muldoonsamuel55)-volunteer.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Samuel_Muldoon_(Muldoonsamuel55)-volunteer.wav",
+   "artist": "Samuel Muldoon",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sudutpandang": {
+   "word": "point of view",
+   "file": "LL-Q1860 (eng)-StuckInLagToad-point of view.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-StuckInLagToad-point_of_view.wav",
+   "artist": "StuckInLagToad",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "analisis": {
+   "word": "analysis",
+   "file": "LL-Q1860 (eng)-Rachlel-analysis.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Rachlel-analysis.wav",
+   "artist": "Rachlel",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "korupsi": {
+   "word": "corruption",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-corruption.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-corruption.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sastra": {
+   "word": "literature",
+   "file": "LL-Q1860 (eng)-CaulkyAlphabet-literature.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-CaulkyAlphabet-literature.wav",
+   "artist": "CaulkyAlphabet",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kebijaksanaan": {
+   "word": "wisdom",
+   "file": "LL-Q1860 (eng)-Rachlel-wisdom.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Rachlel-wisdom.wav",
+   "artist": "Rachlel",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "menindaklanjuti": {
+   "word": "follow up",
+   "file": "LL-Q1860 (eng)-Flame, not lame-follow up.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-follow_up.wav",
+   "artist": "Flame, not lame",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mengakui": {
+   "word": "acknowledge",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-acknowledge.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-acknowledge.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "menyoroti": {
+   "word": "highlight",
+   "file": "En-us-highlight.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-highlight.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "nuansa": {
+   "word": "nuance",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-nuance.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-nuance.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ironi": {
+   "word": "irony",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-irony.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-irony.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "retorika": {
+   "word": "rhetoric",
+   "file": "LL-Q1860 (eng)-Ajshul-rhetoric.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Ajshul-rhetoric.wav",
+   "artist": "Ajshul",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "amanat": {
+   "word": "moral",
+   "file": "LL-Q1860 (eng)-Grendelkhan-moral.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-moral.wav",
+   "artist": "Grendelkhan",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "harfiah": {
+   "word": "literal",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-literal.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-literal.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "tersurat": {
+   "word": "explicit",
+   "file": "En-us-explicit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-explicit.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "pemulihan": {
+   "word": "recovery",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-recovery.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-recovery.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "keluhan": {
+   "word": "complaint",
+   "file": "LL-Q1860 (eng)-Rachlel-complaint.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Rachlel-complaint.wav",
+   "artist": "Rachlel",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "oke": {
+   "word": "ok",
+   "file": "LL-Q1860 (eng)-Wodencafe-ok.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ok.wav",
+   "artist": "Wodencafe",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pisang": {
+   "word": "banana",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-banana.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-banana.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kantorpos": {
+   "word": "post office",
+   "file": "LL-Q1860 (eng)-Persent101-post office.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Persent101-post_office.wav",
+   "artist": "Persent101",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lantai": {
+   "word": "floor",
+   "file": "LL-Q1860 (eng)-Vealhurl-floor.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-floor.wav",
+   "artist": "Vealhurl",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "bioskop": {
+   "word": "cinema",
+   "file": "LL-Q1860 (eng)-Rachlel-cinema.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Rachlel-cinema.wav",
+   "artist": "Rachlel",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "bersepeda": {
+   "word": "Cycle",
+   "file": "LL-Q1860 (eng)-Back ache-Cycle.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Back_ache-Cycle.wav",
+   "artist": "Back ache",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kegemaran": {
+   "word": "hobby",
+   "file": "LL-Q1860 (eng)-Nattes à chat-hobby.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Nattes_%C3%A0_chat-hobby.wav",
+   "artist": "Nattes à chat",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "luarnegeri": {
+   "word": "abroad",
+   "file": "LL-Q1860 (eng)-Simplificationalizer-abroad.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Simplificationalizer-abroad.wav",
+   "artist": "Simplificationalizer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pindah": {
+   "word": "move",
+   "file": "LL-Q1860 (eng)-Nattes à chat-move.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Nattes_%C3%A0_chat-move.wav",
+   "artist": "Nattes à chat",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mempertimbangkan": {
+   "word": "take into consideration",
+   "file": "En-au-take into consideration.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-au-take_into_consideration.ogg",
+   "artist": "Commander Keane",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kiasan": {
+   "word": "figure of speech",
+   "file": "En-au-figure of speech.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-au-figure_of_speech.ogg",
+   "artist": "Commander Keane",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  },
  "jepang": {
@@ -19793,6 +20425,1478 @@
    "artist": "Natschoba",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "permisi": {
+   "word": "Entschuldigung",
+   "file": "De-Entschuldigung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Entschuldigung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dadah": {
+   "word": "auf Wiedersehen",
+   "file": "De-auf Wiedersehen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-auf_Wiedersehen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "indonesia": {
+   "word": "Indonesien",
+   "file": "De-Indonesien.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Indonesien.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ayam": {
+   "word": "Hähnchen",
+   "file": "De-Hähnchen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%A4hnchen.ogg",
+   "artist": "Fojhtirf",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "enak": {
+   "word": "lecker",
+   "file": "De-lecker.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-lecker.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bus": {
+   "word": "Bus",
+   "file": "De-Bus.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bus.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "tiket": {
+   "word": "Fahrkarte",
+   "file": "De-Fahrkarte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fahrkarte.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "demam": {
+   "word": "Fieber",
+   "file": "De-Fieber.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fieber.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "musim": {
+   "word": "Jahreszeit",
+   "file": "De-Jahreszeit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Jahreszeit.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "menonton": {
+   "word": "anschauen",
+   "file": "De-anschauen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-anschauen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemesanan": {
+   "word": "Reservierung",
+   "file": "De-Reservierung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Reservierung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "takut": {
+   "word": "ängstlich",
+   "file": "De-ängstlich.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-%C3%A4ngstlich.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "khawatir": {
+   "word": "besorgt",
+   "file": "De-besorgt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-besorgt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "setuju": {
+   "word": "zustimmen",
+   "file": "De-zustimmen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-zustimmen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "nanti": {
+   "word": "später",
+   "file": "De-später.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-sp%C3%A4ter.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gaji": {
+   "word": "Gehalt",
+   "file": "De-Gehalt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gehalt.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "rapat": {
+   "word": "Besprechung",
+   "file": "De-Besprechung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Besprechung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tenggat": {
+   "word": "Frist",
+   "file": "De-Frist.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Frist.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pengalamankerja": {
+   "word": "Berufserfahrung",
+   "file": "De-Berufserfahrung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Berufserfahrung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mengundurkan": {
+   "word": "Kündigen",
+   "file": "De-Kündigen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCndigen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "privasi": {
+   "word": "Privatsphäre",
+   "file": "De-Privatsphäre.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Privatsph%C3%A4re.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "aplikasi": {
+   "word": "App",
+   "file": "De-App.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-App.ogg",
+   "artist": "Lars Engelmann",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "iklan": {
+   "word": "Werbung",
+   "file": "De-Werbung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Werbung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mengunduh": {
+   "word": "herunterladen",
+   "file": "De-herunterladen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-herunterladen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menyebarkan": {
+   "word": "verbreiten",
+   "file": "De-verbreiten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-verbreiten.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "energi": {
+   "word": "erneuerbare Energie",
+   "file": "De-erneuerbare Energie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-erneuerbare_Energie.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sukarelawan": {
+   "word": "Freiwillige",
+   "file": "De-Freiwillige.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Freiwillige.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "daurulang": {
+   "word": "recyceln",
+   "file": "De-recyceln.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-recyceln.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "melindungi": {
+   "word": "schützen",
+   "file": "De-schützen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-sch%C3%BCtzen.ogg",
+   "artist": "Jakob.scholbach",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "sebaliknya": {
+   "word": "im Gegenteil",
+   "file": "De-im Gegenteil.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-im_Gegenteil.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kesimpulan": {
+   "word": "Fazit",
+   "file": "De-Fazit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fazit.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sudutpandang": {
+   "word": "Standpunkt",
+   "file": "De-Standpunkt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Standpunkt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "investasi": {
+   "word": "Investition",
+   "file": "De-Investition.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Investition.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "inflasi": {
+   "word": "Inflation",
+   "file": "De-Inflation.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Inflation.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "krisis": {
+   "word": "Krise",
+   "file": "De-Krise.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Krise.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keuntungan": {
+   "word": "Gewinn",
+   "file": "De-Gewinn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gewinn.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pajak": {
+   "word": "steuer",
+   "file": "De-steuer.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-steuer.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "persaingan": {
+   "word": "Wettbewerb",
+   "file": "De-Wettbewerb.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wettbewerb.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hipotesis": {
+   "word": "Hypothese",
+   "file": "De-Hypothese.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hypothese.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "analisis": {
+   "word": "Analyse",
+   "file": "De-Analyse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Analyse.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "teori": {
+   "word": "Theorie",
+   "file": "De-Theorie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Theorie.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "temuan": {
+   "word": "Erkenntnis",
+   "file": "De-Erkenntnis.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Erkenntnis.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menyimpulkan": {
+   "word": "folgern",
+   "file": "De-folgern.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-folgern.ogg",
+   "artist": "Katrin Boxberger, Bernadette Perrin-Riou",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "mengutip": {
+   "word": "zitieren",
+   "file": "De-zitieren.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-zitieren.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ham": {
+   "word": "Menschenrechte",
+   "file": "De-Menschenrechte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Menschenrechte.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "korupsi": {
+   "word": "Korruption",
+   "file": "De-Korruption.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Korruption.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "reformasi": {
+   "word": "Reform",
+   "file": "De-Reform.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Reform.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pameran": {
+   "word": "Ausstellung",
+   "file": "De-Ausstellung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ausstellung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tradisi": {
+   "word": "Tradition",
+   "file": "De-Tradition.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tradition.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "penonton": {
+   "word": "Publikum",
+   "file": "De-Publikum.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Publikum.ogg",
+   "artist": "Holunder Gabriel",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kritikus": {
+   "word": "Kritiker",
+   "file": "De-Kritiker.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kritiker.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keberagaman": {
+   "word": "Vielfalt",
+   "file": "De-Vielfalt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Vielfalt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ekspresi": {
+   "word": "ausdrücken",
+   "file": "De-ausdrücken.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-ausdr%C3%BCcken.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kesadaran": {
+   "word": "Bewusstsein",
+   "file": "De-Bewusstsein.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bewusstsein.oga",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keadilan": {
+   "word": "Gerechtigkeit",
+   "file": "De-Gerechtigkeit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gerechtigkeit.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "identitas": {
+   "word": "Identität",
+   "file": "De-Identität.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Identit%C3%A4t.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nilai": {
+   "word": "Wert",
+   "file": "De-Wert.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wert.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "etika": {
+   "word": "Ethik",
+   "file": "De-Ethik.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ethik.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "paradoks": {
+   "word": "Paradox",
+   "file": "De-Paradox.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Paradox.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "prasangka": {
+   "word": "Vorurteil",
+   "file": "De-Vorurteil.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Vorurteil.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kebijaksanaan": {
+   "word": "Weisheit",
+   "file": "De-Weisheit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Weisheit.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keberadaan": {
+   "word": "Dasein",
+   "file": "De-Dasein.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Dasein.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sehubungan": {
+   "word": "bezüglich",
+   "file": "De-bezüglich.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-bez%C3%BCglich.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "terlampir": {
+   "word": "anbei",
+   "file": "De-anbei.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-anbei.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sesuai": {
+   "word": "gemäß",
+   "file": "De-gemäß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-gem%C3%A4%C3%9F.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mempertimbangkan": {
+   "word": "berücksichtigen",
+   "file": "De-berücksichtigen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-ber%C3%BCcksichtigen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menindaklanjuti": {
+   "word": "weiterverfolgen",
+   "file": "De-weiterverfolgen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-weiterverfolgen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mengusulkan": {
+   "word": "Vorschlagen",
+   "file": "De-Vorschlagen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Vorschlagen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kesepakatan": {
+   "word": "Vereinbarung",
+   "file": "De-Vereinbarung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Vereinbarung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "delegasi": {
+   "word": "Delegation",
+   "file": "De-Delegation.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Delegation.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menegaskan": {
+   "word": "betonen",
+   "file": "De-betonen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-betonen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menyiratkan": {
+   "word": "Andeuten",
+   "file": "De-Andeuten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Andeuten.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mengakui": {
+   "word": "Einräumen",
+   "file": "De-Einräumen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Einr%C3%A4umen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "membantah": {
+   "word": "widerlegen",
+   "file": "De-widerlegen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-widerlegen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menyoroti": {
+   "word": "hervorheben",
+   "file": "De-hervorheben.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-hervorheben.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "konteks": {
+   "word": "Kontext",
+   "file": "De-Kontext.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kontext.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nuansa": {
+   "word": "Nuance",
+   "file": "De-Nuance.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Nuance.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ironi": {
+   "word": "Ironie",
+   "file": "De-Ironie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ironie.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "retorika": {
+   "word": "Rhetorik",
+   "file": "De-Rhetorik.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rhetorik.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "implikasi": {
+   "word": "Implikation",
+   "file": "De-Implikation.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Implikation.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kiasan": {
+   "word": "Redewendung",
+   "file": "De-Redewendung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Redewendung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "perumpamaan": {
+   "word": "Vergleich",
+   "file": "De-Vergleich.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Vergleich.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sindiran": {
+   "word": "Sarkasmus",
+   "file": "De-Sarkasmus.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Sarkasmus.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pepatah": {
+   "word": "Spruch",
+   "file": "De-Spruch.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Spruch.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "majas": {
+   "word": "Stilmittel",
+   "file": "De-Stilmittel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stilmittel.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "amanat": {
+   "word": "Moral",
+   "file": "De-Moral.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Moral.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "harfiah": {
+   "word": "wörtlich",
+   "file": "De-wörtlich.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:De-w%C3%B6rtlich.oga",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tersirat": {
+   "word": "implizit",
+   "file": "De-implizit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-implizit.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tersurat": {
+   "word": "explizit",
+   "file": "De-explizit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-explizit.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "diagnosis": {
+   "word": "Diagnose",
+   "file": "De-Diagnose.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Diagnose.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gejalapenyakit": {
+   "word": "Symptom",
+   "file": "De-Symptom.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Symptom.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "operasi": {
+   "word": "Operation",
+   "file": "De-Operation.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Operation.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pasien": {
+   "word": "Patient",
+   "file": "De-Patient.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Patient.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "perawat": {
+   "word": "Pflegekraft",
+   "file": "De-Pflegekraft.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Pflegekraft.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "daruratmedis": {
+   "word": "Notfall",
+   "file": "De-Notfall.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Notfall.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "alergi": {
+   "word": "Allergie",
+   "file": "De-Allergie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Allergie.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemulihan": {
+   "word": "Genesung",
+   "file": "De-Genesung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Genesung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jaringan": {
+   "word": "netzwerk",
+   "file": "De-netzwerk.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-netzwerk.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keamanansiber": {
+   "word": "Cybersicherheit",
+   "file": "De-Cybersicherheit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Cybersicherheit.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "katasandi": {
+   "word": "Passwort",
+   "file": "De-Passwort.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Passwort.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "server": {
+   "word": "Server",
+   "file": "De-Server.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Server.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cadangan": {
+   "word": "Sicherungskopie",
+   "file": "De-Sicherungskopie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Sicherungskopie.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "memprogram": {
+   "word": "programmieren",
+   "file": "De-programmieren.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-programmieren.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "reservasi": {
+   "word": "Reservierung",
+   "file": "De-Reservierung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Reservierung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "resepsionis": {
+   "word": "Rezeption",
+   "file": "De-Rezeption.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rezeption.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "fasilitas": {
+   "word": "Ausstattung",
+   "file": "De-Ausstattung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ausstattung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keluhan": {
+   "word": "Beschwerde",
+   "file": "De-Beschwerde.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Beschwerde.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rencanaperjalanan": {
+   "word": "Reiseplan",
+   "file": "De-Reiseplan.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Reiseplan.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemanduwisata": {
+   "word": "Reiseleiter",
+   "file": "De-Reiseleiter.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Reiseleiter.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "paketwisata": {
+   "word": "Pauschalreise",
+   "file": "De-Pauschalreise.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Pauschalreise.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pembatalan": {
+   "word": "Stornierung",
+   "file": "De-Stornierung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stornierung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "produk": {
+   "word": "Produkt",
+   "file": "De-Produkt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Produkt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "merek": {
+   "word": "Marke",
+   "file": "De-Marke.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Marke.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "promosi": {
+   "word": "Werbeaktion",
+   "file": "De-Werbeaktion.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Werbeaktion.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "faktur": {
+   "word": "Rechnung",
+   "file": "De-Rechnung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rechnung.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pengiriman": {
+   "word": "Lieferung",
+   "file": "De-Lieferung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Lieferung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "presentasi": {
+   "word": "Präsentation",
+   "file": "De-Präsentation.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Pr%C3%A4sentation.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pangsapasar": {
+   "word": "Marktanteil",
+   "file": "De-Marktanteil.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Marktanteil.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selamat": {
+   "word": "herzlichen Glückwunsch",
+   "file": "De-herzlichen Glückwunsch.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-herzlichen_Gl%C3%BCckwunsch.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ulangtahun": {
+   "word": "alles Gute zum Geburtstag",
+   "file": "De-alles Gute zum Geburtstag.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-alles_Gute_zum_Geburtstag.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menikah": {
+   "word": "verheiratet",
+   "file": "De-verheiratet.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-verheiratet.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "seribu": {
+   "word": "tausend",
+   "file": "De-tausend.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-tausend.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "setengah": {
+   "word": "Hälfte",
+   "file": "De-Hälfte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%A4lfte.ogg",
+   "artist": "Fojhtirf",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "mi": {
+   "word": "nudeln",
+   "file": "De-nudeln.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-nudeln.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "haus": {
+   "word": "durstig",
+   "file": "De-durstig.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-durstig.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jarang": {
+   "word": "selten",
+   "file": "De-selten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-selten.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "taman": {
+   "word": "Park",
+   "file": "De-Park.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Park.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "kantorpos": {
+   "word": "Postamt",
+   "file": "De-Postamt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Postamt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lantai": {
+   "word": "Stockwerk",
+   "file": "De-Stockwerk.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stockwerk.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tas": {
+   "word": "Tasche",
+   "file": "De-Tasche.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tasche.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "ukuran": {
+   "word": "Größe",
+   "file": "De-Größe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gr%C3%B6%C3%9Fe.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "diskon": {
+   "word": "Rabatt",
+   "file": "De-Rabatt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rabatt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "buka": {
+   "word": "geöffnet",
+   "file": "De-geöffnet.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-ge%C3%B6ffnet.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "halte": {
+   "word": "Bushaltestelle",
+   "file": "De-Bushaltestelle.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bushaltestelle.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pelabuhan": {
+   "word": "Hafen",
+   "file": "De-Hafen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hafen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "kursi": {
+   "word": "Sitzplatz",
+   "file": "De-Sitzplatz.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Sitzplatz.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sopir": {
+   "word": "Fahrer",
+   "file": "De-Fahrer.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fahrer.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "batuk": {
+   "word": "husten",
+   "file": "De-husten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-husten.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pilek": {
+   "word": "Erkältung",
+   "file": "De-Erkältung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Erk%C3%A4ltung.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sejuk": {
+   "word": "kühl",
+   "file": "De-kühl.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-k%C3%BChl.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pulau": {
+   "word": "Insel",
+   "file": "De-Insel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Insel.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "mendengarkan": {
+   "word": "zuhören",
+   "file": "De-zuhören.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-zuh%C3%B6ren.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menggambar": {
+   "word": "zeichnen",
+   "file": "De-zeichnen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-zeichnen.ogg",
+   "artist": "Edward Montgomery Harrington",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "perpustakaan": {
+   "word": "Bibliothek",
+   "file": "De-Bibliothek.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bibliothek.ogg",
+   "artist": "Fojhtirf",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "memancing": {
+   "word": "Angeln",
+   "file": "De-Angeln.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Angeln.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bersepeda": {
+   "word": "Rad fahren",
+   "file": "De-Rad fahren.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rad_fahren.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mendaki": {
+   "word": "Wandern",
+   "file": "De-Wandern.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wandern.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "visa": {
+   "word": "Visum",
+   "file": "De-Visum.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Visum.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "matauang": {
+   "word": "Währung",
+   "file": "De-Währung.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-W%C3%A4hrung.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "berkemas": {
+   "word": "packen",
+   "file": "De-packen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-packen.ogg",
+   "artist": "Jakob.scholbach",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "keberangkatan": {
+   "word": "abfahrt",
+   "file": "De-abfahrt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-abfahrt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "asing": {
+   "word": "ausländisch",
+   "file": "De-ausländisch.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-ausl%C3%A4ndisch.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menginap": {
+   "word": "übernachten",
+   "file": "De-übernachten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-%C3%BCbernachten.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "bangga": {
+   "word": "stolz",
+   "file": "De-stolz.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-stolz.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "malu": {
+   "word": "Verlegen",
+   "file": "De-Verlegen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Verlegen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bosan": {
+   "word": "gelangweilt",
+   "file": "De-gelangweilt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-gelangweilt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "segera": {
+   "word": "bald",
+   "file": "De-bald.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-bald.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "masakecil": {
+   "word": "Kindheit",
+   "file": "De-Kindheit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kindheit.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "halo": {
+   "word": "hallo",
+   "file": "LL-Q188 (deu)-Natschoba-hallo.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-hallo.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pagi": {
+   "word": "guten Morgen",
+   "file": "LL-Q188 (deu)-Natschoba-guten Morgen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-guten_Morgen.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "malam": {
+   "word": "guten Abend",
+   "file": "LL-Q188 (deu)-Natschoba-guten Abend.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-guten_Abend.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "samasama": {
+   "word": "bitte",
+   "file": "LL-Q188 (deu)-Natschoba-bitte.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-bitte.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "maaf": {
+   "word": "es tut mir leid",
+   "file": "LL-Q188 (deu)-Djknusper-es tut mir leid.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Djknusper-es_tut_mir_leid.wav",
+   "artist": "Djknusper",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ya": {
+   "word": "ja",
+   "file": "LL-Q188 (deu)-Natschoba-ja.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-ja.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tidak": {
+   "word": "nein",
+   "file": "LL-Q188 (deu)-Natschoba-nein.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-nein.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pagihari": {
+   "word": "morgen",
+   "file": "LL-Q188 (deu)-Natschoba-morgen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-morgen.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "data": {
+   "word": "Daten",
+   "file": "LL-Q188 (deu)-Mukeber-Daten.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Mukeber-Daten.wav",
+   "artist": "Mukeber",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ai": {
+   "word": "Künstliche Intelligenz",
+   "file": "De-Künstliche Intelligenz.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCnstliche_Intelligenz.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "warisan": {
+   "word": "Kulturerbe",
+   "file": "LL-Q188 (deu)-NotoriousMonster-Kulturerbe.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-NotoriousMonster-Kulturerbe.wav",
+   "artist": "NotoriousMonster",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "inspirasi": {
+   "word": "Inspiration",
+   "file": "LL-Q188 (deu)-ENERGY ENCHANTED-Inspiration.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-ENERGY_ENCHANTED-Inspiration.wav",
+   "artist": "ENERGY ENCHANTED",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "vaksin": {
+   "word": "Impfstoff",
+   "file": "LL-Q188 (deu)-Daniel Mietchen-Impfstoff.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Daniel_Mietchen-Impfstoff.wav",
+   "artist": "Daniel Mietchen",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "perangkatlunak": {
+   "word": "Software",
+   "file": "LL-Q188 (deu)-Beat Ruest-Software.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Beat_Ruest-Software.wav",
+   "artist": "Beat Ruest",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pembaruan": {
+   "word": "update",
+   "file": "LL-Q188 (deu)-Sebastian Wallroth-update.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-update.wav",
+   "artist": "Sebastian Wallroth",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "siang": {
+   "word": "guten Tag",
+   "file": "LL-Q188 (deu)-Natschoba-guten Tag.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-guten_Tag.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selamatdatang": {
+   "word": "willkommen",
+   "file": "LL-Q188 (deu)-Natschoba-willkommen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-willkommen.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tolong": {
+   "word": "bitte",
+   "file": "LL-Q188 (deu)-Natschoba-bitte.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-bitte.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "oke": {
+   "word": "okay",
+   "file": "LL-Q188 (deu)-Trypeds-okay.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Trypeds-okay.wav",
+   "artist": "Trypeds",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "selamattidur": {
+   "word": "gute Nacht",
+   "file": "LL-Q188 (deu)-Natschoba-gute Nacht.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-gute_Nacht.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sampaijumpa": {
+   "word": "bis bald",
+   "file": "LL-Q188 (deu)-Natschoba-bis bald.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-bis_bald.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "depan": {
+   "word": "vor",
+   "file": "LL-Q188 (deu)-Natschoba-vor.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-vor.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mandi": {
+   "word": "Baden",
+   "file": "LL-Q188 (deu)-Michael Schoenitzer (MichaelSchoenitzer)-Baden.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Michael_Schoenitzer_(MichaelSchoenitzer)-Baden.wav",
+   "artist": "Michael Schoenitzer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "bertanya": {
+   "word": "Fragen",
+   "file": "LL-Q188 (deu)-Sebastian Wallroth-Fragen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-Fragen.wav",
+   "artist": "Sebastian Wallroth",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kisah": {
+   "word": "die Geschichte",
+   "file": "LL-Q188 (deu)-Natschoba-die Geschichte.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Natschoba-die_Geschichte.wav",
+   "artist": "Natschoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pindah": {
+   "word": "Umziehen",
+   "file": "LL-Q188 (deu)-Jeuwre-Umziehen.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Jeuwre-Umziehen.wav",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  },
  "prancis": {
@@ -24091,6 +26195,526 @@
    "artist": "Le Commissaire",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "khawatir": {
+   "word": "inquiet",
+   "file": "Fr-inquiet.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-inquiet.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "tanggungjawab": {
+   "word": "la responsabilité",
+   "file": "Fr-la responsabilité.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-la_responsabilit%C3%A9.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "menghemat": {
+   "word": "économiser",
+   "file": "Fr-économiser.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-%C3%A9conomiser.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "meskipun": {
+   "word": "bien que",
+   "file": "Fr-bien que.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-bien_que.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "investasi": {
+   "word": "l'investissement",
+   "file": "Fr-l'investissement.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-l%27investissement.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "keberagaman": {
+   "word": "la diversité",
+   "file": "Fr-la diversité.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-la_diversit%C3%A9.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "membantah": {
+   "word": "réfuter",
+   "file": "Fr-réfuter.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-r%C3%A9futer.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pemulihan": {
+   "word": "guérison",
+   "file": "Fr-guérison.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-gu%C3%A9rison.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "batuk": {
+   "word": "toux",
+   "file": "Fr-toux.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr-toux.ogg",
+   "artist": "Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "halo": {
+   "word": "salut",
+   "file": "LL-Q150 (fra)-LoquaxFR-salut.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-salut.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pagi": {
+   "word": "bonjour",
+   "file": "LL-Q150 (fra)-LoquaxFR-bonjour.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bonjour.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "malam": {
+   "word": "bonsoir",
+   "file": "LL-Q150 (fra)-LoquaxFR-bonsoir.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bonsoir.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "terimakasih": {
+   "word": "merci",
+   "file": "LL-Q150 (fra)-LoquaxFR-merci.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-merci.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "samasama": {
+   "word": "de rien",
+   "file": "LL-Q150 (fra)-LoquaxFR-de rien.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-de_rien.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "maaf": {
+   "word": "désolé",
+   "file": "LL-Q150 (fra)-LoquaxFR-désolé.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%A9sol%C3%A9.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "permisi": {
+   "word": "excusez-moi",
+   "file": "LL-Q150 (fra)-LoquaxFR-excusez-moi.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-excusez-moi.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tidak": {
+   "word": "non",
+   "file": "LL-Q150 (fra)-WikiLucas00-non.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-non.wav",
+   "artist": "WikiLucas00",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dadah": {
+   "word": "au revoir",
+   "file": "LL-Q150 (fra)-LoquaxFR-au revoir.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-au_revoir.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "indonesia": {
+   "word": "Indonésie",
+   "file": "LL-Q150 (fra)-Sartus85-Indonésie.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-Indon%C3%A9sie.wav",
+   "artist": "Sartus85",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lurus": {
+   "word": "tout droit",
+   "file": "LL-Q150 (fra)-Poslovitch-tout droit.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tout_droit.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "toilet": {
+   "word": "toilettes",
+   "file": "LL-Q150 (fra)-DenisdeShawi-toilettes.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DenisdeShawi-toilettes.wav",
+   "artist": "DenisdeShawi",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "akhirpekan": {
+   "word": "week-end",
+   "file": "LL-Q150 (fra)-Poslovitch-week-end.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-week-end.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pemesanan": {
+   "word": "réservation",
+   "file": "LL-Q150 (fra)-WikiLucas00-réservation.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-r%C3%A9servation.wav",
+   "artist": "WikiLucas00",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "setuju": {
+   "word": "être d'accord",
+   "file": "LL-Q150 (fra)-LightD31-être d'accord.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LightD31-%C3%AAtre_d%27accord.wav",
+   "artist": "LightD31",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gaji": {
+   "word": "salaire",
+   "file": "LL-Q150 (fra)-Sartus85-salaire.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-salaire.wav",
+   "artist": "Sartus85",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "berita": {
+   "word": "informations",
+   "file": "LL-Q150 (fra)-Poslovitch-informations.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-informations.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "data": {
+   "word": "données",
+   "file": "LL-Q150 (fra)-0x010C-données.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-donn%C3%A9es.wav",
+   "artist": "0x010C",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ai": {
+   "word": "intelligence artificielle",
+   "file": "LL-Q150 (fra)-0x010C-intelligence artificielle.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-intelligence_artificielle.wav",
+   "artist": "0x010C",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sampah": {
+   "word": "déchets",
+   "file": "LL-Q150 (fra)-Eihel-déchets.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-d%C3%A9chets.wav",
+   "artist": "Eihel",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "strategi": {
+   "word": "stratégie",
+   "file": "LL-Q150 (fra)-Poslovitch-stratégie.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-strat%C3%A9gie.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "hipotesis": {
+   "word": "hypothèse",
+   "file": "LL-Q150 (fra)-Eihel-hypothèse.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-hypoth%C3%A8se.wav",
+   "artist": "Eihel",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "temuan": {
+   "word": "résultats",
+   "file": "LL-Q150 (fra)-0x010C-résultats.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-r%C3%A9sultats.wav",
+   "artist": "0x010C",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemilu": {
+   "word": "élections",
+   "file": "LL-Q150 (fra)-Poslovitch-élections.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-%C3%A9lections.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ham": {
+   "word": "Les Droits de l'homme",
+   "file": "LL-Q150 (fra)-Jules78120-Les Droits de l'homme.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-Les_Droits_de_l%27homme.wav",
+   "artist": "Jules78120",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kebijaksanaan": {
+   "word": "sagesse",
+   "file": "LL-Q150 (fra)-Sartus85-sagesse.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-sagesse.wav",
+   "artist": "Sartus85",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pepatah": {
+   "word": "dicton",
+   "file": "LL-Q150 (fra)-VictorDtmtc-dicton.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-VictorDtmtc-dicton.wav",
+   "artist": "VictorDtmtc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "diagnosis": {
+   "word": "diagnostic",
+   "file": "LL-Q150 (fra)-Poslovitch-diagnostic.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-diagnostic.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "gejalapenyakit": {
+   "word": "symptôme",
+   "file": "LL-Q150 (fra)-VictorDtmtc-symptôme.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-VictorDtmtc-sympt%C3%B4me.wav",
+   "artist": "VictorDtmtc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "resep": {
+   "word": "ordonnance",
+   "file": "LL-Q150 (fra)-LoquaxFR-ordonnance.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-ordonnance.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "operasi": {
+   "word": "opération",
+   "file": "LL-Q150 (fra)-LoquaxFR-opération.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-op%C3%A9ration.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "daruratmedis": {
+   "word": "urgence",
+   "file": "LL-Q150 (fra)-Sartus85-urgence.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-urgence.wav",
+   "artist": "Sartus85",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "alergi": {
+   "word": "allergie",
+   "file": "LL-Q150 (fra)-LoquaxFR-allergie.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-allergie.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jaringan": {
+   "word": "réseau",
+   "file": "LL-Q150 (fra)-Sartus85-réseau.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-r%C3%A9seau.wav",
+   "artist": "Sartus85",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "komputasiawan": {
+   "word": "informatique en nuage",
+   "file": "LL-Q150 (fra)-LoquaxFR-informatique en nuage.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-informatique_en_nuage.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "fasilitas": {
+   "word": "équipements",
+   "file": "LL-Q150 (fra)-Poslovitch-équipements.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-%C3%A9quipements.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "rencanaperjalanan": {
+   "word": "itinéraire",
+   "file": "LL-Q150 (fra)-Poslovitch-itinéraire.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-itin%C3%A9raire.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pembatalan": {
+   "word": "annulation",
+   "file": "LL-Q150 (fra)-WikiLucas00-annulation.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-annulation.wav",
+   "artist": "WikiLucas00",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "penjualan": {
+   "word": "ventes",
+   "file": "LL-Q150 (fra)-Eihel-ventes.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-ventes.wav",
+   "artist": "Eihel",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pengiriman": {
+   "word": "livraison",
+   "file": "LL-Q150 (fra)-Poslovitch-livraison.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-livraison.wav",
+   "artist": "Poslovitch",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sasaran": {
+   "word": "objectif",
+   "file": "LL-Q150 (fra)-WikiLucas00-objectif.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-objectif.wav",
+   "artist": "WikiLucas00",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "siang": {
+   "word": "bonjour",
+   "file": "LL-Q150 (fra)-LoquaxFR-bonjour.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bonjour.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selamatdatang": {
+   "word": "bienvenue",
+   "file": "LL-Q150 (fra)-LoquaxFR-bienvenue.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bienvenue.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selamat": {
+   "word": "félicitations",
+   "file": "LL-Q150 (fra)-LoquaxFR-félicitations.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-f%C3%A9licitations.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "oke": {
+   "word": "d'accord",
+   "file": "LL-Q150 (fra)-WikiLucas00-d'accord.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-d%27accord.wav",
+   "artist": "WikiLucas00",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tuan": {
+   "word": "monsieur",
+   "file": "LL-Q150 (fra)-LoquaxFR-monsieur.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-monsieur.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selamattidur": {
+   "word": "bonne nuit",
+   "file": "LL-Q150 (fra)-LoquaxFR-bonne nuit.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bonne_nuit.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sampaijumpa": {
+   "word": "à plus tard",
+   "file": "LL-Q150 (fra)-LoquaxFR-à plus tard.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A0_plus_tard.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ulangtahun": {
+   "word": "joyeux anniversaire",
+   "file": "LL-Q150 (fra)-LoquaxFR-joyeux anniversaire.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-joyeux_anniversaire.wav",
+   "artist": "LoquaxFR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "orangtua": {
+   "word": "parents",
+   "file": "LL-Q150 (fra)-Ben (Mathsou)-parents.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ben_(Mathsou)-parents.wav",
+   "artist": "Ben",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pedas": {
+   "word": "épicé",
+   "file": "LL-Q150 (fra)-Pamputt-épicé.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-%C3%A9pic%C3%A9.wav",
+   "artist": "Pamputt",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "baju": {
+   "word": "vêtements",
+   "file": "LL-Q150 (fra)-0x010C-vêtements.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-v%C3%AAtements.wav",
+   "artist": "0x010C",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pilek": {
+   "word": "rhume",
+   "file": "LL-Q150 (fra)-Eihel-rhume.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-rhume.wav",
+   "artist": "Eihel",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "kamera": {
+   "word": "appareil photo",
+   "file": "LL-Q150 (fra)-DSwissK-appareil photo.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-appareil_photo.wav",
+   "artist": "DSwissK",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "bagasi": {
+   "word": "bagages",
+   "file": "LL-Q150 (fra)-Eihel-bagages.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-bagages.wav",
+   "artist": "Eihel",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "malu": {
+   "word": "embarrassé",
+   "file": "LL-Q150 (fra)-VictorDtmtc-embarrassé.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-VictorDtmtc-embarrass%C3%A9.wav",
+   "artist": "VictorDtmtc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  },
  "spanyol": {
@@ -27997,6 +30621,462 @@
    "artist": "Rodelar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "maaf": {
+   "word": "lo siento",
+   "file": "Es-lo siento.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-lo_siento.ogg",
+   "artist": "Fibonacci",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "permisi": {
+   "word": "perdón",
+   "file": "Es-perdón.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-perd%C3%B3n.ogg",
+   "artist": "Fibonacci",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "dadah": {
+   "word": "adiós",
+   "file": "Es-adiós.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-adi%C3%B3s.ogg",
+   "artist": "Fibonacci",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "kemarin": {
+   "word": "ayer",
+   "file": "Es-ayer.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-ayer.ogg",
+   "artist": "Tino_no",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keberagaman": {
+   "word": "diversidad",
+   "file": "Es-diversidad.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-diversidad.ogg",
+   "artist": "Octavio Paniagua-Taboada (Mexico)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lantai": {
+   "word": "piso",
+   "file": "Es-piso.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-piso.oga",
+   "artist": "Tino no",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "menunggu": {
+   "word": "esperar",
+   "file": "Es-esperar.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-esperar.ogg",
+   "artist": "Octavio Paniagua-Taboada (Mexico)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cinta": {
+   "word": "amor",
+   "file": "Es-amor.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Es-amor.ogg",
+   "artist": "unjourparfait",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  "halo": {
+   "word": "hola",
+   "file": "LL-Q1321 (spa)-Nicolas Lopez de Silanes WMFr-hola.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Nicolas_Lopez_de_Silanes_WMFr-hola.wav",
+   "artist": "Nicolas Lopez de Silanes WMFr",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pagi": {
+   "word": "buenos días",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-buenos días.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-buenos_d%C3%ADas.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "malam": {
+   "word": "buenas noches",
+   "file": "LL-Q1321 (spa)-Marreromarco-buenas noches.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-buenas_noches.wav",
+   "artist": "Marreromarco",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "terimakasih": {
+   "word": "gracias",
+   "file": "LL-Q1321 (spa)-AdrianAbdulBaha-gracias.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-gracias.wav",
+   "artist": "AdrianAbdulBaha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "samasama": {
+   "word": "de nada",
+   "file": "LL-Q1321 (spa)-Marreromarco-de nada.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-de_nada.wav",
+   "artist": "Marreromarco",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ya": {
+   "word": "sí",
+   "file": "LL-Q1321 (spa)-AdrianAbdulBaha-sí.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-s%C3%AD.wav",
+   "artist": "AdrianAbdulBaha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tidak": {
+   "word": "no",
+   "file": "LL-Q1321 (spa)-Precision27-no.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-no.wav",
+   "artist": "Precision27",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "negara": {
+   "word": "país",
+   "file": "LL-Q1321 (spa)-Precision27-país.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-pa%C3%ADs.wav",
+   "artist": "Precision27",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "roti": {
+   "word": "pan",
+   "file": "LL-Q1321 (spa)-Eavqwiki-pan.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-pan.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "teh": {
+   "word": "té",
+   "file": "LL-Q1321 (spa)-Eavqwiki-té.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-t%C3%A9.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ikan": {
+   "word": "pescado",
+   "file": "LL-Q1321 (spa)-Sinaloa-pescado.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Sinaloa-pescado.wav",
+   "artist": "Sinaloa",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "minggu": {
+   "word": "semana",
+   "file": "LL-Q1321 (spa)-Precision27-semana.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-semana.wav",
+   "artist": "Precision27",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stasiun": {
+   "word": "La Estación",
+   "file": "LL-Q1321 (spa)-Remux-La Estación.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Remux-La_Estaci%C3%B3n.wav",
+   "artist": "Remux",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hotel": {
+   "word": "hotel",
+   "file": "LL-Q1321 (spa)-Eavqwiki-hotel.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-hotel.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mobil": {
+   "word": "coche",
+   "file": "LL-Q1321 (spa)-Eavqwiki-coche.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-coche.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bus": {
+   "word": "autobús",
+   "file": "LL-Q1321 (spa)-Eavqwiki-autobús.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-autob%C3%BAs.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rumahsakit": {
+   "word": "Hospital",
+   "file": "LL-Q1321 (spa)-Rubýñ-Hospital.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-Hospital.wav",
+   "artist": "Rubýñ",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "cuaca": {
+   "word": "tiempo",
+   "file": "LL-Q1321 (spa)-Precision27-tiempo.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tiempo.wav",
+   "artist": "Precision27",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "film": {
+   "word": "película",
+   "file": "LL-Q1321 (spa)-Eavqwiki-película.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-pel%C3%ADcula.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemesanan": {
+   "word": "reserva",
+   "file": "LL-Q1321 (spa)-Marreromarco-reserva.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-reserva.wav",
+   "artist": "Marreromarco",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "internet": {
+   "word": "Internet",
+   "file": "LL-Q1321 (spa)-GlyphEnjoyer-Internet.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-Internet.wav",
+   "artist": "GlyphEnjoyer",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "iklim": {
+   "word": "cambio climático",
+   "file": "LL-Q1321 (spa)-Akhram-cambio climático.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Akhram-cambio_clim%C3%A1tico.wav",
+   "artist": "Akhram",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pemerintah": {
+   "word": "gobierno",
+   "file": "LL-Q1321 (spa)-Precision27-gobierno.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-gobierno.wav",
+   "artist": "Precision27",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pemilu": {
+   "word": "elecciones",
+   "file": "LL-Q1321 (spa)-Precision27-elecciones.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-elecciones.wav",
+   "artist": "Precision27",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pameran": {
+   "word": "exposición",
+   "file": "LL-Q1321 (spa)-Eavqwiki-exposición.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-exposici%C3%B3n.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "siang": {
+   "word": "buenas tardes",
+   "file": "LL-Q1321 (spa)-Marreromarco-buenas tardes.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-buenas_tardes.wav",
+   "artist": "Marreromarco",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selamatdatang": {
+   "word": "bienvenido",
+   "file": "LL-Q1321 (spa)-AdrianAbdulBaha-bienvenido.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-bienvenido.wav",
+   "artist": "AdrianAbdulBaha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tolong": {
+   "word": "por favor",
+   "file": "LL-Q1321 (spa)-AdrianAbdulBaha-por favor.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-por_favor.wav",
+   "artist": "AdrianAbdulBaha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "oke": {
+   "word": "vale",
+   "file": "LL-Q1321 (spa)-Marreromarco-vale.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vale.wav",
+   "artist": "Marreromarco",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "selamattidur": {
+   "word": "buenas noches",
+   "file": "LL-Q1321 (spa)-Marreromarco-buenas noches.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-buenas_noches.wav",
+   "artist": "Marreromarco",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sarapan": {
+   "word": "desayuno",
+   "file": "LL-Q1321 (spa)-Eavqwiki-desayuno.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-desayuno.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "makansiang": {
+   "word": "almuerzo",
+   "file": "LL-Q1321 (spa)-Eavqwiki-almuerzo.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-almuerzo.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "susu": {
+   "word": "leche",
+   "file": "LL-Q1321 (spa)-Julie Samothrace-leche.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Julie_Samothrace-leche.wav",
+   "artist": "Julie Samothrace",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gula": {
+   "word": "azúcar",
+   "file": "LL-Q1321 (spa)-Julie Samothrace-azúcar.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Julie_Samothrace-az%C3%BAcar.wav",
+   "artist": "Julie Samothrace",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "siangh": {
+   "word": "tarde",
+   "file": "LL-Q1321 (spa)-AdrianAbdulBaha-tarde.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tarde.wav",
+   "artist": "AdrianAbdulBaha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sana": {
+   "word": "allí",
+   "file": "LL-Q1321 (spa)-Sinaloa-allí.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Sinaloa-all%C3%AD.wav",
+   "artist": "Sinaloa",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "belok": {
+   "word": "girar",
+   "file": "LL-Q1321 (spa)-Guergana-girar.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Guergana-girar.wav",
+   "artist": "Guergana",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sepatu": {
+   "word": "zapato",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-zapato.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-zapato.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "biru": {
+   "word": "azul",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-azul.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-azul.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "buka": {
+   "word": "abierto",
+   "file": "LL-Q1321 (spa)-Ivanhercaz-abierto.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Ivanhercaz-abierto.wav",
+   "artist": "Ivanhercaz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cepat": {
+   "word": "rápido",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-rápido.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-r%C3%A1pido.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "wajah": {
+   "word": "cara",
+   "file": "LL-Q1321 (spa)-Eavqwiki-cara.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-cara.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hangat": {
+   "word": "cálido",
+   "file": "LL-Q1321 (spa)-Guergana-cálido.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Guergana-c%C3%A1lido.wav",
+   "artist": "Guergana",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "membuka": {
+   "word": "abrir",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-abrir.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-abrir.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mengirim": {
+   "word": "enviar",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-enviar.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-enviar.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "buku": {
+   "word": "libro",
+   "file": "LL-Q1321 (spa)-Eavqwiki-libro.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-libro.wav",
+   "artist": "Eavqwiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menukar": {
+   "word": "cambiar",
+   "file": "LL-Q1321 (spa)-AdrianAbdulBaha-cambiar.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cambiar.wav",
+   "artist": "AdrianAbdulBaha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lupa": {
+   "word": "olvidar",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-olvidar.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-olvidar.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "memutuskan": {
+   "word": "decidir",
+   "file": "LL-Q1321 (spa)-Rodrigo5260-decidir.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-decidir.wav",
+   "artist": "Rodrigo5260",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
  },
  "rusia": {
@@ -36025,6 +39105,462 @@
    "artist": "DivoLetto",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pagi": {
+   "word": "buongiorno",
+   "file": "It-buongiorno.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-buongiorno.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "dekat": {
+   "word": "vicino",
+   "file": "It-vicino.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-vicino.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "polusi": {
+   "word": "l'inquinamento",
+   "file": "It-l'inquinamento.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-l%27inquinamento.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "makna": {
+   "word": "senso",
+   "file": "It-senso.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-senso.ogg",
+   "artist": "Accurimbono",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "kesepakatan": {
+   "word": "accordo",
+   "file": "It-accordo.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-accordo.ogg",
+   "artist": "Broc",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  "sampaijumpa": {
+   "word": "a presto",
+   "file": "It-a presto.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-a_presto.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "sedikit": {
+   "word": "poco",
+   "file": "It-poco.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-poco.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "susu": {
+   "word": "il latte",
+   "file": "It-il latte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-il_latte.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "gula": {
+   "word": "lo zucchero",
+   "file": "It-lo zucchero.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-lo_zucchero.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "baju": {
+   "word": "i vestiti",
+   "file": "It-i vestiti.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-i_vestiti.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "menjual": {
+   "word": "vendere",
+   "file": "It-vendere.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-vendere.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "motor": {
+   "word": "motocicletta",
+   "file": "It-motocicletta.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:It-motocicletta.oga",
+   "artist": "Joriola",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "cepat": {
+   "word": "veloce",
+   "file": "It-veloce.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-veloce.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "lambat": {
+   "word": "lento",
+   "file": "It-lento.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-lento.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "rambut": {
+   "word": "i capelli",
+   "file": "It-i capelli.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-i_capelli.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "bangun": {
+   "word": "svegliarsi",
+   "file": "It-svegliarsi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-svegliarsi.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "membersihkan": {
+   "word": "pulire",
+   "file": "It-pulire.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-pulire.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "menggambar": {
+   "word": "disegnare",
+   "file": "It-disegnare.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-disegnare.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "asing": {
+   "word": "straniero",
+   "file": "It-straniero.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-straniero.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "budayaw": {
+   "word": "la cultura",
+   "file": "It-la cultura.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-la_cultura.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "permisi": {
+   "word": "scusi",
+   "file": "It-scusi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-scusi.ogg",
+   "artist": "Fibonacci",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "selamattidur": {
+   "word": "buonanotte",
+   "file": "It-buonanotte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:It-buonanotte.ogg",
+   "artist": "Marta Carbone, Association Shtooka",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  "halo": {
+   "word": "ciao",
+   "file": "LL-Q652 (ita)-XANA000-ciao.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-ciao.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "malam": {
+   "word": "buonasera",
+   "file": "LL-Q652 (ita)-XANA000-buonasera.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-buonasera.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "terimakasih": {
+   "word": "grazie",
+   "file": "LL-Q652 (ita)-XANA000-grazie.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-grazie.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "samasama": {
+   "word": "prego",
+   "file": "LL-Q652 (ita)-XANA000-prego.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-prego.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ya": {
+   "word": "sì",
+   "file": "LL-Q652 (ita)-XANA000-sì.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-s%C3%AC.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "tidak": {
+   "word": "NO",
+   "file": "LL-Q652 (ita)-XANA000-NO.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-NO.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "dadah": {
+   "word": "arrivederci",
+   "file": "LL-Q652 (ita)-XANA000-arrivederci.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-arrivederci.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "indonesia": {
+   "word": "Indonesia",
+   "file": "LL-Q652 (ita)-Francyskus-Indonesia.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Francyskus-Indonesia.wav",
+   "artist": "Francyskus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pemesanan": {
+   "word": "prenotazione",
+   "file": "LL-Q652 (ita)-LangPao-prenotazione.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-LangPao-prenotazione.wav",
+   "artist": "LangPao",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tanggungjawab": {
+   "word": "responsabilità",
+   "file": "LL-Q652 (ita)-DiplomaticBadger-responsabilità.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-DiplomaticBadger-responsabilit%C3%A0.wav",
+   "artist": "DiplomaticBadger",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "iklim": {
+   "word": "cambiamento climatico",
+   "file": "LL-Q652 (ita)-Iopensa-cambiamento climatico.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Iopensa-cambiamento_climatico.wav",
+   "artist": "Iopensa",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "teori": {
+   "word": "teoria",
+   "file": "LL-Q652 (ita)-Jennum-teoria.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Jennum-teoria.wav",
+   "artist": "Jennum",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "tradisi": {
+   "word": "tradizione",
+   "file": "LL-Q652 (ita)-Jennum-tradizione.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Jennum-tradizione.wav",
+   "artist": "Jennum",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "operasi": {
+   "word": "operazione",
+   "file": "LL-Q652 (ita)-DiplomaticBadger-operazione.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-DiplomaticBadger-operazione.wav",
+   "artist": "DiplomaticBadger",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "daruratmedis": {
+   "word": "emergenza",
+   "file": "LL-Q652 (ita)-LangPao-emergenza.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-LangPao-emergenza.wav",
+   "artist": "LangPao",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "alergi": {
+   "word": "allergia",
+   "file": "LL-Q652 (ita)-Crunchy Cloaky Crackdown-allergia.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Crunchy_Cloaky_Crackdown-allergia.wav",
+   "artist": "Crunchy Cloaky Crackdown",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "tamuhotel": {
+   "word": "ospite",
+   "file": "LL-Q652 (ita)-DiplomaticBadger-ospite.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-DiplomaticBadger-ospite.wav",
+   "artist": "DiplomaticBadger",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "rencanaperjalanan": {
+   "word": "itinerario",
+   "file": "LL-Q652 (ita)-LangPao-itinerario.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-LangPao-itinerario.wav",
+   "artist": "LangPao",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "siang": {
+   "word": "buon pomeriggio",
+   "file": "LL-Q652 (ita)-XANA000-buon pomeriggio.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-buon_pomeriggio.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "selamatdatang": {
+   "word": "Benvenuto",
+   "file": "LL-Q652 (ita)-XANA000-Benvenuto.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-Benvenuto.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "tolong": {
+   "word": "per favore",
+   "file": "LL-Q652 (ita)-XANA000-per favore.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-per_favore.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "selamat": {
+   "word": "congratulazioni",
+   "file": "LL-Q652 (ita)-LangPao-congratulazioni.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-LangPao-congratulazioni.wav",
+   "artist": "LangPao",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "oke": {
+   "word": "va bene",
+   "file": "LL-Q652 (ita)-LangPao-va bene.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-LangPao-va_bene.wav",
+   "artist": "LangPao",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ulangtahun": {
+   "word": "buon compleanno",
+   "file": "LL-Q652 (ita)-XANA000-buon compleanno.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-buon_compleanno.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "cucu": {
+   "word": "nipote",
+   "file": "LL-Q652 (ita)-LangPao-nipote.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-LangPao-nipote.wav",
+   "artist": "LangPao",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cantik": {
+   "word": "bella",
+   "file": "LL-Q652 (ita)-Jennum-bella.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Jennum-bella.wav",
+   "artist": "Jennum",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "awal": {
+   "word": "presto",
+   "file": "LL-Q652 (ita)-LangPao-presto.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-LangPao-presto.wav",
+   "artist": "LangPao",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kantorpos": {
+   "word": "Ufficio postale",
+   "file": "LL-Q652 (ita)-XANA000-Ufficio postale.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-Ufficio_postale.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "celana": {
+   "word": "pantaloni",
+   "file": "LL-Q652 (ita)-Jennum-pantaloni.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Jennum-pantaloni.wav",
+   "artist": "Jennum",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "kursi": {
+   "word": "posto",
+   "file": "LL-Q652 (ita)-Jennum-posto.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Jennum-posto.wav",
+   "artist": "Jennum",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "sehat": {
+   "word": "sano",
+   "file": "LL-Q652 (ita)-DiplomaticBadger-sano.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-DiplomaticBadger-sano.wav",
+   "artist": "DiplomaticBadger",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "basah": {
+   "word": "bagnato",
+   "file": "LL-Q652 (ita)-Jennum-bagnato.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-Jennum-bagnato.wav",
+   "artist": "Jennum",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "gitar": {
+   "word": "chitarra",
+   "file": "LL-Q652 (ita)-GiovanniPen-chitarra.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-GiovanniPen-chitarra.wav",
+   "artist": "GiovanniPen",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "konser": {
+   "word": "concerto",
+   "file": "LL-Q652 (ita)-DiplomaticBadger-concerto.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-DiplomaticBadger-concerto.wav",
+   "artist": "DiplomaticBadger",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "beacukai": {
+   "word": "Dogana",
+   "file": "LL-Q652 (ita)-XANA000-Dogana.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q652_(ita)-XANA000-Dogana.wav",
+   "artist": "XANA000",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
  },
  "thai": {

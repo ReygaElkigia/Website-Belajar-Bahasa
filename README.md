@@ -71,7 +71,7 @@ Tombol dengar mencoba tiga sumber berurutan:
 
    `fetch-tatoeba-audio.mjs` mengambil kalimat Tatoeba beraudio berlisensi bebas (CC BY / CC0) yang isinya persis satu kosakata, misalnya "ไป" atau "ยินดีต้อนรับ"; URL-nya langsung ke `audio.tatoeba.org` (MP3).
 
-   Cakupan saat ini dari 625 kata: Rusia 565, Mandarin 443, Jepang 409, Arab 393, Korea 267, Hindi 265, Thai 88. Rekaman bebas berbahasa Arab, Hindi, Jepang, Korea, Mandarin, dan Thai di Commons dan Tatoeba sudah habis dicocokkan; kata sisanya dibacakan suara perangkat. Daftar kata yang belum terekam, siap direkam lewat Lingua Libre, ada di [`docs/rekaman/`](docs/rekaman/README.md) (`node scripts/audio/missing-words.mjs` untuk membuat ulang).
+   Cakupan saat ini dari 625 kata: Inggris 614, Jerman 610, Prancis 602, Rusia 565, Spanyol 545, Italia 495, Mandarin 443, Jepang 409, Arab 393, Korea 267, Hindi 265, Thai 88. Rekaman bebas di Commons sudah habis dicocokkan untuk semua bahasa kecuali Rusia, begitu pula Tatoeba kecuali untuk Inggris dan Rusia. Perekam Lingua Libre hanya dipakai untuk bahasa yang paling banyak mereka rekam, agar yang terdengar penutur asli; kata sisanya dibacakan suara perangkat. Daftar kata yang belum terekam, siap direkam lewat Lingua Libre, ada di [`docs/rekaman/`](docs/rekaman/README.md) (`node scripts/audio/missing-words.mjs` untuk membuat ulang).
 2. **Pencarian dari peramban** (`src/lib/nativeAudio.ts`): untuk kata yang belum ada di indeks, peramban pengunjung mencari perekam Lingua Libre teratas dan nama file persisnya lewat API Commons, lalu menyimpan hasilnya di `localStorage`.
 3. **Suara perangkat** (Web Speech API) bila rekaman tidak ada atau gagal dimuat.
 

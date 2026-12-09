@@ -67,7 +67,64 @@ const SOURCES = {
     { cat: "Lingua Libre pronunciation-jpn", kind: "ll" },
     { cat: "prefix:Ja-", kind: "wikt", prefix: "Ja-" },
   ],
+  // search: kategori/awalan terlalu besar untuk didata semua (Lingua Libre fra
+  // 440 ribu berkas), jadi dicari per kata yang belum terekam saja.
+  jerman: [
+    { cat: "Lingua Libre pronunciation-deu", kind: "ll" },
+    { cat: "prefix:De-", kind: "wikt", prefix: "De-", search: true },
+  ],
+  // exact: berkas gaya Wiktionary yang namanya bisa ditebak ("Fr-bonjour.ogg");
+  // judulnya dicek langsung, jauh lebih hemat daripada pencarian.
+  italia: [
+    { cat: "Lingua Libre pronunciation-ita", kind: "ll" },
+    { cat: "prefix:It-", kind: "wikt", prefix: "It-", exact: true },
+  ],
+  spanyol: [
+    { cat: "Lingua Libre pronunciation-spa", kind: "ll" },
+    { cat: "prefix:Es-", kind: "wikt", prefix: "Es-", exact: true },
+  ],
+  inggris: [
+    { cat: "Lingua Libre pronunciation-eng", kind: "ll", search: true },
+    { cat: "prefix:En-us-", kind: "wikt", prefix: "En-us-", exact: true },
+    { cat: "prefix:En-uk-", kind: "wikt", prefix: "En-uk-", exact: true },
+    { cat: "prefix:En-au-", kind: "wikt", prefix: "En-au-", exact: true },
+  ],
+  prancis: [
+    { cat: "Lingua Libre pronunciation-fra", kind: "ll", search: true },
+    { cat: "prefix:Fr-", kind: "wikt", prefix: "Fr-", exact: true },
+  ],
 };
+
+/**
+ * Artikel/penanda yang boleh dilepas, seperti fetch-native-audio.mjs:
+ * "der Vater" boleh memakai rekaman "Vater", "to work" memakai "work".
+ * Kata depan ("a presto", "a la derecha") tidak dilepas karena artinya berubah.
+ */
+/** Kode bahasa Lingua Libre di nama berkas ("LL-Q188 (deu)-…"). */
+const ISO = {
+  inggris: "eng", jepang: "jpn", korea: "kor", mandarin: "cmn", arab: "ara", jerman: "deu",
+  prancis: "fra", spanyol: "spa", rusia: "rus", italia: "ita", thai: "tha", hindi: "hin",
+};
+
+const ARTICLES = {
+  jerman: ["der ", "die ", "das "],
+  prancis: ["le ", "la ", "les ", "l'"],
+  spanyol: ["el ", "la ", "los ", "las "],
+  italia: ["il ", "lo ", "la ", "i ", "gli ", "le ", "l'"],
+  inggris: ["to "],
+};
+
+/** Bentuk yang dicari untuk satu kosakata, dari yang paling persis. */
+function formsOf(slug, full) {
+  // Hanya bentuk pertama: tombol dengar memutar "A / B" sebagai A.
+  const first = full.split(" / ")[0].trim();
+  const forms = [first, first.replace(/\s*\(.*?\)\s*/g, " ").trim()];
+  for (const f of [...forms]) {
+    const low = f.toLowerCase();
+    for (const art of ARTICLES[slug] ?? []) if (low.startsWith(art)) forms.push(f.slice(art.length).trim());
+  }
+  return [...new Set(forms.filter(Boolean))];
+}
 
 const TONE = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
 /** Pinyin bernada saja (huruf Latin, tanda nada, spasi, apostrof). */
@@ -120,8 +177,8 @@ async function listCategory(cat) {
 async function catalog(slug) {
   const file = path.join(ROOT, ".tmp", `commons-${slug}.json`);
   const have = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
-  for (const { cat } of SOURCES[slug]) {
-    if (have[cat]) continue;
+  for (const { cat, search, exact } of SOURCES[slug]) {
+    if (have[cat] || search || exact) continue;
     console.log(`  mendata ${cat}`);
     have[cat] = await listCategory(cat);
     fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -136,6 +193,97 @@ async function catalog(slug) {
     fs.writeFileSync(file, JSON.stringify(have));
   }
   return have;
+}
+
+/**
+ * Untuk sumber "search": judul berkas yang memuat kata-kata tertentu, lewat
+ * pencarian Commons. Hasil per kata disimpan di cache "<cat>#cari".
+ */
+/**
+ * Lingua Libre tidak membatasi bahasa yang direkam: penutur Prancis juga
+ * merekam kata Inggris dan Spanyol. Seorang perekam dianggap penutur asli
+ * bahasa ini bila rekamannya dalam bahasa ini setidaknya separuh dari
+ * rekamannya dalam bahasa lain mana pun (contoh 500 berkas dari pencarian).
+ */
+// Bahasa daerah di negara yang sama tidak dihitung sebagai bahasa lain:
+// perekam yang terutama merekam bahasa Sisilia tetap penutur asli Italia.
+const REGIONAL = {
+  ita: ["scn", "nap", "vec", "lij", "lmo", "pms", "fur", "srd"],
+  spa: ["cat", "eus", "glg", "ast"],
+  fra: ["oci", "bre", "gsw", "frp", "pcd", "wln", "cos"],
+  deu: ["gsw", "bar", "nds", "ltz"],
+  eng: ["sco", "cym", "gle"],
+};
+const speakerFile = path.join(ROOT, ".tmp", "ll-speakers.json");
+const speakers = fs.existsSync(speakerFile) ? JSON.parse(fs.readFileSync(speakerFile, "utf8")) : {};
+async function native(slug, speaker) {
+  if (!speakers[speaker]) {
+    const d = await api({ action: "query", list: "search", srsearch: `intitle:"${speaker.replace(/"/g, "")}" prefix:File:LL-`, srnamespace: "6", srlimit: "500", srprop: "" });
+    const count = {};
+    for (const h of d.query?.search ?? []) {
+      const m = /^File:LL-Q\d+ \(([a-z]+)\)-([^-]+)-/.exec(h.title);
+      if (m && m[2] === speaker) count[m[1]] = (count[m[1]] ?? 0) + 1;
+    }
+    speakers[speaker] = count;
+    fs.writeFileSync(speakerFile, JSON.stringify(speakers));
+  }
+  const count = speakers[speaker];
+  const here = count[ISO[slug]] ?? 0;
+  const local = REGIONAL[ISO[slug]] ?? [];
+  const other = Math.max(0, ...Object.entries(count).filter(([c]) => c !== ISO[slug] && !local.includes(c)).map(([, n]) => n));
+  const ok = here > 0 && here * 2 >= other;
+  if (!ok) console.log(`  bukan penutur asli ${ISO[slug]}: ${speaker} (${JSON.stringify(count)})`);
+  return ok;
+}
+
+async function searchTitles(slug, cats, src, words) {
+  const file = path.join(ROOT, ".tmp", `commons-${slug}.json`);
+  const key = `${src.cat}#cari`;
+  const cache = (cats[key] ??= {});
+  const todo = words.filter((w) => !cache[w]);
+  if (todo.length) console.log(`  mencari ${todo.length} kata di ${src.cat}`);
+  for (const [i, w] of todo.entries()) {
+    const phrase = w.replace(/"/g, "");
+    const where = src.cat.startsWith("prefix:") ? `prefix:File:${src.cat.slice(7)}` : `incategory:"${src.cat.replace(/ /g, "_")}"`;
+    const d = await api({ action: "query", list: "search", srsearch: `intitle:"${phrase}" ${where}`, srnamespace: "6", srlimit: "100", srprop: "" });
+    cache[w] = (d.query?.search ?? []).map((h) => h.title.replace(/^File:/, "")).filter((t) => AUDIO.test(t));
+    if (i % 25 === 24) fs.writeFileSync(file, JSON.stringify(cats));
+  }
+  fs.writeFileSync(file, JSON.stringify(cats));
+  return [...new Set(words.flatMap((w) => cache[w] ?? []))];
+}
+
+/**
+ * Untuk sumber "exact": cek langsung apakah "Awalan-kata.ext" ada, 50 judul per
+ * permintaan. Huruf pertama dicoba apa adanya, kecil, dan kapital.
+ */
+async function exactTitles(slug, cats, src, words) {
+  const file = path.join(ROOT, ".tmp", `commons-${slug}.json`);
+  const key = `${src.cat}#judul`;
+  const cache = (cats[key] ??= {});
+  const titles = new Set();
+  for (const w of words) {
+    if (/[#<>[\]{}|]/.test(w)) continue;
+    for (const v of new Set([w, w[0].toLowerCase() + w.slice(1), w[0].toUpperCase() + w.slice(1)])) {
+      for (const ext of [".ogg", ".oga", ".wav", ".mp3"]) titles.add(src.prefix + v + ext);
+    }
+  }
+  const todo = [...titles].filter((t) => !(t in cache));
+  if (todo.length) console.log(`  mengecek ${todo.length} judul ${src.prefix}`);
+  for (let i = 0; i < todo.length; i += 50) {
+    const batch = todo.slice(i, i + 50);
+    const d = await api({ action: "query", titles: batch.map((t) => "File:" + t).join("|"), prop: "info" });
+    // Judul yang dinormalisasi (spasi/garis bawah) dipetakan balik ke judul yang diminta.
+    const back = new Map((d.query?.normalized ?? []).map((n) => [n.to, n.from]));
+    for (const t of batch) cache[t] = null;
+    for (const p of d.query?.pages ?? []) {
+      if (p.missing || p.invalid) continue;
+      const asked = (back.get(p.title) ?? p.title).replace(/^File:/, "");
+      cache[asked] = p.title.replace(/^File:/, "");
+    }
+  }
+  fs.writeFileSync(file, JSON.stringify(cats));
+  return [...new Set([...titles].map((t) => cache[t]).filter(Boolean))];
 }
 
 /** Bentuk pembanding: tanpa tanda tekanan, ё=е, tanpa harakat, tanpa tanda baca. */
@@ -259,7 +407,7 @@ async function fileInfo(titles) {
         url: ii.url,
         page: ii.descriptionurl,
         // Berkas {{self}} tanpa nama penulis: pengunggahnya adalah perekamnya.
-        artist: /^own work$/i.test(artist) ? ii.user ?? "" : artist,
+        artist: !artist || /^(own work|myself|me|self)$/i.test(artist) ? ii.user ?? "" : artist,
         license: meta.LicenseShortName?.value ?? "",
         licenseUrl: meta.LicenseUrl?.value ?? "",
       };
@@ -310,10 +458,17 @@ for (const slug of Object.keys(SOURCES)) {
   const words = vocab(slug);
   const prev = result[slug] ?? {};
 
+  // Bentuk yang perlu dicari untuk sumber "search": hanya kata yang belum terekam.
+  const wanted = [...new Set(Object.entries(words).filter(([k]) => !prev[k]?.url).flatMap(([, w]) => formsOf(slug, w.word)))];
+
   // Indeks kata -> kandidat, urut: sumber lebih awal, lalu perekam lebih produktif.
   const index = new Map();
   for (const src of SOURCES[slug]) {
-    const files = cats[src.cat] ?? [];
+    const files = src.search
+      ? await searchTitles(slug, cats, src, wanted)
+      : src.exact
+        ? await exactTitles(slug, cats, src, wanted)
+        : cats[src.cat] ?? [];
     const per = new Map();
     const desc = cats[`${src.cat}#deskripsi`];
     const parsed = files.flatMap((t) => spoken(t, src, desc).map((s) => [t, s]));
@@ -323,7 +478,7 @@ for (const slug of Object.keys(SOURCES)) {
       const k = s.pinyin ? pinyinKey(s.word) : norm(s.word);
       if (!k) continue;
       if (!index.has(k)) index.set(k, []);
-      if (!index.get(k).some((c) => c.title === title)) index.get(k).push({ title, word: s.word });
+      if (!index.get(k).some((c) => c.title === title)) index.get(k).push({ title, word: s.word, speaker: s.speaker });
     }
   }
 
@@ -334,16 +489,16 @@ for (const slug of Object.keys(SOURCES)) {
       kept++;
       continue;
     }
-    // Hanya bentuk pertama: tombol dengar memutar "A / B" sebagai A.
-    const first = full.split(" / ")[0].trim();
-    const forms = [first, first.replace(/\s*\(.*?\)\s*/g, " ").trim()].filter(Boolean);
-    for (const f of new Set(forms)) {
+    const forms = formsOf(slug, full);
+    for (const f of forms) {
       const cands = (index.get(norm(f)) ?? [])
         .filter((c) => sameWord(slug, f, roman, c))
         // Ucapan datar ("да") lebih cocok daripada seruan ("да!").
         .sort((a, b) => Number(/[!?]/.test(a.word)) - Number(/[!?]/.test(b.word)));
-      if (cands.length) {
-        chosen[key] = cands[0];
+      let pick = null;
+      for (const c of cands) if (!c.speaker || (await native(slug, c.speaker))) { pick = c; break; }
+      if (pick) {
+        chosen[key] = pick;
         break;
       }
     }
