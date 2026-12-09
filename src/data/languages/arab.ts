@@ -350,17 +350,17 @@ sasaran | هدف | hadaf
 presentasi | عرض تقديمي | ʿarḍ taqdīmī
 pangsapasar | حصة سوقية | ḥiṣṣa sūqiyya
 # Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
-siang | مساءالخير | masāʾ al-khayr
-selamatdatang | أهلاوسهلا | ʾahlan wa-sahlan
-tolong | منفضلك | min faḍlik
+siang | مساء الخير | masāʾ al-khayr
+selamatdatang | أهلا وسهلا | ʾahlan wa-sahlan
+tolong | من فضلك | min faḍlik
 selamat | مبارك | mubārak
 baik | حسن | ḥasan
 oke | حسنا | ḥasanan
 tuan | سيد | sayyid
 nyonya | سيدة | sayyida
-selamattidur | تصبحعلىخير | tuṣbiḥ ʿalā khayr
-sampaijumpa | أراكقريبا | ʾarāka qarīban
-ulangtahun | عيدميلادسعيد | ʿīd mīlād saʿīd
+selamattidur | تصبح على خير | tuṣbiḥ ʿalā khayr
+sampaijumpa | أراك قريبا | ʾarāka qarīban
+ulangtahun | عيد ميلاد سعيد | ʿīd mīlād saʿīd
 dia | هو | huwa
 kami | نحن | naḥnu
 mereka | هم | hum
@@ -382,9 +382,9 @@ tahu | علم | ʿalima | bentuk kamus (lampau, 'ia telah ...')
 menikah | متزوج | mutazawwij
 lajang | أعزب | ʾaʿzab
 nol | صفر | ṣifr
-sebelas | أحدعشر | ʾaḥad ʿashar
-duabelas | اثناعشر | ithnā ʿashara
-limabelas | خمسةعشر | khamsata ʿashara
+sebelas | أحد عشر | ʾaḥad ʿashar
+duabelas | اثنا عشر | ithnā ʿashara
+limabelas | خمسة عشر | khamsata ʿashara
 duapuluh | عشرون | ʿishrūna
 tigapuluh | ثلاثون | thalāthūna
 empatpuluh | أربعون | ʾarbaʿūna
@@ -408,15 +408,15 @@ putri | ابنة | ibna
 cucu | حفيد | ḥafīd
 paman | عم | ʿamm
 bibi | عمة | ʿamma
-sepupu | ابنعم | ibn ʿamm
-keponakanlk | ابنأخ | ibnu ʾakhin
-keponakanpr | بنتأخ | bintu ʾakhin
+sepupu | ابن عم | ibn ʿamm
+keponakanlk | ابن أخ | ibnu ʾakhin
+keponakanpr | بنت أخ | bintu ʾakhin
 kucing | قط | qiṭṭ
 anjing | كلب | kalb
 tinggi | طويل | ṭawīl
 pendek | قصير | qaṣīr
 muda | شاب | shābb
-tua | كبيرالسن | kabīr as-sinn
+tua | كبير السن | kabīr as-sinn
 cantik | جميل | jamīl
 tampan | وسيم | wasīm
 mencintai | أحب | ʾaḥabba | bentuk kamus (lampau, 'ia telah ...')
@@ -445,7 +445,7 @@ manis | حلو | ḥulw
 pedas | حار | ḥār
 menit | دقيقة | daqīqa
 detik | ثانية | thāniya
-siangh | بعدالظهر | baʿd aẓ-ẓuhr
+siangh | بعد الظهر | baʿd aẓ-ẓuhr
 malamh | ليل | layl
 sore | مساء | masāʾ
 senin | الاثنين | al-ithnayn
@@ -476,7 +476,7 @@ jembatan | جسر | jisr
 taman | حديقة | ḥadīqa
 pasarw | سوق | sūq
 bank | بنك | bank
-kantorpos | مكتبالبريد | maktab al-barīd
+kantorpos | مكتب البريد | maktab al-barīd
 museum | متحف | matḥaf
 belok | انعطف | inʿaṭafa | bentuk kamus (lampau, 'ia telah ...')
 menyeberang | عبر | ʿabara | bentuk kamus (lampau, 'ia telah ...')
@@ -509,13 +509,13 @@ tutup | مغلق | mughlaq
 kapal | سفينة | safīna
 motor | موتوسيكل | motosīkil
 taksi | تاكسي | tāksī
-halte | موقفللحافلات | mawqif li-l-ḥāfilāt
+halte | موقف للحافلات | mawqif li-l-ḥāfilāt
 pelabuhan | ميناء | mīnāʾ
-jadwal | جدولمواعيد | jadwal mawāʿīd
+jadwal | جدول مواعيد | jadwal mawāʿīd
 kursi | مقعد | maqʿad
 sopir | سائق | sāʾiq
 lalulintas | مرور | murūr
-kemacetan | ازدحامالمرور | izdiḥām al-murūr
+kemacetan | ازدحام المرور | izdiḥām al-murūr
 menunggu | انتظر | intaẓara | bentuk kamus (lampau, 'ia telah ...')
 cepat | سريع | sarīʿ
 lambat | بطيء | baṭīʾ
@@ -537,7 +537,7 @@ batuk | سعلة | suʿla
 pilek | زكام | zukām
 luka | جرح | jurḥ
 apotek | صيدلية | ṣaydaliyya
-sehat | بصحةجيدة | bi-ṣiḥḥa jayyida
+sehat | بصحة جيدة | bi-ṣiḥḥa jayyida
 istirahat | استراح | istarāḥa | bentuk kamus (lampau, 'ia telah ...')
 salju | ثلج | thalj
 awan | سحاب | saḥāb
@@ -564,7 +564,7 @@ mencuci | غسل | ghasala | bentuk kamus (lampau, 'ia telah ...')
 membersihkan | نظف | naẓẓafa | bentuk kamus (lampau, 'ia telah ...')
 membuka | فتح | fataḥa | bentuk kamus (lampau, 'ia telah ...')
 menutup | أغلق | ʾaghlaqa | bentuk kamus (lampau, 'ia telah ...')
-menelepon | اتصلب | ittaṣala bi- | bentuk kamus (lampau, 'ia telah ...')
+menelepon | اتصل بـ | ittaṣala bi- | bentuk kamus (lampau, 'ia telah ...')
 mengirim | أرسل | ʾarsala | bentuk kamus (lampau, 'ia telah ...')
 membantu | ساعد | sāʿada | bentuk kamus (lampau, 'ia telah ...')
 bertanya | سأل | saʾala | bentuk kamus (lampau, 'ia telah ...')
@@ -585,21 +585,21 @@ menari | رقص | raqaṣa | bentuk kamus (lampau, 'ia telah ...')
 foto | صورة | ṣūra
 kamera | كاميرا | kāmīrā
 permainan | لعبة | luʿba
-sepakbola | كرةالقدم | kurat al-qadam
+sepakbola | كرة القدم | kurat al-qadam
 catur | شطرنج | shaṭranj
 gitar | غيتار | ghītār
 piano | بيانو | biyāno
 perpustakaan | مكتبة | maktaba
-konser | حفلةموسيقية | ḥafla mūsīqiyya
+konser | حفلة موسيقية | ḥafla mūsīqiyya
 bioskop | سينما | sīnamā
 memancing | صاد | ṣāda | bentuk kamus (lampau, 'ia telah ...')
-bersepeda | يركبالدراجة | yarkabu ad-darrāja
-mendaki | يتسلقالجبل | yatasallaqu al-jabal
+bersepeda | يركب الدراجة | yarkabu ad-darrāja
+mendaki | يتسلق الجبل | yatasallaqu al-jabal
 kegemaran | هواية | hiwāya
 liburan | عطلة | ʿuṭla
 visa | تأشيرة | taʾshīra
 bagasi | أمتعة | ʾamtiʿa
-penerbangan | رحلةجوية | riḥla jawwiyya
+penerbangan | رحلة جوية | riḥla jawwiyya
 tujuan | وجهة | wijha
 perjalananw | رحلة | riḥla
 matauang | عملة | ʿumla
@@ -610,11 +610,11 @@ keberangkatan | رحيل | raḥīl
 perbatasan | حدود | ḥudūd
 beacukai | الجمارك | al-jamārik
 asing | أجنبي | ʾajnabiyy
-luarnegeri | الىالخارج | ilā l-khārij
+luarnegeri | إلى الخارج | ilā l-khārij
 menginap | مكث | makatha | bentuk kamus (lampau, 'ia telah ...')
 petualangan | مغامرة | mughāmara
 budayaw | ثقافة | thaqāfa
-kecewa | خائبالأمل | khāʾib al-ʾamal
+kecewa | خائب الأمل | khāʾib al-ʾamal
 bangga | فخور | fakhūr
 malu | محرج | muḥraj
 terkejut | مندهش | mundahish
