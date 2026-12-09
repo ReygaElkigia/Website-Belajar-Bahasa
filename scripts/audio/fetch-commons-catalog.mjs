@@ -57,7 +57,19 @@ const SOURCES = {
     { cat: "Hindi pronunciation", kind: "wikt", prefix: "Hi-" },
     { cat: "Files uploaded by spell4wiki in hi", kind: "wikt", prefix: "Hi-" },
   ],
+  // Sebagian besar berkas "Zh-" dinamai pinyin bernada ("Zh-fēijī.ogg"), bukan hanzi.
+  // Pinyin bernada menentukan bunyinya, jadi dicocokkan dengan romanisasi kosakata.
+  mandarin: [
+    { cat: "Lingua Libre pronunciation-cmn", kind: "ll" },
+    { cat: "prefix:Zh-", kind: "wikt", prefix: "Zh-", pinyin: true },
+  ],
 };
+
+const TONE = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
+/** Pinyin bernada saja (huruf Latin, tanda nada, spasi, apostrof). */
+const isPinyin = (s) => /^[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü' -]+$/i.test(s) && TONE.test(s);
+/** Bentuk pembanding pinyin: "Fēijī", "fēi jī" dan "fēi'jī" sama. */
+const pinyinKey = (s) => "py:" + s.normalize("NFC").toLowerCase().replace(/[\s'’-]/g, "");
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -147,6 +159,7 @@ function spoken(title, src, desc) {
   if (!base.startsWith(src.prefix)) return [];
   // Ru-слово, Ru-слово-2, Ru-слово (2)
   const word = base.slice(src.prefix.length).replace(/(-\d+| \(\d+\))$/, "");
+  if (src.pinyin && isPinyin(word)) return [{ speaker: "", word, pinyin: true }];
   if (!src.script || new RegExp(src.script.source).test(word)) return [{ speaker: "", word }];
   // Nama berhuruf Latin: ambil kata dari deskripsi 'Pronunciation of word ...'.
   // Lebih dari satu kata hanya diterima untuk homofon ("ถ้า" or "ท่า"), bukan frasa gabungan.
@@ -204,6 +217,8 @@ const ruPlain = (s) => s.normalize("NFD").replace(/[̀́]/g, "").normalize("NFC"
 function sameWord(slug, f, roman, c) {
   // Potongan akhiran/awalan ("ـهم") bukan kata yang berdiri sendiri.
   if (/ـ/.test(c.word) || /^-|-$/.test(c.word)) return false;
+  // "分(钟)": bagian dalam kurung belum tentu diucapkan.
+  if (/[()（）]/.test(c.word)) return false;
   // все (semua) bukan всё (segalanya); зелёный boleh direkam sebagai зеленый.
   if (slug === "rusia" && ruPlain(c.word).includes("ё") && !ruPlain(f).includes("ё")) return false;
   if (slug === "arab") {
@@ -301,7 +316,7 @@ for (const slug of Object.keys(SOURCES)) {
     for (const [, s] of parsed) per.set(s.speaker, (per.get(s.speaker) ?? 0) + 1);
     parsed.sort((a, b) => (per.get(b[1].speaker) ?? 0) - (per.get(a[1].speaker) ?? 0));
     for (const [title, s] of parsed) {
-      const k = norm(s.word);
+      const k = s.pinyin ? pinyinKey(s.word) : norm(s.word);
       if (!k) continue;
       if (!index.has(k)) index.set(k, []);
       if (!index.get(k).some((c) => c.title === title)) index.get(k).push({ title, word: s.word });
@@ -327,6 +342,11 @@ for (const slug of Object.keys(SOURCES)) {
         chosen[key] = cands[0];
         break;
       }
+    }
+    // Berkas bernama pinyin: cocokkan romanisasi, catat dengan tulisan kosakata.
+    if (!chosen[key] && roman && SOURCES[slug].some((s) => s.pinyin)) {
+      const c = index.get(pinyinKey(roman))?.[0];
+      if (c) chosen[key] = { title: c.title, word: forms[forms.length - 1] };
     }
   }
   const info = await fileInfo(Object.values(chosen).map((c) => c.title));
