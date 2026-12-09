@@ -22,6 +22,7 @@
  */
 
 import { faceFor, type MaoFace } from "@/components/mao/MaoPortrait";
+import { attachMotion, type MotionHost } from "./ikanaMotion";
 import { mouthLevel } from "./maoVoice";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
@@ -34,7 +35,8 @@ const set = (Id: string, Value: number): ExpParam => ({ Id, Value, Blend: "Overw
 
 /**
  * Wajah Ikana, disusun dari parameter modelnya. key4 dan key7 adalah tombol
- * ekspresi bawaan model (mata hati, tersipu); RCry/LCry air mata.
+ * ekspresi bawaan model (mata hati, tersipu); RCry/LCry air mata. Sikap
+ * kepala, badan, dan tangan tiap ekspresi ada di lib/ikanaMotion.
  */
 const FACES: Record<MaoFace, ExpParam[]> = {
   idle: [],
@@ -45,10 +47,9 @@ const FACES: Record<MaoFace, ExpParam[]> = {
     add("ParamMouthForm", -0.5),
     add("REyeSquint", 0.4),
     add("LEyeSquint", 0.4),
-    add("ParamAngleZ", 8),
   ],
   happy: [add("EyeSmile", 1), set("ParamEyeLOpen", 0), set("ParamEyeROpen", 0), add("ParamMouthForm", 1), add("ParamMouthOpenY", 0.35)],
-  cheer: [add("key4", 1), add("EyeSmile", 0.3), add("ParamMouthForm", 1), add("ParamMouthOpenY", 0.7), add("ParamAngleZ", -6)],
+  cheer: [add("key4", 1), add("EyeSmile", 0.3), add("ParamMouthForm", 1), add("ParamMouthOpenY", 0.7)],
   sad: [
     add("BrowInnerUp", 1),
     add("ParamMouthForm", -1),
@@ -57,12 +58,11 @@ const FACES: Record<MaoFace, ExpParam[]> = {
     add("LCry", 1),
     add("ParamEyeLOpen", -0.25),
     add("ParamEyeROpen", -0.25),
-    add("ParamAngleY", -8),
   ],
   shy: [add("key7", 1), add("EyeSmile", 0.5), add("ParamMouthForm", 0.5)],
   surprised: [add("ShockR", 1), add("ShockL", 1), add("ParamMouthOpenY", 0.8), add("BrowInnerUp", 0.6)],
-  pout: [add("CheeckPuff", 1), add("Mouthpucker", 1), add("ParamBrowRAngle", -0.8), add("ParamBrowLAngle", -0.8), add("ParamAngleZ", -5)],
-  sleep: [set("ParamEyeLOpen", 0), set("ParamEyeROpen", 0), add("ParamAngleY", -12)],
+  pout: [add("CheeckPuff", 1), add("Mouthpucker", 1), add("ParamBrowRAngle", -0.8), add("ParamBrowLAngle", -0.8)],
+  sleep: [set("ParamEyeLOpen", 0), set("ParamEyeROpen", 0)],
 };
 const FACE_LIST = Object.keys(FACES) as MaoFace[];
 
@@ -76,9 +76,9 @@ const GAZE: Partial<Record<string, [number, number]>> = {
   shy: [0.5, -0.2],
 };
 
-/** Bingkai: kepala dan bahu, setinggi CROP_H (proporsi tinggi model) mulai CROP_Y dari atas. */
-const CROP_Y = 0.05;
-const CROP_H = 0.27;
+/** Bingkai setengah badan (kepala sampai pinggang): setinggi CROP_H (proporsi tinggi model) mulai CROP_Y dari atas. */
+const CROP_Y = 0.04;
+const CROP_H = 0.4;
 
 export interface SlotStatus {
   /** Kanvas sedang berada di slot ini dan model siap. */
@@ -250,6 +250,8 @@ async function boot() {
     // Ekspresi dicampur dengan bobot yang bergerak halus, bukan berganti mendadak.
     const weights = new Float32Array(FACE_LIST.length);
     weights[0] = 1;
+    let target = 0;
+    attachMotion(model.internalModel as unknown as MotionHost, () => ({ weights, faces: FACE_LIST, target }));
     model.internalModel.on("beforeModelUpdate", () => {
       const c = model.internalModel.coreModel as unknown as {
         getParameterValueById(id: string): number;
@@ -321,8 +323,8 @@ async function boot() {
       const minDt = a.mood === "sleep" ? sleepDt : awakeDt;
       if (dt < minDt - 1) return;
       last = now;
-      const target = FACE_LIST.indexOf(faceFor(a.mood));
-      const k = 1 - Math.exp(-dt / 140);
+      target = FACE_LIST.indexOf(faceFor(a.mood));
+      const k = 1 - Math.exp(-dt / 200);
       for (let i = 0; i < weights.length; i++) weights[i] += ((i === target ? 1 : 0) - weights[i]) * k;
       // Arah pandang khusus berlaku bila kursor tidak bergerak beberapa saat.
       const gaze = GAZE[a.mood];

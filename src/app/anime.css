@@ -8274,11 +8274,12 @@ h3 {
    Ikana bergerak di banyak tempat (satu kanvas yang berpindah, lib/maoStage)
    ========================================================= */
 
-/* Potret cadangan mengikuti lebar kotaknya. */
+/* Potret cadangan setengah badan memenuhi kotaknya, sebingkai dengan Ikana yang bergerak. */
 .mao-live .mao-live-still {
-  width: var(--mao-w, 100%) !important;
-  height: auto !important;
-  aspect-ratio: 1;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  transform: none;
 }
 
 /* Dok pojok besar agar Ikana jelas terlihat. --mao-peek: seberapa jauh Ikana turun
@@ -8286,7 +8287,7 @@ h3 {
 .tuu-dock {
   --mao-w: 124px;
   --mao-h: 155px;
-  --mao-peek: 36%;
+  --mao-peek: 50%;
 }
 
 @media (min-width: 860px) {
