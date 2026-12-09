@@ -250,7 +250,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
         // Soal yang salah diulang di akhir pelajaran.
         setSlots((ss) => [...ss, { ex: slot.ex, key: ++seq.current, retry: true }]);
       }
-      // Pelafalan menunggu seruan Mao ("Yatta!") selesai agar tidak bertumpuk.
+      // Pelafalan menunggu seruan Ikana ("Yatta!") selesai agar tidak bertumpuk.
       if (a.say) window.setTimeout(() => speak(a.say!.split(" / ")[0], lang.tts), Math.max(a.ok ? 150 : 350, voiceBusyMs() + 80));
     },
     [slot, combo, practice, review, lang.slug, lang.tts, hint, grammar],
@@ -309,7 +309,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
 
   const pct = Math.min(100, Math.round((solved / Math.max(1, total)) * 100));
   const praise = PRAISE[lang.slug];
-  // Ekspresi Mao mengikuti keadaan: benar, salah, combo, memakai petunjuk, dan hati yang menipis.
+  // Ekspresi Ikana mengikuti keadaan: benar, salah, combo, memakai petunjuk, dan hati yang menipis.
   const lowHearts = !relaxed && !practice && hearts.n <= 1;
   const mood: TuuMood = result
     ? result.ok
@@ -536,7 +536,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
       </main>
 
       <footer className="lesson-foot" data-result={result ? (result.ok ? "right" : "wrong") : undefined}>
-        {/* Mao berdiri di atas bilah bawah dan bereaksi pada setiap jawaban. */}
+        {/* Ikana berdiri di atas bilah bawah dan bereaksi pada setiap jawaban. */}
         <MaoLive2D mood={mood} className="lesson-mao" paused={phase === "quit"} />
         <div className="lesson-foot-inner">
           {result ? (

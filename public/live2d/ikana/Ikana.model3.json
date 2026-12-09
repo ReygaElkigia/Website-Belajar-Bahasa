@@ -1,0 +1,38 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "Ikana.moc3",
+		"Textures": [
+			"Ikana.1024/texture_00.webp",
+			"Ikana.1024/texture_01.webp",
+			"Ikana.1024/texture_02.webp",
+			"Ikana.1024/texture_03.webp",
+			"Ikana.1024/texture_04.webp"
+		],
+		"Physics": "Ikana.physics3.json",
+		"Motions": {
+			"Idle": [
+				{
+					"File": "motions/idle.motion3.json"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeROpen",
+				"ParamEyeLOpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": [
+				"ParamMouthOpenY"
+			]
+		}
+	]
+}

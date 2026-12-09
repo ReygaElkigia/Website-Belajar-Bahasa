@@ -4,10 +4,10 @@ import { PageHero } from "@/components/anime/Themed";
 import { MaoPortrait, type MaoFace } from "@/components/mao/MaoPortrait";
 import { TuuSettingsPanel } from "@/components/companion/TuuSettingsPanel";
 
-/* Alamat /tuu/ dipertahankan agar tautan lama tetap jalan; pendampingnya kini Mao. */
+/* Alamat /tuu/ dipertahankan agar tautan lama tetap jalan; pendampingnya kini Ikana. */
 export const metadata: Metadata = {
-  title: "Kenalan dengan Mao",
-  description: "Mao, pemandu Tutur: ekspresi, reaksi terhadap aktivitas belajar, dan cara mengaturnya.",
+  title: "Kenalan dengan Ikana",
+  description: "Ikana, pemandu Tutur: ekspresi, reaksi terhadap aktivitas belajar, dan cara mengaturnya.",
 };
 
 const FACES: { face: MaoFace; name: string; when: string }[] = [
@@ -28,11 +28,11 @@ export default function MaoPage() {
       <PageHero height={300} overlap={90}>
         <div className="tuu-hero">
           <div className="stack">
-            <h1>Kenalan dengan Mao</h1>
+            <h1>Kenalan dengan Ikana</h1>
             <p className="lead">
-              Mao adalah penyihir kecil yang menemanimu di setiap halaman. Ia memperhatikan apa yang kamu lakukan, ikut senang saat
+              Ikana adalah pelayan kecil dari laut, bertelinga sirip dan berekor ikan, yang menemanimu di setiap halaman. Ia memperhatikan apa yang kamu lakukan, ikut senang saat
               jawabanmu benar, menyemangati saat salah, dan mengingatkan kartu yang perlu diulang. Di pojok layar ia bergerak sungguhan:
-              bernapas, berkedip, rambut dan topinya bergoyang, dan kepalanya menoleh mengikuti kursormu.
+              bernapas, berkedip, rambut dan telinga siripnya bergoyang, dan kepalanya menoleh mengikuti kursormu.
             </p>
           </div>
           <MaoPortrait mood="happy" size={150} />
@@ -42,7 +42,7 @@ export default function MaoPage() {
       <section className="section">
         <div className="wrap">
           <div className="section-head">
-            <h2>{FACES.length} ekspresi Mao</h2>
+            <h2>{FACES.length} ekspresi Ikana</h2>
             <p className="muted">Ekspresi berganti perlahan sesuai yang sedang terjadi. Ini kapan masing-masing muncul.</p>
           </div>
           <ul className="mood-grid">
@@ -63,7 +63,7 @@ export default function MaoPage() {
         <div className="wrap two-col">
           <div>
             <div className="section-head">
-              <h2>Apa saja yang Mao perhatikan</h2>
+              <h2>Apa saja yang Ikana perhatikan</h2>
             </div>
             <ul className="tuu-list">
               <li>
@@ -71,7 +71,7 @@ export default function MaoPage() {
                 sedang dipelajari, lengkap dengan tombol dengar.
               </li>
               <li>
-                <strong>Jawabanmu.</strong> Kuis unit, kuis ungkapan, bacaan, kartu hafalan, dan latihan ujian. Mao menghitung jawaban benar
+                <strong>Jawabanmu.</strong> Kuis unit, kuis ungkapan, bacaan, kartu hafalan, dan latihan ujian. Ikana menghitung jawaban benar
                 beruntun dan menyemangati setelah beberapa kali salah.
               </li>
               <li>
@@ -89,22 +89,22 @@ export default function MaoPage() {
             <h3 className="mt-6">Cara berinteraksi</h3>
             <ul className="tuu-list">
               <li>
-                <strong>Ketuk Mao</strong> untuk tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
+                <strong>Ketuk Ikana</strong> untuk tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
               </li>
               <li>
-                <strong>Seret Mao</strong> ke sisi kiri atau kanan layar.
+                <strong>Seret Ikana</strong> ke sisi kiri atau kanan layar.
               </li>
               <li>
-                <strong>Tombol ⋯</strong> di samping Mao membuka menu: tips halaman, mode tenang, pindah sisi, dan sembunyikan.
+                <strong>Tombol ⋯</strong> di samping Ikana membuka menu: tips halaman, mode tenang, pindah sisi, dan sembunyikan.
               </li>
               <li>
-                <strong>Hemat baterai.</strong> Jika perangkatmu memakai &ldquo;kurangi gerakan&rdquo; atau mode hemat data, Mao tampil sebagai
+                <strong>Hemat baterai.</strong> Jika perangkatmu memakai &ldquo;kurangi gerakan&rdquo; atau mode hemat data, Ikana tampil sebagai
                 gambar diam.
               </li>
             </ul>
             <h3 className="mt-6">Tentang karakter ini</h3>
             <p className="small muted">
-              Mao (Mao Niziiro) adalah karakter sampel resmi Live2D. This content uses sample data owned and copyrighted by Live2D Inc.
+              Ikana memakai model Live2D &ldquo;CuteMaidFishGirl&rdquo; karya animouto studio.
               Rinciannya ada di halaman <Link href="/kredit/">kredit dan lisensi</Link>.
             </p>
           </div>

@@ -5,20 +5,20 @@ import { attachSlot, type SlotHandle } from "@/lib/maoStage";
 import { MaoPortrait } from "./MaoPortrait";
 
 /**
- * Pembesar untuk Mao bergerak di dalam halaman (Mascot dan TuuSprite dengan
+ * Pembesar untuk Ikana bergerak di dalam halaman (Mascot dan TuuSprite dengan
  * `live`): `size` pemakai dikali angka ini, jadi semua tempat ikut membesar
  * bersama tanpa mengubah tiap pemakainya.
  */
 export const MAO_SCALE = 1.35;
 
-/** Ukuran kotak Mao bergerak untuk `size` tertentu: lebar x tinggi (4:5). */
+/** Ukuran kotak Ikana bergerak untuk `size` tertentu: lebar x tinggi (4:5). */
 export function liveBox(size: number): React.CSSProperties {
   const w = Math.round(size * MAO_SCALE);
   return { width: w, height: Math.round(w * 1.25) };
 }
 
 /**
- * Tempat untuk Mao yang bergerak (Live2D). Semua tempat berbagi satu model dan
+ * Tempat untuk Ikana yang bergerak (Live2D). Semua tempat berbagi satu model dan
  * satu kanvas (lihat lib/maoStage): kanvas pindah ke tempat yang paling akhir
  * muncul, misalnya dari pojok layar ke layar pelajaran lalu kembali lagi.
  * Selama model belum siap, di perangkat tanpa animasi, atau saat kanvas
@@ -40,7 +40,7 @@ export function MaoLive2D({
   style?: React.CSSProperties;
   /** 0 untuk pojok layar; tempat di dalam halaman (1) lebih diutamakan. */
   priority?: number;
-  /** Dikabari saat Mao sedang tampil di tempat lain (true) atau kembali ke sini (false). */
+  /** Dikabari saat Ikana sedang tampil di tempat lain (true) atau kembali ke sini (false). */
   onAway?: (away: boolean) => void;
 }) {
   const box = useRef<HTMLDivElement>(null);

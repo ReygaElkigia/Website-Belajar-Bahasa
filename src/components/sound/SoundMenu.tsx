@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Music, VolumeX } from "lucide-react";
 import { setSound, useSound } from "@/lib/audio";
 
-/** Tombol suara di header: musik latar, efek suara, suara Mao, dan volume musik. */
+/** Tombol suara di header: musik latar, efek suara, suara Ikana, dan volume musik. */
 export function SoundMenu() {
   const s = useSound();
   const [open, setOpen] = useState(false);
@@ -77,7 +77,7 @@ export function SoundMenu() {
           <label className="tuu-switch">
             <input type="checkbox" checked={s.voice} onChange={(e) => setSound({ voice: e.target.checked })} />
             <span>
-              <strong>Suara Mao</strong>
+              <strong>Suara Ikana</strong>
               <span className="tiny muted">Sorakan &quot;Yatta!&quot;, semangat, dan tawa kecil.</span>
             </span>
           </label>

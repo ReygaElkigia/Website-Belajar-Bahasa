@@ -1,5 +1,5 @@
 /**
- * Semua kalimat Mao. Dipisah dari logika agar mudah ditambah atau diubah.
+ * Semua kalimat Ikana. Dipisah dari logika agar mudah ditambah atau diubah.
  * `{n}`, `{name}` dan sejenisnya diganti saat dipakai.
  */
 
@@ -147,7 +147,7 @@ export function timeSlot(h = new Date().getHours()): keyof typeof TIME_GREET {
 }
 
 export const INTRO = [
-  "Halo! Aku Mao, penyihir kecil yang akan menemanimu belajar di setiap halaman.",
+  "Halo! Aku Ikana, pelayan kecil dari laut yang akan menemanimu belajar di setiap halaman.",
   "Aku bereaksi saat kamu menjawab kuis, mendengarkan, membaca, atau menonton. Ketuk aku kapan saja untuk tips.",
   "Kalau aku terlalu cerewet, buka menu di sampingku untuk mode tenang, pindah sisi, atau menyembunyikanku. Aku tidak akan tersinggung!",
 ];

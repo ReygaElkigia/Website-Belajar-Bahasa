@@ -131,7 +131,7 @@ function contextFor(path: string, level: number, run: number): Ctx {
 }
 
 /**
- * Mao, maskot pendamping. Duduk di pojok layar di setiap halaman dan bereaksi
+ * Ikana, maskot pendamping. Duduk di pojok layar di setiap halaman dan bereaksi
  * pada apa yang dilakukan pengunjung: halaman yang dibuka, jawaban kuis,
  * kartu hafalan, suara yang diputar, waktu, kebiasaan, bahkan saat
  * pengunjung diam terlalu lama.
@@ -152,12 +152,12 @@ export function Companion() {
   const [reading, setReading] = useState(false);
   /** Layar lebar dan pengunjung sedang membaca: balon diringkas agar tidak menutupi isi halaman. */
   const [deskReading, setDeskReading] = useState(false);
-  /** Posisi scroll saat Mao dipanggil keluar dari tepi; null = Mao boleh bersembunyi. */
+  /** Posisi scroll saat Ikana dipanggil keluar dari tepi; null = Ikana boleh bersembunyi. */
   const [awakeAt, setAwakeAt] = useState<number | null>(null);
   const awakeRef = useRef<number | null>(null);
   awakeRef.current = awakeAt;
   const [opened, setOpened] = useState(0);
-  /** Mao sedang tampil bergerak di dalam halaman (hero, pelajaran, kuis, ...): dok pojok menyingkir. */
+  /** Ikana sedang tampil bergerak di dalam halaman (hero, pelajaran, kuis, ...): dok pojok menyingkir. */
   const [away, setAway] = useState(false);
 
   const root = useRef<HTMLDivElement>(null);
@@ -184,7 +184,7 @@ export function Companion() {
   const settingsRef = useRef(settings);
   settingsRef.current = settings;
   const dragState = useRef<{ startX: number; startY: number; offX: number; offY: number; moved: boolean; id: number } | null>(null);
-  /** Titik pegang saat diseret, agar Mao tidak melompat ke bawah jari. */
+  /** Titik pegang saat diseret, agar Ikana tidak melompat ke bawah jari. */
   const grab = useRef({ x: 46, y: 46 });
   const tipIndex = useRef(Math.floor(Math.random() * L.TIPS.length));
 
@@ -203,7 +203,7 @@ export function Companion() {
       setNearTop(narrow.matches && y < 240);
       setReading(narrow.matches && y >= 240);
       setDeskReading(!narrow.matches && y >= 240);
-      // Setelah dipanggil, Mao kembali ke tepi begitu pengunjung lanjut membaca.
+      // Setelah dipanggil, Ikana kembali ke tepi begitu pengunjung lanjut membaca.
       if (awakeRef.current !== null && Math.abs(y - awakeRef.current) > 160) setAwakeAt(null);
     };
     // Paling banyak sekali per frame, bukan di setiap event scroll.
@@ -291,12 +291,12 @@ export function Companion() {
   const dismiss = () => showNext();
 
   const collapsed = !!msg && ((!!msg.peek && nearTop) || deskReading) && opened !== msg.id;
-  // Di layar sempit Mao mengintip dari bawah (hanya topi dan wajahnya, tetap bergerak)
+  // Di layar sempit Ikana mengintip dari bawah (hanya bando dan wajahnya, tetap bergerak)
   // sampai dipanggil, agar tidak menutupi isi halaman maupun tombol dengar.
   const tucked = (reading || nearTop) && awakeAt === null && !menu && !dragPos;
-  /** Selama Mao tampil di dalam halaman, hanya pesan penting yang muncul di pojok. */
+  /** Selama Ikana tampil di dalam halaman, hanya pesan penting yang muncul di pojok. */
   const awayHold = away && (!msg || msg.priority < 2);
-  /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas, Mao mengintip, atau Mao di dalam halaman. */
+  /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas, Ikana mengintip, atau Ikana di dalam halaman. */
   const held = collapsed || tucked || awayHold;
 
   // Efek mesin ketik (menunggu sampai balon dibuka)
@@ -350,7 +350,7 @@ export function Companion() {
             mood: i === 0 ? "wave" : i === 1 ? "happy" : "wink",
             priority: 2,
             sticky: true,
-            // Perkenalan langsung tampil sebagai balon: pengunjung baru perlu tahu siapa Mao.
+            // Perkenalan langsung tampil sebagai balon: pengunjung baru perlu tahu siapa Ikana.
             actions: [
               i < L.INTRO.length - 1
                 ? { label: "Lanjut", run: () => step(i + 1) }
@@ -363,14 +363,14 @@ export function Companion() {
                       }
                       flash("cheer", 1800);
                       showNext();
-                      // Selesai berkenalan: di layar sempit Mao kembali bersembunyi di tepi.
+                      // Selesai berkenalan: di layar sempit Ikana kembali bersembunyi di tepi.
                       setAwakeAt(null);
                     },
                   },
             ],
           });
         };
-        // Perkenalan pertama: Mao keluar dari tepi agar pengunjung baru melihatnya.
+        // Perkenalan pertama: Ikana keluar dari tepi agar pengunjung baru melihatnya.
         setAwakeAt(window.scrollY);
         step(0);
         return;
@@ -652,7 +652,7 @@ export function Companion() {
     return () => window.clearTimeout(t);
   }, [mounted, settings.hidden, pathname, say, showNext]);
 
-  /* Mata, kedipan, napas, dan arah kepala kini digerakkan model Live2D Mao sendiri (MaoLive2D). */
+  /* Mata, kedipan, napas, dan arah kepala kini digerakkan model Live2D Ikana sendiri (MaoLive2D). */
 
   // Tandai body agar lapisan notifikasi lain memberi ruang.
   useEffect(() => {
@@ -735,7 +735,7 @@ export function Companion() {
     } else tap();
   };
 
-  /** Ketukan pertama saat Mao mengintip hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
+  /** Ketukan pertama saat Ikana mengintip hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
   const tap = () => {
     if (tucked) {
       setAwakeAt(window.scrollY);
@@ -746,7 +746,7 @@ export function Companion() {
     pet();
   };
 
-  // Mao pindah ke dalam halaman: menu pojok ikut ditutup.
+  // Ikana pindah ke dalam halaman: menu pojok ikut ditutup.
   useEffect(() => {
     if (away) setMenu(false);
   }, [away]);
@@ -779,8 +779,8 @@ export function Companion() {
           setTuuSettings({ hidden: false });
           window.setTimeout(() => say("Aku kembali! Terima kasih sudah memanggilku.", { mood: "wave", priority: 2 }), 300);
         }}
-        aria-label="Panggil Mao kembali"
-        title="Panggil Mao"
+        aria-label="Panggil Ikana kembali"
+        title="Panggil Ikana"
       >
         <TuuSprite mood="wink" size={40} />
       </button>
@@ -815,22 +815,22 @@ export function Companion() {
       }
     >
       {msg && !dragPos && !menu && !tucked && !awayHold && collapsed && (
-        <button type="button" className="tuu-nudge" key={`nudge-${msg.id}`} onClick={() => setOpened(msg.id)} aria-label="Buka pesan dari Mao">
+        <button type="button" className="tuu-nudge" key={`nudge-${msg.id}`} onClick={() => setOpened(msg.id)} aria-label="Buka pesan dari Ikana">
           <span className="tuu-nudge-dots" aria-hidden>
             <i />
             <i />
             <i />
           </span>
-          <span className="tuu-nudge-label">Pesan dari Mao</span>
+          <span className="tuu-nudge-label">Pesan dari Ikana</span>
         </button>
       )}
       {msg && !dragPos && !menu && !held && (
         <div className="tuu-bubble" role="status" aria-live="polite" key={msg.id}>
-          <button type="button" className="tuu-bubble-x" onClick={dismiss} aria-label="Tutup pesan Mao">
+          <button type="button" className="tuu-bubble-x" onClick={dismiss} aria-label="Tutup pesan Ikana">
             <X size={14} />
           </button>
           <p>
-            <span className="sr-only">Mao: </span>
+            <span className="sr-only">Ikana: </span>
             {text}
             {typed < msg.text.length && <span className="tuu-caret" aria-hidden />}
           </p>
@@ -854,7 +854,7 @@ export function Companion() {
       )}
 
       {menu && (
-        <div className="tuu-menu" role="menu" aria-label="Menu Mao">
+        <div className="tuu-menu" role="menu" aria-label="Menu Ikana">
           <button
             type="button"
             role="menuitem"
@@ -907,7 +907,7 @@ export function Companion() {
               setTuuSettings({ hidden: true });
             }}
           >
-            <EyeOff size={16} aria-hidden /> Sembunyikan Mao
+            <EyeOff size={16} aria-hidden /> Sembunyikan Ikana
           </button>
         </div>
       )}
@@ -921,9 +921,9 @@ export function Companion() {
           aria-label={
             tucked
               ? msg
-                ? "Mao punya pesan. Ketuk untuk memanggil Mao."
-                : "Mao sedang mengintip. Ketuk untuk memanggil Mao."
-              : "Mao, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
+                ? "Ikana punya pesan. Ketuk untuk memanggil Ikana."
+                : "Ikana sedang mengintip. Ketuk untuk memanggil Ikana."
+              : "Ikana, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
           }
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
@@ -939,14 +939,14 @@ export function Companion() {
             }
           }}
         >
-          {/* Tetap bergerak saat mengintip; kanvasnya berbagi dengan Mao di dalam halaman (lib/maoStage). */}
+          {/* Tetap bergerak saat mengintip; kanvasnya berbagi dengan Ikana di dalam halaman (lib/maoStage). */}
           <MaoLive2D mood={mood} priority={0} onAway={setAway} />
         </button>
         <button
           type="button"
           className="tuu-more"
           onClick={() => setMenu((v) => !v)}
-          aria-label="Menu Mao"
+          aria-label="Menu Ikana"
           aria-expanded={menu}
           aria-haspopup="menu"
         >
