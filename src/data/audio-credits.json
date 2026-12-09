@@ -12165,6 +12165,1070 @@
    "artist": "雲角",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dadah": {
+   "word": "再见",
+   "file": "Zh-zàijiàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-z%C3%A0iji%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "saudarapr": {
+   "word": "姐姐",
+   "file": "Zh-jiějie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ji%C4%9Bjie.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "kakek": {
+   "word": "爷爷",
+   "file": "Zh-yéye.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%A9ye.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "nasi": {
+   "word": "米饭",
+   "file": "Zh-mǐfàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C7%90f%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "roti": {
+   "word": "面包",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-面包.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E9%9D%A2%E5%8C%85.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jam": {
+   "word": "小时",
+   "file": "Zh-xiǎoshí.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-xi%C7%8Eosh%C3%AD.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "kanan": {
+   "word": "右",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-右.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E5%8F%B3.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dekat": {
+   "word": "近",
+   "file": "Zh-jìn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACn.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "jauh": {
+   "word": "远",
+   "file": "Zh-yuǎn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-yu%C7%8En.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "stasiun": {
+   "word": "车站",
+   "file": "Zh-chēzhàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ch%C4%93zh%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "berapa": {
+   "word": "多少",
+   "file": "Zh-duōshao.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-du%C5%8Dshao.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "uang": {
+   "word": "钱",
+   "file": "Zh-qián.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-qi%C3%A1n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "toko": {
+   "word": "商店",
+   "file": "Zh-shāngdiàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-sh%C4%81ngdi%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "ini": {
+   "word": "这个",
+   "file": "Zh-zhège.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8ge.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "itu": {
+   "word": "那个",
+   "file": "Zh-nàge.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-n%C3%A0ge.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "mobil": {
+   "word": "汽车",
+   "file": "Zh-qìchē.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-q%C3%ACch%C4%93.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pesawat": {
+   "word": "飞机",
+   "file": "Zh-fēijī.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-f%C4%93ij%C4%AB.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "tiket": {
+   "word": "票",
+   "file": "Zh-piào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-pi%C3%A0o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "jalan": {
+   "word": "路",
+   "file": "Zh-lù.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-l%C3%B9.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "bandara": {
+   "word": "机场",
+   "file": "Zh-jīchǎng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABch%C7%8Eng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "tiba": {
+   "word": "到达",
+   "file": "Zh-dàodá.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0od%C3%A1.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "dokter": {
+   "word": "医生",
+   "file": "Zh-yīshēng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C4%ABsh%C4%93ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "obat": {
+   "word": "药",
+   "file": "Zh-yào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%A0o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "rumahsakit": {
+   "word": "医院",
+   "file": "Zh-yīyuàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C4%AByu%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "demam": {
+   "word": "发烧",
+   "file": "Zh-fāshāo.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-f%C4%81sh%C4%81o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "cuaca": {
+   "word": "天气",
+   "file": "Zh-tiānqì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ti%C4%81nq%C3%AC.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "dingin": {
+   "word": "冷",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-冷.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E5%86%B7.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "matahari": {
+   "word": "太阳",
+   "file": "LL-Q9192 (cmn)-KhawaChenpo-太阳.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-KhawaChenpo-%E5%A4%AA%E9%98%B3.wav",
+   "artist": "KhawaChenpo",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "angin": {
+   "word": "风",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-风.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E9%A3%8E.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "musim": {
+   "word": "季节",
+   "file": "Zh-jìjié.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACji%C3%A9.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "bekerja": {
+   "word": "工作",
+   "file": "Zh-gōngzuò.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C5%8Dngzu%C3%B2.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "belajar": {
+   "word": "学习",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-学习.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E5%AD%A6%E4%B9%A0.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "membaca": {
+   "word": "读",
+   "file": "Zh-dú.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-d%C3%BA.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "paspor": {
+   "word": "护照",
+   "file": "Zh-hùzhào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-h%C3%B9zh%C3%A0o.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "peta": {
+   "word": "地图",
+   "file": "Zh-dìtú.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-d%C3%ACt%C3%BA.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "pemesanan": {
+   "word": "预订",
+   "file": "Zh-yùdìng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%B9d%C3%ACng.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "senang": {
+   "word": "高兴",
+   "file": "Zh-gāoxìng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C4%81ox%C3%ACng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sedih": {
+   "word": "难过",
+   "file": "Zh-nánguò.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-n%C3%A1ngu%C3%B2.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "menarik": {
+   "word": "有意思",
+   "file": "Zh-yǒuyìsi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C7%92uy%C3%ACsi.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "nanti": {
+   "word": "以后",
+   "file": "Zh-yǐhòu.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C7%90h%C3%B2u.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "mimpi": {
+   "word": "梦想",
+   "file": "Zh-mèngxiǎng.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C3%A8ngxi%C7%8Eng.oga",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "masadepan": {
+   "word": "未来",
+   "file": "Zh-wèilái.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8il%C3%A1i.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "mulai": {
+   "word": "开始",
+   "file": "Zh-kāishǐ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-k%C4%81ish%C7%90.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "selesai": {
+   "word": "结束",
+   "file": "Zh-jiéshù.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A9sh%C3%B9.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "rapat": {
+   "word": "会议",
+   "file": "Zh-huìyì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-hu%C3%ACy%C3%AC.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "mengundurkan": {
+   "word": "辞职",
+   "file": "Zh-cízhí.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-c%C3%ADzh%C3%AD.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "data": {
+   "word": "数据",
+   "file": "Zh-shùjù.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-sh%C3%B9j%C3%B9.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "aplikasi": {
+   "word": "应用",
+   "file": "Zh-yìngyòng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACngy%C3%B2ng.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "sukarelawan": {
+   "word": "志愿者",
+   "file": "LL-Q9192 (cmn)-Aa087159-志愿者.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Aa087159-%E5%BF%97%E6%84%BF%E8%80%85.wav",
+   "artist": "Aa087159",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kesimpulan": {
+   "word": "结论",
+   "file": "Zh-jiélùn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A9l%C3%B9n.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "keuntungan": {
+   "word": "利润",
+   "file": "Zh-lìrùn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-l%C3%ACr%C3%B9n.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "pajak": {
+   "word": "税",
+   "file": "Zh-shuì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-shu%C3%AC.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "negosiasi": {
+   "word": "谈判",
+   "file": "Zh-tánpàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-t%C3%A1np%C3%A0n.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "analisis": {
+   "word": "分析",
+   "file": "Zh-分析.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-fenxi.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "bukti": {
+   "word": "证据",
+   "file": "Zh-zhèngjù.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8ngj%C3%B9.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "pemerintah": {
+   "word": "政府",
+   "file": "Zh-zhèngfǔ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8ngf%C7%94.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "reformasi": {
+   "word": "改革",
+   "file": "Zh-gǎigé.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C7%8Eig%C3%A9.oga",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "pameran": {
+   "word": "展览",
+   "file": "Zh-zhǎnlǎn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-zh%C7%8Enl%C7%8En.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sastra": {
+   "word": "文学",
+   "file": "Zh-wénxué.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-w%C3%A9nxu%C3%A9.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "makna": {
+   "word": "意义",
+   "file": "Zh-yìyì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACy%C3%AC.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "kebijaksanaan": {
+   "word": "智慧",
+   "file": "Zh-zhìhuì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-zh%C3%AChu%C3%AC.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "keberadaan": {
+   "word": "存在",
+   "file": "Zh-cúnzài.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-c%C3%BAnz%C3%A0i.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "menegaskan": {
+   "word": "强调",
+   "file": "Zh-qiángdiào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-qi%C3%A1ngdi%C3%A0o.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "mengakui": {
+   "word": "承认",
+   "file": "Zh-chéngrèn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A9ngr%C3%A8n.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "perumpamaan": {
+   "word": "明喻",
+   "file": "Zh-míngyù.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C3%ADngy%C3%B9.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "reservasi": {
+   "word": "预订",
+   "file": "Zh-yùdìng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%B9d%C3%ACng.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "rencanaperjalanan": {
+   "word": "行程",
+   "file": "Zh-xíngchéng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-x%C3%ADngch%C3%A9ng.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "tolong": {
+   "word": "请",
+   "file": "Zh-qǐng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-q%C7%90ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "tuan": {
+   "word": "先生",
+   "file": "Zh-xiānsheng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-xi%C4%81nsheng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "bagaimana": {
+   "word": "怎么样",
+   "file": "Zh-zěnmeyàng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-z%C4%9Bnmey%C3%A0ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "dari": {
+   "word": "从",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-从.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E4%BB%8E.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tinggal": {
+   "word": "住",
+   "file": "Zh-zhù.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-zh%C3%B9.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pekerjaan": {
+   "word": "工作",
+   "file": "Zh-gōngzuò.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C5%8Dngzu%C3%B2.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "lakilaki": {
+   "word": "男人",
+   "file": "Zh-nánrén.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-n%C3%A1nr%C3%A9n.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "perempuan": {
+   "word": "女人",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-女人.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E5%A5%B3%E4%BA%BA.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "telepon": {
+   "word": "电话",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-电话.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E7%94%B5%E8%AF%9D.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sebelas": {
+   "word": "十一",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-十一.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E5%8D%81%E4%B8%80.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "duapuluh": {
+   "word": "二十",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-二十.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E4%BA%8C%E5%8D%81.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menghitung": {
+   "word": "数",
+   "file": "Zh-shǔ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-sh%C7%94.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "putra": {
+   "word": "儿子",
+   "file": "Zh-érzi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-%C3%A9rzi.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "putri": {
+   "word": "女儿",
+   "file": "Zh-nǚér.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-n%C7%9A%C3%A9r.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pendek": {
+   "word": "矮",
+   "file": "Zh-ǎi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-%C7%8Ei.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "cantik": {
+   "word": "漂亮",
+   "file": "Zh-piàoliang.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-pi%C3%A0oliang.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "mencintai": {
+   "word": "爱",
+   "file": "LL-Q9192 (cmn)-Jouketou-爱.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E7%88%B1.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pisang": {
+   "word": "香蕉",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-香蕉.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E9%A6%99%E8%95%89.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "telur": {
+   "word": "鸡蛋",
+   "file": "Zh-jīdàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABd%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "piring": {
+   "word": "盘子",
+   "file": "Zh-pánzi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-p%C3%A1nzi.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "haus": {
+   "word": "渴",
+   "file": "Zh-kě.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-k%C4%9B.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "menit": {
+   "word": "分钟",
+   "file": "Zh-fēnzhōng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-f%C4%93nzh%C5%8Dng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "terlambat": {
+   "word": "迟到",
+   "file": "Zh-chídào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ch%C3%ADd%C3%A0o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "selalu": {
+   "word": "总是",
+   "file": "Zh-zǒngshì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-z%C7%92ngsh%C3%AC.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "bank": {
+   "word": "银行",
+   "file": "Zh-yínháng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C3%ADnh%C3%A1ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pintu": {
+   "word": "门",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-门.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E9%97%A8.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kamar": {
+   "word": "房间",
+   "file": "Zh-fángjiān.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-f%C3%A1ngji%C4%81n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "lantai": {
+   "word": "层",
+   "file": "Zh-céng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-c%C3%A9ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "celana": {
+   "word": "裤子",
+   "file": "Zh-kùzi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-k%C3%B9zi.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "topi": {
+   "word": "帽子",
+   "file": "Zh-màozi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C3%A0ozi.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "warna": {
+   "word": "颜色",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-颜色.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E9%A2%9C%E8%89%B2.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cepat": {
+   "word": "快",
+   "file": "Zh-kuài.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ku%C3%A0i.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "lambat": {
+   "word": "慢",
+   "file": "Zh-màn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "bensin": {
+   "word": "汽油",
+   "file": "Zh-qìyóu.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-q%C3%ACy%C3%B3u.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "tubuh": {
+   "word": "身体",
+   "file": "Zh-shēntǐ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-sh%C4%93nt%C7%90.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "jari": {
+   "word": "手指",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-手指.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E6%89%8B%E6%8C%87.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pilek": {
+   "word": "感冒",
+   "file": "Zh-gǎnmào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C7%8Enm%C3%A0o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sehat": {
+   "word": "健康",
+   "file": "Zh-jiànkāng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0nk%C4%81ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "bulanlangit": {
+   "word": "月亮",
+   "file": "LL-Q9192 (cmn)-KhawaChenpo-月亮.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-KhawaChenpo-%E6%9C%88%E4%BA%AE.wav",
+   "artist": "KhawaChenpo",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "danau": {
+   "word": "湖",
+   "file": "Zh-hú.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-h%C3%BA.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "pulau": {
+   "word": "岛",
+   "file": "Zh-dǎo.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-d%C7%8Eo.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "musimdingin": {
+   "word": "冬天",
+   "file": "Zh-dōngtiān.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-d%C5%8Dngti%C4%81n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "mandi": {
+   "word": "洗澡",
+   "file": "Zh-xǐzǎo.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-x%C7%90z%C7%8Eo.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "membuka": {
+   "word": "开",
+   "file": "Zh-kāi.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-k%C4%81i.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "membantu": {
+   "word": "帮助",
+   "file": "Zh-bāngzhù.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-b%C4%81ngzh%C3%B9.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "bertanya": {
+   "word": "问",
+   "file": "Zh-wèn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "berlari": {
+   "word": "跑",
+   "file": "Zh-pǎo.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-p%C7%8Eo.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "lagu": {
+   "word": "歌",
+   "file": "LL-Q727694 (cmn)-Shangkuanlc-歌.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E6%AD%8C.wav",
+   "artist": "Shangkuanlc",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menari": {
+   "word": "跳舞",
+   "file": "Zh-tiàowǔ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-ti%C3%A0ow%C7%94.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "kegemaran": {
+   "word": "爱好",
+   "file": "Zh-àihào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-%C3%A0ih%C3%A0o.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "matauang": {
+   "word": "货币",
+   "file": "Zh-huòbì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-hu%C3%B2b%C3%AC.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "menukar": {
+   "word": "兑换",
+   "file": "Zh-duìhuàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-du%C3%AChu%C3%A0n.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "kedatangan": {
+   "word": "到达",
+   "file": "Zh-dàodá.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0od%C3%A1.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "budayaw": {
+   "word": "文化",
+   "file": "Zh-wénhuà.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-w%C3%A9nhu%C3%A0.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "bangga": {
+   "word": "自豪",
+   "file": "Zh-zìháo.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-z%C3%ACh%C3%A1o.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "tenang": {
+   "word": "平静",
+   "file": "Zh-píngjìng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-p%C3%ADngj%C3%ACng.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "kesepian": {
+   "word": "寂寞",
+   "file": "Zh-jìmò.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACm%C3%B2.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "puas": {
+   "word": "满意",
+   "file": "Zh-mǎnyì.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-m%C7%8Eny%C3%AC.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "benci": {
+   "word": "恨",
+   "file": "Zh-hèn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-h%C3%A8n.ogg",
+   "artist": "Yue Tan",
+   "license": "CC BY-SA 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"
+  },
+  "harapan": {
+   "word": "希望",
+   "file": "Zh-xīwàng.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABw%C3%A0ng.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "merasa": {
+   "word": "感到",
+   "file": "Zh-gǎndào.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-g%C7%8End%C3%A0o.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sebelum": {
+   "word": "以前",
+   "file": "LL-Q9192 (cmn)-Jouketou-以前.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E4%BB%A5%E5%89%8D.wav",
+   "artist": "Jouketou",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sesudah": {
+   "word": "以后",
+   "file": "Zh-yǐhòu.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-y%C7%90h%C3%B2u.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "segera": {
+   "word": "不久",
+   "file": "Zh-bùjiǔ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-b%C3%B9ji%C7%94.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "berubah": {
+   "word": "变",
+   "file": "Zh-biàn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A0n.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
+  },
+  "sejarah": {
+   "word": "历史",
+   "file": "Zh-lìshǐ.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zh-l%C3%ACsh%C7%90.ogg",
+   "artist": "Wei Gao, Vion Nicolas",
+   "license": "CC BY 2.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en"
   }
  },
  "arab": {

@@ -9,11 +9,11 @@ Berkas di folder ini dibuat ulang dengan `node scripts/audio/missing-words.mjs`.
 | Thai | 625 | 88 | 530 | [thai.md](thai.md) |
 | Hindi | 625 | 265 | 357 | [hindi.md](hindi.md) |
 | Korea | 625 | 267 | 352 | [korea.md](korea.md) |
-| Mandarin | 625 | 310 | 309 | [mandarin.md](mandarin.md) |
 | Arab | 625 | 393 | 228 | [arab.md](arab.md) |
 | Jepang | 625 | 408 | 215 | [jepang.md](jepang.md) |
 | Jerman | 625 | 426 | 197 | [jerman.md](jerman.md) |
 | Italia | 625 | 438 | 187 | [italia.md](italia.md) |
+| Mandarin | 625 | 443 | 180 | [mandarin.md](mandarin.md) |
 | Spanyol | 625 | 488 | 136 | [spanyol.md](spanyol.md) |
 | Inggris | 625 | 535 | 90 | [inggris.md](inggris.md) |
 | Prancis | 625 | 537 | 87 | [prancis.md](prancis.md) |
