@@ -34,18 +34,21 @@ const FACE: Record<string, MaoFace> = {
 
 export const faceFor = (mood: string): MaoFace => FACE[mood] ?? "idle";
 
-export const portraitSrc = (face: MaoFace) => `${BASE}/ikana/ikana-${face}.webp`;
+/** `body`: potret setengah badan 4:5 (bingkai sama dengan Ikana yang bergerak); tanpanya, kepala dan bahu. */
+export const portraitSrc = (face: MaoFace, body = false) => `${BASE}/ikana/ikana-${body ? "body-" : ""}${face}.webp`;
 
 export function MaoPortrait({
   mood = "idle",
   size = 96,
   className,
   title,
+  body = false,
 }: {
   mood?: string;
   size?: number;
   className?: string;
   title?: string;
+  body?: boolean;
 }) {
   const face = faceFor(mood);
   return (
@@ -58,7 +61,7 @@ export function MaoPortrait({
       aria-hidden={title ? undefined : true}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={portraitSrc(face)} alt="" width={size} height={size} decoding="async" draggable={false} />
+      <img src={portraitSrc(face, body)} alt="" width={size} height={size} decoding="async" draggable={false} />
     </span>
   );
 }

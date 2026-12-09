@@ -81,7 +81,7 @@ export function MaoLive2D({
   return (
     <div ref={box} className={`mao-live${className ? ` ${className}` : ""}`} style={style} data-ready={live || undefined} data-away={away || undefined}>
       {/* Potret: tampil sebelum model siap, di perangkat tanpa animasi, dan saat kanvas dipakai tempat lain. */}
-      <MaoPortrait mood={mood} size={96} className="mao-live-still" />
+      <MaoPortrait mood={mood} size={96} className="mao-live-still" body />
     </div>
   );
 }
