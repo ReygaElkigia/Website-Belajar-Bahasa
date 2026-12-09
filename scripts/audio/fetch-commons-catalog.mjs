@@ -63,6 +63,10 @@ const SOURCES = {
     { cat: "Lingua Libre pronunciation-cmn", kind: "ll" },
     { cat: "prefix:Zh-", kind: "wikt", prefix: "Zh-", pinyin: true },
   ],
+  jepang: [
+    { cat: "Lingua Libre pronunciation-jpn", kind: "ll" },
+    { cat: "prefix:Ja-", kind: "wikt", prefix: "Ja-" },
+  ],
 };
 
 const TONE = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;

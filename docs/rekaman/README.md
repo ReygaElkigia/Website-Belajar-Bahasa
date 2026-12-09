@@ -10,7 +10,7 @@ Berkas di folder ini dibuat ulang dengan `node scripts/audio/missing-words.mjs`.
 | Hindi | 625 | 265 | 357 | [hindi.md](hindi.md) |
 | Korea | 625 | 267 | 352 | [korea.md](korea.md) |
 | Arab | 625 | 393 | 228 | [arab.md](arab.md) |
-| Jepang | 625 | 408 | 215 | [jepang.md](jepang.md) |
+| Jepang | 625 | 409 | 214 | [jepang.md](jepang.md) |
 | Jerman | 625 | 426 | 197 | [jerman.md](jerman.md) |
 | Italia | 625 | 438 | 187 | [italia.md](italia.md) |
 | Mandarin | 625 | 443 | 180 | [mandarin.md](mandarin.md) |
