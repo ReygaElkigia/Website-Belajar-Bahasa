@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 
 /**
- * Mesin suara Tutur: SATU AudioContext untuk efek suara, suara Mao, dan musik
+ * Mesin suara Tutur: SATU AudioContext untuk efek suara, suara Ikana, dan musik
  * latar. Semua bunyi disintesis langsung oleh peramban (tanpa berkas audio),
  * jadi tidak menambah unduhan dan bebas lisensi.
  *
@@ -22,7 +22,7 @@ export interface SoundSettings {
   sfx: boolean;
   /** Musik latar. */
   music: boolean;
-  /** Suara Mao (sorakan, semangat, tawa). */
+  /** Suara Ikana (sorakan, semangat, tawa). */
   voice: boolean;
   /** Volume musik, 0..1. */
   musicVolume: number;
@@ -84,7 +84,7 @@ export interface Bus {
   ctx: AudioContext;
   /** Efek suara. */
   sfx: GainNode;
-  /** Suara Mao. */
+  /** Suara Ikana. */
   voice: GainNode;
   /** Musik latar (lewat `duck` agar bisa dikecilkan saat pelafalan diputar). */
   music: GainNode;
@@ -100,7 +100,7 @@ let noise: AudioBuffer | null = null;
 
 /** Tingkat dasar musik; volume pengunjung dikuadratkan agar slider terasa merata. */
 const MUSIC_LEVEL = 0.9;
-/** Penguat efek suara agar seimbang dengan suara Mao dan musik (diukur di peramban). */
+/** Penguat efek suara agar seimbang dengan suara Ikana dan musik (diukur di peramban). */
 const SFX_LEVEL = 2.2;
 
 function applyLevels() {
@@ -152,7 +152,7 @@ function build(): Bus | null {
   const verbOut = ctx.createGain();
   verbOut.gain.value = 0.55;
   verbIn.connect(conv).connect(verbOut).connect(master);
-  // Musik dan suara Mao mendapat gema setelah volumenya, jadi ikut senyap saat dimatikan.
+  // Musik dan suara Ikana mendapat gema setelah volumenya, jadi ikut senyap saat dimatikan.
   const musicVerb = ctx.createGain();
   musicVerb.gain.value = 0.4;
   duck.connect(musicVerb).connect(verbIn);

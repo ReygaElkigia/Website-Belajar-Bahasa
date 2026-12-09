@@ -3,7 +3,7 @@
 import { audio, getSound, noiseBuffer } from "./audio";
 
 /**
- * Suara Mao: suara imut sintetis (tanpa rekaman). Gelombang gergaji bernada
+ * Suara Ikana: suara imut sintetis (tanpa rekaman). Gelombang gergaji bernada
  * tinggi dilewatkan ke tiga filter formant yang membentuk vokal a/i/u/e/o,
  * ditambah konsonan dari derau, jadi terdengar seperti "Yatta!", "Sugoi!",
  * "Ganbatte!" khas karakter anime. Formant digeser ke atas agar terdengar
@@ -61,7 +61,7 @@ interface Mouth {
 let mouth: Mouth[] = [];
 let current: { stop: (at: number) => void } | null = null;
 
-/** Tingkat buka mulut Mao saat ini, 0..1 (untuk parameter ParamA). */
+/** Tingkat buka mulut Ikana saat ini, 0..1 (untuk parameter ParamMouthOpenY). */
 export function mouthLevel() {
   if (!mouth.length) return 0;
   const now = performance.now();
@@ -75,15 +75,15 @@ export function mouthLevel() {
   return 0;
 }
 
-/** Sisa waktu (ms) Mao masih berbicara; 0 bila diam. */
+/** Sisa waktu (ms) Ikana masih berbicara; 0 bila diam. */
 export function voiceBusyMs() {
   if (!mouth.length) return 0;
   return Math.max(0, mouth[mouth.length - 1].e - performance.now());
 }
 
 /**
- * Mao mengucapkan satu seruan. Mengembalikan lama ucapan (ms) termasuk jeda
- * awal, atau 0 bila suara Mao dimatikan / audio belum boleh berbunyi.
+ * Ikana mengucapkan satu seruan. Mengembalikan lama ucapan (ms) termasuk jeda
+ * awal, atau 0 bila suara Ikana dimatikan / audio belum boleh berbunyi.
  */
 export function maoSay(line: MaoLine, opts: { delay?: number } = {}): number {
   if (!getSound().voice) return 0;

@@ -14,7 +14,7 @@ import { isSpeaking } from "@/lib/speech";
 /**
  * Sutradara suara, dipasang sekali di layout. Komponen cukup memancarkan
  * peristiwa (`tuu(...)`, `onGameEvent`) dan sutradara ini yang memilih bunyi:
- * musik latar per dunia bahasa, efek suara anime, dan seruan Mao.
+ * musik latar per dunia bahasa, efek suara anime, dan seruan Ikana.
  * Komponen yang sudah membunyikan efeknya sendiri (mis. pelajaran) tidak
  * dobel, karena efek di sini ditunda sebentar lalu dicek dengan `sfxRecent`.
  */
@@ -26,7 +26,7 @@ const FOCUS = /\/(pelajaran|penempatan)(\/|$)|^\/ujian\/[^/]+/;
 
 const pick = <T,>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)];
 
-/** Seruan Mao, kecuali bila Mao sedang disembunyikan pengunjung. */
+/** Seruan Ikana, kecuali bila Ikana sedang disembunyikan pengunjung. */
 function say(line: MaoLine, delay = 0) {
   if (getTuuSettings().hidden) return 0;
   return maoSay(line, { delay });

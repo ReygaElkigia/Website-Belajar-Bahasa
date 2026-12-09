@@ -8138,7 +8138,7 @@ h3 {
 }
 
 /* =========================================================
-   Mao, pemandu Tutur (karakter sampel resmi Live2D)
+   Ikana, pemandu Tutur (model Live2D karya animouto studio)
    ========================================================= */
 
 /* Potret statis: avatar bulat di atas warna aksen dunia bahasa. */
@@ -8159,7 +8159,7 @@ h3 {
   user-select: none;
 }
 
-/* Mao bergerak di pojok layar: badan bagian bawah memudar, tidak terpotong kasar. */
+/* Ikana bergerak di pojok layar: badan bagian bawah memudar, tidak terpotong kasar. */
 .tuu-dock {
   --mao-w: 68px;
   --mao-h: 84px;
@@ -8223,7 +8223,7 @@ h3 {
   opacity: 0;
 }
 
-/* Layar sempit: saat membaca, Mao mengintip dari bawah. Hanya topi dan wajahnya
+/* Layar sempit: saat membaca, Ikana mengintip dari bawah. Hanya bando dan wajahnya
    yang terlihat di atas bilah navigasi, tetap bergerak (bukan potret bulat), dan
    ia muncul penuh saat diketuk. Bagian yang turun dipotong (clip-path), jadi
    tidak menutupi apa pun dan tidak menghalangi ketukan di bawahnya. */
@@ -8252,7 +8252,7 @@ h3 {
     transform: translateY(-60px);
   }
 
-  /* Hero beranda: Mao bergerak di samping sapaan, cukup besar untuk terlihat jelas. */
+  /* Hero beranda: Ikana bergerak di samping sapaan, cukup besar untuk terlihat jelas. */
   .home-hero .hero-mascot {
     width: 116px !important;
     height: 145px !important;
@@ -8271,7 +8271,7 @@ h3 {
 }
 
 /* =========================================================
-   Mao bergerak di banyak tempat (satu kanvas yang berpindah, lib/maoStage)
+   Ikana bergerak di banyak tempat (satu kanvas yang berpindah, lib/maoStage)
    ========================================================= */
 
 /* Potret cadangan mengikuti lebar kotaknya. */
@@ -8281,8 +8281,8 @@ h3 {
   aspect-ratio: 1;
 }
 
-/* Dok pojok besar agar Mao jelas terlihat. --mao-peek: seberapa jauh Mao turun
-   saat mengintip di HP (sisanya, topi dan wajah, tetap terlihat). */
+/* Dok pojok besar agar Ikana jelas terlihat. --mao-peek: seberapa jauh Ikana turun
+   saat mengintip di HP (sisanya, bando dan wajah, tetap terlihat). */
 .tuu-dock {
   --mao-w: 124px;
   --mao-h: 155px;
@@ -8307,7 +8307,7 @@ h3 {
   transition: clip-path 280ms var(--ease);
 }
 
-/* Hanya Mao dan tombol menunya yang menangkap ketukan. Bagian yang terpotong saat
+/* Hanya Ikana dan tombol menunya yang menangkap ketukan. Bagian yang terpotong saat
    mengintip ikut tembus (clip-path juga membatasi area ketuk), jadi bilah navigasi
    di bawahnya tetap bisa diketuk. */
 .tuu-stage {
@@ -8339,7 +8339,7 @@ h3 {
   align-items: end;
 }
 
-/* Pelajaran: Mao berdiri di atas bilah bawah, di sisi kiri. */
+/* Pelajaran: Ikana berdiri di atas bilah bawah, di sisi kiri. */
 .lesson-foot {
   position: relative;
 }
@@ -8363,7 +8363,7 @@ h3 {
 }
 
 @media (min-width: 1100px) {
-  /* Mao mengisi ruang kosong di kiri kolom soal (lebar 640px): selebar mungkin
+  /* Ikana mengisi ruang kosong di kiri kolom soal (lebar 640px): selebar mungkin
      sampai 280px, di tengah ruang itu, tanpa menyentuh soal. */
   .lesson-mao {
     --gutter: calc((100% - 640px) / 2);
@@ -8379,7 +8379,7 @@ h3 {
   }
 }
 
-/* Layar selesai, hati habis, dan dialog keluar: Mao besar di tengah. */
+/* Layar selesai, hati habis, dan dialog keluar: Ikana besar di tengah. */
 .lesson-done-mao {
   width: 260px;
   height: 325px;
@@ -8396,23 +8396,23 @@ h3 {
     height: 250px;
   }
 
-  /* Hero beranda di HP: Mao bergerak di samping sapaan. */
+  /* Hero beranda di HP: Ikana bergerak di samping sapaan. */
   .home-hero .hero-mascot {
     width: 104px !important;
     height: 130px !important;
   }
 }
 
-/* Layar lebar: sapaan memberi ruang untuk Mao yang lebih besar (lihat --chrome di atas). */
+/* Layar lebar: sapaan memberi ruang untuk Ikana yang lebih besar (lihat --chrome di atas). */
 @media (min-width: 860px) {
   .home-hero .bubble .hero-say {
     --chrome: 300px;
   }
 }
 
-/* Saat Mao sedang tampil bergerak di dalam halaman, dok pojok menyingkir
+/* Saat Ikana sedang tampil bergerak di dalam halaman, dok pojok menyingkir
    sepenuhnya: tidak ada potret bulat yang mengambang. Kotaknya tetap ada (tak
-   terlihat) agar Mao bisa kembali ke pojok begitu Mao di halaman tergulir
+   terlihat) agar Ikana bisa kembali ke pojok begitu Ikana di halaman tergulir
    keluar layar. Pesan penting tetap tampil di pojok tanpa ekor balon. */
 .tuu-dock[data-away] .tuu-stage {
   position: absolute;
@@ -8436,8 +8436,8 @@ h3 {
   display: none;
 }
 
-/* Potret cadangan (sebelum model siap, atau perangkat tanpa animasi): Mao
-   tanpa bingkai bulat, bagian bawahnya memudar seperti Mao yang bergerak. */
+/* Potret cadangan (sebelum model siap, atau perangkat tanpa animasi): Ikana
+   tanpa bingkai bulat, bagian bawahnya memudar seperti Ikana yang bergerak. */
 .mao-live .mao-portrait {
   border: 0;
   border-radius: 0;
@@ -8446,7 +8446,7 @@ h3 {
   mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
 }
 
-/* Kartu hafalan: Mao berdiri di pojok kanan bawah, di depan kartu. */
+/* Kartu hafalan: Ikana berdiri di pojok kanan bawah, di depan kartu. */
 .stage-mascot.mao-live {
   position: absolute;
   top: auto;
@@ -8457,7 +8457,7 @@ h3 {
   pointer-events: none;
 }
 
-/* Layar sempit: saat umpan balik tampil, bilah bawah meninggi. Mao pindah ke
+/* Layar sempit: saat umpan balik tampil, bilah bawah meninggi. Ikana pindah ke
    ruang kosong di kanan atas bilah itu agar tidak menutupi pilihan jawaban. */
 @media (max-width: 1099px) {
   .lesson-foot[data-result] .lesson-mao {
@@ -8472,7 +8472,7 @@ h3 {
   }
 }
 
-/* Layar di bawah 1100px: saat menjawab, Mao duduk di tengah bilah bawah (di
+/* Layar di bawah 1100px: saat menjawab, Ikana duduk di tengah bilah bawah (di
    antara Lewati dan Periksa) dan hanya kepalanya yang menyembul ke atas, jadi
    soal dan pilihan jawaban tidak tertutup, juga di layar pendek. */
 @media (max-width: 1099px) {
@@ -8500,7 +8500,7 @@ h3 {
 }
 
 @media (max-width: 1099px) {
-  /* Celah di tengah bilah bawah untuk tempat Mao duduk. */
+  /* Celah di tengah bilah bawah untuk tempat Ikana duduk. */
   .lesson-foot:not([data-result]) .lesson-foot-inner {
     column-gap: 116px;
   }
@@ -8719,7 +8719,7 @@ h3 {
   line-height: 1.45;
 }
 
-/* Layar sedang: tombol Lanjut ada di kanan bilah bawah, jadi Mao berdiri di atas bilah, tidak menutupinya. */
+/* Layar sedang: tombol Lanjut ada di kanan bilah bawah, jadi Ikana berdiri di atas bilah, tidak menutupinya. */
 @media (min-width: 641px) and (max-width: 1099px) {
   .lesson-foot[data-result] .lesson-mao {
     top: -118px;

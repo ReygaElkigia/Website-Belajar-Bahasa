@@ -1,50 +1,70 @@
 "use client";
 
 /**
- * Panggung Mao: SATU model Live2D dan SATU kanvas WebGL untuk seluruh situs.
+ * Panggung Ikana: SATU model Live2D dan SATU kanvas WebGL untuk seluruh situs.
+ * (Nama berkas dan kelas "mao" berasal dari pemandu sebelumnya.)
  *
- * Setiap tempat yang ingin menampilkan Mao bergerak (pojok layar, pelajaran,
+ * Setiap tempat yang ingin menampilkan Ikana bergerak (pojok layar, pelajaran,
  * kartu hafalan, kuis, jalur, dsb.) mendaftarkan "slot". Kanvas dipindahkan
  * ke slot yang paling akhir dipasang; slot lain menampilkan potret statis.
  * Saat slot itu dilepas, kanvas kembali ke slot sebelumnya. Dengan begitu
- * Mao selalu bergerak di tempat yang sedang dilihat tanpa menambah konteks
- * WebGL (tekstur model 2048 px memakan ~16 MB memori grafis per konteks).
+ * Ikana selalu bergerak di tempat yang sedang dilihat tanpa menambah konteks
+ * WebGL (kelima teksturnya memakan ~30 MB memori grafis per konteks).
  *
- * Mao adalah karakter sampel resmi Live2D ("Mao Niziiro", (C) Live2D Inc.),
- * dipakai sesuai Live2D Free Material License.
+ * Ikana memakai model Live2D "CuteMaidFishGirl" karya animouto studio
+ * (dibeli, lisensinya membolehkan dipakai di situs ini).
  *
- * Agar ringan: tekstur dimuat sebagai WebP (Mao.web.model3.json, ~0,6 MB,
- * bukan PNG 3 MB), model baru dimuat saat peramban senggang, gambar
- * digambar ulang paling banyak 30 kali per detik (24 di HP, 10 saat Mao
- * tidur), dan berhenti total saat tab tersembunyi, halaman digulir, atau
- * tidak ada tempat Mao yang terlihat.
+ * Agar ringan: tekstur diperkecil ke 1024 px WebP (~1,2 MB, bukan PNG 46 MB;
+ * lihat scripts/live2d/build-ikana.mjs), model baru dimuat saat peramban
+ * senggang, gambar digambar ulang paling banyak 30 kali per detik (24 di HP,
+ * 10 saat Ikana tidur), dan berhenti total saat tab tersembunyi, halaman
+ * digulir, atau tidak ada tempat Ikana yang terlihat.
  */
 
 import { faceFor, type MaoFace } from "@/components/mao/MaoPortrait";
 import { mouthLevel } from "./maoVoice";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
-/** Sama dengan Mao.model3.json resmi, hanya teksturnya WebP (lihat Mao.2048/texture_00.webp). */
-const MODEL_URL = `${BASE}/live2d/mao/Mao.web.model3.json`;
+const MODEL_URL = `${BASE}/live2d/ikana/Ikana.model3.json`;
 const CORE_URL = `${BASE}/live2d/live2dcubismcore.min.js`;
-const EXP_URL = (n: number) => `${BASE}/live2d/mao/expressions/exp_0${n}.exp3.json`;
 
-/** Berkas ekspresi Mao (exp_01..exp_08) untuk tiap wajah. */
-const EXP_OF: Record<MaoFace, number> = { idle: 1, think: 1, happy: 2, sleep: 3, cheer: 4, sad: 5, shy: 6, surprised: 7, pout: 8 };
+type ExpParam = { Id: string; Value: number; Blend: "Add" | "Multiply" | "Overwrite" };
+const add = (Id: string, Value: number): ExpParam => ({ Id, Value, Blend: "Add" });
+const set = (Id: string, Value: number): ExpParam => ({ Id, Value, Blend: "Overwrite" });
 
 /**
- * Gerakan tubuh (grup TapBody: 0 mtn_02, 1 mtn_03, 2 mtn_04, 3 special_01,
- * 4 special_02, 5 special_03) untuk suasana hati yang perlu reaksi besar.
+ * Wajah Ikana, disusun dari parameter modelnya. key4 dan key7 adalah tombol
+ * ekspresi bawaan model (mata hati, tersipu); RCry/LCry air mata.
  */
-const REACTION: Partial<Record<string, number>> = {
-  wave: 0,
-  happy: 0,
-  surprised: 1,
-  dizzy: 1,
-  cheer: 2,
-  proud: 2,
-  love: 3,
+const FACES: Record<MaoFace, ExpParam[]> = {
+  idle: [],
+  think: [
+    add("ParamBrowRAngle", -0.6),
+    add("ParamBrowLAngle", 0.6),
+    add("ParamBrowRY", 0.4),
+    add("ParamMouthForm", -0.5),
+    add("REyeSquint", 0.4),
+    add("LEyeSquint", 0.4),
+    add("ParamAngleZ", 8),
+  ],
+  happy: [add("EyeSmile", 1), set("ParamEyeLOpen", 0), set("ParamEyeROpen", 0), add("ParamMouthForm", 1), add("ParamMouthOpenY", 0.35)],
+  cheer: [add("key4", 1), add("EyeSmile", 0.3), add("ParamMouthForm", 1), add("ParamMouthOpenY", 0.7), add("ParamAngleZ", -6)],
+  sad: [
+    add("BrowInnerUp", 1),
+    add("ParamMouthForm", -1),
+    add("RCryKey", 1),
+    add("RCry", 1),
+    add("LCry", 1),
+    add("ParamEyeLOpen", -0.25),
+    add("ParamEyeROpen", -0.25),
+    add("ParamAngleY", -8),
+  ],
+  shy: [add("key7", 1), add("EyeSmile", 0.5), add("ParamMouthForm", 0.5)],
+  surprised: [add("ShockR", 1), add("ShockL", 1), add("ParamMouthOpenY", 0.8), add("BrowInnerUp", 0.6)],
+  pout: [add("CheeckPuff", 1), add("Mouthpucker", 1), add("ParamBrowRAngle", -0.8), add("ParamBrowLAngle", -0.8), add("ParamAngleZ", -5)],
+  sleep: [set("ParamEyeLOpen", 0), set("ParamEyeROpen", 0), add("ParamAngleY", -12)],
 };
+const FACE_LIST = Object.keys(FACES) as MaoFace[];
 
 /** Arah pandang tambahan (x, y dalam -1..1) agar ekspresi lebih terbaca. */
 const GAZE: Partial<Record<string, [number, number]>> = {
@@ -56,14 +76,14 @@ const GAZE: Partial<Record<string, [number, number]>> = {
   shy: [0.5, -0.2],
 };
 
-/** Bingkai: bagian atas model setinggi CROP_H (proporsi tinggi model), mulai CROP_Y dari atas. */
-const CROP_Y = 0.025;
-const CROP_H = 0.5;
+/** Bingkai: kepala dan bahu, setinggi CROP_H (proporsi tinggi model) mulai CROP_Y dari atas. */
+const CROP_Y = 0.05;
+const CROP_H = 0.27;
 
 export interface SlotStatus {
   /** Kanvas sedang berada di slot ini dan model siap. */
   live: boolean;
-  /** Model siap, tetapi Mao sedang tampil di slot lain. */
+  /** Model siap, tetapi Ikana sedang tampil di slot lain. */
   away: boolean;
 }
 
@@ -87,11 +107,8 @@ export interface SlotHandle {
 interface Engine {
   canvas: HTMLCanvasElement;
   fit(el: HTMLElement): void;
-  react(mood: string): void;
   look(x: number, y: number, el: HTMLElement): void;
 }
-
-type ExpParam = { Id: string; Value: number; Blend: "Add" | "Multiply" | "Overwrite" };
 
 const slots: Slot[] = [];
 let seq = 0;
@@ -101,7 +118,7 @@ let disabled: boolean | null = null;
 let ro: ResizeObserver | null = null;
 let current: Slot | null = null;
 
-/** Slot yang mendapat Mao bergerak: yang terlihat, prioritas tertinggi, lalu yang paling akhir dipasang. */
+/** Slot yang mendapat Ikana bergerak: yang terlihat, prioritas tertinggi, lalu yang paling akhir dipasang. */
 function pick(): Slot | null {
   let best: Slot | null = null;
   for (const s of slots) if (s.visible && (!best || s.priority >= best.priority)) best = s;
@@ -109,7 +126,7 @@ function pick(): Slot | null {
 }
 const active = () => current;
 
-// Satu pengamat untuk semua slot: Mao pindah ke slot yang sedang terlihat.
+// Satu pengamat untuk semua slot: Ikana pindah ke slot yang sedang terlihat.
 let io: IntersectionObserver | null = null;
 function observer() {
   if (!io && typeof IntersectionObserver !== "undefined") {
@@ -124,7 +141,7 @@ function observer() {
   return io;
 }
 
-/** Apakah perangkat ini sebaiknya mendapat Mao yang bergerak. */
+/** Apakah perangkat ini sebaiknya mendapat Ikana yang bergerak. */
 function canAnimate() {
   if (typeof window === "undefined") return false;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
@@ -152,16 +169,6 @@ function loadCore() {
   });
 }
 
-function loadExpressions() {
-  return Promise.all(
-    Array.from({ length: 8 }, (_, i) =>
-      fetch(EXP_URL(i + 1))
-        .then((r) => r.json() as Promise<{ Parameters: ExpParam[] }>)
-        .then((j) => j.Parameters),
-    ),
-  );
-}
-
 /** Pindahkan kanvas ke slot aktif dan kabari semua slot. */
 function relayout() {
   const a = pick();
@@ -176,6 +183,28 @@ function relayout() {
   for (const s of slots) s.onStatus({ live: !!engine && s === a, away: !!engine && !!a && s !== a });
 }
 
+/**
+ * Dua potongan hidung Ikana memakai mode campuran Cubism 5 yang belum dikenal
+ * pixi-live2d-display, sehingga tergambar sebagai kotak hitam di tengah wajah.
+ * Hidungnya tetap terlihat dari potongan lain, jadi keduanya disembunyikan.
+ */
+const HIDDEN_DRAWABLES = ["ArtMesh246", "ArtMesh682"];
+
+interface InternalLike {
+  coreModel: { getDrawableIndex(id: string): number; getDrawableOpacity(i: number): number };
+  renderer: { setClippingMaskBufferSize(size: number): void };
+}
+
+function tuneModel(im: InternalLike) {
+  const cm = im.coreModel;
+  const hidden = new Set(HIDDEN_DRAWABLES.map((id) => cm.getDrawableIndex(id)).filter((i) => i >= 0));
+  const opacity = cm.getDrawableOpacity.bind(cm);
+  cm.getDrawableOpacity = (i) => (hidden.has(i) ? 0 : opacity(i));
+  // Ikana memakai 49 kelompok topeng (mata, rambut, renda); dengan tekstur topeng
+  // bawaan 256 px tiap topeng hanya 64 px sehingga tepinya kabur.
+  im.renderer.setClippingMaskBufferSize(1024);
+}
+
 async function boot() {
   if (booting || engine) return;
   if (disabled === null) disabled = !canAnimate();
@@ -183,12 +212,12 @@ async function boot() {
   booting = true;
   try {
     await loadCore();
-    const [core, display, l2d, exps] = await Promise.all([
+    const [core, display, l2d] = await Promise.all([
       import("@pixi/core"),
       import("@pixi/display"),
       import("pixi-live2d-display/cubism4"),
-      loadExpressions(),
     ]);
+    const exps = FACE_LIST.map((f) => FACES[f]);
     core.extensions.add(core.BatchRenderer);
 
     const canvas = document.createElement("canvas");
@@ -208,6 +237,7 @@ async function boot() {
     const stage = new display.Container();
     const model = await l2d.Live2DModel.from(MODEL_URL, { autoUpdate: false, autoInteract: false });
     stage.addChild(model);
+    tuneModel(model.internalModel as unknown as InternalLike);
     const mw = model.internalModel.width;
     const mh = model.internalModel.height;
     const frame = () => {
@@ -218,14 +248,14 @@ async function boot() {
     };
 
     // Ekspresi dicampur dengan bobot yang bergerak halus, bukan berganti mendadak.
-    const weights = new Float32Array(8);
+    const weights = new Float32Array(FACE_LIST.length);
     weights[0] = 1;
     model.internalModel.on("beforeModelUpdate", () => {
       const c = model.internalModel.coreModel as unknown as {
         getParameterValueById(id: string): number;
         setParameterValueById(id: string, v: number): void;
       };
-      for (let i = 0; i < 8; i++) {
+      for (let i = 0; i < exps.length; i++) {
         const wgt = weights[i];
         if (wgt < 0.002) continue;
         for (const p of exps[i]) {
@@ -234,9 +264,9 @@ async function boot() {
           c.setParameterValueById(p.Id, v);
         }
       }
-      // Sinkron bibir: mulut terbuka mengikuti vokal yang sedang diucapkan Mao.
+      // Sinkron bibir: mulut terbuka mengikuti vokal yang sedang diucapkan Ikana.
       const open = mouthLevel();
-      if (open > 0.01) c.setParameterValueById("ParamA", Math.max(c.getParameterValueById("ParamA"), open));
+      if (open > 0.01) c.setParameterValueById("ParamMouthOpenY", Math.max(c.getParameterValueById("ParamMouthOpenY"), open));
     });
 
     // Pandangan: mengikuti kursor/jari, kecuali suasana hati yang punya arah pandang sendiri.
@@ -267,10 +297,6 @@ async function boot() {
         }
         frame();
       },
-      react(mood) {
-        const i = REACTION[mood];
-        if (i !== undefined) void model.motion("TapBody", i, l2d.MotionPriority.NORMAL);
-      },
       look(x, y, el) {
         const r = el.getBoundingClientRect();
         model.focus(x - r.left, y - r.top);
@@ -278,7 +304,7 @@ async function boot() {
     };
 
     // 30 fps sudah halus untuk karakter Live2D (24 fps di HP, seperti anime) dan
-    // separuh beban 60 fps. Saat Mao tidur, cukup 10 fps untuk napas dan kedipan.
+    // separuh beban 60 fps. Saat Ikana tidur, cukup 10 fps untuk napas dan kedipan.
     const coarse = window.matchMedia("(pointer: coarse)").matches;
     const awakeDt = coarse ? 1000 / 24 : 1000 / 30;
     const sleepDt = 1000 / 10;
@@ -295,9 +321,9 @@ async function boot() {
       const minDt = a.mood === "sleep" ? sleepDt : awakeDt;
       if (dt < minDt - 1) return;
       last = now;
-      const target = EXP_OF[faceFor(a.mood)] - 1;
+      const target = FACE_LIST.indexOf(faceFor(a.mood));
       const k = 1 - Math.exp(-dt / 140);
-      for (let i = 0; i < 8; i++) weights[i] += ((i === target ? 1 : 0) - weights[i]) * k;
+      for (let i = 0; i < weights.length; i++) weights[i] += ((i === target ? 1 : 0) - weights[i]) * k;
       // Arah pandang khusus berlaku bila kursor tidak bergerak beberapa saat.
       const gaze = GAZE[a.mood];
       if (gaze && now - pointerAt > 1500) model.internalModel.focusController.focus(gaze[0], gaze[1]);
@@ -322,7 +348,7 @@ function scheduleBoot() {
   else window.setTimeout(() => void boot(), 1200);
 }
 
-/** Daftarkan tempat untuk Mao. Slot terakhir yang dipasang mendapat Mao yang bergerak. */
+/** Daftarkan tempat untuk Ikana. Slot terakhir yang dipasang mendapat Ikana yang bergerak. */
 export function attachSlot(
   el: HTMLElement,
   mood: string,
@@ -337,10 +363,8 @@ export function attachSlot(
   scheduleBoot();
   return {
     update(m, p) {
-      const changed = m !== slot.mood;
       slot.mood = m;
       slot.paused = p;
-      if (changed && engine && active() === slot && !p) engine.react(m);
     },
     detach() {
       const i = slots.indexOf(slot);

@@ -18,7 +18,7 @@ export function SiteFooter() {
             Suara memakai rekaman penutur asli dari Wikimedia Commons (Lingua Libre) dan Tatoeba bila tersedia, selain itu suara bawaan perangkat. Video
             milik kreatornya masing-masing dan diputar dari YouTube. Tutur bisa dipasang sebagai aplikasi dan dipakai offline.
           </p>
-          <p className="tiny">Pemandu Mao: This content uses sample data owned and copyrighted by Live2D Inc.</p>
+          <p className="tiny">Pemandu Ikana: model Live2D &ldquo;CuteMaidFishGirl&rdquo; oleh animouto studio.</p>
         </div>
         <div>
           <h2>Bahasa</h2>
@@ -51,7 +51,7 @@ export function SiteFooter() {
               <Link href="/progres/">Progres saya</Link>
             </li>
             <li>
-              <Link href="/tuu/">Kenalan dengan Mao</Link>
+              <Link href="/tuu/">Kenalan dengan Ikana</Link>
             </li>
             <li>
               <Link href="/kredit/">Kredit dan lisensi</Link>

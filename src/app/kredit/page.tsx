@@ -193,26 +193,15 @@ export default function CreditsPage() {
           </section>
 
           <section>
-            <h2 style={{ marginBottom: 8 }}>Mao, pemandu Tutur</h2>
+            <h2 style={{ marginBottom: 8 }}>Ikana, pemandu Tutur</h2>
             <p className="muted" style={{ marginBottom: 12 }}>
-              This content uses sample data owned and copyrighted by Live2D Inc. Mao (Mao Niziiro) adalah karakter sampel resmi Live2D dan
-              dipakai sesuai{" "}
-              <a href="https://www.live2d.com/eula/live2d-free-material-license-agreement_en.html" target="_blank" rel="noreferrer">
-                Live2D Free Material License
-              </a>{" "}
-              serta{" "}
-              <a href="https://www.live2d.com/en/learn/sample/model-terms/" target="_blank" rel="noreferrer">
-                ketentuan data sampel Live2D Cubism
-              </a>
-              . Karakter ini bukan karakter orisinal Tutur.
+              Ikana memakai model Live2D &ldquo;CuteMaidFishGirl&rdquo; karya animouto studio, dibeli dengan lisensi yang membolehkan
+              pemakaiannya di situs ini. Karakter ini bukan karakter orisinal Tutur.
             </p>
             <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
               <li>
-                Model dari{" "}
-                <a href="https://github.com/Live2D/CubismWebSamples" target="_blank" rel="noreferrer">
-                  Live2D Cubism Web Samples
-                </a>
-                , tanpa perubahan desain. Potret ekspresi di situs ini diambil dari model yang sama.
+                Desain karakter dan model Live2D oleh animouto studio, tanpa perubahan desain. Teksturnya hanya diperkecil agar cepat
+                dimuat, dan potret ekspresi di situs ini diambil dari model yang sama.
               </li>
               <li>
                 Live2D Cubism Core, (C) Live2D Inc.,{" "}

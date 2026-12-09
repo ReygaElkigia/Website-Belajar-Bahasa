@@ -3,7 +3,7 @@ import { liveBox, MaoLive2D } from "../mao/MaoLive2D";
 
 /**
  * Maskot di hero, halaman 404, offline, dan hasil kuis. Dulu menggambar Tuu
- * (SVG); kini potret Mao, karakter sampel resmi Live2D (C) Live2D Inc.
+ * (SVG); kini potret Ikana (model Live2D karya animouto studio).
  */
 
 export type MascotMood = "idle" | "happy" | "cheer" | "sad" | "think";
@@ -19,7 +19,7 @@ export function Mascot({
   size?: number;
   className?: string;
   title?: string;
-  /** Mao bergerak (Live2D); kotaknya diperbesar MAO_SCALE dan setinggi 1,25x lebarnya. */
+  /** Ikana bergerak (Live2D); kotaknya diperbesar MAO_SCALE dan setinggi 1,25x lebarnya. */
   live?: boolean;
 }) {
   if (live)

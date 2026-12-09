@@ -1,7 +1,7 @@
 /**
- * Potret Mao, pemandu Tutur. Mao adalah karakter sampel resmi Live2D
- * ("Mao Niziiro", (C) Live2D Inc.), dipakai sesuai Free Material License.
- * Potret statis ini diambil dari model Live2D yang sama dengan Mao yang
+ * Potret Ikana, pemandu Tutur (model Live2D "CuteMaidFishGirl" karya
+ * animouto studio). Nama berkas dan komponen "Ikana" berasal dari pemandu
+ * sebelumnya. Potret statis ini diambil dari model Live2D yang sama dengan Ikana yang
  * bergerak di pojok layar (lihat MaoLive2D), satu gambar per ekspresi,
  * agar halaman yang memuat banyak potret tetap ringan.
  */
@@ -10,7 +10,7 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export type MaoFace = "idle" | "happy" | "cheer" | "sad" | "shy" | "surprised" | "pout" | "sleep" | "think";
 
-/** Suasana hati lama (Tuu dan maskot hero) dipetakan ke ekspresi Mao yang tersedia. */
+/** Suasana hati lama (Tuu dan maskot hero) dipetakan ke ekspresi Ikana yang tersedia. */
 const FACE: Record<string, MaoFace> = {
   idle: "idle",
   focus: "idle",
@@ -34,7 +34,7 @@ const FACE: Record<string, MaoFace> = {
 
 export const faceFor = (mood: string): MaoFace => FACE[mood] ?? "idle";
 
-export const portraitSrc = (face: MaoFace) => `${BASE}/mao/mao-${face}.webp`;
+export const portraitSrc = (face: MaoFace) => `${BASE}/ikana/ikana-${face}.webp`;
 
 export function MaoPortrait({
   mood = "idle",
