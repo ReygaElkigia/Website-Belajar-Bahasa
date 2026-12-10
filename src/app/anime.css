@@ -8812,3 +8812,168 @@ h3 {
     animation: none;
   }
 }
+
+/* Telur paskah: Ikana mengomel di layar penuh (MaoRage). */
+.mao-rage {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 40%, rgba(120, 16, 32, 0.78), rgba(28, 4, 12, 0.92) 70%);
+  animation: mao-rage-in 260ms ease-out both;
+}
+.mao-rage[data-leaving] {
+  animation: mao-rage-out 320ms ease-in both;
+}
+.mao-rage-lines {
+  position: absolute;
+  inset: -60%;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 255, 255, 0.09) 0 1.6deg, transparent 1.6deg 6deg);
+  -webkit-mask-image: radial-gradient(circle, transparent 22%, #000 48%);
+  mask-image: radial-gradient(circle, transparent 22%, #000 48%);
+  animation: mao-rage-spin 40s linear infinite;
+}
+.mao-rage-stage {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  height: min(90vh, 120vw);
+  aspect-ratio: 4 / 5;
+  transform: translateX(-50%);
+  animation: mao-rage-jump 520ms cubic-bezier(0.2, 1.5, 0.4, 1) both;
+}
+.mao-rage-stage[data-shake] .mao-rage-model {
+  animation: mao-rage-shake 110ms linear 8;
+}
+.mao-rage-model {
+  width: 100%;
+  height: 100%;
+}
+.mao-rage .mao-anger {
+  width: 16%;
+}
+.mao-rage .mao-anger.is-big {
+  width: 21%;
+}
+.mao-rage-talk {
+  position: absolute;
+  left: 50%;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: min(640px, calc(100% - 24px));
+  transform: translateX(-50%);
+  padding: 14px 18px 12px;
+  border: 3px solid var(--ink, #1d1b2f);
+  border-radius: 18px;
+  background: var(--paper, #fff);
+  color: var(--ink, #1d1b2f);
+  box-shadow: 0 6px 0 var(--ink, #1d1b2f);
+}
+.mao-rage-name {
+  position: absolute;
+  top: -14px;
+  left: 16px;
+  margin: 0;
+  padding: 2px 12px;
+  border-radius: 999px;
+  background: #e5383b;
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+.mao-rage-jp {
+  margin: 4px 0 2px;
+  font-size: clamp(1.3rem, 4vw, 1.8rem);
+  font-weight: 800;
+  color: #c1121f;
+  animation: mao-rage-pop 240ms cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+.mao-rage-text {
+  margin: 0;
+  font-size: clamp(1rem, 2.6vw, 1.15rem);
+  line-height: 1.45;
+  animation: mao-rage-fade 260ms 120ms ease-out both;
+}
+.mao-rage-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+.mao-rage-dots {
+  display: flex;
+  gap: 6px;
+}
+.mao-rage-dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.2;
+}
+.mao-rage-dots i[data-on] {
+  opacity: 0.85;
+  background: #e5383b;
+}
+.mao-rage-sorry {
+  flex-shrink: 0;
+}
+@keyframes mao-rage-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes mao-rage-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes mao-rage-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes mao-rage-jump {
+  from {
+    transform: translateX(-50%) translateY(35%) scale(0.45);
+    opacity: 0;
+  }
+}
+@keyframes mao-rage-shake {
+  25% {
+    transform: translate(-6px, 2px) rotate(-1deg);
+  }
+  75% {
+    transform: translate(6px, -2px) rotate(1deg);
+  }
+}
+@keyframes mao-rage-pop {
+  from {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+@keyframes mao-rage-fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+/* Layar sempit: Ikana lebih besar (sisi kiri-kanan boleh terpotong) dan naik di atas kotak omelan. */
+@media (max-width: 640px) {
+  .mao-rage-stage {
+    height: min(82vh, 165vw);
+    bottom: 110px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mao-rage,
+  .mao-rage[data-leaving],
+  .mao-rage-lines,
+  .mao-rage-stage,
+  .mao-rage-stage[data-shake] .mao-rage-model,
+  .mao-rage-jp,
+  .mao-rage-text {
+    animation: none;
+  }
+}

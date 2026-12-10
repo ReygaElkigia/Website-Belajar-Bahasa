@@ -232,6 +232,9 @@ export const FURIOUS = [
   "Ihh! Sekali lagi, aku tidak mau menemanimu belajar!",
 ];
 
+/** Selesai mengomel di layar penuh tanpa dimintai maaf. */
+export const SULK = ["Hmph. Aku masih marah, lho.", "Hmph! Aku tidak mau bicara dulu.", "Ngambek. Pokoknya ngambek."];
+
 /** Setelah pengunjung minta maaf. */
 export const FORGIVE = [
   "Hmph... baiklah, kumaafkan. Sebagai gantinya, dengarkan tips ini:",

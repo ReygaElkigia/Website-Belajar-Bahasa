@@ -24,6 +24,7 @@ export type TuuMood =
   | "surprised"
   | "sleep"
   | "dizzy"
+  | "pout"
   | "angry"
   | "furious"
   | "listen"
