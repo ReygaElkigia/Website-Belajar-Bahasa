@@ -25,6 +25,8 @@ import { audio, getSound, onUnlock, type Bus } from "./audio";
  *   forgive  怒ってないよ (lembut)
  *   scold    あのねぇっ！ / 痛いってばぁ！ / 怒るよっ / ったくもう！ / もう知らないからね！
  *            (diputar berurutan saat Ikana mengomel layar penuh)
+ *   pet      えへへ～ぇ / うふふ / …んふっ / ふふっ / ううぅ（ほわほわ） (dielus pelan)
+ *   petlove  うれしい…！ / うふふ、わたしのこと好き？ / ごろごろ / あぁ♪ (terus dielus)
  */
 
 const LINES = {
@@ -43,6 +45,8 @@ const LINES = {
   furious: 5,
   forgive: 1,
   scold: 5,
+  pet: 5,
+  petlove: 4,
 } as const;
 
 export type MaoLine = keyof typeof LINES;

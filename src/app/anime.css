@@ -8977,3 +8977,50 @@ h3 {
     animation: none;
   }
 }
+
+/* Hati kecil saat Ikana dielus pelan (Companion). */
+.mao-hearts {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+.mao-hearts svg {
+  position: absolute;
+  top: 22%;
+  width: 16%;
+  color: #ff5c8a;
+  filter: drop-shadow(0 1px 0 #fff) drop-shadow(0 0 2px rgba(255, 255, 255, 0.8));
+  opacity: 0;
+  animation: mao-heart-float 1.6s ease-out forwards;
+}
+@keyframes mao-heart-float {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.4);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -12px) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + 6px), -56px) scale(0.85) rotate(12deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mao-hearts svg {
+    animation: mao-heart-fade 1.4s ease-out forwards;
+  }
+  @keyframes mao-heart-fade {
+    0%,
+    60% {
+      opacity: 1;
+      transform: translate(-50%, -12px);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -12px);
+    }
+  }
+}

@@ -67,6 +67,8 @@ const FACES: Record<MaoFace, ExpParam[]> = {
   angry: [add("key6", 1), set("EyeSmile", 0), add("CheeckPuff", 1), add("Mouthpucker", 1), add("ParamMouthForm", -1)],
   // Marah sekali: ditambah wajah menggelap (key1) dan mulut terbuka seperti mengomel.
   furious: [add("key6", 1), add("key1", 0.75), set("EyeSmile", 0), add("CheeckPuff", 0.6), add("ParamMouthForm", -1), add("ParamMouthOpenY", 0.3)],
+  // Dielus pelan: mata terpejam tersenyum, pipi merona, mulut tersenyum kecil.
+  petted: [add("EyeSmile", 1), set("ParamEyeLOpen", 0), set("ParamEyeROpen", 0), add("key7", 1), add("ParamMouthForm", 1), add("ParamMouthOpenY", 0.12)],
 };
 const FACE_LIST = Object.keys(FACES) as MaoFace[];
 

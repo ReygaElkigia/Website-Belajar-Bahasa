@@ -27,6 +27,7 @@ export type TuuMood =
   | "pout"
   | "angry"
   | "furious"
+  | "petted"
   | "listen"
   | "read";
 

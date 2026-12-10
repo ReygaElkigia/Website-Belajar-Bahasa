@@ -93,6 +93,10 @@ export default function MaoPage() {
                 memberi tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
               </li>
               <li>
+                <strong>Elus pelan-pelan.</strong> Gerakkan kursor atau jari maju-mundur dengan pelan di atas kepala Ikana (atau pilih
+                &ldquo;Elus Ikana&rdquo; di menu ⋯). Ia akan tersipu senang, dan langsung reda kalau sedang marah.
+              </li>
+              <li>
                 <strong>Seret Ikana</strong> ke sisi kiri atau kanan layar.
               </li>
               <li>
