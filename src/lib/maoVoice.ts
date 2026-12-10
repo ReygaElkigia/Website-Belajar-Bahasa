@@ -20,7 +20,9 @@ import { audio, getSound, onUnlock, type Bus } from "./audio";
  *   eh       えっ？ / ええっ
  *   fuwa     ふわ～あ (menguap) / …ふわぅ
  *   wah      わーお♪ / おぉーぉ！♪ / ぅわーお♪
- *   uwa      うわわわわっ / はわわっ
+ *   angry    ぷんっ / こらっ / ちょっとぉー？ / ふんっ / なにしてんのっ
+ *   furious  こらーっ！ / いい加減にしてっ！ / んも～っ、怒ったよ！ / しつこいなぁ / やめてよーぉ！
+ *   forgive  怒ってないよ (lembut)
  */
 
 const LINES = {
@@ -35,7 +37,9 @@ const LINES = {
   eh: 2,
   fuwa: 2,
   wah: 3,
-  uwa: 2,
+  angry: 5,
+  furious: 5,
+  forgive: 1,
 } as const;
 
 export type MaoLine = keyof typeof LINES;
@@ -101,7 +105,7 @@ function load(ctx: BaseAudioContext, name: string) {
   return p;
 }
 
-/** Muat semua rekaman Ikana (sekitar 270 KB) di latar setelah gestur pertama. */
+/** Muat semua rekaman Ikana (sekitar 340 KB) di latar setelah gestur pertama. */
 function preload() {
   const b = audio();
   if (!b || !getSound().voice) return;

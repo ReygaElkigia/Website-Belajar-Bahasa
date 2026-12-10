@@ -89,7 +89,8 @@ export default function MaoPage() {
             <h3 className="mt-6">Cara berinteraksi</h3>
             <ul className="tuu-list">
               <li>
-                <strong>Ketuk Ikana</strong> untuk tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
+                <strong>Jangan colek Ikana!</strong> Ia tidak suka disentuh dan akan marah, apalagi kalau diketuk terus. Minta maaf, maka ia
+                memberi tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
               </li>
               <li>
                 <strong>Seret Ikana</strong> ke sisi kiri atau kanan layar.

@@ -8,7 +8,7 @@
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
-export type MaoFace = "idle" | "happy" | "cheer" | "sad" | "shy" | "surprised" | "pout" | "sleep" | "think";
+export type MaoFace = "idle" | "happy" | "cheer" | "sad" | "shy" | "surprised" | "pout" | "sleep" | "think" | "angry" | "furious";
 
 /** Suasana hati lama (Tuu dan maskot hero) dipetakan ke ekspresi Ikana yang tersedia. */
 const FACE: Record<string, MaoFace> = {
@@ -30,12 +30,18 @@ const FACE: Record<string, MaoFace> = {
   read: "think",
   sleep: "sleep",
   pout: "pout",
+  angry: "angry",
+  furious: "furious",
 };
+
+/** Ekspresi tanpa potret sendiri memakai potret yang paling mirip. */
+const PORTRAIT: Partial<Record<MaoFace, MaoFace>> = { angry: "pout", furious: "pout" };
 
 export const faceFor = (mood: string): MaoFace => FACE[mood] ?? "idle";
 
 /** `body`: potret setengah badan 4:5 (bingkai sama dengan Ikana yang bergerak); tanpanya, kepala dan bahu. */
-export const portraitSrc = (face: MaoFace, body = false) => `${BASE}/ikana/ikana-${body ? "body-" : ""}${face}.webp`;
+export const portraitSrc = (face: MaoFace, body = false) =>
+  `${BASE}/ikana/ikana-${body ? "body-" : ""}${PORTRAIT[face] ?? face}.webp`;
 
 export function MaoPortrait({
   mood = "idle",
