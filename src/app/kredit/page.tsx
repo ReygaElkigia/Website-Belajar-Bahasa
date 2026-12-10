@@ -204,6 +204,17 @@ export default function CreditsPage() {
                 dimuat, dan potret ekspresi di situs ini diambil dari model yang sama.
               </li>
               <li>
+                Suara Ikana: rekaman suara asli berbahasa Jepang dari{" "}
+                <a href="https://amitaro.net/" target="_blank" rel="noreferrer">
+                  あみたろの声素材工房
+                </a>{" "}
+                (音声素材：あみたろの声素材工房), dipakai sesuai{" "}
+                <a href="https://amitaro.net/voice/voice_rule/" target="_blank" rel="noreferrer">
+                  ketentuan pemakaiannya
+                </a>
+                . Rekaman hanya dipotong heningnya, diseimbangkan kerasnya, dan dikompres.
+              </li>
+              <li>
                 Live2D Cubism Core, (C) Live2D Inc.,{" "}
                 <a href="https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_en.html" target="_blank" rel="noreferrer">
                   Live2D Proprietary Software License

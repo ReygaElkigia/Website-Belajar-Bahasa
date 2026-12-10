@@ -1,226 +1,162 @@
 "use client";
 
-import { audio, getSound, noiseBuffer } from "./audio";
+import { audio, getSound, onUnlock, type Bus } from "./audio";
 
 /**
- * Suara Ikana: suara imut sintetis (tanpa rekaman). Gelombang gergaji bernada
- * tinggi dilewatkan ke tiga filter formant yang membentuk vokal a/i/u/e/o,
- * ditambah konsonan dari derau, jadi terdengar seperti "Yatta!", "Sugoi!",
- * "Ganbatte!" khas karakter anime. Formant digeser ke atas agar terdengar
- * seperti suara anak/karakter kecil.
+ * Suara Ikana: rekaman suara asli berbahasa Jepang dari あみたろの声素材工房
+ * (https://amitaro.net/), dipakai sesuai ketentuannya dengan kredit di halaman
+ * Kredit. Tiap seruan punya beberapa rekaman yang dipilih bergantian agar tidak
+ * terdengar berulang. Klip ada di public/ikana/voice (hening dipotong, puncak
+ * dinormalkan, dikompres ke MP3). Mulut Live2D mengikuti kerasnya rekaman.
+ *
+ *   yatta    やった♪ / やったぁ♪ / やったねっ♪
+ *   sugoi    すごい！ / すごいねぇ♪ / 大正解！
+ *   yay      いぇーい♪ / うわーい♪ / ぴんぽーん♪
+ *   aww      おしいっ / おしい / は～あ
+ *   ganbatte がんばって！ / 一緒にがんばろっ / まだまだこれからっ
+ *   daijoubu 大丈夫っ♪ / 大丈夫だよっ / 大丈夫大丈夫♪
+ *   yosh     よしっ / よぅし♪ / よーし、やるぞー♪
+ *   ehehe    えへへっ / えへへ / うふふっ
+ *   eh       えっ？ / ええっ
+ *   fuwa     ふわ～あ (menguap) / …ふわぅ
+ *   wah      わーお♪ / おぉーぉ！♪ / ぅわーお♪
+ *   uwa      うわわわわっ / はわわっ
  */
 
-type Vowel = "a" | "i" | "u" | "e" | "o";
-/** [konsonan, vokal, nada (semiton), durasi vokal (detik), nada akhir?, kekerasan?] */
-type Seg = [string, Vowel, number, number, number?, number?];
-
 const LINES = {
-  yatta: [["y", "a", 0, 0.09], ["t", "a", 5, 0.2, 7]],
-  sugoi: [["s", "u", 2, 0.08], ["g", "o", 5, 0.1], ["", "i", 9, 0.18, 11]],
-  yay: [["y", "a", 2, 0.28, 9]],
-  aww: [["", "a", 4, 0.38, -3]],
-  ganbatte: [["g", "a", 0, 0.09], ["n", "u", 0, 0.05, 0, 0.5], ["b", "a", 3, 0.09], ["t", "e", 7, 0.2, 9]],
-  daijoubu: [["d", "a", 2, 0.07], ["", "i", 4, 0.06], ["j", "o", 5, 0.12], ["b", "u", 7, 0.16, 9]],
-  yosh: [["y", "o", 0, 0.12], ["sh", "i", 4, 0.07, 4, 0.3]],
-  ehehe: [["", "e", 7, 0.07], ["h", "e", 9, 0.07], ["h", "e", 7, 0.1]],
-  eh: [["", "e", 0, 0.22, 10]],
-  fuwa: [["f", "u", 0, 0.12], ["w", "a", 2, 0.42, -5]],
-  wah: [["w", "a", 0, 0.3, 7]],
-  uwa: [["", "u", 5, 0.08], ["w", "a", 9, 0.3, 0]],
-} satisfies Record<string, Seg[]>;
+  yatta: 3,
+  sugoi: 3,
+  yay: 3,
+  aww: 3,
+  ganbatte: 3,
+  daijoubu: 3,
+  yosh: 3,
+  ehehe: 3,
+  eh: 2,
+  fuwa: 2,
+  wah: 3,
+  uwa: 2,
+} as const;
 
 export type MaoLine = keyof typeof LINES;
 
-/** Formant vokal (Hz) untuk suara dewasa; dikali SHIFT agar imut. */
-const FORMANTS: Record<Vowel, [number, number, number]> = {
-  a: [800, 1250, 2600],
-  i: [310, 2300, 3000],
-  u: [360, 1350, 2400],
-  e: [480, 1950, 2650],
-  o: [480, 880, 2550],
-};
-const SHIFT = 1.18;
-/** Seberapa terbuka mulut untuk tiap vokal (dipakai sinkron bibir Live2D). */
-const OPEN: Record<Vowel, number> = { a: 1, o: 0.75, e: 0.6, u: 0.4, i: 0.35 };
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+/** Kerasnya suara Ikana relatif terhadap rekaman pelafalan. */
+const VOLUME = 0.7;
+/** Resolusi amplop gerak mulut (detik per bingkai). */
+const FRAME = 1 / 60;
+/** Klip yang belum termuat tetap diputar bila siap paling lambat selama ini (detik). */
+const LATE = 1.2;
 
-const STOPS: Record<string, number> = { t: 4200, k: 2200, p: 900, ch: 3600 };
-const VOICED: Record<string, number> = { b: 900, d: 3500, g: 2000, j: 3200 };
-const FRICATIVES: Record<string, { f: number; q: number; g: number; d: number }> = {
-  s: { f: 6500, q: 2.5, g: 0.22, d: 0.08 },
-  sh: { f: 3400, q: 2, g: 0.22, d: 0.09 },
-  f: { f: 5000, q: 0.8, g: 0.07, d: 0.07 },
-  h: { f: 1800, q: 0.7, g: 0.08, d: 0.05 },
-};
-const NASAL: [number, number, number] = [260, 1100, 2400];
-
-interface Mouth {
-  s: number;
-  e: number;
-  open: number;
+interface Clip {
+  buf: AudioBuffer;
+  env: Float32Array;
 }
-let mouth: Mouth[] = [];
+
+const loading = new Map<string, Promise<Clip | null>>();
+const ready = new Map<string, Clip>();
+const lastPick: Partial<Record<MaoLine, number>> = {};
+
+let speaking: { start: number; end: number; env: Float32Array } | null = null;
 let current: { stop: (at: number) => void } | null = null;
+
+/** Amplop buka mulut 0..1 per bingkai, dari kerasnya (RMS) rekaman. */
+function envelope(buf: AudioBuffer) {
+  const x = buf.getChannelData(0);
+  const step = Math.max(1, Math.round(buf.sampleRate * FRAME));
+  const env = new Float32Array(Math.ceil(x.length / step));
+  let max = 0;
+  for (let i = 0; i < env.length; i++) {
+    const a = i * step;
+    const b = Math.min(x.length, a + step);
+    let s = 0;
+    for (let j = a; j < b; j++) s += x[j] * x[j];
+    env[i] = Math.sqrt(s / Math.max(1, b - a));
+    max = Math.max(max, env[i]);
+  }
+  for (let i = 0; i < env.length; i++) {
+    const v = env[i] / (max || 1);
+    env[i] = v < 0.08 ? 0 : Math.min(1, Math.pow(v, 0.6) * 1.1);
+  }
+  return env;
+}
+
+function load(ctx: BaseAudioContext, name: string) {
+  let p = loading.get(name);
+  if (!p) {
+    p = fetch(`${BASE}/ikana/voice/${name}.mp3`)
+      .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status)))))
+      .then((a) => ctx.decodeAudioData(a))
+      .then((buf) => {
+        const clip = { buf, env: envelope(buf) };
+        ready.set(name, clip);
+        return clip;
+      })
+      .catch(() => {
+        loading.delete(name);
+        return null;
+      });
+    loading.set(name, p);
+  }
+  return p;
+}
+
+/** Muat semua rekaman Ikana (sekitar 270 KB) di latar setelah gestur pertama. */
+function preload() {
+  const b = audio();
+  if (!b || !getSound().voice) return;
+  for (const [line, n] of Object.entries(LINES)) {
+    for (let i = 1; i <= n; i++) void load(b.ctx, `${line}-${i}`);
+  }
+}
+if (typeof window !== "undefined") onUnlock(() => window.setTimeout(preload, 400));
 
 /** Tingkat buka mulut Ikana saat ini, 0..1 (untuk parameter ParamMouthOpenY). */
 export function mouthLevel() {
-  if (!mouth.length) return 0;
+  const s = speaking;
+  if (!s) return 0;
   const now = performance.now();
-  for (const m of mouth) {
-    if (now >= m.s && now <= m.e) {
-      const x = (now - m.s) / (m.e - m.s);
-      return m.open * Math.min(1, x * 6, (1 - x) * 5);
-    }
+  if (now >= s.end) {
+    speaking = null;
+    return 0;
   }
-  if (now > mouth[mouth.length - 1].e) mouth = [];
-  return 0;
+  if (now < s.start) return 0;
+  const f = (now - s.start) / 1000 / FRAME;
+  const i = Math.floor(f);
+  const a = s.env[i] ?? 0;
+  const b = s.env[i + 1] ?? 0;
+  return a + (b - a) * (f - i);
 }
 
 /** Sisa waktu (ms) Ikana masih berbicara; 0 bila diam. */
 export function voiceBusyMs() {
-  if (!mouth.length) return 0;
-  return Math.max(0, mouth[mouth.length - 1].e - performance.now());
+  return speaking ? Math.max(0, speaking.end - performance.now()) : 0;
 }
 
-/**
- * Ikana mengucapkan satu seruan. Mengembalikan lama ucapan (ms) termasuk jeda
- * awal, atau 0 bila suara Ikana dimatikan / audio belum boleh berbunyi.
- */
-export function maoSay(line: MaoLine, opts: { delay?: number } = {}): number {
-  if (!getSound().voice) return 0;
-  const b = audio();
-  if (!b) return 0;
+function play(b: Bus, clip: Clip, delay: number) {
   const c = b.ctx;
-  const segs = LINES[line] as Seg[];
-  const delay = opts.delay ?? 0;
   const t0 = c.currentTime + delay + 0.02;
-  const perf0 = performance.now() - c.currentTime * 1000;
-  const perf = (t: number) => perf0 + t * 1000;
-
   // Ucapan baru memotong ucapan lama.
   current?.stop(t0);
-  mouth = [];
 
-  const base = 455 * Math.pow(2, (Math.random() * 2 - 1) / 12);
-  const hz = (semi: number) => base * Math.pow(2, semi / 12);
-
-  const out = c.createGain();
-  out.gain.value = 1.2;
-  out.connect(b.voice);
-
-  const src = c.createOscillator();
-  src.type = "sawtooth";
-  const vib = c.createOscillator();
-  vib.frequency.value = 6;
-  const vibDepth = c.createGain();
-  vibDepth.gain.value = base * 0.012;
-  vib.connect(vibDepth).connect(src.frequency);
-  const lp = c.createBiquadFilter();
-  lp.type = "lowpass";
-  lp.frequency.value = 4200;
-  const amp = c.createGain();
-  src.connect(lp).connect(amp);
-
-  const fq = [6, 9, 11];
-  const fg = [1, 0.7, 0.35];
-  const formants = [0, 1, 2].map((i) => {
-    const f = c.createBiquadFilter();
-    f.type = "bandpass";
-    f.Q.value = fq[i];
-    const g = c.createGain();
-    g.gain.value = fg[i];
-    amp.connect(f).connect(g).connect(out);
-    return f;
-  });
-  const setF = (fs: [number, number, number], t: number, ramp: boolean) =>
-    formants.forEach((f, i) => {
-      if (ramp) f.frequency.linearRampToValueAtTime(fs[i] * SHIFT, t);
-      else f.frequency.setValueAtTime(fs[i] * SHIFT, t);
-    });
-
-  const noise = (t: number, dur: number, freq: number, q: number, gain: number) => {
-    const n = c.createBufferSource();
-    n.buffer = noiseBuffer(c);
-    const f = c.createBiquadFilter();
-    f.type = "bandpass";
-    f.frequency.value = freq;
-    f.Q.value = q;
-    const g = c.createGain();
-    g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(gain, t + Math.min(0.02, dur * 0.4));
-    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-    n.connect(f).connect(g).connect(out);
-    n.start(t, Math.random() * 0.5);
-    n.stop(t + dur + 0.02);
-  };
-
-  // Titik awal.
-  const first = segs[0];
-  const firstF = first[0] === "y" ? FORMANTS.i : first[0] === "w" || first[0] === "f" ? FORMANTS.u : FORMANTS[first[1]];
-  amp.gain.setValueAtTime(0, t0);
-  src.frequency.setValueAtTime(hz(first[2]), t0);
-  setF(firstF, t0, false);
-
-  let t = t0;
-  segs.forEach(([cons, v, semi, dur, endSemi, strength], idx) => {
-    const peak = 0.55 * (strength ?? 1);
-    const last = idx === segs.length - 1;
-    let cd = 0;
-    let glide = Math.min(0.035, dur / 2);
-
-    if (cons in STOPS) {
-      cd = 0.045;
-      if (idx > 0) amp.gain.linearRampToValueAtTime(0, t + 0.01);
-      noise(t + cd - 0.012, 0.03, STOPS[cons], 1.5, 0.25);
-    } else if (cons in VOICED) {
-      cd = cons === "j" ? 0.05 : 0.04;
-      amp.gain.linearRampToValueAtTime(peak * 0.12, t + 0.012);
-      setF(NASAL, t + 0.012, true);
-      noise(t + cd - (cons === "j" ? 0.035 : 0.01), cons === "j" ? 0.045 : 0.02, VOICED[cons], 1.5, 0.12);
-    } else if (cons === "m" || cons === "n") {
-      cd = 0.05;
-      amp.gain.linearRampToValueAtTime(peak * 0.3, t + 0.012);
-      setF(NASAL, t + 0.012, true);
-    } else if (cons === "y" || cons === "w") {
-      cd = 0.045;
-      amp.gain.linearRampToValueAtTime(peak * 0.6, t + 0.02);
-      setF(cons === "y" ? FORMANTS.i : FORMANTS.u, t + 0.02, true);
-      glide = Math.min(0.06, dur * 0.6);
-    } else if (cons in FRICATIVES) {
-      const fr = FRICATIVES[cons];
-      cd = fr.d;
-      if (idx > 0) amp.gain.linearRampToValueAtTime(0, t + 0.012);
-      noise(t, cd + 0.015, fr.f, fr.q, fr.g);
-    }
-
-    const vs = t + cd;
-    const pitchAt = vs + Math.min(0.02, dur / 3);
-    src.frequency.linearRampToValueAtTime(hz(semi), pitchAt);
-    src.frequency.linearRampToValueAtTime(hz(endSemi ?? semi), vs + dur);
-    setF(FORMANTS[v], vs + glide, true);
-    amp.gain.linearRampToValueAtTime(peak, vs + Math.min(0.02, dur / 2));
-    if (last) {
-      amp.gain.linearRampToValueAtTime(peak * 0.8, vs + dur * 0.7);
-      amp.gain.linearRampToValueAtTime(0, vs + dur);
-    }
-    mouth.push({ s: perf(vs), e: perf(vs + dur), open: OPEN[v] * Math.min(1, (strength ?? 1) + 0.3) });
-    t = vs + dur;
-  });
-
-  const end = t + 0.05;
+  const src = c.createBufferSource();
+  src.buffer = clip.buf;
+  const g = c.createGain();
+  g.gain.value = VOLUME;
+  src.connect(g).connect(b.voice);
   src.start(t0);
-  vib.start(t0);
-  src.stop(end);
-  vib.stop(end);
+
+  const start = performance.now() + (t0 - c.currentTime) * 1000;
+  speaking = { start, end: start + clip.buf.duration * 1000, env: clip.env };
+
   let stopped = false;
   const handle = {
     stop(at: number) {
       if (stopped) return;
       stopped = true;
-      amp.gain.cancelScheduledValues(at);
-      amp.gain.setTargetAtTime(0, at, 0.01);
+      g.gain.setTargetAtTime(0, at, 0.015);
       try {
-        src.stop(at + 0.06);
-        vib.stop(at + 0.06);
+        src.stop(at + 0.08);
       } catch {
         /* sudah berhenti */
       }
@@ -229,9 +165,38 @@ export function maoSay(line: MaoLine, opts: { delay?: number } = {}): number {
   current = handle;
   src.onended = () => {
     stopped = true;
-    out.disconnect();
+    g.disconnect();
     if (current === handle) current = null;
   };
+  return Math.round((t0 - c.currentTime + clip.buf.duration) * 1000);
+}
 
-  return Math.round((t - c.currentTime) * 1000);
+/**
+ * Ikana mengucapkan satu seruan. Mengembalikan lama ucapan (ms) termasuk jeda
+ * awal (perkiraan bila rekamannya belum termuat), atau 0 bila suara Ikana
+ * dimatikan / audio belum boleh berbunyi.
+ */
+export function maoSay(line: MaoLine, opts: { delay?: number } = {}): number {
+  if (!getSound().voice) return 0;
+  const b = audio();
+  if (!b) return 0;
+
+  // Pilih rekaman acak, tidak sama dengan yang terakhir untuk seruan ini.
+  const n: number = LINES[line];
+  let k = 1 + Math.floor(Math.random() * n);
+  if (n > 1 && k === lastPick[line]) k = (k % n) + 1;
+  lastPick[line] = k;
+  const name = `${line}-${k}`;
+  const delay = opts.delay ?? 0;
+
+  const clip = ready.get(name);
+  if (clip) return play(b, clip, delay);
+
+  const asked = performance.now();
+  void load(b.ctx, name).then((c) => {
+    const late = (performance.now() - asked) / 1000;
+    const bus = audio();
+    if (c && bus && late <= delay + LATE) play(bus, c, Math.max(0, delay - late));
+  });
+  return Math.round(delay * 1000 + 900);
 }

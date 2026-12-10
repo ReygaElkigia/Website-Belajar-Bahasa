@@ -78,7 +78,7 @@ export function SoundMenu() {
             <input type="checkbox" checked={s.voice} onChange={(e) => setSound({ voice: e.target.checked })} />
             <span>
               <strong>Suara Ikana</strong>
-              <span className="tiny muted">Sorakan &quot;Yatta!&quot;, semangat, dan tawa kecil.</span>
+              <span className="tiny muted">Seruan Jepang asli: &quot;Yatta!&quot;, semangat, dan tawa kecil.</span>
             </span>
           </label>
         </div>

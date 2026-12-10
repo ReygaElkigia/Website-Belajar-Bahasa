@@ -104,7 +104,8 @@ export default function MaoPage() {
             </ul>
             <h3 className="mt-6">Tentang karakter ini</h3>
             <p className="small muted">
-              Ikana memakai model Live2D &ldquo;CuteMaidFishGirl&rdquo; karya animouto studio.
+              Ikana memakai model Live2D &ldquo;CuteMaidFishGirl&rdquo; karya animouto studio. Suaranya rekaman asli berbahasa
+              Jepang dari <a href="https://amitaro.net/" target="_blank" rel="noreferrer">あみたろの声素材工房</a>.
               Rinciannya ada di halaman <Link href="/kredit/">kredit dan lisensi</Link>.
             </p>
           </div>
