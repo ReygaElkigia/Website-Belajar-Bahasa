@@ -8772,3 +8772,43 @@ h3 {
   color: var(--pen-strong);
   text-decoration-color: currentColor;
 }
+
+/* Tanda urat marah Ikana saat disentuh (Companion). Kotak .tuu-btn = bingkai setengah badan 4:5. */
+.tuu-btn {
+  position: relative;
+}
+.mao-anger {
+  position: absolute;
+  top: 9%;
+  left: 62%;
+  width: 18%;
+  aspect-ratio: 1;
+  color: #e5383b;
+  filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff);
+  pointer-events: none;
+  z-index: 2;
+  animation: mao-anger-pop 260ms cubic-bezier(0.3, 1.6, 0.5, 1) both, mao-anger-throb 700ms ease-in-out 260ms infinite;
+}
+.mao-anger.is-big {
+  width: 24%;
+  left: 60%;
+  top: 5%;
+  animation: mao-anger-pop 220ms cubic-bezier(0.3, 1.6, 0.5, 1) both, mao-anger-throb 380ms ease-in-out 220ms infinite;
+}
+@keyframes mao-anger-pop {
+  from {
+    transform: scale(0) rotate(-30deg);
+    opacity: 0;
+  }
+}
+@keyframes mao-anger-throb {
+  50% {
+    transform: scale(1.18);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mao-anger,
+  .mao-anger.is-big {
+    animation: none;
+  }
+}

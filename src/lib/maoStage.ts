@@ -63,6 +63,10 @@ const FACES: Record<MaoFace, ExpParam[]> = {
   surprised: [add("ShockR", 1), add("ShockL", 1), add("ParamMouthOpenY", 0.8), add("BrowInnerUp", 0.6)],
   pout: [add("CheeckPuff", 1), add("Mouthpucker", 1), add("ParamBrowRAngle", -0.8), add("ParamBrowLAngle", -0.8)],
   sleep: [set("ParamEyeLOpen", 0), set("ParamEyeROpen", 0)],
+  // Alis Ikana tertutup poni, jadi marah dibaca dari mata sinis (key6), pipi menggembung, dan bibir manyun.
+  angry: [add("key6", 1), set("EyeSmile", 0), add("CheeckPuff", 1), add("Mouthpucker", 1), add("ParamMouthForm", -1)],
+  // Marah sekali: ditambah wajah menggelap (key1) dan mulut terbuka seperti mengomel.
+  furious: [add("key6", 1), add("key1", 0.75), set("EyeSmile", 0), add("CheeckPuff", 0.6), add("ParamMouthForm", -1), add("ParamMouthOpenY", 0.3)],
 };
 const FACE_LIST = Object.keys(FACES) as MaoFace[];
 
@@ -74,6 +78,7 @@ const GAZE: Partial<Record<string, [number, number]>> = {
   nervous: [0.4, -0.3],
   sleep: [0, -0.6],
   shy: [0.5, -0.2],
+  angry: [-0.7, 0.1],
 };
 
 /** Bingkai setengah badan (kepala sampai pinggang): setinggi CROP_H (proporsi tinggi model) mulai CROP_Y dari atas. */

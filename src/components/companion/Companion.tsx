@@ -682,24 +682,35 @@ export function Companion() {
       memory.current.pets += 1;
       writeMemory(memory.current);
     }
-    if (clicks.current.length >= 5) {
+    // Ikana tidak suka disentuh: kesal saat diketuk, marah sekali bila diketuk terus.
+    // Tips dan fakta bahasa tetap ada: minta maaf dulu, atau lewat menu ⋯.
+    const apology = [{ label: "Maaf, Ikana", run: () => forgive() }];
+    if (clicks.current.length >= 4) {
       clicks.current = [];
       queue.current = [];
-      maoSay("uwa");
-      say(L.pick(L.DIZZY), { mood: "dizzy", priority: 1, ms: 2600 });
+      maoSay("furious");
+      // Wajah langsung marah walau balasannya mengantre di belakang pesan lain.
+      flash("furious", 2400);
+      say(L.pick(L.FURIOUS), { mood: "furious", priority: 1, ms: 6500, actions: apology });
       return;
     }
-    maoSay("ehehe");
+    maoSay("angry");
     if (msgRef.current && clicks.current.length > 1) {
-      flash("shy", 1200);
+      flash("angry", 1400);
       return;
     }
+    flash("angry", 1800);
+    say(L.pick(L.ANGRY), { mood: "angry", priority: 1, ms: 5500, actions: apology });
+  };
+
+  /** Dimaafkan: Ikana kembali ramah dan memberi tips atau fakta bahasa. */
+  const forgive = () => {
+    maoSay("forgive");
     const slug = ctxRef.current.slug;
     const lang = slug ? L.LANG[slug] : undefined;
-    const useFact = lang && Math.random() < 0.5;
-    const text = useFact ? `Tahukah kamu? ${L.pick(lang.facts)}` : `${L.pick(L.PET)} ${nextTip()}`;
-    say(text, {
-      mood: useFact ? "wink" : "shy",
+    const tip = lang && Math.random() < 0.5 ? `Tahukah kamu? ${L.pick(lang.facts)}` : nextTip();
+    say(`${L.pick(L.FORGIVE)} ${tip}`, {
+      mood: "shy",
       priority: 1,
       actions: [{ label: "Tips lain", run: () => say(nextTip(), { mood: "think", priority: 1, actions: [{ label: "Terima kasih", run: () => showNext() }] }) }],
     });
@@ -923,7 +934,7 @@ export function Companion() {
               ? msg
                 ? "Ikana punya pesan. Ketuk untuk memanggil Ikana."
                 : "Ikana sedang mengintip. Ketuk untuk memanggil Ikana."
-              : "Ikana, maskot pendamping. Ketuk untuk tips, seret untuk memindahkan."
+              : "Ikana, maskot pendamping. Ia tidak suka disentuh; seret untuk memindahkan."
           }
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
@@ -941,6 +952,7 @@ export function Companion() {
         >
           {/* Tetap bergerak saat mengintip; kanvasnya berbagi dengan Ikana di dalam halaman (lib/maoStage). */}
           <MaoLive2D mood={mood} priority={0} onAway={setAway} />
+          {(mood === "angry" || mood === "furious") && <AngerMark big={mood === "furious"} />}
         </button>
         <button
           type="button"
@@ -954,5 +966,19 @@ export function Companion() {
         </button>
       </div>
     </div>
+  );
+}
+
+/** Tanda urat marah ala anime di dekat kepala Ikana. */
+function AngerMark({ big }: { big: boolean }) {
+  return (
+    <svg className={`mao-anger${big ? " is-big" : ""}`} viewBox="0 0 40 40" aria-hidden>
+      <g fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round">
+        <path d="M4 15 Q15 15 15 4" />
+        <path d="M25 4 Q25 15 36 15" />
+        <path d="M36 25 Q25 25 25 36" />
+        <path d="M15 36 Q15 25 4 25" />
+      </g>
+    </svg>
   );
 }

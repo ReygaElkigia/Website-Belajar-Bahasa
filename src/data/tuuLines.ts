@@ -216,13 +216,27 @@ export const IDLE = {
   wake: ["Eh! Aku ketiduran. Maaf, maaf!", "Hah! Aku tidak tidur, kok. Cuma memejamkan mata."],
 };
 
-export const PET = [
-  "Hehe, geli!",
-  "Kamu memanggilku? Ini tips untukmu:",
-  "Aku senang ditemani!",
+/** Ikana tidak suka disentuh: ketukan pertama membuatnya kesal. */
+export const ANGRY = [
+  "Hei! Jangan colek-colek!",
+  "Hmph! Aku bukan tombol, tahu!",
+  "Eh! Tangannya dijaga, ya!",
+  "Apa-apaan, sih? Aku sedang bekerja!",
+  "Jangan sentuh! Rambutku jadi berantakan!",
 ];
 
-export const DIZZY = ["Pusiiing~ Pelan-pelan, dong!", "Duniaku berputar..."];
+/** Diketuk terus: marah sekali. */
+export const FURIOUS = [
+  "Sudah kubilang jangan sentuh! Aku marah betulan, nih!",
+  "Cukup! Kalau begini terus, aku ngambek!",
+  "Ihh! Sekali lagi, aku tidak mau menemanimu belajar!",
+];
+
+/** Setelah pengunjung minta maaf. */
+export const FORGIVE = [
+  "Hmph... baiklah, kumaafkan. Sebagai gantinya, dengarkan tips ini:",
+  "Ya sudah, aku tidak marah lagi. Tapi jangan diulangi! Nih, tips untukmu:",
+];
 export const DRAG = { start: ["Wuih, aku terbang!"], drop: ["Di sini juga nyaman.", "Pemandangannya bagus dari sini!"] };
 
 export const TIPS = [
