@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeftRight, EyeOff, Lightbulb, MoreHorizontal, Volume2, VolumeX, X } from "lucide-react";
+import { ArrowLeftRight, EyeOff, Heart, Lightbulb, MoreHorizontal, Volume2, VolumeX, X } from "lucide-react";
 import { onTuu, setTuuSettings, useTuuSettings, type Activity } from "@/lib/companion";
 import { onGameEvent, streak, today, useProgress, getProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
@@ -188,7 +188,13 @@ export function Companion() {
   const ctxRef = useRef<Ctx>(contextFor("/", 1, 0));
   const settingsRef = useRef(settings);
   settingsRef.current = settings;
-  const dragState = useRef<{ startX: number; startY: number; offX: number; offY: number; moved: boolean; id: number } | null>(null);
+  const dragState = useRef<{ startX: number; startY: number; offX: number; offY: number; moved: boolean; stroking?: boolean; id: number } | null>(null);
+  // Elusan pelan: arah dan kecepatan gerak di atas kepala Ikana.
+  const stroke = useRef({ x: 0, y: 0, t: 0, v: 0, sx: 0, sy: 0, px: 0, py: 0, turns: 0, since: 0 });
+  const lastPetAt = useRef(0);
+  const petStreak = useRef<number[]>([]);
+  const heartId = useRef(0);
+  const [hearts, setHearts] = useState<{ id: number; x: number; d: number }[]>([]);
   /** Titik pegang saat diseret, agar Ikana tidak melompat ke bawah jari. */
   const grab = useRef({ x: 46, y: 46 });
   const tipIndex = useRef(Math.floor(Math.random() * L.TIPS.length));
@@ -721,6 +727,81 @@ export function Companion() {
     say(L.pick(L.ANGRY), { mood: "angry", priority: 1, ms: 5500, actions: apology });
   };
 
+  /** Hati kecil melayang dari kepala Ikana. */
+  const addHearts = (n: number) => {
+    const fresh = Array.from({ length: n }, (_, i) => ({ id: ++heartId.current, x: 22 + Math.random() * 56, d: i * 0.18 }));
+    setHearts((h) => [...h, ...fresh].slice(-8));
+    const ids = new Set(fresh.map((h) => h.id));
+    window.setTimeout(() => setHearts((h) => h.filter((x) => !ids.has(x.id))), 2000);
+  };
+
+  /** Ikana dielus pelan: senang, dan langsung reda bila sedang marah. */
+  const stroked = () => {
+    const now = Date.now();
+    lastPetAt.current = now;
+    lastInput.current = now;
+    clicks.current = [];
+    furyAt.current = 0;
+    addHearts(3);
+    // Tidur: tersenyum dalam tidur, tanpa bangun dan tanpa suara.
+    if (sleeping.current) {
+      flash("petted", 2600);
+      return;
+    }
+    const m = msgRef.current?.mood;
+    if (m === "angry" || m === "furious" || m === "pout") {
+      flash("petted", 1800);
+      forgive();
+      return;
+    }
+    petStreak.current = [...petStreak.current.filter((t) => now - t < 10_000), now];
+    const love = petStreak.current.length >= 3;
+    if (love) petStreak.current = [];
+    maoSay(love ? "petlove" : "pet");
+    flash("petted", 2800);
+    if (love) addHearts(3);
+    say(L.pick(love ? L.PETLOVE : L.PETTED), { mood: "petted", priority: 1, ms: 3600, key: love ? "petlove" : "petted", cooldown: love ? 12_000 : 8000 });
+  };
+
+  /**
+   * Gerak pointer di atas kepala Ikana. Elusan = gerak pelan maju-mundur
+   * (arah berbalik dua kali) tanpa jeda selama sekitar 0,7 detik.
+   * Gerak terlalu cepat, berhenti, atau keluar dari kepala: hitungan mulai lagi.
+   */
+  const feelStroke = (e: React.PointerEvent<HTMLButtonElement>) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    const s = stroke.current;
+    const x = e.clientX;
+    const y = e.clientY;
+    const t = e.timeStamp;
+    const dt = t - s.t;
+    const dx = x - s.x;
+    const dy = y - s.y;
+    s.x = x;
+    s.y = y;
+    s.t = t;
+    const onHead = x > r.left + r.width * 0.12 && x < r.right - r.width * 0.12 && y > r.top && y < r.top + r.height * 0.6;
+    s.v = dt > 0 && dt < 350 ? s.v * 0.7 + (Math.hypot(dx, dy) / Math.max(dt, 8)) * 0.3 : 0;
+    if (!onHead || dt >= 350 || s.v > 1.4) {
+      s.turns = 0;
+      s.since = t;
+      s.sx = s.sy = s.px = s.py = 0;
+      return;
+    }
+    s.sx += dx;
+    s.sy += dy;
+    if (Math.hypot(s.sx, s.sy) < 10) return;
+    if (s.px * s.sx + s.py * s.sy < 0) s.turns += 1;
+    s.px = s.sx;
+    s.py = s.sy;
+    s.sx = s.sy = 0;
+    if (s.turns >= 2 && t - s.since > 700 && Date.now() - lastPetAt.current > 1800) {
+      s.turns = 0;
+      s.since = t;
+      stroked();
+    }
+  };
+
   /** Omelan layar penuh selesai: dimaafkan, atau Ikana kembali ke pojok sambil cemberut. */
   const endRage = (apologized: boolean) => {
     setRage(false);
@@ -749,8 +830,23 @@ export function Companion() {
   };
   const onPointerMove = (e: React.PointerEvent<HTMLButtonElement>) => {
     const d = dragState.current;
-    if (!d || d.id !== e.pointerId) return;
-    if (!d.moved && Math.hypot(e.clientX - d.startX, e.clientY - d.startY) > 8) {
+    // Tetikus melayang di atas kepala tanpa ditekan: bisa jadi elusan.
+    if (!d) {
+      if (e.pointerType === "mouse" && !tucked) feelStroke(e);
+      return;
+    }
+    if (d.id !== e.pointerId) return;
+    const far = Math.hypot(e.clientX - d.startX, e.clientY - d.startY) > 8;
+    // Jari yang mengelus di atas Ikana tidak menyeretnya; seret dimulai begitu jari keluar dari kotaknya.
+    if (!d.moved && e.pointerType !== "mouse" && !tucked) {
+      const r = e.currentTarget.getBoundingClientRect();
+      if (e.clientX > r.left - 4 && e.clientX < r.right + 4 && e.clientY > r.top - 4 && e.clientY < r.bottom + 4) {
+        if (far) d.stroking = true;
+        feelStroke(e);
+        return;
+      }
+    }
+    if (!d.moved && far) {
       d.moved = true;
       grab.current = { x: d.offX, y: d.offY };
       e.currentTarget.setPointerCapture(e.pointerId);
@@ -769,7 +865,7 @@ export function Companion() {
       const side = e.clientX < window.innerWidth / 2 ? "left" : "right";
       setTuuSettings({ side });
       say(L.pick(L.DRAG.drop), { mood: "happy", priority: 1, ms: 2200 });
-    } else tap();
+    } else if (!d.stroking) tap();
   };
 
   /** Ketukan pertama saat Ikana mengintip hanya memanggilnya keluar (dan membuka pesan yang menunggu). */
@@ -905,6 +1001,16 @@ export function Companion() {
           </button>
           <button
             type="button"
+            role="menuitem"
+            onClick={() => {
+              setMenu(false);
+              stroked();
+            }}
+          >
+            <Heart size={16} aria-hidden /> Elus Ikana
+          </button>
+          <button
+            type="button"
             role="menuitemcheckbox"
             aria-checked={settings.quiet}
             onClick={() => {
@@ -962,7 +1068,7 @@ export function Companion() {
               ? msg
                 ? "Ikana punya pesan. Ketuk untuk memanggil Ikana."
                 : "Ikana sedang mengintip. Ketuk untuk memanggil Ikana."
-              : "Ikana, maskot pendamping. Ia tidak suka disentuh; seret untuk memindahkan."
+              : "Ikana, maskot pendamping. Ia tidak suka dicolek, tetapi senang dielus pelan; seret untuk memindahkan."
           }
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
@@ -981,6 +1087,15 @@ export function Companion() {
           {/* Tetap bergerak saat mengintip; kanvasnya berbagi dengan Ikana di dalam halaman (lib/maoStage). */}
           <MaoLive2D mood={mood} priority={0} onAway={setAway} />
           {(mood === "angry" || mood === "furious") && <AngerMark big={mood === "furious"} />}
+          {hearts.length > 0 && (
+            <span className="mao-hearts" aria-hidden>
+              {hearts.map((h) => (
+                <svg key={h.id} viewBox="0 0 24 24" style={{ left: `${h.x}%`, animationDelay: `${h.d}s` }}>
+                  <path d="M12 21s-7.4-4.5-9.5-9.1C1 8.5 3.1 4.5 6.8 4.5c2.1 0 3.5 1.1 4.2 2.5.7-1.4 2.1-2.5 4.2-2.5 3.7 0 5.8 4 4.3 7.4C19.4 16.5 12 21 12 21z" fill="currentColor" />
+                </svg>
+              ))}
+            </span>
+          )}
         </button>
         <button
           type="button"

@@ -8,7 +8,7 @@
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
-export type MaoFace = "idle" | "happy" | "cheer" | "sad" | "shy" | "surprised" | "pout" | "sleep" | "think" | "angry" | "furious";
+export type MaoFace = "idle" | "happy" | "cheer" | "sad" | "shy" | "surprised" | "pout" | "sleep" | "think" | "angry" | "furious" | "petted";
 
 /** Suasana hati lama (Tuu dan maskot hero) dipetakan ke ekspresi Ikana yang tersedia. */
 const FACE: Record<string, MaoFace> = {
@@ -32,10 +32,11 @@ const FACE: Record<string, MaoFace> = {
   pout: "pout",
   angry: "angry",
   furious: "furious",
+  petted: "petted",
 };
 
 /** Ekspresi tanpa potret sendiri memakai potret yang paling mirip. */
-const PORTRAIT: Partial<Record<MaoFace, MaoFace>> = { angry: "pout", furious: "pout" };
+const PORTRAIT: Partial<Record<MaoFace, MaoFace>> = { angry: "pout", furious: "pout", petted: "shy" };
 
 export const faceFor = (mood: string): MaoFace => FACE[mood] ?? "idle";
 

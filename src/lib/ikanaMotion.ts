@@ -55,6 +55,8 @@ const POSES: Record<MaoFace, Params> = {
   sleep: { AngleY: -20, AngleZ: 12, PositionY: -3 },
   angry: { AngleX: -16, AngleY: -5, AngleZ: 8, PositionX: -5 },
   furious: { AngleX: -6, AngleY: -9, AngleZ: -5, PositionY: -1 },
+  // Kepala bersandar ke tangan yang mengelus.
+  petted: { AngleX: 7, AngleY: 3, AngleZ: 11 },
 };
 
 /** Gerak berirama selama ekspresi bertahan: [parameter, amplitudo, frekuensi Hz]. */
@@ -84,6 +86,11 @@ const SWAY: Record<MaoFace, [string, number, number][]> = {
     ["AngleX", 7, 3.2],
     ["AngleZ", 3, 1.6],
   ],
+  // Menggosokkan kepala pelan ke tangan.
+  petted: [
+    ["AngleZ", 4, 0.55],
+    ["AngleX", 4, 0.55],
+  ],
 };
 
 /** Anggukan kecil saat ekspresi berganti (positif mendongak, negatif menunduk). */
@@ -99,6 +106,7 @@ const POP: Record<MaoFace, number> = {
   sleep: -4,
   angry: -9,
   furious: -12,
+  petted: 2,
 };
 
 const TAU = Math.PI * 2;

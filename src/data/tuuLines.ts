@@ -240,6 +240,21 @@ export const FORGIVE = [
   "Hmph... baiklah, kumaafkan. Sebagai gantinya, dengarkan tips ini:",
   "Ya sudah, aku tidak marah lagi. Tapi jangan diulangi! Nih, tips untukmu:",
 ];
+/** Dielus pelan di kepala. */
+export const PETTED = [
+  "Ehehe... kalau pelan begini, aku suka.",
+  "Hmm~ tanganmu hangat.",
+  "Fuwa... jadi mengantuk kalau dielus begini.",
+  "Ehehe, jangan sampai rambutku kusut, ya.",
+];
+
+/** Terus dielus pelan. */
+export const PETLOVE = [
+  "Aku senang sekali! Terus, terus~",
+  "Hehe... kamu memang murid kesayanganku.",
+  "Kalau dielus begini, aku jadi semangat menemanimu belajar!",
+];
+
 export const DRAG = { start: ["Wuih, aku terbang!"], drop: ["Di sini juga nyaman.", "Pemandangannya bagus dari sini!"] };
 
 export const TIPS = [
