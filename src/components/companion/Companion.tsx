@@ -14,6 +14,7 @@ import { unitById } from "@/data/curriculum";
 import * as L from "@/data/tuuLines";
 import { TuuSprite, type TuuMood } from "./TuuSprite";
 import { MaoLive2D } from "../mao/MaoLive2D";
+import { AngerMark, MaoRage } from "./MaoRage";
 
 /* ---------- Jenis data ---------- */
 
@@ -159,6 +160,10 @@ export function Companion() {
   const [opened, setOpened] = useState(0);
   /** Ikana sedang tampil bergerak di dalam halaman (hero, pelajaran, kuis, ...): dok pojok menyingkir. */
   const [away, setAway] = useState(false);
+  /** Telur paskah: Ikana mengomel di layar penuh (lihat MaoRage). */
+  const [rage, setRage] = useState(false);
+  /** Kapan Ikana terakhir marah sekali; marah sekali lagi tak lama kemudian memicu omelan layar penuh. */
+  const furyAt = useRef(0);
 
   const root = useRef<HTMLDivElement>(null);
   const spriteBox = useRef<HTMLButtonElement>(null);
@@ -688,6 +693,19 @@ export function Companion() {
     if (clicks.current.length >= 4) {
       clicks.current = [];
       queue.current = [];
+      // Masih dicolek terus setelah marah sekali: Ikana melompat ke layar penuh dan mengomel.
+      // Tidak di mode tenang dan halaman ujian.
+      const calm = settingsRef.current.quiet || ctxRef.current.quiet;
+      if (!calm && now - furyAt.current < 12_000) {
+        furyAt.current = 0;
+        window.clearTimeout(hideTimer.current);
+        msgRef.current = null;
+        setMsg(null);
+        setMenu(false);
+        setRage(true);
+        return;
+      }
+      furyAt.current = now;
       maoSay("furious");
       // Wajah langsung marah walau balasannya mengantre di belakang pesan lain.
       flash("furious", 2400);
@@ -701,6 +719,14 @@ export function Companion() {
     }
     flash("angry", 1800);
     say(L.pick(L.ANGRY), { mood: "angry", priority: 1, ms: 5500, actions: apology });
+  };
+
+  /** Omelan layar penuh selesai: dimaafkan, atau Ikana kembali ke pojok sambil cemberut. */
+  const endRage = (apologized: boolean) => {
+    setRage(false);
+    clicks.current = [];
+    if (apologized) forgive();
+    else say(L.pick(L.SULK), { mood: "pout", priority: 1, ms: 5500, actions: [{ label: "Maaf, Ikana", run: () => forgive() }] });
   };
 
   /** Dimaafkan: Ikana kembali ramah dan memberi tips atau fakta bahasa. */
@@ -923,6 +949,8 @@ export function Companion() {
         </div>
       )}
 
+      {rage && <MaoRage onDone={endRage} />}
+
       <div className="tuu-stage">
         <button
           ref={spriteBox}
@@ -966,19 +994,5 @@ export function Companion() {
         </button>
       </div>
     </div>
-  );
-}
-
-/** Tanda urat marah ala anime di dekat kepala Ikana. */
-function AngerMark({ big }: { big: boolean }) {
-  return (
-    <svg className={`mao-anger${big ? " is-big" : ""}`} viewBox="0 0 40 40" aria-hidden>
-      <g fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round">
-        <path d="M4 15 Q15 15 15 4" />
-        <path d="M25 4 Q25 15 36 15" />
-        <path d="M36 25 Q25 25 25 36" />
-        <path d="M15 36 Q15 25 4 25" />
-      </g>
-    </svg>
   );
 }

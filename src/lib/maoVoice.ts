@@ -23,6 +23,8 @@ import { audio, getSound, onUnlock, type Bus } from "./audio";
  *   angry    ぷんっ / こらっ / ちょっとぉー？ / ふんっ / なにしてんのっ
  *   furious  こらーっ！ / いい加減にしてっ！ / んも～っ、怒ったよ！ / しつこいなぁ / やめてよーぉ！
  *   forgive  怒ってないよ (lembut)
+ *   scold    あのねぇっ！ / 痛いってばぁ！ / 怒るよっ / ったくもう！ / もう知らないからね！
+ *            (diputar berurutan saat Ikana mengomel layar penuh)
  */
 
 const LINES = {
@@ -40,6 +42,7 @@ const LINES = {
   angry: 5,
   furious: 5,
   forgive: 1,
+  scold: 5,
 } as const;
 
 export type MaoLine = keyof typeof LINES;
@@ -105,7 +108,7 @@ function load(ctx: BaseAudioContext, name: string) {
   return p;
 }
 
-/** Muat semua rekaman Ikana (sekitar 340 KB) di latar setelah gestur pertama. */
+/** Muat semua rekaman Ikana (sekitar 390 KB) di latar setelah gestur pertama. */
 function preload() {
   const b = audio();
   if (!b || !getSound().voice) return;
@@ -180,15 +183,15 @@ function play(b: Bus, clip: Clip, delay: number) {
  * awal (perkiraan bila rekamannya belum termuat), atau 0 bila suara Ikana
  * dimatikan / audio belum boleh berbunyi.
  */
-export function maoSay(line: MaoLine, opts: { delay?: number } = {}): number {
+export function maoSay(line: MaoLine, opts: { delay?: number; variant?: number } = {}): number {
   if (!getSound().voice) return 0;
   const b = audio();
   if (!b) return 0;
 
   // Pilih rekaman acak, tidak sama dengan yang terakhir untuk seruan ini.
   const n: number = LINES[line];
-  let k = 1 + Math.floor(Math.random() * n);
-  if (n > 1 && k === lastPick[line]) k = (k % n) + 1;
+  let k = opts.variant ?? 1 + Math.floor(Math.random() * n);
+  if (opts.variant === undefined && n > 1 && k === lastPick[line]) k = (k % n) + 1;
   lastPick[line] = k;
   const name = `${line}-${k}`;
   const delay = opts.delay ?? 0;
