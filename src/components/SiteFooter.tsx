@@ -53,11 +53,28 @@ export function SiteFooter() {
             <li>
               <Link href="/tuu/">Kenalan dengan Ikana</Link>
             </li>
+          </ul>
+        </div>
+        <div>
+          <h2>Tutur</h2>
+          <ul>
             <li>
-              <Link href="/kredit/">Kredit dan lisensi</Link>
+              <Link href="/langganan/">Langganan Premium</Link>
+            </li>
+            <li>
+              <Link href="/kontak/">Kontak</Link>
+            </li>
+            <li>
+              <Link href="/syarat/">Syarat dan Ketentuan</Link>
+            </li>
+            <li>
+              <Link href="/pengembalian-dana/">Pengembalian dana</Link>
             </li>
             <li>
               <Link href="/privasi/">Privasi</Link>
+            </li>
+            <li>
+              <Link href="/kredit/">Kredit dan lisensi</Link>
             </li>
           </ul>
         </div>

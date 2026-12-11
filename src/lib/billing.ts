@@ -23,7 +23,7 @@ export interface Plan {
 }
 
 export const PLANS: Record<Period, Plan> = {
-  bulanan: { period: "bulanan", label: "Bulanan", price: 29_000, months: 1, note: "Ditagih tiap bulan, bisa berhenti kapan saja." },
+  bulanan: { period: "bulanan", label: "Bulanan", price: 29_000, months: 1, note: "Aktif satu bulan, perpanjang kapan saja." },
   tahunan: { period: "tahunan", label: "Tahunan", price: 249_000, months: 12, note: "Setara Rp20.750 per bulan, hemat 28%." },
 };
 

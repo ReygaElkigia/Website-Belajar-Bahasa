@@ -6,6 +6,7 @@ import { Check, CreditCard, Crown, Landmark, LogOut, QrCode, Wallet, X } from "l
 import { DEMO, cancelPremium, grantPremium, isPremium, signInGoogleDemo, signOut, useAccount, type Period } from "@/lib/account";
 import { METHODS, PLANS, demoSubscription, formatDate, newOrderId, rupiah, type PayMethod } from "@/lib/billing";
 import { maoSay } from "@/lib/maoVoice";
+import { LEGAL } from "@/lib/legal";
 import { MaoLive2D } from "@/components/mao/MaoLive2D";
 
 const FREE = ["Unit A1 dan A2 di 12 bahasa", "Kamus, huruf, dan latihan kartu hafalan", "Bacaan A1 dan A2", "Latihan ujian level pertama (JLPT N5, HSK 1, TOPIK I, dan lainnya)"];
@@ -122,6 +123,12 @@ export function Plans() {
         ))}
       </div>
 
+      <p className="small muted plans-terms">
+        Dengan berlangganan, Anda menyetujui <Link href="/syarat/">Syarat dan Ketentuan</Link> dan{" "}
+        <Link href="/pengembalian-dana/">Kebijakan Pengembalian Dana</Link>. Tidak cocok? Pengembalian penuh dalam {LEGAL.refundDays} hari sejak
+        pembayaran pertama. Butuh bantuan? <Link href="/kontak/">Hubungi kami</Link>.
+      </p>
+
       {s.ready && !canBuy && (
         <div className="plans-signin">
           {!s.account ? (
@@ -213,7 +220,10 @@ export function Plans() {
                 <button type="submit" className="btn btn-primary pay-next">
                   Lanjut bayar {rupiah(plan.price)}
                 </button>
-                <p className="small muted">Pembayaran akan diproses oleh Midtrans setelah tersambung.</p>
+                <p className="small muted">
+                  Pembayaran akan diproses oleh Midtrans setelah tersambung. Dengan membayar, Anda menyetujui{" "}
+                  <Link href="/syarat/">Syarat dan Ketentuan</Link> dan <Link href="/pengembalian-dana/">Kebijakan Pengembalian Dana</Link>.
+                </p>
               </form>
             )}
 
