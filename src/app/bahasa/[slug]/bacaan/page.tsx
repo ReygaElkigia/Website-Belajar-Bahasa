@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getLanguage, languages } from "@/data";
 import { readingsFor } from "@/data/readings";
 import { Reader } from "@/components/Reader";
+import { PremiumGate } from "@/components/account/PremiumGate";
 import { VoiceNotice } from "@/components/VoiceNotice";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
@@ -80,7 +81,9 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
                 ))}
               </ul>
             </header>
-            <Reader reading={r} langSlug={l.slug} tts={l.tts} dir={l.dir} />
+            <PremiumGate level={r.level} what="bacaan ini">
+              <Reader reading={r} langSlug={l.slug} tts={l.tts} dir={l.dir} />
+            </PremiumGate>
           </div>
         </section>
       ))}

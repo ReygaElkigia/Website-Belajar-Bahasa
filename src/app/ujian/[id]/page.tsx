@@ -3,7 +3,8 @@ import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { ExternalLink, Info } from "lucide-react";
 import { getLanguage } from "@/data";
-import { examById, exams, questionCount } from "@/data/exams";
+import { baseExams, examById, exams, questionCount } from "@/data/exams";
+import { PremiumGate } from "@/components/account/PremiumGate";
 import { ExamParts } from "@/components/ExamParts";
 import { VoiceNotice } from "@/components/VoiceNotice";
 import { PageHero, Themed } from "@/components/anime/Themed";
@@ -94,7 +95,9 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
               </p>
               <VoiceNotice tts={l.tts} name={l.name} />
               <div className="mt-4">
-                <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate />
+                <PremiumGate locked={!baseExams.some((b) => b.id === e.id)} what="latihan ujian tingkat lanjut ini">
+                  <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate />
+                </PremiumGate>
               </div>
             </section>
           </div>

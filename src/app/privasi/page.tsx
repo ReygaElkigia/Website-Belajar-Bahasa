@@ -21,7 +21,7 @@ export default function PrivacyPage() {
           </nav>
           <h1>Privasi</h1>
           <p className="lead">
-            Tutur tidak punya akun, tidak memasang iklan, dan tidak memakai alat pelacak atau analitik. Progres Anda
+            Tutur tidak memasang iklan dan tidak memakai alat pelacak atau analitik. Akun dan progres Anda saat ini
             disimpan di perangkat Anda sendiri.
           </p>
         </div>
@@ -38,9 +38,15 @@ export default function PrivacyPage() {
             <li>progres belajar: unit yang selesai, hasil kuis dan ujian latihan, kartu hafalan, dan kanji yang dipelajari</li>
             <li>bahasa yang sedang dipelajari, pilihan tema terang atau gelap, dan pengaturan suara</li>
             <li>pengaturan dan ingatan Ikana, misalnya pesan yang sudah dibaca</li>
+            <li>akun dan langganan versi demo: cara masuk (tamu atau Google), nama panggilan yang Anda isi, dan status langganan Premium</li>
             <li>jadwal pengingat belajar, jika Anda menyalakannya</li>
             <li>halaman, gambar, dan rekaman yang diunduh untuk dipakai offline</li>
           </ul>
+          <p>
+            Masuk dengan Google dan pembayaran Premium masih berupa <strong>mode demo</strong>: Tutur belum menghubungi Google
+            atau penyedia pembayaran, tidak ada data yang dikirim ke mana pun, dan tidak ada uang yang ditarik. Bila nanti
+            tersambung sungguhan, halaman ini akan diperbarui lebih dulu.
+          </p>
           <p>
             Tutur tidak memasang cookie. Menghapus data situs di pengaturan browser akan menghapus semuanya, termasuk
             progres. Untuk memindahkan progres ke perangkat lain, pakai fitur cadangan di halaman{" "}

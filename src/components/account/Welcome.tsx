@@ -1,0 +1,266 @@
+"use client";
+
+import { useCallback, useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import Link from "@/components/Link";
+import { ArrowRight, Crown, LogOut, UserRound } from "lucide-react";
+import { MaoLive2D } from "@/components/mao/MaoLive2D";
+import { MaoHearts, useHearts } from "@/components/mao/MaoHearts";
+import { AngerMark } from "@/components/companion/MaoRage";
+import { maoSay } from "@/lib/maoVoice";
+import { strokeDetector } from "@/lib/stroke";
+import { DEMO, isPremium, signInGoogleDemo, signInGuest, signOut, useAccount } from "@/lib/account";
+
+type Mood = "idle" | "happy" | "cheer" | "shy" | "think" | "surprised" | "angry" | "furious" | "petted" | "wave";
+
+const INTRO: { text: string; mood: Mood }[] = [
+  { text: "Halo! Aku Ikana, pemandu belajarmu di Tutur.", mood: "wave" },
+  { text: "Ada 12 bahasa dunia yang bisa kita pelajari bersama, dari A1 sampai C2.", mood: "happy" },
+  { text: "Elus kepalaku pelan-pelan, deh. Tapi jangan dicolek, ya!", mood: "shy" },
+  { text: "Siap? Pilih cara masuk di sebelah, lalu kita mulai!", mood: "cheer" },
+];
+
+const ANGRY = ["Hei! Jangan colek-colek!", "Hmph! Aku bukan tombol, tahu!", "Eh! Tangannya dijaga, ya!"];
+const FURIOUS = ["Sudah kubilang jangan sentuh!", "Cukup! Nanti aku ngambek, lho!"];
+const PETTED = ["Ehehe... kalau pelan begini, aku suka.", "Hmm~ tanganmu hangat.", "Fuwa... jadi mengantuk."];
+const PETLOVE = ["Aku senang sekali! Terus, terus~", "Hehe... kamu pasti jadi murid kesayanganku."];
+const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
+
+/** Halaman awal: Ikana besar yang bisa diajak berinteraksi, dan pilihan masuk. */
+export function Welcome() {
+  const router = useRouter();
+  const s = useAccount();
+  const [mood, setMood] = useState<Mood>("wave");
+  const [line, setLine] = useState(INTRO[0].text);
+  const [googleOpen, setGoogleOpen] = useState(false);
+  const [name, setName] = useState("");
+  const [leaving, setLeaving] = useState(false);
+  const [hearts, addHearts] = useHearts();
+  const [stroke] = useState(strokeDetector);
+  const intro = useRef(0);
+  const busyUntil = useRef(0);
+  const moodTimer = useRef(0);
+  const taps = useRef<number[]>([]);
+  const pets = useRef<number[]>([]);
+  const lastPet = useRef(0);
+  const press = useRef<{ x: number; y: number; id: number; moved: boolean } | null>(null);
+  const nameInput = useRef<HTMLInputElement>(null);
+
+  /** Ucapkan satu kalimat dengan ekspresi; setelah `ms` kembali tenang. */
+  const react = useCallback((text: string, m: Mood, ms = 3600) => {
+    window.clearTimeout(moodTimer.current);
+    busyUntil.current = Date.now() + ms;
+    setLine(text);
+    setMood(m);
+    moodTimer.current = window.setTimeout(() => setMood("idle"), ms);
+  }, []);
+
+  // Perkenalan bergiliran selama tidak ada interaksi.
+  useEffect(() => {
+    const t = window.setInterval(() => {
+      if (Date.now() < busyUntil.current || leaving) return;
+      intro.current = (intro.current + 1) % INTRO.length;
+      const next = INTRO[intro.current];
+      react(next.text, next.mood, 3000);
+    }, 6500);
+    return () => window.clearInterval(t);
+  }, [react, leaving]);
+
+  useEffect(() => () => window.clearTimeout(moodTimer.current), []);
+
+  useEffect(() => {
+    if (googleOpen) nameInput.current?.focus();
+  }, [googleOpen]);
+
+  const tapped = () => {
+    const now = Date.now();
+    taps.current = [...taps.current.filter((t) => now - t < 2500), now];
+    if (taps.current.length >= 4) {
+      taps.current = [];
+      maoSay("furious");
+      react(pick(FURIOUS), "furious", 3200);
+      return;
+    }
+    maoSay("angry");
+    react(pick(ANGRY), "angry", 2400);
+  };
+
+  const petted = () => {
+    const now = Date.now();
+    if (now - lastPet.current < 1800) return;
+    lastPet.current = now;
+    taps.current = [];
+    pets.current = [...pets.current.filter((t) => now - t < 10_000), now];
+    const love = pets.current.length >= 3;
+    if (love) pets.current = [];
+    addHearts(love ? 6 : 3);
+    maoSay(love ? "petlove" : "pet");
+    react(pick(love ? PETLOVE : PETTED), "petted", 3200);
+  };
+
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0) return;
+    press.current = { x: e.clientX, y: e.clientY, id: e.pointerId, moved: false };
+  };
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const p = press.current;
+    if (p && p.id === e.pointerId && Math.hypot(e.clientX - p.x, e.clientY - p.y) > 8) p.moved = true;
+    // Tetikus cukup melayang; jari harus menyentuh layar.
+    if (e.pointerType !== "mouse" && !p) return;
+    if (stroke(e.clientX, e.clientY, e.timeStamp, e.currentTarget.getBoundingClientRect(), 0.45)) petted();
+  };
+  const onPointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+    const p = press.current;
+    press.current = null;
+    if (p && p.id === e.pointerId && !p.moved) tapped();
+  };
+
+  const finish = (text: string) => {
+    setLeaving(true);
+    setGoogleOpen(false);
+    maoSay("yay");
+    react(text, "cheer", 4000);
+    window.setTimeout(() => router.push("/"), 1300);
+  };
+
+  const guest = () => {
+    signInGuest();
+    finish("Yatta! Ayo mulai belajar. Progresmu tersimpan di perangkat ini.");
+  };
+
+  const google = (e: React.FormEvent) => {
+    e.preventDefault();
+    signInGoogleDemo(name);
+    finish(`Selamat datang, ${name.trim() || "Pelajar Tutur"}! Ayo mulai belajar.`);
+  };
+
+  const signedIn = s.ready && s.account && !leaving;
+
+  return (
+    <div className="welcome">
+      <div className="welcome-stage">
+        <p className="welcome-bubble" aria-live="polite">
+          <span className="welcome-bubble-name">Ikana</span>
+          {line}
+        </p>
+        <div
+          className="welcome-ikana"
+          role="img"
+          aria-label="Ikana, maskot Tutur. Elus kepalanya pelan-pelan; ia tidak suka dicolek."
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={onPointerUp}
+          onPointerCancel={() => (press.current = null)}
+        >
+          <MaoLive2D mood={mood} priority={2} className="welcome-model" />
+          {(mood === "angry" || mood === "furious") && <AngerMark big={mood === "furious"} />}
+          <MaoHearts hearts={hearts} />
+        </div>
+      </div>
+
+      <div className="welcome-panel">
+        <p className="welcome-brand">
+          Tutur<span className="brand-dot" aria-hidden />
+        </p>
+        <h1>Belajar 12 bahasa dunia bersama Ikana</h1>
+        <p className="lead">
+          Jalur belajar bersuara dari A1 sampai C2, bacaan, kamus, dan latihan ujian resmi. Semua dijelaskan dalam bahasa Indonesia.
+        </p>
+
+        {signedIn ? (
+          <div className="welcome-card">
+            <p className="welcome-who">
+              <span className="acct-avatar" aria-hidden>
+                {s.account!.name.charAt(0).toUpperCase()}
+              </span>
+              <span>
+                <strong>{s.account!.name}</strong>
+                <span className="small muted">
+                  {s.account!.kind === "guest" ? "Tamu, progres di perangkat ini" : "Akun Google (demo)"}
+                  {isPremium(s) ? " · Premium" : ""}
+                </span>
+              </span>
+            </p>
+            <Link href="/" className="btn btn-primary welcome-go">
+              Lanjut belajar <ArrowRight size={18} aria-hidden />
+            </Link>
+            <button type="button" className="btn btn-quiet" onClick={() => signOut()}>
+              <LogOut size={16} aria-hidden /> Keluar dan ganti akun
+            </button>
+          </div>
+        ) : (
+          <div className="welcome-card">
+            {!googleOpen ? (
+              <button
+                type="button"
+                className="btn welcome-google"
+                disabled={leaving}
+                onClick={() => setGoogleOpen(true)}
+                onPointerEnter={() => !leaving && react("Masuk dengan Google, supaya nanti progresmu bisa ikut ke perangkat lain.", "happy", 3200)}
+              >
+                <GoogleMark /> Masuk dengan Google
+              </button>
+            ) : (
+              <form className="welcome-google-form" onSubmit={google}>
+                {DEMO && (
+                  <p className="small welcome-demo">
+                    <strong>Mode demo.</strong> Login Google belum tersambung ke server, jadi tidak ada data yang dikirim ke Google. Isi
+                    nama panggilan untuk mencoba.
+                  </p>
+                )}
+                <label htmlFor="welcome-name">Nama panggilan</label>
+                <input
+                  id="welcome-name"
+                  ref={nameInput}
+                  className="welcome-input"
+                  value={name}
+                  maxLength={40}
+                  autoComplete="nickname"
+                  placeholder="Mis. Rara"
+                  onChange={(e) => setName(e.target.value)}
+                />
+                <div className="row" style={{ gap: 8 }}>
+                  <button type="submit" className="btn btn-primary" disabled={leaving}>
+                    Masuk (demo)
+                  </button>
+                  <button type="button" className="btn btn-quiet" onClick={() => setGoogleOpen(false)}>
+                    Batal
+                  </button>
+                </div>
+              </form>
+            )}
+            <button
+              type="button"
+              className="btn welcome-guest"
+              disabled={leaving}
+              onClick={guest}
+              onPointerEnter={() => !leaving && react("Mau coba dulu? Masuk sebagai tamu saja. Progresmu tersimpan di perangkat ini.", "think", 3200)}
+            >
+              <UserRound size={18} aria-hidden /> Masuk sebagai tamu
+            </button>
+            <p className="small muted welcome-note">A1 dan A2 gratis untuk semua. Level B1 ke atas termasuk Premium.</p>
+          </div>
+        )}
+
+        <Link
+          href="/langganan/"
+          className="welcome-premium"
+          onPointerEnter={() => !leaving && react("Premium membuka semua level sampai C2, bacaan lanjutan, dan ujian tingkat atas!", "cheer", 3200)}
+        >
+          <Crown size={16} aria-hidden /> Lihat paket Premium, mulai Rp29.000 per bulan
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+function GoogleMark() {
+  return (
+    <svg viewBox="0 0 48 48" width="20" height="20" aria-hidden>
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+    </svg>
+  );
+}

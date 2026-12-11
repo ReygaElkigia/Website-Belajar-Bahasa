@@ -18,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("kamus/", 0.7),
     page("latihan/", 0.6),
     page("video/", 0.6),
+    page("mulai/", 0.5),
+    page("langganan/", 0.5),
     page("tuu/", 0.3),
     page("kredit/", 0.3),
     page("privasi/", 0.2),

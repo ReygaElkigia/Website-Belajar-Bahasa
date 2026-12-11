@@ -12,7 +12,7 @@ export function SiteFooter() {
             <span className="brand-dot" aria-hidden />
           </Link>
           <p>
-            Tempat belajar bahasa dunia dari bahasa Indonesia. Progres Anda disimpan di perangkat ini saja, tanpa akun.
+            Tempat belajar bahasa dunia dari bahasa Indonesia. Progres Anda disimpan di perangkat ini. A1 dan A2 gratis.
           </p>
           <p className="tiny">
             Suara memakai rekaman penutur asli dari Wikimedia Commons (Lingua Libre) dan Tatoeba bila tersedia, selain itu suara bawaan perangkat. Video

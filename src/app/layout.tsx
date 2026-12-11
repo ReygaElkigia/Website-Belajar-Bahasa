@@ -4,6 +4,7 @@ import "@fontsource/m-plus-rounded-1c/latin-500.css";
 import "@fontsource/m-plus-rounded-1c/latin-700.css";
 import "./globals.css";
 import "./anime.css";
+import "./akun.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { GameLayer } from "@/components/mascot/GameLayer";
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | Tutur",
   },
   description:
-    "Belajar 12 bahasa dunia dari bahasa Indonesia, A1 sampai C2: jalur belajar bersuara, bacaan, menulis, bahasa kerja, kamus, dan latihan ujian resmi. Gratis, tanpa daftar.",
+    "Belajar 12 bahasa dunia dari bahasa Indonesia, A1 sampai C2: jalur belajar bersuara, bacaan, menulis, bahasa kerja, kamus, dan latihan ujian resmi. A1 dan A2 gratis.",
   manifest: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/manifest.webmanifest`,
   icons: {
     icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icons/favicon-32.png`,

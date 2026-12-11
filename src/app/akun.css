@@ -1,0 +1,563 @@
+/* Akun, halaman awal, langganan, dan kunci Premium. Mengikuti token anime.css. */
+
+/* ---------- Tombol akun di kepala situs ---------- */
+.acct-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+}
+.acct-btn-ghost {
+  width: 40px;
+}
+.acct-btn-login {
+  padding: 0 14px;
+  border: 2px solid var(--stroke);
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+}
+.acct-btn-login:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--stroke);
+}
+.acct-avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 2px solid var(--stroke);
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+  font-weight: 800;
+  font-size: 16px;
+}
+.acct-btn[data-premium] .acct-avatar {
+  background: color-mix(in srgb, var(--pop) 45%, var(--sheet));
+  color: var(--ink);
+}
+.acct-crown {
+  position: absolute;
+  top: -5px;
+  right: -4px;
+  color: #c98a00;
+  fill: var(--pop);
+}
+@media (max-width: 1180px) {
+  .acct-btn-text {
+    display: none;
+  }
+  .acct-btn-login {
+    padding: 0 10px;
+  }
+}
+
+/* ---------- Kunci Premium ---------- */
+.premium-lock {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin: 8px 0;
+  padding: 20px;
+  border: 2px dashed var(--stroke);
+  border-radius: var(--r-card);
+  background: color-mix(in srgb, var(--pop) 12%, var(--sheet));
+}
+.wrap > .premium-lock {
+  max-width: 720px;
+  margin: 24px auto;
+}
+.premium-lock-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 2px solid var(--stroke);
+  background: var(--pop);
+  color: #1b1f3b;
+}
+.premium-lock-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 4px;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+/* Pelajaran layar penuh yang terkunci. */
+.lesson.lesson-locked {
+  grid-template-rows: none;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  padding: 24px;
+  overflow-y: auto;
+}
+.lesson-locked .premium-lock {
+  max-width: 560px;
+}
+.lesson-locked-mao {
+  width: min(240px, 56vw);
+  height: min(300px, 70vw);
+}
+.lesson-locked-back {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  color: var(--ink);
+}
+
+/* ---------- Halaman awal ---------- */
+.welcome {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  max-width: 1240px;
+  min-height: calc(100dvh - 72px);
+  margin: 0 auto;
+  padding: 16px var(--gutter, 16px) 32px;
+}
+.welcome-stage {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-self: end;
+}
+.welcome-ikana {
+  position: relative;
+  height: min(80vh, 760px);
+  aspect-ratio: 4 / 5;
+  max-width: 100%;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.welcome-model {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.welcome-ikana .mao-anger {
+  top: 8%;
+  left: 62%;
+  width: 14%;
+}
+.welcome-ikana .mao-hearts svg {
+  top: 16%;
+  width: 9%;
+}
+.welcome-bubble {
+  position: absolute;
+  z-index: 3;
+  top: 6%;
+  left: 2%;
+  max-width: min(320px, 46%);
+  margin: 0;
+  padding: 14px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px 18px 18px 4px;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--hard);
+  font-weight: 600;
+  line-height: 1.45;
+  animation: welcome-pop 360ms var(--ease) both;
+}
+.welcome-bubble-name {
+  display: block;
+  width: fit-content;
+  margin-bottom: 4px;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: var(--pen);
+  color: var(--on-pen, #fff);
+  font-size: 12px;
+  font-weight: 800;
+}
+@keyframes welcome-pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}
+.welcome-panel {
+  display: grid;
+  gap: 16px;
+  align-content: center;
+}
+.welcome-brand {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 24px;
+}
+.welcome-panel h1 {
+  margin: 0;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.08;
+}
+.welcome-panel .lead {
+  margin: 0;
+}
+.welcome-card {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-card);
+  background: var(--sheet);
+  box-shadow: var(--hard-lg);
+}
+.welcome-google,
+.welcome-guest,
+.welcome-go {
+  width: 100%;
+  min-height: 52px;
+  font-size: 17px;
+}
+.welcome-google {
+  background: #fff;
+  color: #1f1f1f;
+}
+.welcome-google-form {
+  display: grid;
+  gap: 8px;
+}
+.welcome-google-form label {
+  font-weight: 700;
+}
+.welcome-input {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.welcome-demo,
+.plans-demo {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--pop) 22%, var(--sheet));
+  color: var(--ink);
+}
+.welcome-note {
+  margin: 0;
+  text-align: center;
+}
+.welcome-who {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+}
+.welcome-who > span:last-child {
+  display: grid;
+}
+.welcome-premium {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-weight: 700;
+}
+@media (max-width: 860px) {
+  .welcome {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    min-height: auto;
+    padding-top: 8px;
+  }
+  .welcome-ikana {
+    height: min(62vh, 120vw);
+  }
+  .welcome-bubble {
+    top: 2%;
+    max-width: 58%;
+    font-size: 15px;
+  }
+  .welcome-panel h1 {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+}
+
+/* ---------- Langganan ---------- */
+.plans-demo {
+  margin-bottom: 24px;
+}
+.plans-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-card);
+  background: color-mix(in srgb, var(--pop) 30%, var(--sheet));
+  box-shadow: var(--hard);
+}
+.plans-status > div {
+  flex: 1;
+  min-width: 200px;
+}
+.plans-status-title {
+  margin: 0;
+  font-weight: 800;
+}
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-card);
+  background: var(--sheet);
+  box-shadow: var(--hard);
+}
+.plan-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 22px;
+}
+.plan-card-premium[data-best] {
+  background: color-mix(in srgb, var(--pop) 14%, var(--sheet));
+  box-shadow: var(--hard-lg);
+}
+.plan-badge {
+  position: absolute;
+  top: -14px;
+  right: 16px;
+  padding: 2px 12px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--pop);
+  color: #1b1f3b;
+  font-size: 13px;
+  font-weight: 800;
+}
+.plan-price {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.plan-list {
+  display: grid;
+  gap: 8px;
+  margin: 4px 0 8px;
+  padding: 0;
+  list-style: none;
+  flex: 1;
+}
+.plan-list li {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 8px;
+  align-items: start;
+}
+.plan-list svg {
+  margin-top: 4px;
+  color: var(--ok, #1d7f55);
+}
+.plan-card .btn {
+  width: 100%;
+}
+.plans-signin,
+.plans-account {
+  margin-top: 24px;
+  padding: 16px 20px;
+  border: 2px solid var(--rule-strong);
+  border-radius: var(--r-card);
+  background: var(--sheet);
+}
+.plans-signin p {
+  margin: 0 0 12px;
+}
+.plans-signin p:only-child {
+  margin: 0;
+}
+.plans-account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.plans-account p {
+  display: grid;
+  flex: 1;
+  margin: 0;
+}
+
+/* ---------- Dialog pembayaran ---------- */
+.pay-dialog {
+  width: min(520px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-card);
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--hard-lg);
+}
+.pay-dialog::backdrop {
+  background: rgba(14, 17, 36, 0.55);
+}
+.pay-body {
+  position: relative;
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+}
+.pay-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.pay-summary h2 {
+  margin: 0;
+  font-size: 22px;
+}
+.pay-summary p {
+  margin: 0;
+}
+.pay-methods {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+.pay-methods legend {
+  margin-bottom: 8px;
+  font-weight: 800;
+}
+.pay-method {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 2px solid var(--rule-strong);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.pay-method[data-on] {
+  border-color: var(--stroke);
+  background: var(--pen-wash);
+}
+.pay-method > span {
+  display: grid;
+}
+.pay-next {
+  width: 100%;
+}
+.pay-wait {
+  display: grid;
+  gap: 12px;
+}
+.pay-wait p {
+  margin: 0;
+}
+.pay-demo-note {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--pop) 22%, var(--sheet));
+}
+.pay-qr {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.pay-qr-code {
+  width: 180px;
+  height: 180px;
+  color: #111;
+  border: 2px solid var(--stroke);
+  border-radius: 8px;
+  opacity: 0.85;
+}
+.pay-done {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.pay-done p {
+  margin: 0;
+}
+.pay-mao {
+  width: 160px;
+  height: 200px;
+}
+.pay-done-title {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-bubble {
+    animation: none;
+  }
+}
+
+/* HP sempit: kepala situs sudah penuh, tombol akun dibuat ringkas. */
+@media (max-width: 480px) {
+  .site-header .header-end {
+    gap: 2px;
+  }
+  .acct-btn {
+    min-width: 30px;
+    width: 30px;
+    height: 30px;
+  }
+  .acct-btn-login {
+    padding: 0;
+    border-width: 2px;
+    box-shadow: none;
+  }
+  .acct-avatar {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+}
