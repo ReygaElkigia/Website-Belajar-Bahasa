@@ -7,6 +7,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
 import { LangPill } from "./LangPill";
+import { AccountButton } from "./account/AccountButton";
 import type { LangMeta } from "@/lib/currentLang";
 
 const links = [
@@ -47,6 +48,7 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
           <GameHud />
           <SoundMenu />
           <ThemeToggle />
+          <AccountButton />
         </div>
       </div>
     </header>

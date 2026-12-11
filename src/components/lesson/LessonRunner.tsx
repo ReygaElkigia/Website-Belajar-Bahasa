@@ -16,6 +16,7 @@ import { voiceBusyMs } from "@/lib/maoVoice";
 import { PRAISE } from "@/data/gamify";
 import { type TuuMood } from "../companion/TuuSprite";
 import { MaoLive2D } from "../mao/MaoLive2D";
+import { PremiumLock, usePremiumLocked } from "../account/PremiumGate";
 import { Build, Choice, Gap, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
@@ -87,9 +88,26 @@ export function LessonRunner(props: Props) {
   if (!host) return null;
   return createPortal(
     <div className="themed lesson-root" style={themeVars(themeFor(props.lang.slug))}>
-      <LessonScreen {...props} />
+      <LessonAccess {...props} />
     </div>,
     host,
+  );
+}
+
+/** Unit B1 ke atas khusus Premium; latihan tata bahasa tidak dikunci. */
+function LessonAccess(props: Props) {
+  const params = useSearchParams();
+  const unit = props.units.find((u) => u.id === params.get("u")) ?? props.units[0];
+  const locked = usePremiumLocked(unit.level, props.grammar ? false : undefined);
+  if (!locked) return <LessonScreen {...props} />;
+  return (
+    <div className="lesson lesson-locked">
+      <Link href={`/bahasa/${props.lang.slug}/jalur/`} className="lesson-locked-back" aria-label="Kembali ke jalur belajar">
+        <X size={22} aria-hidden />
+      </Link>
+      <MaoLive2D mood="shy" className="lesson-locked-mao" />
+      <PremiumLock level={unit.level} what={`unit "${unit.title}"`} />
+    </div>
   );
 }
 

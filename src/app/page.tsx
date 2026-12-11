@@ -10,6 +10,7 @@ import { SpeakButton } from "@/components/Speak";
 import { TermView } from "@/components/Term";
 import { VideoCard } from "@/components/VideoCard";
 import { Flag } from "@/components/Flag";
+import { WelcomeRedirect } from "@/components/account/WelcomeRedirect";
 import { languageSummaries } from "@/lib/summaries";
 import { baseExams, exams, questionCount } from "@/data/exams";
 
@@ -55,6 +56,7 @@ export default function Home() {
 
   return (
     <>
+      <WelcomeRedirect />
       <HeroGreeting
         items={greetings}
         totalUnits={totalUnits}

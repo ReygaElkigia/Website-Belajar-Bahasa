@@ -14,6 +14,7 @@ import { PageHero, Themed } from "@/components/anime/Themed";
 import { UnitIcon } from "@/components/UnitIcon";
 import { Flag } from "@/components/Flag";
 import { RealSentences } from "@/components/kalimat/RealSentences";
+import { PremiumGate } from "@/components/account/PremiumGate";
 
 export const dynamicParams = false;
 
@@ -81,6 +82,7 @@ export default async function UnitPage({ params }: { params: Params }) {
         </div>
       </PageHero>
 
+      <PremiumGate level={u.level} what="unit ini" section>
       <section className="section">
         <div className="wrap two-col">
           <div>
@@ -192,6 +194,7 @@ export default async function UnitPage({ params }: { params: Params }) {
           </aside>
         </div>
       </section>
+      </PremiumGate>
     </Themed>
   );
 }
