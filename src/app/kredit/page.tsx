@@ -11,6 +11,22 @@ export const metadata: Metadata = {
   description: "Atribusi rekaman penutur asli, video, font, dan ikon yang dipakai Tutur.",
 };
 
+/** Latar beranda bergaya anime per bahasa (public/scenes/anime). */
+const HOME_ART: [slug: string, judul: string, path: string][] = [
+  ["jepang", "Desa Jepang dan Gunung Fuji", "ai-generated-woman-japan-anime-9424137"],
+  ["korea", "Istana Korea di musim gugur", "ai-generated-royal-palace-8403808"],
+  ["mandarin", "Desa pegunungan bersalju", "ai-generated-trees-forest-sky-8601367"],
+  ["arab", "Masjid di gurun saat senja", "islam-arabic-eyes-islamic-dubai-8655052"],
+  ["rusia", "Jalan Moskwa di kala hujan", "ai-generated-russia-moscow-8221079"],
+  ["thai", "Buddha emas dan pagoda di tepi danau", "buddha-buddhism-meditation-statue-8842230"],
+  ["hindi", "Taj Mahal saat senja", "ai-generated-taj-mahal-india-agra-8607793"],
+  ["inggris", "Desa Inggris", "ai-generated-house-8603294"],
+  ["prancis", "Kafe Paris dan Menara Eiffel di musim gugur", "ai-generated-paris-tower-france-9059933"],
+  ["jerman", "Desa pegunungan", "ai-generated-village-houses-8577060"],
+  ["spanyol", "Desa pesisir dan perahu nelayan", "ai-generated-island-sea-panorama-8258731"],
+  ["italia", "Desa pesisir Mediterania", "ai-generated-island-town-sea-ocean-8291007"],
+];
+
 export default function CreditsPage() {
   const total = recordingCount();
   return (
@@ -237,7 +253,31 @@ export default function CreditsPage() {
               <li>M PLUS Rounded 1c oleh M+ Fonts Project, SIL Open Font License.</li>
               <li>Nunito oleh Vernon Adams, Cyreal, dan Jacques Le Bailly, SIL Open Font License.</li>
               <li>Ikon Lucide, lisensi ISC.</li>
-              <li>Semua ilustrasi pemandangan dibuat khusus untuk Tutur.</li>
+              <li>
+                Ilustrasi pemandangan pixel art di kartu bahasa dan kepala halaman dibuat khusus untuk Tutur.
+              </li>
+              <li>
+                Latar beranda bergaya anime untuk tiap bahasa berasal dari{" "}
+                <a href="https://pixabay.com/" target="_blank" rel="noreferrer">
+                  Pixabay
+                </a>
+                , dipakai sesuai{" "}
+                <a href="https://pixabay.com/service/license-summary/" target="_blank" rel="noreferrer">
+                  Pixabay Content License
+                </a>{" "}
+                (bebas dipakai tanpa atribusi; kami tetap mencantumkannya). Gambar hanya diperkecil dan dipotong agar cepat dimuat.
+                Sebagian besar dibuat dengan bantuan AI oleh pengunggahnya.
+                <ul style={{ margin: "6px 0 0", paddingLeft: 20, display: "grid", gap: 4 }}>
+                  {HOME_ART.map(([slug, judul, path]) => (
+                    <li key={slug}>
+                      <a href={`https://pixabay.com/illustrations/${path}/`} target="_blank" rel="noreferrer">
+                        {judul}
+                      </a>{" "}
+                      <span className="muted small">(latar bahasa {languages.find((l) => l.slug === slug)?.name ?? slug})</span>
+                    </li>
+                  ))}
+                </ul>
+              </li>
             </ul>
           </section>
         </div>

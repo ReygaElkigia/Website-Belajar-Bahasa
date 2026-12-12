@@ -9024,3 +9024,11 @@ h3 {
     }
   }
 }
+
+/* Latar beranda: ilustrasi bergaya anime per bahasa (public/scenes/anime,
+   lisensi Pixabay). Diam, tanpa piksel tajam. */
+.art-scene {
+  object-fit: cover;
+  object-position: 50% 50%;
+  user-select: none;
+}
