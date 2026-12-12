@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "@/components/Link";
 import { Check, CreditCard, Crown, Landmark, LogOut, QrCode, Wallet, X } from "lucide-react";
-import { DEMO, cancelPremium, grantPremium, isPremium, signInGoogleDemo, signOut, useAccount, type Period } from "@/lib/account";
+import { DEMO, accountLabel, cancelPremium, grantPremium, isPremium, signInGoogleDemo, signOut, useAccount, type Period } from "@/lib/account";
 import { METHODS, PLANS, demoSubscription, formatDate, newOrderId, rupiah, type PayMethod } from "@/lib/billing";
 import { maoSay } from "@/lib/maoVoice";
 import { LEGAL } from "@/lib/legal";
@@ -54,7 +54,7 @@ export function Plans() {
   };
 
   const plan = period ? PLANS[period] : null;
-  const canBuy = s.ready && s.account?.kind === "google";
+  const canBuy = s.ready && !!s.account && s.account.kind !== "guest";
 
   return (
     <>
@@ -133,7 +133,7 @@ export function Plans() {
         <div className="plans-signin">
           {!s.account ? (
             <p>
-              Untuk berlangganan, <Link href="/mulai/">masuk dengan Google</Link> dulu agar langganan terikat ke akunmu.
+              Untuk berlangganan, <Link href="/mulai/">masuk atau daftar</Link> dulu agar langganan terikat ke akunmu.
             </p>
           ) : (
             <form
@@ -174,7 +174,7 @@ export function Plans() {
           </span>
           <p>
             <strong>{s.account.name}</strong>
-            <span className="small muted">{s.account.kind === "guest" ? "Tamu, progres di perangkat ini" : "Akun Google (demo)"}</span>
+            <span className="small muted">{accountLabel(s.account)}</span>
           </p>
           <button type="button" className="btn btn-quiet" onClick={() => signOut()}>
             <LogOut size={16} aria-hidden /> Keluar

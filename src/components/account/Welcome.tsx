@@ -3,13 +3,24 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "@/components/Link";
-import { ArrowRight, Crown, LogOut, UserRound } from "lucide-react";
+import { ArrowRight, Crown, Eye, EyeOff, LogOut, UserRound } from "lucide-react";
 import { MaoLive2D } from "@/components/mao/MaoLive2D";
 import { MaoHearts, useHearts } from "@/components/mao/MaoHearts";
 import { AngerMark } from "@/components/companion/MaoRage";
 import { maoSay } from "@/lib/maoVoice";
 import { strokeDetector } from "@/lib/stroke";
-import { DEMO, isPremium, signInGoogleDemo, signInGuest, signOut, useAccount } from "@/lib/account";
+import {
+  DEMO,
+  MIN_PASSWORD,
+  accountLabel,
+  isPremium,
+  registerEmail,
+  signInEmail,
+  signInGoogleDemo,
+  signInGuest,
+  signOut,
+  useAccount,
+} from "@/lib/account";
 
 type Mood = "idle" | "happy" | "cheer" | "shy" | "think" | "surprised" | "angry" | "furious" | "petted" | "wave";
 
@@ -176,7 +187,7 @@ export function Welcome() {
               <span>
                 <strong>{s.account!.name}</strong>
                 <span className="small muted">
-                  {s.account!.kind === "guest" ? "Tamu, progres di perangkat ini" : "Akun Google (demo)"}
+                  {accountLabel(s.account!)}
                   {isPremium(s) ? " · Premium" : ""}
                 </span>
               </span>
@@ -190,6 +201,14 @@ export function Welcome() {
           </div>
         ) : (
           <div className="welcome-card">
+            <EmailAuth
+              disabled={leaving}
+              onHint={(text, m) => !leaving && react(text, m, 3200)}
+              onDone={(text) => finish(text)}
+            />
+            <p className="welcome-or" aria-hidden>
+              <span>atau</span>
+            </p>
             {!googleOpen ? (
               <button
                 type="button"
@@ -250,6 +269,142 @@ export function Welcome() {
           <Crown size={16} aria-hidden /> Lihat paket Premium, mulai Rp29.000 per bulan
         </Link>
       </div>
+    </div>
+  );
+}
+
+type Tab = "masuk" | "daftar";
+
+/** Formulir masuk dan daftar dengan email dan kata sandi (demo, akun disimpan di perangkat ini). */
+function EmailAuth({
+  disabled,
+  onHint,
+  onDone,
+}: {
+  disabled: boolean;
+  onHint: (text: string, mood: Mood) => void;
+  onDone: (text: string) => void;
+}) {
+  const [tab, setTab] = useState<Tab>("masuk");
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [show, setShow] = useState(false);
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  const switchTo = (t: Tab) => {
+    setTab(t);
+    setError("");
+    onHint(
+      t === "daftar" ? "Asyik, teman baru! Isi nama, email, dan kata sandi, ya." : "Selamat datang kembali! Masukkan email dan kata sandimu.",
+      t === "daftar" ? "cheer" : "happy",
+    );
+  };
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (busy) return;
+    setBusy(true);
+    setError("");
+    const err = tab === "daftar" ? await registerEmail(name, email, password) : await signInEmail(email, password);
+    setBusy(false);
+    if (err) {
+      setError(err);
+      onHint(err, "surprised");
+      return;
+    }
+    setPassword("");
+    onDone(tab === "daftar" ? `Akunmu sudah jadi, ${name.trim()}! Ayo mulai belajar.` : "Yatta, kamu kembali! Ayo lanjut belajar.");
+  };
+
+  return (
+    <div className="welcome-auth">
+      <div className="welcome-tabs" role="tablist" aria-label="Masuk atau daftar">
+        {(["masuk", "daftar"] as const).map((t) => (
+          <button
+            key={t}
+            type="button"
+            role="tab"
+            id={`auth-tab-${t}`}
+            aria-selected={tab === t}
+            aria-controls="auth-panel"
+            className={tab === t ? "is-on" : undefined}
+            onClick={() => switchTo(t)}
+          >
+            {t === "masuk" ? "Masuk" : "Daftar"}
+          </button>
+        ))}
+      </div>
+      <form id="auth-panel" role="tabpanel" aria-labelledby={`auth-tab-${tab}`} className="welcome-google-form" onSubmit={submit} noValidate>
+        {tab === "daftar" && (
+          <>
+            <label htmlFor="auth-name">Nama panggilan</label>
+            <input
+              id="auth-name"
+              className="welcome-input"
+              value={name}
+              maxLength={40}
+              autoComplete="nickname"
+              placeholder="Mis. Rara"
+              onChange={(e) => setName(e.target.value)}
+            />
+          </>
+        )}
+        <label htmlFor="auth-email">Email</label>
+        <input
+          id="auth-email"
+          className="welcome-input"
+          type="email"
+          inputMode="email"
+          value={email}
+          maxLength={120}
+          autoComplete="email"
+          placeholder="nama@contoh.com"
+          onChange={(e) => setEmail(e.target.value)}
+        />
+        <label htmlFor="auth-password">Kata sandi</label>
+        <div className="welcome-password">
+          <input
+            id="auth-password"
+            className="welcome-input"
+            type={show ? "text" : "password"}
+            value={password}
+            maxLength={128}
+            autoComplete={tab === "daftar" ? "new-password" : "current-password"}
+            placeholder={tab === "daftar" ? `Minimal ${MIN_PASSWORD} karakter` : ""}
+            aria-describedby={tab === "daftar" ? "auth-password-hint" : undefined}
+            onChange={(e) => setPassword(e.target.value)}
+          />
+          <button
+            type="button"
+            className="welcome-eye"
+            onClick={() => setShow((v) => !v)}
+            aria-label={show ? "Sembunyikan kata sandi" : "Tampilkan kata sandi"}
+            aria-pressed={show}
+          >
+            {show ? <EyeOff size={18} aria-hidden /> : <Eye size={18} aria-hidden />}
+          </button>
+        </div>
+        {tab === "daftar" && (
+          <p id="auth-password-hint" className="small muted welcome-hint">
+            Minimal {MIN_PASSWORD} karakter. Kata sandi tidak disimpan apa adanya, hanya sidik acaknya (hash).
+          </p>
+        )}
+        {error && (
+          <p className="welcome-error small" role="alert">
+            {error}
+          </p>
+        )}
+        <button type="submit" className="btn btn-primary welcome-go" disabled={disabled || busy}>
+          {busy ? "Memeriksa…" : tab === "daftar" ? "Buat akun" : "Masuk"}
+        </button>
+        {DEMO && (
+          <p className="small welcome-demo">
+            <strong>Mode demo.</strong> Akun email disimpan hanya di browser perangkat ini dan tidak dikirim ke server mana pun.
+          </p>
+        )}
+      </form>
     </div>
   );
 }

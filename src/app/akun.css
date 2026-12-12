@@ -566,3 +566,88 @@
   margin: 20px 0 0;
   text-align: center;
 }
+
+/* Masuk dan daftar dengan email di halaman awal. */
+.welcome-auth {
+  display: grid;
+  gap: 12px;
+}
+.welcome-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--paper);
+}
+.welcome-tabs button {
+  min-height: 40px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.welcome-tabs button.is-on {
+  background: var(--accent, var(--brand));
+  color: #fff;
+  box-shadow: 0 2px 0 var(--stroke);
+}
+.welcome-tabs button:focus-visible {
+  outline: 3px solid var(--focus, var(--accent));
+  outline-offset: 2px;
+}
+.welcome-password {
+  position: relative;
+  display: grid;
+}
+.welcome-password .welcome-input {
+  padding-right: 48px;
+}
+.welcome-eye {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  translate: 0 -50%;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-soft, var(--ink));
+  cursor: pointer;
+}
+.welcome-eye:hover {
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+}
+.welcome-hint,
+.welcome-error {
+  margin: 0;
+}
+.welcome-error {
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: color-mix(in srgb, #e5484d 14%, var(--sheet));
+  color: var(--ink);
+  font-weight: 700;
+}
+.welcome-or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 2px 0;
+  color: var(--muted, var(--ink));
+  font-size: 14px;
+}
+.welcome-or::before,
+.welcome-or::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: color-mix(in srgb, var(--stroke) 25%, transparent);
+}
