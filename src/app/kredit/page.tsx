@@ -11,20 +11,20 @@ export const metadata: Metadata = {
   description: "Atribusi rekaman penutur asli, video, font, dan ikon yang dipakai Tutur.",
 };
 
-/** Latar beranda bergaya anime per bahasa (public/scenes/anime). */
+/** Foto latar beranda per bahasa (public/scenes/foto). */
 const HOME_ART: [slug: string, judul: string, path: string][] = [
-  ["jepang", "Desa Jepang dan Gunung Fuji", "ai-generated-woman-japan-anime-9424137"],
-  ["korea", "Istana Korea di musim gugur", "ai-generated-royal-palace-8403808"],
-  ["mandarin", "Desa pegunungan bersalju", "ai-generated-trees-forest-sky-8601367"],
-  ["arab", "Masjid di gurun saat senja", "islam-arabic-eyes-islamic-dubai-8655052"],
-  ["rusia", "Jalan Moskwa di kala hujan", "ai-generated-russia-moscow-8221079"],
-  ["thai", "Buddha emas dan pagoda di tepi danau", "buddha-buddhism-meditation-statue-8842230"],
-  ["hindi", "Taj Mahal saat senja", "ai-generated-taj-mahal-india-agra-8607793"],
-  ["inggris", "Desa Inggris", "ai-generated-house-8603294"],
-  ["prancis", "Kafe Paris dan Menara Eiffel di musim gugur", "ai-generated-paris-tower-france-9059933"],
-  ["jerman", "Desa pegunungan", "ai-generated-village-houses-8577060"],
-  ["spanyol", "Desa pesisir dan perahu nelayan", "ai-generated-island-sea-panorama-8258731"],
-  ["italia", "Desa pesisir Mediterania", "ai-generated-island-town-sea-ocean-8291007"],
+  ["jepang", "Pagoda Chureito dan Gunung Fuji", "fuji-mount-pagoda-japan-mountain-1897715"],
+  ["korea", "Paviliun Hyangwonjeong, Gyeongbokgung, di musim gugur", "korea-tree-gyeongbokgung-seoul-7366036"],
+  ["mandarin", "Tembok Besar Tiongkok", "landscape-wall-china-mountain-asia-4055549"],
+  ["arab", "Masjid Agung Sheikh Zayed, Abu Dhabi", "sheikh-zayed-mosque-grand-mosque-2410868"],
+  ["rusia", "Katedral Santo Basil, Moskwa", "moscow-basils-cathedral-red-place-4294230"],
+  ["thai", "Wat Arun saat senja, Bangkok", "bangkok-thailand-wat-arun-sunset-5477405"],
+  ["hindi", "Taj Mahal, Agra", "cultural-tourism-taj-mahal-garden-5264542"],
+  ["inggris", "Big Ben dan Jembatan Westminster, London", "big-ben-bridge-city-sunrise-river-2393098"],
+  ["prancis", "Atap kota Paris dan Menara Eiffel", "paris-eiffel-tower-roof-sky-france-4119828"],
+  ["jerman", "Kastil Neuschwanstein, Bayern", "neuschwanstein-bavaria-germany-4662813"],
+  ["spanyol", "Plaza de España, Sevilla", "plaza-espana-seville-spain-city-1751442"],
+  ["italia", "Vernazza, Cinque Terre", "italy-sea-houses-cinque-terre-4087321"],
 ];
 
 export default function CreditsPage() {
@@ -257,7 +257,7 @@ export default function CreditsPage() {
                 Ilustrasi pemandangan pixel art di kartu bahasa dan kepala halaman dibuat khusus untuk Tutur.
               </li>
               <li>
-                Latar beranda bergaya anime untuk tiap bahasa berasal dari{" "}
+                Foto latar beranda untuk tiap bahasa berasal dari{" "}
                 <a href="https://pixabay.com/" target="_blank" rel="noreferrer">
                   Pixabay
                 </a>
@@ -265,12 +265,12 @@ export default function CreditsPage() {
                 <a href="https://pixabay.com/service/license-summary/" target="_blank" rel="noreferrer">
                   Pixabay Content License
                 </a>{" "}
-                (bebas dipakai tanpa atribusi; kami tetap mencantumkannya). Gambar hanya diperkecil dan dipotong agar cepat dimuat.
-                Sebagian besar dibuat dengan bantuan AI oleh pengunggahnya.
+                (bebas dipakai tanpa atribusi; kami tetap mencantumkannya). Semuanya foto asli, bukan gambar buatan AI. Foto hanya
+                diperkecil dan dipotong agar cepat dimuat.
                 <ul style={{ margin: "6px 0 0", paddingLeft: 20, display: "grid", gap: 4 }}>
                   {HOME_ART.map(([slug, judul, path]) => (
                     <li key={slug}>
-                      <a href={`https://pixabay.com/illustrations/${path}/`} target="_blank" rel="noreferrer">
+                      <a href={`https://pixabay.com/photos/${path}/`} target="_blank" rel="noreferrer">
                         {judul}
                       </a>{" "}
                       <span className="muted small">(latar bahasa {languages.find((l) => l.slug === slug)?.name ?? slug})</span>

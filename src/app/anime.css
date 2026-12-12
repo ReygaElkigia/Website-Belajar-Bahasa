@@ -9025,10 +9025,42 @@ h3 {
   }
 }
 
-/* Latar beranda: ilustrasi bergaya anime per bahasa (public/scenes/anime,
-   lisensi Pixabay). Diam, tanpa piksel tajam. */
+/* Latar beranda: foto asli pemandangan tiap negara (public/scenes/foto,
+   lisensi Pixabay). Diredupkan sedikit agar sapaan dan Ikana tetap menonjol. */
 .art-scene {
   object-fit: cover;
   object-position: 50% 50%;
   user-select: none;
+}
+
+.photo-scene {
+  filter: saturate(1.05) brightness(0.9);
+}
+
+/* Ikana di hero beranda berdiri di depan backdrop: lengkungan terang
+   berwarna aksen bahasa, berbingkai putih, dengan bayangan, supaya tidak
+   tenggelam di foto yang ramai. */
+.home-hero .hero-mascot {
+  position: relative;
+  isolation: isolate;
+}
+
+.home-hero .hero-mascot::before {
+  content: "";
+  position: absolute;
+  inset: 6% 2% 3%;
+  z-index: -1;
+  border-radius: 999px 999px 28px 28px;
+  background:
+    radial-gradient(120% 80% at 50% 30%, rgb(255 255 255 / 0.96) 0 38%, transparent 75%),
+    linear-gradient(to bottom, color-mix(in srgb, var(--accent) 35%, white), color-mix(in srgb, var(--accent) 70%, white));
+  border: 3px solid #fff;
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--accent) 60%, transparent),
+    0 14px 34px rgb(0 0 0 / 0.38);
+  transition: background 600ms ease, box-shadow 600ms ease;
+}
+
+.home-hero .hero-mascot .mao-live-canvas {
+  filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.25));
 }

@@ -2,8 +2,8 @@ import type { AnimeTheme } from "@/data/themes";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
-/** Bahasa yang punya latar ilustrasi anime di public/scenes/anime (lihat halaman Kredit). */
-const ANIME_ART = new Set([
+/** Bahasa yang punya latar foto di public/scenes/foto (lihat halaman Kredit). */
+const PHOTO_ART = new Set([
   "jepang", "korea", "mandarin", "arab", "rusia", "thai",
   "hindi", "inggris", "prancis", "jerman", "spanyol", "italia",
 ]);
@@ -27,16 +27,16 @@ export function SceneBackdrop({
 }: {
   theme: AnimeTheme;
   compact?: boolean;
-  /** Pakai ilustrasi bergaya anime (public/scenes/anime, dari Pixabay) bila ada. */
+  /** Pakai foto asli pemandangan (public/scenes/foto, dari Pixabay) bila ada. */
   art?: boolean;
   id?: string;
   still?: boolean;
 }) {
-  if (art && ANIME_ART.has(theme.id)) {
+  if (art && PHOTO_ART.has(theme.id)) {
     return (
       <img
-        className="scene art-scene"
-        src={`${BASE}/scenes/anime/${theme.id}.webp`}
+        className="scene art-scene photo-scene"
+        src={`${BASE}/scenes/foto/${theme.id}.webp`}
         alt=""
         aria-hidden
         decoding="async"
