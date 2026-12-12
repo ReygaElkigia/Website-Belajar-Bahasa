@@ -16,6 +16,9 @@ import { baseExams, exams, questionCount } from "@/data/exams";
 
 const SAMPLE_WORD = "terimakasih";
 
+/** Sama dengan aturan WelcomeRedirect, tetapi berjalan saat HTML dibaca (sebelum React). */
+const EARLY_REDIRECT = `try{var a=JSON.parse(localStorage.getItem("tutur-akun")||"null");if(!(a&&a.account)&&!/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))location.replace(${JSON.stringify(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/mulai/`)})}catch(e){}`;
+
 /** Jumlah kalimat Tatoeba di public/kalimat, dihitung saat build. */
 function sentenceCount(slugs: string[]) {
   let n = 0;
@@ -56,6 +59,9 @@ export default function Home() {
 
   return (
     <>
+      {/* Pengunjung baru langsung diarahkan ke halaman awal sebelum beranda
+          sempat memuat foto dan skripnya. WelcomeRedirect tetap menjadi cadangan. */}
+      <script dangerouslySetInnerHTML={{ __html: EARLY_REDIRECT }} />
       <WelcomeRedirect />
       <HeroGreeting
         items={greetings}

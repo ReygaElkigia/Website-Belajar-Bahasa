@@ -24,6 +24,7 @@
 import { faceFor, type MaoFace } from "@/components/mao/MaoPortrait";
 import { attachMotion, type MotionHost } from "./ikanaMotion";
 import { mouthLevel } from "./maoVoice";
+import { packedModelSettings } from "./mocPack";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const MODEL_URL = `${BASE}/live2d/ikana/Ikana.model3.json`;
@@ -242,7 +243,25 @@ async function boot() {
       resolution: Math.min(2, window.devicePixelRatio || 1),
     });
     const stage = new display.Container();
-    const model = await l2d.Live2DModel.from(MODEL_URL, { autoUpdate: false, autoInteract: false });
+    // Model dikemas 32% lebih kecil (lib/mocPack); bila gagal, pakai berkas biasa.
+    const packed = await packedModelSettings(MODEL_URL);
+    let model: Awaited<ReturnType<typeof l2d.Live2DModel.from>>;
+    try {
+      let source: string | InstanceType<typeof l2d.Cubism4ModelSettings> = MODEL_URL;
+      if (packed) {
+        // url.resolve milik pixi merusak alamat blob: ("blob:http//..."), jadi alamat Moc dilewatkan apa adanya.
+        const settings = new l2d.Cubism4ModelSettings(packed.settings as unknown as ConstructorParameters<typeof l2d.Cubism4ModelSettings>[0]);
+        const resolve = settings.resolveURL.bind(settings);
+        settings.resolveURL = (p: string) => (p === packed.mocUrl ? p : resolve(p));
+        source = settings;
+      }
+      model = await l2d.Live2DModel.from(source, { autoUpdate: false, autoInteract: false });
+    } catch (err) {
+      if (!packed) throw err;
+      model = await l2d.Live2DModel.from(MODEL_URL, { autoUpdate: false, autoInteract: false });
+    } finally {
+      packed?.release();
+    }
     stage.addChild(model);
     tuneModel(model.internalModel as unknown as InternalLike);
     const mw = model.internalModel.width;
