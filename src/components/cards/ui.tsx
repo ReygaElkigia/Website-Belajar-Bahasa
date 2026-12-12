@@ -5,6 +5,7 @@ import type { LangInfo } from "@/lib/lexicon";
 import type { GameCard } from "@/lib/decks";
 import type { GameMode } from "@/lib/cardGame";
 import { speak } from "@/lib/speech";
+import { Baca } from "@/components/Term";
 import type { MascotMood } from "@/components/mascot/Mascot";
 
 export interface GameResult {
@@ -53,6 +54,7 @@ export function TargetText({ card, lang, big = false }: { card: GameCard; lang: 
         {card.front}
       </span>
       {card.roman && <span className="cg-roman">{card.roman}</span>}
+      {card.baca && <Baca text={card.baca} className="cg-baca" />}
     </span>
   );
 }

@@ -15,6 +15,7 @@ import { UnitIcon } from "@/components/UnitIcon";
 import { Flag } from "@/components/Flag";
 import { RealSentences } from "@/components/kalimat/RealSentences";
 import { PremiumGate } from "@/components/account/PremiumGate";
+import { BacaLegend } from "@/components/BacaLegend";
 
 export const dynamicParams = false;
 
@@ -91,6 +92,7 @@ export default async function UnitPage({ params }: { params: Params }) {
               Ucapkan setiap kata dengan keras setelah mendengarnya. Mengulang dengan suara membantu ingatan lebih dari
               membaca dalam hati.
             </p>
+            <BacaLegend slug={l.slug} className="mb-legend" />
             <NativePrefetch
               tts={l.tts}
               items={vocab.filter((v) => !creditFor(l.slug, v.id)).map((v) => ({ word: v.term.word, note: v.term.note }))}
@@ -98,7 +100,7 @@ export default async function UnitPage({ params }: { params: Params }) {
             <ul className="vocab">
               {vocab.map((v) => (
                 <li key={v.id} className="vocab-row">
-                  <TermView term={{ word: v.term.word, roman: v.term.roman }} lang={l} />
+                  <TermView term={{ word: v.term.word, roman: v.term.roman, baca: v.term.baca }} lang={l} />
                   <span className="vocab-meaning">
                     <Link href={`/kamus/${v.id}/`} style={{ color: "var(--ink)", textDecoration: "none", fontWeight: 600 }}>
                       {v.meaning}
@@ -125,7 +127,7 @@ export default async function UnitPage({ params }: { params: Params }) {
             <ul className="vocab phrases">
               {phrases.map((p) => (
                 <li key={p.id} className="vocab-row">
-                  <TermView term={{ word: p.term.word, roman: p.term.roman }} lang={l} />
+                  <TermView term={{ word: p.term.word, roman: p.term.roman, baca: p.term.baca }} lang={l} />
                   <span className="vocab-meaning">
                     <span style={{ fontWeight: 600 }}>{p.meaning}</span>
                     {p.term.note && <span className="term-note">{p.term.note}</span>}

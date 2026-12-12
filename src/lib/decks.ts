@@ -5,6 +5,8 @@
 import { concepts, phraseConcepts, unitsFor } from "@/data/curriculum";
 import type { Lexicon } from "./lexicon";
 import { isPremiumLevel } from "./account";
+import { CHUNK, loadChunk, type KanjiLevel } from "./kanji";
+import { kanaToRomaji } from "./kanaRomaji";
 
 export type DeckKind = "huruf" | "kosakata" | "frasa" | "kanji";
 
@@ -13,6 +15,8 @@ export interface GameCard {
   /** Sisi bahasa sasaran. */
   front: string;
   roman?: string;
+  /** Cara baca dengan ejaan Indonesia (bahasa beraksara Latin) atau romaji bacaan kanji. */
+  baca?: string;
   note?: string;
   /** Sisi bahasa Indonesia (arti, atau bunyi untuk huruf). */
   back: string;
@@ -80,7 +84,7 @@ export function buildDecks(slug: string, lex: Lexicon, kanji?: KanjiLevels | nul
         .filter((c) => c.unit === u.id && lex.vocab[c.id])
         .map((c) => {
           const t = lex.vocab[c.id];
-          return { id: c.id, front: t.word, roman: t.roman, note: t.note, back: c.word, say: t.word };
+          return { id: c.id, front: t.word, roman: t.roman, baca: t.baca, note: t.note, back: c.word, say: t.word };
         });
       return { id: `unit-${u.id}`, kind: "kosakata" as const, title: u.title, tag: u.level, level: u.level, premium: isPremiumLevel(u.level), srs: true, cards };
     })
@@ -94,7 +98,7 @@ export function buildDecks(slug: string, lex: Lexicon, kanji?: KanjiLevels | nul
       .filter((p) => unitLevel[p.unit] === lv && lex.phrases[p.id])
       .map((p) => {
         const t = lex.phrases[p.id];
-        return { id: p.id, front: t.word, roman: t.roman, note: t.note, back: p.text, say: t.word };
+        return { id: p.id, front: t.word, roman: t.roman, baca: t.baca, note: t.note, back: p.text, say: t.word };
       });
     return { id: `frasa-${lv}`, kind: "frasa" as const, title: `Frasa ${lv}`, tag: `${cards.length} frasa`, level: lv, premium: isPremiumLevel(lv), srs: false, cards };
   }).filter((d) => d.cards.length >= 4);
@@ -116,7 +120,8 @@ export function buildDecks(slug: string, lex: Lexicon, kanji?: KanjiLevels | nul
           level: lv,
           premium: !KANJI_FREE.has(lv),
           srs: false,
-          cards: slice.map(([k, meaning, strokes]) => ({ id: `kanji:${k}`, front: k, back: meaning, note: `${strokes} goresan` })),
+          // id menyimpan level dan urutan agar bacaannya bisa dimuat (enrichKanji).
+          cards: slice.map(([k, meaning, strokes], i) => ({ id: `kanji:${lv}:${p * KANJI_CHUNK + i}:${k}`, front: k, back: meaning, note: `${strokes} goresan` })),
         });
       }
     });
@@ -124,6 +129,44 @@ export function buildDecks(slug: string, lex: Lexicon, kanji?: KanjiLevels | nul
   }
 
   return groups;
+}
+
+/**
+ * Melengkapi dek kanji dengan bacaan kun dan on (kana dan romaji), satu contoh
+ * kata, serta teks suara. Data dimuat per potongan 60 kanji (lib/kanji).
+ */
+export async function enrichKanji(deck: Deck): Promise<Deck> {
+  if (deck.kind !== "kanji" || deck.cards.some((c) => c.baca)) return deck;
+  const parsed = deck.cards.map((c) => {
+    const [, lv, pos] = c.id.split(":");
+    return { card: c, level: lv.toLowerCase() as KanjiLevel, chunk: Math.floor(Number(pos) / CHUNK) };
+  });
+  const keys = [...new Set(parsed.map((x) => `${x.level}:${x.chunk}`))];
+  const loaded = await Promise.all(
+    keys.map(async (k) => {
+      const [level, idx] = k.split(":");
+      return [k, await loadChunk(level as KanjiLevel, Number(idx))] as const;
+    }),
+  );
+  const chunks = new Map(loaded);
+  const cards = parsed.map(({ card, level, chunk }) => {
+    const d = chunks.get(`${level}:${chunk}`)?.[card.front];
+    if (!d) return card;
+    const kun = [...new Set(d.kun.map((r) => r.replace(/-/g, "")))].slice(0, 2);
+    const on = d.on.slice(0, 2);
+    const kana = [kun.length ? `kun ${kun.map((r) => r.replace(/\./g, "")).join("、")}` : "", on.length ? `on ${on.join("、")}` : ""];
+    const romaji = [kun.length ? `kun ${kun.map(kanaToRomaji).join(", ")}` : "", on.length ? `on ${on.map(kanaToRomaji).join(", ")}` : ""];
+    const ex = d.ex[0];
+    return {
+      ...card,
+      roman: kana.filter(Boolean).join(" · "),
+      baca: romaji.filter(Boolean).join(" · "),
+      note: ex ? `Contoh: ${ex[0]} (${ex[1]}, ${kanaToRomaji(ex[1])}) ${ex[2]}` : card.note,
+      // Kanji tunggal sering dibaca keliru oleh suara perangkat; bacakan bacaannya.
+      say: (kun[0] ?? on[0])?.replace(/\./g, ""),
+    };
+  });
+  return { ...deck, cards };
 }
 
 /** Kartu dengan sisi depan atau arti yang sama membuat pilihan ganda membingungkan. */

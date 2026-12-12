@@ -6,6 +6,7 @@ import { speak } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
 import { mainForm, speechScore, type Exercise, type Item } from "@/lib/lessons";
 import { GAP } from "@/data/grammarDrills/parse";
+import { Baca } from "@/components/Term";
 
 export interface Answer {
   ok: boolean;
@@ -75,6 +76,7 @@ export function TargetText({ item, tts, dir, big = true, hint }: { item: Item; t
           {item.word}
         </span>
         {item.roman && <span className="ex-roman">{item.roman}</span>}
+        {item.baca && <Baca text={item.baca} className="ex-baca" />}
         {hint && <span className="ex-hint">{hint}</span>}
       </div>
     </div>

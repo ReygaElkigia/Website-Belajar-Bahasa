@@ -12,6 +12,8 @@ export interface Item {
   id: string;
   word: string;
   roman?: string;
+  /** Cara baca dengan ejaan Indonesia (bahasa beraksara Latin). */
+  baca?: string;
   meaning: string;
   note?: string;
   kind: "word" | "phrase";
