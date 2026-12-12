@@ -157,11 +157,11 @@ export function HeroGreeting({
         <div className="scene-stack">
           {fading && pt.id !== t.id && (
             <div key={`p-${pt.id}`}>
-              <SceneBackdrop theme={pt} id={`home-prev-${pt.id}`} still />
+              <SceneBackdrop theme={pt} id={`home-prev-${pt.id}`} still art />
             </div>
           )}
           <div key={`c-${t.id}`} className="scene-fade">
-            <SceneBackdrop theme={t} id={`home-${t.id}`} still />
+            <SceneBackdrop theme={t} id={`home-${t.id}`} still art />
           </div>
         </div>
         <Particles key={t.id} kind={t.particle} seed={i + 5} density={0.6} />
