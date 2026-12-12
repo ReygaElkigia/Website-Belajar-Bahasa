@@ -1,4 +1,4 @@
-import type { Term } from "@/data/types";
+import type { Glyph, Term } from "@/data/types";
 
 /** Data ringan satu bahasa untuk komponen klien (tanpa kosakata). */
 export interface LangInfo {
@@ -11,6 +11,8 @@ export interface LangInfo {
 export interface Lexicon {
   vocab: Record<string, Term>;
   phrases: Record<string, Term>;
+  /** Aksara per bagian (tanpa sel kosong). */
+  alphabet?: { title: string; sections: { title: string; items: Glyph[] }[] };
 }
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";

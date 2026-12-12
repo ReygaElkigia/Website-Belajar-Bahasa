@@ -5,6 +5,7 @@ import "@fontsource/m-plus-rounded-1c/latin-700.css";
 import "./globals.css";
 import "./anime.css";
 import "./akun.css";
+import "./kartu.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { GameLayer } from "@/components/mascot/GameLayer";

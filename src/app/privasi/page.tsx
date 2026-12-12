@@ -35,7 +35,7 @@ export default function PrivacyPage() {
             server Tutur, karena Tutur memang tidak punya server sendiri. Isinya:
           </p>
           <ul>
-            <li>progres belajar: unit yang selesai, hasil kuis dan ujian latihan, kartu hafalan, dan kanji yang dipelajari</li>
+            <li>progres belajar: unit yang selesai, hasil kuis dan ujian latihan, kartu hafalan, skor dan bintang Arena kartu, dan kanji yang dipelajari</li>
             <li>bahasa yang sedang dipelajari, pilihan tema terang atau gelap, dan pengaturan suara</li>
             <li>pengaturan dan ingatan Ikana, misalnya pesan yang sudah dibaca</li>
             <li>akun dan langganan versi demo: cara masuk (tamu atau Google), nama panggilan yang Anda isi, dan status langganan Premium</li>

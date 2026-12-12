@@ -17,5 +17,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ file: s
   const { file } = await params;
   const l = getLanguage(file.replace(/\.json$/, ""));
   if (!l) return new Response("Not found", { status: 404 });
-  return Response.json({ vocab: l.vocab, phrases: l.phrases });
+  // Aksara ikut dikirim untuk dek huruf di Arena Kartu (kecil, beberapa KB).
+  const alphabet = { title: l.alphabet.title, sections: l.alphabet.sections.map((s) => ({ title: s.title, items: s.items.filter(Boolean) })) };
+  return Response.json({ vocab: l.vocab, phrases: l.phrases, alphabet });
 }
