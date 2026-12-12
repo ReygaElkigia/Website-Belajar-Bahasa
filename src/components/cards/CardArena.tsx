@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from "@/components/Link";
 import { ArrowLeft, ArrowLeftRight, Crown, Ear, Flame, Grid3x3, Heart, Layers, RotateCcw, Sparkles, Trophy, Zap } from "lucide-react";
 import { loadLexicon, type LangInfo, type Lexicon } from "@/lib/lexicon";
-import { buildDecks, loadKanji, type Deck, type DeckGroup, type GameCard, type KanjiLevels } from "@/lib/decks";
+import { buildDecks, enrichKanji, loadKanji, type Deck, type DeckGroup, type GameCard, type KanjiLevels } from "@/lib/decks";
 import { MODES, deckStars, langStars, saveGame, useCardScores, type GameMode } from "@/lib/cardGame";
 import { gainXp, mistakeIds, useProgress } from "@/lib/progress";
 import { isPremium, useAccount } from "@/lib/account";
@@ -15,6 +15,7 @@ import { tuu } from "@/lib/companion";
 import { themeFor, themeVars } from "@/data/themes";
 import { XP } from "@/data/gamify";
 import { Flag } from "@/components/Flag";
+import { BacaLegend } from "@/components/BacaLegend";
 import { PremiumLock } from "@/components/account/PremiumGate";
 import { SceneBackdrop } from "@/components/anime/SceneBackdrop";
 import { Particles } from "@/components/anime/Particles";
@@ -126,6 +127,11 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
   const openDeck = (deck: Deck) => {
     sfx.pop();
     setScreen({ kind: "deck", deck });
+    // Dek kanji: bacaan on/kun dimuat sesudah dek dibuka.
+    if (deck.kind === "kanji")
+      enrichKanji(deck)
+        .then((full) => setScreen((s) => (s.kind === "deck" && s.deck.id === full.id ? { kind: "deck", deck: full } : s)))
+        .catch(() => {});
     window.scrollTo({ top: Math.max(0, (document.getElementById("arena")?.offsetTop ?? 0) - 80), behavior: "smooth" });
   };
 
@@ -409,6 +415,7 @@ function DeckDetail({
         <PremiumLock level={deck.level?.startsWith("N") ? undefined : deck.level} what="dek ini" />
       ) : (
         <>
+          <BacaLegend slug={lang.slug} />
           <div className="cg-direction">
             <button type="button" className="cg-dir-toggle" aria-pressed={reverse} onClick={onReverse}>
               <ArrowLeftRight size={16} aria-hidden />
@@ -455,6 +462,7 @@ function DeckDetail({
           )}
         </>
       )}
+      {deck.kind === "kanji" && !deck.cards.some((c) => c.baca) && !locked && <p className="tiny muted">Memuat bacaan kanji…</p>}
       {deck.kind === "kanji" && (
         <p className="tiny muted">
           Daftar kanji per level: Jonathan Waller, JLPT Resources (CC BY). Bacaan, contoh kata, dan sumber lengkap ada di{" "}

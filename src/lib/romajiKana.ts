@@ -4,7 +4,7 @@
  * sehingga pemanggil tetap memakai teks asli.
  */
 
-const TABLE: Record<string, string> = {
+export const TABLE: Record<string, string> = {
   a: "あ", i: "い", u: "う", e: "え", o: "お",
   ka: "か", ki: "き", ku: "く", ke: "け", ko: "こ", kya: "きゃ", kyu: "きゅ", kyo: "きょ",
   ga: "が", gi: "ぎ", gu: "ぐ", ge: "げ", go: "ご", gya: "ぎゃ", gyu: "ぎゅ", gyo: "ぎょ",

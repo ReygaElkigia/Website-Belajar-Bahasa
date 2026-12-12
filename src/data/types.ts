@@ -61,6 +61,8 @@ export interface Term {
   roman?: string;
   /** Catatan pendek: bacaan kana, bentuk lain, dsb. */
   note?: string;
+  /** Cara baca dengan ejaan Indonesia untuk bahasa beraksara Latin (data/pelafalan). */
+  baca?: string;
 }
 
 export interface Glyph {

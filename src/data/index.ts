@@ -13,6 +13,7 @@ import rusia from "./languages/rusia";
 import italia from "./languages/italia";
 import thai from "./languages/thai";
 import hindi from "./languages/hindi";
+import { withPelafalan } from "./pelafalan";
 
 export const languages: Language[] = [
   inggris,
@@ -27,7 +28,7 @@ export const languages: Language[] = [
   italia,
   thai,
   hindi,
-];
+].map(withPelafalan);
 
 export const languageBySlug: Record<string, Language> = Object.fromEntries(
   languages.map((l) => [l.slug, l]),

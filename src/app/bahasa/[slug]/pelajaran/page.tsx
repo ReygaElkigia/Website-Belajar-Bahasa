@@ -27,8 +27,8 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     id: u.id,
     title: u.title,
     level: u.level,
-    words: unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, meaning: v.meaning, note: v.term.note, kind: "word" as const })),
-    phrases: unitPhrases(l, u.id).map((p) => ({ id: p.id, word: p.term.word, roman: p.term.roman, meaning: p.meaning, note: p.term.note, kind: "phrase" as const })),
+    words: unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, baca: v.term.baca, meaning: v.meaning, note: v.term.note, kind: "word" as const })),
+    phrases: unitPhrases(l, u.id).map((p) => ({ id: p.id, word: p.term.word, roman: p.term.roman, baca: p.term.baca, meaning: p.meaning, note: p.term.note, kind: "phrase" as const })),
   }));
   return (
     <Themed slug={l.slug}>
