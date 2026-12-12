@@ -17,5 +17,5 @@ export const LEGAL = {
   refundDays: 7,
   /** Lama pemrosesan pengembalian dana setelah disetujui. */
   refundWorkdays: 14,
-  updated: "11 Desember 2026",
+  updated: "12 Desember 2026",
 };

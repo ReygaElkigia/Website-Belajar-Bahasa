@@ -38,13 +38,21 @@ export default function PrivacyPage() {
             <li>progres belajar: unit yang selesai, hasil kuis dan ujian latihan, kartu hafalan, skor dan bintang Arena kartu, dan kanji yang dipelajari</li>
             <li>bahasa yang sedang dipelajari, pilihan tema terang atau gelap, dan pengaturan suara</li>
             <li>pengaturan dan ingatan Ikana, misalnya pesan yang sudah dibaca</li>
-            <li>akun dan langganan versi demo: cara masuk (tamu atau Google), nama panggilan yang Anda isi, dan status langganan Premium</li>
+            <li>
+              akun dan langganan versi demo: cara masuk (tamu, Google, atau email), nama panggilan yang Anda isi, dan status
+              langganan Premium
+            </li>
+            <li>
+              untuk akun email: alamat email dan <em>hash</em> kata sandi (PBKDF2-SHA-256 dengan garam acak). Kata sandi Anda
+              sendiri tidak pernah disimpan dan tidak ikut fitur cadangan
+            </li>
             <li>jadwal pengingat belajar, jika Anda menyalakannya</li>
             <li>halaman, gambar, dan rekaman yang diunduh untuk dipakai offline</li>
           </ul>
           <p>
-            Masuk dengan Google dan pembayaran Premium masih berupa <strong>mode demo</strong>: Tutur belum menghubungi Google
-            atau penyedia pembayaran, tidak ada data yang dikirim ke mana pun, dan tidak ada uang yang ditarik. Bila nanti
+            Masuk dengan Google, daftar dan masuk dengan email, dan pembayaran Premium masih berupa <strong>mode demo</strong>:
+            Tutur belum menghubungi Google, server akun, atau penyedia pembayaran, tidak ada data yang dikirim ke mana pun, dan
+            tidak ada uang yang ditarik. Akun email hanya berlaku di browser tempat Anda mendaftar. Bila nanti
             tersambung sungguhan, halaman ini akan diperbarui lebih dulu.
           </p>
           <p>
@@ -119,7 +127,7 @@ export default function PrivacyPage() {
             </a>
             .
           </p>
-          <p className="muted small">Terakhir diperbarui 2 Desember 2026.</p>
+          <p className="muted small">Terakhir diperbarui 12 Desember 2026.</p>
         </div>
       </section>
     </>

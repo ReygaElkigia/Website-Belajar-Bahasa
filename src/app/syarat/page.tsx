@@ -24,12 +24,15 @@ export default function TermsPage() {
 
       <h2>2. Akun</h2>
       <ul>
-        <li>Anda bisa memakai Tutur sebagai tamu atau masuk dengan akun Google.</li>
+        <li>Anda bisa memakai Tutur sebagai tamu, mendaftar dengan email dan kata sandi, atau masuk dengan akun Google.</li>
         <li>
           Progres tamu disimpan di perangkat yang dipakai. Menghapus data browser akan menghapus progres tersebut, kecuali
           Anda sudah membuat cadangan di halaman <Link href="/progres/">Progres</Link>.
         </li>
-        <li>Anda bertanggung jawab menjaga akses ke akun Google dan perangkat yang Anda pakai.</li>
+        <li>
+          Anda bertanggung jawab menjaga kata sandi, akses ke akun Google, dan perangkat yang Anda pakai. Pada mode demo, akun email
+          hanya tersimpan di browser tempat Anda mendaftar dan kata sandi yang lupa belum bisa dipulihkan.
+        </li>
         <li>Satu langganan Premium untuk satu orang. Akun tidak boleh dipakai bersama atau dijual kembali.</li>
       </ul>
 
