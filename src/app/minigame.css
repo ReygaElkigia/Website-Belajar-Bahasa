@@ -1,5 +1,5 @@
 /* =========================================================
-   Mini game per bahasa: Hujan Kata, Susun Kata, Kartu Memori
+   Mini game per bahasa: Hujan Kata, Susun Kata, Kartu Memori, Cocok atau Tidak
    ========================================================= */
 
 /* ---------- Pilihan game ---------- */
@@ -68,6 +68,10 @@
 
 .mg-game[data-game="memori"] .mg-game-icon {
   background: linear-gradient(160deg, #b36cff, #7c3aed);
+}
+
+.mg-game[data-game="cocok"] .mg-game-icon {
+  background: linear-gradient(160deg, #2fd08a, #0e9c6a);
 }
 
 .mg-game-text h2 {
@@ -187,11 +191,9 @@
   animation: mg-pop 260ms ease-out;
 }
 
-/* Selama main di ponsel, Ikana menyingkir agar arena tidak tertutup. */
-@media (max-width: 859px) {
-  body[data-minigame] .tuu-dock {
-    display: none;
-  }
+/* Selama main, Ikana menyingkir agar arena dan tombol jawaban tidak tertutup. */
+body[data-minigame] .tuu-dock {
+  display: none;
 }
 
 /* ---------- Hujan Kata ---------- */
@@ -319,6 +321,176 @@
   to {
     top: calc(100% - 8px);
   }
+}
+
+/* ---------- Cocok atau Tidak ---------- */
+.qm-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 20px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.qm-time[data-low] {
+  color: #e23655;
+}
+
+.qm-timer {
+  position: relative;
+  height: 12px;
+  overflow: hidden;
+  border: 2px solid var(--rule);
+  border-radius: 99px;
+  background: var(--sheet-2);
+}
+
+.qm-timer span {
+  position: absolute;
+  inset: 0;
+  background: var(--ok);
+  transform-origin: left;
+  transition: transform 100ms linear;
+}
+
+.qm-timer[data-low] span {
+  background: #ef4466;
+}
+
+.qm-card {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 6px;
+  min-height: 230px;
+  padding: 24px 16px;
+  border: 2px solid var(--stroke, var(--rule-strong));
+  border-radius: 22px;
+  background: var(--sheet);
+  box-shadow: 0 4px 0 var(--stroke, var(--rule-strong));
+  color: var(--ink);
+  font: inherit;
+  text-align: center;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+  animation: mg-pop 220ms ease-out;
+  transition:
+    transform 160ms ease-out,
+    border-color 160ms,
+    background 160ms;
+}
+
+.qm-card[data-dragging] {
+  cursor: grabbing;
+  transition: none;
+}
+
+.qm-card[data-lean="yes"],
+.qm-card[data-flash="ok"] {
+  border-color: var(--ok);
+  background: var(--ok-wash);
+}
+
+.qm-card[data-lean="no"],
+.qm-card[data-flash="bad"] {
+  border-color: #ef4466;
+  background: var(--bad-wash);
+}
+
+.qm-card[data-flash="bad"] {
+  animation: mg-shake 300ms;
+}
+
+.qm-paused {
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.qm-word {
+  font-size: clamp(28px, 8vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.qm-roman {
+  color: var(--ink-2);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.qm-eq {
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.qm-meaning {
+  padding: 6px 16px;
+  border-radius: 14px;
+  background: var(--pen-wash);
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.qm-reveal {
+  min-height: 1.5em;
+  margin: -4px 0 0;
+  text-align: center;
+}
+
+.qm-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.qm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 60px;
+  border: 2px solid var(--stroke, rgba(0, 0, 0, 0.25));
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--stroke, rgba(0, 0, 0, 0.25));
+  color: #fff;
+  font: inherit;
+  font-size: 19px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.qm-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--stroke, rgba(0, 0, 0, 0.25));
+}
+
+.qm-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.qm-btn:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.qm-no {
+  background: #e23655;
+}
+
+.qm-yes {
+  background: #0f9a6b;
+}
+
+.qm-hint {
+  margin: -4px 0 0;
+  text-align: center;
 }
 
 /* ---------- Susun Kata ---------- */
