@@ -181,6 +181,14 @@ ___ سلمى رسالة إلى أمها أمس. | كتبت {katabat} | كتب {k
 ? | شربنا الشاي في المقهى. {sharibnā ash-shāy fī al-maqhā.} | نحن شرب الشاي في المقهى. {naḥnu shariba ash-shāy fī al-maqhā.} / شربتُ نحن الشاي في المقهى. {sharibtu naḥnu ash-shāy fī al-maqhā.} | Kami minum teh di kafe. | Akhiran kata kerja harus sesuai pelaku: kami = ـنا. | sharibnā ash-shāy fī al-maqhā.
 ? | سافر أبي إلى مكة الشهر الماضي. {sāfara abī ilā makka ash-shahr al-māḍī.} | يسافر أبي إلى مكة الشهر الماضي. {yusāfiru abī ilā makka ash-shahr al-māḍī.} / سافرت أبي إلى مكة الشهر الماضي. {sāfarat abī ilā makka ash-shahr al-māḍī.} | Ayah saya bepergian ke Makkah bulan lalu. | Kejadian bulan lalu memakai lampau; pelaku laki-laki tanpa akhiran ـت. | sāfara abī ilā makka ash-shahr al-māḍī.`,
 
+    "Negasi: لا, لم, dan ليس": `
+أنا ___ أحب القهوة. | لا {lā} | لم {lam} / ليس {laysa} | Saya tidak suka kopi. | Kata kerja kini disangkal dengan لا; لم untuk lampau dan ليس untuk kalimat tanpa kata kerja. | anā lā uḥibbu al-qahwa.
+___ أشاهد التلفاز أمس. | لم {lam} | لا {lā} / لن {lan} | Saya tidak menonton televisi kemarin. | Kejadian lampau (أمس) disangkal dengan لم + kata kerja kini; لن berarti 'tidak akan'. | lam ushāhid at-tilfāz ams.
+الطلاب لم ___ واجبهم. | يكتبوا {yaktubū} | يكتبون {yaktubūna} / كتبوا {katabū} | Para murid tidak mengerjakan tugas tertulis mereka. | Setelah لم dipakai kata kerja kini bentuk majzūm, jadi akhiran ـون kehilangan nūn: يكتبوا. | aṭ-ṭullāb lam yaktubū wājibahum.
+أختي ___ في البيت الآن. | ليست {laysat} | ليس {laysa} / لا {lā} | Saudara perempuan saya tidak ada di rumah sekarang. | Kalimat tanpa kata kerja disangkal dengan ليس; subjek perempuan memakai ليست. | ukhtī laysat fī al-bayt al-ān.
+? | لم أفهم الدرس. {lam afham ad-dars.} | لم فهمت الدرس. {lam fahimtu ad-dars.} / لا فهمت الدرس. {lā fahimtu ad-dars.} | Saya tidak paham pelajarannya. | لم selalu diikuti kata kerja kini, tidak pernah kata kerja lampau. | lam afham ad-dars.
+? | لسنا من مصر. {lasnā min miṣr.} | ليس نحن من مصر. {laysa naḥnu min miṣr.} / لا نحن من مصر. {lā naḥnu min miṣr.} | Kami bukan dari Mesir. | ليس dikonjugasi menurut subjek; untuk 'kami' bentuknya لسنا. | lasnā min miṣr.`,
+
     "Masa depan dengan سـ dan سوف": `
 غدا ___ إلى المكتبة. | سأذهب {sa-adhhabu} | سذهبت {sa-dhahabtu} / سوف ذهبت {sawfa dhahabtu} | Besok saya akan pergi ke perpustakaan. | سـ dan سوف hanya dipasang pada kata kerja bentuk kini, bukan lampau. | ghadan sa-adhhabu ilā al-maktaba.
 سوف ___ جدنا يوم الأحد. | نزور {nazūru} | زرنا {zurnā} / نزورون {nazūrūna} | Kami akan mengunjungi kakek kami hari Minggu. | Setelah سوف dipakai kata kerja kini; 'kami' memakai awalan ن. | sawfa nazūru jaddanā yawm al-aḥad.

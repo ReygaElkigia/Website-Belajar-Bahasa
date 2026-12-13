@@ -655,6 +655,183 @@ memutuskan | قرر | qarrara | bentuk kamus (lampau, 'ia telah ...')
 kesempatan | فرصة | furṣa
 keputusan | قرار | qarār
 sejarah | تاريخ | tārīkh
+# B2–C2 tambahan
+# ---------- karier
+atasan | مدير | mudīr | atasan langsung: الرئيس المباشر
+karyawan | موظف | muwaẓẓaf | perempuan: موظفة
+perusahaan | شركة | sharika | jamak: شركات
+lowongan | وظيفة شاغرة | waẓīfa shāghira
+cuti | إجازة | ijāza | cuti tahunan: إجازة سنوية
+kenaikanjabatan | ترقية | tarqiya
+lembur | عمل إضافي | ʿamal iḍāfī
+keterampilan | مهارة | mahāra | jamak: مهارات
+mempekerjakan | يوظّف | yuwaẓẓif | kata dasar: وظّف
+memecat | يفصل | yafṣil | kata dasar: فصل; memecat dari pekerjaan: فصل من العمل
+# ---------- media
+wartawan | صحفي | ṣaḥafī | perempuan: صحفية
+suratkabar | صحيفة | ṣaḥīfa | juga: جريدة
+mediasosial | وسائل التواصل الاجتماعي | wasāʾil at-tawāṣul al-ijtimāʿī
+situsweb | موقع إلكتروني | mawqiʿ iliktrūnī
+hoaks | أخبار كاذبة | akhbār kādhiba | kabar burung: إشاعة
+pengikut | متابع | mutābiʿ | jamak: متابعون
+algoritma | خوارزمية | khawārizmiyya
+siaran | بث | bathth | siaran langsung: بث مباشر
+mengunggah | يرفع | yarfaʿ | kata dasar: رفع
+berlangganan | يشترك | yashtarik | kata dasar: اشترك; berlangganan ... = يشترك في
+# ---------- lingkungan
+pemanasanglobal | الاحتباس الحراري | al-iḥtibās al-ḥarārī
+emisi | انبعاثات الكربون | inbiʿāthāt al-karbūn
+kekeringan | جفاف | jafāf
+penggundulanhutan | إزالة الغابات | izālat al-ghābāt
+satwaliar | الحيوانات البرية | al-ḥayawānāt al-barriyya
+sumberdaya | الموارد الطبيعية | al-mawārid aṭ-ṭabīʿiyya
+masyarakat | مجتمع | mujtamaʿ
+kemiskinan | فقر | faqr
+mencemari | يلوّث | yulawwith | kata dasar: لوّث
+mengurangi | يقلّل | yuqallil | kata dasar: قلّل; juga: يخفّض
+# ---------- diskusi
+misalnya | على سبيل المثال | ʿalā sabīl al-mithāl | singkat: مثلا
+sehingga | بحيث | bi-ḥaythu | juga: مما أدى إلى (yang menyebabkan)
+dengankatalain | بعبارة أخرى | bi-ʿibāra ukhrā
+singkatnya | باختصار | bi-ikhtiṣār
+argumen | حجة | ḥujja | jamak: حجج
+fakta | حقيقة | ḥaqīqa | jamak: حقائق
+kelebihan | ميزة | mīza | jamak: مزايا
+kekurangan | عيب | ʿayb | juga: نقطة ضعف
+berdebat | يتجادل | yatajādal | kata dasar: تجادل
+meyakinkan | يقنع | yuqniʿ | kata dasar: أقنع
+# ---------- ekonomi
+utang | دين | dayn | jamak: ديون
+pinjaman | قرض | qarḍ | jamak: قروض
+sukubunga | سعر الفائدة | siʿr al-fāʾida
+saham | سهم | sahm | jamak: أسهم
+pengangguran | بطالة | baṭāla
+anggaran | ميزانية | mīzāniyya
+ekspor | تصدير | taṣdīr | barang ekspor: صادرات
+impor | استيراد | istīrād | barang impor: واردات
+pendapatan | دخل | dakhl | pendapatan negara/perusahaan: إيرادات
+modal | رأس المال | raʾs al-māl
+# ---------- ilmu
+ilmuwan | عالم | ʿālim | jamak: علماء
+laboratorium | مختبر | mukhtabar
+jurnal | مجلة علمية | majalla ʿilmiyya
+variabel | متغير | mutaghayyir
+sampel | عينة | ʿayyina
+tesis | رسالة جامعية | risāla jāmiʿiyya | tesis magister: رسالة ماجستير
+statistik | إحصاء | iḥṣāʾ | data statistik: إحصاءات
+penemuan | اكتشاف | iktishāf | penemuan alat: اختراع
+mengamati | يلاحظ | yulāḥiẓ | kata dasar: لاحظ
+mengukur | يقيس | yaqīs | kata dasar: قاس
+# ---------- hukum
+hakim | قاضٍ | qāḍin | dengan al-: القاضي (al-qāḍī)
+pengacara | محامٍ | muḥāmin | dengan al-: المحامي (al-muḥāmī)
+parlemen | برلمان | barlamān | juga: مجلس النواب
+menteri | وزير | wazīr | jamak: وزراء
+presiden | رئيس | raʾīs | presiden negara: رئيس الدولة
+konstitusi | دستور | dustūr
+partaipolitik | حزب سياسي | ḥizb siyāsī | jamak: أحزاب سياسية
+kejahatan | جريمة | jarīma | jamak: جرائم
+melanggar | يخالف | yukhālif | kata dasar: خالف; melanggar hukum: يخالف القانون
+menuntut | يقاضي | yuqāḍī | kata dasar: قاضى; juga: يرفع دعوى على
+# ---------- budaya
+seniman | فنان | fannān | perempuan: فنانة
+lukisan | لوحة | lawḥa
+patung | تمثال | timthāl | jamak: تماثيل
+novel | رواية | riwāya
+puisi | شعر | shiʿr | sebuah puisi: قصيدة
+teater | مسرح | masraḥ
+festival | مهرجان | mahrajān
+adatistiadat | عادات وتقاليد | ʿādāt wa-taqālīd
+upacara | احتفال | iḥtifāl | upacara resmi: مراسم
+menciptakan | يبتكر | yabtakir | kata dasar: ابتكر; juga: يبدع
+# ---------- medis
+dokterspesialis | طبيب أخصائي | ṭabīb akhiṣṣāʾī
+infeksi | عدوى | ʿadwā
+tekanandarah | ضغط الدم | ḍaghṭ ad-dam
+suntikan | حقنة | ḥuqna
+efeksamping | آثار جانبية | āthār jānibiyya
+dosis | جرعة | jurʿa
+rawatinap | الإقامة في المستشفى | al-iqāma fī al-mustashfā | pasien rawat inap: مريض داخلي
+pemeriksaan | فحص | faḥṣ | pemeriksaan medis: فحص طبي
+kronis | مزمن | muzmin | penyakit kronis: مرض مزمن
+meresepkan | يصف | yaṣif | kata dasar: وصف; يصف دواء = meresepkan obat
+# ---------- teknologi
+perangkatkeras | عتاد | ʿatād | juga: المكونات المادية
+kodeprogram | شيفرة برمجية | shīfra barmajiyya | santai: كود
+enkripsi | تشفير | tashfīr
+peretas | مخترق | mukhtariq | juga: هاكر
+viruskomputer | فيروس حاسوبي | fayrūs ḥāsūbī
+antarmuka | واجهة | wājiha | antarmuka pengguna: واجهة المستخدم
+pengguna | مستخدم | mustakhdim
+koneksi | اتصال | ittiṣāl | koneksi internet: الاتصال بالإنترنت
+menginstal | يثبّت | yuthabbit | kata dasar: ثبّت
+masukakun | يسجّل الدخول | yusajjil ad-dukhūl | kata dasar: سجّل الدخول
+# ---------- pariwisata
+wisatawan | سائح | sāʾiḥ | jamak: سياح
+objekwisata | معلم سياحي | maʿlam siyāḥī | jamak: معالم سياحية
+akomodasi | إقامة | iqāma | juga: سكن
+layanankamar | خدمة الغرف | khidmat al-ghuraf
+biroperjalanan | وكالة سفر | wakālat safar
+kunjungan | زيارة | ziyāra
+musimramai | موسم الذروة | mawsim adh-dhurwa
+pengembaliandana | استرداد المبلغ | istirdād al-mablagh
+melayani | يخدم | yakhdum | kata dasar: خدم
+menyambut | يستقبل | yastaqbil | kata dasar: استقبل; juga: يرحّب بـ
+# ---------- pemasaran
+kampanye | حملة إعلانية | ḥamla iʿlāniyya
+konsumen | مستهلك | mustahlik
+pesaing | منافس | munāfis
+survei | استطلاع | istiṭlāʿ | survei pendapat: استطلاع رأي
+kualitas | جودة | jawda
+garansi | ضمان | ḍamān
+logo | شعار | shiʿār
+penawaran | عرض | ʿarḍ | penawaran dan permintaan: العرض والطلب
+permintaan | طلب | ṭalab
+meluncurkan | يطلق | yuṭliq | kata dasar: أطلق
+# ---------- abstrak
+kebenaran | الحق | al-ḥaqq | juga: الحقيقة
+kebahagiaan | سعادة | saʿāda
+moralitas | الأخلاق | al-akhlāq
+takdir | القدر | al-qadar
+martabat | كرامة | karāma
+ketidakpastian | عدم اليقين | ʿadam al-yaqīn
+kesetaraan | المساواة | al-musāwā
+kemanusiaan | الإنسانية | al-insāniyya
+keindahan | جمال | jamāl
+kehendakbebas | الإرادة الحرة | al-irāda al-ḥurra
+# ---------- formal
+atasperhatian | شاكرين لكم حسن تعاونكم | shākirīn lakum ḥusn taʿāwunikum | harfiah: berterima kasih atas kerja sama Anda; juga: ولكم جزيل الشكر
+denganini | نحيطكم علما بأن | nuḥīṭukum ʿilman bi-anna | 'dengan ini kami beritahukan bahwa'; juga: بموجب هذا
+yangterhormat | حضرة | ḥaḍrat | pola: حضرة السيد ... المحترم
+hormatsaya | المخلص | al-mukhliṣ | sebelum nama di akhir surat; perempuan: المخلصة
+notulen | محضر الاجتماع | maḥḍar al-ijtimāʿ
+agenda | جدول الأعمال | jadwal al-aʿmāl
+permohonan | طلب رسمي | ṭalab rasmī | mengajukan permohonan: يقدّم طلبا
+pernyataan | بيان رسمي | bayān rasmī
+menyetujui | يوافق على | yuwāfiq ʿalā | kata dasar: وافق
+menyampaikan | يبلّغ | yuballigh | kata dasar: بلّغ; menyampaikan terima kasih: نتقدم بالشكر
+# ---------- wacana
+menafsirkan | يفسّر | yufassir | kata dasar: فسّر
+mengkritik | ينتقد | yantaqid | kata dasar: انتقد
+meringkas | يلخّص | yulakhkhiṣ | kata dasar: لخّص
+premis | مقدمة منطقية | muqaddima manṭiqiyya
+kontradiksi | تناقض | tanāquḍ
+ambiguitas | غموض | ghumūḍ | makna ganda: التباس
+narasi | سرد | sard
+klaim | ادعاء | iddiʿāʾ
+subjektif | ذاتي | dhātī
+objektif | موضوعي | mawḍūʿī
+# ---------- kiasan
+metafora | استعارة | istiʿāra
+simbol | رمز | ramz | jamak: رموز
+hiperbola | مبالغة | mubālagha
+idiom | تعبير اصطلاحي | taʿbīr iṣṭilāḥī
+tekateki | لغز | lughz | jamak: ألغاز
+permainankata | تلاعب بالألفاظ | talāʿub bi-l-alfāẓ | istilah balaghah: جناس
+konotasi | دلالة ضمنية | dalāla ḍimniyya
+dongeng | حكاية خرافية | ḥikāya khurāfiyya
+fabel | حكاية على لسان الحيوان | ḥikāya ʿalā lisān al-ḥayawān
+puitis | شاعري | shāʿirī
 `,
   phrases: `
 s1 | كيف حالك؟ | kayfa ḥāluk?

@@ -106,6 +106,24 @@ function shuffle<T>(a: T[]): T[] {
 
 const sample = <T,>(a: T[], n: number) => shuffle(a).slice(0, n);
 
+/**
+ * Kata untuk soal pasangkan: tanpa dua kata yang tulisannya atau artinya sama
+ * (mis. 发现 = temuan dan penemuan), agar setiap pasangan hanya punya satu jawaban.
+ */
+function matchSet(list: Item[], n = 5) {
+  const words = new Set<string>();
+  const meanings = new Set<string>();
+  const out: Item[] = [];
+  for (const it of list) {
+    if (words.has(it.word) || meanings.has(it.meaning)) continue;
+    words.add(it.word);
+    meanings.add(it.meaning);
+    out.push(it);
+    if (out.length === n) break;
+  }
+  return out;
+}
+
 function options(item: Item, pool: Item[], n = 4) {
   const others = pool.filter((p) => p.id !== item.id && p.meaning !== item.meaning && p.word !== item.word);
   return shuffle([item, ...sample(others, n - 1)]);
@@ -118,11 +136,14 @@ function options(item: Item, pool: Item[], n = 4) {
 function picOptions(item: Item, pool: Item[], near: Item[] = []): Item[] | null {
   if (!item.pic) return null;
   const used = new Set([item.pic]);
+  // Kata yang tulisannya sama (mis. 发现 = temuan dan penemuan) tidak boleh muncul dua kali.
+  const words = new Set([item.word]);
   const picked: Item[] = [];
   // Pengecoh dari unit yang sama didahulukan, baru dari unit lain.
   for (const p of [...shuffle(near), ...shuffle(pool)]) {
-    if (!p.pic || used.has(p.pic) || p.id === item.id || p.meaning === item.meaning || p.word === item.word) continue;
+    if (!p.pic || used.has(p.pic) || words.has(p.word) || p.id === item.id || p.meaning === item.meaning) continue;
     used.add(p.pic);
+    words.add(p.word);
     picked.push(p);
     if (picked.length === 2) return shuffle([item, ...picked]);
   }
@@ -284,7 +305,7 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     // Menyusun frasa dari kata yang baru dikenalkan, diselingi soal lain.
     const builds = phraseBuilds(fresh, locale);
     if (builds[0]) ex.push(builds[0]);
-    ex.push({ type: "match", items: sample([...fresh, ...review], Math.min(5, fresh.length + review.length)) });
+    ex.push({ type: "match", items: matchSet(shuffle([...fresh, ...review])) });
     if (builds[1]) ex.push(builds[1]);
     ex.push({ type: "type", item: sample(fresh, 1)[0] });
     if (fresh.length > 3) ex.push({ type: "meaning", item: mix[3], options: options(mix[3], pool) });
@@ -300,7 +321,7 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     }
     for (const p of sample(phrases, Math.min(2, phrases.length))) ex.push(buildExercise(p, "to-target", locale, phrasePool));
     ex.push({ type: "listen", item: sample(phrases, 1)[0], options: options(sample(phrases, 1)[0], phrasePool.length >= 4 ? phrasePool : pool) });
-    ex.push({ type: "match", items: sample(words, Math.min(5, words.length)) });
+    ex.push({ type: "match", items: matchSet(shuffle(words)) });
     return interleave(ex);
   }
 
@@ -311,7 +332,7 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   ex.push({ type: "word", item: ws[0], options: options(ws[0], pool) });
   ex.push({ type: "listen", item: ws[1], options: options(ws[1], pool) });
   ex.push({ type: "type", item: ws[2] });
-  ex.push({ type: "match", items: ws.slice(3, 8) });
+  ex.push({ type: "match", items: matchSet(ws.slice(3)) });
   if (ps[0]) ex.push(buildExercise(ps[0], "to-target", locale, phrasePool));
   ex.push({ type: "type", item: ws[4] ?? ws[0] });
   if (ps[1]) ex.push(buildExercise(ps[1], "to-id", locale, phrasePool));
@@ -331,7 +352,7 @@ export function buildPractice(items: Item[], locale: string, canSpeak: boolean):
   ws.slice(0, 3).forEach((w, i) =>
     ex.push(i === 0 ? pictureChoice("meaning", w, items) : i === 1 ? { type: "listen", item: w, options: options(w, items) } : { type: "meaning", item: w, options: options(w, items) }),
   );
-  if (ws.length >= 4) ex.push({ type: "match", items: ws.slice(3, 8) });
+  if (ws.length >= 4) ex.push({ type: "match", items: matchSet(ws.slice(3)) });
   if (ws[0]) ex.push({ type: "type", item: ws[0] });
   for (const p of ps) ex.push(buildExercise(p, "to-id", locale, items.filter((i) => i.kind === "phrase")));
   if (canSpeak && ws[1]) ex.push({ type: "speak", item: ws[1] });

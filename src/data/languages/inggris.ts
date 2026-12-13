@@ -655,6 +655,167 @@ memutuskan | to decide
 kesempatan | opportunity
 keputusan | decision
 sejarah | history
+# ---------- B2–C2 tambahan
+atasan | boss | | resmi: supervisor, manager
+karyawan | employee
+perusahaan | company | | juga: firm
+lowongan | job vacancy | | AmE: job opening
+cuti | leave | | cuti tahunan = annual leave; AmE juga: time off
+kenaikanjabatan | promotion | | get a promotion = naik jabatan
+lembur | overtime | | work overtime = lembur
+keterampilan | skill
+mempekerjakan | to hire | | resmi: to employ
+memecat | to fire | | resmi: to dismiss; BrE santai: to sack
+wartawan | journalist | | juga: reporter
+suratkabar | newspaper
+mediasosial | social media
+situsweb | website
+hoaks | fake news | | satu berita bohong: a hoax
+pengikut | follower
+algoritma | algorithm
+siaran | broadcast | | siaran langsung = live broadcast
+mengunggah | to upload | | unggah ke media sosial: to post
+berlangganan | to subscribe | | subscribe to = berlangganan …
+pemanasanglobal | global warming
+emisi | carbon emissions
+kekeringan | drought
+penggundulanhutan | deforestation
+satwaliar | wildlife
+sumberdaya | natural resources
+masyarakat | society | | komunitas: community
+kemiskinan | poverty
+mencemari | to pollute
+mengurangi | to reduce | | juga: to cut down on
+misalnya | for example | | juga: for instance
+sehingga | so | | di tengah kalimat: …, so …; resmi: as a result
+dengankatalain | in other words
+singkatnya | in short | | juga: in a nutshell
+argumen | argument
+fakta | fact
+kelebihan | advantage | | juga: strength
+kekurangan | disadvantage | | kelemahan: weakness, drawback
+berdebat | to argue | | debat resmi: to debate
+meyakinkan | to convince | | juga: to persuade
+utang | debt | | huruf b tidak dibaca
+pinjaman | loan
+sukubunga | interest rate
+saham | share | | AmE: stock
+pengangguran | unemployment | | penganggur: unemployed
+anggaran | budget
+ekspor | export
+impor | import
+pendapatan | income | | pendapatan perusahaan: revenue
+modal | capital
+ilmuwan | scientist
+laboratorium | laboratory | | singkat: lab
+jurnal | scientific journal | | juga: academic journal
+variabel | variable
+sampel | sample
+tesis | thesis | | jamak: theses; disertasi S3: dissertation
+statistik | statistics
+penemuan | discovery | | ciptaan baru: invention
+mengamati | to observe
+mengukur | to measure
+hakim | judge
+pengacara | lawyer | | AmE juga: attorney
+parlemen | parliament | | AS: Congress
+menteri | minister | | AS: secretary
+presiden | president
+konstitusi | constitution
+partaipolitik | political party
+kejahatan | crime
+melanggar | to break (the law) | | resmi: to violate
+menuntut | to sue | | menuntut pidana: to prosecute
+seniman | artist
+lukisan | painting
+patung | sculpture | | patung sosok: statue
+novel | novel
+puisi | poetry | | satu puisi: a poem
+teater | theatre / theater
+festival | festival
+adatistiadat | customs | | juga: traditions; bea cukai juga disebut customs
+upacara | ceremony
+menciptakan | to create
+dokterspesialis | specialist
+infeksi | infection
+tekanandarah | blood pressure
+suntikan | injection | | santai: shot (AmE), jab (BrE)
+efeksamping | side effect
+dosis | dose | | juga: dosage
+rawatinap | inpatient care | | dirawat inap = be hospitalized
+pemeriksaan | medical examination | | juga: check-up
+kronis | chronic
+meresepkan | to prescribe
+perangkatkeras | hardware
+kodeprogram | code | | kode sumber: source code
+enkripsi | encryption
+peretas | hacker
+viruskomputer | computer virus
+antarmuka | interface | | antarmuka pengguna: user interface
+pengguna | user
+koneksi | connection
+menginstal | to install
+masukakun | to log in | | juga: to sign in
+wisatawan | tourist
+objekwisata | tourist attraction
+akomodasi | accommodation | | AmE: accommodations
+layanankamar | room service
+biroperjalanan | travel agency
+kunjungan | visit
+musimramai | peak season | | juga: high season
+pengembaliandana | refund
+melayani | to serve
+menyambut | to welcome | | juga: to greet
+kampanye | campaign | | kampanye iklan: advertising campaign
+konsumen | consumer
+pesaing | competitor
+survei | survey
+kualitas | quality
+garansi | warranty | | juga: guarantee
+logo | logo
+penawaran | supply | | penawaran dan permintaan: supply and demand; penawaran harga/promo: offer
+permintaan | demand
+meluncurkan | to launch
+kebenaran | truth
+kebahagiaan | happiness
+moralitas | morality
+takdir | fate | | juga: destiny
+martabat | dignity
+ketidakpastian | uncertainty
+kesetaraan | equality
+kemanusiaan | humanity
+keindahan | beauty
+kehendakbebas | free will
+atasperhatian | Thank you for your consideration | | juga: Thank you for your attention to this matter
+denganini | hereby | | I hereby declare… = Dengan ini saya menyatakan…
+yangterhormat | Dear | | pembuka surat: Dear Mr/Ms …; pejabat tinggi: The Honourable
+hormatsaya | Yours sincerely | | penutup bila nama penerima diketahui; AmE: Sincerely
+notulen | minutes | | the minutes of the meeting = notulen rapat
+agenda | agenda
+permohonan | application | | permintaan resmi: request
+pernyataan | official statement
+menyetujui | to approve | | setuju dengan pendapat: to agree with
+menyampaikan | to convey | | menyampaikan terima kasih: to express
+menafsirkan | to interpret
+mengkritik | to criticize | | BrE: criticise
+meringkas | to summarize | | BrE: summarise
+premis | premise
+kontradiksi | contradiction
+ambiguitas | ambiguity
+narasi | narrative
+klaim | claim
+subjektif | subjective
+objektif | objective
+metafora | metaphor
+simbol | symbol
+hiperbola | hyperbole
+idiom | idiom
+tekateki | riddle | | juga: puzzle
+permainankata | pun | | juga: wordplay
+konotasi | connotation
+dongeng | fairy tale | | cerita rakyat: folk tale
+fabel | fable
+puitis | poetic
 `,
   phrases: `
 s1 | How are you?

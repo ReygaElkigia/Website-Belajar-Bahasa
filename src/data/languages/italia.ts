@@ -655,6 +655,167 @@ memutuskan | decidere
 kesempatan | l'occasione
 keputusan | la decisione
 sejarah | la storia
+# ---------- B2–C2 tambahan
+atasan | il capo | | resmi: il superiore
+karyawan | il dipendente | | perempuan: la dipendente; pegawai kantor: l'impiegato
+perusahaan | l'azienda | | juga: la ditta, la società
+lowongan | l'offerta di lavoro | | juga: il posto vacante
+cuti | le ferie | | cuti resmi (sakit, melahirkan): il congedo
+kenaikanjabatan | la promozione | | naik jabatan: essere promosso
+lembur | gli straordinari | | lembur = fare gli straordinari
+keterampilan | la competenza | | juga: l'abilità
+mempekerjakan | assumere | | lampau: ho assunto
+memecat | licenziare
+wartawan | il giornalista | | perempuan: la giornalista
+suratkabar | il giornale | | harian: il quotidiano
+mediasosial | i social media | | santai: i social
+situsweb | il sito web | | juga: il sito internet
+hoaks | la notizia falsa | | santai: la bufala; juga: la fake news
+pengikut | il follower | | jamak: i follower
+algoritma | l'algoritmo
+siaran | la trasmissione | | siaran langsung: la diretta
+mengunggah | caricare | | mengunggah ke media sosial: pubblicare, postare
+berlangganan | abbonarsi | | abbonarsi a …; kanal video: iscriversi
+pemanasanglobal | il riscaldamento globale
+emisi | le emissioni di carbonio | | juga: le emissioni di CO2
+kekeringan | la siccità
+penggundulanhutan | la deforestazione
+satwaliar | la fauna selvatica
+sumberdaya | le risorse naturali
+masyarakat | la società | | komunitas: la comunità
+kemiskinan | la povertà
+mencemari | inquinare
+mengurangi | ridurre | | lampau: ho ridotto
+misalnya | per esempio | | juga: ad esempio
+sehingga | per cui | | juga: cosicché; resmi: di conseguenza
+dengankatalain | in altre parole
+singkatnya | in breve | | santai: insomma
+argumen | l'argomentazione | | l'argomento lebih sering berarti topik
+fakta | il fatto
+kelebihan | il vantaggio | | sifat baik: il pregio
+kekurangan | lo svantaggio | | kelemahan: il punto debole, il difetto
+berdebat | discutere | | debat resmi: dibattere
+meyakinkan | convincere
+utang | il debito
+pinjaman | il prestito | | KPR: il mutuo
+sukubunga | il tasso d'interesse
+saham | l'azione | | jamak: le azioni
+pengangguran | la disoccupazione | | penganggur: il disoccupato
+anggaran | il bilancio | | juga: il budget
+ekspor | l'esportazione
+impor | l'importazione
+pendapatan | il reddito | | pendapatan perusahaan: il fatturato
+modal | il capitale
+ilmuwan | lo scienziato | | perempuan: la scienziata
+laboratorium | il laboratorio
+jurnal | la rivista scientifica
+variabel | la variabile
+sampel | il campione
+tesis | la tesi | | skripsi: la tesi di laurea
+statistik | la statistica | | data statistik: le statistiche
+penemuan | la scoperta | | ciptaan baru: l'invenzione
+mengamati | osservare
+mengukur | misurare
+hakim | il giudice
+pengacara | l'avvocato | | perempuan: l'avvocata
+parlemen | il parlamento
+menteri | il ministro | | perempuan: la ministra
+presiden | il presidente | | perempuan: la presidente
+konstitusi | la costituzione
+partaipolitik | il partito politico
+kejahatan | il crimine | | tindak pidana: il reato
+melanggar | violare | | violare la legge = melanggar hukum
+menuntut | fare causa | | fare causa a qualcuno; resmi: citare in giudizio
+seniman | l'artista | | laki-laki dan perempuan sama
+lukisan | il dipinto | | juga: il quadro
+patung | la scultura | | patung sosok: la statua
+novel | il romanzo
+puisi | la poesia
+teater | il teatro
+festival | il festival
+adatistiadat | le usanze | | juga: i costumi, le tradizioni
+upacara | la cerimonia
+menciptakan | creare
+dokterspesialis | lo specialista | | juga: il medico specialista
+infeksi | l'infezione
+tekanandarah | la pressione sanguigna | | santai: la pressione
+suntikan | l'iniezione | | santai: la puntura
+efeksamping | l'effetto collaterale
+dosis | la dose
+rawatinap | il ricovero | | dirawat inap: essere ricoverato
+pemeriksaan | la visita medica | | pemeriksaan rutin: il controllo
+kronis | cronico
+meresepkan | prescrivere
+perangkatkeras | l'hardware
+kodeprogram | il codice | | kode sumber: il codice sorgente
+enkripsi | la crittografia | | juga: la cifratura
+peretas | l'hacker
+viruskomputer | il virus informatico
+antarmuka | l'interfaccia | | antarmuka pengguna: l'interfaccia utente
+pengguna | l'utente
+koneksi | la connessione
+menginstal | installare
+masukakun | accedere | | juga: fare il login
+wisatawan | il turista | | perempuan: la turista
+objekwisata | l'attrazione turistica
+akomodasi | l'alloggio | | juga: la sistemazione
+layanankamar | il servizio in camera
+biroperjalanan | l'agenzia di viaggi
+kunjungan | la visita
+musimramai | l'alta stagione
+pengembaliandana | il rimborso
+melayani | servire
+menyambut | accogliere
+kampanye | la campagna pubblicitaria
+konsumen | il consumatore | | perempuan: la consumatrice
+pesaing | il concorrente
+survei | il sondaggio | | juga: l'indagine
+kualitas | la qualità
+garansi | la garanzia
+logo | il logo
+penawaran | l'offerta | | penawaran dan permintaan (ekonomi): la domanda e l'offerta
+permintaan | la domanda
+meluncurkan | lanciare
+kebenaran | la verità
+kebahagiaan | la felicità
+moralitas | la moralità
+takdir | il destino
+martabat | la dignità
+ketidakpastian | l'incertezza
+kesetaraan | l'uguaglianza
+kemanusiaan | l'umanità
+keindahan | la bellezza
+kehendakbebas | il libero arbitrio
+atasperhatian | La ringraziamo per la cortese attenzione | | kepada perusahaan: Vi ringraziamo per la cortese attenzione
+denganini | con la presente | | Con la presente Le comunico… = Dengan ini saya memberitahukan…
+yangterhormat | Egregio | | Egregio Signor Rossi; perempuan: Gentile Signora …; perusahaan: Spettabile
+hormatsaya | Cordiali saluti | | lebih resmi: Distinti saluti
+notulen | il verbale | | il verbale della riunione = notulen rapat
+agenda | l'ordine del giorno
+permohonan | la richiesta | | permohonan tertulis resmi: la domanda, l'istanza
+pernyataan | la dichiarazione ufficiale | | siaran pers: il comunicato stampa
+menyetujui | approvare | | setuju dengan pendapat: essere d'accordo
+menyampaikan | comunicare | | menyampaikan salam/terima kasih: porgere
+menafsirkan | interpretare
+mengkritik | criticare
+meringkas | riassumere
+premis | la premessa
+kontradiksi | la contraddizione
+ambiguitas | l'ambiguità
+narasi | la narrazione
+klaim | l'affermazione | | tuntutan hak: la rivendicazione
+subjektif | soggettivo
+objektif | oggettivo
+metafora | la metafora
+simbol | il simbolo
+hiperbola | l'iperbole
+idiom | l'espressione idiomatica | | juga: il modo di dire
+tekateki | l'indovinello
+permainankata | il gioco di parole
+konotasi | la connotazione
+dongeng | la fiaba
+fabel | la favola
+puitis | poetico
 `,
   phrases: `
 s1 | Come stai?

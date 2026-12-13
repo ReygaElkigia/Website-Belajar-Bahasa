@@ -117,6 +117,14 @@ const data: DrillFile = {
 ? | मैंने चाय पी। {maiṃne chāy pī.} | मैं चाय पी। {maiṃ chāy pī.} / मैंने चाय पिया। {maiṃne chāy piyā.} | Saya minum teh. | पीना transitif: subjek memakai ने, dan kata kerja ikut चाय yang feminin. | maiṃne chāy pī.
 ? | लड़की ने पत्र लिखा। {laṛkī ne patra likhā.} | लड़की ने पत्र लिखी। {laṛkī ne patra likhī.} / लड़की पत्र लिखी। {laṛkī patra likhī.} | Anak perempuan itu menulis surat. | Dengan ने, kata kerja mengikuti objek पत्र (maskulin), bukan subjek perempuan. | laṛkī ne patra likhā.`,
 
+    "Kebiasaan dan latar masa lalu: करता था, कर रहा था": `
+बचपन में राहुल हर गर्मी में नानी के घर ___ था। | जाता {jātā} | जाती {jātī} / गया {gayā} | Waktu kecil, Rahul pergi ke rumah nenek setiap musim panas. | Kebiasaan di masa lalu: batang kata + -tā + था; Rahul laki-laki, jadi जाता. | bachpan meṃ Rāhul har garmī meṃ nānī ke ghar jātā thā.
+मेरी माँ पहले स्कूल में ___ थीं। | पढ़ाती {paṛhātī} | पढ़ाता {paṛhātā} / पढ़ाते {paṛhāte} | Dulu ibu saya mengajar di sekolah. | Subjek perempuan memakai -tī; untuk ibu dipakai bentuk hormat थीं, tetapi partisipnya tetap -tī. | merī māṃ pahle skūl meṃ paṛhātī thīṃ.
+जब मैं घर पहुँचा, बच्चे टीवी देख ___ थे। | रहे {rahe} | रहा {rahā} / रही {rahī} | Ketika saya tiba di rumah, anak-anak sedang menonton TV. | Kegiatan yang sedang berlangsung di masa lalu: batang kata + रहे थे untuk subjek jamak. | jab maiṃ ghar pahuṃchā, bachche ṭīvī dekh rahe the.
+पहले हम गाँव में ___ थे। | रहते {rahte} | रहता {rahtā} / रहती {rahtī} | Dulu kami tinggal di desa. | हम jamak, jadi partisipnya berakhiran -te dan kata bantunya थे. | pahle ham gāṃv meṃ rahte the.
+? | वह हर दिन चाय पीता था। {vah har din chāy pītā thā.} | उसने हर दिन चाय पीता था। {usne har din chāy pītā thā.} / वह हर दिन चाय पीती था। {vah har din chāy pītī thā.} | Dulu dia (lk) minum teh setiap hari. | Bentuk kebiasaan lampau tidak memakai ने, dan partisip serta था sama-sama mengikuti subjek. | vah har din chāy pītā thā.
+? | सीता खाना बना रही थी। {Sītā khānā banā rahī thī.} | सीता खाना बना रहा थी। {Sītā khānā banā rahā thī.} / सीता ने खाना बना रही थी। {Sītā ne khānā banā rahī thī.} | Sita sedang memasak (saat itu). | रही dan थी sama-sama feminin, dan bentuk sedang berlangsung tidak memakai ने. | Sītā khānā banā rahī thī.`,
+
     "Masa depan: -ūṃgā dan -egā": `
 मैं कल दिल्ली ___। | जाऊँगा {jāūṃgā} | जाएगा {jāegā} / जाऊँगी {jāūṃgī} | Saya (lk) akan pergi ke Delhi besok. | मैं laki-laki memakai akhiran -ūṃgā. | maiṃ kal Dillī jāūṃgā.
 वह शाम को फ़ोन ___। | करेगी {karegī} | करेगा {karegā} / करूँगी {karūṃgī} | Dia (pr) akan menelepon nanti sore. | Dia perempuan, jadi akhiran -egā berubah menjadi -egī. | vah shām ko fon karegī.

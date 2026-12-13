@@ -655,6 +655,167 @@ memutuskan | decidir
 kesempatan | la oportunidad
 keputusan | la decisión
 sejarah | la historia
+# B2–C2 tambahan
+atasan | el jefe | | perempuan: la jefa; resmi: el superior
+karyawan | el empleado | | perempuan: la empleada
+perusahaan | la empresa
+lowongan | la oferta de empleo | | juga: la vacante
+cuti | el permiso | | cuti tahunan: las vacaciones; cuti sakit: la baja
+kenaikanjabatan | el ascenso
+lembur | las horas extra
+keterampilan | la habilidad | | juga: la competencia
+mempekerjakan | contratar
+memecat | despedir
+wartawan | el periodista | | perempuan: la periodista
+suratkabar | el periódico | | juga: el diario
+mediasosial | las redes sociales
+situsweb | el sitio web | | juga: la página web
+hoaks | la noticia falsa | | Spanyol santai: el bulo
+pengikut | el seguidor | | perempuan: la seguidora
+algoritma | el algoritmo
+siaran | la emisión | | juga: la transmisión
+mengunggah | subir | | subir una foto = mengunggah foto
+berlangganan | suscribirse | | suscribirse a … = berlangganan …
+pemanasanglobal | el calentamiento global
+emisi | las emisiones de carbono
+kekeringan | la sequía
+penggundulanhutan | la deforestación
+satwaliar | la fauna salvaje | | juga: la vida silvestre
+sumberdaya | los recursos naturales
+masyarakat | la sociedad
+kemiskinan | la pobreza
+mencemari | contaminar
+mengurangi | reducir
+misalnya | por ejemplo
+sehingga | de modo que | | juga: así que
+dengankatalain | es decir | | juga: en otras palabras
+singkatnya | en resumen | | juga: en pocas palabras
+argumen | el argumento
+fakta | el hecho
+kelebihan | la ventaja | | juga: el punto fuerte
+kekurangan | la desventaja | | kelemahan: el punto débil
+berdebat | debatir | | juga: discutir
+meyakinkan | convencer
+utang | la deuda
+pinjaman | el préstamo
+sukubunga | el tipo de interés | | Amerika Latin: la tasa de interés
+saham | la acción | | bursa saham: la bolsa
+pengangguran | el desempleo | | Spanyol: el paro
+anggaran | el presupuesto
+ekspor | la exportación
+impor | la importación
+pendapatan | los ingresos
+modal | el capital
+ilmuwan | el científico | | perempuan: la científica
+laboratorium | el laboratorio
+jurnal | la revista científica
+variabel | la variable
+sampel | la muestra
+tesis | la tesis | | skripsi: el trabajo de fin de grado
+statistik | la estadística
+penemuan | el descubrimiento | | penemuan alat: el invento
+mengamati | observar
+mengukur | medir
+hakim | el juez | | perempuan: la jueza
+pengacara | el abogado | | perempuan: la abogada
+parlemen | el parlamento
+menteri | el ministro | | perempuan: la ministra
+presiden | el presidente | | perempuan: la presidenta
+konstitusi | la constitución
+partaipolitik | el partido político
+kejahatan | el delito | | kejahatan berat: el crimen
+melanggar | infringir | | infringir la ley = melanggar hukum
+menuntut | demandar | | demandar a alguien = menuntut seseorang
+seniman | el artista | | perempuan: la artista
+lukisan | el cuadro | | seni lukis: la pintura
+patung | la escultura | | juga: la estatua
+novel | la novela
+puisi | el poema | | puisi sebagai seni: la poesía
+teater | el teatro
+festival | el festival
+adatistiadat | las costumbres
+upacara | la ceremonia
+menciptakan | crear
+dokterspesialis | el especialista | | juga: el médico especialista
+infeksi | la infección
+tekanandarah | la presión arterial | | juga: la tensión arterial
+suntikan | la inyección
+efeksamping | los efectos secundarios
+dosis | la dosis
+rawatinap | la hospitalización
+pemeriksaan | el examen médico | | juga: el chequeo
+kronis | crónico
+meresepkan | recetar
+perangkatkeras | el hardware
+kodeprogram | el código | | kode sumber: el código fuente
+enkripsi | el cifrado | | juga: la encriptación
+peretas | el pirata informático | | juga: el hacker
+viruskomputer | el virus informático
+antarmuka | la interfaz
+pengguna | el usuario | | perempuan: la usuaria
+koneksi | la conexión
+menginstal | instalar
+masukakun | iniciar sesión | | keluar: cerrar sesión
+wisatawan | el turista | | perempuan: la turista
+objekwisata | el lugar turístico | | juga: la atracción turística
+akomodasi | el alojamiento
+layanankamar | el servicio de habitaciones
+biroperjalanan | la agencia de viajes
+kunjungan | la visita
+musimramai | la temporada alta | | musim sepi: la temporada baja
+pengembaliandana | el reembolso
+melayani | atender | | atender a los clientes = melayani pelanggan
+menyambut | dar la bienvenida | | juga: recibir
+kampanye | la campaña publicitaria
+konsumen | el consumidor | | perempuan: la consumidora
+pesaing | el competidor | | perempuan: la competidora
+survei | la encuesta
+kualitas | la calidad
+garansi | la garantía
+logo | el logotipo | | santai: el logo
+penawaran | la oferta
+permintaan | la demanda | | la oferta y la demanda = penawaran dan permintaan
+meluncurkan | lanzar | | lanzar un producto = meluncurkan produk
+kebenaran | la verdad
+kebahagiaan | la felicidad
+moralitas | la moralidad
+takdir | el destino
+martabat | la dignidad
+ketidakpastian | la incertidumbre
+kesetaraan | la igualdad
+kemanusiaan | la humanidad
+keindahan | la belleza
+kehendakbebas | el libre albedrío
+atasperhatian | Agradecemos su atención | | dengan "saya": Le agradezco su atención
+denganini | por la presente | | juga: por medio de la presente
+yangterhormat | Distinguido señor | | perempuan: Distinguida señora
+hormatsaya | Le saluda atentamente | | penutup surat; lebih ringkas: Atentamente
+notulen | el acta | | kata feminin: las actas
+agenda | el orden del día
+permohonan | la solicitud
+pernyataan | el comunicado oficial | | juga: la declaración oficial
+menyetujui | aprobar
+menyampaikan | transmitir | | menyampaikan terima kasih: expresar su agradecimiento
+menafsirkan | interpretar
+mengkritik | criticar
+meringkas | resumir
+premis | la premisa
+kontradiksi | la contradicción
+ambiguitas | la ambigüedad
+narasi | la narración
+klaim | la afirmación | | tuntutan: la reivindicación
+subjektif | subjetivo
+objektif | objetivo
+metafora | la metáfora
+simbol | el símbolo
+hiperbola | la hipérbole
+idiom | la expresión idiomática | | juga: el modismo
+tekateki | la adivinanza | | juga: el acertijo
+permainankata | el juego de palabras
+konotasi | la connotación
+dongeng | el cuento | | dongeng peri: el cuento de hadas
+fabel | la fábula
+puitis | poético
 `,
   phrases: `
 s1 | ¿Cómo estás?

@@ -189,6 +189,14 @@ Ils ont ___ au restaurant samedi. | mangé | manger / mangent | Mereka makan di 
 ? | Je suis allé à la plage. | J'ai allé à la plage. / Je suis aller à la plage. | Saya (lk) pergi ke pantai. | Aller memakai être, dan participe-nya allé.
 ? | Tu as fini tes devoirs ? | Tu es fini tes devoirs ? / Tu as finir tes devoirs ? | Kamu sudah menyelesaikan PR-mu? | Finir memakai avoir, dan participe-nya fini.`,
 
+    "Imparfait: kebiasaan dan latar cerita": `
+Quand j'avais dix ans, je ___ à la piscine tous les mercredis. | allais | suis allé / vais | Waktu berumur sepuluh tahun, saya pergi ke kolam renang setiap hari Rabu. | Kebiasaan di masa lalu (tous les mercredis) memakai imparfait.
+Hier soir, nous ___ un très bon film. | avons vu | voyions / voyons | Tadi malam kami menonton film yang sangat bagus. | Kejadian yang selesai pada waktu tertentu (hier soir) memakai passé composé.
+Il ___ très froid quand nous sommes arrivés. | faisait | a fait / fait | Cuacanya sangat dingin ketika kami tiba. | Cuaca sebagai latar memakai imparfait; kedatangan yang terjadi sekali memakai passé composé.
+Mes grands-parents ___ à la campagne. | habitaient | habitait / habitions | Kakek-nenek saya dulu tinggal di desa. | Untuk ils/elles, akhiran imparfait adalah -aient.
+? | Avant, mon père fumait beaucoup. | Avant, mon père a fumé beaucoup. / Avant, mon père fumais beaucoup. | Dulu ayah saya banyak merokok. | Kebiasaan lama (avant) memakai imparfait; untuk il akhirannya -ait.
+? | Je dormais quand le téléphone a sonné. | J'ai dormi quand le téléphone sonnait. / Je dormait quand le téléphone a sonné. | Saya sedang tidur ketika telepon berbunyi. | Kegiatan yang sedang berlangsung memakai imparfait (je dormais); kejadian yang menyela memakai passé composé (a sonné).`,
+
     "Masa depan: futur proche dan futur simple": `
 Demain, je ___ voir ma tante. | vais | va / vas | Besok saya akan menjenguk bibi saya. | Futur proche: aller dikonjugasi sesuai subjek (je vais) + infinitif.
 Ce soir, nous allons ___ des pâtes. | préparer | préparons / préparé | Malam ini kami akan memasak pasta. | Setelah aller, kata kerja berikutnya tetap infinitif.

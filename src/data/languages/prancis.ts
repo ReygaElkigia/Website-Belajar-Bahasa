@@ -655,6 +655,167 @@ memutuskan | décider
 kesempatan | l'occasion
 keputusan | la décision
 sejarah | l'histoire
+# B2–C2 tambahan
+atasan | le supérieur hiérarchique | | santai: le chef; perempuan: la supérieure
+karyawan | l'employé | | perempuan: l'employée
+perusahaan | l'entreprise | | juga: la société
+lowongan | l'offre d'emploi | | feminin; juga: le poste vacant
+cuti | le congé | | cuti tahunan: les congés payés
+kenaikanjabatan | la promotion | | juga: l'avancement
+lembur | les heures supplémentaires | | santai: les heures sup
+keterampilan | la compétence | | sering jamak: les compétences
+mempekerjakan | embaucher | | juga: recruter
+memecat | licencier | | santai: virer
+wartawan | le journaliste | | perempuan: la journaliste
+suratkabar | le journal | | jamak: les journaux
+mediasosial | les réseaux sociaux
+situsweb | le site web | | juga: le site internet
+hoaks | la fausse information | | juga: les fake news, l'infox
+pengikut | l'abonné | | perempuan: l'abonnée
+algoritma | l'algorithme | | maskulin
+siaran | l'émission | | feminin; siaran langsung: le direct
+mengunggah | mettre en ligne | | juga: publier
+berlangganan | s'abonner | | s'abonner à … = berlangganan …
+pemanasanglobal | le réchauffement climatique
+emisi | les émissions de carbone | | juga: les émissions de CO2
+kekeringan | la sécheresse
+penggundulanhutan | la déforestation
+satwaliar | la faune sauvage
+sumberdaya | les ressources naturelles
+masyarakat | la société
+kemiskinan | la pauvreté
+mencemari | polluer
+mengurangi | réduire
+misalnya | par exemple
+sehingga | si bien que | | juga: de sorte que
+dengankatalain | autrement dit | | juga: en d'autres termes
+singkatnya | bref | | juga: en somme
+argumen | l'argument | | maskulin
+fakta | le fait
+kelebihan | l'avantage | | maskulin; juga: le point fort
+kekurangan | l'inconvénient | | maskulin; kelemahan: le point faible
+berdebat | débattre
+meyakinkan | convaincre
+utang | la dette
+pinjaman | le prêt | | dari sisi peminjam: l'emprunt
+sukubunga | le taux d'intérêt
+saham | l'action | | feminin; bursa saham: la Bourse
+pengangguran | le chômage | | penganggur: le chômeur
+anggaran | le budget
+ekspor | l'exportation | | feminin
+impor | l'importation | | feminin
+pendapatan | le revenu | | omzet perusahaan: le chiffre d'affaires
+modal | le capital | | jamak: les capitaux
+ilmuwan | le scientifique | | perempuan: la scientifique
+laboratorium | le laboratoire | | santai: le labo
+jurnal | la revue scientifique
+variabel | la variable
+sampel | l'échantillon | | maskulin
+tesis | la thèse | | skripsi: le mémoire
+statistik | les statistiques
+penemuan | la découverte | | penemuan alat: l'invention
+mengamati | observer
+mengukur | mesurer
+hakim | le juge | | perempuan: la juge
+pengacara | l'avocat | | perempuan: l'avocate
+parlemen | le parlement
+menteri | le ministre | | perempuan: la ministre
+presiden | le président | | perempuan: la présidente
+konstitusi | la constitution
+partaipolitik | le parti politique
+kejahatan | le crime | | kejahatan ringan: le délit
+melanggar | enfreindre | | enfreindre la loi = melanggar hukum
+menuntut | poursuivre en justice
+seniman | l'artiste | | maskulin dan feminin sama
+lukisan | le tableau | | seni lukis: la peinture
+patung | la sculpture | | juga: la statue
+novel | le roman
+puisi | le poème | | puisi sebagai seni: la poésie
+teater | le théâtre
+festival | le festival
+adatistiadat | les coutumes | | juga: les us et coutumes
+upacara | la cérémonie
+menciptakan | créer
+dokterspesialis | le spécialiste | | juga: le médecin spécialiste
+infeksi | l'infection | | feminin
+tekanandarah | la tension artérielle | | juga: la pression artérielle
+suntikan | la piqûre | | resmi: l'injection
+efeksamping | les effets secondaires | | juga: les effets indésirables
+dosis | la dose | | takaran pada resep: la posologie
+rawatinap | l'hospitalisation | | feminin
+pemeriksaan | l'examen médical | | maskulin
+kronis | chronique
+meresepkan | prescrire
+perangkatkeras | le matériel | | juga: le hardware
+kodeprogram | le code source | | santai: le code
+enkripsi | le chiffrement | | juga: le cryptage
+peretas | le pirate informatique | | juga: le hacker
+viruskomputer | le virus informatique
+antarmuka | l'interface | | feminin
+pengguna | l'utilisateur | | perempuan: l'utilisatrice
+koneksi | la connexion
+menginstal | installer
+masukakun | se connecter | | keluar: se déconnecter
+wisatawan | le touriste | | perempuan: la touriste
+objekwisata | le site touristique
+akomodasi | l'hébergement | | maskulin
+layanankamar | le service en chambre | | juga: le room service
+biroperjalanan | l'agence de voyages | | feminin
+kunjungan | la visite
+musimramai | la haute saison | | musim sepi: la basse saison
+pengembaliandana | le remboursement
+melayani | servir | | melayani pelanggan: s'occuper des clients
+menyambut | accueillir
+kampanye | la campagne publicitaire
+konsumen | le consommateur | | perempuan: la consommatrice
+pesaing | le concurrent | | perempuan: la concurrente
+survei | l'enquête | | feminin; jajak pendapat: le sondage
+kualitas | la qualité
+garansi | la garantie
+logo | le logo
+penawaran | l'offre | | feminin
+permintaan | la demande | | l'offre et la demande = penawaran dan permintaan
+meluncurkan | lancer | | lancer un produit = meluncurkan produk
+kebenaran | la vérité
+kebahagiaan | le bonheur
+moralitas | la moralité
+takdir | le destin
+martabat | la dignité
+ketidakpastian | l'incertitude | | feminin
+kesetaraan | l'égalité | | feminin
+kemanusiaan | l'humanité | | feminin
+keindahan | la beauté
+kehendakbebas | le libre arbitre
+atasperhatian | Nous vous remercions de votre attention | | dengan "saya": Je vous remercie de votre attention
+denganini | par la présente | | Je vous informe par la présente que … = Dengan ini saya memberitahukan bahwa …
+yangterhormat | À l'attention de | | di alamat surat (Kepada Yth.); sapaan pembuka: Madame, Monsieur
+hormatsaya | Cordialement | | penutup surat; lebih resmi: Veuillez agréer mes salutations distinguées
+notulen | le procès-verbal | | juga: le compte rendu
+agenda | l'ordre du jour | | maskulin
+permohonan | la requête | | juga: la demande
+pernyataan | la déclaration officielle | | untuk pers: le communiqué
+menyetujui | approuver | | juga: valider
+menyampaikan | transmettre | | menyampaikan kabar: faire part de
+menafsirkan | interpréter
+mengkritik | critiquer
+meringkas | résumer
+premis | la prémisse
+kontradiksi | la contradiction
+ambiguitas | l'ambiguïté | | feminin
+narasi | le récit | | juga: la narration
+klaim | l'affirmation | | feminin; tuntutan: la revendication
+subjektif | subjectif | | feminin: subjective
+objektif | objectif | | feminin: objective
+metafora | la métaphore
+simbol | le symbole
+hiperbola | l'hyperbole | | feminin
+idiom | l'expression idiomatique | | feminin
+tekateki | la devinette | | teka-teki sulit: l'énigme
+permainankata | le jeu de mots
+konotasi | la connotation
+dongeng | le conte | | dongeng peri: le conte de fées
+fabel | la fable
+puitis | poétique
 `,
   phrases: `
 s1 | Comment ça va ?

@@ -655,6 +655,167 @@ memutuskan | entscheiden
 kesempatan | die Gelegenheit
 keputusan | die Entscheidung
 sejarah | die Geschichte
+# Kosakata tambahan B2–C2
+atasan | der Vorgesetzte | | perempuan: die Vorgesetzte; santai: der Chef
+karyawan | der Mitarbeiter | | perempuan: die Mitarbeiterin; juga: der Angestellte
+perusahaan | das Unternehmen | | juga: die Firma
+lowongan | die offene Stelle | | iklan lowongan: die Stellenanzeige
+cuti | der Urlaub | | im Urlaub sein = sedang cuti
+kenaikanjabatan | die Beförderung
+lembur | die Überstunden | | bentuk jamak; Überstunden machen = lembur
+keterampilan | die Fähigkeit | | jamak: die Fähigkeiten; juga: die Kompetenz
+mempekerjakan | einstellen | | lampau: eingestellt
+memecat | entlassen | | santai: feuern
+wartawan | der Journalist | | perempuan: die Journalistin
+suratkabar | die Zeitung
+mediasosial | die sozialen Medien | | bentuk jamak
+situsweb | die Website | | juga: die Webseite
+hoaks | die Falschmeldung | | juga: die Fake News
+pengikut | der Follower | | jamak: die Follower
+algoritma | der Algorithmus | | jamak: die Algorithmen
+siaran | die Sendung | | siaran langsung: die Übertragung
+mengunggah | hochladen | | lampau: hochgeladen
+berlangganan | abonnieren | | langganan: das Abo
+pemanasanglobal | die Erderwärmung | | juga: die globale Erwärmung
+emisi | die CO2-Emissionen | | bentuk jamak; juga: der CO2-Ausstoß
+kekeringan | die Dürre
+penggundulanhutan | die Abholzung | | juga: die Entwaldung
+satwaliar | die Wildtiere | | bentuk jamak
+sumberdaya | die natürlichen Ressourcen | | bentuk jamak
+masyarakat | die Gesellschaft
+kemiskinan | die Armut
+mencemari | verschmutzen
+mengurangi | verringern | | juga: reduzieren
+misalnya | zum Beispiel | | singkatan: z. B.
+sehingga | sodass | | kata kerja ke akhir kalimat
+dengankatalain | mit anderen Worten
+singkatnya | kurz gesagt | | juga: kurzum
+argumen | das Argument
+fakta | die Tatsache | | juga: der Fakt
+kelebihan | der Vorteil
+kekurangan | der Nachteil
+berdebat | debattieren | | juga: diskutieren; bertengkar: streiten
+meyakinkan | überzeugen
+utang | die Schulden | | bentuk jamak
+pinjaman | der Kredit | | juga: das Darlehen
+sukubunga | der Zinssatz | | bunga: die Zinsen
+saham | die Aktie | | jamak: die Aktien
+pengangguran | die Arbeitslosigkeit | | penganggur: der Arbeitslose
+anggaran | der Haushalt | | anggaran negara; umum: das Budget
+ekspor | der Export | | juga: die Ausfuhr
+impor | der Import | | juga: die Einfuhr
+pendapatan | das Einkommen | | pendapatan usaha: die Einnahmen
+modal | das Kapital | | modal awal: das Startkapital
+ilmuwan | der Wissenschaftler | | perempuan: die Wissenschaftlerin
+laboratorium | das Labor
+jurnal | die Fachzeitschrift
+variabel | die Variable
+sampel | die Stichprobe | | sampel bahan: die Probe
+tesis | die Abschlussarbeit | | tesis S2: die Masterarbeit; skripsi: die Bachelorarbeit
+statistik | die Statistik
+penemuan | die Entdeckung | | penemuan alat: die Erfindung
+mengamati | beobachten
+mengukur | messen
+hakim | der Richter | | perempuan: die Richterin
+pengacara | der Anwalt | | perempuan: die Anwältin; resmi: der Rechtsanwalt
+parlemen | das Parlament | | di Jerman: der Bundestag
+menteri | der Minister | | perempuan: die Ministerin
+presiden | der Präsident | | perempuan: die Präsidentin
+konstitusi | die Verfassung | | di Jerman: das Grundgesetz
+partaipolitik | die Partei
+kejahatan | das Verbrechen | | secara umum: die Kriminalität
+melanggar | verstoßen gegen | | gegen das Gesetz verstoßen = melanggar hukum
+menuntut | verklagen | | lampau: verklagt
+seniman | der Künstler | | perempuan: die Künstlerin
+lukisan | das Gemälde
+patung | die Skulptur | | juga: die Statue
+novel | der Roman
+puisi | das Gedicht | | puisi sebagai genre: die Lyrik
+teater | das Theater
+festival | das Festival
+adatistiadat | die Sitten und Bräuche | | bentuk jamak
+upacara | die Zeremonie | | juga: die Feier
+menciptakan | erschaffen | | juga: schaffen
+dokterspesialis | der Facharzt | | perempuan: die Fachärztin
+infeksi | die Infektion
+tekanandarah | der Blutdruck
+suntikan | die Spritze | | resmi: die Injektion
+efeksamping | die Nebenwirkung | | jamak: die Nebenwirkungen
+dosis | die Dosis
+rawatinap | die stationäre Behandlung | | rawat jalan: ambulant
+pemeriksaan | die Untersuchung
+kronis | chronisch
+meresepkan | verschreiben | | lampau: verschrieben
+perangkatkeras | die Hardware
+kodeprogram | der Quellcode | | juga: der Code
+enkripsi | die Verschlüsselung
+peretas | der Hacker | | perempuan: die Hackerin
+viruskomputer | der Computervirus | | jamak: die Computerviren
+antarmuka | die Schnittstelle | | antarmuka pengguna: die Benutzeroberfläche
+pengguna | der Nutzer | | perempuan: die Nutzerin; juga: der Benutzer
+koneksi | die Verbindung
+menginstal | installieren
+masukakun | sich anmelden | | juga: sich einloggen; keluar: sich abmelden
+wisatawan | der Tourist | | perempuan: die Touristin
+objekwisata | die Sehenswürdigkeit | | jamak: die Sehenswürdigkeiten
+akomodasi | die Unterkunft
+layanankamar | der Zimmerservice
+biroperjalanan | das Reisebüro
+kunjungan | der Besuch
+musimramai | die Hochsaison | | musim sepi: die Nebensaison
+pengembaliandana | die Rückerstattung
+melayani | bedienen | | juga: betreuen
+menyambut | begrüßen | | juga: empfangen
+kampanye | die Werbekampagne | | kampanye umum: die Kampagne
+konsumen | der Verbraucher | | perempuan: die Verbraucherin
+pesaing | der Konkurrent | | perempuan: die Konkurrentin; juga: der Wettbewerber
+survei | die Umfrage
+kualitas | die Qualität
+garansi | die Garantie
+logo | das Logo
+penawaran | das Angebot
+permintaan | die Nachfrage | | Angebot und Nachfrage = penawaran dan permintaan
+meluncurkan | auf den Markt bringen | | juga: einführen
+kebenaran | die Wahrheit
+kebahagiaan | das Glück | | juga berarti 'keberuntungan'
+moralitas | die Moral
+takdir | das Schicksal
+martabat | die Würde
+ketidakpastian | die Ungewissheit | | juga: die Unsicherheit
+kesetaraan | die Gleichheit | | kesetaraan hak: die Gleichberechtigung
+kemanusiaan | die Menschlichkeit | | umat manusia: die Menschheit
+keindahan | die Schönheit
+kehendakbebas | der freie Wille
+atasperhatian | Vielen Dank für Ihre Aufmerksamkeit | | dalam surat sering: Vielen Dank im Voraus
+denganini | hiermit | | Hiermit bestätige ich … = Dengan ini saya menyatakan …
+yangterhormat | Sehr geehrter Herr | | perempuan: Sehr geehrte Frau
+hormatsaya | Mit freundlichen Grüßen | | sangat resmi/kuno: Hochachtungsvoll
+notulen | das Protokoll | | Protokoll führen = mencatat notulen
+agenda | die Tagesordnung | | juga: die Agenda
+permohonan | der Antrag | | einen Antrag stellen = mengajukan permohonan
+pernyataan | die Erklärung | | juga: die Stellungnahme
+menyetujui | genehmigen | | setuju dengan: zustimmen (+ Dativ)
+menyampaikan | übermitteln | | menyampaikan salam: Grüße ausrichten
+menafsirkan | interpretieren | | juga: deuten
+mengkritik | kritisieren
+meringkas | zusammenfassen
+premis | die Prämisse
+kontradiksi | der Widerspruch
+ambiguitas | die Mehrdeutigkeit | | juga: die Ambiguität
+narasi | die Erzählung | | juga: das Narrativ
+klaim | die Behauptung
+subjektif | subjektiv
+objektif | objektiv
+metafora | die Metapher
+simbol | das Symbol
+hiperbola | die Übertreibung | | istilah sastra: die Hyperbel
+idiom | das Idiom | | juga: die feste Wendung
+tekateki | das Rätsel
+permainankata | das Wortspiel
+konotasi | die Konnotation
+dongeng | das Märchen
+fabel | die Fabel
+puitis | poetisch | | juga: dichterisch
 `,
   phrases: `
 s1 | Wie geht's?
