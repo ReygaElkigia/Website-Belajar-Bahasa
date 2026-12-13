@@ -122,4 +122,13 @@ export interface Exam {
   /** Catatan tambahan, mis. format yang sedang berubah. */
   note?: string;
   parts: PracticePart[];
+  /**
+   * Bank soal tambahan per jenis tugas (`task`). Tidak ikut bagian latihan dan
+   * simulasi; dipilih satu per satu di menu Bank soal.
+   */
+  bank?: Question[];
+  /** Pengelompokan jenis tugas di Bank soal, mis. Speaking: Read Aloud, Repeat Sentence. */
+  taskGroups?: { name: string; tasks: string[] }[];
+  /** Nama tugas lama atau varian yang disatukan ke nama resminya di Bank soal. */
+  taskAlias?: Record<string, string>;
 }

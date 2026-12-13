@@ -33,7 +33,10 @@ for (const e of exams) {
   for (const f of ["name", "fullName", "org", "level", "about"]) if (!e[f]) errors.push(`${e.id}: ${f} kosong`);
   if (!e.format?.length || !e.scoring?.length || !e.tips?.length || !e.sources?.length) errors.push(`${e.id}: format/scoring/tips/sources kosong`);
   const parts = new Set();
-  for (const p of e.parts) {
+  // Bank soal diperiksa seperti satu bagian tambahan; setiap soalnya wajib punya jenis tugas.
+  const bank = e.bank?.length ? [{ id: "bank", questions: e.bank }] : [];
+  for (const q of e.bank ?? []) if (!q.task) errors.push(`${e.id}/bank: soal tanpa task (${q.prompt.slice(0, 40)})`);
+  for (const p of [...e.parts, ...bank]) {
     if (parts.has(p.id)) errors.push(`${e.id}/${p.id}: id bagian kembar`);
     parts.add(p.id);
     p.questions.forEach((q, i) => {

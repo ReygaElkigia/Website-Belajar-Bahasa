@@ -6,6 +6,7 @@ import { getLanguage } from "@/data";
 import { baseExams, examById, exams, questionCount } from "@/data/exams";
 import { PremiumGate } from "@/components/account/PremiumGate";
 import { ExamParts } from "@/components/ExamParts";
+import { ExamBank } from "@/components/ExamBank";
 import { VoiceNotice } from "@/components/VoiceNotice";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   if (!e) return {};
   return {
     title: `Latihan ${e.name}`,
-    description: `Format resmi ${e.name} dan ${questionCount(e)} soal latihan dengan jenis tugas seperti ujian aslinya.`,
+    description: `Format resmi ${e.name} dan ${questionCount(e) + (e.bank?.length ?? 0)} soal latihan dengan jenis tugas seperti ujian aslinya.`,
   };
 }
 
@@ -87,8 +88,19 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
               </div>
             </section>
 
+            <section id="bank-soal">
+              <h2 style={{ marginBottom: 8 }}>Bank soal</h2>
+              <p className="small muted" style={{ marginBottom: 24 }}>
+                {questionCount(e) + (e.bank?.length ?? 0)} soal dikelompokkan per jenis tugas. Pilih tugasnya, lalu pilih nomor
+                soal yang ingin dikerjakan. Jawaban langsung dinilai, dan soal yang sudah dikerjakan ditandai.
+              </p>
+              <PremiumGate locked={!baseExams.some((b) => b.id === e.id)} what="bank soal ujian tingkat lanjut ini">
+                <ExamBank exam={e} tts={l.tts} dir={l.dir} />
+              </PremiumGate>
+            </section>
+
             <section id="latihan">
-              <h2 style={{ marginBottom: 8 }}>Latihan</h2>
+              <h2 style={{ marginBottom: 8 }}>Latihan per bagian dan simulasi</h2>
               <p className="small muted" style={{ marginBottom: 24 }}>
                 Soal ditulis tim Tutur mengikuti jenis tugas resmi. Kerjakan per bagian; skor terbaik tersimpan di perangkat
                 ini.
