@@ -22,12 +22,17 @@ interface Props {
 }
 
 /** Hasil satu soal: skor 0..1 dan apakah dinilai otomatis. */
-interface Result {
+export interface Result {
   score: number;
   auto: boolean;
+  /** Mode ujian: jawaban berbicara/menulis yang dinilai sendiri setelah ujian. */
+  pending?: boolean;
+  text?: string;
+  /** Kecocokan ucapan dengan teks (0..100), bila ada. */
+  match?: number;
 }
 
-const isAuto = (q: Question) => q.type !== "speak" && q.type !== "write";
+export const isAuto = (q: Question) => q.type !== "speak" && q.type !== "write";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -245,7 +250,7 @@ function splitDialogue(text: string): { text: string; pitch?: number }[] {
   return turns;
 }
 
-function AudioPlayer({ text, tts }: { text: string; tts: string }) {
+export function AudioPlayer({ text, tts, cbt }: { text: string; tts: string; cbt?: boolean }) {
   const [plays, setPlays] = useState(0);
   const [playing, setPlaying] = useState(false);
   const run = useRef(0);
@@ -277,7 +282,7 @@ function AudioPlayer({ text, tts }: { text: string; tts: string }) {
         Pelan
       </button>
       <span className="tiny muted">
-        {plays > 1 ? `Diputar ${plays} kali. Di ujian asli, audio biasanya hanya sekali atau dua kali.` : "Audio dibacakan oleh suara perangkat."}
+        {cbt ? "Dengarkan dengan saksama sebelum menjawab." : plays > 1 ? `Diputar ${plays} kali. Di ujian asli, audio biasanya hanya sekali atau dua kali.` : "Audio dibacakan oleh suara perangkat."}
       </span>
     </div>
   );
@@ -291,6 +296,39 @@ interface TypeProps<T extends Question> {
   dir: "ltr" | "rtl";
   checked: boolean;
   onResult: (r: Result) => void;
+  /** Mode ujian berbasis komputer: tanpa tombol periksa dan tanpa umpan balik. */
+  cbt?: boolean;
+  /** Mode ujian: daftarkan cara membaca jawaban saat ini (dipanggil saat "Berikutnya"). */
+  bind?: (get: () => Result | null) => void;
+}
+
+/** Jenis soal dalam mode ujian menyerahkan jawabannya saat pengguna menekan "Berikutnya". */
+function useBind(bind: TypeProps<Question>["bind"], get: () => Result | null) {
+  useEffect(() => {
+    bind?.(get);
+  });
+}
+
+export interface QuestionInputProps {
+  q: Question;
+  tts: string;
+  dir: "ltr" | "rtl";
+  checked: boolean;
+  onResult: (r: Result) => void;
+  cbt?: boolean;
+  bind?: (get: () => Result | null) => void;
+}
+
+/** Bagian jawab satu soal (tanpa audio dan bacaan), dipakai juga oleh mode ujian. */
+export function QuestionInput(p: QuestionInputProps) {
+  const { q } = p;
+  if (q.type === "mc") return <Mc {...p} q={q} />;
+  if (q.type === "multi") return <Multi {...p} q={q} />;
+  if (q.type === "order") return <Order {...p} q={q} />;
+  if (q.type === "gap") return <Gap {...p} q={q} />;
+  if (q.type === "type") return <Typed {...p} q={q} />;
+  if (q.type === "speak") return <Speak {...p} q={q} />;
+  return <Write {...p} q={q as Extract<Question, { type: "write" }>} />;
 }
 
 function Prompt({ text, tts, dir }: { text: string; tts: string; dir: "ltr" | "rtl" }) {
@@ -302,12 +340,13 @@ function Prompt({ text, tts, dir }: { text: string; tts: string; dir: "ltr" | "r
   );
 }
 
-function Mc({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { type: "mc" }>>) {
+function Mc({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<Question, { type: "mc" }>>) {
   const [picked, setPicked] = useState<number | null>(null);
+  useBind(bind, () => (picked === null ? null : { score: picked === q.answer ? 1 : 0, auto: true }));
   const choose = (n: number) => {
     if (checked) return;
     setPicked(n);
-    onResult({ score: n === q.answer ? 1 : 0, auto: true });
+    if (!cbt) onResult({ score: n === q.answer ? 1 : 0, auto: true });
   };
   useKeys(q.options.length, choose, !checked);
   return (
@@ -315,10 +354,18 @@ function Mc({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { ty
       <Prompt text={q.prompt} tts={tts} dir={dir} />
       <ul className="options">
         {q.options.map((o, n) => {
-          const state = checked ? (n === q.answer ? "right" : n === picked ? "wrong" : undefined) : undefined;
+          const state = checked ? (n === q.answer ? "right" : n === picked ? "wrong" : undefined) : cbt && n === picked ? "picked" : undefined;
           return (
             <li key={n}>
-              <button type="button" className="option" data-state={state} disabled={checked} onClick={() => choose(n)}>
+              <button
+                type="button"
+                className="option"
+                data-state={state}
+                disabled={checked}
+                onClick={() => choose(n)}
+                role={cbt ? "radio" : undefined}
+                aria-checked={cbt ? n === picked : undefined}
+              >
                 <kbd aria-hidden>{n + 1}</kbd>
                 <span lang={tts} dir={dir}>
                   {o}
@@ -334,8 +381,9 @@ function Mc({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { ty
   );
 }
 
-function Multi({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { type: "multi" }>>) {
+function Multi({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<Question, { type: "multi" }>>) {
   const [picked, setPicked] = useState<number[]>([]);
+  useBind(bind, () => (picked.length ? { score: scoreMulti(picked, q.answers), auto: true } : null));
   const toggle = (n: number) => setPicked((p) => (p.includes(n) ? p.filter((x) => x !== n) : [...p, n]));
   return (
     <>
@@ -359,7 +407,7 @@ function Multi({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
           );
         })}
       </ul>
-      {!checked && (
+      {!checked && !cbt && (
         <button
           type="button"
           className="btn btn-primary mt-4"
@@ -373,8 +421,9 @@ function Multi({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
   );
 }
 
-function Order({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { type: "order" }>>) {
+function Order({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<Question, { type: "order" }>>) {
   const [order, setOrder] = useState<string[]>(() => shuffle(q.items));
+  useBind(bind, () => ({ score: scoreOrder(order, q.items), auto: true }));
   const move = (n: number, d: -1 | 1) => {
     setOrder((o) => {
       const m = n + d;
@@ -417,7 +466,7 @@ function Order({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
           );
         })}
       </ol>
-      {!checked ? (
+      {cbt && !checked ? null : !checked ? (
         <button type="button" className="btn btn-primary mt-4" onClick={() => onResult({ score: scoreOrder(order, q.items), auto: true })}>
           Periksa urutan
         </button>
@@ -431,8 +480,11 @@ function Order({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
   );
 }
 
-function Gap({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { type: "gap" }>>) {
+function Gap({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<Question, { type: "gap" }>>) {
   const [vals, setVals] = useState<(number | null)[]>(() => q.gaps.map(() => null));
+  useBind(bind, () =>
+    vals.every((v) => v === null) ? null : { score: vals.filter((v, n) => v === q.gaps[n].answer).length / q.gaps.length, auto: true },
+  );
   const parts = q.text.split(/(\[\d+\])/g);
   return (
     <>
@@ -471,7 +523,7 @@ function Gap({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { t
           );
         })}
       </p>
-      {!checked && (
+      {!checked && !cbt && (
         <button
           type="button"
           className="btn btn-primary mt-4"
@@ -485,8 +537,9 @@ function Gap({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { t
   );
 }
 
-function Typed({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { type: "type" }>>) {
+function Typed({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<Question, { type: "type" }>>) {
   const [v, setV] = useState("");
+  useBind(bind, () => (v.trim() ? { score: scoreTyped(v, q.answer, q.accept), auto: true } : null));
   const long = q.answer.split(/\s+/).length > 3;
   const submit = () => onResult({ score: scoreTyped(v, q.answer, q.accept), auto: true });
   return (
@@ -500,7 +553,7 @@ function Typed({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
       <form
         onSubmit={(e) => {
           e.preventDefault();
-          if (!checked && v.trim()) submit();
+          if (!checked && !cbt && v.trim()) submit();
         }}
       >
         <label className="sr-only" htmlFor="typed">
@@ -511,7 +564,7 @@ function Typed({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
         ) : (
           <input id="typed" className="exam-input" lang={tts} dir={dir} autoComplete="off" value={v} disabled={checked} onChange={(e) => setV(e.target.value)} autoFocus />
         )}
-        {!checked && (
+        {!checked && !cbt && (
           <button type="submit" className="btn btn-primary mt-4" disabled={!v.trim()}>
             Periksa jawaban
           </button>
@@ -565,7 +618,7 @@ function Countdown({ seconds, label, onDone }: { seconds: number; label: string;
   );
 }
 
-function Checklist({ items, onDone }: { items: string[]; onDone: (score: number) => void }) {
+export function Checklist({ items, onDone }: { items: string[]; onDone: (score: number) => void }) {
   const [on, setOn] = useState<boolean[]>(() => items.map(() => false));
   return (
     <div className="panel mt-5">
@@ -590,7 +643,7 @@ function Checklist({ items, onDone }: { items: string[]; onDone: (score: number)
   );
 }
 
-function Speak({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { type: "speak" }>>) {
+function Speak({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<Question, { type: "speak" }>>) {
   const [phase, setPhase] = useState<"idle" | "prep" | "talk" | "after">("idle");
   const [transcript, setTranscript] = useState("");
   const rec = useRef<Rec | null>(null);
@@ -625,6 +678,9 @@ function Speak({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
   useEffect(() => () => rec.current?.abort(), []);
 
   const match = q.text && transcript ? Math.round(scoreWords(transcript, q.text) * 100) : null;
+  useBind(bind, () =>
+    phase === "after" ? { score: match !== null ? match / 100 : 0, auto: false, pending: true, text: transcript, match: match ?? undefined } : null,
+  );
 
   return (
     <>
@@ -676,10 +732,11 @@ function Speak({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
           <span lang={tts} dir={dir}>
             {transcript || "…"}
           </span>
-          {match !== null && phase === "after" && <span className="small">Kecocokan dengan teks: {match}%</span>}
+          {match !== null && phase === "after" && !cbt && <span className="small">Kecocokan dengan teks: {match}%</span>}
         </div>
       )}
-      {phase === "after" && (
+      {phase === "after" && cbt && <p className="small muted mt-3">Jawaban tersimpan. Tekan Berikutnya untuk lanjut.</p>}
+      {phase === "after" && !cbt && (
         <>
           {repeat && q.text && (
             <p className="exam-answer mt-4" lang={tts} dir={dir}>
@@ -702,7 +759,7 @@ function Speak({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
 
 /* ---------- Menulis ---------- */
 
-function Write({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, { type: "write" }>>) {
+function Write({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<Question, { type: "write" }>>) {
   const [text, setText] = useState("");
   const [started, setStarted] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -710,6 +767,7 @@ function Write({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
   const words = unit === "karakter" ? [...text.replace(/\n/g, "")].length : countWords(text);
   const under = q.minWords ? words < q.minWords : false;
   const over = q.maxWords ? words > q.maxWords : false;
+  useBind(bind, () => (text.trim() ? { score: 0, auto: false, pending: true, text } : null));
 
   return (
     <>
@@ -742,7 +800,7 @@ function Write({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
           {q.maxWords ? `${q.minWords ? ", maksimal" : "Maksimal"} ${q.maxWords} ${unit}` : ""}
           {q.minutes ? `. Waktu ${q.minutes} menit.` : ""}
         </span>
-        {started && q.minutes && !submitted ? <Countdown seconds={q.minutes * 60} label="Sisa" /> : null}
+        {started && q.minutes && !submitted && !cbt ? <Countdown seconds={q.minutes * 60} label="Sisa" /> : null}
       </div>
       <label className="sr-only" htmlFor="essay">
         Jawaban tulisan
@@ -757,13 +815,13 @@ function Write({ q, tts, dir, checked, onResult }: TypeProps<Extract<Question, {
         disabled={submitted}
         onFocus={() => setStarted(true)}
         onChange={(e) => setText(e.target.value)}
-        placeholder="Mulai menulis di sini. Waktu berjalan sejak Anda mengetik."
+        placeholder={cbt ? "Ketik jawaban Anda di sini." : "Mulai menulis di sini. Waktu berjalan sejak Anda mengetik."}
       />
       <p className="small mt-2" style={{ color: under || over ? "var(--margin)" : "var(--ink-2)" }}>
         {words} {unit}{under ? `, kurang ${q.minWords! - words}` : ""}
         {over ? `, lebih ${words - q.maxWords!}` : ""}
       </p>
-      {!submitted ? (
+      {cbt ? null : !submitted ? (
         <button type="button" className="btn btn-primary mt-3" disabled={!text.trim()} onClick={() => setSubmitted(true)}>
           Selesai menulis
         </button>
