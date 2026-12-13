@@ -655,6 +655,167 @@ memutuskan | 決める | kimeru | きめる
 kesempatan | 機会 | kikai | きかい
 keputusan | 決定 | kettei | けってい
 sejarah | 歴史 | rekishi | れきし
+# B2–C2 tambahan
+atasan | 上司 | jōshi | じょうし
+karyawan | 社員 | shain | しゃいん; juga 従業員 (jūgyōin)
+perusahaan | 企業 | kigyō | きぎょう; sehari-hari: 会社 (kaisha)
+lowongan | 求人 | kyūjin | きゅうじん
+cuti | 有給休暇 | yūkyū kyūka | ゆうきゅうきゅうか; singkat: 有給 (yūkyū); juga 休暇 (kyūka)
+kenaikanjabatan | 昇進 | shōshin | しょうしん
+lembur | 残業 | zangyō | ざんぎょう
+keterampilan | 技能 | ginō | ぎのう; juga スキル (sukiru)
+mempekerjakan | 雇う | yatou | やとう; merekrut: 採用する (saiyō suru)
+memecat | 解雇する | kaiko suru | かいこする; santai: クビにする
+wartawan | 記者 | kisha | きしゃ
+suratkabar | 新聞 | shinbun | しんぶん
+mediasosial | ソーシャルメディア | sōsharu media | juga SNS (esu-enu-esu)
+situsweb | ウェブサイト | webusaito
+hoaks | デマ | dema | berita palsu: フェイクニュース (feiku nyūsu)
+pengikut | フォロワー | forowā
+algoritma | アルゴリズム | arugorizumu
+siaran | 放送 | hōsō | ほうそう
+mengunggah | アップロードする | appurōdo suru | santai: アップする
+berlangganan | 購読する | kōdoku suru | こうどくする; layanan: 登録する (tōroku suru)
+pemanasanglobal | 地球温暖化 | chikyū ondanka | ちきゅうおんだんか
+emisi | 二酸化炭素排出 | nisanka tanso haishutsu | にさんかたんそはいしゅつ; singkat: CO2排出
+kekeringan | 干ばつ | kanbatsu | かんばつ
+penggundulanhutan | 森林破壊 | shinrin hakai | しんりんはかい; penebangan: 森林伐採 (shinrin bassai)
+satwaliar | 野生動物 | yasei dōbutsu | やせいどうぶつ
+sumberdaya | 天然資源 | tennen shigen | てんねんしげん
+masyarakat | 社会 | shakai | しゃかい; warga setempat: 地域社会 (chiiki shakai)
+kemiskinan | 貧困 | hinkon | ひんこん
+mencemari | 汚染する | osen suru | おせんする
+mengurangi | 減らす | herasu | へらす; formal: 削減する (sakugen suru)
+misalnya | 例えば | tatoeba | たとえば
+sehingga | その結果 | sono kekka | そのけっか; dalam kalimat: 〜ため (-tame)
+dengankatalain | 言い換えれば | iikaereba | いいかえれば
+singkatnya | 要するに | yō suru ni | ようするに
+argumen | 論拠 | ronkyo | ろんきょ; juga 論点 (ronten)
+fakta | 事実 | jijitsu | じじつ
+kelebihan | 長所 | chōsho | ちょうしょ; juga 利点 (riten)
+kekurangan | 短所 | tansho | たんしょ; juga 欠点 (ketten)
+berdebat | 議論する | giron suru | ぎろんする; debat resmi: 討論する (tōron suru)
+meyakinkan | 説得する | settoku suru | せっとくする
+utang | 借金 | shakkin | しゃっきん; utang negara: 債務 (saimu)
+pinjaman | ローン | rōn | pinjaman bank: 融資 (yūshi)
+sukubunga | 金利 | kinri | きんり
+saham | 株 | kabu | かぶ; formal: 株式 (kabushiki)
+pengangguran | 失業 | shitsugyō | しつぎょう; penganggur: 失業者 (shitsugyōsha)
+anggaran | 予算 | yosan | よさん
+ekspor | 輸出 | yushutsu | ゆしゅつ
+impor | 輸入 | yunyū | ゆにゅう
+pendapatan | 収入 | shūnyū | しゅうにゅう; pendapatan usaha: 売上 (uriage)
+modal | 資本 | shihon | しほん; dana usaha: 資金 (shikin)
+ilmuwan | 科学者 | kagakusha | かがくしゃ
+laboratorium | 実験室 | jikkenshitsu | じっけんしつ; juga 研究室 (kenkyūshitsu), ラボ
+jurnal | 学術誌 | gakujutsushi | がくじゅつし; juga ジャーナル
+variabel | 変数 | hensū | へんすう
+sampel | サンプル | sanpuru | juga 標本 (hyōhon)
+tesis | 論文 | ronbun | ろんぶん; skripsi: 卒業論文, tesis S2: 修士論文
+statistik | 統計 | tōkei | とうけい
+penemuan | 発見 | hakken | はっけん; penciptaan: 発明 (hatsumei)
+mengamati | 観察する | kansatsu suru | かんさつする
+mengukur | 測定する | sokutei suru | そくていする; sehari-hari: 測る (hakaru)
+hakim | 裁判官 | saibankan | さいばんかん
+pengacara | 弁護士 | bengoshi | べんごし
+parlemen | 国会 | kokkai | こっかい; umum: 議会 (gikai)
+menteri | 大臣 | daijin | だいじん
+presiden | 大統領 | daitōryō | だいとうりょう
+konstitusi | 憲法 | kenpō | けんぽう
+partaipolitik | 政党 | seitō | せいとう
+kejahatan | 犯罪 | hanzai | はんざい
+melanggar | 違反する | ihan suru | いはんする; melanggar hukum: 法律に違反する
+menuntut | 訴える | uttaeru | うったえる; formal: 提訴する (teiso suru)
+seniman | 芸術家 | geijutsuka | げいじゅつか; juga アーティスト
+lukisan | 絵画 | kaiga | かいが; sehari-hari: 絵 (e)
+patung | 彫刻 | chōkoku | ちょうこく; patung sosok: 像 (zō)
+novel | 小説 | shōsetsu | しょうせつ
+puisi | 詩 | shi | し
+teater | 演劇 | engeki | えんげき; gedung: 劇場 (gekijō)
+festival | 祭り | matsuri | まつり; festival film/musik: フェスティバル
+adatistiadat | 風習 | fūshū | ふうしゅう; juga 慣習 (kanshū)
+upacara | 儀式 | gishiki | ぎしき; acara resmi: 式典 (shikiten)
+menciptakan | 創造する | sōzō suru | そうぞうする; karya seni: 創作する (sōsaku suru)
+dokterspesialis | 専門医 | senmon'i | せんもんい
+infeksi | 感染 | kansen | かんせん; penyakit infeksi: 感染症 (kansenshō)
+tekanandarah | 血圧 | ketsuatsu | けつあつ
+suntikan | 注射 | chūsha | ちゅうしゃ
+efeksamping | 副作用 | fukusayō | ふくさよう
+dosis | 用量 | yōryō | ようりょう; juga 投与量 (tōyoryō)
+rawatinap | 入院 | nyūin | にゅういん
+pemeriksaan | 検査 | kensa | けんさ; diperiksa dokter: 診察 (shinsatsu)
+kronis | 慢性の | mansei no | まんせいの
+meresepkan | 処方する | shohō suru | しょほうする
+perangkatkeras | ハードウェア | hādowea
+kodeprogram | コード | kōdo | juga ソースコード
+enkripsi | 暗号化 | angōka | あんごうか
+peretas | ハッカー | hakkā
+viruskomputer | コンピューターウイルス | konpyūtā uirusu
+antarmuka | インターフェース | intāfēsu
+pengguna | ユーザー | yūzā | formal: 利用者 (riyōsha)
+koneksi | 接続 | setsuzoku | せつぞく
+menginstal | インストールする | insutōru suru
+masukakun | ログインする | roguin suru
+wisatawan | 観光客 | kankōkyaku | かんこうきゃく
+objekwisata | 観光地 | kankōchi | かんこうち; juga 観光スポット
+akomodasi | 宿泊施設 | shukuhaku shisetsu | しゅくはくしせつ
+layanankamar | ルームサービス | rūmu sābisu
+biroperjalanan | 旅行代理店 | ryokō dairiten | りょこうだいりてん
+kunjungan | 訪問 | hōmon | ほうもん
+musimramai | 繁忙期 | hanbōki | はんぼうき; juga ハイシーズン
+pengembaliandana | 返金 | henkin | へんきん
+melayani | 接客する | sekkyaku suru | せっきゃくする; menjamu: もてなす
+menyambut | 歓迎する | kangei suru | かんげいする; juga 迎える (mukaeru)
+kampanye | キャンペーン | kyanpēn
+konsumen | 消費者 | shōhisha | しょうひしゃ
+pesaing | 競合他社 | kyōgō tasha | きょうごうたしゃ; juga ライバル
+survei | 調査 | chōsa | ちょうさ; kuesioner: アンケート
+kualitas | 品質 | hinshitsu | ひんしつ
+garansi | 保証 | hoshō | ほしょう; kartu garansi: 保証書 (hoshōsho)
+logo | ロゴ | rogo
+penawaran | 供給 | kyōkyū | きょうきゅう; penawaran khusus: 特別オファー
+permintaan | 需要 | juyō | じゅよう
+meluncurkan | 発売する | hatsubai suru | はつばいする; layanan: ローンチする
+kebenaran | 真実 | shinjitsu | しんじつ; kebenaran filosofis: 真理 (shinri)
+kebahagiaan | 幸福 | kōfuku | こうふく; sehari-hari: 幸せ (shiawase)
+moralitas | 道徳 | dōtoku | どうとく
+takdir | 運命 | unmei | うんめい
+martabat | 尊厳 | songen | そんげん
+ketidakpastian | 不確実性 | fukakujitsusei | ふかくじつせい
+kesetaraan | 平等 | byōdō | びょうどう
+kemanusiaan | 人間性 | ningensei | にんげんせい; nilai kemanusiaan: 人道 (jindō)
+keindahan | 美 | bi | び; juga 美しさ (utsukushisa)
+kehendakbebas | 自由意志 | jiyū ishi | じゆういし
+atasperhatian | 何卒よろしくお願い申し上げます | nanitozo yoroshiku onegai mōshiagemasu | なにとぞよろしくおねがいもうしあげます; penutup surat resmi
+denganini | ここに | koko ni | pola resmi: ここに〜いたします
+yangterhormat | 〜様 | sama | さま; ditulis setelah nama penerima; untuk instansi: 御中 (onchū)
+hormatsaya | 敬白 | keihaku | けいはく; penutup surat sangat resmi; yang umum: 敬具 (keigu)
+notulen | 議事録 | gijiroku | ぎじろく
+agenda | 議題 | gidai | ぎだい; juga アジェンダ
+permohonan | 申請 | shinsei | しんせい; surat permohonan: 申請書 (shinseisho)
+pernyataan | 声明 | seimei | せいめい; pernyataan resmi: 公式声明
+menyetujui | 承認する | shōnin suru | しょうにんする; setuju: 同意する (dōi suru)
+menyampaikan | 伝える | tsutaeru | つたえる; bentuk hormat: 申し上げる (mōshiageru)
+menafsirkan | 解釈する | kaishaku suru | かいしゃくする
+mengkritik | 批判する | hihan suru | ひはんする; mengulas karya: 批評する (hihyō suru)
+meringkas | 要約する | yōyaku suru | ようやくする
+premis | 前提 | zentei | ぜんてい
+kontradiksi | 矛盾 | mujun | むじゅん
+ambiguitas | 曖昧さ | aimaisa | あいまいさ
+narasi | 語り | katari | かたり; juga ナラティブ
+klaim | 主張 | shuchō | しゅちょう
+subjektif | 主観的な | shukanteki na | しゅかんてきな
+objektif | 客観的な | kyakkanteki na | きゃっかんてきな
+metafora | 隠喩 | in'yu | いんゆ; juga メタファー
+simbol | 象徴 | shōchō | しょうちょう; juga シンボル
+hiperbola | 誇張法 | kochōhō | こちょうほう
+idiom | 慣用句 | kan'yōku | かんようく
+tekateki | なぞなぞ | nazonazo | misteri: 謎 (nazo)
+permainankata | 言葉遊び | kotoba asobi | ことばあそび; plesetan: 駄洒落 (dajare)
+konotasi | コノテーション | konotēshon | juga 言外の意味 (gengai no imi)
+dongeng | おとぎ話 | otogibanashi | おとぎばなし; juga 童話 (dōwa)
+fabel | 寓話 | gūwa | ぐうわ
+puitis | 詩的な | shiteki na | してきな
 `,
   phrases: `
 s1 | お元気ですか？ | o-genki desu ka?

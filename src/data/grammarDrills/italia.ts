@@ -181,6 +181,14 @@ Hai ___ la lettera? | scritto | scrivuto / scriveto | Apakah kamu sudah menulis 
 ? | I ragazzi sono partiti stamattina. | I ragazzi hanno partito stamattina. / I ragazzi sono partito stamattina. | Anak-anak itu berangkat tadi pagi. | partire memakai essere, dan participio-nya jamak maskulin -i.
 ? | Abbiamo visto un bel film. | Siamo visto un bel film. / Abbiamo vedere un bel film. | Kami menonton film yang bagus. | vedere memakai avere, dan participio-nya visto.`,
 
+    "Imperfetto: kebiasaan dan latar cerita": `
+Quando avevo dieci anni, ___ sempre al mare d'estate. | andavo | sono andato / vado | Waktu berumur sepuluh tahun, saya selalu pergi ke pantai saat musim panas. | Kebiasaan di masa lalu (sempre, d'estate) memakai imperfetto.
+Ieri sera ___ una pizza con gli amici. | abbiamo mangiato | mangiavamo / mangiamo | Tadi malam kami makan pizza bersama teman-teman. | Kejadian sekali yang selesai (ieri sera) memakai passato prossimo.
+Mentre io ___ la cena, è arrivata mia sorella. | preparavo | ho preparato / preparo | Saat saya sedang menyiapkan makan malam, saudara perempuan saya datang. | Kegiatan yang sedang berlangsung saat kejadian lain terjadi memakai imperfetto.
+Da piccola Giulia ___ molto timida. | era | è stata / ero | Waktu kecil Giulia sangat pemalu. | Keadaan atau sifat di masa lalu memakai imperfetto; essere untuk lei adalah era.
+? | Quando sono uscito, pioveva. | Quando uscivo, è piovuto. / Quando sono uscito, piovevo. | Ketika saya keluar, hari sedang hujan. | Cuaca sebagai latar memakai imperfetto (pioveva); kejadian sekali memakai passato prossimo (sono uscito).
+? | Prima mio nonno faceva una passeggiata ogni mattina. | Prima mio nonno ha fatto una passeggiata ogni mattina. / Prima mio nonno fava una passeggiata ogni mattina. | Dulu kakek saya berjalan-jalan setiap pagi. | Kebiasaan (ogni mattina) memakai imperfetto; fare memakai batang fac-: faceva.`,
+
     "Futuro semplice": `
 Domani ___ a mia madre. | telefonerò | telefonarò / telefonerà | Besok saya akan menelepon ibu saya. | Pada futuro, -are berubah menjadi -er-; akhiran untuk io adalah -ò.
 L'estate prossima ___ in Sicilia. | andremo | anderemo / andaremo | Musim panas depan kami akan pergi ke Sisilia. | andare tidak beraturan di futuro: andr- + -emo.

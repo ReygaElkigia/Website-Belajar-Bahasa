@@ -184,6 +184,14 @@ Mientras yo ___ la cena, sonó el teléfono. | preparaba | preparé / preparo | 
 ? | Terminé la universidad hace dos años. | Terminaba la universidad hace dos años. / Termino la universidad hace dos años. | Saya lulus kuliah dua tahun yang lalu. | Kejadian sekali yang selesai (hace dos años) memakai indefinido.
 ? | Cuando llegué, la casa estaba vacía. | Cuando llegué, la casa estuvo vacía. / Cuando llegaba, la casa estuvo vacía. | Ketika saya tiba, rumah itu kosong. | Keadaan latar memakai imperfecto (estaba); kejadian yang menyela memakai indefinido (llegué).`,
 
+    "Pretérito perfecto: he comido, ya, todavía no": `
+¿___ comido paella alguna vez? | Has | Eres / Tienes | Apakah kamu pernah makan paella? | Pretérito perfecto selalu memakai haber (has), bukan ser atau tener.
+Esta mañana he ___ mi habitación. | limpiado | limpiada / limpio | Tadi pagi saya membersihkan kamar saya. | Setelah haber, participio tidak berubah menurut gender atau jumlah: selalu -o.
+Todavía no hemos ___ los deberes. | hecho | hacido / haciendo | Kami belum mengerjakan PR. | hacer punya participio tak beraturan: hecho.
+Mis padres nunca ___ en avión. | han viajado | ha viajado / han viajando | Orang tua saya belum pernah naik pesawat. | Untuk ellos/ellas, haber berbentuk han, lalu participio berakhiran -ado.
+? | Esta semana he ido dos veces al gimnasio. | Esta semana he iendo dos veces al gimnasio. / Esta semana soy ido dos veces al gimnasio. | Minggu ini saya sudah dua kali pergi ke pusat kebugaran. | Participio ir adalah ido, dan kata bantunya selalu haber.
+? | ¿Ya has escrito el correo? | ¿Ya has escribido el correo? / ¿Ya has el correo escrito? | Apakah kamu sudah menulis emailnya? | escribir punya participio tak beraturan escrito, dan haber tidak dipisahkan dari participio.`,
+
     "Masa depan: ir a + infinitif dan futuro": `
 Esta tarde ___ a jugar al fútbol. | voy | vaya / ir | Sore ini saya akan bermain sepak bola. | Rencana dekat: ir dikonjugasi (voy) + a + infinitif.
 ¿Qué ___ a hacer el fin de semana? | vas | vamos / ir | Kamu mau melakukan apa akhir pekan ini? | Ir dikonjugasi mengikuti subjek: tú vas a + infinitif.

@@ -197,6 +197,14 @@ ___ платье слишком дорогое. | Это {eto} | Этот {etot}
 ? | Моя сестра выше, чем я. {moya sestra vyshe, chem ya.} | Моя сестра выше, чем меня. {moya sestra vyshe, chem menya.} / Моя сестра высокее, чем я. {moya sestra vysokeye, chem ya.} | Saudara perempuan saya lebih tinggi daripada saya. | Высокий punya bentuk tak beraturan выше; setelah чем pembanding tetap nominatif (я). | moya sestra vyshe, chem ya.
 ? | Это самый вкусный торт. {eto samyy vkusnyy tort.} | Это самый вкуснее торт. {eto samyy vkusneye tort.} / Это самая вкусная торт. {eto samaya vkusnaya tort.} | Ini kue paling enak. | Самый + kata sifat biasa, keduanya ikut gender торт (maskulin). | eto samyy vkusnyy tort.`,
 
+    "Kasus instrumental: с другом, работать врачом": `
+Я люблю гулять с ___. | собакой {sobakoy} | собака {sobaka} / собаку {sobaku} | Saya suka berjalan-jalan dengan anjing saya. | Setelah с (bersama) dipakai instrumental; kata feminin berakhiran -а menjadi -ой. | ya lyublyu gulyat' s sobakoy.
+Мой отец работает ___. | инженером {inzhenerom} | инженер {inzhener} / инженера {inzhenera} | Ayah saya bekerja sebagai insinyur. | Pekerjaan setelah работать memakai instrumental: maskulin + -ом. | moy otets rabotayet inzhenerom.
+Ты пойдёшь в кино со ___? | мной {mnoy} | меня {menya} / я {ya} | Kamu mau pergi ke bioskop bersama saya? | Bentuk instrumental я adalah мной; с menjadi со sebelum мной. | ty poydyosh' v kino so mnoy?
+Моя сестра интересуется ___. | музыкой {muzykoy} | музыка {muzyka} / музыку {muzyku} | Saudara perempuan saya tertarik pada musik. | интересоваться selalu diikuti instrumental: музыка menjadi музыкой. | moya sestra interesuyetsya muzykoy.
+? | Мы ездили на дачу с друзьями. {my yezdili na dachu s druz'yami.} | Мы ездили на дачу с друзья. {my yezdili na dachu s druz'ya.} / Мы ездили на дачу с друзей. {my yezdili na dachu s druzey.} | Kami pergi ke dacha bersama teman-teman. | Instrumental jamak berakhiran -ами/-ями: друзья menjadi друзьями. | my yezdili na dachu s druz'yami.
+? | Он хочет стать врачом. {on khochet stat' vrachom.} | Он хочет стать врач. {on khochet stat' vrach.} / Он хочет стать врача. {on khochet stat' vracha.} | Dia (lk) ingin menjadi dokter. | Setelah стать (menjadi), pekerjaan memakai instrumental: врачом. | on khochet stat' vrachom.`,
+
     "Aspek kata kerja dalam narasi": `
 Когда я ___ ужин, пришёл брат. | готовил {gotovil} | приготовил {prigotovil} / готовлю {gotovlyu} | Ketika saya (lk) sedang memasak makan malam, saudara laki-laki saya datang. | Latar yang sedang berlangsung memakai imperfektif; peristiwa yang menyela memakai perfektif. | kogda ya gotovil uzhin, prishyol brat.
 Она ___ письмо и пошла на почту. | написала {napisala} | писала {pisala} / пишет {pishet} | Dia (pr) selesai menulis surat lalu pergi ke kantor pos. | Rangkaian tindakan yang tuntas satu per satu memakai perfektif. | ona napisala pis'mo i poshla na pochtu.

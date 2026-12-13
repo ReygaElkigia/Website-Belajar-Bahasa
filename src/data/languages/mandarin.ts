@@ -651,10 +651,171 @@ tumbuh | 长大 | zhǎngdà
 pindah | 搬家 | bānjiā
 lulus | 毕业 | bìyè
 mencoba | 尝试 | chángshì
-memutuskan | 解决 | jiějué
+memutuskan | 决定 | juédìng | 解决 (jiějué) = menyelesaikan masalah
 kesempatan | 机会 | jīhuì
 keputusan | 决定 | juédìng
 sejarah | 历史 | lìshǐ
+# ---------- B2–C2 tambahan
+atasan | 上司 | shàngsi | juga: 领导 (lǐngdǎo)
+karyawan | 员工 | yuángōng
+perusahaan | 公司 | gōngsī | resmi: 企业 (qǐyè)
+lowongan | 职位空缺 | zhíwèi kòngquē | iklan lowongan: 招聘 (zhāopìn)
+cuti | 休假 | xiūjià | cuti tahunan: 年假 (niánjià)
+kenaikanjabatan | 升职 | shēngzhí | resmi: 晋升 (jìnshēng)
+lembur | 加班 | jiābān
+keterampilan | 技能 | jìnéng
+mempekerjakan | 雇用 | gùyòng | juga: 聘用 (pìnyòng)
+memecat | 解雇 | jiěgù | santai: 炒鱿鱼 (chǎo yóuyú)
+wartawan | 记者 | jìzhě
+suratkabar | 报纸 | bàozhǐ
+mediasosial | 社交媒体 | shèjiāo méitǐ
+situsweb | 网站 | wǎngzhàn
+hoaks | 假新闻 | jiǎ xīnwén | desas-desus: 谣言 (yáoyán)
+pengikut | 粉丝 | fěnsī | resmi: 关注者 (guānzhùzhě)
+algoritma | 算法 | suànfǎ
+siaran | 广播 | guǎngbō | siaran langsung: 直播 (zhíbō)
+mengunggah | 上传 | shàngchuán
+berlangganan | 订阅 | dìngyuè
+pemanasanglobal | 全球变暖 | quánqiú biànnuǎn
+emisi | 碳排放 | tàn páifàng
+kekeringan | 干旱 | gānhàn
+penggundulanhutan | 森林砍伐 | sēnlín kǎnfá
+satwaliar | 野生动物 | yěshēng dòngwù
+sumberdaya | 自然资源 | zìrán zīyuán
+masyarakat | 社会 | shèhuì | komunitas: 社区 (shèqū)
+kemiskinan | 贫困 | pínkùn
+mencemari | 污染 | wūrǎn | sama dengan nominanya
+mengurangi | 减少 | jiǎnshǎo
+misalnya | 例如 | lìrú | santai: 比如 (bǐrú)
+sehingga | 从而 | cóng'ér | santai: 所以 (suǒyǐ)
+dengankatalain | 换句话说 | huàn jù huà shuō
+singkatnya | 总之 | zǒngzhī | juga: 简而言之 (jiǎn ér yán zhī)
+argumen | 论点 | lùndiǎn
+fakta | 事实 | shìshí
+kelebihan | 优点 | yōudiǎn
+kekurangan | 缺点 | quēdiǎn
+berdebat | 辩论 | biànlùn | juga: 争论 (zhēnglùn)
+meyakinkan | 说服 | shuōfú
+utang | 债务 | zhàiwù | berutang: 欠 (qiàn)
+pinjaman | 贷款 | dàikuǎn
+sukubunga | 利率 | lìlǜ
+saham | 股票 | gǔpiào
+pengangguran | 失业 | shīyè | angka pengangguran: 失业率
+anggaran | 预算 | yùsuàn
+ekspor | 出口 | chūkǒu
+impor | 进口 | jìnkǒu
+pendapatan | 收入 | shōurù
+modal | 资本 | zīběn | dana usaha: 资金 (zījīn)
+ilmuwan | 科学家 | kēxuéjiā
+laboratorium | 实验室 | shíyànshì
+jurnal | 学术期刊 | xuéshù qīkān
+variabel | 变量 | biànliàng
+sampel | 样本 | yàngběn
+tesis | 论文 | lùnwén | skripsi: 毕业论文 (bìyè lùnwén)
+statistik | 统计 | tǒngjì | data statistik: 统计数据
+penemuan | 发现 | fāxiàn | invensi: 发明 (fāmíng)
+mengamati | 观察 | guānchá
+mengukur | 测量 | cèliáng
+hakim | 法官 | fǎguān
+pengacara | 律师 | lǜshī
+parlemen | 议会 | yìhuì | di Tiongkok: 人大 (Réndà)
+menteri | 部长 | bùzhǎng
+presiden | 总统 | zǒngtǒng | Presiden RRT: 国家主席 (guójiā zhǔxí)
+konstitusi | 宪法 | xiànfǎ
+partaipolitik | 政党 | zhèngdǎng
+kejahatan | 犯罪 | fànzuì | juga: 罪行 (zuìxíng)
+melanggar | 违法 | wéifǎ | melanggar aturan: 违反 (wéifǎn)
+menuntut | 起诉 | qǐsù
+seniman | 艺术家 | yìshùjiā
+lukisan | 绘画 | huìhuà | sebuah lukisan: 画 (huà)
+patung | 雕塑 | diāosù | patung sosok: 雕像 (diāoxiàng)
+novel | 小说 | xiǎoshuō
+puisi | 诗歌 | shīgē
+teater | 戏剧 | xìjù | gedung teater: 剧院 (jùyuàn)
+festival | 节日 | jiérì | festival seni: 艺术节 (yìshùjié)
+adatistiadat | 风俗习惯 | fēngsú xíguàn
+upacara | 仪式 | yíshì
+menciptakan | 创造 | chuàngzào | berkarya seni: 创作 (chuàngzuò)
+dokterspesialis | 专科医生 | zhuānkē yīshēng
+infeksi | 感染 | gǎnrǎn
+tekanandarah | 血压 | xuèyā
+suntikan | 打针 | dǎzhēn | resmi: 注射 (zhùshè)
+efeksamping | 副作用 | fùzuòyòng
+dosis | 剂量 | jìliàng
+rawatinap | 住院 | zhùyuàn
+pemeriksaan | 检查 | jiǎnchá | cek kesehatan: 体检 (tǐjiǎn)
+kronis | 慢性的 | mànxìng de | penyakit kronis: 慢性病
+meresepkan | 开药 | kāi yào | resmi: 开处方 (kāi chǔfāng)
+perangkatkeras | 硬件 | yìngjiàn
+kodeprogram | 代码 | dàimǎ
+enkripsi | 加密 | jiāmì
+peretas | 黑客 | hēikè
+viruskomputer | 电脑病毒 | diànnǎo bìngdú
+antarmuka | 界面 | jièmiàn | antarmuka pengguna: 用户界面
+pengguna | 用户 | yònghù
+koneksi | 连接 | liánjiē | koneksi internet: 网络连接
+menginstal | 安装 | ānzhuāng
+masukakun | 登录 | dēnglù | keluar akun: 退出 (tuìchū)
+wisatawan | 游客 | yóukè
+objekwisata | 景点 | jǐngdiǎn | lengkap: 旅游景点
+akomodasi | 住宿 | zhùsù
+layanankamar | 客房服务 | kèfáng fúwù
+biroperjalanan | 旅行社 | lǚxíngshè
+kunjungan | 访问 | fǎngwèn | berkunjung ke tempat: 参观 (cānguān)
+musimramai | 旅游旺季 | lǚyóu wàngjì | musim sepi: 淡季 (dànjì)
+pengembaliandana | 退款 | tuìkuǎn
+melayani | 服务 | fúwù | melayani tamu: 接待 (jiēdài)
+menyambut | 欢迎 | huānyíng | menjemput tamu: 迎接 (yíngjiē)
+kampanye | 广告活动 | guǎnggào huódòng | juga: 营销活动 (yíngxiāo huódòng)
+konsumen | 消费者 | xiāofèizhě
+pesaing | 竞争对手 | jìngzhēng duìshǒu
+survei | 调查 | diàochá | kuesioner: 问卷 (wènjuàn)
+kualitas | 质量 | zhìliàng | juga: 品质 (pǐnzhì)
+garansi | 保修 | bǎoxiū
+logo | 标志 | biāozhì | juga: 商标 (shāngbiāo)
+penawaran | 供给 | gōngjǐ | penawaran harga: 报价 (bàojià)
+permintaan | 需求 | xūqiú
+meluncurkan | 推出 | tuīchū | juga: 发布 (fābù)
+kebenaran | 真理 | zhēnlǐ | kejadian sebenarnya: 真相 (zhēnxiàng)
+kebahagiaan | 幸福 | xìngfú
+moralitas | 道德 | dàodé
+takdir | 命运 | mìngyùn
+martabat | 尊严 | zūnyán
+ketidakpastian | 不确定性 | bú quèdìngxìng
+kesetaraan | 平等 | píngděng
+kemanusiaan | 人性 | rénxìng | umat manusia: 人类 (rénlèi)
+keindahan | 美 | měi | juga: 美丽 (měilì)
+kehendakbebas | 自由意志 | zìyóu yìzhì
+atasperhatian | 感谢您的关注 | gǎnxiè nín de guānzhù | juga: 谢谢您的支持与配合
+denganini | 特此 | tècǐ | 特此通知 = dengan ini diberitahukan
+yangterhormat | 尊敬的 | zūnjìng de | sebelum nama: 尊敬的王先生
+hormatsaya | 敬上 | jìngshàng | setelah nama pengirim: 李明敬上
+notulen | 会议记录 | huìyì jìlù | juga: 会议纪要 (huìyì jìyào)
+agenda | 议程 | yìchéng
+permohonan | 申请 | shēnqǐng | surat permohonan: 申请书 (shēnqǐngshū)
+pernyataan | 声明 | shēngmíng
+menyetujui | 批准 | pīzhǔn | setuju (pendapat): 同意 (tóngyì)
+menyampaikan | 表示 | biǎoshì | 谨表示感谢 = menyampaikan terima kasih; menyampaikan pesan: 转达
+menafsirkan | 解读 | jiědú | juga: 诠释 (quánshì)
+mengkritik | 批评 | pīpíng
+meringkas | 概括 | gàikuò | juga: 总结 (zǒngjié)
+premis | 前提 | qiántí
+kontradiksi | 矛盾 | máodùn
+ambiguitas | 歧义 | qíyì | juga: 模糊性 (móhuxìng)
+narasi | 叙事 | xùshì
+klaim | 主张 | zhǔzhāng | juga: 说法 (shuōfa)
+subjektif | 主观的 | zhǔguān de
+objektif | 客观的 | kèguān de
+metafora | 隐喻 | yǐnyù | juga: 暗喻 (ànyù)
+simbol | 象征 | xiàngzhēng | tanda: 符号 (fúhào)
+hiperbola | 夸张 | kuāzhāng
+idiom | 习语 | xíyǔ | idiom empat karakter: 成语 (chéngyǔ)
+tekateki | 谜语 | míyǔ
+permainankata | 双关语 | shuāngguānyǔ | juga: 文字游戏 (wénzì yóuxì)
+konotasi | 内涵 | nèihán | konotasi negatif: 贬义 (biǎnyì), positif: 褒义 (bāoyì)
+dongeng | 童话 | tónghuà | cerita rakyat: 民间故事
+fabel | 寓言 | yùyán
+puitis | 富有诗意的 | fùyǒu shīyì de | singkat: 诗意的
 `,
   phrases: `
 s1 | 你好吗？ | nǐ hǎo ma?

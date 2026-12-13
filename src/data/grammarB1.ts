@@ -123,6 +123,14 @@ It was the best day of my life. | Itu hari terbaik dalam hidup saya.`,
 我还没吃早饭。 | wǒ hái méi chī zǎofàn. | Saya belum sarapan.`,
     },
     {
+      title: "Pelengkap hasil: 完, 到, 懂, 好",
+      body: "Bahasa Mandarin sering menempelkan kata kedua di belakang kata kerja untuk menunjukkan hasil tindakan: 看完 (selesai membaca atau menonton), 找到 (berhasil menemukan), 听懂 (mendengar sampai paham), 做好 (selesai dan siap). 了 diletakkan setelah pelengkap, dan bentuk negatifnya memakai 没 tanpa 了: 我没听懂.",
+      examples: `
+我看完了这本书。 | wǒ kànwán le zhè běn shū. | Saya sudah selesai membaca buku ini.
+你找到钥匙了吗？ | nǐ zhǎodào yàoshi le ma? | Apakah kamu sudah menemukan kuncinya?
+老师的话我没听懂。 | lǎoshī de huà wǒ méi tīngdǒng. | Saya tidak paham apa yang dikatakan guru.`,
+    },
+    {
       title: "Masa depan: 要, 会, dan 打算",
       body: "Tambahkan keterangan waktu, lalu 要 (akan, mau), 会 (kemungkinan atau ramalan), atau 打算 (berencana) sebelum kata kerja.",
       examples: `
@@ -148,6 +156,14 @@ It was the best day of my life. | Itu hari terbaik dalam hidup saya.`,
 ذهبت إلى السوق. | dhahabtu ilā as-sūq. | Saya pergi ke pasar.
 زرنا المتحف أمس. | zurnā al-matḥaf ams. | Kami mengunjungi museum kemarin.
 هل أكلت؟ | hal akalta? | Apakah kamu (lk) sudah makan?`,
+    },
+    {
+      title: "Negasi: لا, لم, dan ليس",
+      body: "Kata kerja kini disangkal dengan لا: لا أعرف. Untuk lampau, pakai لم + kata kerja kini bentuk majzūm: vokal akhirnya hilang, dan akhiran ـون atau ـين kehilangan nūn (لم أذهب, لم يكتبوا). ما + kata kerja lampau juga lazim. Kalimat tanpa kata kerja disangkal dengan ليس, yang menyesuaikan subjek: لست, ليست, لسنا.",
+      examples: `
+لا أعرف الجواب. | lā aʿrifu al-jawāb. | Saya tidak tahu jawabannya.
+لم أذهب إلى العمل أمس. | lam adhhab ilā al-ʿamal ams. | Kemarin saya tidak pergi bekerja.
+لست طالبا، أنا مدرس. | lastu ṭāliban, anā mudarris. | Saya bukan mahasiswa; saya guru.`,
     },
     {
       title: "Masa depan dengan سـ dan سوف",
@@ -192,6 +208,14 @@ Der Zug ist schneller als der Bus. | Kereta lebih cepat daripada bus.
 Mein Bruder ist älter als ich. | Saudara laki-laki saya lebih tua daripada saya.
 Im Sommer ist es hier am schönsten. | Di sini paling indah saat musim panas.`,
     },
+    {
+      title: "Anak kalimat: weil, dass, wenn",
+      body: "Setelah kata penghubung weil (karena), dass (bahwa), dan wenn (kalau, setiap kali), kata kerja yang dikonjugasi pindah ke akhir anak kalimat, dan anak kalimat dipisahkan dengan koma. Jika anak kalimat diletakkan di depan, kalimat induk langsung dimulai dengan kata kerja: Wenn es regnet, bleibe ich zu Hause.",
+      examples: `
+Ich lerne Deutsch, weil ich in Berlin studieren möchte. | Saya belajar bahasa Jerman karena saya ingin kuliah di Berlin.
+Ich glaube, dass er heute nicht kommt. | Saya rasa dia (laki-laki) hari ini tidak datang.
+Wenn es regnet, bleibe ich zu Hause. | Kalau hujan, saya tinggal di rumah.`,
+    },
   ],
 
   prancis: [
@@ -202,6 +226,14 @@ Im Sommer ist es hier am schönsten. | Di sini paling indah saat musim panas.`,
 J'ai visité le musée. | Saya mengunjungi museum.
 Elle est allée à Lyon. | Dia (pr) pergi ke Lyon.
 Nous avons mangé au restaurant. | Kami makan di restoran.`,
+    },
+    {
+      title: "Imparfait: kebiasaan dan latar cerita",
+      body: "Imparfait dibentuk dari batang kata bentuk nous (nous parlons → parl-) + -ais, -ais, -ait, -ions, -iez, -aient; être tidak beraturan: j'étais. Imparfait dipakai untuk kebiasaan, keadaan, dan latar di masa lalu, sedangkan passé composé untuk kejadian yang selesai atau yang menyela.",
+      examples: `
+Quand j'étais petit, je jouais au foot tous les jours. | Waktu kecil, saya (lk) bermain sepak bola setiap hari.
+Il faisait beau et la plage était calme. | Cuacanya cerah dan pantainya tenang.
+Je regardais la télé quand le téléphone a sonné. | Saya sedang menonton TV ketika telepon berbunyi.`,
     },
     {
       title: "Masa depan: futur proche dan futur simple",
@@ -229,6 +261,14 @@ C'est le meilleur restaurant de la ville. | Ini restoran terbaik di kota.`,
 Ayer visité a mi abuela. | Kemarin saya mengunjungi nenek.
 Fuimos a la playa en agosto. | Kami pergi ke pantai pada bulan Agustus.
 De niño, jugaba al fútbol todos los días. | Waktu kecil, saya bermain sepak bola setiap hari.`,
+    },
+    {
+      title: "Pretérito perfecto: he comido, ya, todavía no",
+      body: "haber (he, has, ha, hemos, habéis, han) + participio (-ado, -ido) dipakai untuk pengalaman (alguna vez, nunca) dan kejadian dalam rentang waktu yang belum berakhir (hoy, esta semana, ya, todavía no). Beberapa participio tak beraturan: hacer → hecho, ver → visto, escribir → escrito, decir → dicho. Di sebagian besar Amerika Latin, indefinido lebih sering dipakai untuk kejadian yang baru terjadi.",
+      examples: `
+¿Has estado alguna vez en México? | Apakah kamu pernah ke Meksiko?
+Hoy he trabajado mucho. | Hari ini saya sudah bekerja keras.
+Todavía no hemos visto esa película. | Kami belum menonton film itu.`,
     },
     {
       title: "Masa depan: ir a + infinitif dan futuro",
@@ -273,6 +313,14 @@ Es la mejor paella de la ciudad. | Ini paella terbaik di kota.`,
 Летом теплее, чем зимой. | letom tepleye, chem zimoy. | Musim panas lebih hangat daripada musim dingin.
 Это самый красивый город. | eto samyy krasivyy gorod. | Ini kota paling indah.`,
     },
+    {
+      title: "Kasus instrumental: с другом, работать врачом",
+      body: "Instrumental menjawab с кем? (dengan siapa?) dan чем? (dengan apa?). Akhirannya -ом/-ем untuk maskulin dan netral, -ой/-ей untuk feminin, dan -ами/-ями untuk jamak; kata ganti: со мной, с тобой, с ним, с ней. Selain setelah с (bersama), kasus ini dipakai untuk pekerjaan setelah работать dan стать, serta setelah заниматься dan интересоваться.",
+      examples: `
+Я пью чай с молоком. | ya p'yu chay s molokom. | Saya minum teh dengan susu.
+Мой брат работает врачом. | moy brat rabotayet vrachom. | Saudara laki-laki saya bekerja sebagai dokter.
+Она занимается спортом. | ona zanimayetsya sportom. | Dia (pr) berolahraga.`,
+    },
   ],
 
   italia: [
@@ -283,6 +331,14 @@ Es la mejor paella de la ciudad. | Ini paella terbaik di kota.`,
 Ho mangiato una pizza. | Saya makan pizza.
 Siamo andati a Firenze. | Kami pergi ke Firenze.
 Hai visto il film? | Apakah kamu sudah menonton film itu?`,
+    },
+    {
+      title: "Imperfetto: kebiasaan dan latar cerita",
+      body: "Hapus -re dari infinitif lalu tambahkan -vo, -vi, -va, -vamo, -vate, -vano (parlare → parlavo); essere tidak beraturan (ero, eri, era), dan fare menjadi facevo. Imperfetto dipakai untuk kebiasaan, keadaan, dan latar di masa lalu, sedangkan passato prossimo untuk kejadian yang selesai atau yang menyela.",
+      examples: `
+Da bambino giocavo a calcio ogni giorno. | Waktu kecil, saya bermain sepak bola setiap hari.
+Era una bella giornata e il mare era calmo. | Hari itu cerah dan lautnya tenang.
+Mentre guardavo la TV, è arrivato Marco. | Saat saya sedang menonton TV, Marco datang.`,
     },
     {
       title: "Futuro semplice",
@@ -327,6 +383,14 @@ Roma è più grande di Firenze. | Roma lebih besar daripada Firenze.
 วันนี้ร้อนกว่าเมื่อวาน | wan ni ron kwa muea wan. | Hari ini lebih panas daripada kemarin.
 ร้านนี้อร่อยที่สุด | ran ni aroi thi sut. | Warung ini paling enak.`,
     },
+    {
+      title: "Bisa: ได้, เป็น, dan ไหว",
+      body: "Ketiganya diletakkan setelah kata kerja dan objeknya. ได้ berarti bisa secara umum atau boleh, เป็น berarti bisa karena sudah belajar caranya (berenang, menyetir), dan ไหว berarti sanggup secara tenaga, biasanya dalam bentuk ไม่ไหว. Negatifnya ไม่ได้, ไม่เป็น, ไม่ไหว. Hati-hati: ได้ di depan kata kerja bermakna lain (sempat atau sudah melakukan).",
+      examples: `
+ฉันพูดภาษาไทยได้นิดหน่อย | chan phut phasa thai dai nit noi. | Saya bisa berbicara bahasa Thai sedikit.
+เขาว่ายน้ำไม่เป็น | khao wai nam mai pen. | Dia tidak bisa berenang.
+ฉันเดินไม่ไหวแล้ว | chan doen mai wai laeo. | Saya sudah tidak sanggup berjalan lagi.`,
+    },
   ],
 
   hindi: [
@@ -337,6 +401,14 @@ Roma è più grande di Firenze. | Roma lebih besar daripada Firenze.
 मैं बाज़ार गया। | maiṃ bāzār gayā. | Saya (lk) pergi ke pasar.
 वह कल दिल्ली आई। | vah kal Dillī āī. | Dia (pr) datang ke Delhi kemarin.
 मैंने खाना खाया। | maiṃne khānā khāyā. | Saya sudah makan.`,
+    },
+    {
+      title: "Kebiasaan dan latar masa lalu: करता था, कर रहा था",
+      body: "Kebiasaan di masa lalu memakai batang kata + -tā/-tī/-te lalu था/थी/थे: मैं खेलता था (dulu saya biasa bermain). Kegiatan yang sedang berlangsung di masa lalu memakai batang kata + रहा/रही/रहे lalu था/थी/थे. Keduanya mengikuti gender dan jumlah subjek (perempuan jamak atau hormat: थीं), dan subjeknya tidak diberi ने walaupun kata kerjanya transitif.",
+      examples: `
+बचपन में मैं रोज़ क्रिकेट खेलता था। | bachpan meṃ maiṃ roz krikeṭ kheltā thā. | Waktu kecil saya (lk) bermain kriket setiap hari.
+वह पहले दिल्ली में रहती थी। | vah pahle Dillī meṃ rahtī thī. | Dulu dia (pr) tinggal di Delhi.
+जब तुमने फ़ोन किया, मैं खाना खा रहा था। | jab tumne fon kiyā, maiṃ khānā khā rahā thā. | Ketika kamu menelepon, saya (lk) sedang makan.`,
     },
     {
       title: "Masa depan: -ūṃgā dan -egā",

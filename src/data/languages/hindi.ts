@@ -299,7 +299,7 @@ retorika | वाक्पटुता | vākpaṭutā
 implikasi | निहितार्थ | nihitārth
 # ---------- C2: kiasan
 peribahasa | कहावत | kahāvat
-kiasan | मुहावरा | muhāvrā
+kiasan | लाक्षणिक प्रयोग | lākṣaṇik prayog | मुहावरा (muhāvrā) = idiom
 perumpamaan | उपमा | upmā | metafora: रूपक
 sindiran | व्यंग्य | vyaṅgya | juga: ताना
 pepatah | सूक्ति | sūkti
@@ -655,6 +655,183 @@ memutuskan | निर्णय करना | nirṇay karnā
 kesempatan | अवसर | avsar
 keputusan | निर्णय | nirṇay
 sejarah | इतिहास | itihās
+# B2–C2 tambahan
+# ---------- karier
+atasan | वरिष्ठ अधिकारी | variṣṭh adhikārī | santai: बॉस
+karyawan | कर्मचारी | karmachārī
+perusahaan | कंपनी | kampanī
+lowongan | रिक्ति | rikti | santai: वैकेंसी
+cuti | अवकाश | avkāsh | santai: छुट्टी
+kenaikanjabatan | पदोन्नति | padonnati | santai: प्रमोशन
+lembur | ओवरटाइम | ovarṭāim
+keterampilan | कौशल | kaushal
+mempekerjakan | नियुक्त करना | niyukt karnā | santai: नौकरी पर रखना
+memecat | बर्ख़ास्त करना | barkhāst karnā | santai: नौकरी से निकालना
+# ---------- media
+wartawan | पत्रकार | patrakār
+suratkabar | समाचार पत्र | samāchār patra | santai: अख़बार
+mediasosial | सोशल मीडिया | soshal mīḍiyā
+situsweb | वेबसाइट | vebsāiṭ
+hoaks | फ़र्ज़ी ख़बर | farzī khabar | kabar burung: अफ़वाह
+pengikut | फ़ॉलोअर | fŏloar | baku: अनुयायी
+algoritma | एल्गोरिदम | elgoridam
+siaran | प्रसारण | prasāraṇ | siaran langsung: सीधा प्रसारण
+mengunggah | अपलोड करना | aploḍ karnā
+berlangganan | सदस्यता लेना | sadasyatā lenā | santai: सब्सक्राइब करना
+# ---------- lingkungan
+pemanasanglobal | वैश्विक तापमान वृद्धि | vaishvik tāpmān vṛddhi | santai: ग्लोबल वार्मिंग
+emisi | कार्बन उत्सर्जन | kārban utsarjan
+kekeringan | सूखा | sūkhā
+penggundulanhutan | वनों की कटाई | vanoṃ kī kaṭāī
+satwaliar | वन्यजीव | vanyajīv
+sumberdaya | प्राकृतिक संसाधन | prākṛtik saṃsādhan
+masyarakat | समाज | samāj
+kemiskinan | ग़रीबी | gharībī | baku: निर्धनता
+mencemari | प्रदूषित करना | pradūṣit karnā
+mengurangi | कम करना | kam karnā | baku: घटाना
+# ---------- diskusi
+misalnya | उदाहरण के लिए | udāharaṇ ke lie | santai: जैसे
+sehingga | जिससे | jisse | 'agar': ताकि
+dengankatalain | दूसरे शब्दों में | dūsre shabdoṃ meṃ
+singkatnya | संक्षेप में | saṅkṣep meṃ
+argumen | तर्क | tark
+fakta | तथ्य | tathya
+kelebihan | गुण | guṇ | santai: ख़ूबी
+kekurangan | कमी | kamī | juga: कमज़ोरी
+berdebat | बहस करना | bahas karnā | baku: वाद-विवाद करना
+meyakinkan | राज़ी करना | rāzī karnā | juga: मनाना
+# ---------- ekonomi
+utang | क़र्ज़ | qarz
+pinjaman | ऋण | ṛṇ | santai: लोन
+sukubunga | ब्याज दर | byāj dar
+saham | शेयर | sheyar | pasar saham: शेयर बाज़ार
+pengangguran | बेरोज़गारी | berozgārī
+anggaran | बजट | bajaṭ
+ekspor | निर्यात | niryāt
+impor | आयात | āyāt
+pendapatan | आय | āy | santai: आमदनी
+modal | पूँजी | pūṃjī
+# ---------- ilmu
+ilmuwan | वैज्ञानिक | vaijñānik
+laboratorium | प्रयोगशाला | prayogshālā
+jurnal | शोध पत्रिका | shodh patrikā | santai: जर्नल
+variabel | चर | char | santai: वेरिएबल
+sampel | नमूना | namūnā
+tesis | शोध प्रबंध | shodh prabandh | santai: थीसिस
+statistik | सांख्यिकी | sāṅkhyikī | data statistik: आँकड़े
+penemuan | खोज | khoj | penemuan alat: आविष्कार
+mengamati | अवलोकन करना | avlokan karnā
+mengukur | मापना | māpnā
+# ---------- hukum
+hakim | न्यायाधीश | nyāyādhīsh | santai: जज
+pengacara | वकील | vakīl | baku: अधिवक्ता
+parlemen | संसद | saṃsad
+menteri | मंत्री | mantrī
+presiden | राष्ट्रपति | rāṣṭrapati
+konstitusi | संविधान | saṃvidhān
+partaipolitik | राजनीतिक दल | rājnītik dal | santai: पार्टी
+kejahatan | अपराध | aparādh
+melanggar | उल्लंघन करना | ullaṅghan karnā | melanggar hukum: क़ानून तोड़ना
+menuntut | मुक़दमा करना | muqadmā karnā | menuntut seseorang: ...पर मुक़दमा करना
+# ---------- budaya
+seniman | कलाकार | kalākār
+lukisan | चित्र | chitra | santai: पेंटिंग
+patung | मूर्ति | mūrti
+novel | उपन्यास | upanyās
+puisi | कविता | kavitā
+teater | रंगमंच | raṅgmanch | santai: थिएटर
+festival | उत्सव | utsav | hari raya: त्योहार
+adatistiadat | रीति-रिवाज | rīti-rivāj
+upacara | समारोह | samāroh | upacara keagamaan: अनुष्ठान
+menciptakan | रचना करना | rachnā karnā | juga: सृजन करना
+# ---------- medis
+dokterspesialis | विशेषज्ञ डॉक्टर | visheṣajña ḍŏkṭar
+infeksi | संक्रमण | saṅkramaṇ | santai: इन्फ़ेक्शन
+tekanandarah | रक्तचाप | raktachāp | santai: ब्लड प्रेशर
+suntikan | इंजेक्शन | injekshan
+efeksamping | दुष्प्रभाव | duṣprabhāv | santai: साइड इफ़ेक्ट
+dosis | ख़ुराक | khurāk
+rawatinap | अस्पताल में भर्ती | aspatāl meṃ bhartī | pasien rawat inap: भर्ती मरीज़
+pemeriksaan | जाँच | jāṃch | pemeriksaan medis: चिकित्सा जाँच
+kronis | दीर्घकालिक | dīrghakālik | penyakit kronis: पुरानी बीमारी
+meresepkan | दवा लिखना | davā likhnā
+# ---------- teknologi
+perangkatkeras | हार्डवेयर | hārḍveyar
+kodeprogram | कोड | koḍ
+enkripsi | एन्क्रिप्शन | enkripshan | baku: कूटलेखन
+peretas | हैकर | haikar
+viruskomputer | कंप्यूटर वायरस | kampyūṭar vāyras
+antarmuka | इंटरफ़ेस | inṭarfes
+pengguna | उपयोगकर्ता | upyogkartā | santai: यूज़र
+koneksi | कनेक्शन | kanekshan
+menginstal | इंस्टॉल करना | insṭŏl karnā
+masukakun | लॉग इन करना | lŏg in karnā
+# ---------- pariwisata
+wisatawan | पर्यटक | paryaṭak
+objekwisata | पर्यटन स्थल | paryaṭan sthal
+akomodasi | आवास | āvās | santai: ठहरने की जगह
+layanankamar | रूम सर्विस | rūm sarvis
+biroperjalanan | ट्रैवल एजेंसी | ṭraival ejensī
+kunjungan | दौरा | daurā | bertemu orang: मुलाक़ात
+musimramai | पीक सीज़न | pīk sīzan | musim wisata: पर्यटन का मौसम
+pengembaliandana | धनवापसी | dhanvāpasī | santai: रिफ़ंड
+melayani | सेवा करना | sevā karnā
+menyambut | स्वागत करना | svāgat karnā
+# ---------- pemasaran
+kampanye | विज्ञापन अभियान | vijñāpan abhiyān
+konsumen | उपभोक्ता | upbhoktā
+pesaing | प्रतिस्पर्धी | pratispardhī
+survei | सर्वेक्षण | sarvekṣaṇ | santai: सर्वे
+kualitas | गुणवत्ता | guṇvattā
+garansi | वारंटी | vāranṭī
+logo | लोगो | logo
+penawaran | आपूर्ति | āpūrti | penawaran dan permintaan: माँग और आपूर्ति; penawaran promo: ऑफ़र
+permintaan | माँग | māṃg
+meluncurkan | लॉन्च करना | lŏnch karnā
+# ---------- abstrak
+kebenaran | सत्य | satya | santai: सच
+kebahagiaan | ख़ुशी | khushī | baku: प्रसन्नता
+moralitas | सदाचार | sadāchār | juga: नैतिकता
+takdir | भाग्य | bhāgya | santai: क़िस्मत
+martabat | गरिमा | garimā
+ketidakpastian | अनिश्चितता | anishchittā
+kesetaraan | समानता | samāntā
+kemanusiaan | मानवता | mānavtā
+keindahan | सौंदर्य | saundarya | santai: सुंदरता
+kehendakbebas | स्वतंत्र इच्छा | svatantra ichchhā
+# ---------- formal
+atasperhatian | सधन्यवाद | sadhanyavād | ditulis sebelum penutup surat; panjang: आपके सहयोग के लिए धन्यवाद
+denganini | एतद्द्वारा | etaddvārā | 'dengan ini'; santai: इसके द्वारा
+yangterhormat | माननीय | mānanīya | pembuka surat: सेवा में, माननीय ...
+hormatsaya | आपका विश्वासी | āpkā vishvāsī | di atas tanda tangan; juga: भवदीय
+notulen | कार्यवृत्त | kāryavṛtt | santai: मिनट्स
+agenda | कार्यसूची | kāryasūchī | santai: एजेंडा
+permohonan | आवेदन | āvedan | surat permohonan: आवेदन पत्र
+pernyataan | आधिकारिक बयान | ādhikārik bayān | baku: वक्तव्य
+menyetujui | स्वीकृति देना | svīkṛti denā | juga: मंज़ूरी देना
+menyampaikan | प्रेषित करना | preṣit karnā | menyampaikan terima kasih: आभार व्यक्त करना
+# ---------- wacana
+menafsirkan | व्याख्या करना | vyākhyā karnā
+mengkritik | आलोचना करना | ālochnā karnā
+meringkas | सारांश देना | sārāṃsh denā
+premis | आधार वाक्य | ādhār vākya
+kontradiksi | अंतर्विरोध | antarvirodh
+ambiguitas | अस्पष्टता | aspaṣṭtā
+narasi | आख्यान | ākhyān | juga: वर्णन
+klaim | दावा | dāvā
+subjektif | व्यक्तिपरक | vyaktiparak
+objektif | वस्तुनिष्ठ | vastuniṣṭh
+# ---------- kiasan
+metafora | रूपक | rūpak
+simbol | प्रतीक | pratīk
+hiperbola | अतिशयोक्ति | atishayokti
+idiom | मुहावरा | muhāvrā
+tekateki | पहेली | pahelī
+permainankata | शब्दों का खेल | shabdoṃ kā khel | istilah sastra: श्लेष
+konotasi | संकेतार्थ | saṅketārth | juga: निहित अर्थ
+dongeng | परीकथा | parīkathā | cerita rakyat: लोककथा
+fabel | नीतिकथा | nītikathā | contoh: पंचतंत्र
+puitis | काव्यात्मक | kāvyātmak
 `,
   phrases: `
 s1 | आप कैसे हैं? | āp kaise haiṃ?

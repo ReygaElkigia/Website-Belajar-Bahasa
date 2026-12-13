@@ -197,6 +197,14 @@ ___อะไรคะ | นั่น {nan (turun)} | นั้น {nan (tinggi)}
 กาแฟร้านนี้อร่อย___ร้านโน้น | กว่า {kwa} | ที่สุด {thi sut} / มาก {mak} | Kopi di kedai ini lebih enak daripada kedai di sana. | Untuk membandingkan dua hal, pakai กว่า tepat sebelum pembandingnya. | kafae ran ni aroi kwa ran non.
 ในครอบครัวของฉัน แม่ทำอาหารเก่ง___ | ที่สุด {thi sut} | กว่า {kwa} / มากกว่า {mak kwa} | Di keluarga saya, ibu yang paling pandai memasak. | Paling di antara banyak orang memakai ที่สุด; กว่า hanya untuk dua pihak. | nai khrop khrua khong chan, mae tham ahan keng thi sut.`,
 
+    "Bisa: ได้, เป็น, dan ไหว": `
+ผมขับรถ___ เพราะเรียนมาแล้ว | เป็น {pen} | ไหว {wai} / แล้ว {laeo} | Saya bisa menyetir karena sudah belajar. | Keterampilan yang dipelajari memakai เป็น setelah kata kerja dan objeknya. | phom khap rot pen phro rian ma laeo.
+ฉันกิน___แล้ว อิ่มมาก | ไม่ไหว {mai wai} | ไม่เป็น {mai pen} / ไม่เคย {mai khoei} | Saya sudah tidak sanggup makan lagi, kenyang sekali. | Tidak sanggup karena tenaga atau kapasitas habis memakai ไม่ไหว. | chan kin mai wai laeo, im mak.
+พรุ่งนี้ฉันไปทำงาน___ เพราะไม่สบาย | ไม่ได้ {mai dai} | ไม่เป็น {mai pen} / ไม่เคย {mai khoei} | Besok saya tidak bisa pergi bekerja karena sakit. | Tidak bisa karena keadaan memakai ไม่ได้; ไม่เป็น berarti tidak tahu caranya. | phrung ni chan pai tham ngan mai dai phro mai sabai.
+คุณพูดภาษาอังกฤษ___ไหม | ได้ {dai} | แล้ว {laeo} / ไหว {wai} | Apakah kamu bisa berbicara bahasa Inggris? | Kemampuan umum, termasuk berbahasa, biasanya memakai ได้ di belakang kata kerja dan objeknya. | khun phut phasa angkrit dai mai?
+? | ฉันว่ายน้ำไม่เป็น {chan wai nam mai pen} | ฉันไม่ว่ายน้ำเป็น {chan mai wai nam pen} / ฉันว่ายน้ำเป็นไม่ {chan wai nam pen mai} | Saya tidak bisa berenang. | ไม่ diletakkan tepat sebelum เป็น, dan keduanya di belakang kata kerja. | chan wai nam mai pen.
+? | ที่นี่สูบบุหรี่ไม่ได้ {thi ni sup buri mai dai} | ที่นี่ไม่ได้สูบบุหรี่ {thi ni mai dai sup buri} / ที่นี่สูบบุหรี่ไม่เป็น {thi ni sup buri mai pen} | Di sini tidak boleh merokok. | Larangan memakai ไม่ได้ di belakang kata kerja; ไม่ได้ di depan kata kerja berarti 'tidak (melakukan)'. | thi ni sup buri mai dai.`,
+
     "Pasif dengan ถูก dan ได้รับ": `
 เขา___หัวหน้าดุ | ถูก {thuk} | ได้รับ {dai rap} / โดย {doi} | Dia dimarahi atasan. | Kejadian tidak menyenangkan memakai ถูก, dan pelakunya langsung menyusul tanpa "oleh". | khao thuk hua na du.
 นักเรียน___อนุญาตให้กลับบ้านเร็ว | ได้รับ {dai rap} | ถูก {thuk} / โดน {don} | Para siswa diizinkan pulang lebih awal. | Hal yang menguntungkan memakai ได้รับ; ถูก dan โดน terdengar seperti musibah. | nak rian dai rap anuyat hai klap ban reo.

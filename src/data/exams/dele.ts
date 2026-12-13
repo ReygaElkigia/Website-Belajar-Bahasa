@@ -71,7 +71,7 @@ export const deleA2: Exam = {
           maxWords: 70,
           minutes: 15,
           checklist: ["Salam pembuka dan penutup.", "Keempat poin dijawab.", "Presente untuk rutinitas."],
-          model: "¡Hola, Pedro!\nTrabajo en una agencia de viajes en el centro. Atiendo a los clientes y organizo sus vacaciones. Mis compañeros son muy simpáticos y siempre me ayudan. Lo que más me gusta es hablar con personas de otros países y practicar idiomas. ¿Y tú, qué tal en la universidad?\nUn abrazo,\nRina",
+          model: "¡Hola, Pedro!\n¡Gracias por tu mensaje! Estoy muy contenta con mi nuevo trabajo. Trabajo en una agencia de viajes en el centro. Atiendo a los clientes y organizo sus vacaciones. Mis compañeros son muy simpáticos y siempre me ayudan. Lo que más me gusta es hablar con personas de otros países y practicar idiomas. ¿Y tú, qué tal en la universidad?\nUn abrazo,\nRina",
         },
       ],
     },
@@ -496,7 +496,7 @@ deleC2.parts.push({
       minutes: 15,
       checklist: ["Register formal penuh.", "Informasi lengkap.", "Salam pembuka dan penutup formal."],
       model:
-        "Estimados socios:\nLes informamos de que la reunión prevista para mañana queda aplazada debido a la indisposición de nuestro director. Les proponemos celebrarla el próximo martes a la misma hora. Les agradeceríamos que aportaran los datos actualizados.\nReciban un cordial saludo.",
+        "Estimados socios:\nPor medio de la presente, les informamos de que la reunión prevista para mañana queda aplazada debido a una indisposición repentina de nuestro director. Les proponemos celebrarla el próximo martes a la misma hora, por lo que les rogamos que nos confirmen su disponibilidad. Asimismo, les agradeceríamos que aportaran los datos actualizados. Lamentamos las molestias que este cambio pueda ocasionarles.\nReciban un cordial saludo.",
     },
   ],
 });

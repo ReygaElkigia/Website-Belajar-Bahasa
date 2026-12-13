@@ -278,7 +278,7 @@ keberadaan | การดำรงอยู่ | kan damrong yu
 # ---------- C2: formal
 sehubungan | ตามที่ | tam thi | pembuka surat: ตามที่ท่านได้…
 denganhormat | เรียน | rian | pembuka surat resmi: เรียน + nama/jabatan
-demikian | ขอแสดงความนับถือ | kho sadaeng khwam napthue | penutup surat resmi
+demikian | จึงเรียนมาเพื่อโปรดทราบ | chueng rian ma phuea prot sap | penutup isi surat resmi ("demikian, untuk diketahui")
 terlampir | สิ่งที่ส่งมาด้วย | sing thi song ma duai
 sesuai | ตาม | tam | juga: ตามที่กำหนด
 mempertimbangkan | พิจารณา | phicharana
@@ -299,7 +299,7 @@ retorika | วาทศิลป์ | wathasin
 implikasi | นัยสำคัญ | nai samkhan | dampak: ผลกระทบ
 # ---------- C2: kiasan
 peribahasa | สุภาษิต | suphasit
-kiasan | สำนวน | samnuan
+kiasan | การเปรียบเปรย | kan priap proei | สำนวน (samnuan) = idiom
 perumpamaan | อุปมา | upama | metafora: อุปลักษณ์
 sindiran | การเสียดสี | kan siat si
 pepatah | คำพังเพย | kham phang phoei
@@ -655,6 +655,167 @@ memutuskan | ตัดสินใจ | tatsinchai
 kesempatan | โอกาส | okat
 keputusan | การตัดสินใจ | kan tatsinchai
 sejarah | ประวัติศาสตร์ | prawattisat
+# ---------- B2–C2 tambahan
+atasan | หัวหน้า | hua na | resmi: ผู้บังคับบัญชา (phu bangkhap banchha)
+karyawan | พนักงาน | phanak ngan
+perusahaan | บริษัท | borisat
+lowongan | ตำแหน่งงานว่าง | tamnaeng ngan wang
+cuti | การลา | kan la | cuti tahunan: ลาพักร้อน (la phak ron)
+kenaikanjabatan | การเลื่อนตำแหน่ง | kan luean tamnaeng
+lembur | ทำงานล่วงเวลา | tham ngan luang wela | santai: โอที (o thi)
+keterampilan | ทักษะ | thaksa
+mempekerjakan | จ้าง | chang | juga: ว่าจ้าง (wa chang)
+memecat | ไล่ออก | lai ok | resmi: เลิกจ้าง (loek chang)
+wartawan | นักข่าว | nak khao | resmi: ผู้สื่อข่าว (phu sue khao)
+suratkabar | หนังสือพิมพ์ | nangsue phim
+mediasosial | โซเชียลมีเดีย | sochian midia | resmi: สื่อสังคมออนไลน์ (sue sangkhom onlai)
+situsweb | เว็บไซต์ | wepsai
+hoaks | ข่าวปลอม | khao plom
+pengikut | ผู้ติดตาม | phu tit tam
+algoritma | อัลกอริทึม | ankorithuem
+siaran | การออกอากาศ | kan ok akat | siaran langsung: ถ่ายทอดสด (thai thot sot)
+mengunggah | อัปโหลด | aplot
+berlangganan | สมัครสมาชิก | samak samachik | subscribe kanal: กดติดตาม (kot tit tam)
+pemanasanglobal | ภาวะโลกร้อน | phawa lok ron
+emisi | การปล่อยก๊าซคาร์บอน | kan ploi kat khabon
+kekeringan | ภัยแล้ง | phai laeng
+penggundulanhutan | การตัดไม้ทำลายป่า | kan tat mai thamlai pa
+satwaliar | สัตว์ป่า | sat pa
+sumberdaya | ทรัพยากรธรรมชาติ | sapphayakon thammachat
+masyarakat | สังคม | sangkhom | komunitas: ชุมชน (chumchon)
+kemiskinan | ความยากจน | khwam yak chon
+mencemari | ก่อมลพิษ | ko monlaphit
+mengurangi | ลด | lot | juga: ลดลง (berkurang)
+misalnya | ตัวอย่างเช่น | tua yang chen | singkat: เช่น (chen)
+sehingga | ทำให้ | tham hai | juga: จึง (chueng)
+dengankatalain | กล่าวอีกนัยหนึ่ง | klao ik nai nueng
+singkatnya | โดยสรุป | doi sarup | juga: กล่าวโดยย่อ (klao doi yo)
+argumen | ข้อโต้แย้ง | kho to yaeng
+fakta | ข้อเท็จจริง | kho thet ching
+kelebihan | ข้อดี | kho di
+kekurangan | ข้อเสีย | kho sia | kelemahan: จุดอ่อน (chut on)
+berdebat | โต้วาที | to wathi | berbantah: เถียง (thiang)
+meyakinkan | โน้มน้าว | nom nao | juga: ชักจูง (chak chung)
+utang | หนี้ | ni | juga: หนี้สิน (ni sin)
+pinjaman | เงินกู้ | ngoen ku | kredit bank: สินเชื่อ (sin chuea)
+sukubunga | อัตราดอกเบี้ย | attra dok bia
+saham | หุ้น | hun
+pengangguran | การว่างงาน | kan wang ngan | penganggur: คนว่างงาน
+anggaran | งบประมาณ | ngop praman
+ekspor | การส่งออก | kan song ok
+impor | การนำเข้า | kan nam khao
+pendapatan | รายได้ | rai dai
+modal | เงินทุน | ngoen thun | juga: ทุน (thun)
+ilmuwan | นักวิทยาศาสตร์ | nak witthayasat
+laboratorium | ห้องปฏิบัติการ | hong patibat kan | santai: แล็บ (laep)
+jurnal | วารสารวิชาการ | warasan wichakan
+variabel | ตัวแปร | tua prae
+sampel | กลุ่มตัวอย่าง | klum tua yang
+tesis | วิทยานิพนธ์ | witthayaniphon | skripsi: ปริญญานิพนธ์ (parinya niphon)
+statistik | สถิติ | sathiti
+penemuan | การค้นพบ | kan khon phop | invensi: สิ่งประดิษฐ์ (sing pradit)
+mengamati | สังเกต | sangket
+mengukur | วัด | wat
+hakim | ผู้พิพากษา | phu phiphaksa
+pengacara | ทนายความ | thanai khwam
+parlemen | รัฐสภา | ratthasapha
+menteri | รัฐมนตรี | ratthamontri
+presiden | ประธานาธิบดี | prathanathibodi
+konstitusi | รัฐธรรมนูญ | ratthathammanun
+partaipolitik | พรรคการเมือง | phak kanmueang
+kejahatan | อาชญากรรม | atchayakam
+melanggar | ละเมิด | lamoet | melanggar hukum: ทำผิดกฎหมาย (tham phit kotmai)
+menuntut | ฟ้องร้อง | fong rong | juga: ฟ้อง (fong)
+seniman | ศิลปิน | sinlapin
+lukisan | ภาพวาด | phap wat | lukisan cat: ภาพเขียน (phap khian)
+patung | รูปปั้น | rup pan | seni pahat: ประติมากรรม (pratimakam)
+novel | นวนิยาย | nawaniyai | juga: นิยาย (niyai)
+puisi | บทกวี | bot kawi
+teater | ละครเวที | lakhon wethi | gedung teater: โรงละคร (rong lakhon)
+festival | เทศกาล | thetsakan
+adatistiadat | ขนบธรรมเนียม | khanop thammaniam
+upacara | พิธี | phithi | ritual: พิธีกรรม (phithikam)
+menciptakan | สร้างสรรค์ | sang san | membuat: สร้าง (sang)
+dokterspesialis | แพทย์ผู้เชี่ยวชาญ | phaet phu chiaochan
+infeksi | การติดเชื้อ | kan tit chuea
+tekanandarah | ความดันโลหิต | khwam dan lohit | santai: ความดัน
+suntikan | การฉีดยา | kan chit ya
+efeksamping | ผลข้างเคียง | phon khang khiang
+dosis | ขนาดยา | khanat ya
+rawatinap | นอนโรงพยาบาล | non rong phayaban | pasien rawat inap: ผู้ป่วยใน (phu puai nai)
+pemeriksaan | การตรวจ | kan truat | cek kesehatan: ตรวจสุขภาพ (truat sukhaphap)
+kronis | เรื้อรัง | ruea rang | penyakit kronis: โรคเรื้อรัง
+meresepkan | สั่งยา | sang ya
+perangkatkeras | ฮาร์ดแวร์ | hatwae
+kodeprogram | โค้ด | khot | resmi: รหัสโปรแกรม (rahat prokraem)
+enkripsi | การเข้ารหัส | kan khao rahat
+peretas | แฮกเกอร์ | haekkoe
+viruskomputer | ไวรัสคอมพิวเตอร์ | wairat khomphiutoe
+antarmuka | ส่วนต่อประสาน | suan to prasan | santai: อินเทอร์เฟซ
+pengguna | ผู้ใช้ | phu chai
+koneksi | การเชื่อมต่อ | kan chueam to
+menginstal | ติดตั้ง | tit tang
+masukakun | เข้าสู่ระบบ | khao su rabop | santai: ล็อกอิน
+wisatawan | นักท่องเที่ยว | nak thong thiao
+objekwisata | สถานที่ท่องเที่ยว | sathan thi thong thiao
+akomodasi | ที่พัก | thi phak
+layanankamar | รูมเซอร์วิส | rum soewit | resmi: บริการอาหารในห้องพัก
+biroperjalanan | บริษัทนำเที่ยว | borisat nam thiao | santai: บริษัททัวร์
+kunjungan | การเยี่ยมชม | kan yiam chom | kunjungan resmi: การเยือน (kan yuean)
+musimramai | ฤดูท่องเที่ยว | ruedu thong thiao | santai: ไฮซีซั่น
+pengembaliandana | การคืนเงิน | kan khuen ngoen
+melayani | ให้บริการ | hai borikan
+menyambut | ต้อนรับ | ton rap
+kampanye | แคมเปญ | khaempen | kampanye iklan: แคมเปญโฆษณา
+konsumen | ผู้บริโภค | phu boriphok
+pesaing | คู่แข่ง | khu khaeng
+survei | การสำรวจ | kan samruat | kuesioner: แบบสอบถาม (baep sop tham)
+kualitas | คุณภาพ | khunnaphap
+garansi | การรับประกัน | kan rap prakan
+logo | โลโก้ | loko
+penawaran | อุปทาน | upathan | penawaran harga: ใบเสนอราคา (bai sanoe rakha)
+permintaan | อุปสงค์ | upasong | santai: ความต้องการ (khwam tongkan)
+meluncurkan | เปิดตัว | poet tua
+kebenaran | ความจริง | khwam ching | kebenaran hakiki: สัจธรรม (satchatham)
+kebahagiaan | ความสุข | khwam suk
+moralitas | ศีลธรรม | sinlatham
+takdir | โชคชะตา | chok chata
+martabat | ศักดิ์ศรี | saksi
+ketidakpastian | ความไม่แน่นอน | khwam mai nae non
+kesetaraan | ความเท่าเทียม | khwam thao thiam
+kemanusiaan | มนุษยธรรม | manutsayatham | umat manusia: มนุษยชาติ (manutsayachat)
+keindahan | ความงาม | khwam ngam
+kehendakbebas | เจตจำนงเสรี | chetchamnong seri
+atasperhatian | ขอขอบคุณมา ณ โอกาสนี้ | kho khop khun ma na okat ni | biasanya didahului จึงเรียนมาเพื่อโปรดพิจารณา
+denganini | ขอแจ้งให้ทราบว่า | kho chaeng hai sap wa | = dengan ini diberitahukan bahwa
+yangterhormat | เรียน | rian | sebelum nama/jabatan; pejabat sangat tinggi: กราบเรียน (krap rian)
+hormatsaya | ขอแสดงความนับถือ | kho sadaeng khwam napthue | di atas tanda tangan
+notulen | รายงานการประชุม | rai ngan kan prachum
+agenda | วาระการประชุม | wara kan prachum
+permohonan | คำร้อง | kham rong | juga: คำขอ (kham kho)
+pernyataan | แถลงการณ์ | thalaeng kan
+menyetujui | อนุมัติ | anumat | setuju (pendapat): เห็นด้วย (hen duai)
+menyampaikan | แจ้ง | chaeng | menyampaikan (rasa): ขอแสดง… (kho sadaeng)
+menafsirkan | ตีความ | ti khwam
+mengkritik | วิจารณ์ | wichan | mencela: ติเตียน (ti tian)
+meringkas | ย่อความ | yo khwam | juga: สรุปใจความ (sarup chai khwam)
+premis | ข้ออ้าง | kho ang | istilah logika; sehari-hari juga 'dalih'
+kontradiksi | ความขัดแย้ง | khwam khat yaeng
+ambiguitas | ความกำกวม | khwam kam kuam
+narasi | การเล่าเรื่อง | kan lao rueang
+klaim | ข้อกล่าวอ้าง | kho klao ang
+subjektif | อัตวิสัย | attawisai | juga: เชิงอัตวิสัย
+objektif | ภววิสัย | phawawisai | netral: เป็นกลาง (pen klang)
+metafora | อุปลักษณ์ | uppalak
+simbol | สัญลักษณ์ | sanyalak
+hiperbola | อติพจน์ | atiphot
+idiom | สำนวน | samnuan
+tekateki | ปริศนา | pritsana | teka-teki tebakan: ปริศนาคำทาย (pritsana kham thai)
+permainankata | การเล่นคำ | kan len kham
+konotasi | ความหมายแฝง | khwam mai faeng
+dongeng | นิทาน | nithan
+fabel | นิทานสัตว์ | nithan sat | fabel Aesop: นิทานอีสป (nithan isop)
+puitis | เชิงกวี | choeng kawi | ภาษาเชิงกวี = bahasa puitis
 `,
   phrases: `
 s1 | สบายดีไหม | sabai di mai?

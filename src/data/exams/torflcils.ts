@@ -599,7 +599,7 @@ cilsC.parts.push({
       minutes: 15,
       checklist: ["Register formal.", "Semua informasi tetap ada.", "Salam formal."],
       model:
-        "Gentili partner,\nVi comunichiamo che la riunione prevista per domani è rinviata a causa di un'indisposizione del nostro direttore. Vi proponiamo di tenerla martedì prossimo alla stessa ora. Vi saremmo grati se poteste portare i dati aggiornati.\nCordiali saluti",
+        "Gentili partner,\ncon la presente Vi comunichiamo che la riunione prevista per domani è rinviata a causa di un'improvvisa indisposizione del nostro direttore. Vi proponiamo di tenerla martedì prossimo alla stessa ora e Vi chiediamo cortesemente di confermarci la Vostra disponibilità. Vi saremmo inoltre grati se poteste portare i dati aggiornati, che saranno al centro della discussione. Ci scusiamo per l'inconveniente e restiamo a disposizione per qualsiasi chiarimento.\nCordiali saluti",
     },
   ],
 });

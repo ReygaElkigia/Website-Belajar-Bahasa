@@ -184,6 +184,14 @@ ___多少钱？ | 这条裤子 {zhè tiáo kùzi} | 裤子这 {kùzi zhè} / 这
 ? | 我没看过这部电影。 {wǒ méi kàn guo zhè bù diànyǐng.} | 我不看过这部电影。 {wǒ bú kàn guo zhè bù diànyǐng.} / 我没看过了这部电影。 {wǒ méi kàn guo le zhè bù diànyǐng.} | Saya belum pernah menonton film ini. | Negatif dari 过 memakai 没, bukan 不, dan tidak ditambah 了. | wǒ méi kàn guo zhè bù diànyǐng.
 ? | 你吃过饺子吗？ {nǐ chī guo jiǎozi ma?} | 你吃了过饺子吗？ {nǐ chī le guo jiǎozi ma?} / 你过吃饺子吗？ {nǐ guo chī jiǎozi ma?} | Apakah kamu pernah makan jiaozi? | 过 langsung menempel setelah kata kerja dan tidak digabung dengan 了. | nǐ chī guo jiǎozi ma?`,
 
+    "Pelengkap hasil: 完, 到, 懂, 好": `
+我做___作业了，可以出去玩吗？ | 完 {wán} | 到 {dào} / 懂 {dǒng} | Saya sudah selesai mengerjakan PR, boleh keluar main? | 完 setelah kata kerja menandai tindakan sudah selesai seluruhnya. | wǒ zuòwán zuòyè le, kěyǐ chūqu wán ma?
+我找了半天，终于找___了我的手机。 | 到 {dào} | 完 {wán} / 懂 {dǒng} | Saya mencari lama sekali, akhirnya menemukan HP saya. | 到 menunjukkan tujuan tercapai: 找到 berarti berhasil menemukan. | wǒ zhǎo le bàntiān, zhōngyú zhǎodào le wǒ de shǒujī.
+他说得太快，我没听___。 | 懂 {dǒng} | 了 {le} / 过 {guo} | Dia bicara terlalu cepat, saya tidak paham. | 听懂 berarti mendengar sampai paham; dengan 没, 了 tidak dipakai. | tā shuō de tài kuài, wǒ méi tīngdǒng.
+饭已经做___了，快来吃吧！ | 好 {hǎo} | 懂 {dǒng} / 到 {dào} | Makanannya sudah siap, ayo cepat makan! | 好 sebagai pelengkap berarti tindakan selesai dengan baik dan hasilnya siap. | fàn yǐjīng zuòhǎo le, kuài lái chī ba!
+? | 我还没看完这部电影。 {wǒ hái méi kànwán zhè bù diànyǐng.} | 我还不看完这部电影。 {wǒ hái bú kànwán zhè bù diànyǐng.} / 我还没看完了这部电影。 {wǒ hái méi kànwán le zhè bù diànyǐng.} | Saya belum selesai menonton film ini. | Negatif pelengkap hasil memakai 没, bukan 不, dan tidak ditambah 了. | wǒ hái méi kànwán zhè bù diànyǐng.
+? | 我听懂了老师的问题。 {wǒ tīngdǒng le lǎoshī de wèntí.} | 我听了懂老师的问题。 {wǒ tīng le dǒng lǎoshī de wèntí.} / 我懂听了老师的问题。 {wǒ dǒng tīng le lǎoshī de wèntí.} | Saya paham pertanyaan guru. | Pelengkap menempel langsung pada kata kerja (听懂), dan 了 diletakkan setelah pelengkap. | wǒ tīngdǒng le lǎoshī de wèntí.`,
+
     "Masa depan: 要, 会, dan 打算": `
 今天晚上___下雪。 | 会 {huì} | 打算 {dǎsuàn} / 去 {qù} | Malam ini akan turun salju. | Ramalan atau kemungkinan memakai 会; 打算 hanya untuk rencana seseorang. | jīntiān wǎnshang huì xià xuě.
 我打算暑假___云南旅行。 | 去 {qù} | 去了 {qù le} / 去过 {qù guo} | Saya berencana berwisata ke Yunnan saat liburan musim panas. | Rencana belum terjadi, jadi kata kerja setelah 打算 tidak diberi 了 atau 过. | wǒ dǎsuàn shǔjià qù Yúnnán lǚxíng.

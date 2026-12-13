@@ -177,7 +177,7 @@ export const ielts: Exam = {
             "Minimal 150 kata.",
           ],
           model:
-            "The table compares the proportion of households with internet access in Countries A, B and C over a twenty-year period. Overall, access rose in all three countries, with Country B showing the most dramatic growth, while Country C remained the lowest throughout.",
+            "The table compares the proportion of households with internet access in Countries A, B and C in 2005, 2015 and 2025. Overall, access rose in all three countries over the twenty-year period, with Country B showing the most dramatic growth, while Country C had the lowest figure by the end of the period.\nIn 2005, Country A was clearly ahead, with 45% of households connected, compared with 30% in Country C and just 12% in Country B. Over the following decade, the figure for Country A increased sharply to 78%, and Country B saw an even steeper rise, more than quadrupling to 51%. By contrast, growth in Country C was modest, at only ten percentage points, reaching 40%.\nBy 2025, internet access in Country A had become almost universal, at 95%. Country B continued its rapid progress, climbing to 88% and narrowing the gap with Country A to just seven points. Although Country C also improved, reaching 62%, it fell further behind the other two countries, having already been overtaken by Country B in 2015.",
         },
         {
           type: "write",

@@ -655,6 +655,167 @@ memutuskan | 결정하다 | gyeoljeonghada
 kesempatan | 기회 | gihoe
 keputusan | 결정 | gyeoljeong
 sejarah | 역사 | yeoksa
+# B2–C2 tambahan
+atasan | 상사 | sangsa
+karyawan | 직원 | jigwon | juga: 회사원
+perusahaan | 기업 | gieop | sehari-hari: 회사
+lowongan | 채용 공고 | chaeyong gonggo | juga: 구인
+cuti | 연차 | yeoncha | cuti tahunan; umum: 휴가
+kenaikanjabatan | 승진 | seungjin
+lembur | 야근 | yageun | formal: 초과 근무
+keterampilan | 기술 | gisul | juga: 역량, 스킬
+mempekerjakan | 고용하다 | goyonghada | merekrut: 채용하다
+memecat | 해고하다 | haegohada
+wartawan | 기자 | gija
+suratkabar | 신문 | sinmun
+mediasosial | 소셜 미디어 | sosyeol midieo | juga: SNS
+situsweb | 웹사이트 | wepsaiteu
+hoaks | 가짜 뉴스 | gajja nyuseu | formal: 허위 정보
+pengikut | 팔로워 | pallowo
+algoritma | 알고리즘 | algorijeum
+siaran | 방송 | bangsong
+mengunggah | 업로드하다 | eomnodeuhada | juga: 올리다
+berlangganan | 구독하다 | gudokada
+pemanasanglobal | 지구 온난화 | jigu onnanhwa
+emisi | 탄소 배출 | tanso baechul
+kekeringan | 가뭄 | gamum
+penggundulanhutan | 삼림 벌채 | samnim beolchae
+satwaliar | 야생 동물 | yasaeng dongmul
+sumberdaya | 천연자원 | cheonyeonjawon
+masyarakat | 사회 | sahoe | warga setempat: 지역 사회
+kemiskinan | 빈곤 | bingon | sehari-hari: 가난
+mencemari | 오염시키다 | oyeomsikida
+mengurangi | 줄이다 | jurida | formal: 감소시키다
+misalnya | 예를 들어 | yereul deureo
+sehingga | 그 결과 | geu gyeolgwa | dalam kalimat: -아서/어서
+dengankatalain | 다시 말해 | dasi malhae
+singkatnya | 요컨대 | yokeondae | santai: 간단히 말해
+argumen | 논거 | nongeo | juga: 논증
+fakta | 사실 | sasil
+kelebihan | 장점 | jangjeom
+kekurangan | 단점 | danjeom
+berdebat | 토론하다 | toronhada | berselisih pendapat: 논쟁하다
+meyakinkan | 설득하다 | seoldeukada
+utang | 빚 | bit | formal: 부채
+pinjaman | 대출 | daechul
+sukubunga | 금리 | geumni | juga: 이자율
+saham | 주식 | jusik
+pengangguran | 실업 | sireop | penganggur: 실업자
+anggaran | 예산 | yesan
+ekspor | 수출 | suchul
+impor | 수입 | suip
+pendapatan | 소득 | sodeuk | juga: 수입
+modal | 자본 | jabon | dana usaha: 자금
+ilmuwan | 과학자 | gwahakja
+laboratorium | 실험실 | silheomsil | juga: 연구실
+jurnal | 학술지 | haksulji | juga: 저널
+variabel | 변수 | byeonsu
+sampel | 표본 | pyobon | juga: 샘플
+tesis | 논문 | nonmun | skripsi: 졸업 논문, tesis S2: 석사 논문
+statistik | 통계 | tonggye
+penemuan | 발견 | balgyeon | penciptaan: 발명
+mengamati | 관찰하다 | gwanchalhada
+mengukur | 측정하다 | cheukjeonghada | sehari-hari: 재다
+hakim | 판사 | pansa
+pengacara | 변호사 | byeonhosa
+parlemen | 국회 | gukhoe | umum: 의회
+menteri | 장관 | janggwan
+presiden | 대통령 | daetongnyeong
+konstitusi | 헌법 | heonbeop
+partaipolitik | 정당 | jeongdang
+kejahatan | 범죄 | beomjoe
+melanggar | 위반하다 | wibanhada | melanggar hukum: 법을 어기다
+menuntut | 고소하다 | gosohada | gugatan perdata: 소송을 제기하다
+seniman | 예술가 | yesulga
+lukisan | 그림 | geurim | istilah seni: 회화
+patung | 조각상 | jogaksang | seni pahat: 조각
+novel | 소설 | soseol
+puisi | 시 | si
+teater | 연극 | yeongeuk | gedung: 극장
+festival | 축제 | chukje | juga: 페스티벌
+adatistiadat | 풍습 | pungseup | juga: 관습
+upacara | 의례 | uirye | acara resmi: -식 (mis. 졸업식 'upacara wisuda')
+menciptakan | 창조하다 | changjohada | karya seni: 창작하다
+dokterspesialis | 전문의 | jeonmunui
+infeksi | 감염 | gamyeom | penyakit infeksi: 감염병
+tekanandarah | 혈압 | hyeorap
+suntikan | 주사 | jusa
+efeksamping | 부작용 | bujagyong
+dosis | 복용량 | bogyongnyang | juga: 용량
+rawatinap | 입원 | ibwon
+pemeriksaan | 검사 | geomsa | cek kesehatan: 건강 검진
+kronis | 만성적인 | manseongjeogin | penyakit kronis: 만성 질환
+meresepkan | 처방하다 | cheobanghada
+perangkatkeras | 하드웨어 | hadeuweeo
+kodeprogram | 코드 | kodeu | juga: 소스 코드
+enkripsi | 암호화 | amhohwa
+peretas | 해커 | haekeo
+viruskomputer | 컴퓨터 바이러스 | keompyuteo baireoseu
+antarmuka | 인터페이스 | inteopeiseu
+pengguna | 사용자 | sayongja | juga: 이용자, 유저
+koneksi | 연결 | yeongyeol | ke jaringan: 접속
+menginstal | 설치하다 | seolchihada
+masukakun | 로그인하다 | rogeuinhada
+wisatawan | 관광객 | gwangwanggaek
+objekwisata | 관광지 | gwangwangji | juga: 명소
+akomodasi | 숙소 | sukso | formal: 숙박 시설
+layanankamar | 룸서비스 | rumseobiseu
+biroperjalanan | 여행사 | yeohaengsa
+kunjungan | 방문 | bangmun
+musimramai | 성수기 | seongsugi | musim sepi: 비수기
+pengembaliandana | 환불 | hwanbul
+melayani | 응대하다 | eungdaehada | melayani tamu: 손님을 응대하다
+menyambut | 환영하다 | hwanyeonghada | menjemput tamu: 맞이하다
+kampanye | 캠페인 | kaempein
+konsumen | 소비자 | sobija
+pesaing | 경쟁사 | gyeongjaengsa | orang: 경쟁자
+survei | 설문 조사 | seolmun josa
+kualitas | 품질 | pumjil
+garansi | 보증 | bojeung | masa garansi: 보증 기간
+logo | 로고 | rogo
+penawaran | 공급 | gonggeup | penawaran khusus: 특가
+permintaan | 수요 | suyo
+meluncurkan | 출시하다 | chulsihada
+kebenaran | 진실 | jinsil | kebenaran filosofis: 진리
+kebahagiaan | 행복 | haengbok
+moralitas | 도덕 | dodeok | juga: 도덕성
+takdir | 운명 | unmyeong
+martabat | 존엄성 | joneomseong
+ketidakpastian | 불확실성 | bulhwaksilseong
+kesetaraan | 평등 | pyeongdeung
+kemanusiaan | 인간성 | ingangseong | nilai kemanusiaan: 인도주의
+keindahan | 아름다움 | areumdaum | estetika: 미
+kehendakbebas | 자유 의지 | jayu uiji
+atasperhatian | 귀하의 관심과 협조에 감사드립니다 | gwihaui gwansimgwa hyeopjoe gamsadeurimnida | penutup surat resmi
+denganini | 이에 | ie | pola resmi: 이에 알려 드립니다 = dengan ini kami beritahukan
+yangterhormat | 존경하는 〜님께 | jongyeonghaneun -nimkke | pembuka surat; penerima resmi: 〜 귀하
+hormatsaya | 〜 올림 | -ollim | ditulis setelah nama pengirim; juga: 드림
+notulen | 회의록 | hoeuirok
+agenda | 안건 | angeon | juga: 의제
+permohonan | 신청 | sincheong | surat permohonan: 신청서
+pernyataan | 성명 | seongmyeong | pernyataan resmi: 공식 성명
+menyetujui | 승인하다 | seunginhada | setuju: 동의하다
+menyampaikan | 전하다 | jeonhada | bentuk hormat: 말씀드리다; juga: 전달하다
+menafsirkan | 해석하다 | haeseokada
+mengkritik | 비판하다 | bipanhada | mengulas karya: 비평하다
+meringkas | 요약하다 | yoyakada
+premis | 전제 | jeonje
+kontradiksi | 모순 | mosun
+ambiguitas | 모호성 | mohoseong | juga: 애매함
+narasi | 서사 | seosa | juga: 내러티브
+klaim | 주장 | jujang
+subjektif | 주관적인 | jugwanjeogin
+objektif | 객관적인 | gaekgwanjeogin
+metafora | 은유 | eunyu | juga: 메타포
+simbol | 상징 | sangjing
+hiperbola | 과장법 | gwajangbeop
+idiom | 관용구 | gwanyonggu
+tekateki | 수수께끼 | susukkekki
+permainankata | 말장난 | maljangnan
+konotasi | 함축적 의미 | hamchukjeok uimi | istilah linguistik: 내포
+dongeng | 동화 | donghwa | cerita rakyat: 옛날이야기
+fabel | 우화 | uhwa
+puitis | 시적인 | sijeogin
 `,
   phrases: `
 s1 | 잘 지내세요? | jal jinaeseyo?

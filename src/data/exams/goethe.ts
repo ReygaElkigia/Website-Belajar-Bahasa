@@ -169,7 +169,7 @@ export const goetheB1: Exam = {
           minutes: 25,
           checklist: ["Pendapat jelas di awal.", "Dua alasan, sebaiknya dengan contoh.", "Penghubung: weil, deshalb, außerdem, aber.", "Kalimat penutup."],
           model:
-            "Ich finde Homeoffice grundsätzlich gut, aber nicht für alle. Man spart viel Zeit, weil man nicht zur Arbeit fahren muss. Außerdem kann man sich die Arbeit freier einteilen. Allerdings fehlt vielen Leuten der Kontakt zu den Kollegen, und zu Hause gibt es oft viel Ablenkung, zum Beispiel durch Kinder. Deshalb wäre für mich eine Mischung ideal: zwei Tage im Büro und drei Tage zu Hause.",
+            "Ich finde Homeoffice grundsätzlich gut, aber nicht für alle. Man spart viel Zeit, weil man nicht zur Arbeit fahren muss. Außerdem kann man sich die Arbeit freier einteilen, und das ist besonders für Eltern praktisch. Allerdings fehlt vielen Leuten der Kontakt zu den Kollegen, und zu Hause gibt es oft viel Ablenkung, zum Beispiel durch Kinder. Ich arbeite selbst seit einem Jahr teilweise zu Hause und vermisse manchmal die Gespräche in der Kaffeepause. Deshalb wäre für mich eine Mischung ideal: zwei Tage im Büro und drei Tage zu Hause.",
         },
         {
           type: "speak",
@@ -244,7 +244,7 @@ export const goetheB2: Exam = {
           minutes: 25,
           checklist: ["Anrede dan salam formal.", "Penyesalan dinyatakan dengan sopan.", "Minimal dua alasan.", "Usul yang konkret.", "Konjunktiv II untuk permintaan (Ich würde vorschlagen…)."],
           model:
-            "Sehr geehrte Damen und Herren,\nmit Bedauern habe ich gelesen, dass die Halle am Wochenende kürzer geöffnet sein soll. Für viele Mitglieder, die unter der Woche lange arbeiten, ist das Wochenende die einzige Zeit zum Trainieren. Außerdem finden samstags die Kurse für Kinder statt, die sonst ausfallen müssten. Ich würde deshalb vorschlagen, die Öffnungszeiten am Samstag beizubehalten und nur am Sonntag früher zu schließen. Vielleicht könnten auch ehrenamtliche Mitglieder die Aufsicht übernehmen.\nMit freundlichen Grüßen\nRina Putri",
+            "Sehr geehrte Damen und Herren,\nmit großem Bedauern habe ich gelesen, dass die Halle am Wochenende kürzer geöffnet sein soll. Für viele Mitglieder, die unter der Woche lange arbeiten, ist das Wochenende die einzige Zeit zum Trainieren. Außerdem finden samstags die Kurse für Kinder statt, die sonst ausfallen müssten. Nicht zuletzt bereiten sich unsere Mannschaften am Wochenende auf ihre Spiele vor. Ich würde deshalb vorschlagen, die Öffnungszeiten am Samstag beizubehalten und nur am Sonntag früher zu schließen. Vielleicht könnten auch ehrenamtliche Mitglieder die Aufsicht übernehmen, damit keine zusätzlichen Kosten entstehen. Ich wäre Ihnen dankbar, wenn Sie meinen Vorschlag bei der nächsten Sitzung besprechen könnten.\nMit freundlichen Grüßen\nRina Putri",
         },
       ],
     },
@@ -662,7 +662,7 @@ goetheC2.parts.push({
       minutes: 15,
       checklist: ["Register formal sepenuhnya.", "Informasi tetap lengkap (batal, alasan, jadwal baru, membawa data).", "Anrede dan salam formal."],
       model:
-        "Sehr geehrte Damen und Herren,\nleider müssen wir die für morgen geplante Besprechung absagen, da unser Abteilungsleiter erkrankt ist. Wir schlagen vor, den Termin auf kommenden Dienstag zur gleichen Uhrzeit zu verlegen. Wir wären Ihnen dankbar, wenn Sie die aktuellen Kennzahlen mitbringen könnten.\nMit freundlichen Grüßen",
+        "Sehr geehrte Damen und Herren,\nleider müssen wir Ihnen mitteilen, dass die für morgen geplante Besprechung entfallen muss, da unser Abteilungsleiter kurzfristig erkrankt ist. Wir schlagen vor, den Termin auf kommenden Dienstag zur gleichen Uhrzeit zu verlegen, und bitten Sie um eine kurze Bestätigung. Wir wären Ihnen zudem dankbar, wenn Sie die aktuellen Kennzahlen mitbringen könnten. Für die entstandenen Unannehmlichkeiten bitten wir um Ihr Verständnis.\nMit freundlichen Grüßen\nIhr Projektteam",
     },
   ],
 });

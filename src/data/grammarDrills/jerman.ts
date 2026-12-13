@@ -208,6 +208,14 @@ Im Winter ist es hier am ___. | kältesten | kälter / kaltesten | Di sini palin
 ? | Dieses Handy ist besser als das alte. | Dieses Handy ist guter als das alte. / Dieses Handy ist mehr gut als das alte. | HP ini lebih bagus daripada yang lama. | gut tidak beraturan: besser, am besten; mehr gut tidak dipakai.
 ? | Mein Bruder ist so groß wie mein Vater. | Mein Bruder ist so groß als mein Vater. / Mein Bruder ist so größer wie mein Vater. | Saudara laki-laki saya sama tinggi dengan ayah saya. | Untuk kesamaan dipakai so … wie dengan bentuk dasar; als hanya setelah -er.`,
 
+    "Anak kalimat: weil, dass, wenn": `
+Ich komme heute nicht, ___ ich krank bin. | weil | denn / deshalb | Saya tidak datang hari ini karena saya sakit. | Kata kerja bin ada di akhir, jadi penghubungnya weil; denn dan deshalb tidak memindahkan kata kerja ke akhir.
+Ich weiß, dass du morgen Geburtstag ___. | hast | haben / hat | Saya tahu bahwa besok kamu berulang tahun. | Kata kerja di akhir anak kalimat tetap dikonjugasi menurut subjek: du hast.
+___ ich Zeit habe, gehe ich ins Kino. | Wenn | Dass / Denn | Kalau saya punya waktu, saya pergi ke bioskop. | wenn berarti kalau atau setiap kali; anak kalimat di depan membuat kalimat induk dimulai dengan kata kerja (gehe).
+Wenn es morgen regnet, ___ zu Hause. | bleiben wir | wir bleiben / bleibt wir | Kalau besok hujan, kami tinggal di rumah. | Setelah anak kalimat di depan, kata kerja kalimat induk berada di posisi pertama, lalu subjek.
+? | Er sagt, dass er keine Zeit hat. | Er sagt, dass er hat keine Zeit. / Er sagt, dass hat er keine Zeit. | Dia (laki-laki) bilang bahwa dia tidak punya waktu. | Dalam anak kalimat dengan dass, kata kerja hat pindah ke akhir.
+? | Ich bin müde, weil ich lange gearbeitet habe. | Ich bin müde, weil ich habe lange gearbeitet. / Ich bin müde, weil habe ich lange gearbeitet. | Saya lelah karena saya bekerja lama. | Pada Perfekt dalam anak kalimat, kata kerja bantu habe berada paling akhir, setelah Partizip II.`,
+
     // ── B2 ──
     "Passiv: werden, Zustandspassiv, dan Passiv dengan modal": `
 Das Museum ___ im Moment renoviert. | wird | ist / hat | Museum itu sedang direnovasi saat ini. | Proses yang sedang berlangsung memakai Vorgangspassiv: werden + Partizip II.
