@@ -10,6 +10,7 @@ import { AngerMark } from "@/components/companion/MaoRage";
 import { maoSay } from "@/lib/maoVoice";
 import { FeatureSlides, type SiteStats } from "./FeatureSlides";
 import { strokeDetector } from "@/lib/stroke";
+import { getProfile } from "@/lib/profile";
 import {
   DEMO,
   MIN_PASSWORD,
@@ -135,7 +136,8 @@ export function Welcome({ stats }: { stats: SiteStats }) {
     setGoogleOpen(false);
     maoSay("yay");
     react(text, "cheer", 4000);
-    window.setTimeout(() => router.push("/"), 1300);
+    // Pengguna yang belum menjawab pertanyaan perkenalan ditanya dulu.
+    window.setTimeout(() => router.push(getProfile() ? "/" : "/mulai/kenalan/"), 1300);
   };
 
   const guest = () => {
@@ -197,6 +199,9 @@ export function Welcome({ stats }: { stats: SiteStats }) {
             </p>
             <Link href="/" className="btn btn-primary welcome-go">
               Lanjut belajar <ArrowRight size={18} aria-hidden />
+            </Link>
+            <Link href="/mulai/kenalan/" className="btn btn-quiet">
+              Ubah tujuan belajar
             </Link>
             <button type="button" className="btn btn-quiet" onClick={() => signOut()}>
               <LogOut size={16} aria-hidden /> Keluar dan ganti akun

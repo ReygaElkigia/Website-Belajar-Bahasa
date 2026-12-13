@@ -54,7 +54,7 @@ export function PathStart({ slug, units, alphabetTitle }: { slug: string; units:
         </>
       ) : fresh && placed ? (
         <p className="small path-start-place">
-          <Compass size={16} aria-hidden style={{ verticalAlign: "-3px" }} /> Dimulai dari hasil tes penempatan.{" "}
+          <Compass size={16} aria-hidden style={{ verticalAlign: "-3px" }} /> Dimulai sesuai kemampuanmu.{" "}
           <Link href={`/bahasa/${slug}/penempatan/`}>Ulangi tes</Link>
         </p>
       ) : (
