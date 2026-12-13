@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, ChartColumn, Ellipsis, Flame, GraduationCap, Heart, House, Languages, Layers, Play, Shield, UserRound, Zap } from "lucide-react";
+import { BookOpen, ChartColumn, Ellipsis, Flame, Gamepad2, GraduationCap, Heart, House, Languages, Layers, Play, Shield, UserRound, Zap } from "lucide-react";
 import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 import { heartsNow, MAX_HEARTS, PASS, streak, today, useProgress } from "@/lib/progress";
 import { isPremium, useAccount } from "@/lib/account";
@@ -39,13 +39,15 @@ export function navItems(path: string, slug: string | null) {
   const inLang = path.startsWith("/bahasa/");
   const huruf = /^\/bahasa\/[^/]+\/(huruf|kanji)(\/|$)/.test(path);
   const ujian = /^\/bahasa\/[^/]+\/ujian(\/|$)/.test(path) || path.startsWith("/ujian");
+  const game = /^\/bahasa\/[^/]+\/game(\/|$)/.test(path);
   const q = slug ? `?bahasa=${slug}` : "";
   return [
-    { href: slug ? `/bahasa/${slug}/jalur/` : "/", label: "Belajar", icon: House, tone: "learn", on: path === "/" || (inLang && !huruf && !ujian) },
+    { href: slug ? `/bahasa/${slug}/jalur/` : "/", label: "Belajar", icon: House, tone: "learn", on: path === "/" || (inLang && !huruf && !ujian && !game) },
     { href: slug ? `/bahasa/${slug}/huruf/` : "/#bahasa", label: "Huruf", icon: Languages, tone: "script", on: huruf },
     { href: `/latihan/${q}`, label: "Latihan", icon: Layers, tone: "practice", on: path.startsWith("/latihan") },
     { href: slug ? `/bahasa/${slug}/ujian/` : "/ujian/", label: "Ujian", icon: GraduationCap, tone: "exam", on: ujian },
     { href: `/kamus/${q}`, label: "Kamus", icon: BookOpen, tone: "dict", on: path.startsWith("/kamus") },
+    { href: slug ? `/bahasa/${slug}/game/` : "/#bahasa", label: "Mini game", short: "Game", icon: Gamepad2, tone: "game", on: game },
     { href: "/progres/", label: "Progres", icon: ChartColumn, tone: "progress", on: path.startsWith("/progres") },
   ];
 }
@@ -128,7 +130,6 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
           </button>
           {more && (
             <div className="side-more-menu panel" id="side-more-menu">
-              <Link href={lang ? `/bahasa/${lang.slug}/game/` : "/#bahasa"}>Mini game</Link>
               <Link href="/video/">Video pilihan</Link>
               <Link href="/tuu/">Kenalan dengan Ikana</Link>
               <Link href="/langganan/">{isPremium(acct) ? "Langganan Premium" : "Coba Premium"}</Link>
