@@ -5,6 +5,7 @@ import { Timer } from "lucide-react";
 import type { Exam, PracticePart } from "@/data/exams/types";
 import { useProgress } from "@/lib/progress";
 import { ExamRunner } from "./ExamRunner";
+import { ExamCbt } from "./ExamCbt";
 
 const SIM_ID = "simulasi";
 
@@ -14,9 +15,11 @@ interface Props {
   dir: "ltr" | "rtl";
   /** Tampilkan mode simulasi: semua bagian berurutan dengan satu batas waktu. */
   simulate?: boolean;
+  /** Kerjakan dalam tampilan ujian berbasis komputer (layar penuh, tanpa umpan balik per soal). */
+  cbt?: { examName: string };
 }
 
-export function ExamParts({ exam, tts, dir, simulate }: Props) {
+export function ExamParts({ exam, tts, dir, simulate, cbt }: Props) {
   const [active, setActive] = useState<string | null>(null);
   const progress = useProgress();
   const best = progress.exams[exam.id] ?? {};
@@ -38,6 +41,8 @@ export function ExamParts({ exam, tts, dir, simulate }: Props) {
   }, [exam.parts]);
   const part =
     active === SIM_ID ? sim : exam.parts.find((p) => p.id === active);
+  // Dalam simulasi, bar atas dan instruksi mengikuti bagian asal tiap soal.
+  const simFrom = useMemo(() => exam.parts.flatMap((p) => p.questions.map(() => p)), [exam.parts]);
 
   const open = (id: string) => {
     setActive(id);
@@ -48,7 +53,21 @@ export function ExamParts({ exam, tts, dir, simulate }: Props) {
 
   return (
     <div ref={top} style={{ scrollMarginTop: 80 }}>
-      {part ? (
+      {part && cbt ? (
+        <ExamCbt
+          key={part.id}
+          examName={cbt.examName}
+          examId={exam.id}
+          langSlug={exam.lang}
+          part={part}
+          tts={tts}
+          dir={dir}
+          onExit={() => setActive(null)}
+          timeLimit={part.id === SIM_ID ? (part.minutes ?? 30) * 60 : undefined}
+          from={part.id === SIM_ID ? simFrom : undefined}
+        />
+      ) : null}
+      {part && !cbt ? (
         <ExamRunner
           key={part.id}
           examId={exam.id}
@@ -59,7 +78,7 @@ export function ExamParts({ exam, tts, dir, simulate }: Props) {
           onExit={() => setActive(null)}
           timeLimit={part.id === SIM_ID ? (part.minutes ?? 30) * 60 : undefined}
         />
-      ) : (
+      ) : !part || cbt ? (
         <>
           {simulate && (
             <div className="panel sim-panel">
@@ -138,7 +157,7 @@ export function ExamParts({ exam, tts, dir, simulate }: Props) {
             ))}
           </ul>
         </>
-      )}
+      ) : null}
     </div>
   );
 }

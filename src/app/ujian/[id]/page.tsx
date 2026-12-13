@@ -96,7 +96,7 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
               <VoiceNotice tts={l.tts} name={l.name} />
               <div className="mt-4">
                 <PremiumGate locked={!baseExams.some((b) => b.id === e.id)} what="latihan ujian tingkat lanjut ini">
-                  <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate />
+                  <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate cbt={{ examName: e.name }} />
                 </PremiumGate>
               </div>
             </section>

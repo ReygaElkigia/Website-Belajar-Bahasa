@@ -1,0 +1,633 @@
+/* =========================================================
+   Tampilan ujian berbasis komputer (seperti di pusat tes):
+   bar atas gelap, baris instruksi, lembar soal putih, bar bawah.
+   Selalu terang dan polos, terlepas dari tema anime situs.
+   ========================================================= */
+
+body[data-exam] {
+  overflow: hidden;
+}
+
+/* Tanpa konfeti, Ikana, atau bilah tab: suasana ruang ujian. */
+body[data-exam] .tuu-dock,
+body[data-exam] .tuu-peek,
+body[data-exam] .tabbar,
+body[data-exam] .fx-confetti,
+body[data-exam] .fx-layer {
+  display: none;
+}
+
+.cbt {
+  /* Palet pusat tes: terang, netral, satu warna aksen. */
+  --paper: #ffffff;
+  --sheet: #ffffff;
+  --sheet-2: #f2f4f7;
+  --ink: #1d2433;
+  --ink-2: #4f5a6e;
+  --rule: #dde2ea;
+  --rule-strong: #c3cbd8;
+  --stroke: #c3cbd8;
+  --pen: #1d63c7;
+  --pen-strong: #164f9f;
+  --pen-wash: #e8f0fc;
+  --ok: #1d7a46;
+  --margin: #c0392b;
+  --cbt-bar: #26364a;
+
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: flex;
+  flex-direction: column;
+  background: #e9edf2;
+  color: var(--ink);
+  color-scheme: light;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+/* ---------- Bar atas ---------- */
+
+.cbt-top,
+.cbt-progress,
+.cbt-instruction,
+.cbt-bottom {
+  flex: none;
+}
+
+.cbt-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  padding: 8px 20px;
+  background: var(--cbt-bar);
+  color: #fff;
+}
+
+.cbt-title {
+  display: grid;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.cbt-title strong {
+  overflow: hidden;
+  font-size: 17px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cbt-title span {
+  overflow: hidden;
+  color: #c4cfdd;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cbt-meta {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.cbt-timer,
+.cbt-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid rgb(255 255 255 / 0.25);
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.08);
+  white-space: nowrap;
+}
+
+.cbt-timer[data-low] {
+  border-color: #ff8a80;
+  background: #b3261e;
+}
+
+.cbt-slash {
+  display: none;
+}
+
+.cbt-progress {
+  height: 4px;
+  background: #cfd6e0;
+}
+
+.cbt-progress i {
+  display: block;
+  height: 100%;
+  background: var(--pen);
+  transition: width 300ms ease;
+}
+
+/* ---------- Instruksi ---------- */
+
+.cbt-instruction {
+  max-width: none;
+  margin: 0;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--rule);
+  background: #f6f8fb;
+  color: var(--ink);
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* ---------- Lembar soal ---------- */
+
+.cbt-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 24px 20px 32px;
+  overscroll-behavior: contain;
+}
+
+.cbt-sheet {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.cbt-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0;
+  max-width: 1280px;
+  height: 100%;
+  margin: 0 auto;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.cbt-pane {
+  min-height: 0;
+  overflow: auto;
+  padding: 24px 28px;
+}
+
+.cbt-pane-read {
+  border-right: 1px solid var(--rule);
+}
+
+.cbt-split .cbt-pane-read .exam-passage {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: none;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.cbt h1 {
+  margin: 0 0 16px;
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.cbt h2 {
+  margin: 0 0 12px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Hilangkan gaya anime (bayangan tebal, lompatan) di dalam ujian. */
+.cbt .btn,
+.cbt .option,
+.cbt .panel,
+.cbt .exam-passage,
+.cbt .exam-answer,
+.cbt .exam-input,
+.cbt .order-item,
+.cbt .select {
+  box-shadow: none !important;
+  transform: none !important;
+  border-radius: 4px;
+}
+
+.cbt .btn {
+  border: 1px solid var(--rule-strong);
+  font-family: inherit;
+}
+
+.cbt .exam-prompt {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.cbt .exam-passage {
+  border: 1px solid var(--rule);
+  background: #fafbfc;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.cbt .exam-audio {
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #f6f8fb;
+}
+
+/* Pilihan jawaban: baris dengan bulatan radio, bukan kartu besar. */
+.cbt .options {
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.cbt .option {
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--rule-strong);
+  background: #fff;
+  font-family: inherit;
+  font-size: 17px;
+}
+
+.cbt .option:hover:not(:disabled) {
+  border-color: var(--pen);
+  background: #f7faff;
+}
+
+.cbt .option kbd {
+  display: none;
+}
+
+.cbt .option[role="radio"]::before {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #8a96a8;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.cbt .option[data-state="picked"] {
+  border-color: var(--pen);
+  background: var(--pen-wash);
+}
+
+.cbt .option[role="radio"][data-state="picked"]::before {
+  border-color: var(--pen);
+  background: radial-gradient(circle, var(--pen) 0 45%, #fff 50%);
+}
+
+.cbt .checkbox {
+  border-radius: 3px;
+}
+
+.cbt .exam-input {
+  border: 1px solid var(--rule-strong);
+  background: #fff;
+  font-family: inherit;
+  font-size: 17px;
+}
+
+.cbt .exam-input:focus {
+  outline: 2px solid var(--pen);
+  outline-offset: 1px;
+}
+
+.cbt .exam-input.essay {
+  min-height: 280px;
+  line-height: 1.6;
+}
+
+/* ---------- Pembukaan ---------- */
+
+.cbt-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 20px;
+}
+
+.cbt-facts div {
+  padding: 12px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #f6f8fb;
+}
+
+.cbt-facts dt {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.cbt-facts dd {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.cbt-rules {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
+/* ---------- Hasil ---------- */
+
+.cbt-warn {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-left: 4px solid var(--margin);
+  background: #fdecea;
+}
+
+.cbt-score {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-bottom: 8px;
+}
+
+.cbt-score strong {
+  color: var(--pen);
+  font-size: 44px;
+  line-height: 1;
+}
+
+.cbt-review {
+  margin-top: 28px;
+}
+
+.cbt-review-item {
+  display: grid;
+  gap: 10px;
+  padding: 16px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.cbt-review-q {
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.cbt-num {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  background: var(--sheet-2);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cbt-review-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cbt-review-list li {
+  --st: #8a96a8;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--st);
+  border-radius: 4px;
+}
+
+.cbt-review-list li[data-state="right"],
+.cbt-review-list li[data-state="selfdone"] {
+  --st: #1d7a46;
+}
+.cbt-review-list li[data-state="part"] {
+  --st: #c77c00;
+}
+.cbt-review-list li[data-state="wrong"] {
+  --st: #c0392b;
+}
+
+.cbt-review-list summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.cbt-review-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.cbt-review-status {
+  display: inline-grid;
+  flex: none;
+  color: var(--st);
+}
+
+.cbt-review-text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cbt-review-label {
+  flex: none;
+  color: var(--st);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cbt-review-body {
+  display: grid;
+  gap: 8px;
+  padding: 0 12px 12px 48px;
+}
+
+.cbt-review-body p {
+  margin: 0;
+}
+
+/* ---------- Bar bawah ---------- */
+
+.cbt-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px calc(10px + env(safe-area-inset-bottom));
+  border-top: 1px solid #cfd6e0;
+  background: #dfe4eb;
+}
+
+.cbt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 120px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid #a9b4c4;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cbt-btn:hover {
+  background: #f3f6fa;
+}
+
+.cbt-btn:focus-visible {
+  outline: 3px solid #7aa7ea;
+  outline-offset: 2px;
+}
+
+.cbt-btn-primary {
+  border-color: var(--pen-strong);
+  background: var(--pen);
+  color: #fff;
+}
+
+.cbt-btn-primary:hover {
+  background: var(--pen-strong);
+}
+
+/* ---------- Konfirmasi ---------- */
+
+.cbt-ask {
+  position: fixed;
+  inset: 0;
+  z-index: 130;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgb(20 28 40 / 0.55);
+}
+
+.cbt-ask-box {
+  width: min(440px, 100%);
+  padding: 22px 24px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(0 0 0 / 0.3);
+}
+
+.cbt-ask-box p {
+  margin: 0 0 20px;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+
+.cbt-ask-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ---------- Ponsel ---------- */
+
+@media (max-width: 760px) {
+  .cbt-top {
+    min-height: 52px;
+    padding: 6px 12px;
+  }
+  .cbt-title strong {
+    font-size: 15px;
+  }
+  .cbt-title span {
+    font-size: 12px;
+  }
+  .cbt-meta {
+    gap: 6px;
+    font-size: 13px;
+  }
+  .cbt-timer,
+  .cbt-count {
+    min-height: 30px;
+    padding: 0 8px;
+  }
+  .cbt-meta-label {
+    display: none;
+  }
+  .cbt-slash {
+    display: inline;
+  }
+  .cbt-instruction {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  .cbt-body {
+    padding: 12px 10px 20px;
+  }
+  .cbt-sheet {
+    padding: 18px 16px;
+  }
+  .cbt-split {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .cbt-pane {
+    overflow: visible;
+    padding: 18px 16px;
+  }
+  .cbt-pane-read {
+    border-right: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .cbt .exam-prompt {
+    font-size: 17px;
+  }
+  .cbt .option {
+    font-size: 16px;
+  }
+  .cbt-bottom {
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+  }
+  .cbt-btn {
+    min-width: 0;
+    flex: 1;
+  }
+  .cbt-review-body {
+    padding-left: 12px;
+  }
+}
+
+/* Bacaan di panel kiri bergulir bersama panelnya, bukan kotak bergulir di dalam kotak. */
+.cbt-pane-read .exam-passage {
+  max-height: none;
+  overflow: visible;
+  white-space: pre-line;
+}

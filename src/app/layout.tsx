@@ -7,6 +7,7 @@ import "./anime.css";
 import "./akun.css";
 import "./kartu.css";
 import "./shell.css";
+import "./ujian.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";
