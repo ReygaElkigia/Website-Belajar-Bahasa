@@ -1,5 +1,5 @@
 /* =========================================================
-   Mini game per bahasa: Hujan Kata, Susun Kata, Kartu Memori, Cocok atau Tidak
+   Mini game per bahasa: Hujan Kata, Susun Kata, Kartu Memori, Cocok atau Tidak, Dengar & Tebak
    ========================================================= */
 
 /* ---------- Pilihan game ---------- */
@@ -72,6 +72,10 @@
 
 .mg-game[data-game="cocok"] .mg-game-icon {
   background: linear-gradient(160deg, #2fd08a, #0e9c6a);
+}
+
+.mg-game[data-game="dengar"] .mg-game-icon {
+  background: linear-gradient(160deg, #ff6fa8, #d92b6c);
 }
 
 .mg-game-text h2 {
@@ -493,6 +497,185 @@ body[data-minigame] .tuu-dock {
   text-align: center;
 }
 
+/* ---------- Dengar & Tebak ---------- */
+.ls-card {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 10px;
+  min-height: 180px;
+  padding: 18px 16px;
+  border: 2px solid var(--stroke, var(--rule-strong));
+  border-radius: 22px;
+  background: var(--sheet);
+  box-shadow: 0 4px 0 var(--stroke, var(--rule-strong));
+  text-align: center;
+  transition:
+    border-color 160ms,
+    background 160ms;
+}
+
+.ls-card[data-verdict="ok"] {
+  border-color: var(--ok);
+  background: var(--ok-wash);
+}
+
+.ls-card[data-verdict="bad"] {
+  border-color: #ef4466;
+  background: var(--bad-wash);
+  animation: mg-shake 300ms;
+}
+
+.ls-play {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border: 2px solid var(--stroke, rgba(0, 0, 0, 0.25));
+  border-radius: 50%;
+  background: linear-gradient(160deg, #ff6fa8, #d92b6c);
+  box-shadow: 0 4px 0 var(--stroke, rgba(0, 0, 0, 0.25));
+  color: #fff;
+  cursor: pointer;
+}
+
+.ls-play:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--stroke, rgba(0, 0, 0, 0.25));
+}
+
+.ls-play:focus-visible,
+.ls-opt:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.ls-text {
+  display: grid;
+  gap: 2px;
+  animation: mg-pop 220ms ease-out;
+}
+
+.ls-word {
+  font-size: clamp(26px, 7.5vw, 36px);
+  font-weight: 800;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.ls-roman {
+  color: var(--ink-2);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.ls-note {
+  margin: 0;
+}
+
+.ls-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ls-opt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 60px;
+  padding: 8px 12px;
+  border: 2px solid var(--stroke, var(--rule-strong));
+  border-radius: 16px;
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke, var(--rule-strong));
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ls-opt:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--stroke, var(--rule-strong));
+}
+
+.ls-opt:disabled {
+  cursor: default;
+}
+
+.ls-opt[data-state="ok"] {
+  border-color: var(--ok);
+  background: var(--ok-wash);
+}
+
+.ls-opt[data-state="bad"] {
+  border-color: #ef4466;
+  background: var(--bad-wash);
+}
+
+.ls-opt[data-state="dim"] {
+  opacity: 0.5;
+}
+
+.ls-key {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  background: var(--pen-wash);
+  font-size: 13px;
+}
+
+.ls-opt-text {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.ls-next {
+  justify-self: center;
+  min-width: 180px;
+}
+
+.ls-hint {
+  margin: -4px 0 0;
+  text-align: center;
+}
+
+/* Ponsel: kartu lebih pendek agar pilihan dan petunjuk muat di atas bilah menu. */
+@media (max-width: 560px) {
+  .ls-card {
+    min-height: 150px;
+    padding: 14px 12px;
+  }
+
+  .ls-play {
+    width: 72px;
+    height: 72px;
+  }
+
+  .ls-opt {
+    padding: 8px 10px;
+    font-size: 15px;
+  }
+}
+
+/* Layar sangat sempit: arti yang panjang dapat satu kolom. */
+@media (max-width: 340px) {
+  .ls-options {
+    grid-template-columns: 1fr;
+  }
+
+  .ls-opt {
+    min-height: 50px;
+  }
+}
+
 /* ---------- Susun Kata ---------- */
 .sk-card {
   display: grid;
@@ -836,6 +1019,8 @@ body[data-minigame] .tuu-dock {
   }
 
   .mg-combo,
+  .ls-card[data-verdict="bad"],
+  .ls-text,
   .mm-card[data-done],
   .mm-card[data-wrong] .mm-face,
   .sk-slots .sk-slot,

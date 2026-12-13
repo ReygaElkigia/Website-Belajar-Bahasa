@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "@/components/Link";
-import { ArrowLeft, CloudRain, Crown, LayoutGrid, Play, Puzzle, RotateCcw, Timer, Trophy, Volume2, Zap } from "lucide-react";
+import { ArrowLeft, CloudRain, Crown, Headphones, LayoutGrid, Play, Puzzle, RotateCcw, Timer, Trophy, Volume2, Zap } from "lucide-react";
 import { loadLexicon } from "@/lib/lexicon";
 import { gameXp, saveBest, useBests, wordsByLevel, type MiniGameId, type Word } from "@/lib/miniGame";
 import { gainXp } from "@/lib/progress";
@@ -14,6 +14,7 @@ import { WordRain } from "./WordRain";
 import { SpellGame } from "./SpellGame";
 import { MemoryGame } from "./MemoryGame";
 import { QuickMatch } from "./QuickMatch";
+import { ListenGame } from "./ListenGame";
 
 export interface GameLang {
   slug: string;
@@ -36,6 +37,7 @@ const GAMES: { id: MiniGameId; title: string; blurb: string; icon: typeof CloudR
   { id: "susun", title: "Susun Kata", blurb: "Dengarkan, lalu susun keping huruf menjadi kata yang benar.", icon: Puzzle },
   { id: "memori", title: "Kartu Memori", blurb: "Buka dua kartu sekaligus dan temukan pasangan kata dengan artinya.", icon: LayoutGrid },
   { id: "cocok", title: "Cocok atau Tidak", blurb: "Kata dan arti muncul bergantian. Putuskan secepatnya: cocok atau tidak? Waktumu 45 detik.", icon: Timer },
+  { id: "dengar", title: "Dengar & Tebak", blurb: "Dengarkan kata tanpa melihat tulisannya, lalu pilih artinya. Latihan telinga untuk 10 soal.", icon: Headphones },
 ];
 const gameById = Object.fromEntries(GAMES.map((g) => [g.id, g]));
 
@@ -115,6 +117,7 @@ export function MiniGames({ lang, levels }: { lang: GameLang; levels: string[] }
         {screen.game === "susun" && <SpellGame key={screen.nonce} {...props} />}
         {screen.game === "memori" && <MemoryGame key={screen.nonce} {...props} />}
         {screen.game === "cocok" && <QuickMatch key={screen.nonce} {...props} />}
+        {screen.game === "dengar" && <ListenGame key={screen.nonce} {...props} />}
       </div>
     );
   }

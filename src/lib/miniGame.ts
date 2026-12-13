@@ -9,7 +9,7 @@ import type { Lexicon } from "./lexicon";
  * aman untuk semua aksara, dan skor tertinggi yang disimpan di perangkat.
  */
 
-export type MiniGameId = "hujan" | "susun" | "memori" | "cocok";
+export type MiniGameId = "hujan" | "susun" | "memori" | "cocok" | "dengar";
 
 export interface Word {
   id: string;
