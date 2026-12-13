@@ -4,7 +4,7 @@ import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { ChevronDown, Clapperboard, Crown, Ellipsis, Music, Sparkles, X } from "lucide-react";
+import { ChevronDown, Clapperboard, Crown, Ellipsis, Gamepad2, Music, Sparkles, X } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundControls, SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
@@ -89,12 +89,12 @@ export function TabBar({ langs }: { langs: LangMeta[] }) {
           Lainnya
         </button>
       </nav>
-      {more && <MoreSheet extra={extra} onClose={close} />}
+      {more && <MoreSheet extra={extra} slug={slug} onClose={close} />}
     </>
   );
 }
 
-function MoreSheet({ extra, onClose }: { extra: ReturnType<typeof navItems>; onClose: () => void }) {
+function MoreSheet({ extra, slug, onClose }: { extra: ReturnType<typeof navItems>; slug: string | null; onClose: () => void }) {
   const acct = useAccount();
   const closeBtn = useRef<HTMLButtonElement>(null);
 
@@ -113,6 +113,7 @@ function MoreSheet({ extra, onClose }: { extra: ReturnType<typeof navItems>; onC
 
   const tiles = [
     ...extra.map(({ href, label, icon }) => ({ href, label, icon })),
+    { href: slug ? `/bahasa/${slug}/game/` : "/#bahasa", label: "Game", icon: Gamepad2 },
     { href: "/video/", label: "Video", icon: Clapperboard },
     { href: "/tuu/", label: "Ikana", icon: Sparkles },
   ];

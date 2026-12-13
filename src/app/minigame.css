@@ -1,0 +1,673 @@
+/* =========================================================
+   Mini game per bahasa: Hujan Kata, Susun Kata, Kartu Memori
+   ========================================================= */
+
+/* ---------- Pilihan game ---------- */
+.mg-levels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 18px;
+}
+
+.mg-levels .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mg-levels .chip[aria-pressed="true"] {
+  background: var(--pen);
+  border-color: var(--pen);
+  color: var(--on-pen);
+}
+
+.mg-chip-locked {
+  color: var(--ink-2);
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.mg-games {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mg-game {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 2px solid var(--stroke, var(--rule-strong));
+  border-radius: 20px;
+  background: var(--sheet);
+  box-shadow: 0 4px 0 var(--stroke, var(--rule-strong));
+}
+
+.mg-game-icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  color: #fff;
+}
+
+.mg-game[data-game="hujan"] .mg-game-icon {
+  background: linear-gradient(160deg, #4f8cff, #2d5bd8);
+}
+
+.mg-game[data-game="susun"] .mg-game-icon {
+  background: linear-gradient(160deg, #ffb02e, #f07a12);
+}
+
+.mg-game[data-game="memori"] .mg-game-icon {
+  background: linear-gradient(160deg, #b36cff, #7c3aed);
+}
+
+.mg-game-text h2 {
+  margin: 0 0 2px;
+  font-size: 19px;
+}
+
+.mg-game-text p {
+  margin: 0 0 6px;
+}
+
+.mg-best {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--warn);
+  font-weight: 700;
+}
+
+@media (max-width: 560px) {
+  .mg-game {
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .mg-game-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+  }
+
+  .mg-play-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+}
+
+/* ---------- Panggung permainan ---------- */
+.mg-stage {
+  scroll-margin-top: 128px;
+  padding: 16px;
+  border: 2px solid var(--stroke, var(--rule-strong));
+  border-radius: 22px;
+}
+
+.mg-stage-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.mg-stage-head strong {
+  flex: 1;
+  font-size: 17px;
+}
+
+.mg-level {
+  padding: 2px 10px;
+  border-radius: 99px;
+  background: var(--pen-wash);
+  color: var(--pen-strong, var(--pen));
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.mg-play {
+  display: grid;
+  gap: 14px;
+}
+
+.mg-hud {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 40px;
+}
+
+.mg-hearts {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.mg-hearts .on {
+  color: #ef4466;
+  fill: #ef4466;
+}
+
+.mg-hearts .off {
+  color: var(--rule-strong);
+}
+
+.mg-score {
+  margin-left: auto;
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.mg-score small {
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mg-round {
+  font-weight: 700;
+}
+
+.mg-combo {
+  padding: 2px 10px;
+  border-radius: 99px;
+  background: var(--warn);
+  color: #fff;
+  font-weight: 800;
+  animation: mg-pop 260ms ease-out;
+}
+
+/* Selama main di ponsel, Ikana menyingkir agar arena tidak tertutup. */
+@media (max-width: 859px) {
+  body[data-minigame] .tuu-dock {
+    display: none;
+  }
+}
+
+/* ---------- Hujan Kata ---------- */
+.wr-field {
+  position: relative;
+  /* Arena setinggi sisa layar: petunjuk di atas, bilah bawah ponsel tidak menutupi. */
+  height: clamp(280px, calc(100dvh - 400px), 520px);
+  overflow: hidden;
+  border: 2px solid var(--rule);
+  border-radius: 18px;
+  background:
+    radial-gradient(120% 80% at 50% 0%, color-mix(in srgb, var(--pen) 16%, transparent), transparent 70%),
+    linear-gradient(var(--sheet-2), var(--sheet));
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.wr-field[data-flash="ok"] {
+  box-shadow: inset 0 0 0 3px var(--ok);
+}
+
+.wr-field[data-flash="bad"] {
+  box-shadow: inset 0 0 0 3px #ef4466;
+  animation: mg-shake 300ms;
+}
+
+.wr-ground {
+  position: absolute;
+  inset: auto 0 0;
+  height: 10px;
+  background: repeating-linear-gradient(-45deg, color-mix(in srgb, #ef4466 55%, transparent) 0 8px, transparent 8px 16px);
+}
+
+.wr-drop {
+  position: absolute;
+  top: -72px;
+  display: grid;
+  justify-items: center;
+  gap: 1px;
+  width: max-content;
+  max-width: 31%;
+  min-height: 48px;
+  padding: 8px 10px;
+  border: 2px solid var(--stroke, var(--rule-strong));
+  border-radius: 16px;
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke, var(--rule-strong));
+  color: var(--ink);
+  font: inherit;
+  font-size: clamp(15px, 4.4vw, 18px);
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transform: translateX(-50%);
+  animation-name: wr-fall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.wr-drop small {
+  color: var(--ink-2);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.wr-field[data-paused] .wr-drop {
+  animation-play-state: paused;
+}
+
+.wr-drop[data-state="hit"] {
+  border-color: var(--ok);
+  background: var(--ok-wash);
+  animation-play-state: paused;
+  opacity: 0;
+  transform: translateX(-50%) scale(1.3);
+  transition:
+    transform 360ms ease-out,
+    opacity 360ms ease-out;
+}
+
+.wr-drop[data-state="miss"] {
+  border-color: #ef4466;
+  background: var(--bad-wash);
+  animation-play-state: paused;
+  opacity: 0.85;
+}
+
+.wr-paused {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 6px;
+  border: 0;
+  background: color-mix(in srgb, var(--sheet) 82%, transparent);
+  color: var(--ink);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wr-prompt {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  margin: 0;
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--pen-wash);
+  text-align: center;
+}
+
+.wr-prompt strong {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+@keyframes wr-fall {
+  from {
+    top: -72px;
+  }
+  to {
+    top: calc(100% - 8px);
+  }
+}
+
+/* ---------- Susun Kata ---------- */
+.sk-card {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 18px 12px;
+  border-radius: 18px;
+  background: var(--pen-wash);
+  text-align: center;
+}
+
+.sk-meaning {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.sk-roman {
+  color: var(--ink-2);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.sk-slots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.sk-slot,
+.sk-tile {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  height: 54px;
+  padding: 0 8px;
+  border-radius: 14px;
+  font: inherit;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.sk-slot {
+  border: 2px dashed var(--rule-strong);
+  background: transparent;
+  color: var(--ink);
+  cursor: default;
+}
+
+.sk-slot[data-filled] {
+  border-style: solid;
+  border-color: var(--pen);
+  background: var(--sheet);
+  cursor: pointer;
+}
+
+.sk-slots[data-verdict="ok"] .sk-slot {
+  border-color: var(--ok);
+  background: var(--ok-wash);
+  animation: mg-pop 300ms ease-out;
+}
+
+.sk-slots[data-verdict="bad"] .sk-slot {
+  border-color: #ef4466;
+  background: var(--bad-wash);
+  animation: mg-shake 300ms;
+}
+
+.sk-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.sk-tile {
+  border: 2px solid var(--stroke, var(--rule-strong));
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke, var(--rule-strong));
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.sk-tile:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--stroke, var(--rule-strong));
+}
+
+.sk-tile:disabled {
+  opacity: 0.25;
+  box-shadow: none;
+  cursor: default;
+}
+
+.sk-tools {
+  display: flex;
+  justify-content: center;
+}
+
+.sk-reveal {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.sk-reveal strong {
+  font-size: 28px;
+}
+
+/* ---------- Kartu Memori ---------- */
+.mm-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 560px) {
+  .mm-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+}
+
+.mm-card {
+  aspect-ratio: 4 / 5;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+  perspective: 700px;
+}
+
+/* Empat baris kartu muat satu layar ponsel. */
+@media (max-width: 560px) {
+  .mm-card {
+    aspect-ratio: 1;
+  }
+}
+
+.mm-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform 320ms var(--ease, ease-out);
+  transform-style: preserve-3d;
+}
+
+.mm-card[data-open] .mm-inner {
+  transform: rotateY(180deg);
+}
+
+.mm-back,
+.mm-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 2px;
+  padding: 6px;
+  border: 2px solid var(--stroke, var(--rule-strong));
+  border-radius: 16px;
+  backface-visibility: hidden;
+}
+
+.mm-back {
+  background:
+    radial-gradient(circle at 30% 30%, rgb(255 255 255 / 0.35) 0 12%, transparent 13%),
+    linear-gradient(150deg, var(--pen), var(--pop, var(--pen-strong)));
+  box-shadow: 0 3px 0 var(--stroke, var(--rule-strong));
+}
+
+.mm-face {
+  background: var(--sheet);
+  transform: rotateY(180deg);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.mm-card[data-side="meaning"] .mm-face {
+  background: var(--pen-wash);
+}
+
+.mm-word {
+  font-size: clamp(15px, 4.4vw, 20px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.mm-face small {
+  color: var(--ink-2);
+  font-size: 11px;
+}
+
+.mm-meaning {
+  font-size: clamp(13px, 3.8vw, 16px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.mm-card[data-done] .mm-face {
+  border-color: var(--ok);
+  background: var(--ok-wash);
+}
+
+.mm-card[data-done] {
+  cursor: default;
+  animation: mg-pop 300ms ease-out;
+}
+
+.mm-card[data-wrong] .mm-face {
+  border-color: #ef4466;
+  animation: mg-shake 300ms;
+}
+
+/* ---------- Hasil ---------- */
+.mg-result {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.mg-result h2 {
+  margin: 0;
+}
+
+.mg-result-icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--warn) 20%, transparent);
+  color: var(--warn);
+}
+
+.mg-result-score {
+  margin: 0;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.mg-result-score small {
+  font-size: 16px;
+  color: var(--ink-2);
+}
+
+.mg-result-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.mg-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--sheet-2);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.mg-tag-record {
+  background: var(--warn);
+  color: #fff;
+}
+
+.mg-tag-xp {
+  background: var(--ok-wash);
+  color: var(--ok);
+}
+
+.mg-result-actions {
+  justify-content: center;
+}
+
+.mg-missed {
+  width: 100%;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.mg-missed h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+.mg-missed ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mg-missed li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  padding: 6px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.mg-missed-word {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.mg-missed-meaning {
+  margin-left: auto;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
+@keyframes mg-pop {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes mg-shake {
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mm-inner {
+    transition: none;
+  }
+
+  .mg-combo,
+  .mm-card[data-done],
+  .mm-card[data-wrong] .mm-face,
+  .sk-slots .sk-slot,
+  .wr-field[data-flash="bad"] {
+    animation: none;
+  }
+}

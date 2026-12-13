@@ -84,8 +84,8 @@
 
 .more-tiles {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
   margin-bottom: 12px;
 }
 
@@ -93,11 +93,11 @@
   display: grid;
   justify-items: center;
   gap: 6px;
-  padding: 12px 4px 10px;
+  padding: 10px 2px 8px;
   border: 2px solid var(--rule);
   border-radius: 16px;
   color: var(--ink);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -109,8 +109,8 @@
 .more-tile-ico {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 36px;
+  height: 36px;
   border-radius: 12px;
   background: color-mix(in srgb, var(--pen) 12%, transparent);
   color: var(--pen);
