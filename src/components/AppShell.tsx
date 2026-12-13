@@ -29,7 +29,7 @@ function useLang(langs: LangMeta[]) {
   return { path, lang: langs.find((l) => l.slug === slug) ?? null };
 }
 
-const MORE_PATHS = ["/video", "/tuu", "/kredit", "/kontak", "/syarat", "/privasi", "/pengembalian-dana"];
+export const MORE_PATHS = ["/video", "/tuu", "/kredit", "/kontak", "/syarat", "/privasi", "/pengembalian-dana"];
 
 /**
  * Menu utama mengikuti bahasa yang dipilih: Ujian, Latihan, dan Kamus hanya

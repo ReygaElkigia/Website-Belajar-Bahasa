@@ -92,7 +92,7 @@ export default function Home() {
       />
 
       {/* Satu-satunya tempat memilih bahasa (dulu ada halaman /bahasa/ terpisah). */}
-      <section className="section" id="bahasa">
+      <section className="section home-langs" id="bahasa">
         <div className="wrap">
           <div className="section-head">
             <h2>Mau belajar bahasa apa?</h2>
@@ -109,7 +109,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-lazy">
+      <section className="section section-lazy home-extra">
         <div className="wrap">
           <div className="section-head">
             <h2>Lebih dari hafalan kata</h2>
@@ -119,7 +119,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-lazy">
+      <section className="section section-lazy home-extra">
         <div className="wrap">
           <div className="section-head split">
             <div className="stack">
@@ -150,7 +150,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-lazy">
+      <section className="section section-lazy home-extra">
         <div className="wrap grid-2">
           <div className="stack">
             <h2>Kamus yang menjawab dalam dua belas bahasa sekaligus</h2>
@@ -188,7 +188,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-lazy">
+      <section className="section section-lazy home-extra">
         <div className="wrap">
           <div className="section-head split">
             <div className="stack">
