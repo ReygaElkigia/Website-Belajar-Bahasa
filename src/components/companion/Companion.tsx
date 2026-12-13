@@ -323,7 +323,10 @@ export function Companion() {
   const collapsed = !!msg && ((!!msg.peek && nearTop) || deskReading) && opened !== msg.id;
   // Di layar sempit Ikana mengintip dari bawah (hanya bando dan wajahnya, tetap bergerak)
   // sampai dipanggil, agar tidak menutupi isi halaman maupun tombol dengar.
-  const tucked = (reading || nearTop) && awakeAt === null && !menu && !dragPos;
+  // Posisi bebas (hasil diseret): Ikana tetap di tempat yang dipilih, tidak mengintip dari tepi.
+  const free = settings.pos ?? null;
+  const vpos = free && free.y < 0.5 ? "top" : "bottom";
+  const tucked = (reading || nearTop) && awakeAt === null && !menu && !dragPos && !free;
   // Saat mengintip di layar sempit, Ikana turun sepenuhnya bila ada tombol atau
   // tautan kecil di belakang kepalanya (mis. tombol "Mulai" rata kanan di daftar
   // latihan ujian), lalu muncul lagi begitu tombol itu tergulir lewat. Kartu
@@ -909,7 +912,9 @@ export function Companion() {
 
   const onPointerDown = (e: React.PointerEvent<HTMLButtonElement>) => {
     if (e.button !== 0) return;
-    const r = root.current?.getBoundingClientRect();
+    // Titik pegang diukur dari kotak Ikana sendiri: saat diseret balon dan menu disembunyikan,
+    // jadi dok hanya berisi Ikana dan ia tetap di bawah jari.
+    const r = (spriteBox.current ?? root.current)?.getBoundingClientRect();
     dragState.current = { startX: e.clientX, startY: e.clientY, offX: r ? e.clientX - r.left : 46, offY: r ? e.clientY - r.top : 46, moved: false, id: e.pointerId };
   };
   const onPointerMove = (e: React.PointerEvent<HTMLButtonElement>) => {
@@ -933,7 +938,11 @@ export function Companion() {
     if (!d.moved && far) {
       d.moved = true;
       grab.current = { x: d.offX, y: d.offY };
-      e.currentTarget.setPointerCapture(e.pointerId);
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId);
+      } catch {
+        /* penunjuk sudah lepas: seret tetap jalan tanpa penangkapan */
+      }
       setMenu(false);
       maoSay("eh");
       say(L.pick(L.DRAG.start), { mood: "surprised", priority: 1, ms: 1600, key: "drag", cooldown: 4000 });
@@ -945,9 +954,17 @@ export function Companion() {
     dragState.current = null;
     if (!d) return;
     if (d.moved) {
+      // Titik tengah Ikana saat dilepas, sebagai pecahan layar.
+      const r = spriteBox.current?.getBoundingClientRect();
+      const cx = r ? r.left + r.width / 2 : e.clientX;
+      const cy = r ? r.top + r.height / 2 : e.clientY;
+      const x = Math.min(1, Math.max(0, cx / window.innerWidth));
+      const y = Math.min(1, Math.max(0, cy / window.innerHeight));
+      const side = x < 0.5 ? "left" : "right";
+      // Dilepas dekat pojok bawah: kembali duduk di pojok seperti semula.
+      const corner = y > 0.82 && (x < 0.18 || x > 0.82);
       setDragPos(null);
-      const side = e.clientX < window.innerWidth / 2 ? "left" : "right";
-      setTuuSettings({ side });
+      setTuuSettings({ side, pos: corner ? null : { x, y } });
       say(L.pick(L.DRAG.drop), { mood: "happy", priority: 1, ms: 2200 });
     } else if (!d.stroking) tap();
   };
@@ -1021,6 +1038,8 @@ export function Companion() {
       ref={root}
       className="tuu-dock"
       data-side={settings.side}
+      data-free={free ? "" : undefined}
+      data-vpos={free ? vpos : undefined}
       data-dragging={dragPos ? "" : undefined}
       data-tucked={tucked ? "" : undefined}
       data-duck={tucked && duck ? "" : undefined}
@@ -1029,6 +1048,7 @@ export function Companion() {
       style={
         {
           ...(accent ? { "--pen": accent.accent, "--pop": accent.pop } : {}),
+          ...(free ? { "--fx": free.x, "--fy": free.y } : {}),
           ...(dragPos ? { left: dragPos.x - grab.current.x, top: dragPos.y - grab.current.y, right: "auto", bottom: "auto" } : {}),
         } as React.CSSProperties
       }
@@ -1120,10 +1140,10 @@ export function Companion() {
             role="menuitem"
             onClick={() => {
               setMenu(false);
-              setTuuSettings({ side: settings.side === "right" ? "left" : "right" });
+              setTuuSettings(free ? { pos: null } : { side: settings.side === "right" ? "left" : "right" });
             }}
           >
-            <ArrowLeftRight size={16} aria-hidden /> Pindah ke {settings.side === "right" ? "kiri" : "kanan"}
+            <ArrowLeftRight size={16} aria-hidden /> {free ? "Kembalikan ke pojok" : `Pindah ke ${settings.side === "right" ? "kiri" : "kanan"}`}
           </button>
           <button
             type="button"

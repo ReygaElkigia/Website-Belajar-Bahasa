@@ -525,17 +525,18 @@
     color: var(--ink);
   }
 
-  /* Ikana dan pesannya tidak menutupi kolom kanan atau navigasi kiri. */
-  body:has(.side-rail) .tuu-dock:not([data-side="left"]) {
+  /* Ikana di pojok dan pesannya tidak menutupi kolom kanan atau navigasi kiri.
+     Ikana yang sudah diseret ke posisi bebas tetap di tempat pilihan pengguna. */
+  body:has(.side-rail) .tuu-dock:not([data-side="left"]):not([data-free]) {
     right: calc(var(--rail-w) + 12px);
   }
-  body:has(.side-rail) .tuu-dock[data-side="left"] {
+  body:has(.side-rail) .tuu-dock[data-side="left"]:not([data-free]) {
     left: calc(var(--side-w) + 12px);
   }
 }
 
 @media (min-width: 1024px) and (max-width: 1279px) {
-  body:has(.side-nav) .tuu-dock[data-side="left"] {
+  body:has(.side-nav) .tuu-dock[data-side="left"]:not([data-free]) {
     left: calc(var(--side-w) + 12px);
   }
 }

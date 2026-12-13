@@ -44,6 +44,11 @@ export interface TuuSettings {
   quiet: boolean;
   /** Sisi layar tempat Tuu duduk. */
   side: "left" | "right";
+  /**
+   * Posisi bebas hasil diseret: titik tengah Ikana sebagai pecahan lebar dan
+   * tinggi layar (0..1), jadi tetap pas saat layar berubah ukuran. null = pojok bawah.
+   */
+  pos?: { x: number; y: number } | null;
 }
 
 const KEY = "tutur:tuu:settings";
