@@ -83,6 +83,18 @@ function readMemory(): Memory {
   }
 }
 
+/** Penanda bahwa perkenalan sudah pernah tampil di perangkat ini (terpisah dari ingatan
+    agar tidak tertimpa saat ingatan disimpan ulang di halaman yang sama). */
+const INTRO_SEEN_KEY = "tutur:tuu:intro-seen";
+
+function introSeen() {
+  try {
+    return localStorage.getItem(INTRO_SEEN_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
 function writeMemory(m: Memory) {
   try {
     localStorage.setItem(MEM_KEY, JSON.stringify(m));
@@ -356,7 +368,7 @@ export function Companion() {
     window.addEventListener("pagehide", save);
 
     const t = window.setTimeout(() => {
-      if (!m.introDone) {
+      if (!m.introDone && !introSeen()) {
         const step = (i: number) => {
           say(L.INTRO[i], {
             mood: i === 0 ? "wave" : i === 1 ? "happy" : "wink",
@@ -382,10 +394,24 @@ export function Companion() {
             ],
           });
         };
+        // Perkenalan hanya sekali per perangkat: bila balonnya ditutup atau pengunjung
+        // pindah halaman, Ikana tidak memperkenalkan diri lagi di setiap halaman.
+        // Hanya berlaku untuk kunjungan berikutnya; di halaman ini sapaan lain tetap
+        // menunggu sampai perkenalan selesai.
+        try {
+          localStorage.setItem(INTRO_SEEN_KEY, "1");
+        } catch {
+          /* abaikan */
+        }
         // Perkenalan pertama: Ikana keluar dari tepi agar pengunjung baru melihatnya.
         setAwakeAt(window.scrollY);
         step(0);
         return;
+      }
+      // Perkenalan pernah tampil tetapi tidak diselesaikan: anggap sudah kenal.
+      if (!m.introDone) {
+        m.introDone = true;
+        writeMemory(m);
       }
       if (!sessionOnce("tuu:greeted")) return;
       const days = prevSeen ? Math.floor((Date.now() - prevSeen) / 86_400_000) : 0;

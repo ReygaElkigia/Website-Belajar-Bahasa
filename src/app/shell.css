@@ -544,3 +544,28 @@
     align-self: start;
   }
 }
+
+/* Ponsel: balon Ikana lebih kecil agar tidak menutupi tombol dan teks. */
+@media (max-width: 520px) {
+  .tuu-bubble {
+    min-width: 0;
+    max-width: min(230px, calc(100vw - 110px));
+    padding: 8px 26px 8px 10px;
+    border-radius: 14px 14px 4px 14px;
+  }
+  .tuu-dock[data-side="left"] .tuu-bubble {
+    border-radius: 14px 14px 14px 4px;
+  }
+  .tuu-bubble p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .tuu-actions {
+    margin-top: 6px;
+  }
+  .tuu-bubble .btn {
+    min-height: 36px;
+    padding-inline: 12px;
+    font-size: 14px;
+  }
+}
