@@ -67,10 +67,13 @@ export function Welcome({ stats }: { stats: SiteStats }) {
     moodTimer.current = window.setTimeout(() => setMood("idle"), ms);
   }, []);
 
-  // Perkenalan bergiliran selama tidak ada interaksi.
+  // Perkenalan bergiliran selama tidak ada interaksi. Di ponsel balon tetap
+  // diam (kecuali saat Ikana disentuh), karena slide fitur di bawahnya sudah
+  // berganti sendiri; dua hal bergerak bersamaan di layar kecil bikin pusing.
   useEffect(() => {
+    const phone = window.matchMedia("(max-width: 860px)");
     const t = window.setInterval(() => {
-      if (Date.now() < busyUntil.current || leaving) return;
+      if (Date.now() < busyUntil.current || leaving || phone.matches) return;
       intro.current = (intro.current + 1) % INTRO.length;
       const next = INTRO[intro.current];
       react(next.text, next.mood, 3000);

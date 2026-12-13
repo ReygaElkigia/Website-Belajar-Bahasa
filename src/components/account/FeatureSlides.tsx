@@ -118,6 +118,10 @@ function features(s: SiteStats): Feature[] {
 
 /** Lama satu slide (ms). Bilah waktu di titik aktif berjalan selama ini. */
 const INTERVAL = 5200;
+/** Di ponsel lebih pelan, agar layar kecil tidak terasa sibuk. */
+const INTERVAL_NARROW = 8000;
+/** Batas lebar tata letak ponsel; sama dengan akun.css. */
+const NARROW = "(max-width: 860px)";
 
 /**
  * Slide fitur di halaman masuk: berganti sendiri dengan halus, berhenti saat
@@ -132,6 +136,7 @@ export function FeatureSlides({ stats }: { stats: SiteStats }) {
   const [hold, setHold] = useState(false);
   const [paused, setPaused] = useState(false);
   const [calm, setCalm] = useState(false);
+  const [narrow, setNarrow] = useState(false);
   const touch = useRef<{ x: number; y: number } | null>(null);
   const n = list.length;
   // Foto dimuat hanya untuk slide yang sudah tampil dan slide berikutnya.
@@ -142,11 +147,20 @@ export function FeatureSlides({ stats }: { stats: SiteStats }) {
 
   useEffect(() => {
     const m = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const update = () => setCalm(m.matches);
+    const w = window.matchMedia(NARROW);
+    const update = () => {
+      setCalm(m.matches);
+      setNarrow(w.matches);
+    };
     update();
     m.addEventListener("change", update);
-    return () => m.removeEventListener("change", update);
+    w.addEventListener("change", update);
+    return () => {
+      m.removeEventListener("change", update);
+      w.removeEventListener("change", update);
+    };
   }, []);
+  const interval = narrow ? INTERVAL_NARROW : INTERVAL;
 
   const go = useCallback(
     (to: number, d: 1 | -1) => {
@@ -213,15 +227,15 @@ export function FeatureSlides({ stats }: { stats: SiteStats }) {
               aria-hidden={k !== i}
               style={{ "--tone": f.tone } as CSSProperties}
             >
-              <div className="feat-photo" data-mosaic={f.photo.length > 1 || undefined} aria-hidden>
+              <div className="feat-photo" data-mosaic={(!narrow && f.photo.length > 1) || undefined} aria-hidden>
                 {seen.has(k) &&
-                  f.photo.map((p) => (
+                  (narrow ? f.photo.slice(0, 1) : f.photo).map((p) => (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
                       key={p}
-                      src={photoSrc(p, f.photo.length > 1 ? 480 : 768)}
-                      srcSet={f.photo.length > 1 ? undefined : `${photoSrc(p, 480)} 480w, ${photoSrc(p, 768)} 768w`}
-                      sizes={f.photo.length > 1 ? undefined : "(max-width: 860px) 100vw, 640px"}
+                      src={photoSrc(p, !narrow && f.photo.length > 1 ? 480 : 768)}
+                      srcSet={!narrow && f.photo.length > 1 ? undefined : `${photoSrc(p, 480)} 480w, ${photoSrc(p, 768)} 768w`}
+                      sizes={!narrow && f.photo.length > 1 ? undefined : "(max-width: 860px) 100vw, 640px"}
                       alt=""
                       decoding="async"
                       width={768}
@@ -259,7 +273,7 @@ export function FeatureSlides({ stats }: { stats: SiteStats }) {
               aria-label={`Fitur ${k + 1}: ${f.title}`}
               aria-current={k === i ? "true" : undefined}
               onClick={() => go(k, k >= i ? 1 : -1)}
-              style={{ "--tone": f.tone, "--dur": `${INTERVAL}ms` } as CSSProperties}
+              style={{ "--tone": f.tone, "--dur": `${interval}ms` } as CSSProperties}
             >
               {k === i && (
                 <i
