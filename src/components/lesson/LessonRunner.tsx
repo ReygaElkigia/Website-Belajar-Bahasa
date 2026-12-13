@@ -562,9 +562,18 @@ function LessonScreen({ lang, units, grammar }: Props) {
                 {learn.map((it) => (
                   <li key={it.id}>
                     <button type="button" className="learn-card" onClick={() => speak(it.word.split(" / ")[0], lang.tts)}>
-                      <span className="learn-speak" aria-hidden>
-                        <Volume2 size={20} />
-                      </span>
+                      {it.pic ? (
+                        <span className="learn-speak learn-pic" aria-hidden>
+                          {it.pic}
+                          <i>
+                            <Volume2 size={12} />
+                          </i>
+                        </span>
+                      ) : (
+                        <span className="learn-speak" aria-hidden>
+                          <Volume2 size={20} />
+                        </span>
+                      )}
                       <span className="learn-text">
                         <span className={it.kind === "word" ? "learn-word" : "learn-phrase"} lang={lang.tts} dir={lang.dir}>
                           {it.word}

@@ -9233,3 +9233,76 @@ h3 {
   -webkit-mask-image: linear-gradient(90deg, transparent 20%, #000 100%);
   mask-image: linear-gradient(90deg, transparent 20%, #000 100%);
 }
+
+/* ---------- Kartu bergambar: soal kata baru di awal latihan ---------- */
+.ex-options-pics .ex-option {
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-height: 150px;
+  padding: 18px 12px 14px;
+  text-align: center;
+}
+
+.ex-options-pics .ex-option kbd {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+}
+
+.ex-pic {
+  font-size: clamp(52px, 12vw, 68px);
+  line-height: 1;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  transition: transform 160ms var(--ease);
+}
+
+.ex-options-pics .ex-option:hover:not(:disabled) .ex-pic,
+.ex-options-pics .ex-option[aria-pressed="true"] .ex-pic {
+  transform: scale(1.08) rotate(-3deg);
+}
+
+.ex-options-pics .ex-option-text {
+  justify-items: center;
+  font-size: 16px;
+}
+
+/* Kartu materi: gambar kata di tempat tombol suara, ikon suara kecil di pojok. */
+.learn-pic {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  background: var(--pen-wash, color-mix(in srgb, var(--pen) 12%, var(--sheet)));
+  color: inherit;
+  font-size: 30px;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  line-height: 1;
+}
+
+.learn-pic i {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--pen);
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .ex-options.ex-options-pics {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ex-options-pics .ex-option {
+    min-height: 128px;
+  }
+}
