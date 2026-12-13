@@ -257,7 +257,7 @@ export default function CreditsPage() {
                 Langit pixel art di halaman umum, yang tampil sebelum pengunjung memilih bahasa, dibuat khusus untuk Tutur.
               </li>
               <li>
-                Foto latar tiap bahasa (beranda, halaman bahasa, arena kartu, dan menu Ganti bahasa) berasal dari{" "}
+                Foto latar tiap bahasa (beranda, halaman bahasa, arena kartu, menu Ganti bahasa, dan slide fitur di halaman masuk) berasal dari{" "}
                 <a href="https://pixabay.com/" target="_blank" rel="noreferrer">
                   Pixabay
                 </a>
