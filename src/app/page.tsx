@@ -11,13 +11,18 @@ import { TermView } from "@/components/Term";
 import { VideoCard } from "@/components/VideoCard";
 import { Flag } from "@/components/Flag";
 import { WelcomeRedirect } from "@/components/account/WelcomeRedirect";
+import { ForYou } from "@/components/ForYou";
+import { workPracticeFor } from "@/data/workPractice";
+import { writingPracticeFor } from "@/data/writingPractice";
+import { mediaFor } from "@/data/media";
 import { languageSummaries } from "@/lib/summaries";
 import { baseExams, exams, questionCount } from "@/data/exams";
 
 const SAMPLE_WORD = "terimakasih";
 
 /** Sama dengan aturan WelcomeRedirect, tetapi berjalan saat HTML dibaca (sebelum React). */
-const EARLY_REDIRECT = `try{var a=JSON.parse(localStorage.getItem("tutur-akun")||"null");if(!(a&&a.account)&&!/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))location.replace(${JSON.stringify(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/mulai/`)})}catch(e){}`;
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const EARLY_REDIRECT = `try{if(!/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)){var a=JSON.parse(localStorage.getItem("tutur-akun")||"null");if(!(a&&a.account))location.replace(${JSON.stringify(`${BASE}/mulai/`)});else if(!localStorage.getItem("tutur:profil:v1"))location.replace(${JSON.stringify(`${BASE}/mulai/kenalan/`)})}}catch(e){}`;
 
 /** Jumlah kalimat Tatoeba di public/kalimat, dihitung saat build. */
 function sentenceCount(slugs: string[]) {
@@ -63,6 +68,16 @@ export default function Home() {
           sempat memuat foto dan skripnya. WelcomeRedirect tetap menjadi cadangan. */}
       <script dangerouslySetInnerHTML={{ __html: EARLY_REDIRECT }} />
       <WelcomeRedirect />
+      <ForYou
+        languages={languages.map((l) => ({
+          slug: l.slug,
+          name: l.name,
+          kerja: !!workPracticeFor(l.slug),
+          menulis: !!writingPracticeFor(l.slug),
+          tonton: !!mediaFor(l.slug),
+        }))}
+        examNames={Object.fromEntries(exams.map((e) => [e.id, e.name]))}
+      />
       <HeroGreeting
         items={greetings}
         totalUnits={totalUnits}
