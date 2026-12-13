@@ -171,9 +171,11 @@ interface QProps {
   onResult: (r: Result) => void;
   onNext: () => void;
   last: boolean;
+  /** Teks tombol lanjut, bila berbeda dari bawaan. */
+  nextLabel?: string;
 }
 
-function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug }: QProps) {
+export function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug, nextLabel }: QProps) {
   const checked = !!result;
   return (
     <div className="exam-q">
@@ -213,7 +215,7 @@ function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug }:
             {q.explain}
           </span>
           <button type="button" className="btn btn-primary btn-sm" onClick={onNext} autoFocus>
-            {last ? "Lihat hasil" : "Soal berikutnya"}
+            {nextLabel ?? (last ? "Lihat hasil" : "Soal berikutnya")}
           </button>
         </div>
       )}

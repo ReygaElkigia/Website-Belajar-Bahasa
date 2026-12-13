@@ -1,6 +1,7 @@
 import type { Exam } from "./types";
 import { inggrisExams } from "./inggris";
 import { inggrisExams2 } from "./inggris2";
+import { pteBank } from "./bank/pte";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
@@ -47,6 +48,10 @@ export const exams: Exam[] = [...inggrisExams, ...inggrisExams2, ...withLevels(a
 // Bagian latihan tambahan (minimal 15 soal per ujian).
 const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXTRA_4, EXTRA_5, EXTRA_6, EXTRA_7, EXTRA_8];
 for (const e of exams) for (const x of EXTRAS) if (x[e.id]) e.parts.push(...x[e.id].filter((p) => !e.parts.some((q) => q.id === p.id)));
+
+// Bank soal per jenis tugas.
+const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = { pte: pteBank };
+for (const e of exams) if (BANKS[e.id]) Object.assign(e, BANKS[e.id]);
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));
 
