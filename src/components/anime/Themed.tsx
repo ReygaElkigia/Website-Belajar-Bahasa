@@ -39,7 +39,8 @@ export function PageHero({
           <SceneBackdrop theme={t} compact />
           <Particles kind={t.particle} seed={t.id.length + 3} density={0.8} />
         </Parallax>
-        {showTag && (
+        {/* Halaman umum memakai foto bahasa yang sedang dipelajari, jadi nama tema bawaan tidak cocok. */}
+        {showTag && t.id !== "default" && (
           <span className="theme-tag" title={t.mood}>
             <i aria-hidden />
             {t.name}

@@ -1,51 +1,40 @@
 import type { AnimeTheme } from "@/data/themes";
+import { CurrentScene } from "./CurrentScene";
+import { PHOTO_ART, ScenePhoto } from "./ScenePhoto";
+
+export { PHOTO_ART, ScenePhoto, photoSrc, photoSrcSet } from "./ScenePhoto";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
-/** Bahasa yang punya latar foto di public/scenes/foto (lihat halaman Kredit). */
-const PHOTO_ART = new Set([
-  "jepang", "korea", "mandarin", "arab", "rusia", "thai",
-  "hindi", "inggris", "prancis", "jerman", "spanyol", "italia",
-]);
-
 /**
- * Latar sebuah dunia bahasa bergaya pixel art: satu PNG kecil (±2 KB, 192x80,
- * 16 warna) yang ditampilkan dengan piksel tajam. Gambar dibuat dari
- * pemandangan SVG oleh scripts/pixel/build-scenes.mjs.
+ * Latar sebuah dunia bahasa: foto pemandangan asli negaranya (Pixabay, bukan
+ * gambar AI). Bahasa tanpa foto memakai pixel art lama (192x80, ±2 KB).
  *
- * Diam (tanpa parallax atau animasi) dan tanpa SVG di HTML, sehingga halaman
- * ringan saat dimuat maupun digulir.
+ * Tema bawaan (halaman umum seperti Latihan dan Ujian) memakai foto bahasa
+ * yang sedang dipelajari; pengunjung yang belum memilih bahasa melihat langit
+ * pixel art.
  *
- * `compact` memusatkan gambar (kartu dan kepala halaman); tanpa itu gambar
- * menempel ke bawah (hero beranda). `id` dan `still` dipertahankan agar
- * pemanggil lama tetap jalan.
+ * `compact` memusatkan pixel art (kartu dan kepala halaman); `sizes` memberi
+ * tahu browser selebar apa foto tampil agar HP dan kartu mengunduh versi kecil.
+ * `art`, `id`, dan `still` dipertahankan agar pemanggil lama tetap jalan.
  */
 export function SceneBackdrop({
   theme,
   compact,
-  art,
+  sizes,
+  lazy,
 }: {
   theme: AnimeTheme;
   compact?: boolean;
-  /** Pakai foto asli pemandangan (public/scenes/foto, dari Pixabay) bila ada. */
+  sizes?: string;
+  /** Muat foto saat hampir terlihat (kartu di bawah layar). */
+  lazy?: boolean;
   art?: boolean;
   id?: string;
   still?: boolean;
 }) {
-  if (art && PHOTO_ART.has(theme.id)) {
-    return (
-      <img
-        className="scene art-scene photo-scene"
-        src={`${BASE}/scenes/foto/${theme.id}.webp`}
-        alt=""
-        aria-hidden
-        decoding="async"
-        width={1280}
-        height={720}
-      />
-    );
-  }
-  return (
+  if (PHOTO_ART.has(theme.id)) return <ScenePhoto slug={theme.id} sizes={sizes} lazy={lazy} />;
+  const pixel = (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       className="scene pixel-scene"
@@ -58,4 +47,6 @@ export function SceneBackdrop({
       style={{ objectPosition: compact ? "50% 50%" : "50% 100%" }}
     />
   );
+  if (theme.id === "default") return <CurrentScene sizes={sizes}>{pixel}</CurrentScene>;
+  return pixel;
 }

@@ -68,7 +68,7 @@ export function LanguageIndex({
             <li key={l.slug} className="themed" style={themeVars(t)}>
               <Link href={`/bahasa/${l.slug}/jalur/`} className="lang-card">
                 <span className="lang-card-scene">
-                  <SceneBackdrop theme={t} compact />
+                  <SceneBackdrop theme={t} compact lazy sizes="(max-width: 700px) 50vw, 420px" />
                   <span className="lang-card-theme">{t.name}</span>
                   <span className="lang-card-flag">
                     <Flag slug={l.slug} size={46} />

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: "Atribusi rekaman penutur asli, video, font, dan ikon yang dipakai Tutur.",
 };
 
-/** Foto latar beranda per bahasa (public/scenes/foto). */
+/** Foto latar per bahasa (public/scenes/foto), dipakai di seluruh situs. */
 const HOME_ART: [slug: string, judul: string, path: string][] = [
   ["jepang", "Pagoda Chureito dan Gunung Fuji", "fuji-mount-pagoda-japan-mountain-1897715"],
   ["korea", "Paviliun Hyangwonjeong, Gyeongbokgung, di musim gugur", "korea-tree-gyeongbokgung-seoul-7366036"],
@@ -254,10 +254,10 @@ export default function CreditsPage() {
               <li>Nunito oleh Vernon Adams, Cyreal, dan Jacques Le Bailly, SIL Open Font License.</li>
               <li>Ikon Lucide, lisensi ISC.</li>
               <li>
-                Ilustrasi pemandangan pixel art di kartu bahasa dan kepala halaman dibuat khusus untuk Tutur.
+                Langit pixel art di halaman umum, yang tampil sebelum pengunjung memilih bahasa, dibuat khusus untuk Tutur.
               </li>
               <li>
-                Foto latar beranda untuk tiap bahasa berasal dari{" "}
+                Foto latar tiap bahasa (beranda, halaman bahasa, arena kartu, dan menu Ganti bahasa) berasal dari{" "}
                 <a href="https://pixabay.com/" target="_blank" rel="noreferrer">
                   Pixabay
                 </a>

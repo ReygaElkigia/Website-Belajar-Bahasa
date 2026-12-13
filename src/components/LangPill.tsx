@@ -9,6 +9,7 @@ import { PASS, useProgress } from "@/lib/progress";
 import { unitsFor } from "@/data/curriculum";
 import { themeFor } from "@/data/themes";
 import { Flag } from "@/components/Flag";
+import { PHOTO_ART, photoSrc } from "@/components/anime/ScenePhoto";
 import { UnitIcon } from "@/components/UnitIcon";
 
 /**
@@ -138,7 +139,8 @@ export function LangPill({ langs }: { langs: LangMeta[] }) {
                     href={`/bahasa/${l.slug}/jalur/`}
                     className="lang-menu-item"
                     aria-current={l.slug === slug ? "true" : undefined}
-                    style={{ "--lp": lt.accent } as React.CSSProperties}
+                    data-photo={PHOTO_ART.has(l.slug) || undefined}
+                    style={{ "--lp": lt.accent, "--photo": PHOTO_ART.has(l.slug) ? `url("${photoSrc(l.slug, 160)}")` : undefined } as React.CSSProperties}
                   >
                     <Flag slug={l.slug} size={30} />
                     <span className="lang-menu-name">
