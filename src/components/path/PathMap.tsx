@@ -258,7 +258,7 @@ export function PathMap({ lang, units, stories }: Props) {
           </span>
         </div>
 
-        <div className="panel path-panel">
+        <div className="panel path-panel path-panel-goal">
           <h3>Target hari ini</h3>
           <div className="path-goal">
             <span className="path-goal-bar">

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "@/components/Link";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLanguage, languages, unitVocab } from "@/data";
@@ -56,15 +55,11 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
               <SpeakButton text={l.native} lang={l.tts} />
             </div>
             <p className="lead path-hero-lead">
-              Ikuti jalur dari atas ke bawah. Setiap lingkaran adalah pelajaran lima menit yang membuka lingkaran berikutnya. Ikana menunggu di
-              pelajaranmu selanjutnya.
+              Pelajaran lima menit, satu lingkaran demi satu lingkaran.
             </p>
             <Suspense>
               <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title }))} alphabetTitle={l.alphabet.title} />
             </Suspense>
-            <p className="small muted">
-              Ingin tahu dulu tentang bahasanya? <Link href={`/bahasa/${l.slug}/`}>Tentang bahasa {l.name}</Link>, tata bahasa, dan video.
-            </p>
           </div>
         </div>
         <VoiceNotice tts={l.tts} name={l.name} />
