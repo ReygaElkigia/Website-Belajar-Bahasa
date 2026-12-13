@@ -12,7 +12,13 @@ import type { Exam, Question } from "@/data/exams/types";
 export interface BankTask {
   name: string;
   questions: Question[];
+  /** Ada soal yang diberi tahap kesulitan. */
+  leveled: boolean;
 }
+
+export const LEVELS = { 1: "Dasar", 2: "Menengah", 3: "Mahir" } as const;
+/** Soal tanpa tahap dianggap Menengah. */
+export const levelOf = (q: Question) => q.level ?? 2;
 
 export interface BankGroup {
   name: string;
@@ -33,20 +39,28 @@ export function bankGroups(e: BankSource): BankGroup[] {
     byTask.get(name)!.push(q);
     if (section && !sectionOf.has(name)) sectionOf.set(name, section);
   }
+  // Urutkan dari Dasar ke Mahir (stabil: urutan di dalam satu tahap tetap).
+  for (const [name, list] of byTask) {
+    if (list.some((q) => q.level)) byTask.set(name, [...list].sort((a, b) => levelOf(a) - levelOf(b)));
+  }
+  const task = (name: string): BankTask => {
+    const questions = byTask.get(name)!;
+    return { name, questions, leveled: questions.some((q) => q.level) };
+  };
   const used = new Set<string>();
   const groups: BankGroup[] = [];
   for (const g of e.taskGroups ?? []) {
-    const tasks = g.tasks.filter((t) => byTask.has(t)).map((t) => ({ name: t, questions: byTask.get(t)! }));
+    const tasks = g.tasks.filter((t) => byTask.has(t)).map(task);
     tasks.forEach((t) => used.add(t.name));
     if (tasks.length) groups.push({ name: g.name, tasks });
   }
   // Tugas di luar taskGroups dikelompokkan menurut bagian ujian tempat ia pertama muncul.
   const rest = new Map<string, BankTask[]>();
-  for (const [name, questions] of byTask) {
+  for (const name of byTask.keys()) {
     if (used.has(name)) continue;
     const g = e.taskGroups ? "Lainnya" : (sectionOf.get(name) ?? "Lainnya");
     if (!rest.has(g)) rest.set(g, []);
-    rest.get(g)!.push({ name, questions });
+    rest.get(g)!.push(task(name));
   }
   for (const [name, tasks] of rest) groups.push({ name, tasks });
   return groups;
@@ -57,7 +71,11 @@ export function bankGroups(e: BankSource): BankGroup[] {
  * (bisa membocorkan jawaban); bila perintahnya sama untuk banyak soal, yang
  * tampil panjang rekamannya agar tiap nomor tetap bisa dibedakan.
  */
-export function preview(q: Question, sharedPrompt = false) {
+/**
+ * sharedPrompt / sharedPassage: perintah atau bacaan yang sama dipakai beberapa soal dalam tugas ini,
+ * jadi bukan pembeda; tampilkan bagian lain (mis. pernyataan True/False) sebagai gantinya.
+ */
+export function preview(q: Question, sharedPrompt = false, sharedPassage = false) {
   const prompt = sharedPrompt ? "" : q.prompt;
   const audio = q.audio ? `Rekaman audio, ${q.audio.trim().split(/\s+/).length} kata` : "";
   const pick =
@@ -65,8 +83,9 @@ export function preview(q: Question, sharedPrompt = false) {
     (q.type === "gap" && q.text) ||
     (q.type === "order" && q.items[0]) ||
     (q.type === "type" && q.display) ||
-    q.passage ||
+    (!sharedPassage && q.passage) ||
     prompt ||
+    q.passage ||
     audio ||
     q.prompt;
   const t = pick.replace(/\[\d+\]/g, "___").replace(/\s+/g, " ").trim();

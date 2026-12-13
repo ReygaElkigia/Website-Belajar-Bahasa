@@ -3,7 +3,7 @@
 import { useMemo, useRef, useState } from "react";
 import { ArrowLeft, Check, ChevronLeft, ChevronRight, Shuffle } from "lucide-react";
 import type { Exam } from "@/data/exams/types";
-import { bankGroups, bankKey, preview, saveBankScore, useBankScores } from "@/lib/examBank";
+import { LEVELS, bankGroups, bankKey, levelOf, preview, saveBankScore, useBankScores } from "@/lib/examBank";
 import { gainXp } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { XP } from "@/data/gamify";
@@ -21,6 +21,15 @@ type View = { kind: "tasks" } | { kind: "list"; task: string } | { kind: "q"; ta
  * Bank soal: pilih jenis tugas (mis. Read Aloud), lalu pilih nomor soalnya.
  * Setiap soal langsung dinilai dan hasilnya ditandai di daftar.
  */
+/**
+ * "Listening: Matching" di bawah judul Listening cukup ditulis "Matching";
+ * begitu juga "Reading: Detail" di bawah "Reading Comprehension".
+ */
+const shortName = (name: string, group: string) => {
+  const cut = name.indexOf(": ");
+  return cut > 0 && group.startsWith(name.slice(0, cut)) ? name.slice(cut + 2) : name;
+};
+
 export function ExamBank({ exam, tts, dir }: Props) {
   const groups = useMemo(() => bankGroups(exam), [exam]);
   const tasks = useMemo(() => new Map(groups.flatMap((g) => g.tasks.map((t) => [t.name, { ...t, group: g.name }] as const))), [groups]);
@@ -61,9 +70,14 @@ export function ExamBank({ exam, tts, dir }: Props) {
             <ArrowLeft size={16} aria-hidden /> Daftar soal
           </button>
           <span className="bank-head-title">
-            <strong lang={tts}>{t.name}</strong>
+            <strong lang={tts}>{shortName(t.name, t.group)}</strong>
             <span className="small muted">
-              Soal {view.n + 1} dari {t.questions.length}
+              {t.group} · Soal {view.n + 1} dari {t.questions.length}
+              {t.leveled && (
+                <span className="bank-level" data-level={levelOf(q)}>
+                  {LEVELS[levelOf(q)]}
+                </span>
+              )}
             </span>
           </span>
           <span className="bank-step">
@@ -100,7 +114,11 @@ export function ExamBank({ exam, tts, dir }: Props) {
     const done = doneIn(t.name, t.questions.length);
     const firstOpen = t.questions.findIndex((_, k) => scores[bankKey(t.name, k)] === undefined);
     const promptCount = new Map<string, number>();
-    for (const q of t.questions) promptCount.set(q.prompt, (promptCount.get(q.prompt) ?? 0) + 1);
+    const passageCount = new Map<string, number>();
+    for (const q of t.questions) {
+      promptCount.set(q.prompt, (promptCount.get(q.prompt) ?? 0) + 1);
+      if (q.passage) passageCount.set(q.passage, (passageCount.get(q.passage) ?? 0) + 1);
+    }
     return (
       <div ref={top} className="bank" style={{ scrollMarginTop: 80 }}>
         <div className="bank-head">
@@ -108,7 +126,7 @@ export function ExamBank({ exam, tts, dir }: Props) {
             <ArrowLeft size={16} aria-hidden /> Semua jenis tugas
           </button>
           <span className="bank-head-title">
-            <strong lang={tts}>{t.name}</strong>
+            <strong lang={tts}>{shortName(t.name, t.group)}</strong>
             <span className="small muted">
               {t.group} · {done} dari {t.questions.length} soal dikerjakan
             </span>
@@ -127,14 +145,25 @@ export function ExamBank({ exam, tts, dir }: Props) {
         <ol className="bank-qs">
           {t.questions.map((q, k) => {
             const s = scores[bankKey(t.name, k)];
+            // Soal bertahap: judul tahap muncul di soal pertama setiap tahap.
+            const stage = t.leveled && (k === 0 || levelOf(t.questions[k - 1]) !== levelOf(q)) ? levelOf(q) : null;
+            const inStage = stage ? t.questions.filter((x) => levelOf(x) === stage).length : 0;
             return (
               <li key={k}>
+                {stage && (
+                  <h4 className="bank-stage">
+                    <span className="bank-level" data-level={stage}>
+                      Tahap {stage}
+                    </span>
+                    {LEVELS[stage]} · {inStage} soal
+                  </h4>
+                )}
                 <button type="button" className="bank-q" onClick={() => go({ kind: "q", task: t.name, n: k })}>
                   <span className="bank-q-no" data-state={s === undefined ? undefined : s >= 70 ? "ok" : "low"}>
                     {s !== undefined && s >= 70 ? <Check size={16} strokeWidth={3} aria-hidden /> : k + 1}
                   </span>
                   <span className="bank-q-text" lang={tts} dir={dir}>
-                    {preview(q, (promptCount.get(q.prompt) ?? 0) > 1)}
+                    {preview(q, (promptCount.get(q.prompt) ?? 0) > 1, (passageCount.get(q.passage ?? "") ?? 0) > 1)}
                   </span>
                   <span className="bank-q-score small">{s === undefined ? <span className="muted">Belum</span> : `${s}%`}</span>
                 </button>
@@ -157,7 +186,7 @@ export function ExamBank({ exam, tts, dir }: Props) {
               return (
                 <li key={t.name}>
                   <button type="button" className="bank-task" onClick={() => go({ kind: "list", task: t.name })}>
-                    <strong lang={tts}>{t.name}</strong>
+                    <strong lang={tts}>{shortName(t.name, g.name)}</strong>
                     <span className="small muted">
                       {t.questions.length} soal{done ? ` · ${done} dikerjakan` : ""}
                     </span>

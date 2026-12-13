@@ -2,6 +2,9 @@ import type { Exam } from "./types";
 import { inggrisExams } from "./inggris";
 import { inggrisExams2 } from "./inggris2";
 import { pteBank } from "./bank/pte";
+import { ieltsBank } from "./bank/ielts";
+import { toeflBank } from "./bank/toefl";
+import { toeflItpBank } from "./bank/toefl-itp";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
@@ -50,7 +53,7 @@ const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXT
 for (const e of exams) for (const x of EXTRAS) if (x[e.id]) e.parts.push(...x[e.id].filter((p) => !e.parts.some((q) => q.id === p.id)));
 
 // Bank soal per jenis tugas.
-const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = { pte: pteBank };
+const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = { pte: pteBank, ielts: ieltsBank, toefl: toeflBank, "toefl-itp": toeflItpBank };
 for (const e of exams) if (BANKS[e.id]) Object.assign(e, BANKS[e.id]);
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));

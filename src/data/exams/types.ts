@@ -15,6 +15,8 @@ interface Base {
   audio?: string;
   /** Penjelasan yang ditampilkan setelah menjawab. */
   explain?: string;
+  /** Tahap kesulitan di Bank soal: 1 Dasar, 2 Menengah, 3 Mahir. */
+  level?: 1 | 2 | 3;
 }
 
 export interface McQuestion extends Base {
