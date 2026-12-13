@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Welcome } from "@/components/account/Welcome";
+import { concepts, languages, phraseConcepts, units } from "@/data";
+import { exams } from "@/data/exams";
 
 export const metadata: Metadata = {
   title: "Mulai bersama Ikana",
@@ -7,5 +9,12 @@ export const metadata: Metadata = {
 };
 
 export default function WelcomePage() {
-  return <Welcome />;
+  // Angka di slide fitur dihitung dari data, jadi selalu sesuai isi situs.
+  const stats = {
+    languages: languages.length,
+    exams: exams.length,
+    words: concepts.length + phraseConcepts.length,
+    units: units.length,
+  };
+  return <Welcome stats={stats} />;
 }

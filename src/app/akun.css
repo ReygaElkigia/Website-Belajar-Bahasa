@@ -860,3 +860,344 @@ body:has(.welcome) .tuu-peek {
     display: none;
   }
 }
+
+/* ---------- Slide fitur di halaman masuk ----------
+   Layar lebar: Ikana di kiri atas, kartu slide di bawahnya (sedikit menutupi
+   kaki Ikana, seolah Ikana yang memperkenalkan), kartu masuk di kanan.
+   Ponsel: Ikana + gelembung, slide ringkas, lalu kartu masuk, tetap satu layar. */
+.welcome-stage {
+  grid-area: stage;
+}
+.welcome-panel {
+  grid-area: panel;
+}
+@media (min-width: 861px) {
+  .welcome {
+    grid-template-areas:
+      "stage panel"
+      "feat panel";
+    grid-template-rows: auto auto;
+    align-content: center;
+    row-gap: 0;
+  }
+  .welcome-stage {
+    align-self: end;
+  }
+  .welcome-panel {
+    align-self: center;
+  }
+  .welcome-ikana {
+    height: min(52vh, 500px);
+  }
+}
+.feat {
+  grid-area: feat;
+  position: relative;
+  z-index: 4;
+  display: grid;
+  gap: 12px;
+  margin-top: -36px;
+  padding: 18px 18px 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 22px;
+  background: var(--sheet);
+  box-shadow: var(--hard);
+  outline: none;
+  touch-action: pan-y;
+}
+.feat:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 3px;
+}
+
+/* Semua slide menumpuk di satu sel: tinggi kartu = slide tertinggi, tanpa lompatan. */
+.feat-track {
+  display: grid;
+  overflow: hidden;
+}
+.feat-slide {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(28px);
+  transition:
+    opacity 520ms cubic-bezier(0.22, 0.8, 0.2, 1),
+    transform 720ms cubic-bezier(0.22, 0.8, 0.2, 1),
+    visibility 0s linear 720ms;
+}
+.feat[data-dir="prev"] .feat-slide[data-pos="off"] {
+  transform: translateX(-28px);
+}
+.feat-slide[data-pos="on"] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity 520ms cubic-bezier(0.22, 0.8, 0.2, 1) 120ms,
+    transform 720ms cubic-bezier(0.22, 0.8, 0.2, 1) 60ms,
+    visibility 0s;
+}
+.feat-slide[data-pos="out"] {
+  transform: translateX(-28px);
+}
+.feat[data-dir="prev"] .feat-slide[data-pos="out"] {
+  transform: translateX(28px);
+}
+
+.feat-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--stroke);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--tone) 22%, var(--sheet));
+  color: color-mix(in srgb, var(--tone) 80%, #10131f);
+  box-shadow: 3px 3px 0 var(--stroke);
+}
+.feat-slide[data-pos="on"] .feat-icon {
+  animation: feat-pop 620ms cubic-bezier(0.34, 1.56, 0.64, 1) 140ms both;
+}
+@keyframes feat-pop {
+  from {
+    transform: scale(0.6) rotate(-12deg);
+  }
+}
+.feat-body {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.feat-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 19px;
+  line-height: 1.25;
+}
+.feat-text {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+.feat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.feat-chips li {
+  padding: 2px 10px;
+  border: 1.5px solid color-mix(in srgb, var(--tone) 55%, var(--stroke));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--tone) 10%, var(--sheet));
+  font-size: 12.5px;
+  font-weight: 700;
+}
+/* Teks dan contoh naik berurutan saat slide masuk. */
+.feat-slide[data-pos="on"] .feat-title,
+.feat-slide[data-pos="on"] .feat-text,
+.feat-slide[data-pos="on"] .feat-chips {
+  animation: feat-rise 560ms cubic-bezier(0.22, 0.8, 0.2, 1) both;
+}
+.feat-slide[data-pos="on"] .feat-title {
+  animation-delay: 160ms;
+}
+.feat-slide[data-pos="on"] .feat-text {
+  animation-delay: 230ms;
+}
+.feat-slide[data-pos="on"] .feat-chips {
+  animation-delay: 300ms;
+}
+@keyframes feat-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* Titik penunjuk: titik aktif memanjang dan terisi selama slide tampil. */
+.feat-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.feat-dots {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.feat-dot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transition: width 420ms cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+.feat-dot::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--rule-strong);
+  transition: width 420ms cubic-bezier(0.22, 0.8, 0.2, 1), background-color 200ms ease;
+}
+.feat-dot:hover::before {
+  background: var(--ink-2);
+}
+.feat-dot[aria-current] {
+  width: 46px;
+}
+.feat-dot[aria-current]::before {
+  width: 36px;
+  background: color-mix(in srgb, var(--tone) 25%, var(--rule));
+}
+.feat-dot > i {
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  width: 36px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--tone);
+  transform: translateY(-50%) scaleX(0);
+  transform-origin: left center;
+  animation: feat-fill var(--dur) linear forwards;
+  animation-play-state: paused;
+}
+.feat-dot > i[data-run] {
+  animation-play-state: running;
+}
+.feat-dot > i[data-still] {
+  animation: none;
+  transform: translateY(-50%);
+}
+@keyframes feat-fill {
+  to {
+    transform: translateY(-50%) scaleX(1);
+  }
+}
+.feat-dot:focus-visible {
+  outline: 2px solid var(--pen);
+  outline-offset: 1px;
+  border-radius: 8px;
+}
+.feat-pause {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet);
+  color: var(--ink);
+  cursor: pointer;
+}
+.feat-pause:hover {
+  background: var(--pen-wash);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feat-slide,
+  .feat-slide[data-pos="on"] {
+    transition: opacity 200ms linear;
+    transform: none !important;
+  }
+  .feat-slide[data-pos="on"] * {
+    animation: none !important;
+  }
+}
+
+/* Ponsel: kartu slide ringkas di antara Ikana dan kartu masuk. */
+@media (max-width: 860px) {
+  .welcome {
+    grid-template-areas:
+      "stage"
+      "feat"
+      "panel";
+    grid-template-rows: auto;
+  }
+  .feat {
+    gap: 6px;
+    margin-top: 0;
+    padding: 12px 12px 6px;
+    border-radius: 18px;
+  }
+  .feat-slide {
+    gap: 10px;
+    align-items: center;
+  }
+  .feat-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 0 var(--stroke);
+  }
+  .feat-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+  .feat-title {
+    font-size: 15px;
+  }
+  .feat-text {
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: 12.5px;
+    line-height: 1.35;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .feat-chips {
+    display: none;
+  }
+  .feat-dot {
+    width: 16px;
+    height: 22px;
+  }
+  .feat-dot::before {
+    width: 6px;
+    height: 6px;
+  }
+  .feat-dot[aria-current] {
+    width: 34px;
+  }
+  .feat-dot[aria-current]::before,
+  .feat-dot > i {
+    width: 26px;
+    height: 6px;
+  }
+  .feat-dot > i {
+    left: 4px;
+  }
+  .feat-pause {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* Layar pendek: hanya judul fitur, agar kartu masuk tetap terlihat utuh. */
+@media (max-width: 860px) and (max-height: 700px) {
+  .feat {
+    padding: 8px 10px 2px;
+  }
+  .feat-text {
+    display: none;
+  }
+  .feat-icon {
+    width: 32px;
+    height: 32px;
+  }
+}
