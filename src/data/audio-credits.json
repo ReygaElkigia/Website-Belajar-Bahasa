@@ -10291,6 +10291,86 @@
    "artist": "HappyMidnight",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "perusahaan": {
+   "word": "기업",
+   "file": "Ko-기업.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B8%B0%EC%97%85.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keterampilan": {
+   "word": "기술",
+   "file": "Ko-기술.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B8%B0%EC%88%A0.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "suratkabar": {
+   "word": "신문",
+   "file": "Ko-신문.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%8B%A0%EB%AC%B8.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "masyarakat": {
+   "word": "사회",
+   "file": "Ko-사회.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%82%AC%ED%9A%8C.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "fakta": {
+   "word": "사실",
+   "file": "Ko-사실.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%82%AC%EC%8B%A4.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ilmuwan": {
+   "word": "과학자",
+   "file": "Ko-과학자.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EA%B3%BC%ED%95%99%EC%9E%90.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "presiden": {
+   "word": "대통령",
+   "file": "Ko-대통령.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EB%8C%80%ED%86%B5%EB%A0%B9.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lukisan": {
+   "word": "그림",
+   "file": "LL-Q9176 (kor)-HappyMidnight-그림.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EA%B7%B8%EB%A6%BC.wav",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "puisi": {
+   "word": "시",
+   "file": "Ko-시.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko-%EC%8B%9C.ogg",
+   "artist": "HappyMidnight",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "menciptakan": {
+   "word": "창조하다",
+   "file": "LL-Q9176 (kor)-호로조-창조하다.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%B0%BD%EC%A1%B0%ED%95%98%EB%8B%A4.wav",
+   "artist": "호로조",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
  },
  "mandarin": {
@@ -39931,6 +40011,14 @@
    "artist": "Alifshinobi",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "yangterhormat": {
+   "word": "เรียน",
+   "file": "Th-rian1.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Th-rian1.ogg",
+   "artist": "Alifshinobi",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  },
  "hindi": {
@@ -42029,6 +42117,94 @@
    "artist": "Bhuvanaalla",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kekeringan": {
+   "word": "सूखा",
+   "file": "LL-Q1568 (hin)-AryamanA-सूखा.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B8%E0%A5%82%E0%A4%96%E0%A4%BE.wav",
+   "artist": "AryamanA",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "masyarakat": {
+   "word": "समाज",
+   "file": "LL-Q1568 (hin)-Medhi jyoti-समाज.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9C.wav",
+   "artist": "Medhi jyoti",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "kemiskinan": {
+   "word": "ग़रीबी",
+   "file": "LL-Q1568 (hin)-Dev Jadiya-ग़रीबी.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Dev_Jadiya-%E0%A4%97%E0%A4%BC%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A5%80.wav",
+   "artist": "Dev Jadiya",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "parlemen": {
+   "word": "संसद",
+   "file": "LL-Q1568 (hin)-Dev Jadiya-संसद.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Dev_Jadiya-%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A4%A6.wav",
+   "artist": "Dev Jadiya",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kejahatan": {
+   "word": "अपराध",
+   "file": "LL-Q1568 (hin)-QueerEcofeminist-अपराध.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%85%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%A7.wav",
+   "artist": "QueerEcofeminist",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lukisan": {
+   "word": "चित्र",
+   "file": "Hi-चित्र.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:Hi-%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav",
+   "artist": "Aryaman Arora",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "novel": {
+   "word": "उपन्यास",
+   "file": "LL-Q1568 (hin)-Dev Jadiya-उपन्यास.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Dev_Jadiya-%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8.wav",
+   "artist": "Dev Jadiya",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "puisi": {
+   "word": "कविता",
+   "file": "LL-Q1568 (hin)-Medhi jyoti-कविता.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%95%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%BE.wav",
+   "artist": "Medhi jyoti",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "akomodasi": {
+   "word": "आवास",
+   "file": "LL-Q1568 (hin)-Dev Jadiya-आवास.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Dev_Jadiya-%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%B8.wav",
+   "artist": "Dev Jadiya",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "kebenaran": {
+   "word": "सत्य",
+   "file": "Hi-सत्य.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:Hi-%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF.wav",
+   "artist": "Aryaman Arora",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hiperbola": {
+   "word": "अतिशयोक्ति",
+   "file": "LL-Q1568 (hin)-AryamanA-अतिशयोक्ति.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%85%E0%A4%A4%E0%A4%BF%E0%A4%B6%E0%A4%AF%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF.wav",
+   "artist": "AryamanA",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  }
 }

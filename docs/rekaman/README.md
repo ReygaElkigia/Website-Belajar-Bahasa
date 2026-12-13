@@ -6,18 +6,18 @@ Berkas di folder ini dibuat ulang dengan `node scripts/audio/missing-words.mjs`.
 
 | Bahasa | Kata | Sudah direkam | Belum | Daftar |
 |---|---:|---:|---:|---|
-| Thai | 625 | 73 | 545 | [thai.md](thai.md) |
-| Hindi | 625 | 262 | 360 | [hindi.md](hindi.md) |
-| Korea | 625 | 265 | 354 | [korea.md](korea.md) |
-| Arab | 625 | 393 | 228 | [arab.md](arab.md) |
-| Jepang | 625 | 407 | 216 | [jepang.md](jepang.md) |
-| Mandarin | 625 | 424 | 199 | [mandarin.md](mandarin.md) |
-| Italia | 625 | 495 | 130 | [italia.md](italia.md) |
-| Spanyol | 625 | 545 | 80 | [spanyol.md](spanyol.md) |
-| Rusia | 625 | 561 | 63 | [rusia.md](rusia.md) |
-| Prancis | 625 | 602 | 23 | [prancis.md](prancis.md) |
-| Jerman | 625 | 610 | 15 | [jerman.md](jerman.md) |
-| Inggris | 625 | 614 | 11 | [inggris.md](inggris.md) |
+| Thai | 785 | 74 | 703 | [thai.md](thai.md) |
+| Hindi | 785 | 273 | 508 | [hindi.md](hindi.md) |
+| Korea | 785 | 275 | 503 | [korea.md](korea.md) |
+| Arab | 785 | 393 | 387 | [arab.md](arab.md) |
+| Jepang | 785 | 407 | 375 | [jepang.md](jepang.md) |
+| Mandarin | 785 | 424 | 356 | [mandarin.md](mandarin.md) |
+| Italia | 785 | 495 | 289 | [italia.md](italia.md) |
+| Spanyol | 785 | 545 | 240 | [spanyol.md](spanyol.md) |
+| Rusia | 785 | 561 | 223 | [rusia.md](rusia.md) |
+| Prancis | 785 | 602 | 183 | [prancis.md](prancis.md) |
+| Jerman | 785 | 610 | 174 | [jerman.md](jerman.md) |
+| Inggris | 785 | 614 | 171 | [inggris.md](inggris.md) |
 
 ## Cara merekam lewat Lingua Libre
 

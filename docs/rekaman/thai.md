@@ -1,6 +1,6 @@
 # Kata bahasa Thai yang belum punya rekaman
 
-545 kata, diurutkan dari unit A1. Dibuat oleh `scripts/audio/missing-words.mjs` dari kosakata Tutur dan `src/data/audio-credits.json`; jangan disunting manual.
+703 kata, diurutkan dari unit A1. Dibuat oleh `scripts/audio/missing-words.mjs` dari kosakata Tutur dan `src/data/audio-credits.json`; jangan disunting manual.
 
 Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons `Commons:Lingua Libre/List/tha/Tutur`.
 
@@ -420,6 +420,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # ประสบการณ์ทำงาน
 # สมัครงาน
 # ลาออก
+# หัวหน้า
+# พนักงาน
+# บริษัท
+# ตำแหน่งงานว่าง
+# การลา
+# การเลื่อนตำแหน่ง
+# ทำงานล่วงเวลา
+# ทักษะ
+# จ้าง
+# ไล่ออก
 # ข่าว
 # อินเทอร์เน็ต
 # ข้อมูล
@@ -430,6 +440,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # ปัญญาประดิษฐ์
 # ดาวน์โหลด
 # เผยแพร่
+# นักข่าว
+# หนังสือพิมพ์
+# โซเชียลมีเดีย
+# เว็บไซต์
+# ข่าวปลอม
+# ผู้ติดตาม
+# อัลกอริทึม
+# การออกอากาศ
+# อัปโหลด
+# สมัครสมาชิก
 # มลพิษ
 # การเปลี่ยนแปลงสภาพภูมิอากาศ
 # พลังงานหมุนเวียน
@@ -440,6 +460,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # รีไซเคิล
 # ประหยัด
 # ปกป้อง
+# ภาวะโลกร้อน
+# การปล่อยก๊าซคาร์บอน
+# ภัยแล้ง
+# การตัดไม้ทำลายป่า
+# สัตว์ป่า
+# ทรัพยากรธรรมชาติ
+# สังคม
+# ความยากจน
+# ก่อมลพิษ
+# ลด
 # อย่างไรก็ตาม
 # ดังนั้น
 # นอกจากนี้
@@ -448,6 +478,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # ในทางกลับกัน
 # ข้อสรุป
 # มุมมอง
+# ตัวอย่างเช่น
+# ทำให้
+# กล่าวอีกนัยหนึ่ง
+# โดยสรุป
+# ข้อโต้แย้ง
+# ข้อเท็จจริง
+# ข้อดี
+# ข้อเสีย
+# โต้วาที
+# โน้มน้าว
 # ตลาด
 # การลงทุน
 # เงินเฟ้อ
@@ -458,6 +498,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # การเจรจา
 # กลยุทธ์
 # การแข่งขัน
+# หนี้
+# เงินกู้
+# อัตราดอกเบี้ย
+# หุ้น
+# การว่างงาน
+# งบประมาณ
+# การส่งออก
+# การนำเข้า
+# รายได้
+# เงินทุน
 # การวิจัย
 # การวิเคราะห์
 # ทฤษฎี
@@ -466,6 +516,17 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # ผลการวิจัย
 # สรุป
 # อ้างอิง
+== 501-600 ==
+# นักวิทยาศาสตร์
+# ห้องปฏิบัติการ
+# วารสารวิชาการ
+# ตัวแปร
+# กลุ่มตัวอย่าง
+# วิทยานิพนธ์
+# สถิติ
+# การค้นพบ
+# สังเกต
+# วัด
 # รัฐบาล
 # การเลือกตั้ง
 # กฎหมาย
@@ -475,6 +536,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # การทุจริต
 # พลเมือง
 # การปฏิรูป
+# ผู้พิพากษา
+# ทนายความ
+# รัฐสภา
+# รัฐมนตรี
+# ประธานาธิบดี
+# รัฐธรรมนูญ
+# พรรคการเมือง
+# อาชญากรรม
+# ละเมิด
+# ฟ้องร้อง
 # ผลงานศิลปะ
 # นิทรรศการ
 # วรรณกรรม
@@ -485,6 +556,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # แรงบันดาลใจ
 # ความหลากหลาย
 # แสดงออก
+# ศิลปิน
+# ภาพวาด
+# รูปปั้น
+# นวนิยาย
+# บทกวี
+# ละครเวที
+# เทศกาล
+# ขนบธรรมเนียม
+# พิธี
+# สร้างสรรค์
 # การวินิจฉัย
 # อาการ
 # ใบสั่งยา
@@ -494,6 +575,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # ฉุกเฉิน
 # ภูมิแพ้
 # การฟื้นตัว
+# แพทย์ผู้เชี่ยวชาญ
+# การติดเชื้อ
+# ความดันโลหิต
+# การฉีดยา
+# ผลข้างเคียง
+# ขนาดยา
+# นอนโรงพยาบาล
+# การตรวจ
+# เรื้อรัง
+# สั่งยา
 # ซอฟต์แวร์
 # ฐานข้อมูล
 # เครือข่าย
@@ -504,6 +595,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # การสำรองข้อมูล
 # คลาวด์คอมพิวติง
 # เขียนโปรแกรม
+# ฮาร์ดแวร์
+# โค้ด
+# การเข้ารหัส
+# แฮกเกอร์
+# ไวรัสคอมพิวเตอร์
+# ส่วนต่อประสาน
+# ผู้ใช้
+# การเชื่อมต่อ
+# ติดตั้ง
+# เข้าสู่ระบบ
 # แขก
 # พนักงานต้อนรับ
 # สิ่งอำนวยความสะดวก
@@ -513,16 +614,35 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # แพ็กเกจทัวร์
 # การยกเลิก
 # ห้องว่าง
+# สถานที่ท่องเที่ยว
+# ที่พัก
+# รูมเซอร์วิส
+== 601-700 ==
+# บริษัทนำเที่ยว
+# การเยี่ยมชม
+# ฤดูท่องเที่ยว
+# การคืนเงิน
+# ให้บริการ
+# ต้อนรับ
 # ลูกค้า
 # ผลิตภัณฑ์
 # ยอดขาย
-== 501-545 ==
 # แบรนด์
 # โปรโมชั่น
 # ใบแจ้งหนี้
 # การจัดส่ง
 # การนำเสนอ
 # ส่วนแบ่งตลาด
+# แคมเปญ
+# ผู้บริโภค
+# คู่แข่ง
+# การสำรวจ
+# คุณภาพ
+# การรับประกัน
+# โลโก้
+# อุปทาน
+# อุปสงค์
+# เปิดตัว
 # จิตสำนึก
 # ความยุติธรรม
 # อัตลักษณ์
@@ -533,8 +653,18 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # อคติ
 # ปัญญา
 # การดำรงอยู่
+# ความจริง
+# ความสุข
+# ศีลธรรม
+# โชคชะตา
+# ศักดิ์ศรี
+# ความไม่แน่นอน
+# ความเท่าเทียม
+# มนุษยธรรม
+# ความงาม
+# เจตจำนงเสรี
 # ตามที่
-# ขอแสดงความนับถือ
+# จึงเรียนมาเพื่อโปรดทราบ
 # สิ่งที่ส่งมาด้วย
 # ตาม
 # พิจารณา
@@ -542,6 +672,15 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # เสนอ
 # ข้อตกลง
 # คณะผู้แทน
+# ขอขอบคุณมา ณ โอกาสนี้
+# ขอแจ้งให้ทราบว่า
+# ขอแสดงความนับถือ
+# รายงานการประชุม
+# วาระการประชุม
+# คำร้อง
+# แถลงการณ์
+# อนุมัติ
+# แจ้ง
 # ยืนยัน
 # บอกเป็นนัย
 # ยอมรับ
@@ -552,8 +691,18 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # การประชดประชัน
 # วาทศิลป์
 # นัยสำคัญ
+# ตีความ
+# วิจารณ์
+# ย่อความ
+# ข้ออ้าง
+# ความขัดแย้ง
+# ความกำกวม
+# การเล่าเรื่อง
+# ข้อกล่าวอ้าง
+# อัตวิสัย
+# ภววิสัย
 # สุภาษิต
-# สำนวน
+# การเปรียบเปรย
 # อุปมา
 # การเสียดสี
 # คำพังเพย
@@ -562,6 +711,17 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # ตามตัวอักษร
 # โดยนัย
 # อย่างชัดแจ้ง
+# อุปลักษณ์
+# สัญลักษณ์
+# อติพจน์
+# สำนวน
+# ปริศนา
+# การเล่นคำ
+# ความหมายแฝง
+== 701-703 ==
+# นิทาน
+# นิทานสัตว์
+# เชิงกวี
 ```
 
 | No | Unit | Arti | Kata | Romanisasi |
@@ -970,144 +1130,302 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 | 402 | B2 Karier dan dunia kerja | pengalaman kerja | ประสบการณ์ทำงาน | prasopkan tham ngan |
 | 403 | B2 Karier dan dunia kerja | melamar (pekerjaan) | สมัครงาน | samak ngan |
 | 404 | B2 Karier dan dunia kerja | mengundurkan diri | ลาออก | la ok |
-| 405 | B2 Media dan teknologi | berita | ข่าว | khao |
-| 406 | B2 Media dan teknologi | internet | อินเทอร์เน็ต | inthoenet |
-| 407 | B2 Media dan teknologi | data | ข้อมูล | kho mun |
-| 408 | B2 Media dan teknologi | privasi | ความเป็นส่วนตัว | khwam pen suan tua |
-| 409 | B2 Media dan teknologi | aplikasi | แอปพลิเคชัน | aepphlikhechan |
-| 410 | B2 Media dan teknologi | iklan | โฆษณา | khotsana |
-| 411 | B2 Media dan teknologi | sumber (informasi) | แหล่งที่มา | laeng thi ma |
-| 412 | B2 Media dan teknologi | kecerdasan buatan | ปัญญาประดิษฐ์ | panya pradit |
-| 413 | B2 Media dan teknologi | mengunduh | ดาวน์โหลด | daolot |
-| 414 | B2 Media dan teknologi | menyebarkan | เผยแพร่ | phoei phrae |
-| 415 | B2 Lingkungan dan masyarakat | polusi | มลพิษ | monlaphit |
-| 416 | B2 Lingkungan dan masyarakat | perubahan iklim | การเปลี่ยนแปลงสภาพภูมิอากาศ | kan plianplaeng saphap phumi akat |
-| 417 | B2 Lingkungan dan masyarakat | energi terbarukan | พลังงานหมุนเวียน | phalang ngan mun wian |
-| 418 | B2 Lingkungan dan masyarakat | sampah | ขยะ | khaya |
-| 419 | B2 Lingkungan dan masyarakat | penduduk | ประชากร | prachakon |
-| 420 | B2 Lingkungan dan masyarakat | kebijakan | นโยบาย | nayobai |
-| 421 | B2 Lingkungan dan masyarakat | sukarelawan | อาสาสมัคร | asa samak |
-| 422 | B2 Lingkungan dan masyarakat | mendaur ulang | รีไซเคิล | risaikhoen |
-| 423 | B2 Lingkungan dan masyarakat | menghemat | ประหยัด | prayat |
-| 424 | B2 Lingkungan dan masyarakat | melindungi | ปกป้อง | pok pong |
-| 425 | B2 Diskusi dan argumen | namun | อย่างไรก็ตาม | yang rai ko tam |
-| 426 | B2 Diskusi dan argumen | oleh karena itu | ดังนั้น | dang nan |
-| 427 | B2 Diskusi dan argumen | selain itu | นอกจากนี้ | nok chak ni |
-| 428 | B2 Diskusi dan argumen | meskipun | ถึงแม้ว่า | thueng mae wa |
-| 429 | B2 Diskusi dan argumen | menurut saya | ในความคิดของฉัน | nai khwam khit khong chan |
-| 430 | B2 Diskusi dan argumen | sebaliknya | ในทางกลับกัน | nai thang klap kan |
-| 431 | B2 Diskusi dan argumen | kesimpulan | ข้อสรุป | kho sarup |
-| 432 | B2 Diskusi dan argumen | sudut pandang | มุมมอง | mum mong |
-| 433 | C1 Ekonomi dan bisnis | pasar (ekonomi) | ตลาด | talat |
-| 434 | C1 Ekonomi dan bisnis | investasi | การลงทุน | kan long thun |
-| 435 | C1 Ekonomi dan bisnis | inflasi | เงินเฟ้อ | ngoen foe |
-| 436 | C1 Ekonomi dan bisnis | pertumbuhan | การเติบโต | kan toep to |
-| 437 | C1 Ekonomi dan bisnis | krisis | วิกฤต | wikrit |
-| 438 | C1 Ekonomi dan bisnis | keuntungan | กำไร | kamrai |
-| 439 | C1 Ekonomi dan bisnis | pajak | ภาษี | phasi |
-| 440 | C1 Ekonomi dan bisnis | negosiasi | การเจรจา | kan chencha |
-| 441 | C1 Ekonomi dan bisnis | strategi | กลยุทธ์ | kon la yut |
-| 442 | C1 Ekonomi dan bisnis | persaingan | การแข่งขัน | kan khaeng khan |
-| 443 | C1 Sains dan dunia akademik | penelitian | การวิจัย | kan wichai |
-| 444 | C1 Sains dan dunia akademik | analisis | การวิเคราะห์ | kan wikhro |
-| 445 | C1 Sains dan dunia akademik | teori | ทฤษฎี | tritsadi |
-| 446 | C1 Sains dan dunia akademik | percobaan | การทดลอง | kan thotlong |
-| 447 | C1 Sains dan dunia akademik | metode | วิธีการ | withi kan |
-| 448 | C1 Sains dan dunia akademik | temuan | ผลการวิจัย | phon kan wichai |
-| 449 | C1 Sains dan dunia akademik | menyimpulkan | สรุป | sarup |
-| 450 | C1 Sains dan dunia akademik | mengutip | อ้างอิง | ang ing |
-| 451 | C1 Politik dan hukum | pemerintah | รัฐบาล | ratthaban |
-| 452 | C1 Politik dan hukum | pemilihan umum | การเลือกตั้ง | kan lueak tang |
-| 453 | C1 Politik dan hukum | undang-undang | กฎหมาย | kotmai |
-| 454 | C1 Politik dan hukum | hak asasi manusia | สิทธิมนุษยชน | sitthi manutsayachon |
-| 455 | C1 Politik dan hukum | pengadilan | ศาล | san |
-| 456 | C1 Politik dan hukum | kebebasan | เสรีภาพ | seriphap |
-| 457 | C1 Politik dan hukum | korupsi | การทุจริต | kan thutcharit |
-| 458 | C1 Politik dan hukum | warga negara | พลเมือง | phonlamueang |
-| 459 | C1 Politik dan hukum | reformasi | การปฏิรูป | kan patirup |
-| 460 | C1 Seni dan budaya | karya seni | ผลงานศิลปะ | phon ngan sinlapa |
-| 461 | C1 Seni dan budaya | pameran | นิทรรศการ | nithatsakan |
-| 462 | C1 Seni dan budaya | sastra | วรรณกรรม | wannakam |
-| 463 | C1 Seni dan budaya | tradisi | ประเพณี | prapheni |
-| 464 | C1 Seni dan budaya | warisan budaya | มรดกทางวัฒนธรรม | moradok thang watthanatham |
-| 465 | C1 Seni dan budaya | penonton | ผู้ชม | phu chom |
-| 466 | C1 Seni dan budaya | kritikus | นักวิจารณ์ | nak wichan |
-| 467 | C1 Seni dan budaya | inspirasi | แรงบันดาลใจ | raeng bandan chai |
-| 468 | C1 Seni dan budaya | keberagaman | ความหลากหลาย | khwam lak lai |
-| 469 | C1 Seni dan budaya | mengekspresikan | แสดงออก | sadaeng ok |
-| 470 | C1 Kedokteran dan kesehatan profesional | diagnosis | การวินิจฉัย | kan winitchai |
-| 471 | C1 Kedokteran dan kesehatan profesional | gejala | อาการ | akan |
-| 472 | C1 Kedokteran dan kesehatan profesional | resep (dokter) | ใบสั่งยา | bai sang ya |
-| 473 | C1 Kedokteran dan kesehatan profesional | operasi (bedah) | การผ่าตัด | kan pha tat |
-| 474 | C1 Kedokteran dan kesehatan profesional | pasien | ผู้ป่วย | phu puai |
-| 475 | C1 Kedokteran dan kesehatan profesional | perawat | พยาบาล | phayaban |
-| 476 | C1 Kedokteran dan kesehatan profesional | gawat darurat | ฉุกเฉิน | chuk choen |
-| 477 | C1 Kedokteran dan kesehatan profesional | alergi | ภูมิแพ้ | phum phae |
-| 478 | C1 Kedokteran dan kesehatan profesional | pemulihan | การฟื้นตัว | kan fuen tua |
-| 479 | C1 Teknologi informasi | perangkat lunak | ซอฟต์แวร์ | sopwae |
-| 480 | C1 Teknologi informasi | basis data | ฐานข้อมูล | than khomun |
-| 481 | C1 Teknologi informasi | jaringan (komputer) | เครือข่าย | khruea khai |
-| 482 | C1 Teknologi informasi | keamanan siber | ความปลอดภัยทางไซเบอร์ | khwam plot phai thang saibo |
-| 483 | C1 Teknologi informasi | kata sandi | รหัสผ่าน | rahat phan |
-| 484 | C1 Teknologi informasi | server | เซิร์ฟเวอร์ | soefwoe |
-| 485 | C1 Teknologi informasi | pembaruan (update) | การอัปเดต | kan apdet |
-| 486 | C1 Teknologi informasi | cadangan data (backup) | การสำรองข้อมูล | kan samrong khomun |
-| 487 | C1 Teknologi informasi | komputasi awan | คลาวด์คอมพิวติง | khlao khomphiwting |
-| 488 | C1 Teknologi informasi | memprogram | เขียนโปรแกรม | khian prokraem |
-| 489 | C1 Pariwisata dan perhotelan | tamu (hotel) | แขก | khaek |
-| 490 | C1 Pariwisata dan perhotelan | resepsionis | พนักงานต้อนรับ | phanakngan ton rap |
-| 491 | C1 Pariwisata dan perhotelan | fasilitas | สิ่งอำนวยความสะดวก | sing amnuai khwam saduak |
-| 492 | C1 Pariwisata dan perhotelan | keluhan | ข้อร้องเรียน | kho rong rian |
-| 493 | C1 Pariwisata dan perhotelan | rencana perjalanan | แผนการเดินทาง | phaen kan doen thang |
-| 494 | C1 Pariwisata dan perhotelan | pemandu wisata | มัคคุเทศก์ | makkhuthet |
-| 495 | C1 Pariwisata dan perhotelan | paket wisata | แพ็กเกจทัวร์ | phaekket thua |
-| 496 | C1 Pariwisata dan perhotelan | pembatalan | การยกเลิก | kan yok loek |
-| 497 | C1 Pariwisata dan perhotelan | kamar kosong | ห้องว่าง | hong wang |
-| 498 | C1 Pemasaran dan penjualan | pelanggan | ลูกค้า | luk kha |
-| 499 | C1 Pemasaran dan penjualan | produk | ผลิตภัณฑ์ | phalittaphan |
-| 500 | C1 Pemasaran dan penjualan | penjualan | ยอดขาย | yot khai |
-| 501 | C1 Pemasaran dan penjualan | merek | แบรนด์ | braen |
-| 502 | C1 Pemasaran dan penjualan | promosi | โปรโมชั่น | promochan |
-| 503 | C1 Pemasaran dan penjualan | faktur | ใบแจ้งหนี้ | bai chaeng ni |
-| 504 | C1 Pemasaran dan penjualan | pengiriman | การจัดส่ง | kan chat song |
-| 505 | C1 Pemasaran dan penjualan | presentasi | การนำเสนอ | kan nam sanoe |
-| 506 | C1 Pemasaran dan penjualan | pangsa pasar | ส่วนแบ่งตลาด | suan baeng talat |
-| 507 | C2 Gagasan abstrak | kesadaran | จิตสำนึก | chit samnuek |
-| 508 | C2 Gagasan abstrak | keadilan | ความยุติธรรม | khwam yutitham |
-| 509 | C2 Gagasan abstrak | identitas | อัตลักษณ์ | attalak |
-| 510 | C2 Gagasan abstrak | nilai (moral) | ค่านิยม | kha niyom |
-| 511 | C2 Gagasan abstrak | makna | ความหมาย | khwam mai |
-| 512 | C2 Gagasan abstrak | etika | จริยธรรม | chariyatham |
-| 513 | C2 Gagasan abstrak | paradoks | ความย้อนแย้ง | khwam yon yaeng |
-| 514 | C2 Gagasan abstrak | prasangka | อคติ | akhati |
-| 515 | C2 Gagasan abstrak | kebijaksanaan | ปัญญา | panya |
-| 516 | C2 Gagasan abstrak | keberadaan (eksistensi) | การดำรงอยู่ | kan damrong yu |
-| 517 | C2 Bahasa formal dan surat resmi | sehubungan dengan | ตามที่ | tam thi |
-| 518 | C2 Bahasa formal dan surat resmi | demikian (penutup surat) | ขอแสดงความนับถือ | kho sadaeng khwam napthue |
-| 519 | C2 Bahasa formal dan surat resmi | terlampir | สิ่งที่ส่งมาด้วย | sing thi song ma duai |
-| 520 | C2 Bahasa formal dan surat resmi | sesuai dengan | ตาม | tam |
-| 521 | C2 Bahasa formal dan surat resmi | mempertimbangkan | พิจารณา | phicharana |
-| 522 | C2 Bahasa formal dan surat resmi | menindaklanjuti | ดำเนินการต่อ | damnoen kan to |
-| 523 | C2 Bahasa formal dan surat resmi | mengusulkan | เสนอ | sanoe |
-| 524 | C2 Bahasa formal dan surat resmi | kesepakatan | ข้อตกลง | kho toklong |
-| 525 | C2 Bahasa formal dan surat resmi | delegasi | คณะผู้แทน | khana phu thaen |
-| 526 | C2 Wacana dan retorika | menegaskan | ยืนยัน | yuen yan |
-| 527 | C2 Wacana dan retorika | menyiratkan | บอกเป็นนัย | bok pen nai |
-| 528 | C2 Wacana dan retorika | mengakui | ยอมรับ | yom rap |
-| 529 | C2 Wacana dan retorika | membantah | โต้แย้ง | to yaeng |
-| 530 | C2 Wacana dan retorika | menyoroti | ชี้ให้เห็น | chi hai hen |
-| 531 | C2 Wacana dan retorika | konteks | บริบท | boribot |
-| 532 | C2 Wacana dan retorika | nuansa | นัย | nai |
-| 533 | C2 Wacana dan retorika | ironi | การประชดประชัน | kan prachot prachan |
-| 534 | C2 Wacana dan retorika | retorika | วาทศิลป์ | wathasin |
-| 535 | C2 Wacana dan retorika | implikasi | นัยสำคัญ | nai samkhan |
-| 536 | C2 Peribahasa dan kiasan | peribahasa | สุภาษิต | suphasit |
-| 537 | C2 Peribahasa dan kiasan | kiasan | สำนวน | samnuan |
-| 538 | C2 Peribahasa dan kiasan | perumpamaan | อุปมา | upama |
-| 539 | C2 Peribahasa dan kiasan | sindiran | การเสียดสี | kan siat si |
-| 540 | C2 Peribahasa dan kiasan | pepatah | คำพังเพย | kham phang phoei |
-| 541 | C2 Peribahasa dan kiasan | gaya bahasa | ภาพพจน์ | phapphot |
-| 542 | C2 Peribahasa dan kiasan | pesan moral | ข้อคิด | kho khit |
-| 543 | C2 Peribahasa dan kiasan | harfiah | ตามตัวอักษร | tam tua akson |
-| 544 | C2 Peribahasa dan kiasan | tersirat | โดยนัย | doi nai |
-| 545 | C2 Peribahasa dan kiasan | tersurat | อย่างชัดแจ้ง | yang chat chaeng |
+| 405 | B2 Karier dan dunia kerja | atasan | หัวหน้า | hua na |
+| 406 | B2 Karier dan dunia kerja | karyawan | พนักงาน | phanak ngan |
+| 407 | B2 Karier dan dunia kerja | perusahaan | บริษัท | borisat |
+| 408 | B2 Karier dan dunia kerja | lowongan kerja | ตำแหน่งงานว่าง | tamnaeng ngan wang |
+| 409 | B2 Karier dan dunia kerja | cuti | การลา | kan la |
+| 410 | B2 Karier dan dunia kerja | kenaikan jabatan | การเลื่อนตำแหน่ง | kan luean tamnaeng |
+| 411 | B2 Karier dan dunia kerja | lembur | ทำงานล่วงเวลา | tham ngan luang wela |
+| 412 | B2 Karier dan dunia kerja | keterampilan | ทักษะ | thaksa |
+| 413 | B2 Karier dan dunia kerja | mempekerjakan | จ้าง | chang |
+| 414 | B2 Karier dan dunia kerja | memecat | ไล่ออก | lai ok |
+| 415 | B2 Media dan teknologi | berita | ข่าว | khao |
+| 416 | B2 Media dan teknologi | internet | อินเทอร์เน็ต | inthoenet |
+| 417 | B2 Media dan teknologi | data | ข้อมูล | kho mun |
+| 418 | B2 Media dan teknologi | privasi | ความเป็นส่วนตัว | khwam pen suan tua |
+| 419 | B2 Media dan teknologi | aplikasi | แอปพลิเคชัน | aepphlikhechan |
+| 420 | B2 Media dan teknologi | iklan | โฆษณา | khotsana |
+| 421 | B2 Media dan teknologi | sumber (informasi) | แหล่งที่มา | laeng thi ma |
+| 422 | B2 Media dan teknologi | kecerdasan buatan | ปัญญาประดิษฐ์ | panya pradit |
+| 423 | B2 Media dan teknologi | mengunduh | ดาวน์โหลด | daolot |
+| 424 | B2 Media dan teknologi | menyebarkan | เผยแพร่ | phoei phrae |
+| 425 | B2 Media dan teknologi | wartawan | นักข่าว | nak khao |
+| 426 | B2 Media dan teknologi | surat kabar | หนังสือพิมพ์ | nangsue phim |
+| 427 | B2 Media dan teknologi | media sosial | โซเชียลมีเดีย | sochian midia |
+| 428 | B2 Media dan teknologi | situs web | เว็บไซต์ | wepsai |
+| 429 | B2 Media dan teknologi | berita bohong (hoaks) | ข่าวปลอม | khao plom |
+| 430 | B2 Media dan teknologi | pengikut (di media sosial) | ผู้ติดตาม | phu tit tam |
+| 431 | B2 Media dan teknologi | algoritma | อัลกอริทึม | ankorithuem |
+| 432 | B2 Media dan teknologi | siaran | การออกอากาศ | kan ok akat |
+| 433 | B2 Media dan teknologi | mengunggah | อัปโหลด | aplot |
+| 434 | B2 Media dan teknologi | berlangganan | สมัครสมาชิก | samak samachik |
+| 435 | B2 Lingkungan dan masyarakat | polusi | มลพิษ | monlaphit |
+| 436 | B2 Lingkungan dan masyarakat | perubahan iklim | การเปลี่ยนแปลงสภาพภูมิอากาศ | kan plianplaeng saphap phumi akat |
+| 437 | B2 Lingkungan dan masyarakat | energi terbarukan | พลังงานหมุนเวียน | phalang ngan mun wian |
+| 438 | B2 Lingkungan dan masyarakat | sampah | ขยะ | khaya |
+| 439 | B2 Lingkungan dan masyarakat | penduduk | ประชากร | prachakon |
+| 440 | B2 Lingkungan dan masyarakat | kebijakan | นโยบาย | nayobai |
+| 441 | B2 Lingkungan dan masyarakat | sukarelawan | อาสาสมัคร | asa samak |
+| 442 | B2 Lingkungan dan masyarakat | mendaur ulang | รีไซเคิล | risaikhoen |
+| 443 | B2 Lingkungan dan masyarakat | menghemat | ประหยัด | prayat |
+| 444 | B2 Lingkungan dan masyarakat | melindungi | ปกป้อง | pok pong |
+| 445 | B2 Lingkungan dan masyarakat | pemanasan global | ภาวะโลกร้อน | phawa lok ron |
+| 446 | B2 Lingkungan dan masyarakat | emisi karbon | การปล่อยก๊าซคาร์บอน | kan ploi kat khabon |
+| 447 | B2 Lingkungan dan masyarakat | kekeringan | ภัยแล้ง | phai laeng |
+| 448 | B2 Lingkungan dan masyarakat | penggundulan hutan | การตัดไม้ทำลายป่า | kan tat mai thamlai pa |
+| 449 | B2 Lingkungan dan masyarakat | satwa liar | สัตว์ป่า | sat pa |
+| 450 | B2 Lingkungan dan masyarakat | sumber daya alam | ทรัพยากรธรรมชาติ | sapphayakon thammachat |
+| 451 | B2 Lingkungan dan masyarakat | masyarakat | สังคม | sangkhom |
+| 452 | B2 Lingkungan dan masyarakat | kemiskinan | ความยากจน | khwam yak chon |
+| 453 | B2 Lingkungan dan masyarakat | mencemari | ก่อมลพิษ | ko monlaphit |
+| 454 | B2 Lingkungan dan masyarakat | mengurangi | ลด | lot |
+| 455 | B2 Diskusi dan argumen | namun | อย่างไรก็ตาม | yang rai ko tam |
+| 456 | B2 Diskusi dan argumen | oleh karena itu | ดังนั้น | dang nan |
+| 457 | B2 Diskusi dan argumen | selain itu | นอกจากนี้ | nok chak ni |
+| 458 | B2 Diskusi dan argumen | meskipun | ถึงแม้ว่า | thueng mae wa |
+| 459 | B2 Diskusi dan argumen | menurut saya | ในความคิดของฉัน | nai khwam khit khong chan |
+| 460 | B2 Diskusi dan argumen | sebaliknya | ในทางกลับกัน | nai thang klap kan |
+| 461 | B2 Diskusi dan argumen | kesimpulan | ข้อสรุป | kho sarup |
+| 462 | B2 Diskusi dan argumen | sudut pandang | มุมมอง | mum mong |
+| 463 | B2 Diskusi dan argumen | misalnya | ตัวอย่างเช่น | tua yang chen |
+| 464 | B2 Diskusi dan argumen | sehingga | ทำให้ | tham hai |
+| 465 | B2 Diskusi dan argumen | dengan kata lain | กล่าวอีกนัยหนึ่ง | klao ik nai nueng |
+| 466 | B2 Diskusi dan argumen | singkatnya | โดยสรุป | doi sarup |
+| 467 | B2 Diskusi dan argumen | argumen | ข้อโต้แย้ง | kho to yaeng |
+| 468 | B2 Diskusi dan argumen | fakta | ข้อเท็จจริง | kho thet ching |
+| 469 | B2 Diskusi dan argumen | kelebihan | ข้อดี | kho di |
+| 470 | B2 Diskusi dan argumen | kekurangan (kelemahan) | ข้อเสีย | kho sia |
+| 471 | B2 Diskusi dan argumen | berdebat | โต้วาที | to wathi |
+| 472 | B2 Diskusi dan argumen | meyakinkan | โน้มน้าว | nom nao |
+| 473 | C1 Ekonomi dan bisnis | pasar (ekonomi) | ตลาด | talat |
+| 474 | C1 Ekonomi dan bisnis | investasi | การลงทุน | kan long thun |
+| 475 | C1 Ekonomi dan bisnis | inflasi | เงินเฟ้อ | ngoen foe |
+| 476 | C1 Ekonomi dan bisnis | pertumbuhan | การเติบโต | kan toep to |
+| 477 | C1 Ekonomi dan bisnis | krisis | วิกฤต | wikrit |
+| 478 | C1 Ekonomi dan bisnis | keuntungan | กำไร | kamrai |
+| 479 | C1 Ekonomi dan bisnis | pajak | ภาษี | phasi |
+| 480 | C1 Ekonomi dan bisnis | negosiasi | การเจรจา | kan chencha |
+| 481 | C1 Ekonomi dan bisnis | strategi | กลยุทธ์ | kon la yut |
+| 482 | C1 Ekonomi dan bisnis | persaingan | การแข่งขัน | kan khaeng khan |
+| 483 | C1 Ekonomi dan bisnis | utang | หนี้ | ni |
+| 484 | C1 Ekonomi dan bisnis | pinjaman | เงินกู้ | ngoen ku |
+| 485 | C1 Ekonomi dan bisnis | suku bunga | อัตราดอกเบี้ย | attra dok bia |
+| 486 | C1 Ekonomi dan bisnis | saham | หุ้น | hun |
+| 487 | C1 Ekonomi dan bisnis | pengangguran | การว่างงาน | kan wang ngan |
+| 488 | C1 Ekonomi dan bisnis | anggaran | งบประมาณ | ngop praman |
+| 489 | C1 Ekonomi dan bisnis | ekspor | การส่งออก | kan song ok |
+| 490 | C1 Ekonomi dan bisnis | impor | การนำเข้า | kan nam khao |
+| 491 | C1 Ekonomi dan bisnis | pendapatan | รายได้ | rai dai |
+| 492 | C1 Ekonomi dan bisnis | modal (usaha) | เงินทุน | ngoen thun |
+| 493 | C1 Sains dan dunia akademik | penelitian | การวิจัย | kan wichai |
+| 494 | C1 Sains dan dunia akademik | analisis | การวิเคราะห์ | kan wikhro |
+| 495 | C1 Sains dan dunia akademik | teori | ทฤษฎี | tritsadi |
+| 496 | C1 Sains dan dunia akademik | percobaan | การทดลอง | kan thotlong |
+| 497 | C1 Sains dan dunia akademik | metode | วิธีการ | withi kan |
+| 498 | C1 Sains dan dunia akademik | temuan | ผลการวิจัย | phon kan wichai |
+| 499 | C1 Sains dan dunia akademik | menyimpulkan | สรุป | sarup |
+| 500 | C1 Sains dan dunia akademik | mengutip | อ้างอิง | ang ing |
+| 501 | C1 Sains dan dunia akademik | ilmuwan | นักวิทยาศาสตร์ | nak witthayasat |
+| 502 | C1 Sains dan dunia akademik | laboratorium | ห้องปฏิบัติการ | hong patibat kan |
+| 503 | C1 Sains dan dunia akademik | jurnal ilmiah | วารสารวิชาการ | warasan wichakan |
+| 504 | C1 Sains dan dunia akademik | variabel | ตัวแปร | tua prae |
+| 505 | C1 Sains dan dunia akademik | sampel | กลุ่มตัวอย่าง | klum tua yang |
+| 506 | C1 Sains dan dunia akademik | tesis / skripsi | วิทยานิพนธ์ | witthayaniphon |
+| 507 | C1 Sains dan dunia akademik | statistik | สถิติ | sathiti |
+| 508 | C1 Sains dan dunia akademik | penemuan | การค้นพบ | kan khon phop |
+| 509 | C1 Sains dan dunia akademik | mengamati | สังเกต | sangket |
+| 510 | C1 Sains dan dunia akademik | mengukur | วัด | wat |
+| 511 | C1 Politik dan hukum | pemerintah | รัฐบาล | ratthaban |
+| 512 | C1 Politik dan hukum | pemilihan umum | การเลือกตั้ง | kan lueak tang |
+| 513 | C1 Politik dan hukum | undang-undang | กฎหมาย | kotmai |
+| 514 | C1 Politik dan hukum | hak asasi manusia | สิทธิมนุษยชน | sitthi manutsayachon |
+| 515 | C1 Politik dan hukum | pengadilan | ศาล | san |
+| 516 | C1 Politik dan hukum | kebebasan | เสรีภาพ | seriphap |
+| 517 | C1 Politik dan hukum | korupsi | การทุจริต | kan thutcharit |
+| 518 | C1 Politik dan hukum | warga negara | พลเมือง | phonlamueang |
+| 519 | C1 Politik dan hukum | reformasi | การปฏิรูป | kan patirup |
+| 520 | C1 Politik dan hukum | hakim | ผู้พิพากษา | phu phiphaksa |
+| 521 | C1 Politik dan hukum | pengacara | ทนายความ | thanai khwam |
+| 522 | C1 Politik dan hukum | parlemen | รัฐสภา | ratthasapha |
+| 523 | C1 Politik dan hukum | menteri | รัฐมนตรี | ratthamontri |
+| 524 | C1 Politik dan hukum | presiden | ประธานาธิบดี | prathanathibodi |
+| 525 | C1 Politik dan hukum | konstitusi | รัฐธรรมนูญ | ratthathammanun |
+| 526 | C1 Politik dan hukum | partai politik | พรรคการเมือง | phak kanmueang |
+| 527 | C1 Politik dan hukum | kejahatan | อาชญากรรม | atchayakam |
+| 528 | C1 Politik dan hukum | melanggar (hukum) | ละเมิด | lamoet |
+| 529 | C1 Politik dan hukum | menuntut (di pengadilan) | ฟ้องร้อง | fong rong |
+| 530 | C1 Seni dan budaya | karya seni | ผลงานศิลปะ | phon ngan sinlapa |
+| 531 | C1 Seni dan budaya | pameran | นิทรรศการ | nithatsakan |
+| 532 | C1 Seni dan budaya | sastra | วรรณกรรม | wannakam |
+| 533 | C1 Seni dan budaya | tradisi | ประเพณี | prapheni |
+| 534 | C1 Seni dan budaya | warisan budaya | มรดกทางวัฒนธรรม | moradok thang watthanatham |
+| 535 | C1 Seni dan budaya | penonton | ผู้ชม | phu chom |
+| 536 | C1 Seni dan budaya | kritikus | นักวิจารณ์ | nak wichan |
+| 537 | C1 Seni dan budaya | inspirasi | แรงบันดาลใจ | raeng bandan chai |
+| 538 | C1 Seni dan budaya | keberagaman | ความหลากหลาย | khwam lak lai |
+| 539 | C1 Seni dan budaya | mengekspresikan | แสดงออก | sadaeng ok |
+| 540 | C1 Seni dan budaya | seniman | ศิลปิน | sinlapin |
+| 541 | C1 Seni dan budaya | lukisan | ภาพวาด | phap wat |
+| 542 | C1 Seni dan budaya | patung | รูปปั้น | rup pan |
+| 543 | C1 Seni dan budaya | novel | นวนิยาย | nawaniyai |
+| 544 | C1 Seni dan budaya | puisi | บทกวี | bot kawi |
+| 545 | C1 Seni dan budaya | teater | ละครเวที | lakhon wethi |
+| 546 | C1 Seni dan budaya | festival | เทศกาล | thetsakan |
+| 547 | C1 Seni dan budaya | adat istiadat | ขนบธรรมเนียม | khanop thammaniam |
+| 548 | C1 Seni dan budaya | upacara | พิธี | phithi |
+| 549 | C1 Seni dan budaya | menciptakan | สร้างสรรค์ | sang san |
+| 550 | C1 Kedokteran dan kesehatan profesional | diagnosis | การวินิจฉัย | kan winitchai |
+| 551 | C1 Kedokteran dan kesehatan profesional | gejala | อาการ | akan |
+| 552 | C1 Kedokteran dan kesehatan profesional | resep (dokter) | ใบสั่งยา | bai sang ya |
+| 553 | C1 Kedokteran dan kesehatan profesional | operasi (bedah) | การผ่าตัด | kan pha tat |
+| 554 | C1 Kedokteran dan kesehatan profesional | pasien | ผู้ป่วย | phu puai |
+| 555 | C1 Kedokteran dan kesehatan profesional | perawat | พยาบาล | phayaban |
+| 556 | C1 Kedokteran dan kesehatan profesional | gawat darurat | ฉุกเฉิน | chuk choen |
+| 557 | C1 Kedokteran dan kesehatan profesional | alergi | ภูมิแพ้ | phum phae |
+| 558 | C1 Kedokteran dan kesehatan profesional | pemulihan | การฟื้นตัว | kan fuen tua |
+| 559 | C1 Kedokteran dan kesehatan profesional | dokter spesialis | แพทย์ผู้เชี่ยวชาญ | phaet phu chiaochan |
+| 560 | C1 Kedokteran dan kesehatan profesional | infeksi | การติดเชื้อ | kan tit chuea |
+| 561 | C1 Kedokteran dan kesehatan profesional | tekanan darah | ความดันโลหิต | khwam dan lohit |
+| 562 | C1 Kedokteran dan kesehatan profesional | suntikan | การฉีดยา | kan chit ya |
+| 563 | C1 Kedokteran dan kesehatan profesional | efek samping | ผลข้างเคียง | phon khang khiang |
+| 564 | C1 Kedokteran dan kesehatan profesional | dosis | ขนาดยา | khanat ya |
+| 565 | C1 Kedokteran dan kesehatan profesional | rawat inap | นอนโรงพยาบาล | non rong phayaban |
+| 566 | C1 Kedokteran dan kesehatan profesional | pemeriksaan (medis) | การตรวจ | kan truat |
+| 567 | C1 Kedokteran dan kesehatan profesional | kronis | เรื้อรัง | ruea rang |
+| 568 | C1 Kedokteran dan kesehatan profesional | meresepkan | สั่งยา | sang ya |
+| 569 | C1 Teknologi informasi | perangkat lunak | ซอฟต์แวร์ | sopwae |
+| 570 | C1 Teknologi informasi | basis data | ฐานข้อมูล | than khomun |
+| 571 | C1 Teknologi informasi | jaringan (komputer) | เครือข่าย | khruea khai |
+| 572 | C1 Teknologi informasi | keamanan siber | ความปลอดภัยทางไซเบอร์ | khwam plot phai thang saibo |
+| 573 | C1 Teknologi informasi | kata sandi | รหัสผ่าน | rahat phan |
+| 574 | C1 Teknologi informasi | server | เซิร์ฟเวอร์ | soefwoe |
+| 575 | C1 Teknologi informasi | pembaruan (update) | การอัปเดต | kan apdet |
+| 576 | C1 Teknologi informasi | cadangan data (backup) | การสำรองข้อมูล | kan samrong khomun |
+| 577 | C1 Teknologi informasi | komputasi awan | คลาวด์คอมพิวติง | khlao khomphiwting |
+| 578 | C1 Teknologi informasi | memprogram | เขียนโปรแกรม | khian prokraem |
+| 579 | C1 Teknologi informasi | perangkat keras | ฮาร์ดแวร์ | hatwae |
+| 580 | C1 Teknologi informasi | kode (program) | โค้ด | khot |
+| 581 | C1 Teknologi informasi | enkripsi | การเข้ารหัส | kan khao rahat |
+| 582 | C1 Teknologi informasi | peretas | แฮกเกอร์ | haekkoe |
+| 583 | C1 Teknologi informasi | virus komputer | ไวรัสคอมพิวเตอร์ | wairat khomphiutoe |
+| 584 | C1 Teknologi informasi | antarmuka | ส่วนต่อประสาน | suan to prasan |
+| 585 | C1 Teknologi informasi | pengguna | ผู้ใช้ | phu chai |
+| 586 | C1 Teknologi informasi | koneksi | การเชื่อมต่อ | kan chueam to |
+| 587 | C1 Teknologi informasi | menginstal | ติดตั้ง | tit tang |
+| 588 | C1 Teknologi informasi | masuk (log in) | เข้าสู่ระบบ | khao su rabop |
+| 589 | C1 Pariwisata dan perhotelan | tamu (hotel) | แขก | khaek |
+| 590 | C1 Pariwisata dan perhotelan | resepsionis | พนักงานต้อนรับ | phanakngan ton rap |
+| 591 | C1 Pariwisata dan perhotelan | fasilitas | สิ่งอำนวยความสะดวก | sing amnuai khwam saduak |
+| 592 | C1 Pariwisata dan perhotelan | keluhan | ข้อร้องเรียน | kho rong rian |
+| 593 | C1 Pariwisata dan perhotelan | rencana perjalanan | แผนการเดินทาง | phaen kan doen thang |
+| 594 | C1 Pariwisata dan perhotelan | pemandu wisata | มัคคุเทศก์ | makkhuthet |
+| 595 | C1 Pariwisata dan perhotelan | paket wisata | แพ็กเกจทัวร์ | phaekket thua |
+| 596 | C1 Pariwisata dan perhotelan | pembatalan | การยกเลิก | kan yok loek |
+| 597 | C1 Pariwisata dan perhotelan | kamar kosong | ห้องว่าง | hong wang |
+| 598 | C1 Pariwisata dan perhotelan | objek wisata | สถานที่ท่องเที่ยว | sathan thi thong thiao |
+| 599 | C1 Pariwisata dan perhotelan | akomodasi | ที่พัก | thi phak |
+| 600 | C1 Pariwisata dan perhotelan | layanan kamar | รูมเซอร์วิส | rum soewit |
+| 601 | C1 Pariwisata dan perhotelan | biro perjalanan | บริษัทนำเที่ยว | borisat nam thiao |
+| 602 | C1 Pariwisata dan perhotelan | kunjungan | การเยี่ยมชม | kan yiam chom |
+| 603 | C1 Pariwisata dan perhotelan | musim ramai (wisata) | ฤดูท่องเที่ยว | ruedu thong thiao |
+| 604 | C1 Pariwisata dan perhotelan | pengembalian dana | การคืนเงิน | kan khuen ngoen |
+| 605 | C1 Pariwisata dan perhotelan | melayani | ให้บริการ | hai borikan |
+| 606 | C1 Pariwisata dan perhotelan | menyambut | ต้อนรับ | ton rap |
+| 607 | C1 Pemasaran dan penjualan | pelanggan | ลูกค้า | luk kha |
+| 608 | C1 Pemasaran dan penjualan | produk | ผลิตภัณฑ์ | phalittaphan |
+| 609 | C1 Pemasaran dan penjualan | penjualan | ยอดขาย | yot khai |
+| 610 | C1 Pemasaran dan penjualan | merek | แบรนด์ | braen |
+| 611 | C1 Pemasaran dan penjualan | promosi | โปรโมชั่น | promochan |
+| 612 | C1 Pemasaran dan penjualan | faktur | ใบแจ้งหนี้ | bai chaeng ni |
+| 613 | C1 Pemasaran dan penjualan | pengiriman | การจัดส่ง | kan chat song |
+| 614 | C1 Pemasaran dan penjualan | presentasi | การนำเสนอ | kan nam sanoe |
+| 615 | C1 Pemasaran dan penjualan | pangsa pasar | ส่วนแบ่งตลาด | suan baeng talat |
+| 616 | C1 Pemasaran dan penjualan | kampanye (iklan) | แคมเปญ | khaempen |
+| 617 | C1 Pemasaran dan penjualan | konsumen | ผู้บริโภค | phu boriphok |
+| 618 | C1 Pemasaran dan penjualan | pesaing | คู่แข่ง | khu khaeng |
+| 619 | C1 Pemasaran dan penjualan | survei | การสำรวจ | kan samruat |
+| 620 | C1 Pemasaran dan penjualan | kualitas | คุณภาพ | khunnaphap |
+| 621 | C1 Pemasaran dan penjualan | garansi | การรับประกัน | kan rap prakan |
+| 622 | C1 Pemasaran dan penjualan | logo | โลโก้ | loko |
+| 623 | C1 Pemasaran dan penjualan | penawaran (pasar) | อุปทาน | upathan |
+| 624 | C1 Pemasaran dan penjualan | permintaan (pasar) | อุปสงค์ | upasong |
+| 625 | C1 Pemasaran dan penjualan | meluncurkan (produk) | เปิดตัว | poet tua |
+| 626 | C2 Gagasan abstrak | kesadaran | จิตสำนึก | chit samnuek |
+| 627 | C2 Gagasan abstrak | keadilan | ความยุติธรรม | khwam yutitham |
+| 628 | C2 Gagasan abstrak | identitas | อัตลักษณ์ | attalak |
+| 629 | C2 Gagasan abstrak | nilai (moral) | ค่านิยม | kha niyom |
+| 630 | C2 Gagasan abstrak | makna | ความหมาย | khwam mai |
+| 631 | C2 Gagasan abstrak | etika | จริยธรรม | chariyatham |
+| 632 | C2 Gagasan abstrak | paradoks | ความย้อนแย้ง | khwam yon yaeng |
+| 633 | C2 Gagasan abstrak | prasangka | อคติ | akhati |
+| 634 | C2 Gagasan abstrak | kebijaksanaan | ปัญญา | panya |
+| 635 | C2 Gagasan abstrak | keberadaan (eksistensi) | การดำรงอยู่ | kan damrong yu |
+| 636 | C2 Gagasan abstrak | kebenaran | ความจริง | khwam ching |
+| 637 | C2 Gagasan abstrak | kebahagiaan | ความสุข | khwam suk |
+| 638 | C2 Gagasan abstrak | moralitas | ศีลธรรม | sinlatham |
+| 639 | C2 Gagasan abstrak | takdir | โชคชะตา | chok chata |
+| 640 | C2 Gagasan abstrak | martabat | ศักดิ์ศรี | saksi |
+| 641 | C2 Gagasan abstrak | ketidakpastian | ความไม่แน่นอน | khwam mai nae non |
+| 642 | C2 Gagasan abstrak | kesetaraan | ความเท่าเทียม | khwam thao thiam |
+| 643 | C2 Gagasan abstrak | kemanusiaan | มนุษยธรรม | manutsayatham |
+| 644 | C2 Gagasan abstrak | keindahan | ความงาม | khwam ngam |
+| 645 | C2 Gagasan abstrak | kehendak bebas | เจตจำนงเสรี | chetchamnong seri |
+| 646 | C2 Bahasa formal dan surat resmi | sehubungan dengan | ตามที่ | tam thi |
+| 647 | C2 Bahasa formal dan surat resmi | demikian (penutup surat) | จึงเรียนมาเพื่อโปรดทราบ | chueng rian ma phuea prot sap |
+| 648 | C2 Bahasa formal dan surat resmi | terlampir | สิ่งที่ส่งมาด้วย | sing thi song ma duai |
+| 649 | C2 Bahasa formal dan surat resmi | sesuai dengan | ตาม | tam |
+| 650 | C2 Bahasa formal dan surat resmi | mempertimbangkan | พิจารณา | phicharana |
+| 651 | C2 Bahasa formal dan surat resmi | menindaklanjuti | ดำเนินการต่อ | damnoen kan to |
+| 652 | C2 Bahasa formal dan surat resmi | mengusulkan | เสนอ | sanoe |
+| 653 | C2 Bahasa formal dan surat resmi | kesepakatan | ข้อตกลง | kho toklong |
+| 654 | C2 Bahasa formal dan surat resmi | delegasi | คณะผู้แทน | khana phu thaen |
+| 655 | C2 Bahasa formal dan surat resmi | atas perhatiannya, kami ucapkan terima kasih | ขอขอบคุณมา ณ โอกาสนี้ | kho khop khun ma na okat ni |
+| 656 | C2 Bahasa formal dan surat resmi | dengan ini | ขอแจ้งให้ทราบว่า | kho chaeng hai sap wa |
+| 657 | C2 Bahasa formal dan surat resmi | hormat saya (penutup surat) | ขอแสดงความนับถือ | kho sadaeng khwam napthue |
+| 658 | C2 Bahasa formal dan surat resmi | notulen | รายงานการประชุม | rai ngan kan prachum |
+| 659 | C2 Bahasa formal dan surat resmi | agenda (rapat) | วาระการประชุม | wara kan prachum |
+| 660 | C2 Bahasa formal dan surat resmi | permohonan | คำร้อง | kham rong |
+| 661 | C2 Bahasa formal dan surat resmi | pernyataan resmi | แถลงการณ์ | thalaeng kan |
+| 662 | C2 Bahasa formal dan surat resmi | menyetujui | อนุมัติ | anumat |
+| 663 | C2 Bahasa formal dan surat resmi | menyampaikan | แจ้ง | chaeng |
+| 664 | C2 Wacana dan retorika | menegaskan | ยืนยัน | yuen yan |
+| 665 | C2 Wacana dan retorika | menyiratkan | บอกเป็นนัย | bok pen nai |
+| 666 | C2 Wacana dan retorika | mengakui | ยอมรับ | yom rap |
+| 667 | C2 Wacana dan retorika | membantah | โต้แย้ง | to yaeng |
+| 668 | C2 Wacana dan retorika | menyoroti | ชี้ให้เห็น | chi hai hen |
+| 669 | C2 Wacana dan retorika | konteks | บริบท | boribot |
+| 670 | C2 Wacana dan retorika | nuansa | นัย | nai |
+| 671 | C2 Wacana dan retorika | ironi | การประชดประชัน | kan prachot prachan |
+| 672 | C2 Wacana dan retorika | retorika | วาทศิลป์ | wathasin |
+| 673 | C2 Wacana dan retorika | implikasi | นัยสำคัญ | nai samkhan |
+| 674 | C2 Wacana dan retorika | menafsirkan | ตีความ | ti khwam |
+| 675 | C2 Wacana dan retorika | mengkritik | วิจารณ์ | wichan |
+| 676 | C2 Wacana dan retorika | meringkas | ย่อความ | yo khwam |
+| 677 | C2 Wacana dan retorika | premis | ข้ออ้าง | kho ang |
+| 678 | C2 Wacana dan retorika | kontradiksi | ความขัดแย้ง | khwam khat yaeng |
+| 679 | C2 Wacana dan retorika | ambiguitas | ความกำกวม | khwam kam kuam |
+| 680 | C2 Wacana dan retorika | narasi | การเล่าเรื่อง | kan lao rueang |
+| 681 | C2 Wacana dan retorika | klaim | ข้อกล่าวอ้าง | kho klao ang |
+| 682 | C2 Wacana dan retorika | subjektif | อัตวิสัย | attawisai |
+| 683 | C2 Wacana dan retorika | objektif | ภววิสัย | phawawisai |
+| 684 | C2 Peribahasa dan kiasan | peribahasa | สุภาษิต | suphasit |
+| 685 | C2 Peribahasa dan kiasan | kiasan | การเปรียบเปรย | kan priap proei |
+| 686 | C2 Peribahasa dan kiasan | perumpamaan | อุปมา | upama |
+| 687 | C2 Peribahasa dan kiasan | sindiran | การเสียดสี | kan siat si |
+| 688 | C2 Peribahasa dan kiasan | pepatah | คำพังเพย | kham phang phoei |
+| 689 | C2 Peribahasa dan kiasan | gaya bahasa | ภาพพจน์ | phapphot |
+| 690 | C2 Peribahasa dan kiasan | pesan moral | ข้อคิด | kho khit |
+| 691 | C2 Peribahasa dan kiasan | harfiah | ตามตัวอักษร | tam tua akson |
+| 692 | C2 Peribahasa dan kiasan | tersirat | โดยนัย | doi nai |
+| 693 | C2 Peribahasa dan kiasan | tersurat | อย่างชัดแจ้ง | yang chat chaeng |
+| 694 | C2 Peribahasa dan kiasan | metafora | อุปลักษณ์ | uppalak |
+| 695 | C2 Peribahasa dan kiasan | simbol | สัญลักษณ์ | sanyalak |
+| 696 | C2 Peribahasa dan kiasan | hiperbola | อติพจน์ | atiphot |
+| 697 | C2 Peribahasa dan kiasan | idiom | สำนวน | samnuan |
+| 698 | C2 Peribahasa dan kiasan | teka-teki | ปริศนา | pritsana |
+| 699 | C2 Peribahasa dan kiasan | permainan kata | การเล่นคำ | kan len kham |
+| 700 | C2 Peribahasa dan kiasan | konotasi | ความหมายแฝง | khwam mai faeng |
+| 701 | C2 Peribahasa dan kiasan | dongeng | นิทาน | nithan |
+| 702 | C2 Peribahasa dan kiasan | fabel | นิทานสัตว์ | nithan sat |
+| 703 | C2 Peribahasa dan kiasan | puitis | เชิงกวี | choeng kawi |
