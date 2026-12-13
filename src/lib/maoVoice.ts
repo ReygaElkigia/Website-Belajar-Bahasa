@@ -64,6 +64,50 @@ interface Clip {
   env: Float32Array;
 }
 
+/**
+ * Seruan yang bisa terpicu berkali-kali tanpa disengaja (elusan dari tetikus
+ * yang melayang di atas kepala, jawaban beruntun di arena kartu) dikelompokkan
+ * dan diberi jeda, agar Ikana tidak terus-menerus berbicara. Seruan lain
+ * (marah saat dicolek, omelan layar penuh, menguap) tetap langsung berbunyi.
+ */
+const GROUP: Partial<Record<MaoLine, "pet" | "react">> = {
+  pet: "pet",
+  petlove: "pet",
+  yatta: "react",
+  yay: "react",
+  sugoi: "react",
+  wah: "react",
+  aww: "react",
+  daijoubu: "react",
+  ganbatte: "react",
+};
+/** Jeda minimum (ms) antar seruan dalam satu kelompok. */
+const GAP = { pet: 9000, react: 2500 } as const;
+/** Paling banyak seruan berkelompok dalam satu jendela waktu. */
+const BUDGET = { n: 4, ms: 20_000 };
+const lastGroup: Partial<Record<"pet" | "react", number>> = {};
+let grouped: number[] = [];
+
+/** Boleh berbunyi sekarang? Mencatat waktunya bila ya. important: hadiah (selesai, naik level) selalu berbunyi. */
+function allowed(line: MaoLine, important = false) {
+  const g = GROUP[line];
+  if (!g) return true;
+  const now = performance.now();
+  if (important) {
+    lastGroup[g] = now;
+    grouped.push(now);
+    return true;
+  }
+  if (now - (lastGroup[g] ?? -Infinity) < GAP[g]) return false;
+  grouped = grouped.filter((t) => now - t < BUDGET.ms);
+  if (grouped.length >= BUDGET.n) return false;
+  // Seruan reaksi tidak memotong Ikana yang masih berbicara.
+  if (g === "react" && voiceBusyMs() > 250) return false;
+  lastGroup[g] = now;
+  grouped.push(now);
+  return true;
+}
+
 const loading = new Map<string, Promise<Clip | null>>();
 const ready = new Map<string, Clip>();
 const lastPick: Partial<Record<MaoLine, number>> = {};
@@ -187,10 +231,11 @@ function play(b: Bus, clip: Clip, delay: number) {
  * awal (perkiraan bila rekamannya belum termuat), atau 0 bila suara Ikana
  * dimatikan / audio belum boleh berbunyi.
  */
-export function maoSay(line: MaoLine, opts: { delay?: number; variant?: number } = {}): number {
+export function maoSay(line: MaoLine, opts: { delay?: number; variant?: number; important?: boolean } = {}): number {
   if (!getSound().voice) return 0;
   const b = audio();
   if (!b) return 0;
+  if (!allowed(line, opts.important)) return 0;
 
   // Pilih rekaman acak, tidak sama dengan yang terakhir untuk seruan ini.
   const n: number = LINES[line];
