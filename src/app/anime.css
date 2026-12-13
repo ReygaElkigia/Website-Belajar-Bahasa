@@ -9234,28 +9234,33 @@ h3 {
   mask-image: linear-gradient(90deg, transparent 20%, #000 100%);
 }
 
-/* ---------- Kartu bergambar: soal kata baru di awal latihan ---------- */
+/* ---------- Kartu bergambar: soal kata baru di awal latihan (seperti Duolingo) ---------- */
+.ex-options.ex-options-pics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .ex-options-pics .ex-option {
   position: relative;
-  flex-direction: column;
-  justify-content: center;
-  gap: 6px;
-  min-height: 150px;
-  padding: 18px 12px 14px;
-  text-align: center;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  justify-items: center;
+  gap: 10px;
+  min-height: 210px;
+  padding: 22px 14px 14px;
 }
 
 .ex-options-pics .ex-option kbd {
   position: absolute;
-  top: 8px;
-  left: 8px;
-  width: 22px;
-  height: 22px;
+  right: 12px;
+  bottom: 14px;
+  width: 24px;
+  height: 24px;
   font-size: 12px;
 }
 
 .ex-pic {
-  font-size: clamp(52px, 12vw, 68px);
+  align-self: center;
+  font-size: clamp(56px, 11vw, 84px);
   line-height: 1;
   font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
   transition: transform 160ms var(--ease);
@@ -9266,9 +9271,19 @@ h3 {
   transform: scale(1.08) rotate(-3deg);
 }
 
-.ex-options-pics .ex-option-text {
-  justify-items: center;
-  font-size: 16px;
+.ex-pic-word {
+  display: grid;
+  justify-self: stretch;
+  padding-right: 30px;
+  text-align: start;
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+.ex-pic-roman {
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
 }
 
 /* Kartu materi: gambar kata di tempat tombol suara, ikon suara kecil di pojok. */
@@ -9299,10 +9314,102 @@ h3 {
 
 @media (max-width: 640px) {
   .ex-options.ex-options-pics {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
   }
 
   .ex-options-pics .ex-option {
-    min-height: 128px;
+    min-height: 150px;
+    padding: 14px 8px 10px;
+  }
+
+  .ex-options-pics .ex-option kbd {
+    display: none;
+  }
+
+  .ex-pic-word {
+    padding-right: 0;
+    font-size: 15px;
+    text-align: center;
+  }
+}
+
+/* ---------- Menyusun: Ikana mengucapkan kalimat dalam gelembung bicara ---------- */
+.ex-speaker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid color-mix(in srgb, var(--stroke) 18%, transparent);
+}
+
+.ex-speaker-mao {
+  flex: none;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--pen) 12%, var(--sheet));
+}
+
+.ex-bubble {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+  color: var(--pen);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ex-bubble::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -9px;
+  width: 14px;
+  height: 14px;
+  border-bottom: 2px solid var(--stroke);
+  border-left: 2px solid var(--stroke);
+  background: var(--sheet);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.ex-bubble:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+.ex-bubble-text {
+  display: grid;
+  color: var(--ink);
+  font-size: clamp(19px, 3.4vw, 24px);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.ex-bubble-text > span[lang] {
+  text-decoration: underline dashed color-mix(in srgb, var(--ink) 35%, transparent);
+  text-underline-offset: 6px;
+}
+
+.ex-bubble-roman {
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .ex-speaker-mao {
+    width: 68px !important;
+    height: 68px !important;
+  }
+
+  .ex-speaker-mao img {
+    width: 68px;
+    height: 68px;
   }
 }

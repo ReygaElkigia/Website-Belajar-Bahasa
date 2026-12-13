@@ -19,6 +19,8 @@ export interface Item {
   kind: "word" | "phrase";
   /** Gambar bantu (emoji) untuk kartu bergambar di awal latihan; lihat data/conceptPictures. */
   pic?: string;
+  /** Kelas kata (nomina, verba, ...) dari kurikulum; dipakai untuk latihan menyusun frasa. */
+  pos?: string;
 }
 
 export interface UnitPack {
@@ -110,7 +112,7 @@ function options(item: Item, pool: Item[], n = 4) {
 }
 
 /**
- * Pilihan bergambar: kata dan tiga pengecoh yang semuanya punya gambar berbeda.
+ * Pilihan bergambar: kata dan dua pengecoh yang semuanya punya gambar berbeda.
  * null bila gambarnya kurang, sehingga soal memakai pilihan tulisan biasa.
  */
 function picOptions(item: Item, pool: Item[], near: Item[] = []): Item[] | null {
@@ -122,7 +124,7 @@ function picOptions(item: Item, pool: Item[], near: Item[] = []): Item[] | null 
     if (!p.pic || used.has(p.pic) || p.id === item.id || p.meaning === item.meaning || p.word === item.word) continue;
     used.add(p.pic);
     picked.push(p);
-    if (picked.length === 3) return shuffle([item, ...picked]);
+    if (picked.length === 2) return shuffle([item, ...picked]);
   }
   return null;
 }
@@ -169,6 +171,85 @@ export function segment(text: string, locale: string): string[] {
   return clean.split(" ").filter(Boolean);
 }
 
+/* ---------- Menyusun frasa dari kata yang baru dikenalkan ---------- */
+
+/** Arti utama tanpa keterangan: "ayam (daging)" -> "ayam", "Tuan / Bapak" -> "Tuan". */
+const plainMeaning = (m: string) => m.split(" / ")[0].replace(/\s*\([^)]*\)/g, "").trim();
+
+/**
+ * Gabungkan dua kata benda dengan "dan" dalam bahasa tujuan, mis. 水と寿司
+ * (mizu to sushi) = "air dan sushi". tiles = ubin untuk menyusun ke bahasa
+ * tujuan, atau null bila kata sambungnya menempel (Arab).
+ */
+function pairPhrase(a: Item, b: Item, locale: string): { item: Item; tiles: string[] | null } {
+  const A = mainForm(a.word);
+  const B = mainForm(b.word);
+  const ra = a.roman ? mainForm(a.roman) : undefined;
+  const rb = b.roman ? mainForm(b.roman) : undefined;
+  const r = (join: string) => (ra && rb ? `${ra}${join}${rb}` : undefined);
+  const lang = locale.slice(0, 2);
+  let word: string;
+  let roman: string | undefined;
+  let tiles: string[] | null;
+  if (lang === "ja") [word, roman, tiles] = [`${A}と${B}`, r(" to "), [A, "と", B]];
+  else if (lang === "zh") [word, roman, tiles] = [`${A}和${B}`, r(" hé "), [A, "和", B]];
+  else if (lang === "ko") [word, roman, tiles] = [`${A}하고 ${B}`, r("-hago "), [`${A}하고`, B]];
+  else if (lang === "ar") [word, roman, tiles] = [`${A} و${B}`, r(" wa-"), null];
+  else {
+    const AND: Record<string, [string, string?]> = {
+      th: ["และ", "lae"],
+      hi: ["और", "aur"],
+      ru: ["и", "i"],
+      en: ["and"],
+      fr: ["et"],
+      de: ["und"],
+      it: ["e"],
+      // Spanyol: "y" menjadi "e" sebelum bunyi i-.
+      es: [/^h?i(?![aeiouáéíóú])/i.test(B) ? "e" : "y"],
+    };
+    const [and, andRoman] = AND[lang] ?? ["+"];
+    [word, roman, tiles] = [`${A} ${and} ${B}`, andRoman ? r(` ${andRoman} `) : undefined, [A, and, B]];
+  }
+  const meaning = `${plainMeaning(a.meaning)} dan ${plainMeaning(b.meaning)}`;
+  return { item: { id: `pair:${a.id}+${b.id}`, word, roman, meaning, kind: "phrase" }, tiles };
+}
+
+/**
+ * Latihan menyusun frasa dari kata yang sudah dikenalkan di pelajaran ini:
+ * pertama ke bahasa Indonesia, lalu ke bahasa tujuan. Pengecoh juga diambil
+ * dari kata yang sudah dikenalkan, jadi tidak ada kata yang belum pernah dilihat.
+ */
+function phraseBuilds(fresh: Item[], locale: string): Exercise[] {
+  const nouns = shuffle(fresh.filter((w) => w.pos === "nomina"));
+  const out: Exercise[] = [];
+  const extrasFrom = (list: string[], answer: string[], n: number) =>
+    shuffle([...new Set(list)].filter((t) => t && !answer.includes(t))).slice(0, n);
+  if (nouns.length >= 2) {
+    const first = pairPhrase(nouns[0], nouns[1], locale);
+    const answer = segment(first.item.meaning, "id");
+    const others = fresh.filter((w) => w !== nouns[0] && w !== nouns[1]).flatMap((w) => segment(plainMeaning(w.meaning), "id"));
+    out.push({ type: "build", item: first.item, dir: "to-id", answer, tiles: shuffle([...answer, ...extrasFrom(others, answer, 3)]) });
+  }
+  if (nouns.length >= 3) {
+    const [x, y] = nouns.length >= 4 ? [nouns[2], nouns[3]] : [nouns[2], nouns[0]];
+    const second = pairPhrase(x, y, locale);
+    if (second.tiles) {
+      const others = fresh.filter((w) => w !== x && w !== y).map((w) => mainForm(w.word));
+      out.push({ type: "build", item: second.item, dir: "to-target", answer: second.tiles, tiles: shuffle([...second.tiles, ...extrasFrom(others, second.tiles, 2)]) });
+    }
+  }
+  // Unit tanpa cukup kata benda (mis. sapaan): susun arti kata yang lebih dari satu kata.
+  if (!out.length) {
+    const multi = fresh.filter((w) => segment(plainMeaning(w.meaning), "id").length >= 2);
+    for (const w of shuffle(multi).slice(0, 2)) {
+      const answer = segment(plainMeaning(w.meaning), "id");
+      const others = fresh.filter((o) => o !== w).flatMap((o) => segment(plainMeaning(o.meaning), "id"));
+      out.push({ type: "build", item: { ...w, meaning: plainMeaning(w.meaning) }, dir: "to-id", answer, tiles: shuffle([...answer, ...extrasFrom(others, answer, 3)]) });
+    }
+  }
+  return out;
+}
+
 function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, pool: Item[]): Exercise {
   const answer = dir === "to-id" ? segment(item.meaning, "id") : segment(item.word, locale);
   const extraSource = pool.filter((p) => p.id !== item.id);
@@ -200,7 +281,11 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     for (const w of fresh) ex.push(pictureChoice("intro", w, pool, words));
     const mix = shuffle([...fresh, ...review]);
     mix.slice(0, 3).forEach((w, i) => ex.push(i % 2 ? { type: "listen", item: w, options: options(w, pool) } : { type: "word", item: w, options: options(w, pool) }));
+    // Menyusun frasa dari kata yang baru dikenalkan, diselingi soal lain.
+    const builds = phraseBuilds(fresh, locale);
+    if (builds[0]) ex.push(builds[0]);
     ex.push({ type: "match", items: sample([...fresh, ...review], Math.min(5, fresh.length + review.length)) });
+    if (builds[1]) ex.push(builds[1]);
     ex.push({ type: "type", item: sample(fresh, 1)[0] });
     if (fresh.length > 3) ex.push({ type: "meaning", item: mix[3], options: options(mix[3], pool) });
     return ex;

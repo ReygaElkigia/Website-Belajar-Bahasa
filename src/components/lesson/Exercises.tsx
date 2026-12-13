@@ -7,6 +7,7 @@ import { sfx } from "@/lib/sfx";
 import { mainForm, speechScore, type Exercise, type Item } from "@/lib/lessons";
 import { GAP } from "@/data/grammarDrills/parse";
 import { Baca } from "@/components/Term";
+import { MaoPortrait } from "@/components/mao/MaoPortrait";
 
 export interface Answer {
   ok: boolean;
@@ -87,17 +88,18 @@ export function TargetText({ item, tts, dir, big = true, hint }: { item: Item; t
 
 export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extract<Exercise, { type: "intro" | "meaning" | "word" | "listen" }>>) {
   const [picked, setPicked] = useState<string | null>(null);
-  const showWord = ex.type === "word";
   const item = ex.item;
-  // Kartu bergambar di awal latihan: pilihan berupa gambar dengan artinya.
+  // Kartu bergambar di awal latihan (seperti Duolingo): "Mana yang artinya …?"
+  // dengan pilihan gambar + kata dalam bahasa tujuan, dibacakan saat diketuk.
   const pics = "pics" in ex && !!ex.pics;
+  const showWord = ex.type === "word" || pics;
   // Urutan pilihan salah yang dicoret oleh petunjuk, ditentukan sekali per soal.
   const wrongOrder = useMemo(() => ex.options.filter((o) => o.id !== item.id).sort(() => Math.random() - 0.5), [ex, item.id]);
   const struck = new Set(wrongOrder.slice(0, hint).map((o) => o.id));
 
   useEffect(() => {
-    if (ex.type !== "word") say(item.word, tts);
-  }, [ex, item.word, tts]);
+    if (!showWord) say(item.word, tts);
+  }, [ex, item.word, tts, showWord]);
 
   useEffect(() => {
     setChecker(
@@ -131,7 +133,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
     <div className="ex">
       {ex.type === "intro" && <span className="ex-badge">Kata baru</span>}
       <h2 className="ex-title">
-        {ex.type === "word" ? `Mana yang berarti “${item.meaning}”?` : ex.type === "listen" ? "Dengarkan, lalu pilih artinya" : pics ? "Pilih gambar yang tepat" : "Apa artinya?"}
+        {pics ? `Mana yang artinya “${item.meaning}”?` : ex.type === "word" ? `Mana yang berarti “${item.meaning}”?` : ex.type === "listen" ? "Dengarkan, lalu pilih artinya" : "Apa artinya?"}
       </h2>
       {ex.type === "listen" ? (
         <div className="ex-listen">
@@ -142,7 +144,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
             <Snail size={26} strokeWidth={2} />
           </button>
         </div>
-      ) : ex.type !== "word" ? (
+      ) : !showWord ? (
         <TargetText item={item} tts={tts} dir={dir} big={item.kind === "word"} />
       ) : null}
       {hint > 0 && <HintNote>{hint === 1 ? "Satu pilihan yang salah sudah dicoret." : "Dua pilihan yang salah sudah dicoret."}</HintNote>}
@@ -162,20 +164,25 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
               }}
             >
               <kbd aria-hidden>{i + 1}</kbd>
-              {showWord ? (
+              {pics ? (
+                <>
+                  <span className="ex-pic" aria-hidden>
+                    {o.pic}
+                  </span>
+                  <span className="ex-pic-word">
+                    {o.roman && <span className="ex-pic-roman">{o.roman}</span>}
+                    <span lang={tts} dir={dir}>
+                      {o.word}
+                    </span>
+                  </span>
+                </>
+              ) : showWord ? (
                 <span className="ex-option-text">
                   <span lang={tts} dir={dir}>
                     {o.word}
                   </span>
                   {o.roman && <span className="ex-roman">{o.roman}</span>}
                 </span>
-              ) : pics ? (
-                <>
-                  <span className="ex-pic" aria-hidden>
-                    {o.pic}
-                  </span>
-                  <span className="ex-option-text">{o.meaning}</span>
-                </>
               ) : (
                 <span className="ex-option-text">{o.meaning}</span>
               )}
@@ -439,13 +446,26 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
 
   return (
     <div className="ex">
-      <h2 className="ex-title">{toTarget ? "Terjemahkan ke bahasa yang dipelajari" : "Terjemahkan kalimat ini"}</h2>
+      <h2 className="ex-title">{toTarget ? "Susun dalam bahasa yang dipelajari" : "Tuliskan dalam bahasa Indonesia"}</h2>
       {toTarget ? (
         <div className="ex-target ex-target-id">
           <span className="ex-phrase">{ex.item.meaning}</span>
         </div>
       ) : (
-        <TargetText item={ex.item} tts={tts} dir={dir} big={false} />
+        // Ikana mengucapkan kalimatnya dalam gelembung bicara.
+        <div className="ex-speaker">
+          <MaoPortrait mood="happy" size={92} className="ex-speaker-mao" />
+          <button type="button" className="ex-bubble" onClick={() => say(ex.item.word, tts)} aria-label={`Dengarkan: ${ex.item.word}`}>
+            <Volume2 size={22} aria-hidden />
+            <span className="ex-bubble-text">
+              {ex.item.roman && <span className="ex-bubble-roman">{ex.item.roman}</span>}
+              <span lang={tts} dir={dir}>
+                {ex.item.word}
+              </span>
+              {ex.item.baca && <Baca text={ex.item.baca} className="ex-baca" />}
+            </span>
+          </button>
+        </div>
       )}
       {hint > 0 && (
         <HintNote>
