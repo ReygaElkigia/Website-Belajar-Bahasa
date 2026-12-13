@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent } from "react";
 import { BookOpen, Flame, GraduationCap, Heart, Languages, Layers, Pause, Play, Sparkles, Type, WifiOff, type LucideIcon } from "lucide-react";
+import { photoSrc } from "@/components/anime/ScenePhoto";
 
 /** Angka yang dihitung dari data situs di server (lihat app/mulai/page.tsx). */
 export interface SiteStats {
@@ -19,6 +20,14 @@ interface Feature {
   text: string;
   /** Contoh singkat; hanya tampil di layar lebar. */
   chips: string[];
+  /**
+   * Foto latar: foto pemandangan asli dari Pixabay yang sudah dipakai situs
+   * (public/scenes/foto, Pixabay Content License, tercantum di halaman Kredit).
+   * Beberapa slug = mosaik.
+   */
+  photo: string[];
+  /** Keterangan foto di pojok kartu. */
+  place: string;
 }
 
 function features(s: SiteStats): Feature[] {
@@ -29,6 +38,8 @@ function features(s: SiteStats): Feature[] {
       title: `${s.languages} bahasa dunia, A1 sampai C2`,
       text: `Jalur belajar bertahap hingga ${s.units} unit: dari salam pertama sampai bahasa kerja dan sastra.`,
       chips: ["Inggris", "Jepang", "Korea", "Mandarin", "Arab", "Jerman"],
+      photo: ["jepang", "prancis", "arab", "korea", "inggris", "hindi"],
+      place: "Fuji, Paris, Abu Dhabi, Seoul, London, Agra",
     },
     {
       icon: Sparkles,
@@ -36,6 +47,8 @@ function features(s: SiteStats): Feature[] {
       title: "Pelajaran lima menit ala game",
       text: "Kartu bergambar, susun kalimat, dengar lalu pilih, dan ucapkan. Ada hati, combo, dan bintang.",
       chips: ["Kartu bergambar", "Susun kalimat", "Ucapkan"],
+      photo: ["korea"],
+      place: "Gyeongbokgung, Seoul",
     },
     {
       icon: Type,
@@ -43,6 +56,8 @@ function features(s: SiteStats): Feature[] {
       title: "Huruf dan cara baca",
       text: "Hiragana, katakana, kanji, hangul, aksara Arab, Thai, Devanagari, dan Sirilik, lengkap dengan urutan goresan.",
       chips: ["あ", "한", "ع", "ก", "अ", "Ж"],
+      photo: ["jepang"],
+      place: "Pagoda Chureito dan Gunung Fuji",
     },
     {
       icon: GraduationCap,
@@ -50,6 +65,8 @@ function features(s: SiteStats): Feature[] {
       title: `${s.exams} latihan ujian seperti aslinya`,
       text: "Tampilan tes berbasis komputer: waktu berjalan, tanpa umpan balik per soal, pembahasan di akhir.",
       chips: ["IELTS", "PTE", "TOEFL", "JLPT", "HSK", "TOPIK", "DELF"],
+      photo: ["inggris"],
+      place: "Big Ben, London",
     },
     {
       icon: BookOpen,
@@ -57,6 +74,8 @@ function features(s: SiteStats): Feature[] {
       title: "Kamus dengan suara penutur asli",
       text: `${s.words.toLocaleString("id-ID")} kata dan frasa dalam ${s.languages} bahasa. Cari dalam bahasa Indonesia, aksara asli, atau romanisasi.`,
       chips: ["Cara baca", "Rekaman asli", "Contoh kalimat"],
+      photo: ["prancis"],
+      place: "Atap kota Paris",
     },
     {
       icon: Layers,
@@ -64,6 +83,8 @@ function features(s: SiteStats): Feature[] {
       title: "Arena kartu hafalan",
       text: "Lima mode main: Klasik, Kilat 60 detik, Pasangkan, Dengar dan pilih, serta Bertahan. Pecahkan rekormu.",
       chips: ["Klasik", "Kilat 60 detik", "Bertahan"],
+      photo: ["spanyol"],
+      place: "Plaza de España, Sevilla",
     },
     {
       icon: Flame,
@@ -71,6 +92,8 @@ function features(s: SiteStats): Feature[] {
       title: "Runtunan, XP, dan target harian",
       text: "Lihat progres tiap bahasa, kumpulkan lencana, dan jaga runtunan belajarmu setiap hari.",
       chips: ["Runtunan", "Lencana", "Target harian"],
+      photo: ["mandarin"],
+      place: "Tembok Besar Tiongkok",
     },
     {
       icon: Heart,
@@ -78,6 +101,8 @@ function features(s: SiteStats): Feature[] {
       title: "Ditemani Ikana",
       text: "Pemandu yang bersorak saat kamu benar, menyemangati saat keliru, dan senang dielus pelan.",
       chips: ["Sorakan", "Semangat", "Elus pelan"],
+      photo: ["thai"],
+      place: "Wat Arun saat senja, Bangkok",
     },
     {
       icon: WifiOff,
@@ -85,6 +110,8 @@ function features(s: SiteStats): Feature[] {
       title: "Tetap jalan tanpa internet",
       text: "Pasang Tutur di layar utama ponsel. Pelajaran yang sudah dibuka bisa diulang saat luring.",
       chips: ["Pasang di ponsel", "Luring"],
+      photo: ["italia"],
+      place: "Vernazza, Cinque Terre",
     },
   ];
 }
@@ -107,6 +134,11 @@ export function FeatureSlides({ stats }: { stats: SiteStats }) {
   const [calm, setCalm] = useState(false);
   const touch = useRef<{ x: number; y: number } | null>(null);
   const n = list.length;
+  // Foto dimuat hanya untuk slide yang sudah tampil dan slide berikutnya.
+  const [seen, setSeen] = useState<Set<number>>(() => new Set([0, 1]));
+  useEffect(() => {
+    setSeen((s) => (s.has(i) && s.has((i + 1) % n) ? s : new Set([...s, i, (i + 1) % n])));
+  }, [i, n]);
 
   useEffect(() => {
     const m = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -181,6 +213,25 @@ export function FeatureSlides({ stats }: { stats: SiteStats }) {
               aria-hidden={k !== i}
               style={{ "--tone": f.tone } as CSSProperties}
             >
+              <div className="feat-photo" data-mosaic={f.photo.length > 1 || undefined} aria-hidden>
+                {seen.has(k) &&
+                  f.photo.map((p) => (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      key={p}
+                      src={photoSrc(p, f.photo.length > 1 ? 480 : 768)}
+                      srcSet={f.photo.length > 1 ? undefined : `${photoSrc(p, 480)} 480w, ${photoSrc(p, 768)} 768w`}
+                      sizes={f.photo.length > 1 ? undefined : "(max-width: 860px) 100vw, 640px"}
+                      alt=""
+                      decoding="async"
+                      width={768}
+                      height={432}
+                    />
+                  ))}
+              </div>
+              <span className="feat-place" aria-hidden>
+                {f.place}
+              </span>
               <span className="feat-icon" aria-hidden>
                 <Icon size={26} strokeWidth={2.2} />
               </span>
