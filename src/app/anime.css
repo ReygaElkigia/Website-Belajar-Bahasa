@@ -9539,4 +9539,11 @@ h3 {
     opacity: 0;
     pointer-events: none;
   }
+
+  /* Ketukan langsung tembus ke tombol di belakang begitu Ikana mulai turun,
+     tanpa menunggu gerak turunnya selesai (tombol Ikana sendiri memakai
+     pointer-events: auto, jadi seluruh isinya ikut dimatikan). */
+  .tuu-dock[data-tucked][data-duck] .tuu-stage * {
+    pointer-events: none !important;
+  }
 }
