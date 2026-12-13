@@ -8,7 +8,7 @@ import { Flag } from "@/components/Flag";
 export const metadata: Metadata = {
   title: "Latihan ujian bahasa",
   description:
-    "Simulasi IELTS, PTE, TOEFL, JLPT, TOPIK, HSK, TOAFL, Goethe, DELF, DELE, TORFL, CILS, dan CU-TFL dengan format sesuai ujian aslinya.",
+    "Simulasi IELTS, TOEFL iBT, TOEFL ITP, TOEIC, PTE, Cambridge B2 First, Duolingo English Test, JLPT, TOPIK, HSK, TOAFL, Goethe, DELF, DELE, TORFL, CILS, dan CU-TFL dengan format sesuai ujian aslinya.",
 };
 
 export default function ExamsPage() {
