@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "@/components/Link";
-import { ArrowRight, Crown, Eye, EyeOff, LogOut, UserRound } from "lucide-react";
+import { ArrowRight, Eye, EyeOff, LogOut, UserRound } from "lucide-react";
 import { MaoLive2D } from "@/components/mao/MaoLive2D";
 import { MaoHearts, useHearts } from "@/components/mao/MaoHearts";
 import { AngerMark } from "@/components/companion/MaoRage";
@@ -28,7 +28,7 @@ const INTRO: { text: string; mood: Mood }[] = [
   { text: "Halo! Aku Ikana, pemandu belajarmu di Tutur.", mood: "wave" },
   { text: "Ada 12 bahasa dunia yang bisa kita pelajari bersama, dari A1 sampai C2.", mood: "happy" },
   { text: "Elus kepalaku pelan-pelan, deh. Tapi jangan dicolek, ya!", mood: "shy" },
-  { text: "Siap? Pilih cara masuk di sebelah, lalu kita mulai!", mood: "cheer" },
+  { text: "Siap? Masuk dulu, lalu kita pilih bahasanya bersama!", mood: "cheer" },
 ];
 
 const ANGRY = ["Hei! Jangan colek-colek!", "Hmph! Aku bukan tombol, tahu!", "Eh! Tangannya dijaga, ya!"];
@@ -173,13 +173,10 @@ export function Welcome() {
         <p className="welcome-brand">
           Tutur<span className="brand-dot" aria-hidden />
         </p>
-        <h1>Belajar 12 bahasa dunia bersama Ikana</h1>
-        <p className="lead">
-          Jalur belajar bersuara dari A1 sampai C2, bacaan, kamus, dan latihan ujian resmi. Semua dijelaskan dalam bahasa Indonesia.
-        </p>
 
         {signedIn ? (
           <div className="welcome-card">
+            <h1 className="welcome-title">Halo lagi!</h1>
             <p className="welcome-who">
               <span className="acct-avatar" aria-hidden>
                 {s.account!.name.charAt(0).toUpperCase()}
@@ -210,6 +207,7 @@ export function Welcome() {
               <span>atau</span>
             </p>
             {!googleOpen ? (
+              <div className="welcome-alt">
               <button
                 type="button"
                 className="btn welcome-google"
@@ -217,8 +215,18 @@ export function Welcome() {
                 onClick={() => setGoogleOpen(true)}
                 onPointerEnter={() => !leaving && react("Masuk dengan Google, supaya nanti progresmu bisa ikut ke perangkat lain.", "happy", 3200)}
               >
-                <GoogleMark /> Masuk dengan Google
+                <GoogleMark /> Google
               </button>
+              <button
+                type="button"
+                className="btn welcome-guest"
+                disabled={leaving}
+                onClick={guest}
+                onPointerEnter={() => !leaving && react("Mau coba dulu? Masuk sebagai tamu saja. Progresmu tersimpan di perangkat ini.", "think", 3200)}
+              >
+                <UserRound size={18} aria-hidden /> Tamu
+              </button>
+              </div>
             ) : (
               <form className="welcome-google-form" onSubmit={google}>
                 {DEMO && (
@@ -248,26 +256,19 @@ export function Welcome() {
                 </div>
               </form>
             )}
-            <button
-              type="button"
-              className="btn welcome-guest"
-              disabled={leaving}
-              onClick={guest}
-              onPointerEnter={() => !leaving && react("Mau coba dulu? Masuk sebagai tamu saja. Progresmu tersimpan di perangkat ini.", "think", 3200)}
-            >
-              <UserRound size={18} aria-hidden /> Masuk sebagai tamu
-            </button>
-            <p className="small muted welcome-note">A1 dan A2 gratis untuk semua. Level B1 ke atas termasuk Premium.</p>
           </div>
         )}
 
-        <Link
-          href="/langganan/"
-          className="welcome-premium"
-          onPointerEnter={() => !leaving && react("Premium membuka semua level sampai C2, bacaan lanjutan, dan ujian tingkat atas!", "cheer", 3200)}
-        >
-          <Crown size={16} aria-hidden /> Lihat paket Premium, mulai Rp29.000 per bulan
-        </Link>
+        <p className="small muted welcome-note">
+          A1 dan A2 gratis. B1 ke atas termasuk{" "}
+          <Link
+            href="/langganan/"
+            onPointerEnter={() => !leaving && react("Premium membuka semua level sampai C2, bacaan lanjutan, dan ujian tingkat atas!", "cheer", 3200)}
+          >
+            Premium
+          </Link>
+          .
+        </p>
       </div>
     </div>
   );
@@ -320,23 +321,8 @@ function EmailAuth({
 
   return (
     <div className="welcome-auth">
-      <div className="welcome-tabs" role="tablist" aria-label="Masuk atau daftar">
-        {(["masuk", "daftar"] as const).map((t) => (
-          <button
-            key={t}
-            type="button"
-            role="tab"
-            id={`auth-tab-${t}`}
-            aria-selected={tab === t}
-            aria-controls="auth-panel"
-            className={tab === t ? "is-on" : undefined}
-            onClick={() => switchTo(t)}
-          >
-            {t === "masuk" ? "Masuk" : "Daftar"}
-          </button>
-        ))}
-      </div>
-      <form id="auth-panel" role="tabpanel" aria-labelledby={`auth-tab-${tab}`} className="welcome-google-form" onSubmit={submit} noValidate>
+      <h1 className="welcome-title">{tab === "daftar" ? "Buat profil" : "Masuk"}</h1>
+      <form id="auth-panel" aria-label={tab === "daftar" ? "Buat profil" : "Masuk"} className="welcome-google-form" onSubmit={submit} noValidate>
         {tab === "daftar" && (
           <>
             <label htmlFor="auth-name">Nama panggilan</label>
@@ -399,9 +385,15 @@ function EmailAuth({
         <button type="submit" className="btn btn-primary welcome-go" disabled={disabled || busy}>
           {busy ? "Memeriksa…" : tab === "daftar" ? "Buat akun" : "Masuk"}
         </button>
+        <p className="small welcome-switch">
+          {tab === "daftar" ? "Sudah punya akun?" : "Belum punya akun?"}{" "}
+          <button type="button" onClick={() => switchTo(tab === "daftar" ? "masuk" : "daftar")}>
+            {tab === "daftar" ? "Masuk" : "Daftar"}
+          </button>
+        </p>
         {DEMO && (
           <p className="small welcome-demo">
-            <strong>Mode demo.</strong> Akun email disimpan hanya di browser perangkat ini dan tidak dikirim ke server mana pun.
+            <strong>Mode demo.</strong> Akun disimpan hanya di browser ini, tidak dikirim ke server mana pun.
           </p>
         )}
       </form>

@@ -15,7 +15,10 @@ import { ThemeToggle } from "./ThemeToggle";
 import { SoundMenu } from "./sound/SoundMenu";
 
 /** Halaman yang tampil tanpa navigasi samping (halaman awal punya tata letaknya sendiri). */
-const BARE = ["/mulai"];
+export const BARE = ["/mulai"];
+
+/** Halaman masuk tampil tanpa navigasi, pemilih bahasa, atau statistik: masuk dulu, baru belajar. */
+export const isBare = (path: string) => BARE.some((p) => path.startsWith(p));
 
 /** Bahasa yang sedang dipelajari: dari alamat halaman, atau pilihan terakhir. */
 function useLang(langs: LangMeta[]) {

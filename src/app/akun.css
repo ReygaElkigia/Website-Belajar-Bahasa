@@ -651,3 +651,113 @@
   height: 2px;
   background: color-mix(in srgb, var(--stroke) 25%, transparent);
 }
+
+/* ---------- Halaman masuk yang sederhana ----------
+   Tanpa kepala situs, bilah tab, footer, atau Ikana pendamping: masuk dulu,
+   baru memilih bahasa. */
+body:has(.welcome) {
+  padding: 0;
+}
+body:has(.welcome) .site-footer,
+body:has(.welcome) .tuu-dock,
+body:has(.welcome) .tuu-peek {
+  display: none;
+}
+.welcome {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
+  justify-content: center;
+  gap: 48px;
+  max-width: 1080px;
+  min-height: 100dvh;
+  padding-block: 24px;
+}
+.welcome-stage {
+  align-self: center;
+}
+.welcome-ikana {
+  height: min(72vh, 640px);
+}
+.welcome-panel {
+  gap: 14px;
+}
+.welcome-brand {
+  color: var(--pen);
+  font-size: 28px;
+  text-align: center;
+}
+.welcome-title {
+  margin: 0;
+  font-size: 26px;
+  line-height: 1.2;
+  text-align: center;
+}
+.welcome-auth {
+  display: grid;
+  gap: 12px;
+}
+.welcome-card {
+  gap: 14px;
+  padding: 24px;
+}
+.welcome-alt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.welcome-alt .welcome-google,
+.welcome-alt .welcome-guest {
+  min-height: 48px;
+  font-size: 16px;
+}
+.welcome-demo {
+  font-size: 13px;
+}
+@media (max-width: 860px) {
+  .welcome {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 12px var(--gutter, 16px) 32px;
+  }
+  /* Ikana mengecil agar formulir langsung terlihat. */
+  .welcome-stage {
+    order: 0;
+  }
+  .welcome-ikana {
+    height: min(34vh, 300px);
+  }
+  .welcome-bubble {
+    top: 4%;
+    left: 0;
+    max-width: 52%;
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+  .welcome-panel {
+    order: 1;
+    margin-top: -8px;
+  }
+}
+.welcome-panel .welcome-title {
+  font-size: 28px;
+}
+.welcome-brand {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 6px;
+}
+.welcome-switch {
+  margin: 2px 0 0;
+  text-align: center;
+}
+.welcome-switch button {
+  padding: 4px 2px;
+  border: 0;
+  background: none;
+  color: var(--pen);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
