@@ -114,6 +114,22 @@ export function LessonRunner(props: Props) {
   );
 }
 
+/**
+ * Layar ponsel (sampai 640px). Ikana pindah dari bilah bawah ke pojok kanan
+ * atas soal: bilah bawah hanya berisi tombol, dan tidak ada yang tertutup.
+ */
+function useNarrow() {
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const m = window.matchMedia("(max-width: 640px)");
+    const update = () => setNarrow(m.matches);
+    update();
+    m.addEventListener("change", update);
+    return () => m.removeEventListener("change", update);
+  }, []);
+  return narrow;
+}
+
 /** Unit B1 ke atas khusus Premium; latihan tata bahasa tidak dikunci. */
 function LessonAccess(props: Props) {
   const params = useSearchParams();
@@ -173,6 +189,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
   const [summary, setSummary] = useState<{ xp: number; acc: number; ms: number; stars: number; passed: boolean; rec: Rec } | null>(null);
   const [sound, setSound] = useState(true);
   const [mounted, setMounted] = useState(false);
+  const narrow = useNarrow();
   const checker = useRef<(() => Answer) | null>(null);
   const started = useRef(Date.now());
   const seq = useRef(0);
@@ -547,6 +564,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
         </header>
 
         <main className="lesson-body">
+          {narrow && <MaoLive2D mood="happy" className="lesson-buddy" />}
           <div className="lesson-stage">
             <div className="ex">
               <span className="ex-badge">
@@ -594,7 +612,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
         </main>
 
         <footer className="lesson-foot">
-          <MaoLive2D mood="happy" className="lesson-mao" />
+          {!narrow && <MaoLive2D mood="happy" className="lesson-mao" />}
           <div className="lesson-foot-inner">
             <span className="learn-count">{count}</span>
             <button type="button" className="btn btn-primary btn-lg lesson-go" onClick={begin} autoFocus>
@@ -650,6 +668,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
       </header>
 
       <main className="lesson-body">
+        {narrow && <MaoLive2D mood={mood} className="lesson-buddy" paused={phase === "quit"} />}
         <div className="lesson-stage" key={slot.key}>
           <div className="lesson-stage-top">
             {slot.retry ? <span className="ex-badge ex-badge-retry">Kesalahan sebelumnya</span> : <span />}
@@ -687,7 +706,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
 
       <footer className="lesson-foot" data-result={result ? (result.ok ? "right" : "wrong") : undefined}>
         {/* Ikana berdiri di atas bilah bawah dan bereaksi pada setiap jawaban. */}
-        <MaoLive2D mood={mood} className="lesson-mao" paused={phase === "quit"} />
+        {!narrow && <MaoLive2D mood={mood} className="lesson-mao" paused={phase === "quit"} />}
         <div className="lesson-foot-inner">
           {result ? (
             <div className="lesson-feedback" role="status" aria-live="assertive">

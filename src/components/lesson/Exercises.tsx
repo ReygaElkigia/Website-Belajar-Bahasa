@@ -155,6 +155,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
               type="button"
               className="ex-option"
               aria-pressed={picked === o.id}
+              data-state={locked ? (o.id === item.id ? "right" : picked === o.id ? "wrong" : undefined) : undefined}
               data-struck={struck.has(o.id) || undefined}
               disabled={locked || struck.has(o.id)}
               onClick={() => {
@@ -260,6 +261,7 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
               type="button"
               className="ex-option"
               aria-pressed={picked === i}
+              data-state={locked ? (o.text === d.answer.text ? "right" : picked === i ? "wrong" : undefined) : undefined}
               data-struck={struck.has(i) || undefined}
               disabled={locked || struck.has(i)}
               onClick={() => {

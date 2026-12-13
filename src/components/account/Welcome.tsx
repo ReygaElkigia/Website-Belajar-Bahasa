@@ -8,6 +8,7 @@ import { MaoLive2D } from "@/components/mao/MaoLive2D";
 import { MaoHearts, useHearts } from "@/components/mao/MaoHearts";
 import { AngerMark } from "@/components/companion/MaoRage";
 import { maoSay } from "@/lib/maoVoice";
+import { FeatureSlides, type SiteStats } from "./FeatureSlides";
 import { strokeDetector } from "@/lib/stroke";
 import {
   DEMO,
@@ -38,7 +39,7 @@ const PETLOVE = ["Aku senang sekali! Terus, terus~", "Hehe... kamu pasti jadi mu
 const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 
 /** Halaman awal: Ikana besar yang bisa diajak berinteraksi, dan pilihan masuk. */
-export function Welcome() {
+export function Welcome({ stats }: { stats: SiteStats }) {
   const router = useRouter();
   const s = useAccount();
   const [mood, setMood] = useState<Mood>("wave");
@@ -168,6 +169,8 @@ export function Welcome() {
           <MaoHearts hearts={hearts} />
         </div>
       </div>
+
+      <FeatureSlides stats={stats} />
 
       <div className="welcome-panel">
         <p className="welcome-brand">

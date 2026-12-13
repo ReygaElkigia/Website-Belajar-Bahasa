@@ -9428,3 +9428,101 @@ h3 {
   font-style: italic;
   line-height: 1.2;
 }
+
+/* ---------- Pelajaran di ponsel (sampai 640px) ----------
+   Ikana berdiri kecil di pojok kanan atas soal (.lesson-buddy, lihat
+   LessonRunner), bukan lagi di tengah bilah bawah. Bilah bawah hanya berisi
+   tombol, lembar umpan balik tidak tertutup, dan judul soal memberi ruang. */
+.lesson-buddy {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .lesson-body {
+    position: relative;
+    padding: 8px 14px 24px;
+  }
+
+  .lesson-buddy {
+    position: absolute;
+    top: 0;
+    right: 6px;
+    z-index: 1;
+    display: block;
+    width: 76px;
+    height: 95px;
+    pointer-events: none;
+  }
+
+  .lesson-body:has(.lesson-buddy) .lesson-stage-top,
+  .lesson-body:has(.lesson-buddy) .ex > .ex-title,
+  .lesson-body:has(.lesson-buddy) .ex > div > .ex-title,
+  .lesson-body:has(.lesson-buddy) .learn-sub {
+    padding-right: 74px;
+  }
+
+  /* Petunjuk tetap di kanan, tepat di sebelah Ikana. */
+  .lesson-stage-top {
+    min-height: 34px;
+    margin-bottom: 4px;
+  }
+
+  .ex {
+    gap: 14px;
+  }
+
+  .ex-title {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  /* Bilah bawah: tanpa celah tengah untuk Ikana. */
+  .lesson-foot:not([data-result]) .lesson-foot-inner {
+    column-gap: 12px;
+  }
+
+  .lesson-foot-inner {
+    min-height: 0;
+    padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+  }
+
+  .lesson-foot[data-result] .lesson-feedback > div {
+    padding-right: 0;
+  }
+
+  .lesson-feedback {
+    gap: 10px;
+  }
+
+  .lesson-feedback-title {
+    font-size: 20px;
+  }
+}
+
+/* Setelah diperiksa: jawaban benar hijau, pilihan yang salah merah, sisanya meredup.
+   Sebelumnya pilihan yang salah tetap berwarna "terpilih" dan membingungkan. */
+.ex-option[data-state="right"],
+.ex-option[data-state="right"]:disabled {
+  background: #d7f7e1;
+  border-color: #2fb36b;
+  box-shadow: 0 4px 0 #2fb36b;
+  outline: 3px solid #2fb36b;
+  outline-offset: -1px;
+  color: #10512b;
+  opacity: 1;
+}
+
+.ex-option[data-state="wrong"],
+.ex-option[data-state="wrong"]:disabled {
+  background: #ffe1e6;
+  border-color: #e8476c;
+  box-shadow: 0 4px 0 #e8476c;
+  outline: 3px solid #e8476c;
+  outline-offset: -1px;
+  color: #7a1328;
+  opacity: 1;
+}
+
+.ex-options:has([data-state]) .ex-option:not([data-state]) {
+  opacity: 0.55;
+}

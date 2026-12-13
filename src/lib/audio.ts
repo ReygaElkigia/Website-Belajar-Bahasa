@@ -92,6 +92,15 @@ export interface Bus {
   verb: AudioNode;
   /** Peredam musik sementara. */
   duck: GainNode;
+  /** Peredam suara Ikana selama suara soal diputar. */
+  voiceDuck: GainNode;
+  /** Peredam efek suara selama suara soal diputar. */
+  sfxDuck: GainNode;
+  /**
+   * Suara soal (rekaman penutur asli). Jalur sendiri langsung ke speaker lewat
+   * pembatas puncak: tidak ikut diredam, dan selalu paling jelas.
+   */
+  speech: GainNode;
 }
 
 let bus: Bus | null = null;
@@ -142,9 +151,21 @@ function build(): Bus | null {
   const voice = ctx.createGain();
   const music = ctx.createGain();
   const duck = ctx.createGain();
-  sfx.connect(master);
-  voice.connect(master);
+  const voiceDuck = ctx.createGain();
+  const sfxDuck = ctx.createGain();
+  sfx.connect(sfxDuck).connect(master);
+  voice.connect(voiceDuck).connect(master);
   music.connect(duck).connect(master);
+
+  // Suara soal: dinormalkan per rekaman di speech.ts, lalu pembatas cepat agar tidak pecah.
+  const limiter = ctx.createDynamicsCompressor();
+  limiter.threshold.value = -3;
+  limiter.knee.value = 0;
+  limiter.ratio.value = 20;
+  limiter.attack.value = 0.002;
+  limiter.release.value = 0.12;
+  const speech = ctx.createGain();
+  speech.connect(limiter).connect(ctx.destination);
 
   const conv = ctx.createConvolver();
   conv.buffer = impulse(ctx, 1.6, 2.6);
@@ -158,14 +179,14 @@ function build(): Bus | null {
   duck.connect(musicVerb).connect(verbIn);
   const voiceVerb = ctx.createGain();
   voiceVerb.gain.value = 0.18;
-  voice.connect(voiceVerb).connect(verbIn);
+  voiceDuck.connect(voiceVerb).connect(verbIn);
 
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) void ctx.suspend();
     else void ctx.resume();
   });
 
-  return { ctx, sfx, voice, music, duck, verb: verbIn };
+  return { ctx, sfx, voice, music, duck, verb: verbIn, voiceDuck, sfxDuck, speech };
 }
 
 /**
@@ -244,4 +265,66 @@ export function duckMusic(minMs = 1200, until?: () => boolean) {
     b.duck.gain.setTargetAtTime(1, c.currentTime, 0.5);
   };
   duckTimer = window.setTimeout(check, 300);
+}
+
+/* ---------- Suara soal didahulukan ---------- */
+
+/**
+ * Pelafalan (rekaman atau suara perangkat) dipegang speech.ts; modul ini hanya
+ * tahu apakah sedang berbunyi, agar suara Ikana, musik, dan efek mengalah.
+ */
+let speechCheck: () => boolean = () => false;
+const speechStartSubs = new Set<() => void>();
+
+/** speech.ts mendaftarkan cara memeriksa apakah pelafalan sedang berbunyi. */
+export function registerSpeechCheck(fn: () => boolean) {
+  speechCheck = fn;
+}
+
+/** Apakah suara soal sedang diputar. */
+export function speechActive() {
+  return speechCheck();
+}
+
+/** Dipanggil saat suara soal mulai (mis. untuk memotong seruan Ikana). */
+export function onSpeechStart(cb: () => void) {
+  speechStartSubs.add(cb);
+  return () => {
+    speechStartSubs.delete(cb);
+  };
+}
+
+/** Tingkat lain selama suara soal: musik nyaris senyap, Ikana diam, efek pelan. */
+const DUCK = { music: 0.1, voice: 0, sfx: 0.4 };
+let speechTimer = 0;
+
+/**
+ * Suara soal mulai: redam musik, suara Ikana, dan efek sampai pelafalan selesai
+ * (dicek berkala, paling cepat setelah minMs), lalu kembalikan pelan-pelan.
+ */
+export function speechStarted(minMs = 600) {
+  speechStartSubs.forEach((f) => f());
+  const b = bus;
+  if (!b) return;
+  const c = b.ctx;
+  const to = (g: GainNode, v: number, tc: number) => {
+    g.gain.cancelScheduledValues(c.currentTime);
+    g.gain.setTargetAtTime(v, c.currentTime, tc);
+  };
+  to(b.duck, DUCK.music, 0.05);
+  to(b.voiceDuck, DUCK.voice, 0.03);
+  to(b.sfxDuck, DUCK.sfx, 0.03);
+  window.clearTimeout(speechTimer);
+  window.clearTimeout(duckTimer);
+  const started = performance.now();
+  const check = () => {
+    if (performance.now() - started < minMs || speechCheck()) {
+      speechTimer = window.setTimeout(check, 200);
+      return;
+    }
+    to(b.duck, 1, 0.5);
+    to(b.voiceDuck, 1, 0.15);
+    to(b.sfxDuck, 1, 0.15);
+  };
+  speechTimer = window.setTimeout(check, 200);
 }

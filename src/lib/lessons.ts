@@ -129,20 +129,37 @@ function options(item: Item, pool: Item[], n = 4) {
   return shuffle([item, ...sample(others, n - 1)]);
 }
 
+/** Gambar yang terlihat hampir sama dianggap satu gambar (matahari, fajar, malam). */
+const LOOKALIKE: string[][] = [
+  ["☀", "🌞"],
+  ["🌅", "🌄"],
+  ["🌙", "🌃"],
+];
+
+/**
+ * Kunci pembanding gambar: tanpa warna kulit, pemilih varian, dan penyambung,
+ * jadi 👋 dan 👋🏼, atau 🗺️ dan 🗺, tidak pernah muncul bersama sebagai pilihan.
+ */
+export function picKey(pic: string) {
+  const base = pic.replace(/[\u{1F3FB}-\u{1F3FF}\uFE0F\u200D]/gu, "");
+  const group = LOOKALIKE.findIndex((g) => g.includes(base));
+  return group >= 0 ? `~${group}` : base;
+}
+
 /**
  * Pilihan bergambar: kata dan dua pengecoh yang semuanya punya gambar berbeda.
  * null bila gambarnya kurang, sehingga soal memakai pilihan tulisan biasa.
  */
 function picOptions(item: Item, pool: Item[], near: Item[] = []): Item[] | null {
   if (!item.pic) return null;
-  const used = new Set([item.pic]);
+  const used = new Set([picKey(item.pic)]);
   // Kata yang tulisannya sama (mis. 发现 = temuan dan penemuan) tidak boleh muncul dua kali.
   const words = new Set([item.word]);
   const picked: Item[] = [];
   // Pengecoh dari unit yang sama didahulukan, baru dari unit lain.
   for (const p of [...shuffle(near), ...shuffle(pool)]) {
-    if (!p.pic || used.has(p.pic) || words.has(p.word) || p.id === item.id || p.meaning === item.meaning) continue;
-    used.add(p.pic);
+    if (!p.pic || used.has(picKey(p.pic)) || words.has(p.word) || p.id === item.id || p.meaning === item.meaning) continue;
+    used.add(picKey(p.pic));
     words.add(p.word);
     picked.push(p);
     if (picked.length === 2) return shuffle([item, ...picked]);

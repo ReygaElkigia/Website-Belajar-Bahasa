@@ -27,7 +27,7 @@ export const conceptPictures: Record<string, string> = {
   tuan: "🤵",
   nyonya: "👩‍💼",
   selamattidur: "😴",
-  sampaijumpa: "👋🏼",
+  sampaijumpa: "🔜",
   ulangtahun: "🎂",
 
   // Perkenalan
