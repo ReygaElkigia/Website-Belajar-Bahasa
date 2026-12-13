@@ -37,7 +37,7 @@ function skipAnswer(ex: Exercise) {
     return { ok: false, solution: full, solutionRoman: ex.drill.roman, say: full, note: ex.drill.why };
   }
   if (!("item" in ex)) return { ok: false, solution: "" };
-  const target = ex.type === "word" || (ex.type === "build" && ex.dir === "to-target");
+  const target = ex.type === "word" || ("pics" in ex && !!ex.pics) || (ex.type === "build" && ex.dir === "to-target");
   return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: ex.item.word };
 }
 
