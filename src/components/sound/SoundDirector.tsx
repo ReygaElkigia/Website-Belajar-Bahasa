@@ -27,9 +27,9 @@ const FOCUS = /\/(pelajaran|penempatan)(\/|$)|^\/ujian\/[^/]+/;
 const pick = <T,>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)];
 
 /** Seruan Ikana, kecuali bila Ikana sedang disembunyikan pengunjung. */
-function say(line: MaoLine, delay = 0) {
+function say(line: MaoLine, delay = 0, important = false) {
   if (getTuuSettings().hidden) return 0;
-  return maoSay(line, { delay });
+  return maoSay(line, { delay, important });
 }
 
 /** Efek yang mungkin sudah dibunyikan komponennya sendiri. */
@@ -103,13 +103,13 @@ export function SoundDirector() {
             wrongRun.current = 0;
             if (pct >= 100) {
               soon(() => sfx.done());
-              say(pick<MaoLine>(["yatta", "wah"]), 0.9);
+              say(pick<MaoLine>(["yatta", "wah"]), 0.9, true);
             } else if (pct >= 70) {
               soon(() => sfx.done());
-              say("yay", 0.9);
+              say("yay", 0.9, true);
             } else {
               soon(() => sfx.soft());
-              say(pct >= 40 ? "ganbatte" : "daijoubu", 0.6);
+              say(pct >= 40 ? "ganbatte" : "daijoubu", 0.6, true);
             }
             break;
           }
@@ -140,13 +140,13 @@ export function SoundDirector() {
           if (!sfxRecent(800)) sfx.coin();
         } else if (e.type === "level") {
           window.setTimeout(() => sfx.levelUp(), 500);
-          say("yay", 1.4);
+          say("yay", 1.4, true);
         } else if (e.type === "badge") {
           window.setTimeout(() => sfx.badge(), 900);
-          say("wah", 1.5);
+          say("wah", 1.5, true);
         } else if (e.type === "goal") {
           window.setTimeout(() => sfx.levelUp(), 700);
-          say("yatta", 1.6);
+          say("yatta", 1.6, true);
         }
       }),
     [],
