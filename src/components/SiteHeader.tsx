@@ -7,7 +7,7 @@ import { SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
 import { LangPill } from "./LangPill";
 import { AccountButton } from "./account/AccountButton";
-import { navItems } from "./AppShell";
+import { isBare, navItems } from "./AppShell";
 import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 
 /**
@@ -15,6 +15,8 @@ import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
  * navigasi pindah ke sisi kiri dan statistik ke kolom kanan.
  */
 export function SiteHeader({ langs }: { langs: LangMeta[] }) {
+  const path = usePathname() ?? "/";
+  if (isBare(path)) return null;
   return (
     <header className="site-header">
       <span className="scroll-progress" aria-hidden />
@@ -40,6 +42,7 @@ export function TabBar({ langs }: { langs: LangMeta[] }) {
   const stored = useCurrentLang();
   const valid = (s: string | null) => (s && langs.some((l) => l.slug === s) ? s : null);
   const slug = valid(slugFromPath(path)) ?? valid(stored);
+  if (isBare(path)) return null;
   return (
     <nav className="tabbar" aria-label="Utama (seluler)">
       {navItems(path, slug).map(({ href, label, icon: Icon, on }) => (
