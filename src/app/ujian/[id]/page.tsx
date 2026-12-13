@@ -38,9 +38,9 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
           <nav className="crumbs" aria-label="Lokasi">
             <Link href="/">Beranda</Link>
             <span aria-hidden>/</span>
-            <Link href="/ujian/">Ujian</Link>
-            <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>
+            <span aria-hidden>/</span>
+            <Link href={`/bahasa/${l.slug}/ujian/`}>Ujian</Link>
             <span aria-hidden>/</span>
             <span>{e.name}</span>
           </nav>

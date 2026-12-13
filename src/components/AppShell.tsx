@@ -31,15 +31,21 @@ function useLang(langs: LangMeta[]) {
 
 const MORE_PATHS = ["/video", "/tuu", "/kredit", "/kontak", "/syarat", "/privasi", "/pengembalian-dana"];
 
+/**
+ * Menu utama mengikuti bahasa yang dipilih: Ujian, Latihan, dan Kamus hanya
+ * menampilkan bahasa itu. Tanpa bahasa terpilih, menu membuka daftar semua bahasa.
+ */
 export function navItems(path: string, slug: string | null) {
   const inLang = path.startsWith("/bahasa/");
   const huruf = /^\/bahasa\/[^/]+\/(huruf|kanji)(\/|$)/.test(path);
+  const ujian = /^\/bahasa\/[^/]+\/ujian(\/|$)/.test(path) || path.startsWith("/ujian");
+  const q = slug ? `?bahasa=${slug}` : "";
   return [
-    { href: slug ? `/bahasa/${slug}/jalur/` : "/", label: "Belajar", icon: House, tone: "learn", on: path === "/" || (inLang && !huruf) },
+    { href: slug ? `/bahasa/${slug}/jalur/` : "/", label: "Belajar", icon: House, tone: "learn", on: path === "/" || (inLang && !huruf && !ujian) },
     { href: slug ? `/bahasa/${slug}/huruf/` : "/#bahasa", label: "Huruf", icon: Languages, tone: "script", on: huruf },
-    { href: "/latihan/", label: "Latihan", icon: Layers, tone: "practice", on: path.startsWith("/latihan") },
-    { href: "/ujian/", label: "Ujian", icon: GraduationCap, tone: "exam", on: path.startsWith("/ujian") },
-    { href: "/kamus/", label: "Kamus", icon: BookOpen, tone: "dict", on: path.startsWith("/kamus") },
+    { href: `/latihan/${q}`, label: "Latihan", icon: Layers, tone: "practice", on: path.startsWith("/latihan") },
+    { href: slug ? `/bahasa/${slug}/ujian/` : "/ujian/", label: "Ujian", icon: GraduationCap, tone: "exam", on: ujian },
+    { href: `/kamus/${q}`, label: "Kamus", icon: BookOpen, tone: "dict", on: path.startsWith("/kamus") },
     { href: "/progres/", label: "Progres", icon: ChartColumn, tone: "progress", on: path.startsWith("/progres") },
   ];
 }
