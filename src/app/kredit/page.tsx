@@ -254,6 +254,14 @@ export default function CreditsPage() {
               <li>Nunito oleh Vernon Adams, Cyreal, dan Jacques Le Bailly, SIL Open Font License.</li>
               <li>Ikon Lucide, lisensi ISC.</li>
               <li>
+                Gambar kata bergambar di pelajaran:{" "}
+                <a href="https://github.com/microsoft/fluentui-emoji" target="_blank" rel="noreferrer">
+                  Fluent Emoji
+                </a>{" "}
+                oleh Microsoft, lisensi MIT (Copyright (c) Microsoft Corporation). Gambar 3D hanya diperkecil ke 160 px agar
+                cepat dimuat.
+              </li>
+              <li>
                 Langit pixel art di halaman umum, yang tampil sebelum pengunjung memilih bahasa, dibuat khusus untuk Tutur.
               </li>
               <li>

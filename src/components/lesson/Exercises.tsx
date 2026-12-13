@@ -8,6 +8,7 @@ import { mainForm, speechScore, type Exercise, type Item } from "@/lib/lessons";
 import { GAP } from "@/data/grammarDrills/parse";
 import { Baca } from "@/components/Term";
 import { MaoPortrait } from "@/components/mao/MaoPortrait";
+import { PicImage } from "./PicImage";
 
 export interface Answer {
   ok: boolean;
@@ -168,7 +169,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
               {pics ? (
                 <>
                   <span className="ex-pic" aria-hidden>
-                    {o.pic}
+                    {o.pic && <PicImage pic={o.pic} />}
                   </span>
                   <span className="ex-pic-word">
                     {o.roman && <span className="ex-pic-roman">{o.roman}</span>}
