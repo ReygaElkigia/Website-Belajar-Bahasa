@@ -1341,3 +1341,82 @@ body:has(.welcome) .tuu-peek {
     height: 32px;
   }
 }
+
+/* Ponsel: slide versi tenang. Satu foto diam (tanpa zoom dan mosaik), hanya
+   ikon dan judul, pergantian cukup memudar pelan, tanpa label tempat. Layar
+   kecil sudah penuh oleh Ikana dan kartu masuk; gerak berlapis bikin pusing. */
+@media (max-width: 860px) {
+  .feat {
+    border-width: 2px;
+    box-shadow: 0 3px 0 var(--stroke);
+  }
+  .feat-slide {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    padding: 12px 44px 26px 12px;
+  }
+  .feat-slide,
+  .feat-slide[data-pos="on"],
+  .feat-slide[data-pos="out"] {
+    transition-duration: 700ms;
+    transition-delay: 0s;
+  }
+  .feat-slide[data-pos="out"] {
+    transition:
+      opacity 700ms ease,
+      visibility 0s linear 700ms;
+  }
+  .feat-slide .feat-photo img,
+  .feat-slide .feat-icon,
+  .feat-slide .feat-title,
+  .feat-slide .feat-text,
+  .feat-slide .feat-chips {
+    animation: none !important;
+  }
+  .feat-photo img {
+    transform: none;
+  }
+  .feat-photo::after {
+    background: linear-gradient(90deg, rgb(10 14 28 / 0.82) 0%, rgb(10 14 28 / 0.55) 60%, rgb(10 14 28 / 0.35) 100%);
+  }
+  .feat-place,
+  .feat-text,
+  .feat-chips {
+    display: none;
+  }
+  .feat-icon {
+    width: 36px;
+    height: 36px;
+    border-width: 1.5px;
+    border-radius: 11px;
+    box-shadow: none;
+  }
+  .feat-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  .feat-title {
+    font-size: 15.5px;
+    line-height: 1.25;
+    text-shadow: none;
+  }
+  .feat-nav {
+    right: 6px;
+    bottom: 2px;
+    left: 10px;
+  }
+  .feat-pause {
+    position: absolute;
+    right: 0;
+    bottom: 18px;
+    width: 28px;
+    height: 28px;
+    border-color: rgb(255 255 255 / 0.35);
+  }
+}
+@media (max-width: 860px) and (max-height: 700px) {
+  .feat-slide {
+    padding: 9px 44px 22px 10px;
+  }
+}
