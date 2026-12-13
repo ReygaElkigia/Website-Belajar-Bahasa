@@ -19,6 +19,7 @@ import { type TuuMood } from "../companion/TuuSprite";
 import { MaoLive2D } from "../mao/MaoLive2D";
 import { PremiumLock, usePremiumLocked } from "../account/PremiumGate";
 import { Build, Choice, Gap, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
+import { PicImage } from "./PicImage";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
 export const HINTS_PER_LESSON = 3;
@@ -582,7 +583,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
                     <button type="button" className="learn-card" onClick={() => speak(it.word.split(" / ")[0], lang.tts)}>
                       {it.pic ? (
                         <span className="learn-speak learn-pic" aria-hidden>
-                          {it.pic}
+                          <PicImage pic={it.pic} />
                           <i>
                             <Volume2 size={12} />
                           </i>

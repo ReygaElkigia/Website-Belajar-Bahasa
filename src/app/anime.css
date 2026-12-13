@@ -9547,3 +9547,33 @@ h3 {
     pointer-events: none !important;
   }
 }
+
+/* Gambar kata (PicImage): emoji 3D Fluent seukuran emoji teks di sekitarnya
+   (ikut font-size wadahnya), emoji bawaan sebagai cadangan. */
+.pic-img {
+  display: block;
+  width: 1.15em;
+  height: 1.15em;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.pic-emoji {
+  display: inline-block;
+  line-height: 1;
+}
+.pic-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.04em;
+}
+.pic-group .pic-img {
+  width: 0.8em;
+  height: 0.8em;
+}
+.pic-group .pic-emoji {
+  font-size: 0.7em;
+}
+.ex-pic .pic-img {
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.12));
+}

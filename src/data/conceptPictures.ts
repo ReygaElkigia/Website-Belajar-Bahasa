@@ -1,6 +1,8 @@
 /**
- * Gambar bantu untuk kata di awal latihan (seperti kartu bergambar): emoji
- * bawaan perangkat, jadi tanpa unduhan dan tanpa lisensi tambahan.
+ * Gambar bantu untuk kata di awal latihan (seperti kartu bergambar). Ditulis
+ * sebagai emoji; di layar ditampilkan sebagai gambar 3D Microsoft Fluent Emoji
+ * (lisensi MIT, lihat data/emojiImages.ts dan components/lesson/PicImage.tsx),
+ * dengan emoji bawaan perangkat sebagai cadangan.
  *
  * Hanya kata yang gambarnya jelas dan tidak tertukar dengan kata lain di unit
  * yang sama. Kata abstrak (hari dalam seminggu, kata sambung, istilah tanpa
@@ -32,7 +34,7 @@ export const conceptPictures: Record<string, string> = {
 
   // Perkenalan
   saya: "🙋",
-  teman: "🧑‍🤝‍🧑",
+  teman: "🫂",
   guru: "🧑‍🏫",
   pelajar: "🧑‍🎓",
   negara: "🗺️",
