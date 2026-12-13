@@ -3,6 +3,7 @@
 import { tuu } from "@/lib/companion";
 import { useEffect, useState } from "react";
 import { cachedNative } from "./nativeAudio";
+import { audio, registerSpeechCheck, speechStarted, type Bus } from "./audio";
 
 let cachedVoices: SpeechSynthesisVoice[] = [];
 
@@ -38,7 +39,12 @@ const COMMONS = "https://upload.wikimedia.org/wikipedia/commons/";
 type LangIndex = Record<string, string>;
 const indexCache = new Map<string, LangIndex>();
 const indexPromise = new Map<string, Promise<LangIndex>>();
-let current: HTMLAudioElement | null = null;
+/** Pelafalan yang sedang diputar atau sedang dimuat (rekaman Web Audio atau elemen audio). */
+interface Playing {
+  busy: () => boolean;
+  stop: () => void;
+}
+let current: Playing | null = null;
 /**
  * Naik setiap kali suara dihentikan atau diganti. Pelafalan yang masih menunggu
  * indeks rekaman dimuat hanya diputar bila angkanya belum berubah, agar suara
@@ -94,15 +100,132 @@ function sources(path: string) {
   return /\.(wav|ogg|oga|opus|flac)$/i.test(path) ? [`${COMMONS}transcoded/${path}/${name}.mp3`, COMMONS + path] : [COMMONS + path];
 }
 
+/* ---------- Rekaman lewat Web Audio, dinormalkan ---------- */
+
+/**
+ * Rekaman Lingua Libre direkam di banyak mikrofon berbeda: diukur di peramban,
+ * kerasnya (RMS bagian bersuara) -19 sampai -27 dB, sedangkan suara Ikana -10 dB.
+ * Tiap rekaman dikuatkan ke target yang sama, dibatasi agar puncaknya tidak
+ * pecah (pembatas di audio.ts menangkap sisanya).
+ */
+const TARGET_RMS_DB = -13;
+const MAX_GAIN = 10;
+const clips = new Map<string, Promise<{ buf: AudioBuffer; gain: number } | null>>();
+
+function loudness(buf: AudioBuffer) {
+  const d = buf.getChannelData(0);
+  let peak = 0;
+  for (let i = 0; i < d.length; i++) peak = Math.max(peak, Math.abs(d[i]));
+  if (!peak) return 1;
+  // RMS hanya dari bagian bersuara, agar hening di awal/akhir tidak menipu.
+  let s = 0;
+  let n = 0;
+  const floor = peak * 0.1;
+  for (let i = 0; i < d.length; i++) {
+    const v = d[i];
+    if (Math.abs(v) > floor) {
+      s += v * v;
+      n++;
+    }
+  }
+  const rmsDb = 10 * Math.log10(s / Math.max(1, n));
+  const byRms = Math.pow(10, (TARGET_RMS_DB - rmsDb) / 20);
+  // Puncak boleh sedikit melewati 0 dB: pembatas meredamnya tanpa terdengar pecah.
+  const byPeak = 1.4 / peak;
+  return Math.max(1, Math.min(byRms, byPeak, MAX_GAIN));
+}
+
+function loadClip(ctx: AudioContext, path: string) {
+  let p = clips.get(path);
+  if (!p) {
+    const urls = sources(path);
+    p = (async () => {
+      for (const u of urls) {
+        try {
+          const r = await fetch(u);
+          if (!r.ok) continue;
+          const buf = await ctx.decodeAudioData(await r.arrayBuffer());
+          return { buf, gain: loudness(buf) };
+        } catch {
+          /* coba sumber berikutnya */
+        }
+      }
+      return null;
+    })();
+    p.then((c) => {
+      if (!c) clips.delete(path);
+    });
+    clips.set(path, p);
+    // Simpan paling banyak 120 rekaman di memori.
+    if (clips.size > 120) clips.delete(clips.keys().next().value!);
+  }
+  return p;
+}
+
+function playBuffer(b: Bus, path: string, text: string, lang: string, opts: { slow?: boolean; onEnd?: () => void }) {
+  const mine = generation;
+  // Selama dimuat sudah dihitung "berbunyi", agar seruan Ikana tidak menyela.
+  let stopped = false;
+  const pending: Playing = { busy: () => !stopped, stop: () => (stopped = true) };
+  current = pending;
+  speechStarted();
+  void loadClip(b.ctx, path).then((clip) => {
+    if (stopped || mine !== generation) return;
+    if (!clip) {
+      current = null;
+      speakTts(text, lang, opts);
+      return;
+    }
+    const src = b.ctx.createBufferSource();
+    src.buffer = clip.buf;
+    const g = b.ctx.createGain();
+    g.gain.value = clip.gain;
+    src.connect(g).connect(b.speech);
+    let ended = false;
+    const playing: Playing = {
+      busy: () => !ended,
+      stop: () => {
+        if (ended) return;
+        ended = true;
+        g.gain.setTargetAtTime(0, b.ctx.currentTime, 0.01);
+        try {
+          src.stop(b.ctx.currentTime + 0.05);
+        } catch {
+          /* sudah berhenti */
+        }
+      },
+    };
+    src.onended = () => {
+      const natural = !ended;
+      ended = true;
+      g.disconnect();
+      if (current === playing) current = null;
+      if (natural) opts.onEnd?.();
+    };
+    current = playing;
+    src.start();
+    speechStarted();
+  });
+}
+
 function playPath(path: string, text: string, lang: string, opts: { slow?: boolean; onEnd?: () => void }) {
+  const b = audio();
+  if (b) return playBuffer(b, path, text, lang, opts);
+  playElement(path, text, lang, opts);
+}
+
+/** Cadangan tanpa Web Audio: elemen audio biasa. */
+function playElement(path: string, text: string, lang: string, opts: { slow?: boolean; onEnd?: () => void }) {
   const urls = sources(path);
   const audio = new Audio(urls[0]);
-  current = audio;
+  audio.volume = 1;
+  current = { busy: () => !audio.paused && !audio.ended, stop: () => audio.pause() };
+  const mine = current;
   let attempt = 0;
   let fellBack = false;
   // MP3 gagal: coba berkas asli; semuanya gagal: suara perangkat.
   const fallback = () => {
-    if (fellBack || current !== audio) return;
+    if (fellBack || current !== mine) return;
     attempt++;
     if (attempt < urls.length) {
       audio.src = urls[attempt];
@@ -157,7 +280,7 @@ function ttsText(text: string, lang: string) {
 /** Apakah pelafalan (rekaman atau suara perangkat) sedang diputar. */
 export function isSpeaking() {
   if (typeof window === "undefined") return false;
-  if (current && !current.paused && !current.ended) return true;
+  if (current?.busy()) return true;
   return canSpeak() && window.speechSynthesis.speaking;
 }
 
@@ -169,7 +292,7 @@ export function stopSpeaking() {
 function stopAll() {
   generation++;
   if (current) {
-    current.pause();
+    current.stop();
     current = null;
   }
   if (canSpeak()) window.speechSynthesis.cancel();
@@ -212,14 +335,19 @@ function speakTts(text: string, lang: string, opts: SpeakOpts = {}) {
   const voice = pickVoice(lang);
   if (voice) u.voice = voice;
   u.rate = opts.slow ? 0.6 : 0.9;
+  u.volume = 1;
   if (opts.pitch) u.pitch = opts.pitch;
   if (opts.onEnd) {
     u.onend = opts.onEnd;
     u.onerror = opts.onEnd;
   }
   synth.speak(u);
+  // Suara perangkat tidak bisa dikuatkan; yang lain mengalah selama ia berbunyi.
+  speechStarted(900);
   return true;
 }
+
+if (typeof window !== "undefined") registerSpeechCheck(isSpeaking);
 
 /** Status suara untuk sebuah bahasa: null selama belum diketahui. */
 export function useVoiceStatus(lang: string) {

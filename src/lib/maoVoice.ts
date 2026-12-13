@@ -1,6 +1,6 @@
 "use client";
 
-import { audio, getSound, onUnlock, type Bus } from "./audio";
+import { audio, getSound, onSpeechStart, onUnlock, speechActive, type Bus } from "./audio";
 
 /**
  * Suara Ikana: rekaman suara asli berbahasa Jepang dari あみたろの声素材工房
@@ -156,6 +156,20 @@ function load(ctx: BaseAudioContext, name: string) {
   return p;
 }
 
+/**
+ * Suara soal selalu didahulukan: begitu pelafalan mulai, seruan Ikana yang
+ * sedang berbunyi dipotong halus. Seruan baru menunggu pelafalan selesai.
+ */
+if (typeof window !== "undefined")
+  onSpeechStart(() => {
+    const b = audio();
+    if (b && current) current.stop(b.ctx.currentTime);
+    speaking = null;
+  });
+
+/** Paling lama menunggu suara soal selesai sebelum seruan dibatalkan (ms). */
+const WAIT_SPEECH = 2500;
+
 /** Muat semua rekaman Ikana (sekitar 390 KB) di latar setelah gestur pertama. */
 function preload() {
   const b = audio();
@@ -190,6 +204,8 @@ export function voiceBusyMs() {
 
 function play(b: Bus, clip: Clip, delay: number) {
   const c = b.ctx;
+  // Ditunda lalu ternyata suara soal sudah mulai: jangan menyela.
+  if (speechActive()) return 0;
   const t0 = c.currentTime + delay + 0.02;
   // Ucapan baru memotong ucapan lama.
   current?.stop(t0);
@@ -231,10 +247,20 @@ function play(b: Bus, clip: Clip, delay: number) {
  * awal (perkiraan bila rekamannya belum termuat), atau 0 bila suara Ikana
  * dimatikan / audio belum boleh berbunyi.
  */
-export function maoSay(line: MaoLine, opts: { delay?: number; variant?: number; important?: boolean } = {}): number {
+export function maoSay(
+  line: MaoLine,
+  opts: { delay?: number; variant?: number; important?: boolean; waited?: number } = {},
+): number {
   if (!getSound().voice) return 0;
   const b = audio();
   if (!b) return 0;
+  // Suara soal sedang berbunyi: tunggu sampai selesai, lalu coba sekali lagi.
+  if (speechActive()) {
+    const waited = opts.waited ?? 0;
+    if (waited >= WAIT_SPEECH) return 0;
+    window.setTimeout(() => maoSay(line, { ...opts, delay: 0.15, waited: waited + 200 }), 200);
+    return 0;
+  }
   if (!allowed(line, opts.important)) return 0;
 
   // Pilih rekaman acak, tidak sama dengan yang terakhir untuk seruan ini.
