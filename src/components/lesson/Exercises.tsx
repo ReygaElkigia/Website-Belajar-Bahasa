@@ -344,8 +344,12 @@ export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exer
           {left.map((it) => (
             <li key={it.id}>
               <button type="button" className="ex-tile ex-match-tile" data-state={state(it.id, "l")} disabled={done.includes(it.id)} onClick={() => pick("l", it.id, it)}>
-                <span lang={tts} dir={dir}>
-                  {it.word}
+                <span className="ex-match-word">
+                  <span lang={tts} dir={dir}>
+                    {it.word}
+                  </span>
+                  {/* Romanisasi di bawah huruf non-Latin (hiragana, kanji, hangul, ...). */}
+                  {it.roman && <span className="ex-match-roman">{it.roman}</span>}
                 </span>
               </button>
             </li>

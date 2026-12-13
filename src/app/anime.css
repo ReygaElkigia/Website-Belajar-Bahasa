@@ -9413,3 +9413,18 @@ h3 {
     height: 68px;
   }
 }
+
+/* Pasangkan: romanisasi di bawah kata berhuruf non-Latin */
+.ex-match-word {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+}
+
+.ex-match-roman {
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.2;
+}
