@@ -12,6 +12,7 @@ import { badgeById, levelInfo, PRAISE } from "@/data/gamify";
 import { themeFor } from "@/data/themes";
 import { unitById } from "@/data/curriculum";
 import * as L from "@/data/tuuLines";
+import { langName } from "@/data/langNames";
 import { TuuSprite, type TuuMood } from "./TuuSprite";
 import { MaoLive2D } from "../mao/MaoLive2D";
 import { AngerMark, MaoRage } from "./MaoRage";
@@ -31,8 +32,9 @@ interface Msg {
   id: number;
   text: string;
   mood: TuuMood;
-  /** 0 = obrolan, 1 = reaksi, 2 = penting (tetap tampil di mode tenang) */
-  priority: 0 | 1 | 2;
+  /** 0 = obrolan, 1 = reaksi, 2 = penting (tetap tampil di mode tenang),
+      3 = perisai runtunan, 4 = sertifikat (tampil lebih dulu, perayaan lain mengantre) */
+  priority: Priority;
   ms: number;
   actions?: Action[];
   sticky?: boolean;
@@ -40,9 +42,11 @@ interface Msg {
   peek?: boolean;
 }
 
+type Priority = 0 | 1 | 2 | 3 | 4;
+
 interface SayOpts {
   mood?: TuuMood;
-  priority?: 0 | 1 | 2;
+  priority?: Priority;
   ms?: number;
   actions?: Action[];
   /** Kunci jeda agar kalimat sejenis tidak diulang terlalu sering. */
@@ -215,7 +219,7 @@ export function Companion() {
   const tipIndex = useRef(Math.floor(Math.random() * L.TIPS.length));
 
   const lv = levelInfo(progress.xp);
-  const run = streak(progress.days);
+  const run = streak(progress.days, progress.frozen);
   const ctx = useMemo(() => contextFor(pathname, lv.level, run), [pathname, lv.level, run]);
   ctxRef.current = ctx;
   const accent = ctx.slug ? themeFor(ctx.slug) : null;
@@ -611,6 +615,20 @@ export function Companion() {
         });
       } else if (e.type === "goal") {
         say(L.pick(L.GAME.goal), { mood: "cheer", priority: 2 });
+      } else if (e.type === "shield") {
+        say(L.fill(L.pick(L.GAME.shield), { streak: e.streak }), {
+          mood: "proud",
+          priority: 3,
+          actions: [{ label: "Lihat perisai", href: "/progres/#perisai" }],
+        });
+      } else if (e.type === "shield-used") {
+        say(L.fill(L.pick(L.GAME.shieldUsed), { streak: e.streak }), { mood: "happy", priority: 2 });
+      } else if (e.type === "cert") {
+        say(L.fill(L.pick(L.GAME.cert), { level: e.level, lang: langName(e.lang) }), {
+          mood: "cheer",
+          priority: 4,
+          actions: [{ label: "Lihat sertifikat", href: `/sertifikat/?b=${e.lang}&l=${e.level}` }],
+        });
       }
     });
     return () => {
@@ -757,7 +775,7 @@ export function Companion() {
         });
         return;
       }
-      const r = streak(p.days);
+      const r = streak(p.days, p.frozen);
       if (r > 0 && !studied && new Date().getHours() >= 18 && m.shown.streak !== day) {
         mark("streak");
         say(L.fill(L.pick(L.NUDGE.streak), { n: r }), {

@@ -289,6 +289,9 @@ export const GAME = {
   badge: ["Lencana baru: {badge}! Pasang di dadamu dengan bangga."],
   goal: ["Target harian tercapai! Hari ini kamu menang."],
   half: ["Setengah target hari ini sudah tercapai. Sedikit lagi!"],
+  shield: ["Runtunan {streak} hari! Kamu dapat perisai runtunan. Kalau suatu hari lupa belajar, perisai ini yang menjaga."],
+  shieldUsed: ["Kemarin kamu tidak belajar, tapi tenang: perisai runtunan menyelamatkannya. Runtunanmu masih {streak} hari!"],
+  cert: ["Semua unit {level} bahasa {lang} selesai! Sertifikatmu sudah siap dicetak."],
 };
 
 export const NUDGE = {

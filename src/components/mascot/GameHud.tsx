@@ -11,7 +11,7 @@ export function GameHud() {
   const lv = levelInfo(p.xp);
   const todayXp = p.xpDays[today()] ?? 0;
   const pct = Math.min(100, Math.round((todayXp / p.goal) * 100));
-  const run = streak(p.days);
+  const run = streak(p.days, p.frozen);
   const r = 15;
   const c = 2 * Math.PI * r;
 

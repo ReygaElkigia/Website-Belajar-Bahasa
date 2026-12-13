@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, ChartColumn, Ellipsis, Flame, GraduationCap, Heart, House, Languages, Layers, Play, UserRound, Zap } from "lucide-react";
+import { BookOpen, ChartColumn, Ellipsis, Flame, GraduationCap, Heart, House, Languages, Layers, Play, Shield, UserRound, Zap } from "lucide-react";
 import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 import { heartsNow, MAX_HEARTS, PASS, streak, today, useProgress } from "@/lib/progress";
 import { isPremium, useAccount } from "@/lib/account";
@@ -159,7 +159,7 @@ export function SideRail({ langs }: { langs: LangMeta[] }) {
   if (BARE.some((x) => path.startsWith(x))) return null;
   const todayXp = p.xpDays[today()] ?? 0;
   const goalPct = Math.min(100, Math.round((todayXp / p.goal) * 100));
-  const run = streak(p.days);
+  const run = streak(p.days, p.frozen);
   const hearts = now ? heartsNow(p, now).n : MAX_HEARTS;
   const units = lang ? unitsFor(lang.slug) : [];
   const done = lang ? units.filter((u) => (p.done[lang.slug]?.[u.id] ?? 0) >= PASS).length : 0;
@@ -170,10 +170,22 @@ export function SideRail({ langs }: { langs: LangMeta[] }) {
     <aside className="side-rail" aria-label="Ringkasan belajar">
       <div className="rail-stats">
         <LangPill langs={langs} />
-        <Link href="/progres/" className="rail-stat" data-k="streak" data-on={run > 0 || undefined} title={`Runtunan ${run} hari`}>
+        <Link
+          href="/progres/#perisai"
+          className="rail-stat"
+          data-k="streak"
+          data-on={run > 0 || undefined}
+          title={`Runtunan ${run} hari${p.shields ? `, ${p.shields} perisai runtunan` : ""}`}
+        >
           <Flame size={22} strokeWidth={2.25} aria-hidden />
           <b>{run}</b>
-          <span className="sr-only">hari runtunan</span>
+          <span className="sr-only">hari runtunan{p.shields ? `, ${p.shields} perisai` : ""}</span>
+          {p.shields > 0 && (
+            <span className="rail-shield" aria-hidden>
+              <Shield size={10} strokeWidth={3} />
+              {p.shields}
+            </span>
+          )}
         </Link>
         <Link href="/progres/" className="rail-stat" data-k="xp" title={`${p.xp} XP total`}>
           <Zap size={22} strokeWidth={2.25} aria-hidden />

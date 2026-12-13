@@ -355,6 +355,32 @@
   .rail-stat[data-k="streak"][data-on] {
     color: #e8742f;
   }
+
+  .rail-stat[data-k="streak"] {
+    position: relative;
+  }
+
+  /* Jumlah perisai runtunan, menempel di pojok ikon api. */
+  .rail-shield {
+    position: absolute;
+    top: 3px;
+    left: 22px;
+    display: inline-flex;
+    align-items: center;
+    gap: 1px;
+    padding: 1px 4px 1px 3px;
+    border-radius: 999px;
+    background: #2f7fd8;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1.2;
+    box-shadow: 0 0 0 2px var(--sheet);
+  }
+
+  .rail-shield svg {
+    color: #fff !important;
+  }
   .rail-stat[data-k="streak"][data-on] svg {
     fill: #ffb547;
   }
