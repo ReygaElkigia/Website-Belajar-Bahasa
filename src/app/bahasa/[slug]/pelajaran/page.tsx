@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLanguage, languages, unitPhrases, unitVocab } from "@/data";
 import { unitsFor } from "@/data/curriculum";
+import { pictureFor } from "@/data/conceptPictures";
 import { LessonRunner } from "@/components/lesson/LessonRunner";
 import { Themed } from "@/components/anime/Themed";
 import type { UnitPack } from "@/lib/lessons";
@@ -27,7 +28,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     id: u.id,
     title: u.title,
     level: u.level,
-    words: unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, baca: v.term.baca, meaning: v.meaning, note: v.term.note, kind: "word" as const })),
+    words: unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, baca: v.term.baca, meaning: v.meaning, note: v.term.note, kind: "word" as const, pic: pictureFor(v.id) })),
     phrases: unitPhrases(l, u.id).map((p) => ({ id: p.id, word: p.term.word, roman: p.term.roman, baca: p.term.baca, meaning: p.meaning, note: p.term.note, kind: "phrase" as const })),
   }));
   return (

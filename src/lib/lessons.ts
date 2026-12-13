@@ -17,6 +17,8 @@ export interface Item {
   meaning: string;
   note?: string;
   kind: "word" | "phrase";
+  /** Gambar bantu (emoji) untuk kartu bergambar di awal latihan; lihat data/conceptPictures. */
+  pic?: string;
 }
 
 export interface UnitPack {
@@ -28,8 +30,8 @@ export interface UnitPack {
 }
 
 export type Exercise =
-  | { type: "intro"; item: Item; options: Item[] }
-  | { type: "meaning"; item: Item; options: Item[] }
+  | { type: "intro"; item: Item; options: Item[]; pics?: boolean }
+  | { type: "meaning"; item: Item; options: Item[]; pics?: boolean }
   | { type: "word"; item: Item; options: Item[] }
   | { type: "listen"; item: Item; options: Item[] }
   | { type: "match"; items: Item[] }
@@ -107,6 +109,30 @@ function options(item: Item, pool: Item[], n = 4) {
   return shuffle([item, ...sample(others, n - 1)]);
 }
 
+/**
+ * Pilihan bergambar: kata dan tiga pengecoh yang semuanya punya gambar berbeda.
+ * null bila gambarnya kurang, sehingga soal memakai pilihan tulisan biasa.
+ */
+function picOptions(item: Item, pool: Item[], near: Item[] = []): Item[] | null {
+  if (!item.pic) return null;
+  const used = new Set([item.pic]);
+  const picked: Item[] = [];
+  // Pengecoh dari unit yang sama didahulukan, baru dari unit lain.
+  for (const p of [...shuffle(near), ...shuffle(pool)]) {
+    if (!p.pic || used.has(p.pic) || p.id === item.id || p.meaning === item.meaning || p.word === item.word) continue;
+    used.add(p.pic);
+    picked.push(p);
+    if (picked.length === 3) return shuffle([item, ...picked]);
+  }
+  return null;
+}
+
+/** Soal arti dengan gambar bila bisa, untuk bagian awal latihan. */
+function pictureChoice(type: "intro" | "meaning", item: Item, pool: Item[], near?: Item[]): Exercise {
+  const po = picOptions(item, pool, near);
+  return po ? { type, item, options: po, pics: true } : { type, item, options: options(item, pool) };
+}
+
 /** Bentuk utama kata (sebelum " / "), dipakai untuk suara dan pengetikan. */
 export const mainForm = (w: string) => w.split(" / ")[0].trim();
 
@@ -170,7 +196,8 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     const start = Math.min(wi * WORDS_PER_LESSON, Math.max(0, words.length - WORDS_PER_LESSON));
     const fresh = words.slice(start, start + WORDS_PER_LESSON);
     const review = start > 0 ? sample(words.slice(0, start), 2) : [];
-    for (const w of fresh) ex.push({ type: "intro", item: w, options: options(w, pool) });
+    // Kata baru dikenalkan dengan gambar; soal sesudahnya hanya tulisan.
+    for (const w of fresh) ex.push(pictureChoice("intro", w, pool, words));
     const mix = shuffle([...fresh, ...review]);
     mix.slice(0, 3).forEach((w, i) => ex.push(i % 2 ? { type: "listen", item: w, options: options(w, pool) } : { type: "word", item: w, options: options(w, pool) }));
     ex.push({ type: "match", items: sample([...fresh, ...review], Math.min(5, fresh.length + review.length)) });
@@ -215,7 +242,10 @@ export function buildPractice(items: Item[], locale: string, canSpeak: boolean):
   const ws = sample(items.filter((i) => i.kind === "word"), 8);
   const ps = sample(items.filter((i) => i.kind === "phrase"), 2);
   const ex: Exercise[] = [];
-  ws.slice(0, 3).forEach((w, i) => ex.push(i === 1 ? { type: "listen", item: w, options: options(w, items) } : { type: "meaning", item: w, options: options(w, items) }));
+  // Soal pertama memakai gambar sebagai pemanasan; sisanya tulisan.
+  ws.slice(0, 3).forEach((w, i) =>
+    ex.push(i === 0 ? pictureChoice("meaning", w, items) : i === 1 ? { type: "listen", item: w, options: options(w, items) } : { type: "meaning", item: w, options: options(w, items) }),
+  );
   if (ws.length >= 4) ex.push({ type: "match", items: ws.slice(3, 8) });
   if (ws[0]) ex.push({ type: "type", item: ws[0] });
   for (const p of ps) ex.push(buildExercise(p, "to-id", locale, items.filter((i) => i.kind === "phrase")));

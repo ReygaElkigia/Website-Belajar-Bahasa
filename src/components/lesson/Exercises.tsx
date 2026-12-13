@@ -89,6 +89,8 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
   const [picked, setPicked] = useState<string | null>(null);
   const showWord = ex.type === "word";
   const item = ex.item;
+  // Kartu bergambar di awal latihan: pilihan berupa gambar dengan artinya.
+  const pics = "pics" in ex && !!ex.pics;
   // Urutan pilihan salah yang dicoret oleh petunjuk, ditentukan sekali per soal.
   const wrongOrder = useMemo(() => ex.options.filter((o) => o.id !== item.id).sort(() => Math.random() - 0.5), [ex, item.id]);
   const struck = new Set(wrongOrder.slice(0, hint).map((o) => o.id));
@@ -129,7 +131,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
     <div className="ex">
       {ex.type === "intro" && <span className="ex-badge">Kata baru</span>}
       <h2 className="ex-title">
-        {ex.type === "word" ? `Mana yang berarti “${item.meaning}”?` : ex.type === "listen" ? "Dengarkan, lalu pilih artinya" : "Apa artinya?"}
+        {ex.type === "word" ? `Mana yang berarti “${item.meaning}”?` : ex.type === "listen" ? "Dengarkan, lalu pilih artinya" : pics ? "Pilih gambar yang tepat" : "Apa artinya?"}
       </h2>
       {ex.type === "listen" ? (
         <div className="ex-listen">
@@ -144,7 +146,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
         <TargetText item={item} tts={tts} dir={dir} big={item.kind === "word"} />
       ) : null}
       {hint > 0 && <HintNote>{hint === 1 ? "Satu pilihan yang salah sudah dicoret." : "Dua pilihan yang salah sudah dicoret."}</HintNote>}
-      <ul className={`ex-options${showWord ? " ex-options-target" : ""}`}>
+      <ul className={`ex-options${showWord ? " ex-options-target" : ""}${pics ? " ex-options-pics" : ""}`}>
         {ex.options.map((o, i) => (
           <li key={o.id}>
             <button
@@ -167,6 +169,13 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
                   </span>
                   {o.roman && <span className="ex-roman">{o.roman}</span>}
                 </span>
+              ) : pics ? (
+                <>
+                  <span className="ex-pic" aria-hidden>
+                    {o.pic}
+                  </span>
+                  <span className="ex-option-text">{o.meaning}</span>
+                </>
               ) : (
                 <span className="ex-option-text">{o.meaning}</span>
               )}
