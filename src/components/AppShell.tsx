@@ -128,6 +128,7 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
           </button>
           {more && (
             <div className="side-more-menu panel" id="side-more-menu">
+              <Link href={lang ? `/bahasa/${lang.slug}/game/` : "/#bahasa"}>Mini game</Link>
               <Link href="/video/">Video pilihan</Link>
               <Link href="/tuu/">Kenalan dengan Ikana</Link>
               <Link href="/langganan/">{isPremium(acct) ? "Langganan Premium" : "Coba Premium"}</Link>
