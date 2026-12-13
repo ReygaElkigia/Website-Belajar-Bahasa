@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { useCallback, useEffect, useState } from "react";
 import { Check, RotateCcw, Volume2, X } from "lucide-react";
-import { speak, useVoiceStatus } from "@/lib/speech";
+import { speak, stopSpeaking, useVoiceStatus } from "@/lib/speech";
 import { completeUnit, gainXp } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { CHEER_RIGHT, CHEER_WRONG, PRAISE, XP } from "@/data/gamify";
@@ -99,6 +99,8 @@ export function Quiz({ items, pool, langSlug, langName, tts, dir, unitId, nextHr
   );
 
   const next = useCallback(() => {
+    // Pelafalan jawaban soal ini tidak boleh terdengar di soal berikutnya.
+    stopSpeaking();
     setPicked(null);
     setN((x) => x + 1);
   }, []);

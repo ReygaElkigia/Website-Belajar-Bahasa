@@ -9064,3 +9064,131 @@ h3 {
 .home-hero .hero-mascot .mao-live-canvas {
   filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.25));
 }
+
+/* ---------- Kenali dulu: kartu arti sebelum soal pertama ---------- */
+.lesson-learn .ex-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.learn-sub {
+  margin: 6px 0 0;
+}
+
+.learn-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learn-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition: transform 100ms ease, box-shadow 100ms ease;
+  animation: ex-in 380ms var(--ease) backwards;
+}
+
+.learn-list li:nth-child(2) .learn-card { animation-delay: 40ms; }
+.learn-list li:nth-child(3) .learn-card { animation-delay: 80ms; }
+.learn-list li:nth-child(4) .learn-card { animation-delay: 120ms; }
+.learn-list li:nth-child(n + 5) .learn-card { animation-delay: 160ms; }
+
+.learn-card:hover {
+  transform: translateY(-1px);
+}
+
+.learn-card:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+.learn-card:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.learn-speak {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background: var(--pen);
+  color: #fff;
+}
+
+.learn-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.learn-word {
+  font: 800 clamp(22px, 4vw, 28px)/1.25 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+.learn-phrase {
+  font-size: clamp(17px, 3vw, 20px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.learn-meaning {
+  display: grid;
+  gap: 2px;
+  padding-inline-start: 14px;
+  border-inline-start: 2px dashed color-mix(in srgb, var(--stroke) 30%, transparent);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.learn-meaning small {
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.learn-count {
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .learn-card {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .learn-meaning {
+    grid-column: 2;
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .learn-count {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .learn-card {
+    animation: none;
+  }
+}
