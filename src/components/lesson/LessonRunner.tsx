@@ -5,13 +5,14 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
-import { Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
+import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
+import { Baca } from "@/components/Term";
 import { buildGrammar, buildLesson, buildPractice, buildReview, checkBuild, checkTyped, lessonDefs, type Exercise, type GrammarPack, type Item, type UnitPack } from "@/lib/lessons";
 import { fullSentence } from "@/data/grammarDrills/parse";
 import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
-import { speak } from "@/lib/speech";
+import { speak, stopSpeaking } from "@/lib/speech";
 import { voiceBusyMs } from "@/lib/maoVoice";
 import { PRAISE } from "@/data/gamify";
 import { type TuuMood } from "../companion/TuuSprite";
@@ -40,7 +41,26 @@ function skipAnswer(ex: Exercise) {
   return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: ex.item.word };
 }
 
-type Phase = "play" | "done" | "nohearts" | "quit";
+type Phase = "learn" | "play" | "done" | "nohearts" | "quit";
+
+/** Paling banyak kartu di layar "kenali dulu" sebelum soal pertama. */
+const LEARN_MAX = 12;
+
+/** Kata dan frasa yang muncul di soal, sesuai urutan, tanpa kembar. */
+function itemsToLearn(ex: Exercise[]): Item[] {
+  const seen = new Set<string>();
+  const list: Item[] = [];
+  const add = (it: Item) => {
+    if (seen.has(it.id)) return;
+    seen.add(it.id);
+    list.push(it);
+  };
+  for (const e of ex) {
+    if (e.type === "match") e.items.forEach(add);
+    else if ("item" in e) add(e.item);
+  }
+  return list.slice(0, LEARN_MAX);
+}
 
 interface Slot {
   ex: Exercise;
@@ -139,6 +159,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
     : `/bahasa/${lang.slug}/jalur/`;
 
   const [slots, setSlots] = useState<Slot[]>([]);
+  const [learn, setLearn] = useState<Item[]>([]);
   const [idx, setIdx] = useState(0);
   const [total, setTotal] = useState(1);
   const [solved, setSolved] = useState(0);
@@ -155,6 +176,14 @@ function LessonScreen({ lang, units, grammar }: Props) {
   const checker = useRef<(() => Answer) | null>(null);
   const started = useRef(Date.now());
   const seq = useRef(0);
+  // Pelafalan jawaban yang dijadwalkan setelah seruan Ikana; dibatalkan saat soal berganti.
+  const sayTimer = useRef<number | undefined>(undefined);
+  const hushAnswer = useCallback(() => {
+    window.clearTimeout(sayTimer.current);
+    sayTimer.current = undefined;
+    stopSpeaking();
+  }, []);
+  useEffect(() => hushAnswer, [hushAnswer]);
 
   const hearts = heartsNow(progress);
   const relaxed = progress.relaxed;
@@ -177,6 +206,9 @@ function LessonScreen({ lang, units, grammar }: Props) {
       ex = buildPractice(src, lang.tts, canSpeak);
     } else ex = buildLesson(unit, def.n, allItems.filter((i) => i.kind === "word"), lang.tts, canSpeak);
     setSlots(ex.map((e) => ({ ex: e, key: ++seq.current })));
+    // Latihan tata bahasa sudah punya penjelasan di halaman topiknya; sisanya dikenalkan dulu.
+    const toLearn = grammar ? [] : itemsToLearn(ex);
+    setLearn(toLearn);
     setTotal(ex.length);
     setIdx(0);
     setSolved(0);
@@ -188,7 +220,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
     setSummary(null);
     started.current = Date.now();
     const p = getProgress();
-    setPhase(!practice && !p.relaxed && heartsNow(p).n <= 0 ? "nohearts" : "play");
+    setPhase(!practice && !p.relaxed && heartsNow(p).n <= 0 ? "nohearts" : toLearn.length ? "learn" : "play");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [unit.id, def.n, practice, review, topicId, groupKey]);
 
@@ -269,7 +301,14 @@ function LessonScreen({ lang, units, grammar }: Props) {
         setSlots((ss) => [...ss, { ex: slot.ex, key: ++seq.current, retry: true }]);
       }
       // Pelafalan menunggu seruan Ikana ("Yatta!") selesai agar tidak bertumpuk.
-      if (a.say) window.setTimeout(() => speak(a.say!.split(" / ")[0], lang.tts), Math.max(a.ok ? 150 : 350, voiceBusyMs() + 80));
+      window.clearTimeout(sayTimer.current);
+      if (a.say) {
+        const text = a.say.split(" / ")[0];
+        sayTimer.current = window.setTimeout(() => {
+          sayTimer.current = undefined;
+          speak(text, lang.tts);
+        }, Math.max(a.ok ? 150 : 350, voiceBusyMs() + 80));
+      }
     },
     [slot, combo, practice, review, lang.slug, lang.tts, hint, grammar],
   );
@@ -281,6 +320,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
 
   const next = useCallback(() => {
     const ni = idx + 1;
+    hushAnswer();
     setResult(null);
     setHint(0);
     setReady(false);
@@ -295,11 +335,12 @@ function LessonScreen({ lang, units, grammar }: Props) {
       return;
     }
     setIdx(ni);
-  }, [idx, slots.length, practice, finish, stats]);
+  }, [idx, slots.length, practice, finish, stats, hushAnswer]);
 
   const autoDone = useCallback(
     (a: Answer | "skip") => {
       if (a === "skip") {
+        hushAnswer();
         setSolved((s) => s + 1);
         setResult(null);
         setHint(0);
@@ -310,12 +351,25 @@ function LessonScreen({ lang, units, grammar }: Props) {
       }
       applyAnswer(a);
     },
-    [applyAnswer, idx, slots.length, finish, stats],
+    [applyAnswer, idx, slots.length, finish, stats, hushAnswer],
   );
 
-  // Enter: periksa atau lanjut
+  /** Dari layar "kenali dulu" ke soal pertama. Waktu rekor baru dihitung dari sini. */
+  const begin = useCallback(() => {
+    hushAnswer();
+    started.current = Date.now();
+    setPhase("play");
+  }, [hushAnswer]);
+
+  // Enter: mulai, periksa, atau lanjut
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
+      if (e.key === "Enter" && phase === "learn") {
+        if ((e.target as HTMLElement)?.tagName === "BUTTON" && (e.target as HTMLElement).classList.contains("learn-card")) return;
+        e.preventDefault();
+        begin();
+        return;
+      }
       if (e.key !== "Enter" || phase !== "play") return;
       e.preventDefault();
       if (result) next();
@@ -323,7 +377,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
-  }, [result, next, check, phase]);
+  }, [result, next, check, phase, begin]);
 
   const pct = Math.min(100, Math.round((solved / Math.max(1, total)) * 100));
   const praise = PRAISE[lang.slug];
@@ -460,7 +514,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
               className="btn btn-lg"
               onClick={() => {
                 setRelaxed(true);
-                setPhase("play");
+                setPhase(learn.length ? "learn" : "play");
               }}
             >
               <InfinityIcon size={18} aria-hidden /> Mode santai
@@ -470,6 +524,75 @@ function LessonScreen({ lang, units, grammar }: Props) {
             </Link>
           </div>
         </div>
+      </div>
+    );
+  }
+
+  /* ---------- Kenali dulu: arti kata sebelum soal pertama ---------- */
+  if (phase === "learn") {
+    const heading = review ? "Kata yang pernah salah" : practice ? "Kata yang akan dilatih" : def.n === 4 ? "Ulas dulu sebelum tantangan" : "Kenali dulu artinya";
+    const where = review ? "Ulangan kesalahan" : practice ? "Latihan isi hati" : `${def.title}, ${unit.title.toLowerCase()}`;
+    const words = learn.filter((i) => i.kind === "word").length;
+    const phrases = learn.length - words;
+    const count = [words && `${words} kata`, phrases && `${phrases} frasa`].filter(Boolean).join(" dan ");
+    return (
+      <div className="lesson lesson-learn">
+        <header className="lesson-top">
+          <button type="button" className="icon-btn" onClick={leave} aria-label="Keluar dari pelajaran">
+            <X size={24} />
+          </button>
+          <div className="lesson-bar" role="progressbar" aria-valuenow={0} aria-valuemin={0} aria-valuemax={100} aria-label="Progres pelajaran">
+            <i style={{ width: "4%" }} />
+          </div>
+        </header>
+
+        <main className="lesson-body">
+          <div className="lesson-stage">
+            <div className="ex">
+              <span className="ex-badge">
+                <BookOpen size={12} aria-hidden /> Materi
+              </span>
+              <div>
+                <h2 className="ex-title">{heading}</h2>
+                <p className="muted learn-sub">
+                  {where}. Ketuk kartu untuk mendengar pelafalannya, lalu mulai latihan kalau sudah siap.
+                </p>
+              </div>
+              <ul className="learn-list">
+                {learn.map((it) => (
+                  <li key={it.id}>
+                    <button type="button" className="learn-card" onClick={() => speak(it.word.split(" / ")[0], lang.tts)}>
+                      <span className="learn-speak" aria-hidden>
+                        <Volume2 size={20} />
+                      </span>
+                      <span className="learn-text">
+                        <span className={it.kind === "word" ? "learn-word" : "learn-phrase"} lang={lang.tts} dir={lang.dir}>
+                          {it.word}
+                        </span>
+                        {it.roman && <span className="ex-roman">{it.roman}</span>}
+                        {it.baca && <Baca text={it.baca} className="ex-baca" />}
+                      </span>
+                      <span className="learn-meaning">
+                        {it.meaning}
+                        {it.note && <small>{it.note}</small>}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </main>
+
+        <footer className="lesson-foot">
+          <MaoLive2D mood="happy" className="lesson-mao" />
+          <div className="lesson-foot-inner">
+            <span className="learn-count">{count}</span>
+            <button type="button" className="btn btn-primary btn-lg lesson-go" onClick={begin} autoFocus>
+              Mulai latihan
+            </button>
+          </div>
+        </footer>
       </div>
     );
   }

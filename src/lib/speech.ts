@@ -39,6 +39,12 @@ type LangIndex = Record<string, string>;
 const indexCache = new Map<string, LangIndex>();
 const indexPromise = new Map<string, Promise<LangIndex>>();
 let current: HTMLAudioElement | null = null;
+/**
+ * Naik setiap kali suara dihentikan atau diganti. Pelafalan yang masih menunggu
+ * indeks rekaman dimuat hanya diputar bila angkanya belum berubah, agar suara
+ * soal sebelumnya tidak menyusul ke soal berikutnya.
+ */
+let generation = 0;
 
 /**
  * Indeks rekaman penutur asli per bahasa (public/audio/<kode>.json, dibuat oleh
@@ -161,6 +167,7 @@ export function stopSpeaking() {
 }
 
 function stopAll() {
+  generation++;
   if (current) {
     current.pause();
     current = null;
@@ -175,9 +182,11 @@ function stopAll() {
 export function speak(text: string, lang: string, opts: SpeakOpts = {}) {
   if (typeof window === "undefined") return false;
   stopAll();
+  const mine = generation;
   tuu({ type: "listen" });
   if (opts.slow) return speakTts(text, lang, opts);
   const run = (idx: LangIndex) => {
+    if (mine !== generation) return;
     // Urutan: indeks bawaan situs, lalu temuan peramban (Lingua Libre), lalu suara perangkat.
     const path = idx[text] ?? cachedNative(lang, text)?.url;
     if (path) playPath(path, text, lang, opts);
