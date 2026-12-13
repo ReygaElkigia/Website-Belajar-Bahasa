@@ -1,6 +1,6 @@
 # Kata bahasa Hindi yang belum punya rekaman
 
-360 kata, diurutkan dari unit A1. Dibuat oleh `scripts/audio/missing-words.mjs` dari kosakata Tutur dan `src/data/audio-credits.json`; jangan disunting manual.
+508 kata, diurutkan dari unit A1. Dibuat oleh `scripts/audio/missing-words.mjs` dari kosakata Tutur dan `src/data/audio-credits.json`; jangan disunting manual.
 
 Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons `Commons:Lingua Libre/List/hin/Tutur`.
 
@@ -240,6 +240,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # कार्य अनुभव
 # आवेदन करना
 # इस्तीफ़ा देना
+# वरिष्ठ अधिकारी
+# कर्मचारी
+# कंपनी
+# रिक्ति
+# अवकाश
+# पदोन्नति
+# ओवरटाइम
+# कौशल
+# नियुक्त करना
+# बर्ख़ास्त करना
 # समाचार
 # डेटा
 # निजता
@@ -249,6 +259,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # कृत्रिम बुद्धिमत्ता
 # डाउनलोड करना
 # फैलाना
+# पत्रकार
+# समाचार पत्र
+# सोशल मीडिया
+# वेबसाइट
+# फ़र्ज़ी ख़बर
+# फ़ॉलोअर
+# एल्गोरिदम
+# प्रसारण
+# अपलोड करना
+# सदस्यता लेना
 # प्रदूषण
 # जलवायु परिवर्तन
 # नवीकरणीय ऊर्जा
@@ -259,6 +279,13 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # पुनर्चक्रण करना
 # बचाना
 # रक्षा करना
+# वैश्विक तापमान वृद्धि
+# कार्बन उत्सर्जन
+# वनों की कटाई
+# वन्यजीव
+# प्राकृतिक संसाधन
+# प्रदूषित करना
+# कम करना
 # परंतु
 # इसलिए
 # इसके अलावा
@@ -268,6 +295,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # निष्कर्ष
 # दृष्टिकोण
 # साबित करना
+# उदाहरण के लिए
+# जिससे
+# दूसरे शब्दों में
+# संक्षेप में
+# तर्क
+# तथ्य
+# गुण
+# कमी
+# बहस करना
+# राज़ी करना
 # निवेश
 # मुद्रास्फीति
 # संकट
@@ -275,6 +312,17 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # कर
 # रणनीति
 # प्रतिस्पर्धा
+# क़र्ज़
+# ऋण
+== 301-400 ==
+# ब्याज दर
+# शेयर
+# बेरोज़गारी
+# बजट
+# निर्यात
+# आयात
+# आय
+# पूँजी
 # शोध
 # परिकल्पना
 # विश्लेषण
@@ -284,10 +332,28 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # पद्धति
 # निष्कर्ष निकालना
 # उद्धृत करना
+# वैज्ञानिक
+# प्रयोगशाला
+# शोध पत्रिका
+# चर
+# नमूना
+# शोध प्रबंध
+# सांख्यिकी
+# खोज
+# अवलोकन करना
+# मापना
 # मानवाधिकार
 # भ्रष्टाचार
 # नागरिक
 # सुधार
+# न्यायाधीश
+# वकील
+# मंत्री
+# राष्ट्रपति
+# संविधान
+# राजनीतिक दल
+# उल्लंघन करना
+# मुक़दमा करना
 # कलाकृति
 # प्रदर्शनी
 # परंपरा
@@ -297,6 +363,13 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # प्रेरणा
 # विविधता
 # व्यक्त करना
+# कलाकार
+# मूर्ति
+# रंगमंच
+# उत्सव
+# रीति-रिवाज
+# समारोह
+# रचना करना
 # निदान
 # लक्षण
 # नुस्ख़ा
@@ -307,6 +380,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # एलर्जी
 # टीका
 # स्वास्थ्य लाभ
+# विशेषज्ञ डॉक्टर
+# संक्रमण
+# रक्तचाप
+# इंजेक्शन
+# दुष्प्रभाव
+# ख़ुराक
+# अस्पताल में भर्ती
+# जाँच
+# दीर्घकालिक
+# दवा लिखना
 # सॉफ़्टवेयर
 # डेटाबेस
 # नेटवर्क
@@ -314,19 +397,37 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # पासवर्ड
 # सर्वर
 # अपडेट
-== 301-360 ==
 # बैकअप
 # क्लाउड कंप्यूटिंग
 # प्रोग्रामिंग करना
+# हार्डवेयर
+# कोड
+# एन्क्रिप्शन
+# हैकर
+# कंप्यूटर वायरस
+# इंटरफ़ेस
+# उपयोगकर्ता
+# कनेक्शन
+# इंस्टॉल करना
+# लॉग इन करना
 # मेहमान
 # रिसेप्शनिस्ट
 # सुविधाएँ
 # शिकायत
 # यात्रा कार्यक्रम
+== 401-500 ==
 # टूर गाइड
 # टूर पैकेज
 # रद्दीकरण
 # ख़ाली कमरा
+# पर्यटन स्थल
+# रूम सर्विस
+# ट्रैवल एजेंसी
+# दौरा
+# पीक सीज़न
+# धनवापसी
+# सेवा करना
+# स्वागत करना
 # ग्राहक
 # उत्पाद
 # बिक्री
@@ -337,6 +438,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # लक्ष्य
 # प्रस्तुति
 # बाज़ार हिस्सेदारी
+# विज्ञापन अभियान
+# उपभोक्ता
+# प्रतिस्पर्धी
+# सर्वेक्षण
+# गुणवत्ता
+# वारंटी
+# लोगो
+# आपूर्ति
+# माँग
+# लॉन्च करना
 # चेतना
 # न्याय
 # पहचान
@@ -346,6 +457,15 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # पूर्वाग्रह
 # विवेक
 # अस्तित्व
+# ख़ुशी
+# सदाचार
+# भाग्य
+# गरिमा
+# अनिश्चितता
+# समानता
+# मानवता
+# सौंदर्य
+# स्वतंत्र इच्छा
 # के संबंध में
 # महोदय
 # भवदीय
@@ -356,6 +476,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # प्रस्ताव रखना
 # समझौता
 # प्रतिनिधिमंडल
+# सधन्यवाद
+# एतद्द्वारा
+# माननीय
+# आपका विश्वासी
+# कार्यवृत्त
+# कार्यसूची
+# आवेदन
+# आधिकारिक बयान
+# स्वीकृति देना
+# प्रेषित करना
 # ज़ोर देना
 # संकेत करना
 # स्वीकार करना
@@ -366,7 +496,17 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # विडंबना
 # वाक्पटुता
 # निहितार्थ
-# मुहावरा
+# व्याख्या करना
+# आलोचना करना
+# सारांश देना
+# आधार वाक्य
+# अंतर्विरोध
+# अस्पष्टता
+# आख्यान
+# दावा
+# व्यक्तिपरक
+# वस्तुनिष्ठ
+# लाक्षणिक प्रयोग
 # उपमा
 # व्यंग्य
 # सूक्ति
@@ -375,6 +515,16 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 # शाब्दिक
 # निहित
 # स्पष्ट
+# रूपक
+== 501-508 ==
+# प्रतीक
+# मुहावरा
+# पहेली
+# शब्दों का खेल
+# संकेतार्थ
+# परीकथा
+# नीतिकथा
+# काव्यात्मक
 ```
 
 | No | Unit | Arti | Kata | Romanisasi |
@@ -605,137 +755,285 @@ Cara merekam ada di [README](README.md). Salin blok di bawah ke halaman Commons 
 | 224 | B2 Karier dan dunia kerja | pengalaman kerja | कार्य अनुभव | kārya anubhav |
 | 225 | B2 Karier dan dunia kerja | melamar (pekerjaan) | आवेदन करना | āvedan karnā |
 | 226 | B2 Karier dan dunia kerja | mengundurkan diri | इस्तीफ़ा देना | istīfā denā |
-| 227 | B2 Media dan teknologi | berita | समाचार | samācār |
-| 228 | B2 Media dan teknologi | data | डेटा | ḍeṭā |
-| 229 | B2 Media dan teknologi | privasi | निजता | nijtā |
-| 230 | B2 Media dan teknologi | aplikasi | ऐप | aip |
-| 231 | B2 Media dan teknologi | iklan | विज्ञापन | vijñāpan |
-| 232 | B2 Media dan teknologi | sumber (informasi) | स्रोत | srot |
-| 233 | B2 Media dan teknologi | kecerdasan buatan | कृत्रिम बुद्धिमत्ता | kṛtrim buddhimattā |
-| 234 | B2 Media dan teknologi | mengunduh | डाउनलोड करना | ḍāunloḍ karnā |
-| 235 | B2 Media dan teknologi | menyebarkan | फैलाना | phailānā |
-| 236 | B2 Lingkungan dan masyarakat | polusi | प्रदूषण | pradūṣaṇ |
-| 237 | B2 Lingkungan dan masyarakat | perubahan iklim | जलवायु परिवर्तन | jalvāyu parivartan |
-| 238 | B2 Lingkungan dan masyarakat | energi terbarukan | नवीकरणीय ऊर्जा | navīkaraṇīya ūrjā |
-| 239 | B2 Lingkungan dan masyarakat | sampah | कचरा | kacrā |
-| 240 | B2 Lingkungan dan masyarakat | penduduk | जनसंख्या | jansaṅkhyā |
-| 241 | B2 Lingkungan dan masyarakat | kebijakan | नीति | nīti |
-| 242 | B2 Lingkungan dan masyarakat | sukarelawan | स्वयंसेवक | svayaṃsevak |
-| 243 | B2 Lingkungan dan masyarakat | mendaur ulang | पुनर्चक्रण करना | punarcakraṇ karnā |
-| 244 | B2 Lingkungan dan masyarakat | menghemat | बचाना | bacānā |
-| 245 | B2 Lingkungan dan masyarakat | melindungi | रक्षा करना | rakṣā karnā |
-| 246 | B2 Diskusi dan argumen | namun | परंतु | parantu |
-| 247 | B2 Diskusi dan argumen | oleh karena itu | इसलिए | islie |
-| 248 | B2 Diskusi dan argumen | selain itu | इसके अलावा | iske alāvā |
-| 249 | B2 Diskusi dan argumen | meskipun | हालाँकि | hālāṃki |
-| 250 | B2 Diskusi dan argumen | menurut saya | मेरे विचार में | mere vicār meṃ |
-| 251 | B2 Diskusi dan argumen | sebaliknya | इसके विपरीत | iske viparīt |
-| 252 | B2 Diskusi dan argumen | kesimpulan | निष्कर्ष | niṣkarṣ |
-| 253 | B2 Diskusi dan argumen | sudut pandang | दृष्टिकोण | dṛṣṭikoṇ |
-| 254 | B2 Diskusi dan argumen | membuktikan | साबित करना | sābit karnā |
-| 255 | C1 Ekonomi dan bisnis | investasi | निवेश | niveś |
-| 256 | C1 Ekonomi dan bisnis | inflasi | मुद्रास्फीति | mudrāsphīti |
-| 257 | C1 Ekonomi dan bisnis | krisis | संकट | saṅkaṭ |
-| 258 | C1 Ekonomi dan bisnis | keuntungan | लाभ | lābh |
-| 259 | C1 Ekonomi dan bisnis | pajak | कर | kar |
-| 260 | C1 Ekonomi dan bisnis | strategi | रणनीति | raṇnīti |
-| 261 | C1 Ekonomi dan bisnis | persaingan | प्रतिस्पर्धा | pratispardhā |
-| 262 | C1 Sains dan dunia akademik | penelitian | शोध | śodh |
-| 263 | C1 Sains dan dunia akademik | hipotesis | परिकल्पना | parikalpanā |
-| 264 | C1 Sains dan dunia akademik | analisis | विश्लेषण | viśleṣaṇ |
-| 265 | C1 Sains dan dunia akademik | bukti | प्रमाण | pramāṇ |
-| 266 | C1 Sains dan dunia akademik | teori | सिद्धांत | siddhānt |
-| 267 | C1 Sains dan dunia akademik | percobaan | प्रयोग | prayog |
-| 268 | C1 Sains dan dunia akademik | metode | पद्धति | paddhati |
-| 269 | C1 Sains dan dunia akademik | menyimpulkan | निष्कर्ष निकालना | niṣkarṣ nikālnā |
-| 270 | C1 Sains dan dunia akademik | mengutip | उद्धृत करना | uddhṛt karnā |
-| 271 | C1 Politik dan hukum | hak asasi manusia | मानवाधिकार | mānavādhikār |
-| 272 | C1 Politik dan hukum | korupsi | भ्रष्टाचार | bhraṣṭācār |
-| 273 | C1 Politik dan hukum | warga negara | नागरिक | nāgrik |
-| 274 | C1 Politik dan hukum | reformasi | सुधार | sudhār |
-| 275 | C1 Seni dan budaya | karya seni | कलाकृति | kalākṛti |
-| 276 | C1 Seni dan budaya | pameran | प्रदर्शनी | pradarśanī |
-| 277 | C1 Seni dan budaya | tradisi | परंपरा | paramparā |
-| 278 | C1 Seni dan budaya | warisan budaya | सांस्कृतिक विरासत | sāṃskṛtik virāsat |
-| 279 | C1 Seni dan budaya | penonton | दर्शक | darśak |
-| 280 | C1 Seni dan budaya | kritikus | आलोचक | ālocak |
-| 281 | C1 Seni dan budaya | inspirasi | प्रेरणा | preraṇā |
-| 282 | C1 Seni dan budaya | keberagaman | विविधता | vividhtā |
-| 283 | C1 Seni dan budaya | mengekspresikan | व्यक्त करना | vyakt karnā |
-| 284 | C1 Kedokteran dan kesehatan profesional | diagnosis | निदान | nidān |
-| 285 | C1 Kedokteran dan kesehatan profesional | gejala | लक्षण | lakṣaṇ |
-| 286 | C1 Kedokteran dan kesehatan profesional | resep (dokter) | नुस्ख़ा | nuskhā |
-| 287 | C1 Kedokteran dan kesehatan profesional | operasi (bedah) | ऑपरेशन | ŏpareśan |
-| 288 | C1 Kedokteran dan kesehatan profesional | pasien | मरीज़ | marīz |
-| 289 | C1 Kedokteran dan kesehatan profesional | perawat | नर्स | nars |
-| 290 | C1 Kedokteran dan kesehatan profesional | gawat darurat | आपातकाल | āpātkāl |
-| 291 | C1 Kedokteran dan kesehatan profesional | alergi | एलर्जी | elarjī |
-| 292 | C1 Kedokteran dan kesehatan profesional | vaksin | टीका | ṭīkā |
-| 293 | C1 Kedokteran dan kesehatan profesional | pemulihan | स्वास्थ्य लाभ | svāsthya lābh |
-| 294 | C1 Teknologi informasi | perangkat lunak | सॉफ़्टवेयर | sŏfṭveyar |
-| 295 | C1 Teknologi informasi | basis data | डेटाबेस | ḍeṭābes |
-| 296 | C1 Teknologi informasi | jaringan (komputer) | नेटवर्क | neṭvark |
-| 297 | C1 Teknologi informasi | keamanan siber | साइबर सुरक्षा | sāibar surakṣā |
-| 298 | C1 Teknologi informasi | kata sandi | पासवर्ड | pāsvarḍ |
-| 299 | C1 Teknologi informasi | server | सर्वर | sarvar |
-| 300 | C1 Teknologi informasi | pembaruan (update) | अपडेट | apḍeṭ |
-| 301 | C1 Teknologi informasi | cadangan data (backup) | बैकअप | baikap |
-| 302 | C1 Teknologi informasi | komputasi awan | क्लाउड कंप्यूटिंग | klāuḍ kampyūṭiṅg |
-| 303 | C1 Teknologi informasi | memprogram | प्रोग्रामिंग करना | progrāmiṅg karnā |
-| 304 | C1 Pariwisata dan perhotelan | tamu (hotel) | मेहमान | mehmān |
-| 305 | C1 Pariwisata dan perhotelan | resepsionis | रिसेप्शनिस्ट | risepśanisṭ |
-| 306 | C1 Pariwisata dan perhotelan | fasilitas | सुविधाएँ | suvidhāeṃ |
-| 307 | C1 Pariwisata dan perhotelan | keluhan | शिकायत | śikāyat |
-| 308 | C1 Pariwisata dan perhotelan | rencana perjalanan | यात्रा कार्यक्रम | yātrā kāryakram |
-| 309 | C1 Pariwisata dan perhotelan | pemandu wisata | टूर गाइड | ṭūr gāiḍ |
-| 310 | C1 Pariwisata dan perhotelan | paket wisata | टूर पैकेज | ṭūr paikej |
-| 311 | C1 Pariwisata dan perhotelan | pembatalan | रद्दीकरण | raddīkaraṇ |
-| 312 | C1 Pariwisata dan perhotelan | kamar kosong | ख़ाली कमरा | khālī kamrā |
-| 313 | C1 Pemasaran dan penjualan | pelanggan | ग्राहक | grāhak |
-| 314 | C1 Pemasaran dan penjualan | produk | उत्पाद | utpād |
-| 315 | C1 Pemasaran dan penjualan | penjualan | बिक्री | bikrī |
-| 316 | C1 Pemasaran dan penjualan | merek | ब्रांड | brāṇḍ |
-| 317 | C1 Pemasaran dan penjualan | promosi | प्रचार | pracār |
-| 318 | C1 Pemasaran dan penjualan | faktur | बिल | bil |
-| 319 | C1 Pemasaran dan penjualan | pengiriman | डिलीवरी | ḍilīvarī |
-| 320 | C1 Pemasaran dan penjualan | target | लक्ष्य | lakṣya |
-| 321 | C1 Pemasaran dan penjualan | presentasi | प्रस्तुति | prastuti |
-| 322 | C1 Pemasaran dan penjualan | pangsa pasar | बाज़ार हिस्सेदारी | bāzār hissedārī |
-| 323 | C2 Gagasan abstrak | kesadaran | चेतना | cetnā |
-| 324 | C2 Gagasan abstrak | keadilan | न्याय | nyāy |
-| 325 | C2 Gagasan abstrak | identitas | पहचान | pahcān |
-| 326 | C2 Gagasan abstrak | nilai (moral) | मूल्य | mūlya |
-| 327 | C2 Gagasan abstrak | etika | नैतिकता | naitiktā |
-| 328 | C2 Gagasan abstrak | paradoks | विरोधाभास | virodhābhās |
-| 329 | C2 Gagasan abstrak | prasangka | पूर्वाग्रह | pūrvāgrah |
-| 330 | C2 Gagasan abstrak | kebijaksanaan | विवेक | vivek |
-| 331 | C2 Gagasan abstrak | keberadaan (eksistensi) | अस्तित्व | astitva |
-| 332 | C2 Bahasa formal dan surat resmi | sehubungan dengan | के संबंध में | ke sambandh meṃ |
-| 333 | C2 Bahasa formal dan surat resmi | dengan hormat | महोदय | mahoday |
-| 334 | C2 Bahasa formal dan surat resmi | demikian (penutup surat) | भवदीय | bhavdīya |
-| 335 | C2 Bahasa formal dan surat resmi | terlampir | संलग्न | saṃlagn |
-| 336 | C2 Bahasa formal dan surat resmi | sesuai dengan | के अनुसार | ke anusār |
-| 337 | C2 Bahasa formal dan surat resmi | mempertimbangkan | विचार करना | vicār karnā |
-| 338 | C2 Bahasa formal dan surat resmi | menindaklanjuti | आगे की कार्रवाई करना | āge kī kārravāī karnā |
-| 339 | C2 Bahasa formal dan surat resmi | mengusulkan | प्रस्ताव रखना | prastāv rakhnā |
-| 340 | C2 Bahasa formal dan surat resmi | kesepakatan | समझौता | samjhautā |
-| 341 | C2 Bahasa formal dan surat resmi | delegasi | प्रतिनिधिमंडल | pratinidhimaṇḍal |
-| 342 | C2 Wacana dan retorika | menegaskan | ज़ोर देना | zor denā |
-| 343 | C2 Wacana dan retorika | menyiratkan | संकेत करना | saṅket karnā |
-| 344 | C2 Wacana dan retorika | mengakui | स्वीकार करना | svīkār karnā |
-| 345 | C2 Wacana dan retorika | membantah | खंडन करना | khaṇḍan karnā |
-| 346 | C2 Wacana dan retorika | menyoroti | उजागर करना | ujāgar karnā |
-| 347 | C2 Wacana dan retorika | konteks | संदर्भ | sandarbh |
-| 348 | C2 Wacana dan retorika | nuansa | बारीकी | bārīkī |
-| 349 | C2 Wacana dan retorika | ironi | विडंबना | viḍambanā |
-| 350 | C2 Wacana dan retorika | retorika | वाक्पटुता | vākpaṭutā |
-| 351 | C2 Wacana dan retorika | implikasi | निहितार्थ | nihitārth |
-| 352 | C2 Peribahasa dan kiasan | kiasan | मुहावरा | muhāvrā |
-| 353 | C2 Peribahasa dan kiasan | perumpamaan | उपमा | upmā |
-| 354 | C2 Peribahasa dan kiasan | sindiran | व्यंग्य | vyaṅgya |
-| 355 | C2 Peribahasa dan kiasan | pepatah | सूक्ति | sūkti |
-| 356 | C2 Peribahasa dan kiasan | gaya bahasa | अलंकार | alaṅkār |
-| 357 | C2 Peribahasa dan kiasan | pesan moral | सीख | sīkh |
-| 358 | C2 Peribahasa dan kiasan | harfiah | शाब्दिक | śābdik |
-| 359 | C2 Peribahasa dan kiasan | tersirat | निहित | nihit |
-| 360 | C2 Peribahasa dan kiasan | tersurat | स्पष्ट | spaṣṭ |
+| 227 | B2 Karier dan dunia kerja | atasan | वरिष्ठ अधिकारी | variṣṭh adhikārī |
+| 228 | B2 Karier dan dunia kerja | karyawan | कर्मचारी | karmachārī |
+| 229 | B2 Karier dan dunia kerja | perusahaan | कंपनी | kampanī |
+| 230 | B2 Karier dan dunia kerja | lowongan kerja | रिक्ति | rikti |
+| 231 | B2 Karier dan dunia kerja | cuti | अवकाश | avkāsh |
+| 232 | B2 Karier dan dunia kerja | kenaikan jabatan | पदोन्नति | padonnati |
+| 233 | B2 Karier dan dunia kerja | lembur | ओवरटाइम | ovarṭāim |
+| 234 | B2 Karier dan dunia kerja | keterampilan | कौशल | kaushal |
+| 235 | B2 Karier dan dunia kerja | mempekerjakan | नियुक्त करना | niyukt karnā |
+| 236 | B2 Karier dan dunia kerja | memecat | बर्ख़ास्त करना | barkhāst karnā |
+| 237 | B2 Media dan teknologi | berita | समाचार | samācār |
+| 238 | B2 Media dan teknologi | data | डेटा | ḍeṭā |
+| 239 | B2 Media dan teknologi | privasi | निजता | nijtā |
+| 240 | B2 Media dan teknologi | aplikasi | ऐप | aip |
+| 241 | B2 Media dan teknologi | iklan | विज्ञापन | vijñāpan |
+| 242 | B2 Media dan teknologi | sumber (informasi) | स्रोत | srot |
+| 243 | B2 Media dan teknologi | kecerdasan buatan | कृत्रिम बुद्धिमत्ता | kṛtrim buddhimattā |
+| 244 | B2 Media dan teknologi | mengunduh | डाउनलोड करना | ḍāunloḍ karnā |
+| 245 | B2 Media dan teknologi | menyebarkan | फैलाना | phailānā |
+| 246 | B2 Media dan teknologi | wartawan | पत्रकार | patrakār |
+| 247 | B2 Media dan teknologi | surat kabar | समाचार पत्र | samāchār patra |
+| 248 | B2 Media dan teknologi | media sosial | सोशल मीडिया | soshal mīḍiyā |
+| 249 | B2 Media dan teknologi | situs web | वेबसाइट | vebsāiṭ |
+| 250 | B2 Media dan teknologi | berita bohong (hoaks) | फ़र्ज़ी ख़बर | farzī khabar |
+| 251 | B2 Media dan teknologi | pengikut (di media sosial) | फ़ॉलोअर | fŏloar |
+| 252 | B2 Media dan teknologi | algoritma | एल्गोरिदम | elgoridam |
+| 253 | B2 Media dan teknologi | siaran | प्रसारण | prasāraṇ |
+| 254 | B2 Media dan teknologi | mengunggah | अपलोड करना | aploḍ karnā |
+| 255 | B2 Media dan teknologi | berlangganan | सदस्यता लेना | sadasyatā lenā |
+| 256 | B2 Lingkungan dan masyarakat | polusi | प्रदूषण | pradūṣaṇ |
+| 257 | B2 Lingkungan dan masyarakat | perubahan iklim | जलवायु परिवर्तन | jalvāyu parivartan |
+| 258 | B2 Lingkungan dan masyarakat | energi terbarukan | नवीकरणीय ऊर्जा | navīkaraṇīya ūrjā |
+| 259 | B2 Lingkungan dan masyarakat | sampah | कचरा | kacrā |
+| 260 | B2 Lingkungan dan masyarakat | penduduk | जनसंख्या | jansaṅkhyā |
+| 261 | B2 Lingkungan dan masyarakat | kebijakan | नीति | nīti |
+| 262 | B2 Lingkungan dan masyarakat | sukarelawan | स्वयंसेवक | svayaṃsevak |
+| 263 | B2 Lingkungan dan masyarakat | mendaur ulang | पुनर्चक्रण करना | punarcakraṇ karnā |
+| 264 | B2 Lingkungan dan masyarakat | menghemat | बचाना | bacānā |
+| 265 | B2 Lingkungan dan masyarakat | melindungi | रक्षा करना | rakṣā karnā |
+| 266 | B2 Lingkungan dan masyarakat | pemanasan global | वैश्विक तापमान वृद्धि | vaishvik tāpmān vṛddhi |
+| 267 | B2 Lingkungan dan masyarakat | emisi karbon | कार्बन उत्सर्जन | kārban utsarjan |
+| 268 | B2 Lingkungan dan masyarakat | penggundulan hutan | वनों की कटाई | vanoṃ kī kaṭāī |
+| 269 | B2 Lingkungan dan masyarakat | satwa liar | वन्यजीव | vanyajīv |
+| 270 | B2 Lingkungan dan masyarakat | sumber daya alam | प्राकृतिक संसाधन | prākṛtik saṃsādhan |
+| 271 | B2 Lingkungan dan masyarakat | mencemari | प्रदूषित करना | pradūṣit karnā |
+| 272 | B2 Lingkungan dan masyarakat | mengurangi | कम करना | kam karnā |
+| 273 | B2 Diskusi dan argumen | namun | परंतु | parantu |
+| 274 | B2 Diskusi dan argumen | oleh karena itu | इसलिए | islie |
+| 275 | B2 Diskusi dan argumen | selain itu | इसके अलावा | iske alāvā |
+| 276 | B2 Diskusi dan argumen | meskipun | हालाँकि | hālāṃki |
+| 277 | B2 Diskusi dan argumen | menurut saya | मेरे विचार में | mere vicār meṃ |
+| 278 | B2 Diskusi dan argumen | sebaliknya | इसके विपरीत | iske viparīt |
+| 279 | B2 Diskusi dan argumen | kesimpulan | निष्कर्ष | niṣkarṣ |
+| 280 | B2 Diskusi dan argumen | sudut pandang | दृष्टिकोण | dṛṣṭikoṇ |
+| 281 | B2 Diskusi dan argumen | membuktikan | साबित करना | sābit karnā |
+| 282 | B2 Diskusi dan argumen | misalnya | उदाहरण के लिए | udāharaṇ ke lie |
+| 283 | B2 Diskusi dan argumen | sehingga | जिससे | jisse |
+| 284 | B2 Diskusi dan argumen | dengan kata lain | दूसरे शब्दों में | dūsre shabdoṃ meṃ |
+| 285 | B2 Diskusi dan argumen | singkatnya | संक्षेप में | saṅkṣep meṃ |
+| 286 | B2 Diskusi dan argumen | argumen | तर्क | tark |
+| 287 | B2 Diskusi dan argumen | fakta | तथ्य | tathya |
+| 288 | B2 Diskusi dan argumen | kelebihan | गुण | guṇ |
+| 289 | B2 Diskusi dan argumen | kekurangan (kelemahan) | कमी | kamī |
+| 290 | B2 Diskusi dan argumen | berdebat | बहस करना | bahas karnā |
+| 291 | B2 Diskusi dan argumen | meyakinkan | राज़ी करना | rāzī karnā |
+| 292 | C1 Ekonomi dan bisnis | investasi | निवेश | niveś |
+| 293 | C1 Ekonomi dan bisnis | inflasi | मुद्रास्फीति | mudrāsphīti |
+| 294 | C1 Ekonomi dan bisnis | krisis | संकट | saṅkaṭ |
+| 295 | C1 Ekonomi dan bisnis | keuntungan | लाभ | lābh |
+| 296 | C1 Ekonomi dan bisnis | pajak | कर | kar |
+| 297 | C1 Ekonomi dan bisnis | strategi | रणनीति | raṇnīti |
+| 298 | C1 Ekonomi dan bisnis | persaingan | प्रतिस्पर्धा | pratispardhā |
+| 299 | C1 Ekonomi dan bisnis | utang | क़र्ज़ | qarz |
+| 300 | C1 Ekonomi dan bisnis | pinjaman | ऋण | ṛṇ |
+| 301 | C1 Ekonomi dan bisnis | suku bunga | ब्याज दर | byāj dar |
+| 302 | C1 Ekonomi dan bisnis | saham | शेयर | sheyar |
+| 303 | C1 Ekonomi dan bisnis | pengangguran | बेरोज़गारी | berozgārī |
+| 304 | C1 Ekonomi dan bisnis | anggaran | बजट | bajaṭ |
+| 305 | C1 Ekonomi dan bisnis | ekspor | निर्यात | niryāt |
+| 306 | C1 Ekonomi dan bisnis | impor | आयात | āyāt |
+| 307 | C1 Ekonomi dan bisnis | pendapatan | आय | āy |
+| 308 | C1 Ekonomi dan bisnis | modal (usaha) | पूँजी | pūṃjī |
+| 309 | C1 Sains dan dunia akademik | penelitian | शोध | śodh |
+| 310 | C1 Sains dan dunia akademik | hipotesis | परिकल्पना | parikalpanā |
+| 311 | C1 Sains dan dunia akademik | analisis | विश्लेषण | viśleṣaṇ |
+| 312 | C1 Sains dan dunia akademik | bukti | प्रमाण | pramāṇ |
+| 313 | C1 Sains dan dunia akademik | teori | सिद्धांत | siddhānt |
+| 314 | C1 Sains dan dunia akademik | percobaan | प्रयोग | prayog |
+| 315 | C1 Sains dan dunia akademik | metode | पद्धति | paddhati |
+| 316 | C1 Sains dan dunia akademik | menyimpulkan | निष्कर्ष निकालना | niṣkarṣ nikālnā |
+| 317 | C1 Sains dan dunia akademik | mengutip | उद्धृत करना | uddhṛt karnā |
+| 318 | C1 Sains dan dunia akademik | ilmuwan | वैज्ञानिक | vaijñānik |
+| 319 | C1 Sains dan dunia akademik | laboratorium | प्रयोगशाला | prayogshālā |
+| 320 | C1 Sains dan dunia akademik | jurnal ilmiah | शोध पत्रिका | shodh patrikā |
+| 321 | C1 Sains dan dunia akademik | variabel | चर | char |
+| 322 | C1 Sains dan dunia akademik | sampel | नमूना | namūnā |
+| 323 | C1 Sains dan dunia akademik | tesis / skripsi | शोध प्रबंध | shodh prabandh |
+| 324 | C1 Sains dan dunia akademik | statistik | सांख्यिकी | sāṅkhyikī |
+| 325 | C1 Sains dan dunia akademik | penemuan | खोज | khoj |
+| 326 | C1 Sains dan dunia akademik | mengamati | अवलोकन करना | avlokan karnā |
+| 327 | C1 Sains dan dunia akademik | mengukur | मापना | māpnā |
+| 328 | C1 Politik dan hukum | hak asasi manusia | मानवाधिकार | mānavādhikār |
+| 329 | C1 Politik dan hukum | korupsi | भ्रष्टाचार | bhraṣṭācār |
+| 330 | C1 Politik dan hukum | warga negara | नागरिक | nāgrik |
+| 331 | C1 Politik dan hukum | reformasi | सुधार | sudhār |
+| 332 | C1 Politik dan hukum | hakim | न्यायाधीश | nyāyādhīsh |
+| 333 | C1 Politik dan hukum | pengacara | वकील | vakīl |
+| 334 | C1 Politik dan hukum | menteri | मंत्री | mantrī |
+| 335 | C1 Politik dan hukum | presiden | राष्ट्रपति | rāṣṭrapati |
+| 336 | C1 Politik dan hukum | konstitusi | संविधान | saṃvidhān |
+| 337 | C1 Politik dan hukum | partai politik | राजनीतिक दल | rājnītik dal |
+| 338 | C1 Politik dan hukum | melanggar (hukum) | उल्लंघन करना | ullaṅghan karnā |
+| 339 | C1 Politik dan hukum | menuntut (di pengadilan) | मुक़दमा करना | muqadmā karnā |
+| 340 | C1 Seni dan budaya | karya seni | कलाकृति | kalākṛti |
+| 341 | C1 Seni dan budaya | pameran | प्रदर्शनी | pradarśanī |
+| 342 | C1 Seni dan budaya | tradisi | परंपरा | paramparā |
+| 343 | C1 Seni dan budaya | warisan budaya | सांस्कृतिक विरासत | sāṃskṛtik virāsat |
+| 344 | C1 Seni dan budaya | penonton | दर्शक | darśak |
+| 345 | C1 Seni dan budaya | kritikus | आलोचक | ālocak |
+| 346 | C1 Seni dan budaya | inspirasi | प्रेरणा | preraṇā |
+| 347 | C1 Seni dan budaya | keberagaman | विविधता | vividhtā |
+| 348 | C1 Seni dan budaya | mengekspresikan | व्यक्त करना | vyakt karnā |
+| 349 | C1 Seni dan budaya | seniman | कलाकार | kalākār |
+| 350 | C1 Seni dan budaya | patung | मूर्ति | mūrti |
+| 351 | C1 Seni dan budaya | teater | रंगमंच | raṅgmanch |
+| 352 | C1 Seni dan budaya | festival | उत्सव | utsav |
+| 353 | C1 Seni dan budaya | adat istiadat | रीति-रिवाज | rīti-rivāj |
+| 354 | C1 Seni dan budaya | upacara | समारोह | samāroh |
+| 355 | C1 Seni dan budaya | menciptakan | रचना करना | rachnā karnā |
+| 356 | C1 Kedokteran dan kesehatan profesional | diagnosis | निदान | nidān |
+| 357 | C1 Kedokteran dan kesehatan profesional | gejala | लक्षण | lakṣaṇ |
+| 358 | C1 Kedokteran dan kesehatan profesional | resep (dokter) | नुस्ख़ा | nuskhā |
+| 359 | C1 Kedokteran dan kesehatan profesional | operasi (bedah) | ऑपरेशन | ŏpareśan |
+| 360 | C1 Kedokteran dan kesehatan profesional | pasien | मरीज़ | marīz |
+| 361 | C1 Kedokteran dan kesehatan profesional | perawat | नर्स | nars |
+| 362 | C1 Kedokteran dan kesehatan profesional | gawat darurat | आपातकाल | āpātkāl |
+| 363 | C1 Kedokteran dan kesehatan profesional | alergi | एलर्जी | elarjī |
+| 364 | C1 Kedokteran dan kesehatan profesional | vaksin | टीका | ṭīkā |
+| 365 | C1 Kedokteran dan kesehatan profesional | pemulihan | स्वास्थ्य लाभ | svāsthya lābh |
+| 366 | C1 Kedokteran dan kesehatan profesional | dokter spesialis | विशेषज्ञ डॉक्टर | visheṣajña ḍŏkṭar |
+| 367 | C1 Kedokteran dan kesehatan profesional | infeksi | संक्रमण | saṅkramaṇ |
+| 368 | C1 Kedokteran dan kesehatan profesional | tekanan darah | रक्तचाप | raktachāp |
+| 369 | C1 Kedokteran dan kesehatan profesional | suntikan | इंजेक्शन | injekshan |
+| 370 | C1 Kedokteran dan kesehatan profesional | efek samping | दुष्प्रभाव | duṣprabhāv |
+| 371 | C1 Kedokteran dan kesehatan profesional | dosis | ख़ुराक | khurāk |
+| 372 | C1 Kedokteran dan kesehatan profesional | rawat inap | अस्पताल में भर्ती | aspatāl meṃ bhartī |
+| 373 | C1 Kedokteran dan kesehatan profesional | pemeriksaan (medis) | जाँच | jāṃch |
+| 374 | C1 Kedokteran dan kesehatan profesional | kronis | दीर्घकालिक | dīrghakālik |
+| 375 | C1 Kedokteran dan kesehatan profesional | meresepkan | दवा लिखना | davā likhnā |
+| 376 | C1 Teknologi informasi | perangkat lunak | सॉफ़्टवेयर | sŏfṭveyar |
+| 377 | C1 Teknologi informasi | basis data | डेटाबेस | ḍeṭābes |
+| 378 | C1 Teknologi informasi | jaringan (komputer) | नेटवर्क | neṭvark |
+| 379 | C1 Teknologi informasi | keamanan siber | साइबर सुरक्षा | sāibar surakṣā |
+| 380 | C1 Teknologi informasi | kata sandi | पासवर्ड | pāsvarḍ |
+| 381 | C1 Teknologi informasi | server | सर्वर | sarvar |
+| 382 | C1 Teknologi informasi | pembaruan (update) | अपडेट | apḍeṭ |
+| 383 | C1 Teknologi informasi | cadangan data (backup) | बैकअप | baikap |
+| 384 | C1 Teknologi informasi | komputasi awan | क्लाउड कंप्यूटिंग | klāuḍ kampyūṭiṅg |
+| 385 | C1 Teknologi informasi | memprogram | प्रोग्रामिंग करना | progrāmiṅg karnā |
+| 386 | C1 Teknologi informasi | perangkat keras | हार्डवेयर | hārḍveyar |
+| 387 | C1 Teknologi informasi | kode (program) | कोड | koḍ |
+| 388 | C1 Teknologi informasi | enkripsi | एन्क्रिप्शन | enkripshan |
+| 389 | C1 Teknologi informasi | peretas | हैकर | haikar |
+| 390 | C1 Teknologi informasi | virus komputer | कंप्यूटर वायरस | kampyūṭar vāyras |
+| 391 | C1 Teknologi informasi | antarmuka | इंटरफ़ेस | inṭarfes |
+| 392 | C1 Teknologi informasi | pengguna | उपयोगकर्ता | upyogkartā |
+| 393 | C1 Teknologi informasi | koneksi | कनेक्शन | kanekshan |
+| 394 | C1 Teknologi informasi | menginstal | इंस्टॉल करना | insṭŏl karnā |
+| 395 | C1 Teknologi informasi | masuk (log in) | लॉग इन करना | lŏg in karnā |
+| 396 | C1 Pariwisata dan perhotelan | tamu (hotel) | मेहमान | mehmān |
+| 397 | C1 Pariwisata dan perhotelan | resepsionis | रिसेप्शनिस्ट | risepśanisṭ |
+| 398 | C1 Pariwisata dan perhotelan | fasilitas | सुविधाएँ | suvidhāeṃ |
+| 399 | C1 Pariwisata dan perhotelan | keluhan | शिकायत | śikāyat |
+| 400 | C1 Pariwisata dan perhotelan | rencana perjalanan | यात्रा कार्यक्रम | yātrā kāryakram |
+| 401 | C1 Pariwisata dan perhotelan | pemandu wisata | टूर गाइड | ṭūr gāiḍ |
+| 402 | C1 Pariwisata dan perhotelan | paket wisata | टूर पैकेज | ṭūr paikej |
+| 403 | C1 Pariwisata dan perhotelan | pembatalan | रद्दीकरण | raddīkaraṇ |
+| 404 | C1 Pariwisata dan perhotelan | kamar kosong | ख़ाली कमरा | khālī kamrā |
+| 405 | C1 Pariwisata dan perhotelan | objek wisata | पर्यटन स्थल | paryaṭan sthal |
+| 406 | C1 Pariwisata dan perhotelan | layanan kamar | रूम सर्विस | rūm sarvis |
+| 407 | C1 Pariwisata dan perhotelan | biro perjalanan | ट्रैवल एजेंसी | ṭraival ejensī |
+| 408 | C1 Pariwisata dan perhotelan | kunjungan | दौरा | daurā |
+| 409 | C1 Pariwisata dan perhotelan | musim ramai (wisata) | पीक सीज़न | pīk sīzan |
+| 410 | C1 Pariwisata dan perhotelan | pengembalian dana | धनवापसी | dhanvāpasī |
+| 411 | C1 Pariwisata dan perhotelan | melayani | सेवा करना | sevā karnā |
+| 412 | C1 Pariwisata dan perhotelan | menyambut | स्वागत करना | svāgat karnā |
+| 413 | C1 Pemasaran dan penjualan | pelanggan | ग्राहक | grāhak |
+| 414 | C1 Pemasaran dan penjualan | produk | उत्पाद | utpād |
+| 415 | C1 Pemasaran dan penjualan | penjualan | बिक्री | bikrī |
+| 416 | C1 Pemasaran dan penjualan | merek | ब्रांड | brāṇḍ |
+| 417 | C1 Pemasaran dan penjualan | promosi | प्रचार | pracār |
+| 418 | C1 Pemasaran dan penjualan | faktur | बिल | bil |
+| 419 | C1 Pemasaran dan penjualan | pengiriman | डिलीवरी | ḍilīvarī |
+| 420 | C1 Pemasaran dan penjualan | target | लक्ष्य | lakṣya |
+| 421 | C1 Pemasaran dan penjualan | presentasi | प्रस्तुति | prastuti |
+| 422 | C1 Pemasaran dan penjualan | pangsa pasar | बाज़ार हिस्सेदारी | bāzār hissedārī |
+| 423 | C1 Pemasaran dan penjualan | kampanye (iklan) | विज्ञापन अभियान | vijñāpan abhiyān |
+| 424 | C1 Pemasaran dan penjualan | konsumen | उपभोक्ता | upbhoktā |
+| 425 | C1 Pemasaran dan penjualan | pesaing | प्रतिस्पर्धी | pratispardhī |
+| 426 | C1 Pemasaran dan penjualan | survei | सर्वेक्षण | sarvekṣaṇ |
+| 427 | C1 Pemasaran dan penjualan | kualitas | गुणवत्ता | guṇvattā |
+| 428 | C1 Pemasaran dan penjualan | garansi | वारंटी | vāranṭī |
+| 429 | C1 Pemasaran dan penjualan | logo | लोगो | logo |
+| 430 | C1 Pemasaran dan penjualan | penawaran (pasar) | आपूर्ति | āpūrti |
+| 431 | C1 Pemasaran dan penjualan | permintaan (pasar) | माँग | māṃg |
+| 432 | C1 Pemasaran dan penjualan | meluncurkan (produk) | लॉन्च करना | lŏnch karnā |
+| 433 | C2 Gagasan abstrak | kesadaran | चेतना | cetnā |
+| 434 | C2 Gagasan abstrak | keadilan | न्याय | nyāy |
+| 435 | C2 Gagasan abstrak | identitas | पहचान | pahcān |
+| 436 | C2 Gagasan abstrak | nilai (moral) | मूल्य | mūlya |
+| 437 | C2 Gagasan abstrak | etika | नैतिकता | naitiktā |
+| 438 | C2 Gagasan abstrak | paradoks | विरोधाभास | virodhābhās |
+| 439 | C2 Gagasan abstrak | prasangka | पूर्वाग्रह | pūrvāgrah |
+| 440 | C2 Gagasan abstrak | kebijaksanaan | विवेक | vivek |
+| 441 | C2 Gagasan abstrak | keberadaan (eksistensi) | अस्तित्व | astitva |
+| 442 | C2 Gagasan abstrak | kebahagiaan | ख़ुशी | khushī |
+| 443 | C2 Gagasan abstrak | moralitas | सदाचार | sadāchār |
+| 444 | C2 Gagasan abstrak | takdir | भाग्य | bhāgya |
+| 445 | C2 Gagasan abstrak | martabat | गरिमा | garimā |
+| 446 | C2 Gagasan abstrak | ketidakpastian | अनिश्चितता | anishchittā |
+| 447 | C2 Gagasan abstrak | kesetaraan | समानता | samāntā |
+| 448 | C2 Gagasan abstrak | kemanusiaan | मानवता | mānavtā |
+| 449 | C2 Gagasan abstrak | keindahan | सौंदर्य | saundarya |
+| 450 | C2 Gagasan abstrak | kehendak bebas | स्वतंत्र इच्छा | svatantra ichchhā |
+| 451 | C2 Bahasa formal dan surat resmi | sehubungan dengan | के संबंध में | ke sambandh meṃ |
+| 452 | C2 Bahasa formal dan surat resmi | dengan hormat | महोदय | mahoday |
+| 453 | C2 Bahasa formal dan surat resmi | demikian (penutup surat) | भवदीय | bhavdīya |
+| 454 | C2 Bahasa formal dan surat resmi | terlampir | संलग्न | saṃlagn |
+| 455 | C2 Bahasa formal dan surat resmi | sesuai dengan | के अनुसार | ke anusār |
+| 456 | C2 Bahasa formal dan surat resmi | mempertimbangkan | विचार करना | vicār karnā |
+| 457 | C2 Bahasa formal dan surat resmi | menindaklanjuti | आगे की कार्रवाई करना | āge kī kārravāī karnā |
+| 458 | C2 Bahasa formal dan surat resmi | mengusulkan | प्रस्ताव रखना | prastāv rakhnā |
+| 459 | C2 Bahasa formal dan surat resmi | kesepakatan | समझौता | samjhautā |
+| 460 | C2 Bahasa formal dan surat resmi | delegasi | प्रतिनिधिमंडल | pratinidhimaṇḍal |
+| 461 | C2 Bahasa formal dan surat resmi | atas perhatiannya, kami ucapkan terima kasih | सधन्यवाद | sadhanyavād |
+| 462 | C2 Bahasa formal dan surat resmi | dengan ini | एतद्द्वारा | etaddvārā |
+| 463 | C2 Bahasa formal dan surat resmi | yang terhormat | माननीय | mānanīya |
+| 464 | C2 Bahasa formal dan surat resmi | hormat saya (penutup surat) | आपका विश्वासी | āpkā vishvāsī |
+| 465 | C2 Bahasa formal dan surat resmi | notulen | कार्यवृत्त | kāryavṛtt |
+| 466 | C2 Bahasa formal dan surat resmi | agenda (rapat) | कार्यसूची | kāryasūchī |
+| 467 | C2 Bahasa formal dan surat resmi | permohonan | आवेदन | āvedan |
+| 468 | C2 Bahasa formal dan surat resmi | pernyataan resmi | आधिकारिक बयान | ādhikārik bayān |
+| 469 | C2 Bahasa formal dan surat resmi | menyetujui | स्वीकृति देना | svīkṛti denā |
+| 470 | C2 Bahasa formal dan surat resmi | menyampaikan | प्रेषित करना | preṣit karnā |
+| 471 | C2 Wacana dan retorika | menegaskan | ज़ोर देना | zor denā |
+| 472 | C2 Wacana dan retorika | menyiratkan | संकेत करना | saṅket karnā |
+| 473 | C2 Wacana dan retorika | mengakui | स्वीकार करना | svīkār karnā |
+| 474 | C2 Wacana dan retorika | membantah | खंडन करना | khaṇḍan karnā |
+| 475 | C2 Wacana dan retorika | menyoroti | उजागर करना | ujāgar karnā |
+| 476 | C2 Wacana dan retorika | konteks | संदर्भ | sandarbh |
+| 477 | C2 Wacana dan retorika | nuansa | बारीकी | bārīkī |
+| 478 | C2 Wacana dan retorika | ironi | विडंबना | viḍambanā |
+| 479 | C2 Wacana dan retorika | retorika | वाक्पटुता | vākpaṭutā |
+| 480 | C2 Wacana dan retorika | implikasi | निहितार्थ | nihitārth |
+| 481 | C2 Wacana dan retorika | menafsirkan | व्याख्या करना | vyākhyā karnā |
+| 482 | C2 Wacana dan retorika | mengkritik | आलोचना करना | ālochnā karnā |
+| 483 | C2 Wacana dan retorika | meringkas | सारांश देना | sārāṃsh denā |
+| 484 | C2 Wacana dan retorika | premis | आधार वाक्य | ādhār vākya |
+| 485 | C2 Wacana dan retorika | kontradiksi | अंतर्विरोध | antarvirodh |
+| 486 | C2 Wacana dan retorika | ambiguitas | अस्पष्टता | aspaṣṭtā |
+| 487 | C2 Wacana dan retorika | narasi | आख्यान | ākhyān |
+| 488 | C2 Wacana dan retorika | klaim | दावा | dāvā |
+| 489 | C2 Wacana dan retorika | subjektif | व्यक्तिपरक | vyaktiparak |
+| 490 | C2 Wacana dan retorika | objektif | वस्तुनिष्ठ | vastuniṣṭh |
+| 491 | C2 Peribahasa dan kiasan | kiasan | लाक्षणिक प्रयोग | lākṣaṇik prayog |
+| 492 | C2 Peribahasa dan kiasan | perumpamaan | उपमा | upmā |
+| 493 | C2 Peribahasa dan kiasan | sindiran | व्यंग्य | vyaṅgya |
+| 494 | C2 Peribahasa dan kiasan | pepatah | सूक्ति | sūkti |
+| 495 | C2 Peribahasa dan kiasan | gaya bahasa | अलंकार | alaṅkār |
+| 496 | C2 Peribahasa dan kiasan | pesan moral | सीख | sīkh |
+| 497 | C2 Peribahasa dan kiasan | harfiah | शाब्दिक | śābdik |
+| 498 | C2 Peribahasa dan kiasan | tersirat | निहित | nihit |
+| 499 | C2 Peribahasa dan kiasan | tersurat | स्पष्ट | spaṣṭ |
+| 500 | C2 Peribahasa dan kiasan | metafora | रूपक | rūpak |
+| 501 | C2 Peribahasa dan kiasan | simbol | प्रतीक | pratīk |
+| 502 | C2 Peribahasa dan kiasan | idiom | मुहावरा | muhāvrā |
+| 503 | C2 Peribahasa dan kiasan | teka-teki | पहेली | pahelī |
+| 504 | C2 Peribahasa dan kiasan | permainan kata | शब्दों का खेल | shabdoṃ kā khel |
+| 505 | C2 Peribahasa dan kiasan | konotasi | संकेतार्थ | saṅketārth |
+| 506 | C2 Peribahasa dan kiasan | dongeng | परीकथा | parīkathā |
+| 507 | C2 Peribahasa dan kiasan | fabel | नीतिकथा | nītikathā |
+| 508 | C2 Peribahasa dan kiasan | puitis | काव्यात्मक | kāvyātmak |
