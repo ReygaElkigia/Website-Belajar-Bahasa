@@ -1,0 +1,546 @@
+/* =========================================================
+   Kerangka aplikasi: navigasi kiri dan kolom kanan di layar lebar.
+   < 1024px  : kepala situs + bilah tab bawah (seperti sebelumnya)
+   1024–1279 : navigasi kiri berupa ikon, kepala situs tanpa merek
+   >= 1280   : navigasi kiri berlabel + kolom kanan, tanpa kepala situs
+   ========================================================= */
+
+:root {
+  --side-w: 0px;
+  --rail-w: 0px;
+}
+
+.side-nav,
+.side-rail {
+  display: none;
+}
+
+/* Bilah tab bawah tetap dipakai sampai navigasi kiri muncul. */
+@media (min-width: 860px) and (max-width: 1023px) {
+  .tabbar {
+    display: grid;
+  }
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ---------- Navigasi kiri ---------- */
+
+@media (min-width: 1024px) {
+  :root {
+    --side-w: 88px;
+  }
+
+  body {
+    padding-left: var(--side-w);
+  }
+
+  body:has(.side-nav) .site-header .brand {
+    display: none;
+  }
+
+  .side-nav {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: var(--side-w);
+    padding: 20px 12px 16px;
+    border-right: 2px solid var(--rule);
+    background: var(--sheet);
+  }
+
+  .side-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 48px;
+    margin: 0 0 12px;
+    padding-inline: 10px;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--pen);
+  }
+
+  .side-brand:hover {
+    color: var(--pen);
+  }
+
+  .side-brand-mark {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--stroke);
+    border-radius: 12px;
+    background: var(--pen);
+    color: #fff;
+    font-size: 22px;
+    box-shadow: 0 3px 0 var(--stroke);
+  }
+
+  .side-list {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .side-item {
+    --tone: var(--pen);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 52px;
+    padding: 6px 10px;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    background: none;
+    color: var(--ink-2);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .side-item:hover {
+    background: var(--sheet-2);
+    color: var(--ink);
+  }
+
+  .side-item[aria-current="page"],
+  .side-item[data-on] {
+    border-color: color-mix(in srgb, var(--pen) 55%, transparent);
+    background: var(--pen-wash);
+    color: var(--pen);
+  }
+
+  .side-item:focus-visible {
+    outline: 3px solid var(--pen);
+    outline-offset: 2px;
+  }
+
+  .side-ico {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    background: color-mix(in srgb, var(--tone) 16%, transparent);
+    color: var(--tone);
+  }
+
+  .side-item[data-tone="learn"] {
+    --tone: #e8542f;
+  }
+  .side-item[data-tone="script"] {
+    --tone: #2f6be8;
+  }
+  .side-item[data-tone="practice"] {
+    --tone: #12a37a;
+  }
+  .side-item[data-tone="exam"] {
+    --tone: #8a4fe0;
+  }
+  .side-item[data-tone="dict"] {
+    --tone: #d68a00;
+  }
+  .side-item[data-tone="progress"] {
+    --tone: #e0398a;
+  }
+  .side-item[data-tone="profile"] {
+    --tone: #3a8fd6;
+  }
+  .side-item[data-tone="more"] {
+    --tone: #7a63d9;
+  }
+
+  .side-avatar {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--tone);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 800;
+  }
+
+  .side-more {
+    position: relative;
+  }
+
+  .side-more-menu {
+    position: absolute;
+    left: calc(100% + 8px);
+    bottom: 0;
+    z-index: 40;
+    display: grid;
+    width: 240px;
+    padding: 8px;
+    border: 2px solid var(--stroke);
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.16);
+  }
+
+  .side-more-menu a {
+    padding: 10px 12px;
+    border-radius: 10px;
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .side-more-menu a:hover {
+    background: var(--sheet-2);
+  }
+
+  .side-more-menu hr {
+    margin: 6px 4px;
+    border: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .side-tools {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-top: auto;
+  }
+
+  .side-tools .sound-menu {
+    top: auto;
+    right: auto;
+    bottom: 0;
+    left: calc(100% + 8px);
+  }
+
+  /* Layar menengah: hanya ikon. */
+  .side-label {
+    display: none;
+  }
+
+  .side-brand,
+  .side-item {
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .side-brand .side-brand-mark {
+    margin: 0;
+  }
+}
+
+/* ---------- Layar lebar: label dan kolom kanan ---------- */
+
+@media (min-width: 1280px) {
+  :root {
+    --side-w: 248px;
+    --rail-w: 368px;
+  }
+
+  body:has(.side-rail) {
+    padding-right: var(--rail-w);
+  }
+
+  body:has(.side-rail) .site-header {
+    display: none;
+  }
+
+  .side-label {
+    display: inline;
+  }
+
+  .side-brand,
+  .side-item {
+    justify-content: flex-start;
+    padding-inline: 10px;
+  }
+
+  .side-nav {
+    padding-inline: 16px;
+  }
+
+  .side-tools {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding-left: 6px;
+  }
+
+  /* Subnav bahasa menempel di paling atas karena kepala situs disembunyikan. */
+  body:has(.side-rail) .lang-subnav {
+    top: 0;
+  }
+
+  body:has(.side-rail):has(.lang-subnav) .aside-sticky {
+    top: 76px;
+  }
+
+  /* Bahasa dan progres unit sudah ada di kolom kanan. */
+  body:has(.side-rail) .lang-subnav-progress {
+    display: none;
+  }
+
+  .side-rail {
+    position: fixed;
+    inset: 0 0 0 auto;
+    z-index: 25;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: var(--rail-w);
+    padding: 20px 24px 20px 20px;
+    background: var(--paper);
+  }
+
+  .rail-stats {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    min-height: 52px;
+  }
+
+  .rail-stats .lang-pill-wrap {
+    position: static;
+  }
+
+  .rail-stats .lang-pill-text {
+    display: none;
+  }
+
+  .rail-stats .lang-pill {
+    padding-right: 8px;
+  }
+
+  .rail-stats .lang-menu {
+    left: 0;
+    right: 0;
+    width: auto;
+  }
+
+  .rail-stat {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: 12px;
+    color: var(--ink-2);
+    font-size: 17px;
+    text-decoration: none;
+  }
+
+  a.rail-stat:hover {
+    background: var(--sheet-2);
+  }
+
+  .rail-stat b {
+    font-weight: 800;
+  }
+
+  .rail-stat[data-k="streak"][data-on] {
+    color: #e8742f;
+  }
+  .rail-stat[data-k="streak"][data-on] svg {
+    fill: #ffb547;
+  }
+  .rail-stat[data-k="xp"] {
+    color: #c98a00;
+  }
+  .rail-stat[data-k="xp"] svg {
+    fill: #ffc93c;
+  }
+  .rail-stat[data-k="hearts"] {
+    color: #e5384f;
+  }
+  .rail-stat[data-k="hearts"] svg {
+    fill: #ff5a6e;
+  }
+
+  .rail-card {
+    --lp: var(--pen);
+    display: grid;
+    gap: 12px;
+    padding: 18px 20px;
+    border: 2px solid var(--rule);
+    border-radius: 18px;
+    background: var(--sheet);
+  }
+
+  .rail-card h2 {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .rail-card p {
+    margin: 0;
+  }
+
+  .rail-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .rail-link {
+    color: var(--pen);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .rail-unit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .rail-unit > span:last-child {
+    display: grid;
+    gap: 2px;
+  }
+
+  .rail-cta {
+    width: 100%;
+  }
+
+  .rail-quest {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .rail-quest > div {
+    display: grid;
+    flex: 1;
+    gap: 8px;
+  }
+
+  .rail-quest-ico {
+    flex: none;
+    color: #e0a000;
+    fill: #ffc93c;
+  }
+
+  .rail-bar {
+    position: relative;
+    display: block;
+    height: 18px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--sheet-2);
+  }
+
+  .rail-bar i {
+    position: absolute;
+    inset: 0 auto 0 0;
+    border-radius: inherit;
+    background: #ffc93c;
+    transition: width 400ms var(--ease, ease);
+  }
+
+  .rail-bar em {
+    position: relative;
+    display: block;
+    color: var(--ink-2);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: center;
+  }
+
+  .rail-actions {
+    display: grid;
+    gap: 10px;
+  }
+
+  .rail-premium {
+    border-color: color-mix(in srgb, var(--pop) 60%, var(--rule));
+    background: color-mix(in srgb, var(--pop) 10%, var(--sheet));
+  }
+
+  .rail-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 16px;
+    margin-top: auto;
+  }
+
+  .rail-foot a {
+    color: var(--ink-2);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .rail-foot a:hover {
+    color: var(--ink);
+  }
+
+  /* Ikana dan pesannya tidak menutupi kolom kanan atau navigasi kiri. */
+  body:has(.side-rail) .tuu-dock:not([data-side="left"]) {
+    right: calc(var(--rail-w) + 12px);
+  }
+  body:has(.side-rail) .tuu-dock[data-side="left"] {
+    left: calc(var(--side-w) + 12px);
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  body:has(.side-nav) .tuu-dock[data-side="left"] {
+    left: calc(var(--side-w) + 12px);
+  }
+}
+
+/* Jalur belajar: runtunan, hati, dan target harian sudah ada di kolom kanan. */
+@media (min-width: 1280px) {
+  body:has(.side-rail) .path-stat-row,
+  body:has(.side-rail) .path-panel-goal {
+    display: none;
+  }
+
+  body:has(.side-rail) .path-side {
+    top: 76px;
+  }
+}
+
+/* Beranda: kolom tengah lebih sempit, jadi sapaan Ikana dan pilihan bahasa
+   ditumpuk di bawah ajakan belajar. */
+@media (min-width: 1280px) and (max-width: 1799px) {
+  body:has(.side-rail) .home-hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "greet" "copy" "tabs";
+    row-gap: 22px;
+    padding-block: 32px 48px;
+  }
+
+  body:has(.side-rail) .home-hero .home-hero-copy {
+    max-width: none;
+  }
+
+  body:has(.side-rail) .home-hero .hero-greet {
+    align-self: start;
+  }
+}

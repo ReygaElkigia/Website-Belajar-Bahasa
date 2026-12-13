@@ -6,7 +6,9 @@ import "./globals.css";
 import "./anime.css";
 import "./akun.css";
 import "./kartu.css";
+import "./shell.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
+import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";
 import { GameLayer } from "@/components/mascot/GameLayer";
 import { PwaBoot } from "@/components/pwa/PwaBoot";
@@ -48,6 +50,7 @@ export const viewport: Viewport = {
 const themeScript = `try{if(localStorage.getItem("tutur:theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const langMeta = languages.map((l) => ({ slug: l.slug, name: l.name, native: l.native, glyph: l.glyph, tts: l.tts }));
   return (
     <html lang="id" data-theme="light" suppressHydrationWarning>
       <head>
@@ -57,14 +60,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#isi">
           Langsung ke isi
         </a>
-        <SiteHeader langs={languages.map((l) => ({ slug: l.slug, name: l.name, native: l.native, glyph: l.glyph, tts: l.tts }))} />
+        <SideNav langs={langMeta} />
+        <SiteHeader langs={langMeta} />
         <main id="isi">{children}</main>
         <SiteFooter />
-        <TabBar />
+        <SideRail langs={langMeta} />
+        <TabBar langs={langMeta} />
         <GameLayer />
         <LazyCompanion />
         <FxLayer />
-        <WorldTransition langs={languages.map((l) => ({ slug: l.slug, name: l.name, native: l.native, glyph: l.glyph, tts: l.tts }))} />
+        <WorldTransition langs={langMeta} />
         <PwaBoot />
         <SoundDirector />
       </body>

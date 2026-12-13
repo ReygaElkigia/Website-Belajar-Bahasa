@@ -2,32 +2,19 @@
 
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
-import { BookOpen, ChartColumn, Clapperboard, GraduationCap, House, Layers } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
 import { LangPill } from "./LangPill";
 import { AccountButton } from "./account/AccountButton";
-import type { LangMeta } from "@/lib/currentLang";
+import { navItems } from "./AppShell";
+import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 
-const links = [
-  // Beranda sekaligus tempat memilih bahasa (tidak ada lagi halaman Bahasa terpisah).
-  { href: "/", label: "Beranda", icon: House },
-  { href: "/kamus/", label: "Kamus", icon: BookOpen },
-  { href: "/latihan/", label: "Latihan", icon: Layers },
-  { href: "/ujian/", label: "Ujian", icon: GraduationCap },
-  { href: "/video/", label: "Video", icon: Clapperboard },
-  { href: "/progres/", label: "Progres", icon: ChartColumn },
-];
-
-function useActive() {
-  const path = usePathname() ?? "/";
-  // Beranda aktif di "/" dan di halaman setiap bahasa; tautan lain aktif untuk semua halaman di bawahnya.
-  return (href: string) => ((href === "/" ? path === "/" || path.startsWith("/bahasa") : path.startsWith(href)) ? "page" : undefined);
-}
-
+/**
+ * Kepala situs untuk layar yang belum muat kolom kanan. Di layar lebar,
+ * navigasi pindah ke sisi kiri dan statistik ke kolom kanan.
+ */
 export function SiteHeader({ langs }: { langs: LangMeta[] }) {
-  const active = useActive();
   return (
     <header className="site-header">
       <span className="scroll-progress" aria-hidden />
@@ -36,13 +23,6 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
           Tutur
           <span className="brand-dot" aria-hidden />
         </Link>
-        <nav className="nav" aria-label="Utama">
-          {links.map((l) => (
-            <Link key={l.href} href={l.href} aria-current={active(l.href)}>
-              {l.label}
-            </Link>
-          ))}
-        </nav>
         <div className="header-end">
           <LangPill langs={langs} />
           <GameHud />
@@ -55,12 +35,15 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
   );
 }
 
-export function TabBar() {
-  const active = useActive();
+export function TabBar({ langs }: { langs: LangMeta[] }) {
+  const path = usePathname() ?? "/";
+  const stored = useCurrentLang();
+  const valid = (s: string | null) => (s && langs.some((l) => l.slug === s) ? s : null);
+  const slug = valid(slugFromPath(path)) ?? valid(stored);
   return (
     <nav className="tabbar" aria-label="Utama (seluler)">
-      {links.map(({ href, label, icon: Icon }) => (
-        <Link key={href} href={href} aria-current={active(href)}>
+      {navItems(path, slug).map(({ href, label, icon: Icon, on }) => (
+        <Link key={label} href={href} aria-current={on ? "page" : undefined}>
           <Icon size={22} strokeWidth={1.75} aria-hidden />
           {label}
         </Link>
