@@ -9577,3 +9577,66 @@ h3 {
 .ex-pic .pic-img {
   filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.12));
 }
+
+/* ---------- Ikana di posisi bebas (hasil diseret ke mana saja) ----------
+   --fx/--fy = titik tengah Ikana sebagai pecahan layar. Sisi kiri/kanan dan
+   atas/bawah menentukan tepi mana yang jadi jangkar, agar balon tumbuh ke arah
+   yang lapang dan Ikana tidak bergeser saat balon muncul. Selalu dijepit di
+   dalam layar; di ponsel tidak menutupi bilah navigasi bawah. */
+.tuu-dock[data-free] {
+  --tuu-edge: 8px;
+  --tuu-min-bottom: 8px;
+}
+
+@media (max-width: 859px) {
+  .tuu-dock[data-free] {
+    --tuu-min-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+}
+
+.tuu-dock[data-free][data-side="left"] {
+  left: clamp(var(--tuu-edge), calc(var(--fx) * 100vw - var(--mao-w) / 2), calc(100vw - var(--mao-w) - var(--tuu-edge)));
+  right: auto;
+}
+
+.tuu-dock[data-free][data-side="right"] {
+  right: clamp(var(--tuu-edge), calc((1 - var(--fx)) * 100vw - var(--mao-w) / 2), calc(100vw - var(--mao-w) - var(--tuu-edge)));
+  left: auto;
+}
+
+.tuu-dock[data-free][data-vpos="bottom"] {
+  top: auto;
+  bottom: clamp(var(--tuu-min-bottom), calc((1 - var(--fy)) * 100dvh - var(--mao-h) / 2), calc(100dvh - var(--mao-h) - var(--tuu-edge)));
+}
+
+.tuu-dock[data-free][data-vpos="top"] {
+  bottom: auto;
+  top: clamp(var(--tuu-edge), calc(var(--fy) * 100dvh - var(--mao-h) / 2), calc(100dvh - var(--mao-h) - var(--tuu-min-bottom)));
+}
+
+/* Di separuh atas layar, balon dan menu muncul di bawah Ikana. */
+.tuu-dock[data-vpos="top"] > .tuu-stage {
+  order: -1;
+}
+
+.tuu-dock[data-vpos="top"] .tuu-bubble {
+  border-radius: 6px 18px 18px 18px;
+  transform-origin: top left;
+}
+
+.tuu-dock[data-vpos="top"][data-side="right"] .tuu-bubble {
+  border-radius: 18px 6px 18px 18px;
+  transform-origin: top right;
+}
+
+.tuu-dock[data-vpos="top"] .tuu-bubble::after {
+  top: -11px;
+  bottom: auto;
+  transform: rotate(225deg) skew(8deg, 8deg);
+}
+
+/* Saat diseret: jangkar posisi bebas dilepas, gaya inline (left/top) yang berlaku. */
+.tuu-dock[data-dragging] {
+  right: auto;
+  bottom: auto;
+}
