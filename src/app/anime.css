@@ -9037,32 +9037,35 @@ h3 {
   filter: saturate(1.05) brightness(0.9);
 }
 
-/* Ikana di hero beranda berdiri di depan backdrop: lengkungan terang
-   berwarna aksen bahasa, berbingkai putih, dengan bayangan, supaya tidak
-   tenggelam di foto yang ramai. */
+/* Ikana di hero beranda: tanpa bingkai jendela, cukup cahaya lembut di
+   belakangnya (putih di tengah, sedikit warna aksen bahasa di tepi) supaya
+   tetap terlihat jelas di foto yang ramai, dengan desain yang lebih ringan. */
 .home-hero .hero-mascot {
   position: relative;
   isolation: isolate;
+  overflow: visible;
 }
 
 .home-hero .hero-mascot::before {
   content: "";
   position: absolute;
-  inset: 6% 2% 3%;
+  inset: -8% -28% -4%;
   z-index: -1;
-  border-radius: 999px 999px 28px 28px;
-  background:
-    radial-gradient(120% 80% at 50% 30%, rgb(255 255 255 / 0.96) 0 38%, transparent 75%),
-    linear-gradient(to bottom, color-mix(in srgb, var(--accent) 35%, white), color-mix(in srgb, var(--accent) 70%, white));
-  border: 3px solid #fff;
-  box-shadow:
-    0 0 0 3px color-mix(in srgb, var(--accent) 60%, transparent),
-    0 14px 34px rgb(0 0 0 / 0.38);
-  transition: background 600ms ease, box-shadow 600ms ease;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgb(255 255 255 / 0.9) 0%,
+    rgb(255 255 255 / 0.62) 34%,
+    color-mix(in srgb, var(--accent) 20%, rgb(255 255 255 / 0.28)) 62%,
+    transparent 100%
+  );
+  filter: blur(10px);
+  pointer-events: none;
+  transition: background 600ms ease;
 }
 
 .home-hero .hero-mascot .mao-live-canvas {
-  filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.25));
+  filter: drop-shadow(0 4px 10px rgb(0 0 0 / 0.22));
 }
 
 /* ---------- Kenali dulu: kartu arti sebelum soal pertama ---------- */
@@ -9525,4 +9528,15 @@ h3 {
 
 .ex-options:has([data-state]) .ex-option:not([data-state]) {
   opacity: 0.55;
+}
+
+/* Layar sempit: Ikana yang mengintip turun sepenuhnya saat ada tombol kecil di
+   belakang kepalanya (lihat Companion: duck), lalu naik lagi setelah lewat. */
+@media (max-width: 859px) {
+  .tuu-dock[data-tucked][data-duck] .tuu-stage,
+  .tuu-dock[data-tucked][data-duck][data-side="left"] .tuu-stage {
+    transform: translateY(calc(100% + 12px));
+    opacity: 0;
+    pointer-events: none;
+  }
 }

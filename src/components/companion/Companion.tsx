@@ -174,6 +174,8 @@ export function Companion() {
   const [opened, setOpened] = useState(0);
   /** Ikana sedang tampil bergerak di dalam halaman (hero, pelajaran, kuis, ...): dok pojok menyingkir. */
   const [away, setAway] = useState(false);
+  /** Ikana mengintip di atas tombol atau tautan kecil: ia turun sepenuhnya agar tombolnya bisa diketuk. */
+  const [duck, setDuck] = useState(false);
   /** Telur paskah: Ikana mengomel di layar penuh (lihat MaoRage). */
   const [rage, setRage] = useState(false);
   /** Kapan Ikana terakhir marah sekali; marah sekali lagi tak lama kemudian memicu omelan layar penuh. */
@@ -318,6 +320,84 @@ export function Companion() {
   // Di layar sempit Ikana mengintip dari bawah (hanya bando dan wajahnya, tetap bergerak)
   // sampai dipanggil, agar tidak menutupi isi halaman maupun tombol dengar.
   const tucked = (reading || nearTop) && awakeAt === null && !menu && !dragPos;
+  // Saat mengintip di layar sempit, Ikana turun sepenuhnya bila ada tombol atau
+  // tautan kecil di belakang kepalanya (mis. tombol "Mulai" rata kanan di daftar
+  // latihan ujian), lalu muncul lagi begitu tombol itu tergulir lewat. Kartu
+  // yang lebar tidak dihitung: masih banyak tempat lain untuk mengetuknya.
+  useEffect(() => {
+    if (!tucked || away || settings.hidden) {
+      setDuck(false);
+      return;
+    }
+    let box: DOMRect | null = null;
+    let ducked = false;
+    const SEL = "a, button, input, select, textarea, label, summary, [role='button']";
+    // Posisi intip diukur sekali saat Ikana diam terlihat (dok berposisi tetap),
+    // bukan setiap kali: saat naik-turun ukurannya ikut bergeser.
+    const locate = () => {
+      if (!ducked && spriteBox.current) box = spriteBox.current.getBoundingClientRect();
+    };
+    const measure = () => {
+      const dock = root.current;
+      if (!dock || !box) return;
+      const bar = document.querySelector(".tabbar")?.getBoundingClientRect().top ?? window.innerHeight;
+      const top = Math.max(box.top, 0);
+      const bottom = Math.min(box.bottom, bar) - 2;
+      let hit = false;
+      if (bottom - top > 8) {
+        const wide = window.innerWidth * 0.7;
+        outer: for (const fx of [0.25, 0.5, 0.75])
+          for (const fy of [0.2, 0.55, 0.9]) {
+            const x = box.left + box.width * fx;
+            const y = top + (bottom - top) * fy;
+            const under = document.elementsFromPoint(x, y).find((el) => !dock.contains(el));
+            const target = under?.closest(SEL);
+            if (target && !target.closest(".tabbar") && target.getBoundingClientRect().width < wide) {
+              hit = true;
+              break outer;
+            }
+          }
+      }
+      if (hit !== ducked) {
+        ducked = hit;
+        setDuck(hit);
+      }
+    };
+    let raf = 0;
+    const schedule = () => {
+      if (!raf)
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          measure();
+        });
+    };
+    // Tunggu transisi intip selesai sebelum ukuran pertama.
+    const first = window.setTimeout(() => {
+      locate();
+      measure();
+    }, 400);
+    let resized = 0;
+    const onResize = () => {
+      window.clearTimeout(resized);
+      resized = window.setTimeout(() => {
+        locate();
+        measure();
+      }, 400);
+    };
+    // Isi halaman bisa berubah tanpa digulir (daftar terbuka, soal berganti).
+    const tick = window.setInterval(measure, 900);
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", onResize);
+    return () => {
+      window.clearTimeout(first);
+      window.clearTimeout(resized);
+      window.clearInterval(tick);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", onResize);
+      cancelAnimationFrame(raf);
+    };
+  }, [tucked, away, settings.hidden]);
+
   /** Selama Ikana tampil di dalam halaman, hanya pesan penting yang muncul di pojok. */
   const awayHold = away && (!msg || msg.priority < 2);
   /** Pesan ditahan (tidak diketik, tidak dihitung waktunya) selama diringkas, Ikana mengintip, atau Ikana di dalam halaman. */
@@ -925,6 +1005,7 @@ export function Companion() {
       data-side={settings.side}
       data-dragging={dragPos ? "" : undefined}
       data-tucked={tucked ? "" : undefined}
+      data-duck={tucked && duck ? "" : undefined}
       data-unread={tucked && msg ? "" : undefined}
       data-away={away ? "" : undefined}
       style={
