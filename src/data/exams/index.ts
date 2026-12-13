@@ -1,5 +1,6 @@
 import type { Exam } from "./types";
 import { inggrisExams } from "./inggris";
+import { inggrisExams2 } from "./inggris2";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
@@ -39,9 +40,9 @@ const after: Record<string, Exam[]> = {
 const withLevels = (list: Exam[]) => list.flatMap((e) => [e, ...(after[e.id] ?? [])]);
 
 /** Satu ujian per keluarga (level pertama), untuk daftar ringkas. */
-export const baseExams: Exam[] = [...inggrisExams, ...asiaExams, ...eropaExams];
+export const baseExams: Exam[] = [...inggrisExams, ...inggrisExams2, ...asiaExams, ...eropaExams];
 
-export const exams: Exam[] = [...inggrisExams, ...withLevels(asiaExams), ...withLevels(eropaExams)];
+export const exams: Exam[] = [...inggrisExams, ...inggrisExams2, ...withLevels(asiaExams), ...withLevels(eropaExams)];
 
 // Bagian latihan tambahan (minimal 15 soal per ujian).
 const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXTRA_4, EXTRA_5, EXTRA_6, EXTRA_7, EXTRA_8];
