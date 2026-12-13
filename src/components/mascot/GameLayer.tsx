@@ -2,12 +2,13 @@
 
 import Link from "@/components/Link";
 import { useEffect, useRef, useState } from "react";
-import { X } from "lucide-react";
+import { Award, Shield, X } from "lucide-react";
 import { onGameEvent, type GameEvent } from "@/lib/progress";
 import { badgeById } from "@/data/gamify";
 import { getTuuSettings } from "@/lib/companion";
 import { Mascot } from "./Mascot";
 import { BadgeIcon } from "./BadgeIcon";
+import { langName } from "@/data/langNames";
 
 interface Toast {
   id: number;
@@ -54,6 +55,7 @@ export function GameLayer() {
         let title = "";
         let body = "";
         let icon: React.ReactNode = <Mascot mood="cheer" size={72} />;
+        let link = { href: "/progres/", label: "Lihat progres" };
         if (e.type === "level") {
           title = `Naik ke level ${e.level}!`;
           body = `Gelar baru: ${e.title}. Terus semangat!`;
@@ -69,6 +71,27 @@ export function GameLayer() {
               <BadgeIcon icon={b?.icon ?? "star"} size={56} />
             </span>
           );
+        } else if (e.type === "shield" || e.type === "shield-used") {
+          title = e.type === "shield" ? "Perisai runtunan didapat!" : "Runtunan diselamatkan perisai";
+          body =
+            e.type === "shield"
+              ? `Runtunan ${e.streak} hari. Bila suatu hari terlewat, perisai menjaga runtunan Anda. Kini ${e.n} perisai.`
+              : `${e.used} hari terlewat ditutup perisai. Runtunan tetap ${e.streak} hari, sisa ${e.left} perisai.`;
+          icon = (
+            <span className="toast-badge toast-shield">
+              <Shield size={44} strokeWidth={2.25} />
+            </span>
+          );
+          link = { href: "/progres/#perisai", label: "Tentang perisai" };
+        } else if (e.type === "cert") {
+          title = `Sertifikat ${e.level} siap!`;
+          body = `Semua unit ${e.level} bahasa ${langName(e.lang)} selesai.`;
+          icon = (
+            <span className="toast-badge toast-cert">
+              <Award size={44} strokeWidth={2.25} />
+            </span>
+          );
+          link = { href: `/sertifikat/?b=${e.lang}&l=${e.level}`, label: "Lihat sertifikat" };
         }
         return (
           <div key={t.id} className="celebrate" role="status">
@@ -76,8 +99,8 @@ export function GameLayer() {
             <div>
               <strong>{title}</strong>
               <p className="small">{body}</p>
-              <Link href="/progres/" className="small">
-                Lihat progres
+              <Link href={link.href} className="small">
+                {link.label}
               </Link>
             </div>
             <button type="button" className="icon-btn" onClick={() => dismiss(t.id)} aria-label="Tutup">

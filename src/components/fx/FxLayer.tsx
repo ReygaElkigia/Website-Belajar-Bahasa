@@ -398,6 +398,8 @@ export function FxLayer() {
       if (e.type === "level") sides(2);
       else if (e.type === "goal") sides(1.3);
       else if (e.type === "badge") fire(1.1, innerWidth / 2, innerHeight * 0.6);
+      else if (e.type === "cert") sides(2);
+      else if (e.type === "shield") fire(0.9, innerWidth / 2, innerHeight * 0.6);
     });
     const onCustom = (e: Event) => {
       const d = (e as CustomEvent<{ power?: number; x?: number; y?: number }>).detail ?? {};

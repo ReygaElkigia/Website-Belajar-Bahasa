@@ -1839,6 +1839,110 @@ body {
   background: var(--pen);
 }
 
+/* Hari yang diselamatkan perisai runtunan. */
+.calendar i[data-frozen] {
+  background: repeating-linear-gradient(135deg, #2f7fd8 0 3px, color-mix(in srgb, #2f7fd8 35%, var(--sheet)) 3px 6px);
+}
+
+.shield-card {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 20px 22px;
+  border: 1px solid var(--rule);
+  border-radius: 18px;
+  background: var(--sheet);
+  scroll-margin-top: 90px;
+}
+
+.shield-icons {
+  display: flex;
+  gap: 6px;
+  flex: none;
+}
+
+.shield-icons span {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: var(--sheet-2);
+  color: var(--ink-3, #9aa3ad);
+}
+
+.shield-icons span[data-on] {
+  background: color-mix(in srgb, #2f7fd8 14%, var(--sheet));
+  color: #2f7fd8;
+}
+
+.shield-icons span[data-on] svg {
+  fill: color-mix(in srgb, #2f7fd8 30%, transparent);
+}
+
+#sertifikat {
+  scroll-margin-top: 90px;
+}
+
+.cert-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.cert-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--sheet);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.cert-item:hover {
+  border-color: #c99a2e;
+}
+
+.cert-item-text {
+  display: grid;
+  flex: 1;
+}
+
+.cert-item .flag {
+  flex: none;
+}
+
+.cert-item > svg {
+  color: #c99a2e;
+}
+
+.cert-next {
+  display: grid;
+  gap: 10px;
+  max-width: 420px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cert-next .bar {
+  margin-top: 4px;
+}
+
+@media (max-width: 560px) {
+  .shield-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {

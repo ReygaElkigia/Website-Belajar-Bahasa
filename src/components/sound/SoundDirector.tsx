@@ -147,6 +147,13 @@ export function SoundDirector() {
         } else if (e.type === "goal") {
           window.setTimeout(() => sfx.levelUp(), 700);
           say("yatta", 1.6, true);
+        } else if (e.type === "shield") {
+          window.setTimeout(() => sfx.badge(), 700);
+        } else if (e.type === "shield-used") {
+          window.setTimeout(() => sfx.magic(), 300);
+        } else if (e.type === "cert") {
+          window.setTimeout(() => sfx.levelUp(), 500);
+          say("yatta", 1.6, true);
         }
       }),
     [],

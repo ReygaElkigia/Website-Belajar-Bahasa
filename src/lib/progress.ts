@@ -33,6 +33,9 @@ export interface ProgressState {
   mistakes: Record<string, Record<string, number>>; // lang -> id kata/frasa -> berapa kali salah
   placed: Record<string, string>; // lang -> unit awal hasil tes penempatan
   grammar: Record<string, Record<string, PathNode>>; // lang -> id topik tata bahasa -> hasil latihan
+  shields: number; // perisai runtunan yang siap dipakai (0..MAX_SHIELDS)
+  frozen: string[]; // hari yang diselamatkan perisai, YYYY-MM-DD (bukan hari aktif)
+  certs: Record<string, Record<string, string>>; // lang -> level (A1..C2) -> tanggal sertifikat YYYY-MM-DD
 }
 
 export interface PathNode {
@@ -54,6 +57,9 @@ export interface LessonResult {
 }
 
 export const MAX_HEARTS = 5;
+/** Perisai runtunan: didapat tiap kelipatan SHIELD_EVERY hari runtunan, paling banyak MAX_SHIELDS. */
+export const MAX_SHIELDS = 2;
+export const SHIELD_EVERY = 7;
 export const HEART_MS = 30 * 60_000;
 
 const KEY = "tutur:progress:v1";
@@ -75,6 +81,9 @@ const EMPTY: ProgressState = {
   mistakes: {},
   placed: {},
   grammar: {},
+  shields: 0,
+  frozen: [],
+  certs: {},
 };
 
 /* ---------- Peristiwa permainan (untuk maskot dan notifikasi) ---------- */
@@ -83,7 +92,13 @@ export type GameEvent =
   | { type: "xp"; amount: number; reason: string; lang?: string }
   | { type: "level"; level: number; title: string }
   | { type: "badge"; id: string }
-  | { type: "goal"; goal: number };
+  | { type: "goal"; goal: number }
+  /** Perisai runtunan baru didapat; `n` = jumlah perisai sekarang. */
+  | { type: "shield"; n: number; streak: number }
+  /** Perisai dipakai untuk menyelamatkan runtunan dari hari yang terlewat. */
+  | { type: "shield-used"; used: number; left: number; streak: number }
+  /** Semua unit satu level selesai: sertifikat siap. */
+  | { type: "cert"; lang: string; level: string };
 
 const gameListeners = new Set<(e: GameEvent) => void>();
 
@@ -118,8 +133,21 @@ function read(): ProgressState {
 
 function ensureLoaded() {
   if (!loaded && typeof window !== "undefined") {
-    state = read();
     loaded = true;
+    const raw = read();
+    // Hari yang terlewat sejak kunjungan terakhir diselamatkan perisai (bila cukup),
+    // dan sertifikat untuk level yang sudah tuntas sebelum fitur ini dicatat.
+    const { next, used } = protectStreak(raw);
+    state = backfillCerts(next);
+    if (state !== raw) {
+      try {
+        window.localStorage.setItem(KEY, JSON.stringify(state));
+      } catch {
+        /* abaikan */
+      }
+    }
+    // Pendengar (Ikana, notifikasi) baru terpasang setelah halaman tampil.
+    if (used) window.setTimeout(() => emit([{ type: "shield-used", used, left: state.shields, streak: streak(state.days, state.frozen) }]), 2500);
   }
 }
 
@@ -170,9 +198,58 @@ export function today() {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
+const dayKey = (x: Date) =>
+  `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`;
+
+/**
+ * Bila ada hari yang terlewat sejak hari aktif terakhir dan perisainya cukup,
+ * hari-hari itu ditandai diselamatkan (frozen) sehingga runtunan tidak putus.
+ * Bila perisai tidak cukup, tidak ada yang dipakai (runtunan memang putus).
+ */
+function protectStreak(s: ProgressState): { next: ProgressState; used: number } {
+  if (!s.shields || !s.days.length) return { next: s, used: 0 };
+  const on = new Set([...s.days, ...s.frozen]);
+  const missing: string[] = [];
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  while (!on.has(dayKey(d)) && missing.length <= s.shields) {
+    missing.push(dayKey(d));
+    d.setDate(d.getDate() - 1);
+  }
+  if (!missing.length || missing.length > s.shields) return { next: s, used: 0 };
+  return {
+    next: { ...s, shields: s.shields - missing.length, frozen: [...s.frozen, ...missing].slice(-60) },
+    used: missing.length,
+  };
+}
+
 function withToday(s: ProgressState): ProgressState {
   const t = today();
-  return s.days.includes(t) ? s : { ...s, days: [...s.days, t].slice(-400) };
+  if (s.days.includes(t)) return s;
+  // Hari baru (mis. situs dibiarkan terbuka melewati tengah malam): cek perisai dulu.
+  const { next } = protectStreak(s);
+  return { ...next, days: [...next.days, t].slice(-400) };
+}
+
+/** Level yang semua unitnya sudah lulus (skor ≥ PASS) untuk satu bahasa. */
+export function levelsDone(s: ProgressState, lang: string): string[] {
+  const by: Record<string, boolean> = {};
+  for (const u of unitsFor(lang)) by[u.level] = (by[u.level] ?? true) && (s.done[lang]?.[u.id] ?? 0) >= PASS;
+  return Object.entries(by)
+    .filter(([, ok]) => ok)
+    .map(([lv]) => lv);
+}
+
+/** Catat tanggal sertifikat untuk level yang tuntas tapi belum tercatat (tanpa peristiwa). */
+function backfillCerts(s: ProgressState): ProgressState {
+  let certs = s.certs;
+  for (const lang of Object.keys(s.done)) {
+    for (const lv of levelsDone(s, lang)) {
+      if (certs[lang]?.[lv]) continue;
+      certs = { ...certs, [lang]: { ...certs[lang], [lv]: today() } };
+    }
+  }
+  return certs === s.certs ? s : { ...s, certs };
 }
 
 export function badgeFacts(s: ProgressState): BadgeFacts {
@@ -189,7 +266,7 @@ export function badgeFacts(s: ProgressState): BadgeFacts {
     examParts: Object.values(s.exams).reduce((n, e) => n + Object.keys(e).length, 0),
     readingsB1: Object.values(s.reads).filter((r) => (r.rina ?? 0) >= PASS).length,
     readingsPassed: Object.values(s.reads).reduce((n, r) => n + Object.values(r).filter((x) => x >= PASS).length, 0),
-    streak: streak(s.days),
+    streak: streak(s.days, s.frozen),
     goalDays: Object.values(s.xpDays).filter((x) => x >= s.goal).length,
     level: levelInfo(s.xp).level,
   };
@@ -200,7 +277,24 @@ function commitWithXp(next: ProgressState, amount: number, reason: string, lang?
   const t = today();
   const before = state;
   let s = withToday(next);
+  // Sertifikat dan perisai dikirim lebih dulu: Ikana menampilkannya dan mengantrekan
+  // perayaan lain (naik level, lencana) di belakangnya.
   const events: GameEvent[] = [];
+  // Perisai runtunan: tiap kali runtunan mencapai kelipatan SHIELD_EVERY hari.
+  const run0 = streak(before.days, before.frozen);
+  const run1 = streak(s.days, s.frozen);
+  if (run1 > run0 && run1 % SHIELD_EVERY === 0 && s.shields < MAX_SHIELDS) {
+    s = { ...s, shields: s.shields + 1 };
+    events.unshift({ type: "shield", n: s.shields, streak: run1 });
+  }
+  // Sertifikat: level yang baru saja tuntas untuk bahasa ini.
+  if (lang) {
+    for (const lv of levelsDone(s, lang)) {
+      if (s.certs[lang]?.[lv]) continue;
+      s = { ...s, certs: { ...s.certs, [lang]: { ...s.certs[lang], [lv]: t } } };
+      events.unshift({ type: "cert", lang, level: lv });
+    }
+  }
   if (amount > 0) {
     s = { ...s, xp: s.xp + amount, xpDays: { ...s.xpDays, [t]: (s.xpDays[t] ?? 0) + amount } };
     events.push({ type: "xp", amount, reason, lang });
@@ -293,8 +387,9 @@ export function resetProgress() {
   commit(EMPTY);
 }
 
-export function streak(days: string[]) {
-  const set = new Set(days);
+/** Runtunan hari; hari yang diselamatkan perisai (`frozen`) ikut dihitung. */
+export function streak(days: string[], frozen: string[] = []) {
+  const set = new Set([...days, ...frozen]);
   let count = 0;
   const d = new Date();
   // Hari ini belum aktif tidak memutus runtunan kemarin.

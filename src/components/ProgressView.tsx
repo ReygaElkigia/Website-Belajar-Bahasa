@@ -3,7 +3,8 @@
 import Link from "@/components/Link";
 import { useEffect, useState } from "react";
 import { unitsFor } from "@/data/curriculum";
-import { PASS, learnedCount, resetProgress, setGoal, streak, today, useProgress } from "@/lib/progress";
+import { Award, Shield } from "lucide-react";
+import { MAX_SHIELDS, PASS, SHIELD_EVERY, learnedCount, resetProgress, setGoal, streak, today, useProgress } from "@/lib/progress";
 import { BADGES, GOALS, levelInfo } from "@/data/gamify";
 import { Mascot } from "./mascot/Mascot";
 import { BadgeIcon } from "./mascot/BadgeIcon";
@@ -39,14 +40,32 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
     0,
   );
   const words = languages.reduce((n, l) => n + learnedCount(p, l.slug), 0);
-  const run = streak(p.days);
+  const run = streak(p.days, p.frozen);
 
   const set = new Set(p.days);
+  const frozen = new Set(p.frozen);
+  const toShield = SHIELD_EVERY - (run % SHIELD_EVERY);
+  const certs = Object.entries(p.certs).flatMap(([slug, lv]) =>
+    Object.entries(lv).map(([level, date]) => ({ slug, level, date, name: languages.find((l) => l.slug === slug)?.name ?? slug })),
+  );
+  certs.sort((a, b) => b.date.localeCompare(a.date) || a.level.localeCompare(b.level));
+  // Level berikutnya per bahasa yang sedang dipelajari: unit lulus / unit di level itu.
+  const nextCerts = languages
+    .filter((l) => p.done[l.slug])
+    .map((l) => {
+      const units = unitsFor(l.slug);
+      const level = [...new Set(units.map((u) => u.level))].find((lv) => !p.certs[l.slug]?.[lv]);
+      if (!level) return null;
+      const inLevel = units.filter((u) => u.level === level);
+      const done = inLevel.filter((u) => (p.done[l.slug]?.[u.id] ?? 0) >= PASS).length;
+      return { slug: l.slug, name: l.name, level, done, total: inLevel.length };
+    })
+    .filter((x): x is NonNullable<typeof x> => x !== null && x.done > 0);
   const cells = Array.from({ length: DAYS }, (_, k) => {
     const d = new Date();
     d.setDate(d.getDate() - (DAYS - 1 - k));
     const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-    return { key, on: set.has(key), label: d.toLocaleDateString("id-ID", { day: "numeric", month: "long" }) };
+    return { key, on: set.has(key), frozen: frozen.has(key), label: d.toLocaleDateString("id-ID", { day: "numeric", month: "long" }) };
   });
 
   const lv = levelInfo(p.xp);
@@ -144,10 +163,87 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
         <h2 style={{ fontSize: 22, marginBottom: 16 }}>Empat minggu terakhir</h2>
         <div className="calendar" role="img" aria-label={`${cells.filter((c) => c.on).length} hari aktif dalam ${DAYS} hari terakhir`}>
           {cells.map((c) => (
-            <i key={c.key} data-on={c.on} title={`${c.label}${c.key === today() ? " (hari ini)" : ""}`} />
+            <i
+              key={c.key}
+              data-on={c.on}
+              data-frozen={!c.on && c.frozen ? "" : undefined}
+              title={`${c.label}${c.key === today() ? " (hari ini)" : ""}${!c.on && c.frozen ? " · diselamatkan perisai" : ""}`}
+            />
           ))}
         </div>
-        <p className="small muted mt-3">Setiap kotak adalah satu hari. Kotak biru berarti Anda menyelesaikan kuis atau kartu hafalan hari itu.</p>
+        <p className="small muted mt-3">
+          Setiap kotak adalah satu hari. Kotak biru berarti Anda menyelesaikan kuis atau kartu hafalan hari itu
+          {cells.some((c) => !c.on && c.frozen) ? "; kotak bergaris berarti hari itu diselamatkan perisai runtunan" : ""}.
+        </p>
+      </section>
+
+      <section id="perisai" className="shield-card">
+        <div className="shield-icons" aria-hidden>
+          {Array.from({ length: MAX_SHIELDS }, (_, k) => (
+            <span key={k} data-on={k < p.shields || undefined}>
+              <Shield size={30} strokeWidth={2.25} />
+            </span>
+          ))}
+        </div>
+        <div>
+          <h2 style={{ fontSize: 22, marginBottom: 6 }}>
+            Perisai runtunan: {p.shields} dari {MAX_SHIELDS}
+          </h2>
+          <p className="small muted">
+            Setiap {SHIELD_EVERY} hari runtunan, Anda mendapat satu perisai. Bila suatu hari Anda tidak sempat belajar, perisai
+            otomatis dipakai sehingga runtunan tidak putus.
+          </p>
+          <p className="small mt-2" style={{ fontWeight: 600 }}>
+            {p.shields >= MAX_SHIELDS
+              ? "Perisai penuh. Pakai atau jaga runtunan Anda untuk mengisinya lagi nanti."
+              : run === 0
+                ? `Belajar ${SHIELD_EVERY} hari berturut-turut untuk mendapat perisai pertama.`
+                : `${toShield} hari lagi menuju perisai berikutnya.`}
+          </p>
+        </div>
+      </section>
+
+      <section id="sertifikat">
+        <h2 style={{ fontSize: 22, marginBottom: 6 }}>Sertifikat</h2>
+        <p className="small muted" style={{ marginBottom: 18 }}>
+          Selesaikan semua unit dalam satu level (misalnya A1) untuk mendapat sertifikat penyelesaian yang bisa dicetak atau disimpan
+          sebagai PDF.
+        </p>
+        {certs.length > 0 && (
+          <ul className="cert-list">
+            {certs.map((c) => (
+              <li key={`${c.slug}-${c.level}`}>
+                <Link href={`/sertifikat/?b=${c.slug}&l=${c.level}`} className="cert-item">
+                  <Flag slug={c.slug} size={30} />
+                  <span className="cert-item-text">
+                    <strong>
+                      Bahasa {c.name} {c.level}
+                    </strong>
+                    <span className="tiny muted">
+                      {new Date(`${c.date}T12:00:00`).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}
+                    </span>
+                  </span>
+                  <Award size={22} aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+        {nextCerts.length > 0 && (
+          <ul className="cert-next">
+            {nextCerts.map((n) => (
+              <li key={n.slug}>
+                <span className="small">
+                  {n.name} {n.level}: {n.done} dari {n.total} unit
+                </span>
+                <div className="bar" aria-hidden>
+                  <i style={{ width: `${Math.round((n.done / n.total) * 100)}%` }} />
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+        {certs.length === 0 && nextCerts.length === 0 && <p className="small muted">Belum ada sertifikat. Mulai dari unit pertama di jalur belajar.</p>}
       </section>
 
       <section>

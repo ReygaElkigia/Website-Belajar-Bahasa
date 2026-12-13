@@ -102,7 +102,7 @@ export function PathMap({ lang, units, stories }: Props) {
   }, [openKey]);
 
   const hearts = heartsNow(p, now);
-  const run = streak(p.days);
+  const run = streak(p.days, p.frozen);
   const todayXp = p.xpDays[today()] ?? 0;
   const goalPct = Math.min(100, Math.round((todayXp / p.goal) * 100));
   const doneCount = Object.keys(results).length;
