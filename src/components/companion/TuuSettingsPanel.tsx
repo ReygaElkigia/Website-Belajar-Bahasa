@@ -15,6 +15,7 @@ export function TuuSettingsPanel({ compact }: { compact?: boolean }) {
       const m = JSON.parse(localStorage.getItem("tutur:tuu:memory") || "{}");
       m.introDone = false;
       localStorage.setItem("tutur:tuu:memory", JSON.stringify(m));
+      localStorage.removeItem("tutur:tuu:intro-seen");
       sessionStorage.removeItem("tuu:greeted");
     } catch {
       /* abaikan */
