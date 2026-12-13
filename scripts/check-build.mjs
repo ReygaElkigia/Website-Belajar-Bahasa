@@ -46,10 +46,11 @@ for (const [rel, marker] of pages) {
   if (html && !html.includes(marker)) fail(`${rel}: penanda "${marker}" tidak ditemukan`);
 }
 
-// Tautan Beranda harus ada di setiap halaman isi (navigasi atas).
+// Navigasi utama dan tautan ke beranda (logo Tutur) harus ada di setiap halaman isi.
 for (const rel of ["index.html", "kamus/index.html", "bahasa/jepang/index.html", "bahasa/jepang/salam/index.html"]) {
   const html = read(rel);
-  if (html && !html.includes(">Beranda</a>")) fail(`${rel}: tautan Beranda tidak ada`);
+  if (html && !html.includes(`aria-label="Tutur, ke beranda"`)) fail(`${rel}: tautan ke beranda tidak ada`);
+  if (html && !html.includes(`class="side-nav"`)) fail(`${rel}: navigasi kiri tidak ada`);
   if (html && !html.includes(`rel="canonical"`)) fail(`${rel}: tag canonical tidak ada`);
 }
 
