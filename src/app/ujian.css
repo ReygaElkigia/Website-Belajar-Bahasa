@@ -798,3 +798,55 @@ body[data-exam] .fx-layer {
     padding: 10px 12px;
   }
 }
+
+/* Tahap kesulitan bank soal. */
+.bank-stage {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 8px;
+  font-size: 15px;
+}
+
+.bank-qs li:first-child .bank-stage {
+  margin-top: 0;
+}
+
+.bank-level {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 99px;
+  background: var(--ok-wash);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.bank-stage .bank-level {
+  margin-left: 0;
+}
+
+.bank-level[data-level="2"] {
+  background: var(--pen-wash);
+}
+
+.bank-level[data-level="3"] {
+  background: var(--bad-wash);
+}
+
+/* Layar sempit: judul tugas di baris sendiri, tombol kembali dan panah di atasnya. */
+@media (max-width: 560px) {
+  .bank-head {
+    flex-wrap: wrap;
+  }
+
+  .bank-head-title {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .bank-step {
+    margin-left: auto;
+  }
+}

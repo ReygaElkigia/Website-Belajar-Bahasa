@@ -9,7 +9,9 @@ import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..");
 const require = createRequire(import.meta.url);
-const { exams, questionCount } = require(path.join(ROOT, ".tmp", "exams", "data", "exams", "index.js"));
+// EXAMS_DIR: folder hasil kompilasi lain (mis. .tmp/exams-ielts) bila beberapa pemeriksaan berjalan bersamaan.
+const DIR = process.env.EXAMS_DIR ? path.resolve(ROOT, process.env.EXAMS_DIR) : path.join(ROOT, ".tmp", "exams");
+const { exams, questionCount } = require(path.join(DIR, "data", "exams", "index.js"));
 
 const only = process.argv.slice(2);
 const errors = [];

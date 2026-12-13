@@ -93,6 +93,7 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
               <p className="small muted" style={{ marginBottom: 24 }}>
                 {questionCount(e) + (e.bank?.length ?? 0)} soal dikelompokkan per jenis tugas. Pilih tugasnya, lalu pilih nomor
                 soal yang ingin dikerjakan. Jawaban langsung dinilai, dan soal yang sudah dikerjakan ditandai.
+                {e.bank?.some((q) => q.level) && " Soal di setiap tugas berurutan dari tahap Dasar, Menengah, sampai Mahir."}
               </p>
               <PremiumGate locked={!baseExams.some((b) => b.id === e.id)} what="bank soal ujian tingkat lanjut ini">
                 <ExamBank exam={e} tts={l.tts} dir={l.dir} />
