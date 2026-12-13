@@ -86,6 +86,12 @@ export function Dictionary({ langs }: { langs: LangInfo[] }) {
   const router = useRouter();
   const [q, setQ] = useState(params.get("q") ?? "");
   const [only, setOnly] = useState(params.get("bahasa") ?? "semua");
+  // Menu atau pemilih bahasa bisa mengganti ?bahasa= tanpa memuat ulang halaman.
+  const paramLang = params.get("bahasa");
+  useEffect(() => {
+    if (paramLang && langs.some((l) => l.slug === paramLang)) setOnly(paramLang);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [paramLang]);
 
   // Kosakata per bahasa, diunduh saat pengunjung mulai mencari (fokus, mengetik, atau memilih bahasa).
   const [lex, setLex] = useState<Record<string, Lexicon>>({});

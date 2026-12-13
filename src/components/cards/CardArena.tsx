@@ -9,7 +9,7 @@ import { buildDecks, enrichKanji, loadKanji, type Deck, type DeckGroup, type Gam
 import { MODES, deckStars, langStars, saveGame, useCardScores, type GameMode } from "@/lib/cardGame";
 import { gainXp, mistakeIds, useProgress } from "@/lib/progress";
 import { isPremium, useAccount } from "@/lib/account";
-import { useCurrentLang } from "@/lib/currentLang";
+import { setCurrentLang, useCurrentLang } from "@/lib/currentLang";
 import { sfx } from "@/lib/sfx";
 import { tuu } from "@/lib/companion";
 import { themeFor, themeVars } from "@/data/themes";
@@ -119,6 +119,8 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
     const q = new URLSearchParams(params.toString());
     q.set("bahasa", s);
     q.delete("unit");
+    // Memilih bahasa di arena juga mengganti bahasa yang sedang dipelajari, agar menu kiri ikut.
+    setCurrentLang(s);
     router.replace(`/latihan/?${q.toString()}`, { scroll: false });
     setScreen({ kind: "decks" });
     setMood("idle");

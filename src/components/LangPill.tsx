@@ -58,6 +58,18 @@ export function LangPill({ langs }: { langs: LangMeta[] }) {
   };
   const units = unitsFor(lang?.slug);
 
+  // Ganti bahasa sambil tetap di bagian yang sama (Ujian, Latihan, Kamus, Huruf); selain itu ke jalur belajar.
+  const switchHref = (s: string) => {
+    const p = path ?? "/";
+    // Hanya bagian yang ada untuk setiap bahasa (Kanji, Kerja, Menulis, Tonton tidak selalu ada).
+    const sub = /^\/bahasa\/[^/]+\/(ujian|huruf|tata-bahasa|bacaan|kalimat)\/?$/.exec(p);
+    if (sub) return `/bahasa/${s}/${sub[1]}/`;
+    if (p.startsWith("/ujian")) return `/bahasa/${s}/ujian/`;
+    if (p.startsWith("/latihan")) return `/latihan/?bahasa=${s}`;
+    if (p.startsWith("/kamus") && !/^\/kamus\/[^/]+/.test(p)) return `/kamus/?bahasa=${s}`;
+    return `/bahasa/${s}/jalur/`;
+  };
+
   if (!mounted) return <div className="lang-pill-slot" aria-hidden />;
 
   const t = lang ? themeFor(lang.slug) : null;
@@ -136,7 +148,8 @@ export function LangPill({ langs }: { langs: LangMeta[] }) {
               return (
                 <li key={l.slug}>
                   <Link
-                    href={`/bahasa/${l.slug}/jalur/`}
+                    href={switchHref(l.slug)}
+                    onClick={() => setCurrentLang(l.slug)}
                     className="lang-menu-item"
                     aria-current={l.slug === slug ? "true" : undefined}
                     data-photo={PHOTO_ART.has(l.slug) || undefined}
