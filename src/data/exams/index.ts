@@ -5,6 +5,14 @@ import { pteBank } from "./bank/pte";
 import { ieltsBank } from "./bank/ielts";
 import { toeflBank } from "./bank/toefl";
 import { toeflItpBank } from "./bank/toefl-itp";
+import { toeicBank } from "./bank/toeic";
+import { b2FirstBank } from "./bank/b2-first";
+import { duolingoBank } from "./bank/duolingo";
+import { jlptN5Bank } from "./bank/jlpt-n5";
+import { jlptN4Bank } from "./bank/jlpt-n4";
+import { topik1Bank } from "./bank/topik-1";
+import { hsk1Bank } from "./bank/hsk-1";
+import { hsk2Bank } from "./bank/hsk-2";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
@@ -53,7 +61,15 @@ const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXT
 for (const e of exams) for (const x of EXTRAS) if (x[e.id]) e.parts.push(...x[e.id].filter((p) => !e.parts.some((q) => q.id === p.id)));
 
 // Bank soal per jenis tugas.
-const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = { pte: pteBank, ielts: ieltsBank, toefl: toeflBank, "toefl-itp": toeflItpBank };
+const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = { pte: pteBank, ielts: ieltsBank, toefl: toeflBank, "toefl-itp": toeflItpBank,
+  toeic: toeicBank,
+  "b2-first": b2FirstBank,
+  duolingo: duolingoBank,
+  "jlpt-n5": jlptN5Bank,
+  "jlpt-n4": jlptN4Bank,
+  "topik-1": topik1Bank,
+  "hsk-1": hsk1Bank,
+  "hsk-2": hsk2Bank };
 for (const e of exams) if (BANKS[e.id]) Object.assign(e, BANKS[e.id]);
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));

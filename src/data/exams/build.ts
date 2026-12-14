@@ -18,6 +18,9 @@ export function mc(q: Omit<McQuestion, "type" | "options" | "answer"> & { opts: 
 
 export function gap(q: Omit<GapQuestion, "type" | "gaps"> & { gaps: string[][] }): Question {
   const { gaps, ...rest } = q;
+  // Majukan putaran juga di sini, supaya soal rumpang berturut-turut tidak selalu
+  // menaruh jawaban di posisi yang sama.
+  turn = (turn * 7 + 3) % 11;
   return { type: "gap", ...rest, gaps: gaps.map((g, i) => place(g, (turn + i * 2 + 1) % g.length)) };
 }
 
