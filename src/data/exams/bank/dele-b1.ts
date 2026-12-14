@@ -574,12 +574,318 @@ const oral4: Question[] = [
   speak(O4, 3, "Imagine que su vecino de arriba hace mucho ruido por las noches desde hace semanas. Usted llama a su puerta para hablar con él (el examinador): explique el problema, escuche su versión y lleguen a un acuerdo.", ["Membuka percakapan dengan ramah.", "Menjelaskan masalah dan akibatnya (desde hace…, no puedo dormir).", "Usulan dengan ¿Le importaría…? / Le agradecería que….", "Mencapai kesepakatan dan menutup dengan baik."], "Buenas noches, perdone que le moleste. Soy su vecina del tercero. Quería comentarle una cosa: desde hace unas semanas se oye mucho ruido en su piso por las noches, música y pasos hasta la una o las dos de la mañana. Yo me levanto a las seis para trabajar y no consigo dormir bien. Ah, ¿que acaba de tener un bebé y por eso camina tanto de noche? Lo entiendo perfectamente, enhorabuena. Pero ¿le importaría bajar un poco la música después de las once? Y quizás podría poner una alfombra en el pasillo. Muchas gracias, seguro que nos entendemos.", ROL, { audio: "¿Sí? Buenas noches. ¿Qué desea?" }),
 ];
 
+// =====================================================================
+// Tambahan: agar setiap tarea objektif punya minimal 15 soal (5 per tahap)
+// =====================================================================
+
+const GR = "Gramática";
+const CO = "Conectores";
+
+// ---------- Lectura Tarea 1 ----------
+
+const CENTRO =
+  "ACTIVIDADES DEL CENTRO CULTURAL\n\nA. Taller de guitarra. Para principiantes, no hace falta saber música. Los sábados por la mañana. Cada alumno debe traer su propio instrumento.\nB. Club de lectura en inglés. Una vez al mes se comenta una novela en inglés. Se necesita un nivel intermedio.\nC. Gimnasia suave para mayores de sesenta años. Ejercicios sencillos para mantenerse en forma sin hacerse daño. Martes y jueves por la mañana.\nD. Fotografía con el móvil. Aprenda a hacer mejores fotos con su teléfono, sin necesidad de cámara. Miércoles por la tarde.\nE. Salsa en pareja. Viernes por la noche. Las inscripciones se hacen por parejas.\nF. Teatro para niños de ocho a doce años. Sábados por la tarde. Al final del curso, los alumnos representan una obra para las familias.";
+
+const RESTAURANTES =
+  "RESTAURANTES DE LA ZONA\n\nA. La Huerta. Cocina vegetariana con verduras de su propio huerto. Menú del día a doce euros, solo a mediodía.\nB. Asador Don Pepe. Carnes a la brasa. Dispone de un salón privado para grupos de hasta cuarenta personas. Imprescindible reservar.\nC. Sushi Kaze. Comida japonesa para llevar o a domicilio. No tiene mesas.\nD. Mar y Tierra. Pescado fresco y una gran terraza frente al puerto. Abierto todos los días hasta medianoche.\nE. Pizzería Nonna. Zona de juegos y menú especial para niños. Cerrado los lunes.\nF. Café Lento. Desayunos y meriendas en un ambiente tranquilo. Wifi gratis y enchufes en todas las mesas para trabajar con el portátil.";
+
+const EMPLEOS =
+  "OFERTAS DE EMPLEO\n\nA. Hotel Las Dunas busca recepcionista para la temporada de verano, de junio a septiembre. Imprescindible hablar inglés y alemán. Alojamiento incluido.\nB. Librería Pérgola necesita dependiente a media jornada, de lunes a viernes por la tarde. Se valorará la experiencia en el sector.\nC. Empresa de mensajería busca repartidores con carné de conducir y vehículo propio. Horario de mañana. Contrato indefinido.\nD. Academia Babel busca profesor nativo de francés para dar clases a adultos los sábados.\nE. Residencia de mayores necesita auxiliar para el turno de noche. Se requiere titulación en cuidados.\nF. Agencia de traducción busca traductor de inglés para trabajar desde casa durante todo el año. Horario flexible.";
+
+const lectura1b: Question[] = [
+  pick(L1, 1, { passage: CENTRO }, `Carmen tiene sesenta y siete años. El médico le ha recomendado moverse más, pero sin hacer ejercicios demasiado intensos. ${WHO_TEXT}`, LETTERS, 2, "C: gimnastik ringan khusus untuk usia di atas enam puluh tahun. E juga gerak badan, tetapi bukan latihan ringan dan pendaftarannya harus berpasangan."),
+  pick(L1, 1, { passage: CENTRO }, `Daniel tiene una guitarra en casa desde hace años, pero nunca ha estudiado música. Entre semana trabaja todo el día. ${WHO_TEXT}`, LETTERS, 0, "A: kelas gitar untuk pemula tanpa dasar musik, hari Sabtu pagi, dan peserta membawa alat musik sendiri."),
+  pick(L1, 2, { passage: RESTAURANTES }, `Marisa organiza la cena de jubilación de un compañero. Serán unas treinta personas y quieren un espacio solo para ellos. ${WHO_TEXT}`, LETTERS, 1, "B: punya ruang privat untuk rombongan sampai empat puluh orang. D buka sampai tengah malam, tetapi tidak menyebut ruang khusus rombongan."),
+  pick(L1, 2, { passage: RESTAURANTES }, `Héctor es traductor autónomo y no le gusta trabajar en casa. Busca un lugar tranquilo donde pasar la mañana con su ordenador. ${WHO_TEXT}`, LETTERS, 5, "F: suasana tenang, wifi gratis, dan colokan listrik di setiap meja untuk bekerja dengan laptop."),
+  pick(L1, 3, { passage: EMPLEOS }, `Nuria estudia en la universidad por las mañanas y busca un trabajo para las tardes, de lunes a viernes, porque los fines de semana va a ver a su familia. ${WHO_TEXT}`, LETTERS, 1, "B: paruh waktu, Senin sampai Jumat sore. D hanya hari Sabtu dan E giliran malam, jadi tidak cocok."),
+  pick(L1, 3, { passage: EMPLEOS }, `Bruno habla inglés y alemán perfectamente. Cuida de su madre, que está enferma, así que necesita un trabajo para todo el año que pueda hacer sin salir de casa. ${WHO_TEXT}`, LETTERS, 5, "F: menerjemahkan dari rumah sepanjang tahun. A memang meminta bahasa Inggris dan Jerman, tetapi hanya untuk musim panas dan harus bekerja di hotel."),
+];
+
+// ---------- Lectura Tarea 2 ----------
+
+const CORO =
+  "EL CORO DE LOS QUE NO SABEN CANTAR\n\nTodos los jueves por la tarde, en el salón de actos de un colegio de Zaragoza, se reúnen unas cuarenta personas para cantar. Tienen entre veinte y ochenta años y casi ninguna ha estudiado música. Algunas, incluso, llegaron convencidas de que cantaban fatal. «Esa es precisamente la idea», explica Teresa Lozano, la directora del coro. «Aquí no hacemos pruebas de voz. Puede entrar cualquiera».\nTeresa es profesora de música y creó el coro hace ocho años, después de oír a muchos adultos contar que, de niños, no los habían dejado cantar en el coro del colegio porque desafinaban. «Me parecía muy triste. Cantar es como caminar: todo el mundo puede aprender».\nEl coro canta canciones populares de distintos países y actúa dos veces al año, en Navidad y en las fiestas del barrio. Para Joaquín, un conductor de autobús jubilado, el jueves es el mejor día de la semana. «Mi mujer dice que en casa canto todavía peor que antes, pero ahora lo hago sin vergüenza», cuenta entre risas.";
+
+const AULAS =
+  "VOLVER A CLASE A LOS SETENTA\n\nCuando Amparo Sanz se jubiló, después de cuarenta años trabajando en una fábrica de zapatos de Elche, sus hijos le regalaron un viaje y una tableta. Ella, sin embargo, tenía otros planes: matricularse en la universidad. Hoy, con setenta y un años, cursa el tercer año del programa para mayores de su universidad, donde estudia Historia del Arte, Literatura y hasta un poco de Psicología.\nEstos programas, que ofrecen muchas universidades españolas, no exigen ningún título previo ni tienen exámenes obligatorios. Al terminar, los alumnos reciben un diploma propio de la universidad, que no equivale a un grado oficial. «Nadie viene aquí a buscar trabajo», resume el coordinador del programa, Ignacio Ferrándiz. «Vienen por curiosidad y, muchas veces, para cumplir un sueño que tuvieron que aplazar».\nEs el caso de Amparo, que dejó el colegio a los catorce años porque en su casa hacía falta otro sueldo. «Mi padre decía que estudiar era cosa de ricos», recuerda. Lo que más valora, además de las clases, es la relación con los estudiantes jóvenes: algunas asignaturas se comparten con alumnos del grado ordinario, y este curso ha formado un grupo de trabajo con tres chicas de veinte años. «Al principio me trataban como a una abuela; ahora me llaman para pedirme los apuntes».";
+
+const lectura2b: Question[] = [
+  ...choose(L2, 1, { passage: CORO }, [
+    ["¿Qué hace falta para entrar en el coro?", ["Nada especial, porque no hay pruebas de voz.", "Haber estudiado música.", "Tener entre veinte y ochenta años."], "«Aquí no hacemos pruebas de voz. Puede entrar cualquiera». Usia dua puluh sampai delapan puluh hanya menggambarkan anggota yang ada, bukan syarat."],
+    ["¿Por qué creó Teresa el coro?", ["Porque a muchos adultos no los habían dejado cantar de niños.", "Porque el colegio necesitaba un coro.", "Porque quería formar a cantantes profesionales."], "Banyak orang dewasa bercerita bahwa waktu kecil mereka dilarang ikut paduan suara sekolah karena sumbang. Paduan suara ini hanya berlatih di aula sekolah, bukan dibuat untuk sekolah itu."],
+    ["¿Qué cuenta Joaquín?", ["Que ahora canta sin vergüenza.", "Que ahora canta mucho mejor que antes.", "Que su mujer también canta en el coro."], "«Ahora lo hago sin vergüenza». Menurut istrinya ia justru bernyanyi «todavía peor que antes»."],
+  ]),
+  ...choose(L2, 3, { passage: AULAS }, [
+    ["Según el texto, el diploma que reciben los alumnos del programa…", ["no tiene el mismo valor que un grado oficial.", "les ayuda a encontrar trabajo.", "solo se consigue después de aprobar varios exámenes."], "Diplomanya «no equivale a un grado oficial». Tidak ada ujian wajib, dan «nadie viene aquí a buscar trabajo»."],
+    ["¿Por qué dejó Amparo el colegio a los catorce años?", ["Porque su familia necesitaba que ganara dinero.", "Porque su padre era rico y no lo veía necesario.", "Porque no le gustaba estudiar."], "«En su casa hacía falta otro sueldo». Ayahnya bilang sekolah itu urusan orang kaya, artinya keluarganya justru tidak kaya."],
+    ["¿Cómo ha cambiado la relación de Amparo con sus compañeras jóvenes?", ["Ahora la ven como una compañera de estudios más.", "Ahora es ella quien les pide los apuntes.", "Ahora la tratan como a una abuela."], "Dulu ia diperlakukan seperti nenek; sekarang merekalah yang menelepon untuk meminjam catatannya, tanda ia dianggap rekan belajar."],
+  ]),
+];
+
+// ---------- Lectura Tarea 3 ----------
+
+const MASCOTAS =
+  "MI MASCOTA\n\nA. IRENE\nTengo un gato que se llama Bigotes. Lo encontré en la calle hace cinco años, cuando era muy pequeño, y me lo llevé a casa. Es muy independiente: duerme casi todo el día y solo viene a buscarme cuando tiene hambre. Aun así, no podría vivir sin él.\n\nB. TOÑO\nMi perra, Luna, tiene diez años y vive conmigo desde que era un cachorro. Todos los días salimos a correr juntos por el parque antes de ir a trabajar. Gracias a ella hago más deporte que nunca y he conocido a muchos vecinos que también tienen perro.\n\nC. LUCAS\nSoy alérgico a los gatos y a los perros, así que tengo dos tortugas. Mi madre dice que son aburridas, pero a mí me encanta mirarlas. Lo malo es que en vacaciones no sé con quién dejarlas, porque a mis amigos no les gustan nada.";
+const MASC_OPTS = ["A. Irene", "B. Toño", "C. Lucas"];
+
+const COCINAR =
+  "CÓMO APRENDÍ A COCINAR\n\nA. MERCEDES\nEn mi casa cocinaba siempre mi madre y nunca me dejaba entrar en la cocina. Cuando me fui a estudiar a Salamanca, pasé un año entero comiendo bocadillos y pizzas congeladas. Al final, mi compañera de piso se cansó y me enseñó a hacer cuatro platos básicos. Todavía hoy son los que mejor me salen.\n\nB. ALFONSO\nAprendí con vídeos de internet. Al principio copiaba las recetas al pie de la letra, pero ahora improviso con lo que tengo en la nevera. Mi especialidad es el arroz, aunque mis hijos dicen que siempre le pongo demasiada sal.\n\nC. PILAR\nMi abuelo había sido cocinero en un barco y, cuando se jubiló, venía a casa todos los domingos a preparar la comida. Yo tenía ocho o nueve años y me encantaba ayudarle. Él nunca usaba recetas escritas: decía que la cocina se aprende con la nariz. Hace dos años hice un curso profesional y ahora tengo un pequeño restaurante.";
+const COC_OPTS = ["A. Mercedes", "B. Alfonso", "C. Pilar"];
+
+const CRIAR =
+  "¿DÓNDE CRIAR A LOS HIJOS?\n\nA. CARLOTA, maestra en un pueblo de Huesca\nMuchos piensan que en un pueblo los niños tienen menos oportunidades, y en parte es verdad: para ir a clases de música o de natación hay que coger el coche. Pero aquí juegan en la calle sin peligro y aprenden a valerse por sí mismos muy pronto. Mis alumnos de siete años van solos al colegio, algo impensable en una ciudad.\n\nB. MARIO, padre de tres hijos en Madrid\nNosotros vivimos en el centro y no lo cambiaría por nada. Mis hijos tienen el colegio, el polideportivo y la biblioteca a cinco minutos andando. Reconozco que el piso es pequeño y que el aire no es el más limpio, pero aquí tienen amigos de muchos países y eso les abre la mente.\n\nC. SUSANA, psicóloga infantil\nNo creo que el lugar sea lo más importante. He visto niños muy felices en grandes ciudades y niños muy solos en pueblos preciosos. Lo que de verdad influye es el tiempo que los padres pasan con ellos. Eso sí, me preocupa que tantos niños de ciudad no hayan visto nunca una gallina de verdad.";
+const CRIAR_OPTS = ["A. Carlota", "B. Mario", "C. Susana"];
+
+const lectura3b: Question[] = [
+  pick(L3, 1, { passage: MASCOTAS }, "¿Quién recogió a un animal que no tenía casa?", MASC_OPTS, 0, "Irene menemukan kucingnya di jalan lalu membawanya pulang. Anjing Toño tinggal bersamanya sejak kecil, tetapi tidak disebut ditemukan di jalan."),
+  pick(L3, 1, { passage: MASCOTAS }, "¿Quién tiene un problema cuando se va de viaje?", MASC_OPTS, 2, "Lucas: «en vacaciones no sé con quién dejarlas»."),
+  pick(L3, 1, { passage: MASCOTAS }, "¿Quién ha hecho nuevas amistades gracias a su mascota?", MASC_OPTS, 1, "Toño: «he conocido a muchos vecinos que también tienen perro»."),
+  pick(L3, 2, { passage: COCINAR }, "¿Quién aprendió a cocinar gracias a una persona con la que vivía?", COC_OPTS, 0, "Mercedes diajari teman satu flatnya (compañera de piso). Kakek Pilar hanya datang setiap hari Minggu, tidak tinggal serumah."),
+  pick(L3, 2, { passage: COCINAR }, "¿Quién ha convertido la cocina en su profesión?", COC_OPTS, 2, "Pilar mengikuti kursus profesional dan kini punya restoran kecil. Kakeknya yang dulu juru masak di kapal."),
+  pick(L3, 2, { passage: COCINAR }, "¿Quién recibe críticas de su familia por uno de sus platos?", COC_OPTS, 1, "Anak-anak Alfonso bilang nasinya selalu terlalu asin."),
+  pick(L3, 3, { passage: CRIAR }, "¿Quién piensa que el lugar no es lo que más influye en la felicidad de los niños?", CRIAR_OPTS, 2, "Susana: «No creo que el lugar sea lo más importante»; yang menentukan adalah waktu bersama orang tua. Carlota dan Mario sama-sama membela tempat tinggal mereka."),
+  pick(L3, 3, { passage: CRIAR }, "¿Quién destaca que los niños aprenden pronto a ser independientes?", CRIAR_OPTS, 0, "Carlota: anak-anak di desa «aprenden a valerse por sí mismos muy pronto» dan berangkat sekolah sendiri."),
+  pick(L3, 3, { passage: CRIAR }, "¿Quién valora que sus hijos se relacionen con personas de otras culturas?", CRIAR_OPTS, 1, "Mario: anak-anaknya punya teman dari banyak negara «y eso les abre la mente»."),
+];
+
+// ---------- Lectura Tarea 4 ----------
+
+const TAPAS =
+  "IR DE TAPAS\n\nIr de tapas es una de las costumbres más populares de España. (1) ______. Normalmente, el grupo va de un bar a otro y en cada uno toma una bebida y una pequeña ración de comida.\nNadie sabe con seguridad de dónde viene la palabra «tapa». (2) ______. Según la explicación más conocida, en el pasado los camareros ponían un trozo de pan o de jamón encima del vaso para que no entraran moscas.\nHoy en día, cada ciudad tiene sus propias costumbres. (3) ______. En otras, en cambio, hay que pagarla aparte.";
+const TAPAS_FR = [
+  "Allí también se pueden comprar recetas tradicionales.",
+  "Existen varias teorías, pero ninguna se ha podido demostrar.",
+  "Más que una forma de comer, es una manera de pasar el tiempo con los amigos.",
+  "Por eso, la tapa más famosa es la tortilla de patatas.",
+  "En algunas, como Granada, la tapa es gratis al pedir una bebida.",
+];
+
+const JUEGOS =
+  "EL REGRESO DE LOS JUEGOS DE MESA\n\nParecía que los videojuegos iban a acabar con ellos, pero los juegos de mesa viven un momento excelente. (1) ______. En muchas ciudades han abierto cafeterías donde, por un pequeño precio, los clientes pueden elegir entre cientos de juegos y pasar la tarde con sus amigos.\nLos expertos creen que una de las razones de este éxito es precisamente el cansancio de las pantallas. (2) ______. Además, los juegos modernos son muy diferentes de los clásicos: hay juegos cooperativos, en los que todos los jugadores ganan o pierden juntos, y juegos que cuentan una historia.\nTambién los colegios se han dado cuenta de sus ventajas. (3) ______. Algunos profesores, por ejemplo, usan juegos de cartas para enseñar matemáticas o historia.";
+const JUEGOS_FR = [
+  "Sin embargo, la mayoría de estos juegos solo se pueden jugar por internet.",
+  "Jugar ayuda a los niños a respetar los turnos, a aceptar las derrotas y a resolver problemas en grupo.",
+  "Ya no se juega solo en casa, en familia, como antes.",
+  "Por eso, han prohibido a los alumnos llevar juegos al colegio.",
+  "Después de tantas horas frente a ellas, mucha gente prefiere sentarse alrededor de una mesa y mirarse a la cara.",
+];
+
+const TRENES =
+  "LA VUELTA DE LOS TRENES NOCTURNOS\n\nDurante años, los trenes nocturnos parecían condenados a desaparecer. Los vuelos baratos eran más rápidos y, en muchos casos, también más económicos. (1) ______. Sin embargo, en los últimos tiempos varias compañías europeas han recuperado algunas de estas líneas, y no por nostalgia.\nPor un lado, cada vez más viajeros se preocupan por el impacto ambiental de sus desplazamientos. (2) ______. Por otro, el tren nocturno ofrece una ventaja que el avión no puede igualar: el viajero se acuesta en una ciudad y se despierta en el centro de otra, sin colas ni controles de seguridad.\nNo todo son buenas noticias, eso sí. (3) ______. Por eso, algunos expertos piden que los gobiernos ayuden a estas líneas, del mismo modo que ayudan a otros medios de transporte.";
+const TRENES_FR = [
+  "Además, los aeropuertos suelen estar en el centro de las ciudades.",
+  "Como consecuencia, muchas líneas se cerraron por falta de pasajeros.",
+  "Por esta razón, hoy son más baratos que cualquier vuelo.",
+  "Los billetes siguen siendo caros, porque mantener estos trenes cuesta mucho dinero.",
+  "Y en un mismo trayecto, el tren contamina bastante menos que el avión.",
+];
+
+const lectura4b: Question[] = [
+  pick(L4, 1, { passage: TAPAS }, FRAG(1), TAPAS_FR, 2, "Setelah memperkenalkan kebiasaan ir de tapas, kalimat ini menjelaskan maknanya (bersantai bersama teman), lalu dilanjutkan dengan cara orang berpindah dari bar ke bar."),
+  pick(L4, 1, { passage: TAPAS }, FRAG(2), TAPAS_FR, 1, "«Nadie sabe con seguridad» cocok dengan «varias teorías… ninguna se ha podido demostrar», lalu «la explicación más conocida» menyebut salah satu teori itu."),
+  pick(L4, 1, { passage: TAPAS }, FRAG(3), TAPAS_FR, 4, "«En algunas (ciudades)… gratis» berpasangan dengan «En otras, en cambio, hay que pagarla aparte». Kalimat tentang tortilla diawali «Por eso» tanpa sebab yang jelas."),
+  pick(L4, 2, { passage: JUEGOS }, FRAG(1), JUEGOS_FR, 2, "Permainan tidak lagi dimainkan hanya di rumah, dan buktinya kalimat berikut: kini ada kafe khusus permainan di banyak kota."),
+  pick(L4, 2, { passage: JUEGOS }, FRAG(2), JUEGOS_FR, 4, "«Ellas» merujuk ke «las pantallas» di kalimat sebelumnya. Kalimat tentang permainan internet bertentangan dengan isi teks."),
+  pick(L4, 2, { passage: JUEGOS }, FRAG(3), JUEGOS_FR, 1, "«Sus ventajas» dijelaskan dengan manfaat bagi anak-anak, lalu contoh guru memakai kartu. Larangan membawa permainan bertentangan dengan contoh itu."),
+  pick(L4, 3, { passage: TRENES }, FRAG(1), TRENES_FR, 1, "Karena pesawat murah lebih cepat dan hemat, «como consecuencia» banyak jalur ditutup; lalu «Sin embargo» memperkenalkan kebangkitannya. Kalimat «más baratos que cualquier vuelo» bertentangan dengan teks."),
+  pick(L4, 3, { passage: TRENES }, FRAG(2), TRENES_FR, 4, "Melanjutkan «Por un lado… impacto ambiental»: kereta lebih sedikit mencemari dibanding pesawat. Bandara di pusat kota bertentangan dengan keunggulan kereta yang tiba «en el centro»."),
+  pick(L4, 3, { passage: TRENES }, FRAG(3), TRENES_FR, 3, "«No todo son buenas noticias» butuh masalah: tiket mahal karena biaya tinggi, «por eso» para ahli meminta bantuan pemerintah."),
+];
+
+// ---------- Lectura Tarea 5 ----------
+
+const lectura5b: Question[] = [
+  gap({
+    task: L5, level: 1, prompt: GAP_ASK,
+    text: "Hola, Andrés:\nEste verano [0] trabajando en un campamento para niños en los Pirineos. Cada mañana nos levantamos [1] las siete y salimos de excursión. Es cansado, pero [2] encanta la montaña.\nUn abrazo,\nSara",
+    gaps: [["estoy", "soy", "hay"], ["a", "en", "de"], ["me", "yo", "mi"]],
+    explain: "Estar + gerundio untuk kegiatan yang sedang berlangsung (estoy trabajando). Jam memakai «a las siete». Encantar memakai pronombre objek tak langsung: me encanta, bukan «yo encanta».",
+  }),
+  gap({
+    task: L5, level: 1, prompt: GAP_ASK,
+    text: "El sábado pasado [0] a mis tíos, que viven en el campo. Comimos en el jardín [1] hacía muy buen tiempo. Por la tarde, mi primo y yo fuimos en bicicleta [2] el río.",
+    gaps: [["visité", "visito", "visitaré"], ["porque", "pero", "aunque"], ["hasta", "de", "con"]],
+    explain: "«El sábado pasado» → pretérito indefinido (visité). Cuaca bagus adalah alasan makan di taman → porque; «aunque» tidak logis. Tujuan perjalanan → hasta el río.",
+  }),
+  gap({
+    task: L5, level: 2, prompt: GAP_ASK,
+    text: "Querida Inés:\n¡Por fin he encontrado trabajo! Empiezo el lunes en una agencia de viajes. Espero que el horario no [0] demasiado duro. Mi jefa me ha dicho que el primer mes [1] que aprender a usar un programa nuevo. Cuando [2] mi primer sueldo, te invito a cenar.",
+    gaps: [["sea", "es", "será"], ["tendré", "tenga", "tuviera"], ["cobre", "cobro", "cobraré"]],
+    explain: "Esperar que + subjuntivo (sea). Laporan informasi tentang masa depan memakai indikatif (me ha dicho que tendré); subjuntivo dipakai bila itu perintah. Cuando + peristiwa yang belum terjadi → subjuntivo (cobre).",
+  }),
+  gap({
+    task: L5, level: 3, prompt: GAP_ASK,
+    text: "Si [0] sabido que el museo cerraba a las seis, habríamos salido antes de casa. Cuando llegamos, el guardia nos dijo que [1] al día siguiente, porque ya no dejaban entrar a nadie. Fue una pena, ya que mi hermana [2] muchas ganas de ver la exposición.",
+    gaps: [["hubiéramos", "habríamos", "habíamos"], ["volviéramos", "volvemos", "volveremos"], ["tenía", "tenga", "tendrá"]],
+    explain: "Syarat yang tidak terjadi di masa lalu: si + pluscuamperfecto de subjuntivo (hubiéramos), bukan condicional setelah si. Perintah yang dilaporkan di masa lampau → imperfecto de subjuntivo (volviéramos). Keadaan di masa lalu → imperfecto (tenía).",
+  }),
+  gap({
+    task: L5, level: 3, prompt: GAP_ASK,
+    text: "Ese verano nos quedamos en casa de Lola, una amiga [0] padres tienen una casa en la costa. Nos la dejaron [1] una semana, con la condición de que [2] las plantas todos los días.",
+    gaps: [["cuyos", "que sus", "de quien"], ["durante", "desde", "mientras"], ["regáramos", "regamos", "regaremos"]],
+    explain: "Cuyo menyatakan kepemilikan dan menyesuaikan diri dengan benda yang dimiliki (cuyos padres); «que sus» tidak baku. Lama waktu → durante. Con la condición de que + subjuntivo; dalam narasi lampau → imperfecto de subjuntivo (regáramos).",
+  }),
+];
+
+// ---------- Auditiva Tarea 1 ----------
+
+const auditiva1b: Question[] = [
+  ...choose(A1, 1, { audio: "Hola, Marcos, soy Elena. Te dejo este mensaje porque mañana no voy a poder llevarte al aeropuerto. Tengo el coche en el taller. Pero no te preocupes, mi hermano Diego puede llevarte. Pasará a buscarte a las seis y media, en la puerta de tu casa. ¡Buen viaje!" }, [
+    ["¿Quién va a llevar a Marcos al aeropuerto?", ["El hermano de Elena.", "Elena, con el coche de su hermano.", "Un taxi."], "Mobil Elena di bengkel, jadi Diego, saudara laki-lakinya, yang menjemput Marcos. Elena sendiri tidak ikut mengantar."],
+  ]),
+  ...choose(A1, 1, { audio: "Atención, por favor. Informamos a nuestros clientes de que el supermercado cerrará dentro de quince minutos. Les rogamos que se dirijan a las cajas. Les recordamos que mañana, domingo, abrimos de diez de la mañana a dos de la tarde." }, [
+    ["¿Qué tienen que hacer los clientes ahora?", ["Ir a pagar.", "Volver mañana a las diez.", "Salir por otra puerta."], "«Les rogamos que se dirijan a las cajas» = menuju kasir untuk membayar. Jam sepuluh adalah jam buka besok, bukan instruksi sekarang."],
+  ]),
+  ...choose(A1, 3, { audio: "Hola, Begoña, soy Fernando, de recursos humanos. Te llamo por tu solicitud de vacaciones. La primera quincena de agosto no puede ser, porque ya la tienen tus dos compañeros de departamento. Lo que sí puedo darte es la segunda quincena de julio o la segunda de agosto. Dime cuál prefieres antes del viernes, que tengo que cerrar el calendario." }, [
+    ["¿Qué le pide Fernando a Begoña?", ["Que elija entre dos fechas.", "Que cambie las vacaciones con sus compañeros.", "Que tome la primera quincena de agosto."], "Fernando menawarkan paruh kedua Juli atau paruh kedua Agustus dan meminta Begoña memilih sebelum Jumat. Paruh pertama Agustus sudah diambil rekan-rekannya."],
+  ]),
+  ...choose(A1, 3, { audio: "Buenas tardes, le llamamos de la clínica dental Sonrisa para confirmar su cita del jueves a las cinco. Si va a necesitar factura a nombre de una empresa, traiga los datos de la empresa, porque después no se puede modificar. Si no puede venir, avísenos con veinticuatro horas de antelación. De lo contrario, tendremos que cobrarle la consulta." }, [
+    ["¿Qué pasará si el paciente no avisa a tiempo de que no va a ir?", ["Tendrá que pagar la consulta.", "Perderá su próxima cita.", "No podrá pedir factura."], "«De lo contrario, tendremos que cobrarle la consulta». Soal faktur hanya pengingat membawa data perusahaan."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 2 ----------
+
+const GUIA =
+  "Me llamo Andrés y trabajo como guía turístico en Toledo desde hace diez años. Estudié Historia, pero al terminar la carrera no encontraba trabajo de profesor. Un verano, un amigo me pidió que le ayudara con un grupo de turistas franceses y me encantó la experiencia. Ahora hago visitas en español, en inglés y en francés. Lo que más me gusta es conocer a gente de todo el mundo. Lo que menos, el calor del verano, porque hay días en que camino más de quince kilómetros por las calles de la ciudad. Mi momento favorito es la noche, cuando hago una ruta de leyendas y la ciudad está casi vacía.";
+
+const ISLA =
+  "Me llamo Carmen y soy maestra. Hace tres años me ofrecieron una plaza en la escuela de una isla pequeña a la que solo se llega en barco. Al principio dudé, porque mi novio trabajaba en Sevilla y no quería separarme de él. Al final él consiguió un trabajo a distancia y nos fuimos los dos. En mi clase hay solo nueve alumnos, de entre seis y doce años, así que tengo que preparar actividades diferentes para cada edad al mismo tiempo. Es agotador, pero los niños se ayudan mucho entre ellos y los mayores enseñan a los pequeños. Lo más difícil es cuando hay tormenta y el barco no sale, porque entonces no llegan ni el médico ni el correo. Aun así, no me imagino volviendo a la ciudad.";
+
+const SIGNOS =
+  "Me llamo Óscar y soy intérprete de lengua de signos. Mis padres son sordos, así que aprendí a signar antes que a hablar. De pequeño, sin embargo, no quería que nadie me viera usarla en la calle, porque me daba vergüenza ser diferente. Todo cambió en el instituto, cuando una profesora me pidió que ayudara a un compañero sordo que acababa de llegar. Entonces entendí que lo que yo sabía hacer era muy valioso. Estudié Interpretación y hoy trabajo en hospitales, en juzgados y, de vez en cuando, en la televisión. Mucha gente cree que la lengua de signos es universal, pero no es así. Cada país tiene la suya, e incluso en España hay dos lenguas de signos reconocidas. Lo más duro de mi trabajo es interpretar malas noticias en un hospital, porque tengo que mantener la calma aunque por dentro esté triste.";
+
+const auditiva2b: Question[] = [
+  ...choose(A2, 1, { audio: GUIA }, [
+    ["¿Cómo empezó Andrés a trabajar de guía?", ["Ayudando a un amigo con un grupo de turistas.", "Dando clases de Historia.", "Viajando por Francia."], "Seorang teman memintanya membantu rombongan turis Prancis. Ia memang kuliah Sejarah, tetapi tidak mendapat pekerjaan sebagai guru."],
+    ["¿Qué es lo que menos le gusta de su trabajo?", ["Caminar tanto cuando hace calor.", "Hablar en francés.", "Trabajar por la noche."], "«Lo que menos, el calor del verano», saat ia berjalan lebih dari lima belas kilometer. Tur malam justru momen favoritnya."],
+  ]),
+  ...choose(A2, 2, { audio: ISLA }, [
+    ["¿Por qué dudó Carmen al principio?", ["Porque no quería vivir lejos de su pareja.", "Porque le daba miedo viajar en barco.", "Porque no le gustaba enseñar a niños pequeños."], "Pacarnya bekerja di Sevilla dan ia tidak mau berpisah. Kapal disebut sebagai satu-satunya akses, bukan sesuatu yang ia takuti."],
+    ["¿Qué dice Carmen sobre sus alumnos?", ["Los mayores ayudan a los pequeños.", "Todos tienen la misma edad.", "No pueden ir a clase cuando hay tormenta."], "«Los mayores enseñan a los pequeños». Usia mereka enam sampai dua belas tahun; saat badai yang tidak datang adalah dokter dan surat."],
+  ]),
+  ...choose(A2, 3, { audio: SIGNOS }, [
+    ["¿Cómo se sentía Óscar de niño cuando usaba la lengua de signos en la calle?", ["Le daba vergüenza.", "Se sentía orgulloso.", "Le costaba mucho signar."], "«Me daba vergüenza ser diferente». Ia justru belajar bahasa isyarat sebelum berbicara, jadi tidak sulit baginya."],
+    ["¿Qué le hizo cambiar de actitud?", ["Ayudar a un compañero sordo en el instituto.", "Ver a un intérprete en la televisión.", "Empezar a trabajar en un hospital."], "Gurunya memintanya membantu teman tuli yang baru datang, dan ia sadar kemampuannya berharga. Televisi dan rumah sakit adalah tempat kerjanya sekarang."],
+    ["¿Qué explica Óscar sobre la lengua de signos?", ["Que no es igual en todos los países.", "Que es la misma en todo el mundo.", "Que en España solo existe una."], "«Cada país tiene la suya», dan di Spanyol pun ada dua bahasa isyarat yang diakui."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 3 ----------
+
+const auditiva3b: Question[] = [
+  ...choose(A3, 1, { audio: "La biblioteca municipal amplía su horario durante la época de exámenes. Desde el lunes y hasta finales de junio, abrirá todos los días, también los domingos, de ocho de la mañana a doce de la noche." }, [
+    ["¿Qué cambia en la biblioteca?", ["Abre más horas.", "Cierra los domingos.", "Abre solo por la mañana."], "«Amplía su horario»: buka setiap hari, termasuk Minggu, dari jam delapan pagi sampai tengah malam."],
+  ]),
+  ...choose(A3, 1, { audio: "Este fin de semana se celebra en el puerto la Fiesta del Pescado. Los visitantes podrán probar gratis distintos platos preparados por cocineros de la ciudad. Además, el domingo por la mañana habrá una carrera popular de cinco kilómetros." }, [
+    ["¿Qué habrá el domingo por la mañana?", ["Una carrera.", "Un concurso de cocina.", "Un concierto en el puerto."], "«El domingo por la mañana habrá una carrera popular». Para juru masak hanya menyiapkan hidangan gratis, bukan lomba."],
+  ]),
+  ...choose(A3, 2, { audio: "La compañía aérea Vuelasur ha anunciado que, a partir de enero, sus pasajeros tendrán que pagar por subir al avión una maleta de mano grande. Solo seguirá siendo gratis un bolso pequeño que quepa debajo del asiento." }, [
+    ["¿Qué podrán seguir llevando gratis los pasajeros?", ["Un bolso pequeño.", "Una maleta de mano grande.", "Dos maletas de mano."], "Hanya tas kecil yang muat di bawah kursi yang tetap gratis; koper kabin besar harus dibayar."],
+  ]),
+  ...choose(A3, 2, { audio: "El Museo de Bellas Artes ha recuperado un cuadro que fue robado hace treinta años. La policía lo encontró en una casa particular de París, colgado en el salón. Según el museo, la obra está en buen estado y se podrá ver a partir de la próxima semana." }, [
+    ["¿Dónde estaba el cuadro?", ["En una vivienda privada.", "En un museo de París.", "En una comisaría."], "«Una casa particular» = rumah pribadi. Museumnya yang menerima kembali lukisan itu, bukan tempat lukisan ditemukan."],
+  ]),
+  ...choose(A3, 3, { audio: "Investigadores de una universidad gallega han comprobado que los alumnos que van andando o en bicicleta al colegio se concentran mejor durante la primera hora de clase que los que van en coche. Sin embargo, la diferencia desaparece a partir del mediodía. Los autores recomiendan a los ayuntamientos crear caminos escolares seguros." }, [
+    ["¿Qué han descubierto los investigadores?", ["Que ir andando al colegio ayuda a concentrarse a primera hora.", "Que los alumnos que van en coche se concentran mejor por la tarde.", "Que ir en bicicleta mejora la concentración todo el día."], "Efeknya terlihat pada jam pelajaran pertama dan «desaparece a partir del mediodía», jadi tidak sepanjang hari."],
+  ]),
+  ...choose(A3, 3, { audio: "El Ayuntamiento ha decidido retrasar la apertura de la nueva piscina cubierta, prevista para septiembre. En las últimas pruebas se detectaron fallos en el sistema que calienta el agua. Mientras se reparan, las personas que ya habían pagado el abono anual podrán usar gratis las instalaciones del polideportivo municipal." }, [
+    ["¿Qué podrán hacer quienes ya compraron el abono?", ["Usar otras instalaciones sin pagar.", "Recuperar el dinero del abono.", "Bañarse en la piscina nueva en septiembre."], "Mereka boleh memakai fasilitas gedung olahraga kota secara gratis. Pembukaan kolam baru justru ditunda dari September."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 4 ----------
+
+const VIAJES = ["Prefiere quedarse en casa en vacaciones.", "Siempre viaja con su familia.", "Tuvo un problema con el alojamiento.", "Le gusta conocer un lugar nuevo cada año.", "Viaja a menudo por trabajo.", "Está ahorrando para un viaje largo."];
+const ESTUDIOS = ["Estudia y trabaja al mismo tiempo.", "Cambió de carrera.", "Estudia a distancia.", "Quiere estudiar en el extranjero.", "Ha dejado los estudios.", "Prepara los exámenes con compañeros."];
+const LEER = ["Lee más ahora que cuando era joven.", "Solo lee libros en formato digital.", "Deja los libros que no le gustan.", "Lee sobre todo por su trabajo.", "Prefiere escuchar audiolibros.", "Forma parte de un club de lectura."];
+
+const auditiva4b: Question[] = [
+  pick(A4, 1, { audio: "Yo nunca repito destino. Cada verano elijo un país diferente. El año pasado estuve en Marruecos y para el próximo verano ya estoy mirando vuelos a Vietnam." }, STMT("Sonia"), VIAJES, 3, "Sonia setiap musim panas memilih negara yang berbeda («nunca repito destino»)."),
+  pick(A4, 1, { audio: "En vacaciones no me muevo de mi ciudad. Duermo hasta tarde, leo y quedo con los amigos que no veo durante el año. Viajar en agosto me parece agotador, porque todo está lleno y es carísimo." }, STMT("Felipe"), VIAJES, 0, "Felipe tetap di kotanya saat liburan karena bepergian di bulan Agustus melelahkan dan mahal."),
+  pick(A4, 2, { audio: "Empecé Derecho porque mis padres son abogados, pero en segundo me di cuenta de que no era lo mío. Lo dejé y me matriculé en Enfermería. Ahora estoy en tercero y estoy encantada." }, STMT("Rebeca"), ESTUDIOS, 1, "Rebeca pindah dari Hukum ke Keperawatan. Ia meninggalkan Hukum, tetapi tetap kuliah, jadi bukan «ha dejado los estudios»."),
+  pick(A4, 2, { audio: "Estudio Ingeniería en una universidad a distancia, porque vivo en un pueblo y la facultad más cercana está a doscientos kilómetros. Solo tengo que viajar a la capital para hacer los exámenes." }, STMT("Tomás"), ESTUDIOS, 2, "Tomás kuliah jarak jauh; ia hanya ke ibu kota untuk ujian. Ia tidak menyebut belajar bersama teman."),
+  pick(A4, 3, { audio: "Antes me obligaba a terminar todos los libros, aunque me aburrieran. Ahora, si a las cincuenta páginas una novela no me ha enganchado, la dejo y empiezo otra. Hay demasiados libros buenos para perder el tiempo con uno que no me gusta." }, STMT("Natalia"), LEER, 2, "Natalia kini berhenti membaca novel yang tidak menarik setelah lima puluh halaman. Ia tidak bilang membaca lebih banyak daripada dulu."),
+  pick(A4, 3, { audio: "De joven apenas leía, solo los libros que me mandaban en el instituto. Cuando nacieron mis hijos, empecé a leerles cuentos por las noches y, poco a poco, me fui enganchando yo también. Ahora leo casi una novela a la semana, y siempre en papel, que es como más disfruto." }, STMT("Víctor"), LEER, 0, "Waktu muda Víctor hampir tidak membaca; sekarang hampir satu novel per minggu. Ia membaca di kertas, jadi bukan «solo en formato digital»."),
+];
+
+// ---------- Auditiva Tarea 5 ----------
+
+const EXCURSION =
+  "Mujer: Adrián, ¿te vienes el domingo de excursión a la sierra? Hombre: Me encantaría, Silvia, pero no tengo botas de montaña. Mujer: No pasa nada. Mi hermano tiene unas que te pueden servir. ¿Qué número usas? Hombre: El cuarenta y tres. Mujer: Perfecto, el mismo que él. Yo preparo bocadillos para todos. Hombre: Pues yo llevo la fruta y el agua. ¿A qué hora salimos? Mujer: A las ocho, en el autobús que sale de la estación.";
+const EXC_OPTS = ["A. Silvia", "B. Adrián", "C. Ninguno de los dos"];
+
+const BAILE =
+  "Hombre: Paloma, ¿al final te has apuntado a las clases de baile? Mujer: Sí, Ernesto, empiezo el martes. Son de salsa, dos días por semana. Hombre: ¡Qué bien! Yo lo intenté el año pasado, pero lo dejé al mes. No tengo nada de ritmo. Mujer: Seguro que no era para tanto. ¿Por qué no vienes conmigo? Faltan chicos, porque hay muchas más chicas que chicos. Hombre: No sé… ¿Cuánto cuesta? Mujer: Treinta euros al mes, pero la primera clase es gratis. Hombre: Bueno, vale, iré a la de prueba, pero no te prometo nada.";
+const BAILE_OPTS = ["A. Paloma", "B. Ernesto", "C. Ninguno de los dos"];
+
+const ASCENSOR =
+  "Mujer: Gerardo, ¿has visto el correo de la comunidad? Quieren poner un ascensor en el edificio. Hombre: Sí, Amalia, lo he leído esta mañana. A mí me parece bien, pero cada vecino tendría que pagar casi cuatro mil euros. Mujer: Ya. Para mí sería un alivio, con la cadera como la tengo. Pero entiendo que para los del primero no tiene mucho sentido. Hombre: Bueno, los del primero dicen que votarán en contra, pero yo no lo tengo tan claro. A lo mejor, si se puede pagar a plazos, cambian de opinión. Mujer: Eso habría que preguntarlo en la reunión del jueves. ¿Vas a ir? Hombre: No puedo, tengo turno de noche. ¿Votarías tú por mí? Mujer: Claro, si me firmas una autorización.";
+const ASC_OPTS = ["A. Amalia", "B. Gerardo", "C. Ninguno de los dos"];
+
+const auditiva5b: Question[] = [
+  pick(A5, 1, { audio: EXCURSION }, WHO_SAYS("Necesita que le presten algo."), EXC_OPTS, 1, "Adrián tidak punya sepatu gunung, jadi akan memakai milik saudara Silvia."),
+  pick(A5, 1, { audio: EXCURSION }, WHO_SAYS("Va a preparar los bocadillos."), EXC_OPTS, 0, "Silvia: «Yo preparo bocadillos para todos». Adrián membawa buah dan air."),
+  pick(A5, 1, { audio: EXCURSION }, WHO_SAYS("Va a ir a la sierra en su coche."), EXC_OPTS, 2, "Tidak ada yang membawa mobil; mereka berangkat naik bus dari stasiun."),
+  pick(A5, 2, { audio: BAILE }, WHO_SAYS("Dejó unas clases de baile poco después de empezar."), BAILE_OPTS, 1, "Ernesto: «lo dejé al mes»."),
+  pick(A5, 2, { audio: BAILE }, WHO_SAYS("Le propone al otro ir juntos a clase."), BAILE_OPTS, 0, "Paloma: «¿Por qué no vienes conmigo?». Ernesto hanya setuju mencoba kelas gratis."),
+  pick(A5, 2, { audio: BAILE }, WHO_SAYS("Dice que baila muy bien."), BAILE_OPTS, 2, "Ernesto justru bilang «no tengo nada de ritmo», dan Paloma tidak menilai tariannya sendiri."),
+  pick(A5, 3, { audio: ASCENSOR }, WHO_SAYS("Tiene un problema físico que le hace difícil subir escaleras."), ASC_OPTS, 0, "Amalia: lift akan sangat membantu «con la cadera como la tengo» (pinggulnya bermasalah)."),
+  pick(A5, 3, { audio: ASCENSOR }, WHO_SAYS("No está seguro de que algunos vecinos vayan a votar en contra."), ASC_OPTS, 1, "Gerardo: penghuni lantai satu bilang akan menolak, «pero yo no lo tengo tan claro». Amalia hanya memahami alasan mereka."),
+  pick(A5, 3, { audio: ASCENSOR }, WHO_SAYS("Ya ha pedido presupuesto a una empresa de ascensores."), ASC_OPTS, 2, "Tidak ada yang menghubungi perusahaan lift; mereka baru membaca surel dari pengurus gedung."),
+];
+
+// ---------- Gramática dan Conectores (latihan dasar) ----------
+
+const gramatica: Question[] = [
+  ...choose(GR, 1, {}, [
+    ["Mi hermana ___ médica en un hospital de Valencia.", ["es", "está", "hay", "tiene"], "Profesi dinyatakan dengan ser (es médica). Estar dipakai untuk keadaan atau lokasi, bukan pekerjaan."],
+    ["Todavía no he ___ la última película de ese director.", ["visto", "veído", "vido", "ver"], "Participio ver tidak beraturan: visto. «Veído» dan «vido» tidak ada dalam bahasa baku."],
+    ["—¿Has comprado el pan? —Sí, ___ he comprado esta mañana.", ["lo", "la", "le", "los"], "Pan maskulin tunggal dan objek langsung → lo. «Le» adalah objek tak langsung; untuk benda tidak dipakai sebagai objek langsung."],
+    ["Ayer ___ a las siete y fui a correr.", ["me levanté", "me levantaba", "me levanto", "levanté"], "«Ayer» + kejadian tunggal yang selesai → indefinido. Levantarse refleksif, jadi tanpa «me» salah; imperfecto untuk kebiasaan."],
+    ["Hoy hace ___ calor; vamos a la playa.", ["mucho", "muy", "muchos", "tan"], "Calor adalah nomina maskulin tunggal → mucho calor. Muy hanya di depan adjektiva/adverbia; «tan» di depan nomina menjadi «tanto»."],
+  ]),
+  ...choose(GR, 3, {}, [
+    ["Busco un piso que ___ terraza y que esté cerca del metro.", ["tenga", "tiene", "tendrá", "tuviera"], "Anteseden yang belum diketahui ada atau tidak (un piso yang dicari) → subjuntivo presente. «Tuviera» untuk konteks lampau."],
+    ["Si ___ más dinero, me compraría una casa en la playa.", ["tuviera", "tengo", "tendría", "tenga"], "Syarat hipotetis masa kini: si + imperfecto de subjuntivo, lalu condicional (compraría). Setelah si tidak dipakai condicional atau presente de subjuntivo."],
+    ["Cuando era adolescente, mis padres no me dejaban que ___ solo por la noche.", ["saliera", "salga", "salía", "saldría"], "Dejar que + subjuntivo; kata kerja utama lampau (dejaban) → imperfecto de subjuntivo (saliera)."],
+    ["Dudo que mi jefe me ___ las vacaciones en agosto.", ["dé", "da", "dará", "daba"], "Dudar que menyatakan keraguan → subjuntivo (dé, dengan aksen untuk membedakannya dari preposisi de)."],
+    ["Aunque ___ mañana, iremos a la excursión.", ["llueva", "llovía", "llovería", "lloviera"], "Aunque untuk kemungkinan di masa depan yang belum pasti → subjuntivo presente (llueva). «Lloviera» berpasangan dengan condicional (iríamos), bukan futuro."],
+  ]),
+];
+
+const conectores: Question[] = [
+  ...choose(CO, 1, {}, [
+    ["Me gusta mucho el café, ___ no me gusta nada el té.", ["pero", "porque", "entonces", "cuando"], "Dua hal yang berlawanan → pero. «Porque» menyatakan sebab, padahal suka kopi bukan alasan tidak suka teh."],
+    ["Estaba muy cansado, ___ me acosté pronto.", ["así que", "aunque", "pero", "sin embargo"], "Capek adalah sebab, tidur lebih awal akibatnya → así que. Aunque dan sin embargo menyatakan pertentangan."],
+    ["Primero desayuno, ___ me ducho y, por último, salgo de casa.", ["luego", "antes", "por eso", "al final"], "Urutan kegiatan: primero… luego… por último. «Al final» berarti sama dengan «por último», jadi tidak cocok di tengah urutan."],
+    ["Voy a llevar el paraguas ___ va a llover.", ["porque", "aunque", "pero", "para"], "Hujan adalah alasan membawa payung → porque. «Para» harus diikuti infinitif atau que + subjuntivo."],
+    ["Quiero aprender alemán ___ trabajar en Berlín.", ["para", "porque", "aunque", "pero"], "Tujuan + infinitif → para. «Porque» harus diikuti verba terkonjugasi (porque quiero trabajar)."],
+  ]),
+  ...choose(CO, 2, {}, [
+    ["No me gusta el fútbol; ___, voy al estadio con mi padre porque a él le hace ilusión.", ["sin embargo", "por eso", "además", "es decir"], "Tidak suka sepak bola tetapi tetap pergi ke stadion → pertentangan, sin embargo. «Por eso» akan berarti ia pergi karena tidak suka."],
+    ["___ llegues a casa, llámame.", ["En cuanto", "Aunque", "Mientras que", "Porque"], "En cuanto = begitu (segera setelah), diikuti subjuntivo untuk masa depan. «Mientras que» menyatakan kontras."],
+    ["Te dejo el coche ___ me lo devuelvas antes del domingo.", ["siempre que", "aunque", "porque", "ya que"], "Siempre que + subjuntivo = asalkan (syarat). «Ya que» dan «porque» menyatakan sebab dan diikuti indikatif."],
+    ["Este hotel es muy cómodo; ___, está muy cerca de la playa.", ["además", "sin embargo", "en cambio", "aun así"], "Menambahkan kelebihan lain → además. Sin embargo, en cambio, dan aun así menyatakan pertentangan."],
+  ]),
+  ...choose(CO, 3, {}, [
+    ["___ no tenía experiencia, la contrataron por su entusiasmo.", ["A pesar de que", "Como", "Ya que", "Para que"], "Kurang pengalaman tetapi tetap diterima → konsesi, a pesar de que. «Como» dan «ya que» menjadikannya alasan diterima, tidak logis."],
+    ["La reunión se canceló ___ la ausencia del director.", ["debido a", "a pesar de", "para", "aunque"], "Ketidakhadiran direktur adalah penyebab → debido a + nomina. «Aunque» harus diikuti klausa, bukan nomina."],
+    ["Mi hermano estudia Medicina; mi hermana, ___, prefiere las letras.", ["en cambio", "por lo tanto", "así que", "además"], "Membandingkan dua orang yang berbeda → en cambio. «Por lo tanto» dan «así que» menyatakan akibat."],
+    ["Le hablé despacio ___ me entendiera bien.", ["para que", "porque", "así que", "aunque"], "Tujuan dengan subjek berbeda → para que + subjuntivo (entendiera). «Porque» diikuti indikatif."],
+    ["Ha llovido toda la semana; ___, el partido se jugará el sábado.", ["aun así", "por eso", "es decir", "ya que"], "Hujan seminggu tetapi pertandingan tetap dimainkan → aun así (meskipun begitu). «Por eso» menjadikan hujan sebagai alasan pertandingan dimainkan."],
+  ]),
+];
+
 export const deleB1Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
   bank: [
     ...lectura1, ...lectura2, ...lectura3, ...lectura4, ...lectura5,
     ...auditiva1, ...auditiva2, ...auditiva3, ...auditiva4, ...auditiva5,
     ...escritura1, ...escritura2,
     ...oral1, ...oral2, ...oral3, ...oral4,
+    ...lectura1b, ...lectura2b, ...lectura3b, ...lectura4b, ...lectura5b,
+    ...auditiva1b, ...auditiva2b, ...auditiva3b, ...auditiva4b, ...auditiva5b,
+    ...gramatica, ...conectores,
   ],
   taskGroups: [
     { name: "Comprensión de lectura", tasks: [L1, L2, L3, L4, L5] },
@@ -587,7 +893,7 @@ export const deleB1Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
     { name: "Expresión e interacción escritas", tasks: [E1, E2] },
     { name: "Expresión e interacción orales", tasks: [O1, O2, O3, O4] },
     // Bukan prueba resmi DELE B1, tetapi berguna sebagai dasar sebelum ujian.
-    { name: "Gramática y léxico (latihan dasar)", tasks: ["Gramática", "Conectores"] },
+    { name: "Gramática y léxico (latihan dasar)", tasks: [GR, CO] },
   ],
   taskAlias: {
     "Comprensión de lectura": L2,

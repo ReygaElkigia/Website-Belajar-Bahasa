@@ -75,13 +75,19 @@ export function bankGroups(e: BankSource): BankGroup[] {
  * sharedPrompt / sharedPassage: perintah atau bacaan yang sama dipakai beberapa soal dalam tugas ini,
  * jadi bukan pembeda; tampilkan bagian lain (mis. pernyataan True/False) sebagai gantinya.
  */
+/** Cuplikan soal urutan: jangan pakai item pertama (itu awal jawaban), ambil yang pertama menurut abjad. */
+const orderPreview = (items: string[]) => {
+  const sorted = [...items].sort((a, b) => a.localeCompare(b));
+  return sorted[0] === items[0] ? (sorted[1] ?? "") : sorted[0];
+};
+
 export function preview(q: Question, sharedPrompt = false, sharedPassage = false) {
   const prompt = sharedPrompt ? "" : q.prompt;
   const audio = q.audio ? `Rekaman audio, ${q.audio.trim().split(/\s+/).length} kata` : "";
   const pick =
     (q.type === "speak" && !q.audio && q.text) ||
     (q.type === "gap" && q.text) ||
-    (q.type === "order" && q.items[0]) ||
+    (q.type === "order" && orderPreview(q.items)) ||
     (q.type === "type" && q.display) ||
     (!sharedPassage && q.passage) ||
     prompt ||
