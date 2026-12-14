@@ -4,7 +4,8 @@ import { mc } from "../build";
 /**
  * Bank soal DELE A1: 9 soal per tarea objektif (3 per tahap), 9 isian formulir,
  * 6 teks pendek, dan 6 soal per tarea lisan, bertahap dari Dasar ke Mahir
- * (semuanya tetap level A1). Semua soal ditulis tim Tutur meniru jenis tugas
+ * (semuanya tetap level A1). Bagian «Tambahan» di bawah menggenapkan setiap
+ * tugas objektif (termasuk Gramática dan Léxico) menjadi minimal 15 soal. Semua soal ditulis tim Tutur meniru jenis tugas
  * resmi Instituto Cervantes, bukan salinan soal resmi.
  */
 
@@ -453,8 +454,256 @@ const oral4: Question[] = [
   speak(O4, 3, "Usted está en una farmacia. Explique qué le pasa (dolor de cabeza y fiebre) y pregunte cuántas veces al día tiene que tomar las pastillas.", ["Me duele la cabeza / tengo dolor de cabeza.", "Tengo fiebre.", "¿Cuántas veces al día tengo que tomar…?"], "Buenas tardes. Me duele mucho la cabeza y tengo fiebre. ¿Tiene algo para eso? ¿Cuántas veces al día tengo que tomar las pastillas?", ROL, "Buenas tardes, ¿qué le pasa?"),
 ];
 
+// =====================================================================
+// Tambahan: agar setiap tugas objektif punya minimal 15 soal (5 per tahap)
+// =====================================================================
+
+const GR = "Gramática";
+const LX = "Léxico";
+
+// ---------- Lectura Tarea 1 ----------
+
+const MAIL_4 =
+  "Hola, Sofía:\nMe llamo Ayu y soy tu nueva compañera de clase. Soy de Indonesia y tengo diecinueve años. Ahora vivo en Madrid con una familia española, en la calle Goya. Mañana por la tarde no tenemos clase. ¿Quieres ir conmigo al museo del Prado?\nUn saludo,\nAyu";
+
+const MAIL_5 =
+  "Asunto: Mi nuevo trabajo\n\nHola, Tomás:\n¡Por fin tengo trabajo! Desde el lunes soy profesor de inglés en un colegio de Málaga. Trabajo de lunes a jueves, de nueve a dos. Los viernes no tengo clases, pero voy al colegio por la mañana para preparar las clases de la semana siguiente con los otros profesores.\nMis alumnos tienen entre diez y doce años. Son muy simpáticos, pero hablan mucho en clase.\nTodavía no tengo piso. Ahora vivo en un hotel pequeño cerca del colegio. Es cómodo, pero un poco caro. Este fin de semana voy a ver dos pisos en el centro.\n¿Y tú? ¿Qué tal en Londres? Escríbeme pronto.\nUn abrazo,\nRafael";
+
+const lectura1b: Question[] = [
+  ...choose(L1, 1, { passage: MAIL_4 }, [
+    ["¿Con quién vive Ayu en Madrid?", ["Con una familia española.", "Con sus padres.", "Con Sofía."], "«Vivo en Madrid con una familia española». Orang tuanya tidak disebut, dan Sofía adalah teman sekelas barunya, bukan teman serumah."],
+    ["¿Qué quiere hacer Ayu mañana por la tarde?", ["Ir al museo con Sofía.", "Ir a clase con Sofía.", "Visitar a su familia en Indonesia."], "Besok sore tidak ada kelas (no tenemos clase), jadi Ayu mengajak Sofía ke Museo del Prado. Indonesia hanya negara asal Ayu."],
+  ]),
+  ...choose(L1, 3, { passage: MAIL_5 }, [
+    ["¿Qué hace Rafael los viernes por la mañana?", ["Prepara las clases con otros profesores.", "Da clase de inglés de nueve a dos.", "Va a ver pisos en el centro."], "Hari Jumat ia tidak mengajar, tetapi datang pagi untuk menyiapkan pelajaran bersama guru lain. Mengajar jam sembilan sampai dua itu Senin–Kamis; melihat flat dilakukan akhir pekan ini."],
+    ["¿Qué dice Rafael del hotel?", ["Que es cómodo, pero un poco caro.", "Que está lejos del colegio.", "Que es incómodo, pero barato."], "«Es cómodo, pero un poco caro.» Hotelnya justru dekat sekolah (cerca del colegio), dan nyaman, bukan tidak nyaman serta tidak murah."],
+  ]),
+];
+
+// ---------- Lectura Tarea 2 ----------
+
+const ADS_4 =
+  "A. Panadería Rosa. Pan y pasteles. Abierta todos los días desde las 7:00.\nB. Se vende bicicleta de niño. Color rojo. 40 €.\nC. Clases de piano para adultos. Martes y jueves por la tarde.\nD. Veterinario Dr. Gómez. Perros y gatos. De lunes a viernes.\nE. Se alquila garaje en la calle Luna. 60 € al mes.\nF. Busco persona para cuidar a un niño de tres años por las tardes.";
+
+const ADS_5 =
+  "A. Club de tenis. Clases para niños de 6 a 12 años. Sábados por la mañana.\nB. Piscina Azul. Abierta todos los días de 8:00 a 22:00. Clases de natación para adultos.\nC. Excursiones a pie por la montaña. Todos los domingos. Salida a las 8:00 desde la plaza Mayor.\nD. Se vende raqueta de tenis, casi nueva. 30 €.\nE. Escuela de baile. Salsa y tango. Viernes por la noche.\nF. Grupo de ciclistas. Paseos en bici por la ciudad los sábados por la tarde. Gratis.";
+
+const ADS_6 =
+  "A. Curso de fotografía online. Diez clases de una hora, los lunes a las 19:00. Necesitas una cámara.\nB. Curso de fotografía en el parque del Retiro. Sábados por la mañana. Puedes hacer las fotos con tu móvil.\nC. Curso de cocina italiana en nuestra escuela. Martes de 18:00 a 20:00. Grupos pequeños.\nD. Curso de cocina vegetariana online. Las clases están grabadas y puedes verlas cuando quieras.\nE. Curso intensivo de alemán. De lunes a viernes, de 9:00 a 13:00. Nivel principiante.\nF. Alemán para viajar. Jueves por la noche. Solo diez alumnos por clase.";
+
+const lectura2b: Question[] = [
+  pick(L2, 1, { passage: ADS_4 }, `Ana tiene un gato. El gato está enfermo. ${ADS_PROMPT}`, LETTERS, 3, "D: dokter hewan (veterinario) untuk anjing dan kucing. Iklan lain tidak berhubungan dengan hewan."),
+  pick(L2, 1, { passage: ADS_4 }, `Miguel tiene un coche nuevo, pero no tiene dónde aparcar. ${ADS_PROMPT}`, LETTERS, 4, "E: garasi (garaje) disewakan 60 € per bulan, tempat memarkir (aparcar) mobil. B menjual sepeda, bukan tempat parkir."),
+  pick(L2, 2, { passage: ADS_5 }, `Irene tiene cuarenta años y no sabe nadar. Quiere aprender. ${ADS_PROMPT}`, LETTERS, 1, "B: kolam renang dengan kelas renang untuk orang dewasa. A juga kelas olahraga, tetapi tenis dan hanya untuk anak 6–12 tahun."),
+  pick(L2, 2, { passage: ADS_5 }, `Pablo trabaja de lunes a sábado. El domingo quiere salir de la ciudad y caminar. ${ADS_PROMPT}`, LETTERS, 2, "C: jalan kaki di gunung setiap hari Minggu. F bersepeda di dalam kota pada hari Sabtu, saat Pablo bekerja."),
+  pick(L2, 3, { passage: ADS_6 }, `Lucía es enfermera y su horario de trabajo cambia cada semana. Quiere aprender a cocinar en casa. ${ADS_PROMPT}`, LETTERS, 3, "D: kelas memasak daring yang direkam, bisa ditonton kapan saja, cocok untuk jadwal yang berubah-ubah. C juga kelas memasak, tetapi jadwalnya tetap (Selasa 18.00–20.00) dan di sekolah."),
+  pick(L2, 3, { passage: ADS_6 }, `Óscar no tiene cámara, pero quiere aprender a hacer fotos. Le gusta estar al aire libre. ${ADS_PROMPT}`, LETTERS, 1, "B: kursus foto di taman (di luar ruangan) dan boleh memakai ponsel. A juga kursus foto, tetapi daring dan wajib punya kamera."),
+];
+
+// ---------- Lectura Tarea 3 ----------
+
+const PANADERIA =
+  "PANADERÍA LA ESPIGA\nPan: barra 1 € · pan integral 1,50 €\nDulces: croissant 1,20 € · magdalena 0,80 € · tarta de chocolate 3 € (un trozo)\nBebidas: café 1,30 € · leche con cacao 1,60 €";
+
+const EDIFICIO =
+  "EDIFICIO SOL · Directorio\nPlanta baja: recepción, oficina de correos\nPrimera planta: academia de idiomas Hablamos\nSegunda planta: dentista Dra. Ruiz, peluquería Corte y Color\nTercera planta: agencia de viajes Mundo, gimnasio Fuerte";
+
+const POLI =
+  "POLIDEPORTIVO MUNICIPAL · Actividades de la semana\nLunes, 19:00. Baloncesto para adultos.\nMartes, 10:00. Gimnasia para mayores de 65 años.\nMiércoles, 18:00. Natación para niños de 6 a 10 años (traer gorro).\nJueves, 20:00. Yoga para principiantes.\nViernes, 17:00. Fútbol para chicos y chicas de 12 a 16 años.\nSábado, 9:00. Carrera popular por el parque (inscripción gratis).";
+
+const lectura3b: Question[] = [
+  ...choose(L3, 1, { passage: PANADERIA }, [
+    ["¿Cuánto cuesta un croissant?", ["1,20 €", "1,30 €", "0,80 €"], "Croissant 1,20 €. 1,30 € adalah harga kopi, 0,80 € harga magdalena."],
+    ["Usted quiere comer algo dulce de chocolate. ¿Qué pide?", ["Un trozo de tarta de chocolate.", "Una magdalena.", "Una barra de pan."], "Satu-satunya kue cokelat adalah tarta de chocolate. Magdalena memang manis, tetapi tidak disebut cokelat; barra adalah roti biasa."],
+  ]),
+  pick(L3, 2, { passage: EDIFICIO }, "Usted quiere cortarse el pelo. ¿A qué planta va?", PLANTA_OPTS, 2, "Memotong rambut di peluquería (salon rambut), di lantai dua (segunda planta), satu lantai dengan dokter gigi."),
+  pick(L3, 2, { passage: EDIFICIO }, "Usted quiere comprar un billete de avión para sus vacaciones. ¿A qué planta va?", PLANTA_OPTS, 3, "Tiket pesawat dibeli di agencia de viajes (agen perjalanan), di lantai tiga (tercera planta)."),
+  pick(L3, 3, { passage: POLI }, "Paco tiene catorce años y le encanta jugar en equipo con sus amigos. ¿Qué día va al polideportivo?", DIAS, 4, "Jumat ada sepak bola (permainan tim) untuk usia 12–16 tahun. Bola basket hari Senin juga permainan tim, tetapi hanya untuk orang dewasa."),
+  pick(L3, 3, { passage: POLI }, "La abuela de Marta tiene setenta años. Quiere hacer ejercicio por la mañana con personas de su edad. ¿Qué día va al polideportivo?", DIAS, 1, "Selasa jam 10.00 ada senam untuk usia di atas 65 tahun. Lomba lari hari Sabtu juga pagi, tetapi bukan khusus untuk lansia."),
+];
+
+// ---------- Lectura Tarea 4 ----------
+
+const VALERIA =
+  "Me llamo Valeria y soy de Colombia. Tengo veintiocho años y vivo en Sevilla con mi novio, que es español. Soy cocinera en un restaurante del centro. Trabajo de martes a sábado, por la tarde y por la noche. Los domingos y los lunes descanso. Me gusta mucho ir al cine y pasear por el río. Busco a alguien para jugar al tenis los lunes por la mañana.";
+
+const ALBA =
+  "ESCUELA DE IDIOMAS ALBA\nEl curso de verano empieza el 1 de julio. Para hacer la matrícula, los alumnos nuevos tienen que venir a la secretaría con una foto y el pasaporte antes del 20 de junio.\nLas clases son de lunes a jueves. Los viernes hay excursiones, pero no son obligatorias.";
+
+const lectura4b: Question[] = [
+  ...choose(L4, 1, { passage: "PARQUE INFANTIL\nPara niños de 0 a 10 años.\nNo se permiten perros." }, [
+    ["¿Qué no está permitido en el parque?", ["Entrar con perros.", "Jugar con niños de ocho años.", "Entrar con un bebé."], "«No se permiten perros»: anjing tidak boleh masuk. Taman ini untuk anak 0–10 tahun, jadi anak delapan tahun dan bayi boleh."],
+  ]),
+  ...choose(L4, 1, { passage: "Papá, estoy en casa de Lucía. Hacemos los deberes juntas. Vuelvo a las siete para cenar. Inés" }, [
+    ["¿Dónde está Inés ahora?", ["En casa de Lucía.", "En el colegio.", "En casa con su padre."], "«Estoy en casa de Lucía»: ia mengerjakan PR di rumah Lucía. Sekolah tidak disebut, dan ia baru pulang ke rumah ayahnya jam tujuh."],
+  ]),
+  ...choose(L4, 2, { passage: VALERIA }, [
+    ["¿Cuándo trabaja Valeria?", ["De martes a sábado.", "De lunes a viernes.", "Los domingos y los lunes."], "«Trabajo de martes a sábado». Senin–Jumat tidak sesuai, dan Minggu serta Senin justru hari liburnya (descanso)."],
+    ["¿Qué busca Valeria?", ["Una persona para jugar al tenis.", "Un trabajo en un restaurante.", "Un amigo para ir al cine."], "Ia mencari teman main tenis Senin pagi. Ia sudah bekerja di restoran, dan ke bioskop hanya hobinya."],
+  ]),
+  ...choose(L4, 3, { passage: ALBA }, [
+    ["¿Qué tiene que hacer un alumno nuevo antes del 20 de junio?", ["Ir a la secretaría con una foto y el pasaporte.", "Empezar las clases de verano.", "Hacer una excursión con la escuela."], "Pendaftaran (matrícula) dilakukan di sekretariat dengan foto dan paspor sebelum 20 Juni. Kelas baru mulai 1 Juli, dan tamasya ada pada hari Jumat selama kursus."],
+    ["Según el texto, los viernes…", ["los alumnos pueden ir de excursión si quieren.", "todos los alumnos tienen que ir de excursión.", "hay clase como los otros días."], "Tamasyanya «no son obligatorias»: boleh ikut, boleh tidak, jadi tidak semua wajib ikut. Kelas hanya Senin sampai Kamis, jadi Jumat tidak ada kelas."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 1 ----------
+
+const auditiva1b: Question[] = [
+  ...choose(A1, 1, { audio: "Mujer: ¿Tienes hermanos? Hombre: Sí, tengo una hermana. Se llama Julia y es médica. Trabaja en un hospital." }, [
+    ["¿Cuál es la profesión de Julia?", ["Médica.", "Profesora.", "Enfermera."], "«Es médica» = ia dokter. Ia memang bekerja di rumah sakit, tetapi sebagai dokter, bukan perawat (enfermera); guru (profesora) tidak disebut."],
+  ]),
+  ...choose(A1, 1, { audio: "Hombre: ¿A qué hora empieza la clase de español? Mujer: A las nueve. Hombre: ¿Y termina a las once? Mujer: No, termina a las doce." }, [
+    ["¿A qué hora termina la clase?", ["A las doce.", "A las once.", "A las nueve."], "Kelas selesai jam dua belas (doce). Jam sebelas hanya tebakan si pria yang dibantah, dan jam sembilan adalah jam mulai."],
+  ]),
+  ...choose(A1, 3, { audio: "Mujer: ¿Qué vas a pedir? Hombre: Quiero pescado, pero hoy no hay. Mujer: ¿Por qué no pides pollo? Hombre: No, no me gusta mucho el pollo. Voy a pedir una ensalada y una tortilla." }, [
+    ["¿Qué pide el hombre?", ["Una ensalada y una tortilla.", "Pescado.", "Pollo con ensalada."], "Ia ingin ikan, tetapi hari ini tidak ada. Ia juga menolak ayam karena kurang suka, jadi ia memesan salad dan tortilla."],
+  ]),
+  ...choose(A1, 3, { audio: "Hombre: ¿Cómo vas al trabajo? Mujer: Normalmente voy en bici, porque es rápido y barato. Hombre: ¿Y cuando llueve? Mujer: Cuando llueve voy en metro. El autobús tarda mucho." }, [
+    ["¿Cómo va la mujer al trabajo cuando llueve?", ["En metro.", "En bici.", "En autobús."], "Biasanya ia naik sepeda, tetapi saat hujan naik metro. Bus tidak ia pakai karena lama (tarda mucho)."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 2 ----------
+
+const TREN =
+  "Bienvenidos al tren con destino a Málaga. Próxima parada, Córdoba. La cafetería está en el coche número cuatro y abre hasta las ocho de la tarde. Les recordamos que no está permitido fumar en el tren.";
+
+const EXCURSION =
+  "Información para los alumnos del curso de español. Mañana, miércoles, no hay clase por la mañana, porque los profesores tienen una reunión. Las clases de la tarde son normales, a las cuatro. El jueves vamos de excursión a Segovia. El autobús sale a las ocho y media de la puerta de la escuela. Hay que llevar comida y agua. La entrada al museo está incluida.";
+
+const auditiva2b: Question[] = [
+  ...choose(A2, 1, { audio: "Atención, por favor. El supermercado cierra en quince minutos. Muchas gracias." }, [
+    ["¿Cuándo cierra el supermercado?", ["En quince minutos.", "En cinco minutos.", "En cincuenta minutos."], "Quince = 15. Cinco = 5 dan cincuenta = 50, bunyinya mirip tetapi angkanya lain."],
+  ]),
+  ...choose(A2, 1, { audio: "Señores pasajeros, el autobús con destino a Toledo sale por la puerta número siete. Gracias." }, [
+    ["¿Por qué puerta sale el autobús a Toledo?", ["Por la puerta 7.", "Por la puerta 6.", "Por la puerta 17."], "Siete = 7. Seis = 6, dan diecisiete = 17."],
+  ]),
+  ...choose(A2, 2, { audio: TREN }, [
+    ["¿Dónde está la cafetería?", ["En el coche cuatro.", "En el coche ocho.", "En la estación de Córdoba."], "Kafetaria ada di gerbong (coche) nomor empat. Delapan adalah jam tutupnya, dan Córdoba adalah perhentian berikutnya."],
+    ["¿Cuál es la próxima parada?", ["Córdoba.", "Málaga.", "Sevilla."], "«Próxima parada, Córdoba.» Málaga adalah tujuan akhir kereta, dan Sevilla tidak disebut."],
+  ]),
+  ...choose(A2, 3, { audio: EXCURSION }, [
+    ["¿Qué pasa mañana por la mañana?", ["No hay clase.", "Hay clase a las cuatro.", "Los alumnos van de excursión."], "Besok pagi tidak ada kelas karena para guru rapat. Kelas jam empat adalah kelas sore, dan tamasya ke Segovia hari Kamis."],
+    ["¿Qué tienen que llevar los alumnos a la excursión?", ["Comida y agua.", "Dinero para entrar al museo.", "Su libro de español."], "«Hay que llevar comida y agua.» Tiket museum sudah termasuk (incluida), jadi tidak perlu uang; buku tidak disebut."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 3 ----------
+
+const ANIMALES =
+  "Hombre: ¿Tus amigos tienen animales? Mujer: Sí. Carlos tiene un gato blanco. Rosa tiene dos peces. Hombre: ¿Y Mario? Mujer: Mario tiene un perro muy grande.";
+const ANIMALES_OPTS = ["Un gato.", "Dos peces.", "Un perro.", "Un pájaro.", "Un caballo."];
+
+const TRABAJOS =
+  "Mujer: ¿Dónde trabajan tus hermanos? Hombre: Mi hermano Jaime trabaja en un banco y mi hermana Nuria es profesora en un colegio. Mujer: ¿Y el pequeño, Raúl? Hombre: Raúl estudia Medicina en la universidad. Pero los sábados trabaja en un supermercado.";
+const TRABAJOS_OPTS = ["En un banco.", "En un colegio.", "En la universidad.", "En un supermercado.", "En un hospital.", "En una tienda de ropa."];
+
+const REGALOS =
+  "Hombre: ¿Qué regalamos a tu familia en Navidad? Mujer: A mi padre le encanta leer. ¿Un libro? Hombre: Ya tiene muchos. Mejor una corbata. Mujer: Vale. Mi madre siempre tiene frío. ¿Una bufanda? Hombre: Perfecto. ¿Y tu abuela? Mujer: A ella le gustan mucho las plantas, pero ya tiene muchas en casa. Le compramos unas flores.";
+const REGALOS_OPTS = ["Un libro.", "Una corbata.", "Una bufanda.", "Unas flores.", "Un perfume.", "Una planta."];
+
+const auditiva3b: Question[] = [
+  pick(A3, 1, { audio: ANIMALES }, "¿Qué tiene Rosa?", ANIMALES_OPTS, 1, "«Rosa tiene dos peces» = dua ekor ikan. Kucing putih milik Carlos."),
+  pick(A3, 1, { audio: ANIMALES }, "¿Qué tiene Mario?", ANIMALES_OPTS, 2, "«Mario tiene un perro muy grande» = anjing yang sangat besar."),
+  pick(A3, 2, { audio: TRABAJOS }, "¿Dónde trabaja Nuria?", TRABAJOS_OPTS, 1, "Nuria guru (profesora) di sekolah (colegio). Bank adalah tempat kerja Jaime."),
+  pick(A3, 2, { audio: TRABAJOS }, "¿Dónde trabaja Raúl los sábados?", TRABAJOS_OPTS, 3, "Raúl kuliah kedokteran di universitas, tetapi setiap Sabtu bekerja di supermarket. Universitas tempat ia belajar, bukan bekerja; rumah sakit tidak disebut."),
+  pick(A3, 3, { audio: REGALOS }, "¿Qué regalan al padre?", REGALOS_OPTS, 1, "Ayahnya suka membaca, tetapi bukunya sudah banyak; maka mereka memilih dasi (corbata)."),
+  pick(A3, 3, { audio: REGALOS }, "¿Qué regalan a la abuela?", REGALOS_OPTS, 3, "Nenek suka tanaman, tetapi sudah punya banyak di rumah; jadi mereka membelikan bunga (unas flores), bukan tanaman."),
+];
+
+// ---------- Auditiva Tarea 4 ----------
+
+const REUNION =
+  "Hola, Ana, soy Andrés, del trabajo. Mañana la reunión no es a las diez. Es a las once y media, en la sala dos. Ah, y trae tu ordenador, por favor. Gracias.";
+
+const TIA_ROSA =
+  "Hola, Beatriz, soy tu tía Rosa. Te llamo por la comida del domingo. Al final no comemos en mi casa, porque estamos pintando la cocina. Vamos a un restaurante cerca de la playa, el Mirador. La mesa es para las dos. Tu tío no puede ir a buscarte en coche, así que tienes que coger el autobús número doce. Si hay algún problema, llama a mi móvil. Un beso.";
+
+const auditiva4b: Question[] = [
+  ...choose(A4, 1, { audio: "Hola, Luis, soy Carmen. Estoy en el supermercado. ¿Quieres leche o zumo? Llámame, por favor." }, [
+    ["¿Qué quiere saber Carmen?", ["Si Luis quiere leche o zumo.", "Dónde está Luis.", "A qué hora llega Luis."], "Carmen ada di supermarket dan bertanya Luis mau susu atau jus. Ia tidak menanyakan di mana Luis, juga tidak menanyakan jam."],
+  ]),
+  ...choose(A4, 1, { audio: "Buenos días, le llamamos de la biblioteca. Su libro ya está aquí. Puede venir de lunes a viernes, de nueve a dos. Gracias." }, [
+    ["¿Qué días puede ir a la biblioteca?", ["De lunes a viernes.", "Solo los sábados.", "Todos los días."], "«Puede venir de lunes a viernes» = Senin sampai Jumat. Sabtu tidak disebut, jadi bukan setiap hari."],
+  ]),
+  ...choose(A4, 2, { audio: REUNION }, [
+    ["¿A qué hora es la reunión?", ["A las once y media.", "A las diez.", "A las dos."], "Rapat pindah dari jam sepuluh ke jam setengah dua belas (once y media). Dos adalah nomor ruangan (sala dos)."],
+    ["¿Qué tiene que llevar Ana?", ["Su ordenador.", "Unos documentos.", "Un café."], "«Trae tu ordenador» = bawa komputermu. Dokumen dan kopi tidak disebut."],
+  ]),
+  ...choose(A4, 3, { audio: TIA_ROSA }, [
+    ["¿Dónde es la comida del domingo?", ["En un restaurante cerca de la playa.", "En casa de la tía Rosa.", "En casa de Beatriz."], "Mereka tidak makan di rumah Rosa karena dapurnya sedang dicat; mereka ke restoran El Mirador dekat pantai. Rumah Beatriz tidak disebut."],
+    ["¿Cómo va a ir Beatriz?", ["En autobús.", "En el coche de su tío.", "A pie."], "Pamannya tidak bisa menjemput dengan mobil, jadi Beatriz harus naik bus nomor dua belas. Jalan kaki tidak disebut."],
+  ]),
+];
+
+// ---------- Escritura Tarea 1 ----------
+
+const AGUS = "Usted es Agus Pratama. Es indonesio, de Medan. Tiene 30 años y es cocinero. Vive en Málaga.";
+const MAYA = "Usted se llama Maya Kusuma. Es de Bandung, pero ahora vive en Barcelona, en la calle Aragón. Es enfermera y por las tardes estudia español.";
+const RUDI =
+  "Usted se llama Rudi Hartono y trabaja por las mañanas en una tienda de móviles en Valencia. Quiere hacer un curso de español, pero solo puede ir a clase después del trabajo. No le gusta llevar dinero en efectivo y siempre paga con tarjeta.";
+
+const escritura1b: Question[] = [
+  ...form(1, AGUS, [
+    ["Edad: ___", "30", ["30 años", "treinta", "treinta años", "tengo 30 años"], "Edad = umur. Agus berumur 30 tahun; cukup tulis angkanya."],
+    ["Profesión: ___", "cocinero", ["es cocinero", "un cocinero", "soy cocinero"], "Profesión = pekerjaan. Cocinero = juru masak; Málaga adalah kota tempat tinggalnya, bukan pekerjaan."],
+  ]),
+  ...form(2, MAYA, [
+    ["Ciudad de residencia: ___", "Barcelona", ["en Barcelona", "Barcelona, España", "Barcelona España", "vivo en Barcelona"], "Ciudad de residencia = kota tempat tinggal sekarang, yaitu Barcelona. Bandung adalah kota asalnya."],
+  ]),
+  ...form(3, RUDI, [
+    ["Horario del curso (mañana / tarde): ___", "tarde", ["por la tarde", "de tarde", "la tarde", "tardes", "por las tardes", "de tardes", "las tardes", "en la tarde", "a la tarde"], "Rudi bekerja pagi hari dan hanya bisa ikut kelas setelah bekerja, jadi pilih tarde (sore), bukan mañana."],
+    ["Forma de pago (efectivo / tarjeta): ___", "tarjeta", ["con tarjeta", "la tarjeta", "tarjeta de crédito", "tarjeta de débito", "con tarjeta de crédito", "con tarjeta de débito", "pago con tarjeta"], "Rudi tidak suka membawa uang tunai (efectivo) dan selalu membayar dengan kartu, jadi pilih tarjeta."],
+  ]),
+];
+
+// ---------- Gramática dan Léxico (latihan dasar) ----------
+
+const gramatica: Question[] = [
+  ...choose(GR, 1, {}, [
+    ["Nosotros ___ en un piso pequeño.", ["vivimos", "vivís", "viven", "vivo"], "Subjek nosotros (kami) memakai akhiran -imos: vivimos. Vivís untuk vosotros, viven untuk ellos, vivo untuk yo."],
+    ["Ella ___ café todas las mañanas.", ["toma", "tomo", "tomas", "tomamos"], "Subjek ella (dia perempuan) memakai bentuk orang ketiga: toma. Tomo untuk yo, tomas untuk tú, tomamos untuk nosotros."],
+    ["Me ___ el chocolate.", ["gusta", "gustan", "gusto", "gustas"], "Yang disukai, el chocolate, tunggal, jadi gusta. Gustan untuk benda jamak; me gusto berarti «aku suka diriku» dan me gustas «aku suka kamu», keduanya tidak cocok dengan el chocolate."],
+    ["___ casa de Pedro es muy grande.", ["La", "El", "Los", "Un"], "Casa adalah kata benda feminin tunggal, jadi artikelnya la. El dan un untuk maskulin tunggal, los untuk maskulin jamak."],
+    ["¿___ años tienes?", ["Cuántos", "Cuántas", "Qué", "Cómo"], "Menanyakan jumlah memakai cuánto; años maskulin jamak, jadi cuántos, bukan cuántas (feminin). Qué dan cómo tidak dipakai di depan años untuk menanyakan umur."],
+  ]),
+  ...choose(GR, 3, {}, [
+    ["Por las mañanas, mi hermano y yo ___ a las siete.", ["nos levantamos", "se levantan", "me levanto", "levantamos"], "«Mi hermano y yo» = nosotros, dan bangun tidur memakai verba refleksif levantarse: nos levantamos. Se levantan untuk ellos, me levanto untuk yo; levantamos tanpa nos berarti «kami mengangkat (sesuatu)»."],
+    ["¿A qué hora ___ la película?", ["empieza", "empeza", "empiezan", "empezamos"], "Dalam presente, empezar berubah e → ie pada bentuk yo, tú, él/ella, dan ellos (bukan nosotros/vosotros), jadi la película empieza. Empeza bukan bentuk yang benar; empiezan jamak, padahal la película tunggal; empezamos untuk nosotros."],
+    ["Mañana mis amigos y yo ___ a visitar el museo.", ["vamos", "van", "voy", "vais"], "«Mis amigos y yo» = nosotros, jadi ir a + infinitif menjadi vamos a visitar. Van untuk ellos, voy untuk yo, vais untuk vosotros."],
+    ["A mi madre ___ gustan las flores.", ["le", "les", "me", "la"], "«A mi madre» adalah satu orang (dia), jadi pronomnya le. Les untuk mereka, me untuk saya, dan la tidak dipakai dengan gustar."],
+    ["En verano ___ mucho calor en Sevilla.", ["hace", "es", "está", "son"], "Cuaca dinyatakan dengan hacer: hace calor, hace frío. Es dan está tidak dipakai dengan calor; son (ser jamak) tidak dipakai untuk cuaca."],
+  ]),
+];
+
+const lexico: Question[] = [
+  ...choose(LX, 1, {}, [
+    ["El padre de mi padre es mi ___.", ["abuelo", "tío", "hermano", "primo"], "Ayah dari ayah = kakek (abuelo). Tío = paman, hermano = saudara laki-laki, primo = sepupu laki-laki."],
+    ["Tengo sed. Quiero un vaso de ___.", ["agua", "pan", "queso", "arroz"], "Tengo sed = saya haus, jadi minum air (agua). Pan (roti), queso (keju), dan arroz (nasi) adalah makanan, bukan minuman."],
+    ["Después del lunes viene el ___.", ["martes", "miércoles", "domingo", "jueves"], "Urutan hari: lunes (Senin), martes (Selasa), miércoles (Rabu), jueves (Kamis). Miércoles dan jueves datang lebih belakang, dan domingo (Minggu) datang sebelum lunes."],
+    ["Escribo una carta con un ___.", ["bolígrafo", "plato", "vaso", "zapato"], "Bolígrafo = pulpen, alat untuk menulis. Plato = piring, vaso = gelas, zapato = sepatu."],
+    ["Doce más tres son ___.", ["quince", "trece", "cinco", "dieciséis"], "12 + 3 = 15 = quince. Trece = 13, cinco = 5, dieciséis = 16."],
+  ]),
+  ...choose(LX, 2, {}, [
+    ["Llevo un abrigo porque hace ___.", ["frío", "calor", "playa", "verano"], "Mantel (abrigo) dipakai saat dingin: hace frío. Hace calor justru panas; «hace playa» dan «hace verano» bukan ungkapan cuaca."],
+    ["El hijo de mi hermano es mi ___.", ["sobrino", "nieto", "primo", "tío"], "Anak laki-laki saudara kandung = keponakan (sobrino). Nieto = cucu, primo = sepupu, tío = paman."],
+    ["Para comprar medicinas voy a la ___.", ["farmacia", "panadería", "biblioteca", "peluquería"], "Obat dibeli di apotek (farmacia). Panadería = toko roti, biblioteca = perpustakaan, peluquería = salon rambut."],
+  ]),
+  ...choose(LX, 3, {}, [
+    ["Lo contrario de «abrir» es ___.", ["cerrar", "salir", "empezar", "entrar"], "Abrir = membuka, lawannya cerrar = menutup. Salir (keluar) adalah lawan dari entrar (masuk), dan empezar berarti mulai."],
+    ["Necesito un ___ de tren para ir a Valencia.", ["billete", "sello", "sobre", "pasaporte"], "Billete de tren = tiket kereta. Sello = perangko, sobre = amplop, pasaporte = paspor; ketiganya tidak dipakai dengan «de tren»."],
+    ["Me duele mucho un diente. Tengo que ir al ___.", ["dentista", "veterinario", "peluquero", "camarero"], "Sakit gigi → dokter gigi (dentista). Veterinario = dokter hewan, peluquero = penata rambut, camarero = pelayan restoran."],
+    ["¿Qué palabra no es ropa?", ["cuchara", "camisa", "falda", "chaqueta"], "Cuchara = sendok, alat makan. Camisa = kemeja, falda = rok, chaqueta = jaket; ketiganya pakaian."],
+    ["En el restaurante, después de comer, pido la ___ para pagar.", ["cuenta", "carta", "mesa", "sopa"], "La cuenta = tagihan, diminta untuk membayar. La carta = daftar menu, diminta sebelum memesan; mesa = meja, sopa = sup."],
+  ]),
+];
+
 export const deleA1Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
-  bank: [...lectura1, ...lectura2, ...lectura3, ...lectura4, ...auditiva1, ...auditiva2, ...auditiva3, ...auditiva4, ...escritura1, ...escritura2, ...oral1, ...oral2, ...oral3, ...oral4],
+  bank: [
+    ...lectura1, ...lectura2, ...lectura3, ...lectura4, ...auditiva1, ...auditiva2, ...auditiva3, ...auditiva4, ...escritura1, ...escritura2, ...oral1, ...oral2, ...oral3, ...oral4,
+    ...lectura1b, ...lectura2b, ...lectura3b, ...lectura4b, ...auditiva1b, ...auditiva2b, ...auditiva3b, ...auditiva4b, ...escritura1b, ...gramatica, ...lexico,
+  ],
   taskGroups: [
     { name: "Comprensión de lectura", tasks: [L1, L2, L3, L4] },
     { name: "Comprensión auditiva", tasks: [A1, A2, A3, A4] },

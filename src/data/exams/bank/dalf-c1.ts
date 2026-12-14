@@ -30,6 +30,11 @@ const E_COURT = "Textes courts";
 const W_SYN = "Synthèse de documents";
 const W_ESSAI = "Essai argumenté";
 const S_EXP = "Exposé et débat";
+// Latihan dasar (bukan bagian resmi DALF)
+const L_GRAM = "Grammaire";
+const L_CONN = "Connecteurs";
+const L_LEX = "Lexique";
+const L_REG = "Registre";
 
 // ---------- Pembuat soal ----------
 
@@ -217,6 +222,57 @@ const long: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...oLong(
+    1,
+    "Femme: Votre entreprise est passée à la semaine de quatre jours, sans baisse de salaire. Pourquoi ce choix ? Homme: Au départ, c'était surtout pour recruter. Nous fabriquons des pièces pour l'industrie, et nous avions énormément de mal à trouver des techniciens. Proposer un jour de repos supplémentaire nous a rendus plus attractifs que nos concurrents. Femme: Et vos salariés travaillent-ils moins ? Homme: Un peu moins d'heures, oui, mais nous avons revu toute l'organisation. Moins de réunions, des réunions plus courtes, et des plages de travail sans interruption. Au final, la production n'a pas baissé. Femme: Tout le monde est satisfait ? Homme: Pas tout à fait. Pour certains parents, des journées plus longues compliquent l'organisation, notamment pour aller chercher les enfants à l'école. Nous avons donc laissé à chacun le choix de son jour libre, et quelques salariés ont même préféré rester sur cinq jours. Femme: Conseilleriez-vous ce modèle à d'autres entreprises ? Homme: Je dirais qu'il ne faut pas le copier tel quel. Ce qui a fonctionné chez nous, c'est d'avoir construit le projet avec les équipes. Une mesure imposée d'en haut aurait sans doute échoué.",
+    [
+      {
+        q: "Pourquoi l'entreprise a-t-elle d'abord adopté la semaine de quatre jours ?",
+        opts: ["Pour attirer des candidats dans un métier où elle peinait à recruter", "Pour réduire ses dépenses d'énergie", "Pour répondre à une demande des salariés parents"],
+        explain: "« Au départ, c'était surtout pour recruter » : perusahaan sulit mencari teknisi. Biaya energi tidak disebut sama sekali, dan para orang tua justru kesulitan dengan hari kerja yang lebih panjang.",
+      },
+      {
+        q: "Selon le dirigeant, qu'est-ce qui explique la réussite du projet ?",
+        opts: ["Il a été élaboré avec les salariés.", "Le même jour libre a été imposé à tous.", "Le nombre de réunions a augmenté."],
+        explain: "« Ce qui a fonctionné chez nous, c'est d'avoir construit le projet avec les équipes. » Hari libur justru dipilih sendiri oleh tiap karyawan, dan rapat malah dikurangi.",
+      },
+    ],
+  ),
+  // Tambahan: Menengah
+  ...oLong(
+    2,
+    "Mesdames et messieurs, l'effet placebo a mauvaise réputation. On l'évoque le plus souvent pour dire qu'un traitement ne marche pas, qu'il ne fait pas mieux qu'un placebo. Pourtant, ce phénomène mérite qu'on s'y intéresse pour lui-même. Lorsqu'un patient reçoit un comprimé sans principe actif en croyant qu'il s'agit d'un médicament, il arrive que ses symptômes diminuent réellement. Ce n'est pas de l'imagination. Des mesures montrent que le cerveau libère alors des substances qui atténuent la douleur. Ce qui compte, ce n'est pas tant le comprimé que tout ce qui l'entoure, la confiance envers le soignant, le rituel du soin, l'attente d'une amélioration. Plus surprenant encore, certaines études suggèrent qu'un placebo peut agir même lorsque le patient sait qu'il s'agit d'un placebo, du moins pour certaines douleurs chroniques. Faut-il en conclure que les médecins devraient prescrire des placebos ? Ce serait aller un peu vite. L'effet placebo se manifeste surtout sur des symptômes ressentis, comme la douleur ou la fatigue. Il ne fait pas disparaître une tumeur et ne remplace pas un antibiotique. En revanche, il nous apprend quelque chose de précieux. La qualité de la relation entre le soignant et le patient fait partie du soin. Un médecin qui prend le temps d'écouter et d'expliquer ne fait pas seulement preuve de politesse, il contribue à l'efficacité du traitement.",
+    [
+      {
+        q: "D'après cet exposé, de quoi dépend surtout l'effet placebo ?",
+        opts: ["Du contexte du soin, comme la confiance et l'attente d'une amélioration", "De la composition chimique du comprimé", "De l'imagination du patient, sans aucun effet physique"],
+        explain: "« Ce qui compte, ce n'est pas tant le comprimé que tout ce qui l'entoure » (kepercayaan, ritual perawatan, harapan sembuh). Komprimé placebo justru « sans principe actif », dan efeknya « n'est pas de l'imagination » karena otak benar-benar melepaskan zat pereda nyeri.",
+      },
+      {
+        q: "Quelle limite de l'effet placebo est soulignée ?",
+        opts: ["Il agit surtout sur des symptômes ressentis, comme la douleur ou la fatigue.", "Il disparaît dès que le patient sait qu'il prend un placebo.", "Il est trop faible pour être mesuré."],
+        explain: "« Il ne fait pas disparaître une tumeur » : efeknya terbatas pada gejala yang dirasakan. Plasebo disebut tetap bisa bekerja « même lorsque le patient sait », dan efeknya terukur (« des mesures montrent »).",
+      },
+    ],
+  ),
+  // Tambahan: Mahir
+  ...oLong(
+    3,
+    "Homme: Le droit à l'oubli permet de demander aux moteurs de recherche de ne plus afficher certains résultats associés à son nom. Vous êtes juriste. Est-ce une avancée ? Femme: C'en est une, incontestablement, mais elle repose sur un équilibre fragile. Prenez quelqu'un qui a été condamné pour une petite infraction quinze ans plus tôt. Sa peine est purgée, il a refait sa vie, et pourtant le premier résultat associé à son nom reste cet article ancien. Lui permettre de tourner la page me paraît légitime. Homme: Certains journalistes parlent pourtant de réécriture de l'histoire. Femme: Le reproche est compréhensible, mais il repose sur un malentendu. L'article n'est pas effacé. Il reste dans les archives du journal, et quiconque le cherche peut le retrouver. Ce qui disparaît, c'est le lien automatique entre un nom et un épisode du passé. On ne supprime pas la mémoire, on cesse de la jeter à la figure de chacun. Homme: Alors où est la fragilité dont vous parliez ? Femme: Dans le fait que l'arbitrage est confié, en première instance, à des entreprises privées. Ce sont les moteurs de recherche qui examinent les demandes, au cas par cas. Qu'il s'agisse d'un ancien délinquant ou d'un responsable politique désireux de faire oublier une affaire gênante, la décision revient d'abord à une société commerciale. Que le résultat soit souvent raisonnable ne change rien au problème de principe. Homme: Que faudrait-il faire ? Femme: Renforcer le rôle d'une autorité indépendante, qui fixerait des lignes directrices publiques et trancherait les cas difficiles. La question est trop sérieuse pour être réglée dans l'opacité.",
+    [
+      {
+        q: "Comment la juriste répond-elle au reproche de « réécriture de l'histoire » ?",
+        opts: ["L'information reste accessible, seul le lien automatique avec le nom disparaît.", "Elle admet que des articles sont effacés, mais pour de bonnes raisons.", "Elle estime que les journaux devraient eux-mêmes supprimer leurs archives."],
+        explain: "« L'article n'est pas effacé… Ce qui disparaît, c'est le lien automatique entre un nom et un épisode du passé. » Jadi ia tidak mengakui artikel dihapus, dan arsip koran justru tetap ada.",
+      },
+      {
+        q: "Quel problème de principe soulève-t-elle ?",
+        opts: ["Des entreprises privées tranchent d'abord des questions d'intérêt public.", "Les demandes sont presque toujours refusées.", "Les responsables politiques n'ont pas le droit de faire une demande."],
+        explain: "Keputusan « revient d'abord à une société commerciale » ; « Que le résultat soit souvent raisonnable ne change rien au problème de principe » (Que + subjonctif di awal kalimat = bahwa…). Ia tidak mengatakan permohonan selalu ditolak, dan politisi justru disebut sebagai pemohon yang mungkin.",
+      },
+    ],
+  ),
 ];
 
 const court: Question[] = [
@@ -315,6 +371,31 @@ const court: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...oCourt(1, "La commune de Belcourt éteint désormais son éclairage public entre une heure et cinq heures du matin. La mesure, d'abord testée dans deux quartiers, a été étendue à toute la ville. Le maire met en avant les économies réalisées sur la facture d'électricité, mais aussi le retour de la nuit noire, favorable aux oiseaux et aux insectes nocturnes. Certains habitants craignaient une hausse des cambriolages. Selon la gendarmerie, aucune augmentation n'a été constatée. Les grands axes et les abords de la gare restent toutefois éclairés toute la nuit.", [
+    {
+      q: "Que dit la gendarmerie à propos des cambriolages ?",
+      opts: ["Ils n'ont pas augmenté depuis l'extinction des lumières.", "Ils ont augmenté dans les deux quartiers testés.", "Ils se concentrent désormais autour de la gare."],
+      explain: "« Selon la gendarmerie, aucune augmentation n'a été constatée » : kekhawatiran warga tidak terbukti. Dua kawasan hanya disebut sebagai tempat uji coba, dan stasiun disebut karena tetap diterangi, bukan karena pencurian.",
+    },
+  ]),
+  // Tambahan: Mahir
+  ...oCourt(
+    3,
+    "Il est des mots qui font carrière. Prenez « résilience ». Venu de la physique, où il désigne la résistance d'un matériau aux chocs, puis adopté par la psychologie pour décrire la capacité à se reconstruire après un traumatisme, le voici désormais partout. Les villes doivent être résilientes, les entreprises aussi, de même que les agriculteurs, les hôpitaux et jusqu'aux réseaux électriques. On ne s'en plaindrait pas si le mot n'avait pris, au passage, une tournure curieuse. Car à force de célébrer ceux qui encaissent les coups, on finit par oublier de s'interroger sur ceux qui les portent. Demander à un service public d'être résilient, c'est souvent une manière élégante de lui annoncer qu'il devra faire autant avec moins. Le mot, lui, ne s'en porte pas plus mal. Il est même, si j'ose dire, d'une résilience remarquable.",
+    [
+      {
+        q: "Que reproche cette chronique à l'usage actuel du mot « résilience » ?",
+        opts: ["Il détourne l'attention des causes des difficultés et peut masquer une baisse des moyens.", "Il est employé à tort par les psychologues.", "Il est trop technique pour être compris du grand public."],
+        explain: "Dengan memuji yang « encaissent les coups », orang lupa bertanya siapa yang « les portent », dan « faire autant avec moins » menyingkap pemangkasan dana. Pemakaian di psikologi hanya disebut sebagai tahap sejarah kata, bukan dikritik; soal istilah yang terlalu teknis tidak dibahas.",
+      },
+      {
+        q: "Quel est le ton de la dernière phrase ?",
+        opts: ["Ironique, car le mot lui-même résiste à toutes les critiques.", "Admiratif, car l'auteur approuve la diffusion du mot.", "Inquiet, car l'auteur craint la disparition du mot."],
+        explain: "« Si j'ose dire » menandai permainan kata: kata « résilience » sendiri ternyata sangat « résilient » meski dikritik. Penulis tidak memuji penyebarannya (ia baru saja mengkritiknya) dan tidak khawatir kata itu hilang (« ne s'en porte pas plus mal »).",
+      },
+    ],
+  ),
 ];
 
 // ================================================================
@@ -409,6 +490,57 @@ const texteLong: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...eLong(
+    1,
+    "Le grand retour des jeux de société\nOn les croyait relégués au fond des placards, détrônés par les consoles et les smartphones. Pourtant, les jeux de société connaissent un regain d'intérêt spectaculaire. Les boutiques spécialisées se multiplient, des bars à jeux ouvrent dans de nombreuses villes, et les festivals consacrés au jeu attirent un public de plus en plus large.\nComment expliquer cet engouement ? Pour beaucoup de joueurs, la réponse tient en un mot : la rencontre. Autour d'une table, on se regarde, on discute, on rit, on se dispute parfois. Le jeu de société offre un moment partagé que les écrans, malgré leurs fonctions de discussion en ligne, peinent à reproduire. Plusieurs joueurs interrogés disent d'ailleurs y voir une pause bienvenue dans des journées passées devant un ordinateur.\nL'offre elle-même a profondément changé. Aux classiques fondés sur le hasard des dés se sont ajoutés des jeux de stratégie, d'enquête ou de coopération. Dans ces derniers, les joueurs ne s'affrontent plus : ils doivent s'entraider pour gagner ensemble contre le jeu. Cette catégorie séduit particulièrement les familles, car elle évite que les plus jeunes ne se découragent après une série de défaites.\nLes enseignants s'y intéressent aussi. Certains utilisent des jeux en classe pour travailler le calcul, le vocabulaire ou la logique, ou simplement pour apprendre aux élèves à respecter des règles et à attendre leur tour. Ils restent toutefois prudents : un jeu n'est pas une leçon, et son intérêt pédagogique dépend largement de la manière dont l'enseignant l'accompagne.\nReste un frein, que reconnaissent les passionnés eux-mêmes : le prix. Une boîte récente coûte souvent plusieurs dizaines d'euros, ce qui explique le succès des ludothèques, ces lieux où l'on peut jouer sur place ou emprunter des jeux comme on emprunte des livres.",
+    [
+      {
+        q: "Selon les joueurs interrogés, qu'apportent surtout les jeux de société ?",
+        opts: ["Un moment de rencontre partagé autour d'une table", "Un entraînement efficace au calcul et à la logique", "Une nouvelle façon d'utiliser les écrans"],
+        explain: "Bagi banyak pemain, jawabannya « la rencontre » : bertatap muka, mengobrol, tertawa bersama. Latihan berhitung dan logika adalah pemanfaatan oleh guru, bukan alasan para pemain; layar justru disebut « peinent à reproduire » kebersamaan itu.",
+      },
+      {
+        q: "Pourquoi les jeux coopératifs plaisent-ils particulièrement aux familles ?",
+        opts: ["Les plus jeunes se découragent moins, puisque tous gagnent ou perdent ensemble.", "Ils coûtent moins cher que les jeux classiques.", "Ils reposent entièrement sur le hasard des dés."],
+        explain: "Para pemain « doivent s'entraider pour gagner ensemble », sehingga anak kecil tidak patah semangat setelah kalah berkali-kali (éviter que… ne + subjonctif, ne explétif). Harga disebut sebagai hambatan semua permainan, dan dadu adalah ciri permainan klasik.",
+      },
+    ],
+  ),
+  // Tambahan: Menengah
+  ...eLong(
+    2,
+    "Écrire clair, une question de droit ?\n« Nous vous informons que, sous réserve de la production des pièces justificatives mentionnées à l'article 4, votre demande est susceptible de faire l'objet d'un examen dans les meilleurs délais. » Qui n'a jamais reçu un courrier de ce genre, et dû le relire trois fois pour en saisir le sens ? Plusieurs administrations se sont engagées dans une démarche de « langage clair » : phrases courtes, vocabulaire courant, informations essentielles placées en tête.\nLes partisans de cette démarche y voient bien plus qu'une question de style. Un courrier incompréhensible n'est pas seulement désagréable ; il peut priver une personne de ses droits. Celui qui ne comprend pas qu'il doit envoyer un document avant une date précise risque de perdre une aide à laquelle il pouvait prétendre. Or, ce sont souvent les personnes les plus fragiles, celles qui maîtrisent mal l'écrit ou la langue française, qui en font les frais. Écrire clairement serait donc une exigence d'égalité.\nLes réticences ne manquent pourtant pas. Certains juristes craignent qu'à force de simplifier, on ne sacrifie la précision. Un terme juridique n'est pas un caprice : il a un sens exact, fixé par les textes et la jurisprudence, et le remplacer par un mot courant peut créer des ambiguïtés, voire des contentieux. D'autres dénoncent une forme de condescendance : réduire chaque message à des phrases de dix mots reviendrait à traiter les usagers comme des enfants.\nCes objections méritent d'être entendues, mais elles reposent en partie sur une confusion. Écrire clair ne signifie pas écrire pauvre. Il s'agit moins de supprimer les termes techniques que de les expliquer, moins de raccourcir à tout prix que d'organiser l'information selon les besoins du lecteur. Un courrier peut citer l'article de loi applicable et indiquer, juste en dessous, ce que la personne doit faire concrètement et avant quelle date.\nEncore faut-il que les agents soient formés à cette écriture, plus exigeante qu'il n'y paraît. Car il est toujours plus facile de recopier un modèle ancien que de se demander ce que le destinataire a réellement besoin de savoir.",
+    [
+      {
+        q: "Pourquoi les partisans du langage clair y voient-ils une exigence d'égalité ?",
+        opts: ["Un courrier obscur peut faire perdre leurs droits aux personnes qui maîtrisent mal l'écrit.", "Tous les usagers doivent recevoir des courriers de même longueur.", "Les agents ont droit à des modèles de lettres plus simples."],
+        explain: "Surat yang tak terpahami « peut priver une personne de ses droits », dan yang paling dirugikan adalah « les personnes les plus fragiles ». Panjang surat yang seragam tidak dibahas, dan yang dibela adalah hak warga penerima surat, bukan hak pegawai.",
+      },
+      {
+        q: "Comment l'auteur répond-il à la crainte de perdre en précision juridique ?",
+        opts: ["On peut garder les termes techniques, à condition de les expliquer.", "Il faut remplacer tous les termes juridiques par des mots courants.", "Le langage clair crée inévitablement des contentieux."],
+        explain: "« Il s'agit moins de supprimer les termes techniques que de les expliquer » : pasal hukum tetap dikutip, lalu dijelaskan. Mengganti semua istilah hukum adalah yang dikhawatirkan para ahli hukum, dan sengketa hanya disebut sebagai risiko penggantian istilah, bukan akibat pasti.",
+      },
+    ],
+  ),
+  // Tambahan: Mahir
+  ...eLong(
+    3,
+    "L'original et sa copie\nLorsqu'une grotte ornée devient trop fragile pour accueillir des visiteurs, on la ferme et l'on en construit une réplique à proximité. Les peintures y sont reproduites au millimètre, l'humidité et la pénombre soigneusement imitées. Les visiteurs ressortent émerveillés. Et pourtant, une gêne persiste, que l'on peine à formuler : ce qu'ils ont vu, était-ce bien la grotte ?\nLa question n'est pas nouvelle. Au siècle dernier déjà, des penseurs s'inquiétaient de ce que la reproduction technique ferait subir aux œuvres. Une photographie de tableau peut circuler partout et être vue par des millions de personnes ; mais elle perd, disait-on, ce que l'original possède d'unique : sa présence ici et maintenant, l'épaisseur du temps qui s'est déposée sur lui. C'est ce que l'on appelait son « aura ».\nOn aurait tort de balayer cette intuition d'un revers de main. Il suffit d'observer les visiteurs d'un grand musée se presser devant un tableau célèbre, dont ils connaissent pourtant chaque détail grâce à des reproductions bien plus nettes que ce qu'ils parviendront à distinguer par-dessus les épaules de leurs voisins. Ce n'est pas l'image qu'ils viennent chercher ; c'est la rencontre avec l'objet même, celui que la main du peintre a touché.\nFaut-il pour autant tenir la copie pour une imposture ? Ce serait oublier qu'elle peut être la condition même de la survie de l'original. La réplique d'une grotte permet de transmettre ce que la grotte, ouverte au public, n'aurait pas tardé à perdre. Elle n'usurpe pas la place de l'œuvre ; elle la protège en s'interposant. Encore faut-il qu'elle ne prétende pas être ce qu'elle n'est pas. La copie honnête est celle qui se déclare comme telle et renvoie à un original dont elle reconnaît la préséance.\nPeut-être faut-il alors déplacer la question. L'émotion que suscite l'original tient moins à ce que l'on voit qu'à ce que l'on sait. Montrez à un amateur une copie parfaite en lui assurant qu'il s'agit de l'original, et il éprouvera le même frisson ; révélez-lui la supercherie, et le frisson s'évanouira, alors même que rien, sous ses yeux, n'aura changé. L'aura n'est donc pas une propriété physique de l'objet : elle naît de notre rapport à l'histoire. Ce qui ne la rend pas illusoire, mais oblige à reconnaître qu'elle se loge en nous autant que dans l'œuvre.",
+    [
+      {
+        q: "Que montre l'exemple des visiteurs qui se pressent devant un tableau célèbre ?",
+        opts: ["Ils recherchent la présence de l'objet original plutôt que son image.", "Ils voient le tableau plus nettement qu'en reproduction.", "Ils ignorent qu'il existe des reproductions du tableau."],
+        explain: "« Ce n'est pas l'image qu'ils viennent chercher ; c'est la rencontre avec l'objet même. » Reproduksi justru disebut « bien plus nettes » daripada yang terlihat di museum, dan para pengunjung sudah mengenal tiap detail lukisan dari reproduksi itu.",
+      },
+      {
+        q: "Quelle conclusion l'auteur tire-t-il sur l'« aura » ?",
+        opts: ["Elle dépend de ce que nous savons de l'objet, sans être pour autant illusoire.", "Elle est une propriété physique qu'une copie parfaite peut reproduire.", "Elle n'est qu'une illusion dont il faudrait se débarrasser."],
+        explain: "Aura « n'est donc pas une propriété physique » dan muncul dari « notre rapport à l'histoire » ; namun « ce qui ne la rend pas illusoire ». Jadi aura bukan sifat fisik yang bisa direproduksi salinan sempurna, dan penulis justru menolak menyebutnya ilusi yang harus dibuang.",
+      },
+    ],
+  ),
 ];
 
 const texteCourt: Question[] = [
@@ -476,6 +608,36 @@ const texteCourt: Question[] = [
       q: "Selon le texte, quel effet la traduction automatique a-t-elle sur le métier ?",
       opts: ["Les traducteurs corrigent davantage de textes prétraduits, pour un revenu moindre.", "Les traducteurs littéraires ont presque disparu.", "Les traducteurs sont mieux payés grâce à la machine."],
       explain: "« Certes… Il n'en demeure pas moins que… » : konsesi lalu penegasan. Penerjemah sastra belum tergantikan, tetapi kerjanya bergeser ke koreksi « pour une rémunération moindre ».",
+    },
+  ]),
+  // Tambahan: Dasar
+  ...eCourt(1, "Résidence Les Glycines – Information aux résidents\nUn bac marron destiné aux déchets alimentaires sera prochainement installé dans le local à poubelles. Chaque logement recevra gratuitement un petit seau et des sacs compostables. Merci de ne pas déposer de sacs en plastique dans le bac marron : ils empêchent le compostage. Des sacs compostables supplémentaires sont disponibles auprès du gardien.", [
+    {
+      q: "Que demande-t-on aux résidents d'éviter ?",
+      opts: ["Mettre des sacs en plastique dans le bac marron", "Demander des sacs supplémentaires au gardien", "Utiliser le petit seau fourni"],
+      explain: "« Merci de ne pas déposer de sacs en plastique dans le bac marron » karena menghambat pengomposan. Meminta kantong ke penjaga gedung justru dianjurkan, dan ember kecil dibagikan gratis untuk dipakai.",
+    },
+  ]),
+  ...eCourt(1, "Plusieurs bibliothèques municipales ont supprimé les amendes pour retard. Contrairement à ce que redoutaient certains bibliothécaires, les livres ne sont pas rendus plus tard qu'avant. Surtout, d'anciens lecteurs, qui n'osaient plus revenir à cause d'une dette parfois minime, ont repris leur carte.", [
+    {
+      q: "Quel effet positif de la mesure le texte met-il surtout en avant ?",
+      opts: ["Le retour d'anciens lecteurs qui évitaient la bibliothèque", "Des livres rendus beaucoup plus vite qu'avant", "Une hausse des recettes des bibliothèques"],
+      explain: "« Surtout » menandai efek utama: pembaca lama yang malu karena utang kecil « ont repris leur carte ». Buku hanya disebut « pas rendus plus tard » (tidak lebih lambat), bukan lebih cepat; kenaikan pendapatan sama sekali tidak disebut.",
+    },
+  ]),
+  // Tambahan: Mahir
+  ...eCourt(3, "Notre service a enfin trouvé la parade à la multiplication des réunions : une réunion hebdomadaire consacrée à la réduction du nombre de réunions. Elle dure une heure, rassemble tous les chefs d'équipe et donne lieu à un compte rendu, qu'il faudra bien entendu présenter lors d'une réunion ultérieure. Les progrès sont, paraît-il, encourageants.", [
+    {
+      q: "Quelle est l'attitude de l'auteur ?",
+      opts: ["Il souligne avec ironie une solution qui reproduit le problème qu'elle prétend résoudre.", "Il se réjouit sincèrement des progrès accomplis par son service.", "Il propose de supprimer les comptes rendus de réunion."],
+      explain: "Rapat untuk mengurangi rapat, yang laporannya dibahas di rapat berikutnya, adalah absurditas yang disengaja; « bien entendu » dan « paraît-il » menandai ironi. Jadi penulis tidak sungguh-sungguh gembira, dan ia tidak mengajukan usul apa pun, termasuk menghapus laporan.",
+    },
+  ]),
+  ...eCourt(3, "Que l'évaluation des articles scientifiques par les pairs soit lente, imparfaite et parfois complaisante, nul ne le conteste. Il ne s'ensuit pas qu'il faille y renoncer, à moins de lui trouver un substitut qui ait fait ses preuves.", [
+    {
+      q: "Quelle est la position de l'auteur ?",
+      opts: ["Il reconnaît les défauts du système, mais refuse de l'abandonner sans meilleure solution.", "Il estime que l'évaluation par les pairs doit être supprimée.", "Il nie que l'évaluation par les pairs ait des défauts."],
+      explain: "« Que… soit…, nul ne le conteste » adalah konsesi (kekurangannya diakui); « Il ne s'ensuit pas qu'il faille y renoncer » = tidak berarti harus ditinggalkan, kecuali ada pengganti yang teruji. Jadi ia tidak meminta penghapusan, dan juga tidak menyangkal kekurangannya.",
     },
   ]),
 ];
@@ -625,16 +787,102 @@ const oral: Question[] = [
 ];
 
 // ================================================================
+// Grammaire et vocabulaire (latihan dasar)
+// ================================================================
+
+/** Satu soal rumpang atau makna, opsi pertama benar. */
+const ask =
+  (task: string) =>
+  (level: Lv, prompt: string, opts: string[], explain: string): Question =>
+    mc({ task, level, prompt, opts, explain });
+
+const gram = ask(L_GRAM);
+const conn = ask(L_CONN);
+const lex = ask(L_LEX);
+const reg = ask(L_REG);
+
+const langue: Question[] = [
+  // ---------- Grammaire ----------
+  // Dasar
+  gram(1, "Il m'a assuré qu'il ___ le dossier la semaine suivante.", ["enverrait", "envoie", "ait envoyé", "enverrais"], "Dalam kalimat tak langsung setelah verba lampau (a assuré), futur berubah menjadi conditionnel présent (futur dans le passé); « la semaine suivante » menegaskan kerangka lampau. « envoie » presens, tidak cocok dengan kerangka itu; « ait envoyé » subjonctif, padahal assurer que (afirmatif) diikuti indikatif; « enverrais » bentuk untuk je/tu, bukan il."),
+  gram(1, "Si nous avions anticipé la hausse des prix, nous ___ moins de difficultés l'an dernier.", ["aurions eu", "aurons eu", "avons eu", "ayons eu"], "Si + plus-que-parfait (pengandaian lampau yang tidak terjadi) → conditionnel passé, apalagi akibatnya juga lampau (l'an dernier). « aurons eu » futur antérieur; « avons eu » passé composé yang menyatakan fakta, bukan pengandaian; « ayons eu » subjonctif passé, tidak dipakai di klausa utama kalimat bersyarat."),
+  gram(1, "C'est une question à ___ nous n'avons pas encore de réponse.", ["laquelle", "lequel", "quoi", "qui"], "Setelah preposisi à dengan antecedent benda feminin (une question) → à laquelle. « lequel » maskulin; « quoi » dipakai untuk antecedent tak tentu (ce, rien, quelque chose), bukan nomina seperti question; « à qui » untuk orang."),
+  gram(1, "C'est ___ des erreurs qu'on apprend le plus.", ["en commettant", "commettant", "en commis", "en avoir commis"], "Gérondif (en + participe présent) menyatakan cara: dengan melakukan kesalahan. Tanpa en, « commettant » saja tidak bisa mengisi pola « C'est… que » ini; « en commis » memakai participe passé setelah en, bentuk yang tidak ada; « en avoir commis » memakai infinitif lampau yang tidak bisa didahului preposisi en."),
+  gram(1, "Rentrons avant qu'il ne ___ à pleuvoir.", ["se mette", "se met", "se mettra", "s'est mis"], "Avant que + subjonctif (se mette); ne di sini ne explétif, bukan negasi, dan boleh dihilangkan. « se met » presens indikatif, « se mettra » futur, dan « s'est mis » passé composé; dalam bahasa baku avant que tidak diikuti indikatif."),
+  // Menengah
+  gram(2, "Le directeur a exigé que le rapport lui ___ remis avant vendredi.", ["soit", "est", "sera", "serait"], "Exiger que menyatakan tuntutan → subjonctif (soit remis, pasif). Dalam bahasa umum subjonctif présent tetap dipakai meski verba utamanya lampau. « est » dan « sera » indikatif; « serait » conditionnel, juga tidak dipakai setelah verba kehendak."),
+  // Mahir
+  gram(3, "___ vous en pensiez, la décision est désormais prise.", ["Quoi que", "Quoique", "Quel que", "Bien que"], "Quoi que (dua kata) = apa pun yang: « quoi que vous en pensiez » = apa pun pendapat Anda tentang hal itu. « Quoique » (satu kata) dan « Bien que » berarti meskipun, sehingga « en pensiez » kehilangan objek (apa yang dipikirkan); « Quel que » hanya diikuti être (atau pouvoir/devoir être) dan disesuaikan dengan subjek nomina (quelle que soit votre opinion)."),
+  gram(3, "Le plan est ambitieux. Encore faut-il que les moyens ___ à la hauteur des ambitions.", ["soient", "sont", "seront", "seraient"], "Encore faut-il que (= masih harus dipastikan bahwa) mengandung il faut que → subjonctif. « sont » presens indikatif dan « seront » futur tidak dipakai setelah falloir que; « seraient » conditionnel, juga tidak dipakai di anak kalimat setelah falloir que."),
+  gram(3, "Le festival sera annulé, à moins que la région ne ___ son financement.", ["maintienne", "maintient", "maintiendra", "maintiendrait"], "À moins que (= kecuali jika) + subjonctif, sering dengan ne explétif yang bukan negasi. « maintient » presens indikatif; « maintiendra » futur; « maintiendrait » conditionnel; tak satu pun diterima setelah à moins que."),
+  gram(3, "Les mesures que le gouvernement a ___ ont été vivement critiquées.", ["prises", "pris", "prise", "prendre"], "Dengan auxiliaire avoir, participe passé disesuaikan dengan COD yang terletak di depannya: que = les mesures (feminin jamak) → prises. « pris » mengabaikan persesuaian itu; « prise » tunggal, padahal mesures jamak; « prendre » infinitif tidak bisa mengikuti a."),
+  gram(3, "Selon nos informations, la ministre ___ sa démission hier soir.", ["aurait présenté", "ait présenté", "présenterait", "aurait présentée"], "Conditionnel passé jurnalistik: menyampaikan kabar yang belum dipastikan tentang peristiwa lampau (hier soir). « ait présenté » subjonctif tanpa pemicu; « présenterait » conditionnel présent, tidak cocok dengan hier soir; « aurait présentée » salah persesuaian, karena dengan avoir participe tidak mengikuti subjek (la ministre) dan COD-nya (sa démission) berada di belakang."),
+
+  // ---------- Connecteurs ----------
+  // Dasar
+  conn(1, "Le musée sera fermé lundi ___ travaux de rénovation.", ["en raison de", "grâce à", "afin de", "bien que"], "En raison de + nomina menyatakan sebab secara netral, lazim dalam pengumuman. « grâce à » untuk sebab yang menguntungkan dan memerlukan artikel (grâce à des travaux); « afin de » menyatakan tujuan dan diikuti infinitif; « bien que » (meskipun) diikuti klausa bersubjonctif, bukan nomina."),
+  conn(1, "Elle a révisé chaque soir pendant un mois ; ___, elle a obtenu une excellente note.", ["par conséquent", "pourtant", "en revanche", "bien que"], "Nilai bagus adalah akibat dari belajar → par conséquent (oleh karena itu). « pourtant » dan « en revanche » menandai pertentangan yang tidak ada di sini; « bien que » konjungsi yang menuntut klausa bersubjonctif, tidak bisa berdiri sendiri di antara koma."),
+  conn(1, "___ le budget soit limité, l'équipe a mené le projet à terme.", ["Bien que", "Malgré", "Puisque", "Parce que"], "« soit » subjonctif dan maknanya konsesif → bien que (meskipun). « Malgré » diikuti nomina (malgré un budget limité); « Puisque » dan « Parce que » menyatakan sebab, diikuti indikatif, dan maknanya bertentangan dengan kalimat."),
+  conn(1, "Tous les vols ont été annulés. ___, une violente tempête frappait la côte depuis la veille.", ["En effet", "En revanche", "Pourtant", "Par conséquent"], "Kalimat kedua menjelaskan sebab kalimat pertama → En effet (sebab, memang). « En revanche » membandingkan dua hal yang berlawanan; « Pourtant » menandai hasil yang tak terduga, padahal pembatalan karena badai wajar; « Par conséquent » membalik arah sebab-akibat, seolah-olah pembatalan menyebabkan badai."),
+  conn(1, "D'une part, le loyer est trop élevé ; ___, l'appartement est loin du centre.", ["d'autre part", "d'un côté", "en premier lieu", "au contraire"], "D'une part berpasangan dengan d'autre part untuk menambahkan alasan kedua. « d'un côté » berpasangan dengan « de l'autre », bukan dengan d'une part; « en premier lieu » membuka alasan pertama, padahal ini alasan kedua; « au contraire » menandai pertentangan, padahal kedua kalimat sama-sama menyebut kekurangan apartemen."),
+  // Menengah
+  conn(2, "___ moyens suffisants, le projet a été reporté.", ["Faute de", "Grâce à", "Au lieu de", "Hormis"], "Faute de + nomina tanpa artikel = karena tidak ada/kurang. « Grâce à » menyatakan sebab yang menguntungkan dan memerlukan artikel (grâce à des moyens); « Au lieu de » = alih-alih; « Hormis » = kecuali. Ketiganya tidak menjelaskan mengapa proyek ditunda."),
+  conn(2, "Le dossier doit être complet ___ votre demande puisse être examinée.", ["pour que", "parce que", "alors que", "dès lors que"], "Tujuan + subjonctif (puisse) → pour que (agar). « parce que » menyatakan sebab dan diikuti indikatif; « alors que » menandai pertentangan atau waktu, juga dengan indikatif; « dès lors que » (karena, sejak) pun diikuti indikatif."),
+  conn(2, "Les ventes de livres numériques progressent, ___ celles des livres audio stagnent.", ["tandis que", "puisque", "afin que", "dès que"], "Dua fakta dibandingkan secara berlawanan → tandis que (sedangkan). « puisque » menjadikan stagnasi buku audio sebagai sebab naiknya buku digital, padahal tidak ada hubungan sebab; « afin que » menyatakan tujuan; « dès que » menyatakan waktu (begitu)."),
+  conn(2, "___ que les deux parties ont signé l'accord, celui-ci devient juridiquement contraignant.", ["Dès lors", "Pour autant", "Encore", "Quand bien même"], "Dès lors que (begitu, karena) + indikatif (ont signé): penandatanganan membuat perjanjian mengikat. « Pour autant que » (sejauh) diikuti subjonctif dan menyatakan batasan; « Encore que » (meskipun) juga diikuti subjonctif; « Quand bien même » tidak pernah diikuti que dan menuntut conditionnel."),
+  // Mahir
+  conn(3, "Les crédits ont été réduits de moitié ; ___ le projet a-t-il pris du retard.", ["aussi", "pourtant", "en revanche", "car"], "Aussi di awal klausa = c'est pourquoi (oleh karena itu) dan memicu inversi (a-t-il), ciri register soutenu; di posisi ini jangan diartikan « juga ». « pourtant » dan « en revanche » menandai pertentangan yang tidak ada dan tidak memicu inversi; « car » memperkenalkan sebab, padahal keterlambatan adalah akibat."),
+  conn(3, "Le projet présente des failles. Faut-il ___ l'abandonner ?", ["pour autant", "en outre", "de surcroît", "c'est-à-dire"], "Pour autant dalam pertanyaan atau kalimat negatif = « apakah lantas… »: ada cacat, tetapi apakah itu cukup alasan untuk meninggalkannya? « en outre » dan « de surcroît » berarti selain itu, seolah menambahkan tindakan baru yang tidak ada dalam konteks; « c'est-à-dire » memperkenalkan penjelasan ulang dan tidak bisa disisipkan antara faut-il dan infinitif."),
+  conn(3, "___ le gouvernement reculerait, la confiance ne serait pas rétablie.", ["Quand bien même", "Même si", "Bien que", "Puisque"], "Quand bien même (sekalipun) diikuti conditionnel (reculerait). « Même si » bermakna mirip, tetapi dalam bahasa baku diikuti imparfait (même si le gouvernement reculait), bukan conditionnel; « Bien que » menuntut subjonctif; « Puisque » menyatakan sebab yang sudah diketahui, bertentangan dengan makna pengandaian kalimat ini."),
+  conn(3, "On ignore encore les causes exactes de la panne ; ___ que des milliers d'usagers ont été privés de train pendant deux jours.", ["toujours est-il", "si bien", "pour peu", "à moins"], "Toujours est-il que (bagaimanapun, yang pasti) menegaskan fakta yang tak terbantahkan walau hal lain belum jelas. « si bien que » menyatakan akibat, seolah-olah ketidaktahuan penyebab membuat penumpang telantar; « pour peu que » (asal saja) dan « à moins que » (kecuali jika) menyatakan syarat dan menuntut subjonctif, tidak cocok dengan « ont été privés »."),
+  conn(3, "Cette décision est regrettable, ___ qu'elle a été prise sans aucune concertation.", ["d'autant plus", "bien", "encore", "sans"], "D'autant plus que (terlebih lagi karena) menambah alasan yang memperkuat penilaian « regrettable », diikuti indikatif. « bien que » dan « encore que » bermakna meskipun, kebalikan dari alasan penguat, dan menuntut subjonctif; « sans que » (tanpa) juga menuntut subjonctif dan membuat kalimatnya tak bermakna."),
+
+  // ---------- Lexique ----------
+  // Dasar
+  lex(1, "Après un long débat, le conseil municipal a ___ une décision.", ["pris", "fait", "mis", "donné"], "Kolokasi baku: prendre une décision. « fait une décision » adalah tiruan bahasa Inggris (make a decision); « mis » dan « donné » tidak berkolokasi dengan décision dalam arti mengambil keputusan."),
+  lex(1, "Les manifestants ont ___ la démission du ministre.", ["réclamé", "répondu", "renoncé", "remercié"], "Réclamer qqch = menuntut. « répondu » dan « renoncé » memerlukan preposisi (répondre à, renoncer à) dan maknanya tidak cocok; « remercié » = berterima kasih kepada seseorang, bukan menuntut sesuatu."),
+  lex(1, "« Tenir compte de » signifie :", ["prendre en considération", "calculer avec précision", "raconter une histoire", "mettre de l'argent de côté"], "Tenir compte de qqch = memperhitungkan, mempertimbangkan. « calculer avec précision » tertipu kata compte dalam arti hitungan; « raconter une histoire » tertukar dengan conte (dongeng); « mettre de l'argent de côté » = menabung, tertipu oleh compte dalam arti rekening."),
+  lex(1, "Cette entreprise a ___ un chiffre d'affaires record.", ["réalisé", "construit", "rédigé", "cultivé"], "Réaliser un chiffre d'affaires = membukukan omzet. « construit » dipakai untuk bangunan, « rédigé » untuk teks, dan « cultivé » untuk tanaman; tak satu pun berkolokasi dengan chiffre d'affaires."),
+  lex(1, "« Mettre l'accent sur » signifie :", ["souligner, insister sur", "prononcer avec un accent étranger", "critiquer sévèrement", "mettre fin à"], "Mettre l'accent sur = menekankan. « prononcer avec un accent étranger » mengartikan accent secara harfiah (logat); « critiquer sévèrement » (mengecam) dan « mettre fin à » (mengakhiri) maknanya sama sekali lain."),
+  // Menengah
+  lex(2, "Ce rapport ___ les lacunes du système de santé.", ["met en lumière", "met en œuvre", "met en garde", "met au point"], "Mettre en lumière = menyoroti, menyingkap. « met en œuvre » = menerapkan (rencana, kebijakan), bukan kekurangan; « met en garde » = memperingatkan seseorang (mettre qqn en garde contre), objeknya orang; « met au point » = merancang atau menyempurnakan (alat, metode)."),
+  // Mahir
+  lex(3, "« Faire table rase » signifie :", ["repartir de zéro en rejetant tout ce qui existait", "débarrasser la table après le repas", "refuser toute négociation", "partager les biens à parts égales"], "Faire table rase (du passé) = menyapu bersih semuanya dan mulai dari nol. « débarrasser la table » tafsiran harfiah yang keliru; « refuser toute négociation » (menolak berunding) dan « partager à parts égales » (membagi rata) tidak berhubungan dengan ungkapan ini."),
+  lex(3, "Le porte-parole a fermement ___ les rumeurs de démission.", ["démenti", "démontré", "démantelé", "démissionné"], "Démentir = membantah (kabar, rumor). « démontré » = membuktikan, kebalikan maksudnya; « démantelé » = membongkar (jaringan, instalasi), bukan rumor; « démissionné » intransitif (mengundurkan diri) dan tidak bisa berobjek."),
+  lex(3, "« Botter en touche » signifie :", ["éluder une question embarrassante", "marquer un point décisif", "s'emporter brutalement", "abandonner la partie"], "Dari rugbi (menendang bola ke luar lapangan): mengelak dari pertanyaan yang menyulitkan. « marquer un point décisif » justru kebalikannya; « s'emporter » = naik pitam; « abandonner la partie » = menyerah, padahal orang yang botte en touche tetap bermain, hanya menghindar."),
+  lex(3, "Les deux rapports ___ sur un point : la situation est préoccupante.", ["convergent", "divergent", "dérogent", "dérivent"], "Converger = bertemu, sepakat; titik dua memperkenalkan kesimpulan bersama. « divergent » berarti berbeda pendapat, bertentangan dengan kesimpulan yang sama itu; « dérogent » (déroger à = menyimpang dari aturan) dan « dérivent » (hanyut, melenceng) tidak bermakna sepakat."),
+  lex(3, "« Un vœu pieux » désigne :", ["un souhait qui a peu de chances de se réaliser", "une promesse faite à Dieu", "un engagement solennel toujours tenu", "une prière récitée en groupe"], "Vœu pieux = harapan baik yang kecil kemungkinannya terwujud. « une promesse faite à Dieu » dan « une prière récitée en groupe » mengartikan pieux (saleh) secara harfiah; « un engagement… toujours tenu » justru kebalikan maknanya."),
+
+  // ---------- Registre ----------
+  // Dasar
+  reg(1, "Quelle formule convient pour terminer une lettre formelle ?", ["Veuillez agréer, Madame, l'expression de mes salutations distinguées.", "Bisous et à très vite !", "Salut, à plus.", "Ciao, bonne journée !"], "« Veuillez agréer… salutations distinguées » adalah penutup baku surat resmi. « Bisous » untuk keluarga atau teman dekat; « Salut, à plus » sangat santai; « Ciao » kata pinjaman yang dipakai antarteman."),
+  reg(1, "Quel est l'équivalent standard de « boulot » ?", ["emploi", "job", "taf", "turbin"], "Boulot familier; padanan standarnya emploi (atau travail). « job » pinjaman bahasa Inggris yang tetap terasa familier; « taf » dan « turbin » adalah slang."),
+  reg(1, "Comment commencer un courriel à une professeure que vous ne connaissez pas ?", ["Madame, je me permets de vous écrire au sujet de…", "Coucou, je t'écris pour…", "Salut prof, …", "Hé, j'ai une petite question…"], "Sapaan resmi « Madame » + vous + « je me permets de » sesuai untuk orang yang belum dikenal. « Coucou » dan tutoiement terlalu akrab; « Salut prof » familier; « Hé » adalah seruan lisan yang tidak sopan dalam surel resmi."),
+  reg(1, "Dans une lettre de réclamation, comment exprimer « J'en ai marre de ces retards » ?", ["Je tiens à vous faire part de mon mécontentement face à ces retards répétés.", "Vos retards, ça me saoule.", "J'en peux plus de vos retards, franchement.", "Vos retards, c'est n'importe quoi."], "Register formal: « je tiens à vous faire part de mon mécontentement ». « ça me saoule » slang; « J'en peux plus » familier karena ne dihilangkan; « c'est n'importe quoi » ungkapan lisan yang kasar dalam surat resmi."),
+  reg(1, "Quel mot appartient au registre familier ?", ["bagnole", "automobile", "véhicule", "voiture"], "Bagnole = mobil dalam register familier. « voiture » standar; « automobile » formal; « véhicule » istilah administratif atau teknis."),
+  // Menengah
+  reg(2, "Dans un essai, quelle formulation peut remplacer « on est tous d'accord pour dire que » ?", ["Il est communément admis que", "On est tous OK pour dire que", "Tout le monde dit que, genre,", "Bon, on sait bien que"], "Il est communément admis que = umumnya diterima bahwa, sesuai register esai. « OK » familier; « genre » kata pengisi lisan yang sangat familier; « Bon, on sait bien » dibuka dengan interjeksi lisan dan memakai on yang santai."),
+  reg(2, "Pendant le débat avec le jury, comment exprimer poliment un désaccord ?", ["Je me permettrai de nuancer ce point de vue.", "N'importe quoi, vous avez tort.", "Ça, c'est complètement faux, hein.", "Vous rigolez ?"], "« Je me permettrai de nuancer » menyatakan tidak setuju dengan sopan. « N'importe quoi » meremehkan lawan bicara; « hein » dan « complètement faux » terlalu lisan dan blak-blakan; « Vous rigolez ? » (Anda bercanda?) familier dan menyindir."),
+  reg(2, "Quel verbe peut remplacer « piger » (comprendre) dans un texte formel ?", ["saisir", "capter", "imprimer", "percuter"], "Saisir (menangkap maksud) layak dipakai dalam teks formal. « capter » dalam arti paham bersifat familier; « imprimer » dalam arti paham juga slang; « percuter » (aslinya menabrak) dalam arti mendadak paham juga familier."),
+  // Mahir
+  reg(3, "Dans un courriel à votre directrice, comment demander un délai supplémentaire ?", ["Serait-il envisageable de m'accorder un délai supplémentaire ?", "Vous pouvez me filer un peu plus de temps ?", "Il me faut plus de temps, OK ?", "Donnez-moi plus de temps."], "Conditionnel + inversi + envisageable = permintaan yang sangat sopan kepada atasan. « filer » (memberi) familier; « OK ? » santai dan terkesan mendesak; imperatif « Donnez-moi » terdengar memerintah atasan."),
+  reg(3, "Dans un rapport officiel, quelle phrase formule une critique avec la retenue attendue ?", ["Certaines procédures gagneraient sans doute à être clarifiées.", "Vos procédures sont nulles.", "Franchement, personne ne pige vos procédures.", "Bon, vos procédures, c'est le bazar."], "Conditionnel (gagneraient) dan sans doute melunakkan kritik, khas laporan resmi. « nulles » penilaian kasar dan familier; « pige » slang dan « franchement » terlalu lisan; « c'est le bazar » (berantakan) familier, dibuka dengan interjeksi « Bon »."),
+  reg(3, "Quel connecteur de conséquence appartient au registre soutenu ?", ["dès lors", "du coup", "comme ça", "résultat"], "Dès lors (oleh karena itu) khas tulisan soutenu. « du coup » sangat umum dalam percakapan tetapi familier; « comme ça » lisan; « résultat » di awal kalimat (Résultat, …) adalah gaya lisan atau jurnalistik santai."),
+  reg(3, "Dans un essai, comment reformuler « Les gens s'en fichent de l'écologie » ?", ["Une partie de l'opinion demeure indifférente aux enjeux écologiques.", "Les gens, ils s'en moquent, de l'écologie.", "L'écologie, tout le monde s'en fout.", "Les gens en ont rien à faire de l'écologie."], "Nominalisasi dan kosakata formal (demeurer indifférent, les enjeux) sesuai esai. « Les gens, ils… » memakai dislokasi lisan; « s'en fout » vulgar; « en ont rien à faire » familier dan ne dihilangkan."),
+  reg(3, "Quel est l'équivalent soutenu de « Même s'il l'avait voulu, il n'aurait pas pu » ?", ["L'eût-il voulu, il n'aurait pu.", "Il l'aurait voulu, il aurait pas pu.", "Même s'il voulait, il pouvait pas.", "S'il l'aurait voulu, il n'aurait pas pu."], "Inversi + subjonctif plus-que-parfait (l'eût-il voulu) = sekalipun ia menginginkannya; dalam register soutenu pouvoir boleh tanpa pas (n'aurait pu). « Il l'aurait voulu, il aurait pas pu » pola lisan dengan ne dihilangkan; « Même s'il voulait, il pouvait pas » memakai imparfait sehingga tidak lagi menyatakan pengandaian lampau, dan ne juga hilang; « S'il l'aurait voulu » salah, karena setelah si pengandaian tidak dipakai conditionnel."),
+];
+
+// ================================================================
 
 export const dalfC1Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
-  bank: [...long, ...court, ...texteLong, ...texteCourt, ...synthese, ...essais, ...oral],
+  bank: [...long, ...court, ...texteLong, ...texteCourt, ...synthese, ...essais, ...oral, ...langue],
   taskGroups: [
     { name: "Compréhension de l'oral", tasks: [O_LONG, O_COURT] },
     { name: "Compréhension des écrits", tasks: [E_LONG, E_COURT] },
     { name: "Production écrite", tasks: [W_SYN, W_ESSAI] },
     { name: "Production orale", tasks: [S_EXP] },
     // Bukan bagian resmi DALF, tetapi berguna sebagai dasar sebelum ujian.
-    { name: "Grammaire et vocabulaire (latihan dasar)", tasks: ["Grammaire", "Connecteurs", "Lexique", "Registre"] },
+    { name: "Grammaire et vocabulaire (latihan dasar)", tasks: [L_GRAM, L_CONN, L_LEX, L_REG] },
   ],
   taskAlias: {
     // Soal lama: cuplikan kuliah tentang IA, dialog villes moyennes, ville du quart d'heure (semuanya pendek).
