@@ -8,6 +8,7 @@ import { gainXp, saveExamPart } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { CHEER_WRONG, PRAISE, XP } from "@/data/gamify";
 import { Mascot, MascotSays } from "./mascot/Mascot";
+import BidiText from "./BidiText";
 import { countWords, scoreMulti, scoreOrder, scoreTyped, scoreWords } from "@/lib/examScore";
 
 interface Props {
@@ -212,7 +213,7 @@ export function QuestionView({ q, tts, dir, result, onResult, onNext, last, lang
                     : "Belum tepat."
                 : `Penilaian diri: ${Math.round(result.score * 100)}%.`}
             </strong>{" "}
-            {q.explain}
+            {q.explain && <BidiText text={q.explain} />}
           </span>
           <button type="button" className="btn btn-primary btn-sm" onClick={onNext} autoFocus>
             {nextLabel ?? (last ? "Lihat hasil" : "Soal berikutnya")}

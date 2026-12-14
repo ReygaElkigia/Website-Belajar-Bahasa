@@ -29,6 +29,15 @@ import { delfA2Bank } from "./bank/delf-a2";
 import { deleA2Bank } from "./bank/dele-a2";
 import { cilsA2Bank } from "./bank/cils-a2";
 import { trkiTbuBank } from "./bank/trki-tbu";
+import { jlptN2Bank } from "./bank/jlpt-n2";
+import { hsk4Bank } from "./bank/hsk-4";
+import { goetheB1Bank } from "./bank/goethe-b1";
+import { delfB1Bank } from "./bank/delf-b1";
+import { deleB1Bank } from "./bank/dele-b1";
+import { cilsB1Bank } from "./bank/cils-uno-b1";
+import { trki1Bank } from "./bank/trki-1";
+import { hindiA2Bank } from "./bank/hindi-a2";
+import { cimaA2Bank } from "./bank/cima-a2";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
@@ -101,7 +110,16 @@ const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = {
   "delf-a2": delfA2Bank,
   "dele-a2": deleA2Bank,
   "cils-a2": cilsA2Bank,
-  "trki-tbu": trkiTbuBank };
+  "trki-tbu": trkiTbuBank,
+  "jlpt-n2": jlptN2Bank,
+  "hsk-4": hsk4Bank,
+  "goethe-b1": goetheB1Bank,
+  "delf-b1": delfB1Bank,
+  "dele-b1": deleB1Bank,
+  "cils-uno-b1": cilsB1Bank,
+  "trki-1": trki1Bank,
+  "hindi-a2": hindiA2Bank,
+  "cima-a2": cimaA2Bank };
 for (const e of exams) if (BANKS[e.id]) Object.assign(e, BANKS[e.id]);
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));
