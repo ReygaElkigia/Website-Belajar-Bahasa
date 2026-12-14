@@ -1168,7 +1168,7 @@ const headlines: Question[] = [
     [
       "전기차 판매 '주춤', 충전 시설 부족이 발목",
       ["충전 시설이 부족해서 전기차 판매가 잠시 정체되고 있다.", "전기차 판매가 늘어서 충전 시설이 부족해졌다.", "충전 시설이 늘어 전기차 판매가 급증했다.", "전기차 가격이 올라 판매가 중단되었다."],
-      "주춤하다 = tertahan/melambat; 발목(을 잡다) = menghambat. Penjualan melambat karena fasilitas pengisian kurang. Opsi kedua membalik sebab-akibat dan menyebut penjualan naik.",
+      "주춤하다 = tertahan/melambat; 발목(을 잡다) = menghambat. Penjualan melambat karena fasilitas pengisian kurang. Opsi «전기차 판매가 늘어서 충전 시설이 부족해졌다» membalik sebab-akibat dan menyebut penjualan naik.",
     ],
     [
       "청년 창업 지원 확대… '실패해도 재도전 길 연다'",
@@ -1311,7 +1311,7 @@ const mainsR: Question[] = [
     [
       "기술은 흔히 중립적이라고 이야기된다. 칼이 요리 도구가 될 수도, 흉기가 될 수도 있듯이 기술의 가치는 사용하는 사람에게 달려 있다는 것이다. 그러나 기술은 설계 단계에서부터 특정한 가치와 이해관계를 반영한다. 어떤 기능을 넣고 무엇을 뺄지는 결국 누군가의 선택이기 때문이다. 따라서 기술을 평가할 때는 사용 방식뿐 아니라 설계에 담긴 의도까지 함께 따져 보아야 한다.",
       ["기술은 설계 단계부터 특정한 가치를 담으므로 그 의도까지 평가해야 한다.", "기술의 가치는 전적으로 사용자에게 달려 있다.", "칼과 같은 도구는 위험하므로 규제해야 한다.", "기술 발전의 속도를 늦춰야 한다."],
-      "중립적 = netral; 흉기 = senjata; 이해관계 = kepentingan; 따져 보다 = menimbang dengan cermat. Opsi kedua adalah pandangan umum yang dibantah penulis sesudah 그러나.",
+      "중립적 = netral; 흉기 = senjata; 이해관계 = kepentingan; 따져 보다 = menimbang dengan cermat. Opsi «기술의 가치는 전적으로 사용자에게 달려 있다» adalah pandangan umum yang dibantah penulis sesudah 그러나.",
     ],
   ]),
 ];

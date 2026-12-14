@@ -561,7 +561,7 @@ const gaiyoRikai: Question[] = [
 
 const hatsuwaHyogen: Question[] = [
   ...hatsuwa(1, [
-    ["会社で、先輩に仕事を手伝ってもらいました。何と言いますか。", ["手伝っていただいて、ありがとうございました。", "手伝ってあげて、ありがとうございました。", "手伝ってくださいませんか。"], "Berterima kasih atas bantuan senior: 〜ていただいて、ありがとうございました. Pilihan ketiga justru meminta tolong."],
+    ["会社で、先輩に仕事を手伝ってもらいました。何と言いますか。", ["手伝っていただいて、ありがとうございました。", "手伝ってあげて、ありがとうございました。", "手伝ってくださいませんか。"], "Berterima kasih atas bantuan senior: 〜ていただいて、ありがとうございました. «手伝ってくださいませんか。» justru meminta tolong."],
     ["店で、服を着てみたいです。店の人に何と言いますか。", ["これ、着てみてもいいですか。", "これ、着てみませんか。", "これ、着てもらえませんか。"], "Meminta izin mencoba: 〜てみてもいいですか. 着てみませんか menawari orang lain."],
     ["部屋が暑いので、窓を開けたいです。周りの人に何と言いますか。", ["窓を開けてもいいですか。", "窓を開けておきましたか。", "窓が開いていますか。"], "Meminta izin: 〜てもいいですか."],
   ]),
@@ -584,7 +584,7 @@ const sokujiOto: Question[] = [
     ["すみません、ペンを貸してもらえますか。", ["ええ、どうぞ。", "ええ、貸してもらいます。", "いいえ、借りません。"], "Dimintai pinjam pena: ええ、どうぞ."],
   ]),
   ...sokuji(2, [
-    ["田中さん、さっき部長が探していましたよ。", ["そうですか。すぐに行きます。", "いいえ、探していません。", "じゃあ、一緒に探しましょうか。"], "Diberi tahu dicari atasan: segera menemuinya. Pilihan ketiga salah paham (mengira ada barang hilang)."],
+    ["田中さん、さっき部長が探していましたよ。", ["そうですか。すぐに行きます。", "いいえ、探していません。", "じゃあ、一緒に探しましょうか。"], "Diberi tahu dicari atasan: segera menemuinya. «じゃあ、一緒に探しましょうか。» salah paham (mengira ada barang hilang)."],
     ["このパソコン、ちょっと使わせてもらってもいい？", ["うん、いいよ。今使ってないから。", "うん、使ってもらったよ。", "ありがとう、助かるよ。"], "使わせてもらう = minta izin memakai; pemilik menjawab boleh. Terima kasih seharusnya diucapkan si peminta."],
     ["あれ、山田さん、髪切った？", ["うん、きのう切ったんだ。", "うん、切ってあげたよ。", "ううん、まだ切れないよ。"], "Ditanya apakah potong rambut: うん、きのう切ったんだ."],
   ]),

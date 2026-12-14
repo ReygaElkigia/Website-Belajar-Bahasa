@@ -659,7 +659,7 @@ const listeningMcm = [
   }),
   multi(2, "Listening: Multiple Choice, Multiple Answers", {
     audio:
-      "The new recycling programme will start in March. Residents will receive two bins: a blue one for paper and cardboard, and a green one for glass and plastic bottles. Food waste will be collected separately every week. Unfortunately, electronic items cannot be collected and must be taken to the recycling centre.",
+      "The new recycling programme will start in March. Residents will receive two bins, a blue one for paper and cardboard, and a green one for glass and plastic bottles. Food waste will be collected separately every week. Unfortunately, electronic items cannot be collected and must be taken to the recycling centre.",
     prompt: "What will be collected under the new programme? Pilih semua yang benar.",
     options: ["Paper and cardboard", "Glass and plastic bottles", "Food waste", "Electronic items", "Old furniture"],
     answers: [0, 1, 2],

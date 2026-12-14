@@ -18,7 +18,7 @@ const errorId = (sentence: string, opts: string[], explain: string): Question =>
   });
 
 const itpTalk =
-  "Narrator: Listen to part of a lecture in a geology class. Professor: Today I want to talk about geysers. A geyser is a hot spring that sends water and steam into the air from time to time. For a geyser to form, three things are needed: a supply of water, a source of heat deep underground, and a narrow system of cracks in the rock. Rainwater seeps down through the cracks and is heated by hot rock. Because the cracks are so narrow, the water cannot rise easily, so pressure builds up until the water bursts out at the surface. About half of the world's geysers are found in Yellowstone National Park in the United States.";
+  "Narrator: Listen to part of a lecture in a geology class. Professor: Today I want to talk about geysers. A geyser is a hot spring that sends water and steam into the air from time to time. For a geyser to form, three things are needed. These are a supply of water, a source of heat deep underground, and a narrow system of cracks in the rock. Rainwater seeps down through the cracks and is heated by hot rock. Because the cracks are so narrow, the water cannot rise easily, so pressure builds up until the water bursts out at the surface. About half of the world's geysers are found in Yellowstone National Park in the United States.";
 
 const itpReading = `The Monarch Butterfly Migration
 
