@@ -4272,6 +4272,16 @@ body:has(.lang-subnav) [id] {
   .path-node-row {
     transform: translateX(calc(var(--off, 0) * 0.7));
   }
+  /* Kartu cerita selebar judulnya: geseran zigzag dikecilkan dan lebarnya dibatasi
+     (100% dikurangi dua kali geseran terbesar, 92px × 0.3) agar tidak keluar layar. */
+  .path-story {
+    max-width: calc(100% - 56px);
+    transform: translateX(calc(var(--off, 0) * 0.3));
+  }
+  .path-story > span:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
   .path-tuu {
     transform: scale(0.85);
   }
