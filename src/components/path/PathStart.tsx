@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "@/components/Link";
-import { useEffect, useState } from "react";
-import { Compass, Play, Type } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import { Compass, Play } from "lucide-react";
 import { useProgress } from "@/lib/progress";
-import { lessonDefs } from "@/lib/lessons";
 import { unitsOfStage, useActiveStage, type StageLite } from "@/lib/stageChoice";
+import { buildPathSections, pathState, type PathExtras } from "@/lib/pathPlan";
 
 /**
  * Tombol tujuan utama di atas jalur: langsung membuka pelajaran berikutnya,
@@ -14,13 +14,13 @@ import { unitsOfStage, useActiveStage, type StageLite } from "@/lib/stageChoice"
 export function PathStart({
   slug,
   units,
-  alphabetTitle,
   stages = [],
+  extras,
 }: {
   slug: string;
   units: { id: string; title: string; level: string }[];
-  alphabetTitle: string;
   stages?: StageLite[];
+  extras?: PathExtras;
 }) {
   const p = useProgress();
   const [mounted, setMounted] = useState(false);
@@ -28,14 +28,19 @@ export function PathStart({
 
   const { stage } = useActiveStage(slug, units, stages, p, mounted);
   const results = p.path[slug] ?? {};
-  // Pelajaran di tingkat yang sedang dipilih saja.
-  const flat = unitsOfStage(units, stage).flatMap(({ u, index: ui }) => lessonDefs(u.id).map((d) => ({ u, ui, d })));
-  const placed = p.placed?.[slug];
-  const startIdx = Math.max(0, placed ? flat.findIndex((f) => f.u.id === placed) : 0);
-  const next = flat.find((f, k) => k >= startIdx && !results[f.d.key]) ?? flat.find((f) => !results[f.d.key]);
-  const done = flat.length - flat.filter((f) => !results[f.d.key]).length;
-  const fresh = done === 0;
   const firstStage = !stage || stages[0]?.id === stage.id;
+  // Pelajaran di tingkat yang sedang dipilih saja, dengan urutan yang sama seperti peta Jalur.
+  const flat = useMemo(
+    () =>
+      buildPathSections(slug, unitsOfStage(units, stage), stage, firstStage, extras).flatMap((sec) =>
+        sec.lessons.map((l) => ({ key: l.key, unit: sec.kind === "unit" ? sec.u.id : undefined, l, where: sec.kind === "unit" ? `Unit ${sec.ui + 1}: ${sec.u.title} · ` : "" })),
+      ),
+    [slug, units, stage, firstStage, extras],
+  );
+  const placed = p.placed?.[slug];
+  const next = pathState(flat, results, placed).current;
+  const done = flat.filter((f) => results[f.key]).length;
+  const fresh = done === 0;
   const pct = Math.round((done / flat.length) * 100);
 
   if (!mounted) return <div className="path-start" aria-hidden />;
@@ -43,12 +48,13 @@ export function PathStart({
   return (
     <div className="path-start">
       {next ? (
-        <Link className="btn btn-primary btn-lg path-start-go" href={`/bahasa/${slug}/pelajaran/?u=${next.u.id}&l=${next.d.n}`}>
+        <Link className="btn btn-primary btn-lg path-start-go" href={next.l.href}>
           <Play size={20} aria-hidden />
           <span>
             <span className="path-start-label">{fresh ? (stage && stages[0]?.id !== stage.id ? `Mulai ${stage.label}` : "Mulai pelajaran pertama") : "Lanjutkan belajar"}</span>
             <span className="path-start-sub">
-              Unit {next.ui + 1}: {next.u.title} · {next.d.title}
+              {next.where}
+              {next.l.title}
             </span>
           </span>
         </Link>
@@ -58,14 +64,9 @@ export function PathStart({
         </span>
       )}
       {fresh && !placed && firstStage ? (
-        <>
-          <Link className="btn btn-lg" href={`/bahasa/${slug}/huruf/`}>
-            <Type size={18} aria-hidden /> Kenali {alphabetTitle.toLowerCase()} dulu
-          </Link>
-          <p className="small path-start-place">
-            Sudah bisa sedikit? <Link href={`/bahasa/${slug}/penempatan/`}>Ikuti tes penempatan</Link> agar tidak mulai dari nol.
-          </p>
-        </>
+        <p className="small path-start-place">
+          Sudah bisa sedikit? <Link href={`/bahasa/${slug}/penempatan/`}>Ikuti tes penempatan</Link> agar tidak mulai dari nol.
+        </p>
       ) : fresh && (placed || !firstStage) ? (
         <p className="small path-start-place">
           <Compass size={16} aria-hidden style={{ verticalAlign: "-3px" }} /> Dimulai sesuai kemampuanmu.{" "}

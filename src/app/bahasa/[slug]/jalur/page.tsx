@@ -11,6 +11,11 @@ import { PathStart } from "@/components/path/PathStart";
 import { SpeakButton } from "@/components/Speak";
 import { VoiceNotice } from "@/components/VoiceNotice";
 import { PageHero, Themed } from "@/components/anime/Themed";
+import { kanjiIndex } from "@/data/kanji";
+import { LEVEL_INFO } from "@/data/kanji/meta";
+import { grammarByUnit } from "@/data/stagePlan";
+import { alphabetTrack, kanjiTrack, liteTrack } from "@/lib/pathTracks";
+import type { PathExtras } from "@/lib/pathPlan";
 
 export const dynamicParams = false;
 
@@ -36,7 +41,16 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
   const t = themeFor(l.slug);
   const stories = readingsFor(l.slug, l.name);
   const units = unitsFor(l.slug);
-  const stageLite = stagesFor(l.slug).map((s) => ({ id: s.id, label: s.label, cefr: s.cefr, goal: s.goal }));
+  const stages = stagesFor(l.slug);
+  const stageLite = stages.map((s) => ({ id: s.id, label: s.label, cefr: s.cefr, goal: s.goal }));
+  // Urutan sama dengan Buku pelajaran: huruf di tingkat pertama, kanji di setiap tingkat (Jepang), tata bahasa per unit.
+  const extras: PathExtras = {
+    huruf: liteTrack(alphabetTrack(l.alphabet)),
+    kanji: Object.fromEntries(stages.flatMap((s) => (s.kanji ? [[s.id, liteTrack(kanjiTrack(s.kanji, LEVEL_INFO[s.kanji].label, kanjiIndex[s.kanji]))]] : []))),
+  };
+  const grammar: Record<string, { id: string; title: string }[]> = {};
+  for (const s of stages)
+    for (const [unit, topics] of grammarByUnit(l.slug, units, s.cefr)) grammar[unit] = topics.filter((t) => t.drills.length).map((t) => ({ id: t.id, title: t.title }));
   const top = units[units.length - 1].level;
   // Cerita A2 setelah unit 12; cerita level lain setelah unit terakhir di levelnya.
   const storyAfter = (level: string) => (level === "A2" ? 11 : Math.max(0, units.map((u) => u.level as string).lastIndexOf(level)));
@@ -60,7 +74,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
               Pelajaran lima menit, satu lingkaran demi satu lingkaran.
             </p>
             <Suspense>
-              <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title, level: u.level }))} alphabetTitle={l.alphabet.title} stages={stageLite} />
+              <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title, level: u.level }))} stages={stageLite} extras={extras} />
             </Suspense>
           </div>
         </div>
@@ -73,6 +87,8 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
               lang={{ slug: l.slug, name: l.name, tts: l.tts, glyph: l.glyph }}
               units={units.map((u) => ({ id: u.id, title: u.title, level: u.level, words: unitVocab(l, u.id).length }))}
               stages={stageLite}
+              extras={extras}
+              grammar={grammar}
               stories={stories.map((s) => ({ after: s.afterUnit ? units.findIndex((u) => u.id === s.afterUnit) : storyAfter(s.level), id: s.id, title: s.title, level: s.level, dialog: s.dialog }))}
             />
           </Suspense>
