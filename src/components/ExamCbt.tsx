@@ -7,6 +7,7 @@ import type { PracticePart, Question } from "@/data/exams/types";
 import { gainXp, saveExamPart } from "@/lib/progress";
 import { XP } from "@/data/gamify";
 import { AudioPlayer, Checklist, QuestionInput, isAuto, type Result } from "./ExamRunner";
+import BidiText from "./BidiText";
 
 interface Props {
   examName: string;
@@ -346,7 +347,7 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
                               <span style={{ whiteSpace: "pre-line" }}>{key}</span>
                             </p>
                           )}
-                          {x.explain && <p className="small">{x.explain}</p>}
+                          {x.explain && <p className="small"><BidiText text={x.explain} /></p>}
                           {!isAuto(x) && !x.explain && <p className="small muted">Dinilai dengan daftar kriteria di atas.</p>}
                         </div>
                       </details>
