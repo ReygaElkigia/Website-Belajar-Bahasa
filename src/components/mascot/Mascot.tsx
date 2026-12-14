@@ -14,6 +14,7 @@ export function Mascot({
   className,
   title,
   live = false,
+  lazy = false,
 }: {
   mood?: MascotMood;
   size?: number;
@@ -21,6 +22,8 @@ export function Mascot({
   title?: string;
   /** Ikana bergerak (Live2D); kotaknya diperbesar MAO_SCALE dan setinggi 1,25x lebarnya. */
   live?: boolean;
+  /** Potret dimuat saat terlihat saja (lihat MaoPortrait). */
+  lazy?: boolean;
 }) {
   if (live)
     return (
@@ -30,7 +33,7 @@ export function Mascot({
         style={liveBox(size)}
       />
     );
-  return <MaoPortrait mood={mood} size={size} className={`mascot mascot-${mood}${className ? ` ${className}` : ""}`} title={title} />;
+  return <MaoPortrait mood={mood} size={size} className={`mascot mascot-${mood}${className ? ` ${className}` : ""}`} title={title} lazy={lazy} />;
 }
 
 /** Maskot dengan balon ucapan di sampingnya. */

@@ -50,12 +50,19 @@ export function MaoPortrait({
   className,
   title,
   body = false,
+  lazy = false,
 }: {
   mood?: string;
   size?: number;
   className?: string;
   title?: string;
   body?: boolean;
+  /**
+   * Muat saat terlihat saja. Dipakai potret yang ikut terkirim di setiap halaman
+   * tetapi jarang tampil (halaman 404): tanpa ini React memasang preload gambarnya
+   * di semua halaman dan browser memperingatkan preload yang tidak terpakai.
+   */
+  lazy?: boolean;
 }) {
   const face = faceFor(mood);
   return (
@@ -68,7 +75,7 @@ export function MaoPortrait({
       aria-hidden={title ? undefined : true}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={portraitSrc(face, body)} alt="" width={size} height={size} decoding="async" draggable={false} />
+      <img src={portraitSrc(face, body)} alt="" width={size} height={size} decoding="async" loading={lazy ? "lazy" : undefined} draggable={false} />
     </span>
   );
 }
