@@ -730,7 +730,7 @@ const b2: Exam = {
           task: "संरचना: ने का अपवाद",
           prompt: "कौन-सा वाक्य शुद्ध है?",
           opts: ["सीमा बाज़ार से फल लाई।", "सीमा ने बाज़ार से फल लाए।", "सीमा ने बाज़ार से फल लाई।", "सीमा बाज़ार से फल लाए।"],
-          explain: "लाना berasal dari ले + आना dan, karena आना intransitif, tidak pernah memakai ने meski punya objek. Kata kerja ikut subjek सीमा (feminin tunggal): लाई.",
+          explain: "लाना berasal dari ले + आना dan, karena आना intransitif, dalam bahasa baku tidak memakai ने meski punya objek. Kata kerja ikut subjek सीमा (feminin tunggal): लाई.",
         }),
         mc({
           task: "संरचना: चाहिए था",

@@ -191,7 +191,7 @@ export const deleC1: Exam = {
   note: NOTE,
   format: [
     { name: "Comprensión de lectura y uso de la lengua", time: "90 menit", items: "5 tugas", tasks: "Teks panjang, struktur teks, kosakata dan tata bahasa dalam konteks" },
-    { name: "Comprensión auditiva y uso de la lengua", time: "50 menit", items: "4 tugas", tasks: "Konferensi, percakapan, potongan siaran" },
+    { name: "Comprensión auditiva y uso de la lengua", time: "50 menit", items: "5 tugas", tasks: "Konferensi, percakapan, wawancara, potongan siaran, ringkasan rumpang" },
     { name: "Destrezas integradas: comprensión auditiva y expresión escrita", time: "80 menit", items: "2 tugas", tasks: "Menulis dari rekaman audio, dan teks argumentatif pilihan" },
     { name: "Destrezas integradas: comprensión de lectura y expresión oral", time: "20 menit, persiapan 20 menit", items: "3 tugas", tasks: "Presentasi dari teks, debat, negosiasi" },
   ],
