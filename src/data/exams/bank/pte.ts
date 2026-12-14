@@ -142,7 +142,7 @@ const wfd = (level: Lv, text: string): Question => ({
   answer: text,
 });
 
-const lfib = (level: Lv, audio: string, display: string, answer: string): Question => ({
+const lfib = (level: Lv, audio: string, display: string, answer: string, accept?: string[], explain?: string): Question => ({
   type: "type",
   task: "Listening: Fill in the Blanks",
   level,
@@ -150,19 +150,21 @@ const lfib = (level: Lv, audio: string, display: string, answer: string): Questi
   audio,
   display,
   answer,
+  ...(accept ? { accept } : {}),
+  ...(explain ? { explain } : {}),
 });
 
 const smw = (level: Lv, audio: string, opts: string[], explain?: string): Question =>
   mc({ task: "Select Missing Word", level, prompt: "Rekaman berhenti sebelum kata terakhir. Pilih kata atau frasa yang paling tepat melengkapinya.", audio, opts, explain });
 
-const hcs = (level: Lv, audio: string, opts: string[]): Question => mc({ task: "Highlight Correct Summary", level, prompt: "Pilih ringkasan yang paling tepat untuk rekaman ini.", audio, opts });
+const hcs = (level: Lv, audio: string, opts: string[], explain?: string): Question => mc({ task: "Highlight Correct Summary", level, prompt: "Pilih ringkasan yang paling tepat untuk rekaman ini.", audio, opts, explain });
 
-const lmcs = (level: Lv, audio: string, prompt: string, opts: string[]): Question => mc({ task: "Listening: Multiple Choice, Single Answer", level, audio, prompt, opts });
+const lmcs = (level: Lv, audio: string, prompt: string, opts: string[], explain?: string): Question => mc({ task: "Listening: Multiple Choice, Single Answer", level, audio, prompt, opts, explain });
 
-const rmcs = (level: Lv, passage: string, prompt: string, opts: string[]): Question => mc({ task: "Reading: Multiple Choice, Single Answer", level, passage, prompt, opts });
+const rmcs = (level: Lv, passage: string, prompt: string, opts: string[], explain?: string): Question => mc({ task: "Reading: Multiple Choice, Single Answer", level, passage, prompt, opts, explain });
 
 /** Highlight Incorrect Words: transkrip berisi kata yang berbeda dari rekaman. */
-const hiw = (level: Lv, audio: string, shown: string, options: string[], wrong: string[]): Question => ({
+const hiw = (level: Lv, audio: string, shown: string, options: string[], wrong: string[], explain?: string): Question => ({
   type: "multi",
   task: "Highlight Incorrect Words",
   level,
@@ -171,7 +173,11 @@ const hiw = (level: Lv, audio: string, shown: string, options: string[], wrong: 
   passage: shown,
   options,
   answers: wrong.map((w) => options.indexOf(w)),
+  ...(explain ? { explain } : {}),
 });
+
+/** Latihan dasar tata bahasa dan kosakata (bukan jenis tugas resmi PTE). */
+const gv = (task: "Grammar" | "Vocabulary", level: Lv, prompt: string, opts: string[], explain: string): Question => mc({ task, level, prompt, opts, explain });
 
 const multi = (level: Lv, task: string, q: { audio?: string; passage?: string; prompt: string; options: string[]; answers: number[]; explain?: string }): Question => ({ type: "multi", task, level, ...q });
 
@@ -790,6 +796,619 @@ const dictation = [
   wfd(3, "International students often need time to adapt to a new culture."),
 ];
 
+// ---------- Tambahan: setiap tugas objektif minimal 15 soal, 5 per tahap ----------
+
+const rwFibMore = [
+  gap({
+    task: "Reading & Writing: Fill in the Blanks",
+    level: 1,
+    prompt: "Pilih kata yang paling tepat untuk setiap rumpang.",
+    text: "Mangrove forests grow along tropical coastlines where the sea meets the land. Their roots [0] the soil in place and protect coastal villages [1] storms. They also provide a safe [2] for young fish.",
+    gaps: [
+      ["hold", "holds", "holding", "to hold"],
+      ["from", "at", "of", "by"],
+      ["habitat", "habit", "inhabit", "habitable"],
+    ],
+    explain: "Subjek jamak «Their roots» butuh kata kerja «hold» (bukan «holds»). Kolokasinya «protect … from». Setelah «a safe» perlu kata benda «habitat» (tempat hidup); «habit» berarti kebiasaan.",
+  }),
+  gap({
+    task: "Reading & Writing: Fill in the Blanks",
+    level: 1,
+    prompt: "Pilih kata yang paling tepat untuk setiap rumpang.",
+    text: "Walking or cycling to school is good for children's health. It also [0] them to become more independent, because they learn to find their way and make simple decisions on their [1]. In addition, having fewer cars outside schools means that the air is [2] than before.",
+    gaps: [
+      ["helps", "makes", "lets", "has"],
+      ["own", "self", "alone", "single"],
+      ["cleaner", "clean", "cleanest", "cleanly"],
+    ],
+    explain: "«help someone to do» benar, sedangkan dalam kalimat aktif «make», «let», dan «have» diikuti kata kerja tanpa «to». «on their own» = sendiri. Kata «than» menuntut bentuk perbandingan «cleaner».",
+  }),
+  gap({
+    task: "Reading & Writing: Fill in the Blanks",
+    level: 2,
+    prompt: "Pilih kata yang paling tepat untuk setiap rumpang.",
+    text: "Tides are caused [0] by the gravitational pull of the Moon. As the Earth rotates, most coastlines experience two high tides and two low tides [1] day. The difference between high and low water [2] greatly from place to place.",
+    gaps: [
+      ["mainly", "main", "maintain", "mainland"],
+      ["each", "all", "whole", "both"],
+      ["varies", "various", "variety", "variable"],
+    ],
+    explain: "Rumpang pertama menerangkan kata kerja «are caused», jadi perlu adverbia «mainly». «each day» = setiap hari; «all day» berarti sepanjang hari. Subjek «The difference» butuh kata kerja tunggal «varies»; «various» adalah adjektiva.",
+  }),
+  gap({
+    task: "Reading & Writing: Fill in the Blanks",
+    level: 3,
+    prompt: "Pilih kata yang paling tepat untuk setiap rumpang.",
+    text: "Antibiotics have saved millions of lives, but their [0] use has allowed some bacteria to develop resistance. When a patient stops taking the medicine too early, the strongest bacteria may survive and [1]. Health authorities therefore urge doctors to prescribe antibiotics only when they are genuinely [2].",
+    gaps: [
+      ["inappropriate", "inappropriately", "appropriateness", "inappropriateness"],
+      ["multiply", "multiple", "multiplication", "multiplied"],
+      ["necessary", "necessity", "necessarily", "necessitate"],
+    ],
+    explain: "Di antara «their» dan kata benda «use» perlu adjektiva «inappropriate». Setelah modal «may … and» perlu kata kerja bentuk dasar «multiply» (berkembang biak). Setelah «are genuinely» perlu adjektiva «necessary»; «necessarily» adalah adverbia.",
+  }),
+  gap({
+    task: "Reading & Writing: Fill in the Blanks",
+    level: 3,
+    prompt: "Pilih kata yang paling tepat untuk setiap rumpang.",
+    text: "Before a scientific article is published, it usually [0] a process known as peer review, in which other experts evaluate its methods and conclusions. Although the system is far from perfect, it is widely [1] as an important safeguard against errors. Critics argue, [2], that reviewers rarely have time to check the original data.",
+    gaps: [
+      ["undergoes", "undertakes", "overcomes", "underlies"],
+      ["regarded", "regardless", "regarding", "regard"],
+      ["however", "therefore", "accordingly", "as a result"],
+    ],
+    explain: "«undergo a process» = menjalani proses; «undertake» berarti mengerjakan tugas, bukan dikenai proses. Pasif «is widely regarded as» = dianggap sebagai. Kritik bertentangan dengan kalimat sebelumnya, jadi penghubungnya «however», bukan «therefore».",
+  }),
+  gap({
+    task: "Reading & Writing: Fill in the Blanks",
+    level: 3,
+    prompt: "Pilih kata yang paling tepat untuk setiap rumpang.",
+    text: "Long-term [0] to traffic noise has been linked to poor sleep and higher stress levels. In response, some cities have introduced quieter road surfaces and stricter limits on night-time deliveries. Such measures are relatively inexpensive [1] to other health interventions, yet their benefits are often [2] because noise is less visible than air pollution.",
+    gaps: [
+      ["exposure", "exposition", "exposed", "exposing"],
+      ["compared", "comparing", "comparison", "comparative"],
+      ["overlooked", "overseen", "overtaken", "overcome"],
+    ],
+    explain: "«exposure to» = paparan terhadap; «exposition» berarti uraian atau pameran. «compared to» = dibandingkan dengan. «overlooked» = diabaikan; «overseen» berarti diawasi, jadi tidak cocok dengan «because noise is less visible».",
+  }),
+];
+
+const readingMcmMore = [
+  multi(1, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "Sea turtles spend almost their entire lives in the ocean. Females return to land only to lay their eggs, often on the same beach where they themselves hatched. After about two months, the young turtles break out of their shells and head straight for the sea. Unfortunately, bright lights from hotels and roads can confuse them, leading them away from the water.",
+    prompt: "Which statements are true according to the passage? Pilih semua yang benar.",
+    options: ["Males help to dig the nests.", "Female turtles come onto land to lay eggs.", "Young turtles hatch after about two months.", "Turtles spend most of their lives on beaches.", "Artificial lights can confuse young turtles."],
+    answers: [1, 2, 4],
+    explain: "Teks menyebut betina naik ke darat untuk bertelur, tukik menetas setelah sekitar dua bulan, dan lampu bisa membingungkan mereka. Penyu jantan tidak disebut, dan penyu justru hampir seumur hidup di laut, bukan di pantai.",
+  }),
+  multi(1, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "When a primary school started a free breakfast club, teachers noticed that pupils arrived on time more often and seemed more focused in morning lessons. Parents also said the club made their mornings less stressful. The only problem was finding enough volunteers to prepare the food each day.",
+    prompt: "What positive effects of the breakfast club are mentioned? Pilih semua yang benar.",
+    options: ["Pupils arrived on time more often.", "Pupils got higher exam results.", "Parents had less stressful mornings.", "The school saved money on food.", "Pupils concentrated better in the morning."],
+    answers: [0, 2, 4],
+    explain: "Yang disebut: datang tepat waktu, lebih fokus di pelajaran pagi, dan pagi orang tua lebih tenang. Nilai ujian dan penghematan uang tidak disebut sama sekali.",
+  }),
+  multi(1, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "Keeping plants indoors has become a popular hobby. Plants make rooms look more attractive, and caring for them can be relaxing. Some people believe that houseplants clean the air, but scientists say a normal room would need a very large number of plants to make a real difference. Most houseplants need light, regular watering and occasional feeding.",
+    prompt: "According to the passage, which statements are correct? Pilih semua yang benar.",
+    options: ["A few houseplants are enough to clean the air in a room.", "Caring for plants can help people relax.", "Houseplants need no water in winter.", "Plants can make a room more attractive.", "Most houseplants need light."],
+    answers: [1, 3, 4],
+    explain: "Teks menyebut merawat tanaman menenangkan, membuat ruangan menarik, dan tanaman butuh cahaya. Soal membersihkan udara, ilmuwan justru bilang perlu sangat banyak tanaman, bukan beberapa saja.",
+  }),
+  multi(2, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "For centuries, lighthouses were operated by keepers who lived on site, often in isolated places. Their duties included keeping the lamp burning through the night, cleaning the lenses and recording the weather. During the twentieth century, most lighthouses were automated, and keepers were gradually withdrawn. Satellite navigation means that ships now rely on lighthouses far less, but many are kept working as a backup, and some have been turned into museums or holiday accommodation.",
+    prompt: "Which of the following does the passage state? Pilih semua yang benar.",
+    options: ["Keepers recorded weather conditions.", "All lighthouses have now been closed.", "Keepers cleaned the lenses.", "Ships no longer need any navigation equipment.", "Some lighthouses now serve as places to stay."],
+    answers: [0, 2, 4],
+    explain: "Penjaga mencatat cuaca dan membersihkan lensa, dan sebagian mercusuar kini jadi penginapan (holiday accommodation). Teks justru menyebut banyak mercusuar masih menyala sebagai cadangan, jadi tidak semuanya ditutup.",
+  }),
+  multi(2, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "Sourdough bread is made without commercial yeast. Instead, bakers use a «starter», a mixture of flour and water in which wild yeasts and bacteria grow naturally. The bacteria produce acids that give the bread its slightly sour taste and help it stay fresh for longer. Because the fermentation is slow, making sourdough can take more than a day, which is one reason it is usually more expensive than ordinary bread.",
+    prompt: "What does the passage say about sourdough? Pilih semua yang benar.",
+    options: ["It goes stale faster than other bread.", "Its starter contains wild yeasts and bacteria.", "It contains more protein than ordinary bread.", "Acids give it a slightly sour flavour.", "It can take over a day to make."],
+    answers: [1, 3, 4],
+    explain: "Starter berisi ragi liar dan bakteri, asamnya memberi rasa agak asam, dan pembuatannya bisa lebih dari sehari. Teks justru bilang asam itu membuat roti tahan lebih lama, jadi «goes stale faster» salah. Protein tidak disebut.",
+  }),
+  multi(3, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "Citizen science projects invite members of the public to help researchers collect or analyse data. Volunteers might count birds in their gardens, photograph plants, or classify galaxies in online images. Such projects allow scientists to gather information on a scale that would otherwise be unaffordable. Nevertheless, data collected by non-specialists can vary in quality, so most projects include training materials and check a sample of submissions against expert judgements. Participants, for their part, often report a deeper interest in science after taking part.",
+    prompt: "Which statements are supported by the passage? Pilih semua yang benar.",
+    options: ["Volunteers' data is always as accurate as experts' data.", "Such projects make data collection possible on a scale that would otherwise cost too much.", "Volunteers must have a science degree.", "Many projects check some volunteer data against expert judgements.", "Taking part can increase volunteers' interest in science."],
+    answers: [1, 3, 4],
+    explain: "«otherwise be unaffordable» = skala sebesar itu terlalu mahal tanpa relawan; sebagian kiriman dicek terhadap penilaian ahli; peserta jadi lebih tertarik pada sains. Teks bilang kualitas data relawan bisa bervariasi, jadi «always as accurate» salah.",
+  }),
+  multi(3, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "The placebo effect occurs when a patient's condition improves after receiving a treatment with no active ingredient, such as a sugar pill. The effect is strongest for symptoms that depend partly on perception, such as pain and nausea, and much weaker for conditions like infections. Interestingly, some studies have found that placebos can work even when patients are told openly that the pill contains no medicine. Researchers believe that expectation and the ritual of receiving care both contribute to the effect.",
+    prompt: "Which of the following can be concluded from the passage? Pilih semua yang benar.",
+    options: ["Placebos tend to work better for pain than for infections.", "Placebos only work if patients are deceived.", "Expectation may contribute to the placebo effect.", "Sugar pills contain an active ingredient.", "The experience of being cared for may play a role."],
+    answers: [0, 2, 4],
+    explain: "Efek terkuat untuk nyeri dan lemah untuk infeksi; harapan dan «ritual of receiving care» ikut berperan. Pilihan bahwa plasebo hanya bekerja bila pasien dibohongi bertentangan dengan studi yang memberi tahu pasien secara terbuka.",
+  }),
+  multi(3, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "Open-plan offices were introduced partly to encourage collaboration, on the assumption that removing walls would lead colleagues to talk more. However, one widely cited study found that face-to-face interaction actually fell after two companies moved to open-plan layouts, while email and messaging increased. Employees reported that the lack of privacy made them reluctant to start conversations that others could overhear. Supporters of open plans counter that they make better use of space and reduce construction costs.",
+    prompt: "According to the passage, which statements are true? Pilih semua yang benar.",
+    options: ["Employees used email less after the move.", "Open-plan offices were meant to increase communication.", "Workers worried about being overheard.", "In the study, face-to-face conversation decreased.", "Open-plan offices cost more to build."],
+    answers: [1, 2, 3],
+    explain: "Tujuan awalnya mendorong kolaborasi, obrolan tatap muka justru turun, dan pegawai enggan bicara karena bisa didengar orang lain. Email malah naik, dan pendukungnya bilang biaya pembangunan lebih rendah, bukan lebih tinggi.",
+  }),
+  multi(3, "Reading: Multiple Choice, Multiple Answers", {
+    passage:
+      "In Bali, rice farmers have managed water for centuries through a cooperative system known as subak. Water from rivers and springs is shared among terraced fields through a network of canals, and decisions about planting and irrigation are coordinated by farmers' associations linked to water temples. By synchronising planting across neighbouring fields, farmers can also reduce pest outbreaks. Rapid tourism development, however, has put pressure on the system, as land and water are diverted to hotels and other uses.",
+    prompt: "Which statements are supported by the passage? Pilih semua yang benar.",
+    options: ["Each farmer decides alone when to plant.", "Water is distributed through canals.", "Tourism has strengthened the subak system.", "Farmers coordinate their decisions collectively.", "Coordinated planting can help limit pests."],
+    answers: [1, 3, 4],
+    explain: "Air dibagi lewat jaringan kanal, keputusan diatur bersama oleh perkumpulan petani, dan tanam serentak mengurangi hama. Karena keputusan diatur bersama, petani tidak memutuskan sendiri; pariwisata justru menekan sistem subak.",
+  }),
+];
+
+const reorderMore = [
+  ro(1,
+    [
+      "Maria wanted to improve her English before starting university abroad.",
+      "First, she joined an online conversation group that met twice a week.",
+      "After a few months, she felt much more confident speaking with strangers.",
+      "By the time her course began, she was able to follow lectures without difficulty.",
+    ],
+    "Kalimat pembuka memperkenalkan Maria dan tujuannya. Lalu urutan waktu: «First» → «After a few months» → «By the time her course began».",
+  ),
+  ro(1,
+    [
+      "Getting a library card at the city library is simple.",
+      "To begin, visitors fill in a short form at the front desk.",
+      "Next, they show a document with their name and address.",
+      "Finally, the card is printed and can be used immediately.",
+    ],
+    "Kalimat umum menjadi pembuka, lalu langkah-langkah ditandai «To begin», «Next», dan «Finally».",
+  ),
+  ro(1,
+    [
+      "Dolphins are known for being highly social animals.",
+      "They usually live and hunt in groups called pods.",
+      "Within these pods, they communicate using clicks and whistles.",
+      "Some scientists even believe that each dolphin has its own signature whistle, which works like a name.",
+    ],
+    "Hanya kalimat yang diawali «Dolphins» yang memperkenalkan subjeknya; «They» merujuk ke sana. «these pods» butuh kalimat yang memperkenalkan «pods», dan kalimat «Some scientists even believe…» tentang «whistle» mengembangkan «clicks and whistles».",
+  ),
+  ro(2,
+    [
+      "Before 1840, sending a letter in Britain was expensive, and the cost was usually paid by the person who received it.",
+      "Charges depended on the distance the letter travelled and the number of sheets it contained.",
+      "Reformer Rowland Hill proposed a single low price for any letter sent within the country, paid in advance by the sender.",
+      "His idea led to the introduction of the first adhesive postage stamp, which quickly increased the number of letters people sent.",
+    ],
+    "Kalimat «Before 1840…» menggambarkan keadaan lama, lalu «Charges depended on…» merinci biayanya. Usul Rowland Hill menjawab masalah itu, dan «His idea» merujuk ke usul tersebut.",
+  ),
+  ro(3,
+    [
+      "Desalination, the process of removing salt from seawater, offers a potentially unlimited supply of fresh water.",
+      "However, the most common method, reverse osmosis, requires large amounts of energy to push water through fine membranes.",
+      "The process also produces a highly concentrated brine, which can harm marine life if it is released carelessly.",
+      "For these reasons, desalination is generally seen as a supplement to, rather than a replacement for, water conservation.",
+    ],
+    "Kalimat pembuka mendefinisikan desalinasi. «However» memulai kekurangannya (energi), «also» menambah kekurangan kedua (air garam pekat), dan «For these reasons» menyimpulkan keduanya.",
+  ),
+  ro(3,
+    [
+      "Scientists can estimate where large earthquakes are likely to occur over the coming decades.",
+      "What they cannot yet do is predict the exact day or hour on which a particular earthquake will strike.",
+      "Because precise prediction remains out of reach, many governments focus instead on early-warning systems.",
+      "These systems detect the first, weaker waves of an earthquake and send alerts seconds before the stronger shaking arrives.",
+    ],
+    "«What they cannot yet do» mengontraskan kalimat tentang apa yang bisa dilakukan ilmuwan. «precise prediction remains out of reach» merangkum keterbatasan itu, dan «These systems» merujuk ke «early-warning systems».",
+  ),
+  ro(3,
+    [
+      "Procrastination is often dismissed as simple laziness.",
+      "Psychologists, however, increasingly describe it as a problem of managing emotions rather than time.",
+      "According to this view, people delay tasks that make them feel anxious or bored in order to gain short-term relief.",
+      "Ironically, this relief is usually followed by stronger stress as the deadline approaches.",
+    ],
+    "Pembuka menyebut anggapan umum, «however» membantahnya. «this view» merujuk ke pendapat psikolog, dan «this relief» merujuk ke «short-term relief».",
+  ),
+];
+
+const readingFibMore = [
+  gap({
+    task: "Reading: Fill in the Blanks",
+    level: 1,
+    prompt: "Pilih kata yang tepat untuk setiap rumpang.",
+    text: "Owls hunt mainly at [0]. Their large eyes help them see in low light, and their soft feathers allow them to fly almost [1]. Most owls swallow small animals whole and later bring up the parts they cannot [2], such as bones and fur.",
+    gaps: [
+      ["night", "dark", "evening", "late"],
+      ["silently", "silent", "silence", "silenced"],
+      ["digest", "digestion", "digestive", "digested"],
+    ],
+    explain: "Frasa bakunya «at night»; «at dark» dan «at evening» tidak lazim (yang benar «after dark», «in the evening»). «fly almost silently» memakai adverbia. Setelah «cannot» perlu kata kerja dasar «digest».",
+  }),
+  gap({
+    task: "Reading: Fill in the Blanks",
+    level: 1,
+    prompt: "Pilih kata yang tepat untuk setiap rumpang.",
+    text: "Paper was first [0] in China about two thousand years ago. Before that, people wrote on materials such as bamboo and silk, which were either heavy or [1]. The new material was light, cheap and easy to [2], so it gradually spread to other parts of the world.",
+    gaps: [
+      ["made", "done", "built", "grown"],
+      ["expensive", "expense", "expensively", "expend"],
+      ["produce", "product", "production", "productive"],
+    ],
+    explain: "Kertas «made» (dibuat); «built» dipakai untuk bangunan. «either heavy or …» butuh adjektiva sejajar «expensive». Setelah «easy to» perlu kata kerja dasar «produce».",
+  }),
+  gap({
+    task: "Reading: Fill in the Blanks",
+    level: 1,
+    prompt: "Pilih kata yang tepat untuk setiap rumpang.",
+    text: "Many towns hold a weekly farmers' market where local growers sell fruit and vegetables [0] to customers. Shoppers often say the food tastes fresher, and they enjoy [1] to the people who grew it. For farmers, the markets are a useful [2] of income.",
+    gaps: [
+      ["directly", "direct", "direction", "director"],
+      ["talking", "talk", "to talking", "talked"],
+      ["source", "resource", "course", "force"],
+    ],
+    explain: "«sell … directly» memakai adverbia. «enjoy» diikuti bentuk -ing: «enjoy talking». «a source of income» = sumber penghasilan; «resource» tidak dipakai dalam kolokasi ini.",
+  }),
+  gap({
+    task: "Reading: Fill in the Blanks",
+    level: 3,
+    prompt: "Pilih kata yang tepat untuk setiap rumpang.",
+    text: "The concept of a circular economy [0] the traditional model in which products are made, used and thrown away. Instead, it aims to keep materials in use for as long as possible through repair, reuse and recycling. [1] the idea is widely supported, putting it into practice requires manufacturers to design products that can be easily [2].",
+    gaps: [
+      ["challenges", "challenging", "challenge", "to challenge"],
+      ["Although", "Despite", "Because", "However"],
+      ["dismantled", "dismissed", "displaced", "disguised"],
+    ],
+    explain: "Subjek tunggal «The concept» butuh «challenges». «Although» + klausa menunjukkan pertentangan; «Despite» harus diikuti frasa benda, bukan klausa. Produk yang mudah «dismantled» = mudah dibongkar untuk diperbaiki atau didaur ulang; «dismissed» berarti diabaikan.",
+  }),
+  gap({
+    task: "Reading: Fill in the Blanks",
+    level: 3,
+    prompt: "Pilih kata yang tepat untuk setiap rumpang.",
+    text: "Some types of spider silk are, weight for weight, stronger than steel, yet they are also remarkably [0]. Scientists have long hoped to produce silk on an industrial scale, but spiders are difficult to farm because they tend to [1] one another. Researchers have therefore turned to genetically modified bacteria and yeast to [2] the proteins that make up the silk.",
+    gaps: [
+      ["flexible", "fragile", "rigid", "heavy"],
+      ["attack", "attach", "attract", "attain"],
+      ["manufacture", "manufacturer", "manufacturing", "manufactured"],
+    ],
+    explain: "«yet … also» menandakan sifat yang mengejutkan di samping kuat, yaitu «flexible» (lentur); «fragile» bertentangan dengan «stronger than steel». Laba-laba sulit diternakkan karena saling «attack» (menyerang). Setelah «to» perlu kata kerja dasar «manufacture».",
+  }),
+  gap({
+    task: "Reading: Fill in the Blanks",
+    level: 3,
+    prompt: "Pilih kata yang tepat untuk setiap rumpang.",
+    text: "The human gut is home to trillions of microorganisms, collectively [0] as the gut microbiome. Far from being mere passengers, these microbes help to break down fibre, produce certain vitamins and [1] the immune system. Researchers are now investigating whether changes in the microbiome may [2] to conditions ranging from allergies to obesity.",
+    gaps: [
+      ["known", "called", "named", "referred"],
+      ["regulate", "regular", "regularly", "regulation"],
+      ["contribute", "attribute", "distribute", "constitute"],
+    ],
+    explain: "Hanya «known» yang cocok dengan «as»: «known as». «called» dan «named» langsung diikuti nama tanpa «as», dan «referred» butuh «to as». Setelah «help to … and» perlu kata kerja «regulate». «contribute to» = turut menyebabkan; «attribute» dipakai sebagai «attribute X to Y».",
+  }),
+];
+
+const readingMcsMore = [
+  rmcs(1,
+    "The town museum is free to enter on the first Sunday of every month. On other days, adults pay a small fee, while children under twelve can always enter for free.",
+    "When must adults pay to enter the museum?",
+    ["On days other than the first Sunday of the month", "Every Sunday", "Only when they bring children", "Never"],
+    "Masuk gratis hanya pada Minggu pertama setiap bulan; di hari lain orang dewasa membayar. Jadi tidak setiap Minggu, karena Minggu pertama gratis.",
+  ),
+  rmcs(1,
+    "Hedgehogs are small mammals covered in sharp spines. When they feel threatened, they roll into a tight ball so that only the spines are exposed. This makes it very difficult for most predators to attack them.",
+    "Why do hedgehogs roll into a ball?",
+    ["To protect themselves from attackers", "To keep warm in winter", "To move more quickly", "To find food"],
+    "Landak menggulung saat merasa terancam sehingga pemangsa sulit menyerang. Musim dingin dan rasa hangat tidak disebut di teks.",
+  ),
+  rmcs(1,
+    "Dear students, the computer room on the second floor will be closed on Thursday while new equipment is installed. Students who need to print documents can use the printers in the main library instead.",
+    "What should students do if they need to print on Thursday?",
+    ["Use the printers in the main library", "Go to the computer room on the second floor", "Wait until Friday", "Ask a teacher to print for them"],
+    "Pengumuman menyarankan printer di perpustakaan utama. Ruang komputer lantai dua justru tutup hari Kamis.",
+  ),
+  rmcs(2,
+    "In many countries, the tradition of afternoon naps is disappearing as working hours become longer and more fixed. Yet research suggests that a short nap of twenty minutes or less can improve alertness and performance without making people feel sleepy afterwards. Longer naps, by contrast, may leave people feeling groggy.",
+    "According to the passage, what is the advantage of a short nap?",
+    ["It improves alertness without causing sleepiness.", "It replaces a full night's sleep.", "It is becoming more common at work.", "It helps people sleep longer at night."],
+    "Tidur singkat 20 menit atau kurang meningkatkan kewaspadaan tanpa membuat mengantuk. Teks justru bilang kebiasaan tidur siang makin hilang, jadi «more common at work» salah.",
+  ),
+  rmcs(3,
+    "Historians once assumed that the decline of the ancient city was caused by a single catastrophic war. Excavations, however, have revealed that the population had been shrinking for decades before the conflict, as farmland lost its fertility and trade routes shifted elsewhere. The war, in other words, may have finished off a city that was already in decline.",
+    "What is the main point of the passage?",
+    ["The city's decline probably began before the war.", "The war was the only cause of the city's decline.", "Trade routes made the city richer over time.", "Historians have stopped studying the city."],
+    "Penggalian menunjukkan penduduk sudah berkurang puluhan tahun sebelum perang, jadi kemunduran dimulai lebih dulu. «the only cause» adalah anggapan lama yang justru dibantah teks.",
+  ),
+  rmcs(3,
+    "Critics of standardised testing argue that it encourages teachers to focus narrowly on exam content. Defenders respond that, without common measures, it would be impossible to compare schools fairly or identify those that need extra support. Both sides agree, however, that tests should be only one of several ways of judging a school's quality.",
+    "On which point do both sides agree?",
+    ["Tests should not be the only measure of school quality.", "Tests should be abolished.", "Teachers focus too narrowly on exams.", "Schools cannot be compared fairly without any tests."],
+    "Kalimat terakhir menyebut kedua pihak setuju tes hanya salah satu dari beberapa cara menilai sekolah. «Teachers focus too narrowly» hanya pendapat pengkritik, dan soal perbandingan sekolah hanya pendapat pendukung.",
+  ),
+  rmcs(3,
+    "Few inventions have been praised as lavishly as the smartphone, which promised to free us from our desks. Yet many of us now find ourselves answering work emails at the dinner table, on holiday and in bed. The device that was supposed to liberate us has, it seems, simply extended the working day into every corner of our lives.",
+    "What is the writer's attitude towards smartphones?",
+    ["Critical of how they have blurred work and private life", "Enthusiastic about their ability to free workers", "Neutral, simply describing their technical features", "Unsure whether they have changed working habits"],
+    "Penulis menyindir: alat yang dijanjikan «membebaskan» malah memperpanjang jam kerja ke seluruh hidup. Pujian di awal hanya janji yang dikutip, bukan sikap penulis, jadi «Enthusiastic» salah.",
+  ),
+];
+
+const listeningMcmMore = [
+  multi(1, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "Welcome to the university sports centre. Members can use the swimming pool, the gym and the tennis courts at no extra cost. The climbing wall is also available, but you must complete a short safety course first. Please note that the centre is closed on public holidays.",
+    prompt: "What can members use without paying extra? Pilih semua yang benar.",
+    options: ["The swimming pool", "The café", "The gym", "Personal trainers", "The tennis courts"],
+    answers: [0, 2, 4],
+    explain: "Rekaman menyebut kolam renang, gym, dan lapangan tenis «at no extra cost». Kafe dan pelatih pribadi tidak disebut sama sekali.",
+  }),
+  multi(1, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "If you want to save money on food as a student, here are a few tips. Plan your meals for the week before you go shopping, and always take a list with you. Cooking large amounts and freezing some portions is also a good idea. Try not to shop when you are hungry, because you will probably buy things you don't need.",
+    prompt: "Which tips does the speaker give? Pilih semua yang benar.",
+    options: ["Eat out more often", "Plan meals in advance", "Take a shopping list", "Shop late at night", "Freeze extra portions"],
+    answers: [1, 2, 4],
+    explain: "Saran yang disebut: rencanakan menu, bawa daftar belanja, dan bekukan sebagian masakan. Makan di luar tidak disarankan, dan waktu belanja yang dibahas adalah saat lapar, bukan malam hari.",
+  }),
+  multi(1, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "Our field trip to the national park is next Friday. The bus leaves from the main gate at eight o'clock. Please bring a packed lunch, a water bottle and comfortable walking shoes. You won't need any money, because entry to the park has already been paid for. Mobile phones are allowed, but there is very little signal in the park.",
+    prompt: "What should students bring? Pilih semua yang benar.",
+    options: ["A packed lunch", "Money for the entry fee", "A water bottle", "A tent", "Walking shoes"],
+    answers: [0, 2, 4],
+    explain: "Yang diminta: bekal makan siang, botol air, dan sepatu jalan. Uang tidak perlu karena tiket masuk sudah dibayar.",
+  }),
+  multi(1, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "Cats and dogs are both popular pets, but they need different kinds of care. Dogs usually need to be walked at least once or twice a day, and many enjoy training and games. Cats are more independent and are often happy to stay indoors, although they still need playtime and regular visits to the vet, just like dogs.",
+    prompt: "According to the speaker, what do cats need? Pilih semua yang benar.",
+    options: ["Daily walks", "Playtime", "Training classes", "Regular visits to the vet", "A garden"],
+    answers: [1, 3],
+    explain: "Kucing tetap butuh waktu bermain dan kunjungan rutin ke dokter hewan. Jalan-jalan harian dan latihan disebut untuk anjing, bukan kucing.",
+  }),
+  multi(2, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "Our survey of first-year students looked at why some of them changed their degree course. The most common reason was that the course was different from what they had expected. Many also said they had discovered an interest in another subject during their first semester. A smaller group mentioned the workload. Interestingly, the cost of the course did not appear in the results at all.",
+    prompt: "Which reasons for changing course did students give? Pilih semua yang benar.",
+    options: ["The cost of the course", "The course was not what they expected", "Problems with accommodation", "A new interest in another subject", "The workload"],
+    answers: [1, 3, 4],
+    explain: "Alasan yang muncul: jurusan tidak sesuai harapan, minat baru, dan beban kerja. Biaya disebut justru tidak muncul sama sekali dalam hasil survei.",
+  }),
+  multi(2, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "When a bridge is designed, engineers have to consider far more than the weight of the traffic it will carry. Wind can cause a bridge to swing, so its shape is often tested in a wind tunnel first. Temperature matters too, as steel expands in hot weather, which is why bridges have small gaps called expansion joints. In some regions, engineers must also plan for earthquakes.",
+    prompt: "Which factors does the speaker say engineers must consider? Pilih semua yang benar.",
+    options: ["Wind", "The colour of the bridge", "Temperature changes", "Earthquakes", "The number of tourists"],
+    answers: [0, 2, 3],
+    explain: "Angin, perubahan suhu (baja memuai), dan gempa disebut. Warna jembatan dan jumlah wisatawan tidak disebut.",
+  }),
+  multi(2, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "I'd like to tell you about our new mentoring scheme. Each first-year student will be paired with a student in their final year. Mentors can help with things like finding your way around campus, managing your time and preparing for your first exams. However, they're not able to help with your assignments directly, as that would be unfair to other students.",
+    prompt: "What can mentors help with? Pilih semua yang benar.",
+    options: ["Writing assignments", "Finding your way around campus", "Managing time", "Finding a part-time job", "Preparing for first exams"],
+    answers: [1, 2, 4],
+    explain: "Mentor membantu mengenal kampus, mengatur waktu, dan bersiap ujian pertama. Tugas kuliah secara langsung justru tidak boleh dibantu karena tidak adil.",
+  }),
+  multi(3, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "European eels have one of the strangest life cycles of any fish. They are born in the Sargasso Sea, in the western Atlantic, and drift for months on ocean currents towards the coasts of Europe. There they swim up rivers and may live in fresh water for decades. Eventually they make a journey of several thousand kilometres back to the same distant sea in order to breed.",
+    prompt: "Which statements about European eels are correct? Pilih semua yang benar.",
+    options: ["They breed in European rivers.", "They are born in the Sargasso Sea.", "Ocean currents carry young eels towards Europe.", "They spend their whole lives in the same river.", "They can live in fresh water for many years."],
+    answers: [1, 2, 4],
+    explain: "Belut lahir di Laut Sargasso, terbawa arus ke Eropa, dan bisa hidup di air tawar puluhan tahun. Mereka kembali ke laut untuk bertelur, jadi tidak berbiak di sungai Eropa.",
+  }),
+  multi(3, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "Today I want to consider why some new words survive while others disappear quickly. Researchers who track new vocabulary have found that successful words tend to fill a genuine gap, naming something that previously required a long explanation. Words that are easy to pronounce and spell also last longer. Surprisingly, whether a word is promoted by celebrities or advertisers seems to make little long-term difference.",
+    prompt: "According to the speaker, which features help new words survive? Pilih semua yang benar.",
+    options: ["Being used by celebrities", "Filling a real gap in the language", "Being very long and descriptive", "Being easy to pronounce", "Being easy to spell"],
+    answers: [1, 3, 4],
+    explain: "Kata yang bertahan mengisi kekosongan makna serta mudah diucapkan dan dieja. Promosi selebritas disebut hampir tidak berpengaruh dalam jangka panjang.",
+  }),
+  multi(3, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "Water scarcity is usually discussed in terms of drinking water, but agriculture is by far the largest user of fresh water worldwide. Some farmers have reduced their consumption by switching to drip irrigation, which delivers water directly to plant roots. Others are growing crop varieties that tolerate drought. A more controversial approach is to change what is grown altogether, replacing water-hungry crops with ones that need less, even if they earn farmers less money.",
+    prompt: "Which strategies for saving water in farming are mentioned? Pilih semua yang benar.",
+    options: ["Drip irrigation", "Building larger reservoirs", "Drought-tolerant crop varieties", "Recycling household water for farms", "Switching to crops that need less water"],
+    answers: [0, 2, 4],
+    explain: "Irigasi tetes, varietas tahan kering, dan mengganti tanaman yang boros air disebut. Waduk dan daur ulang air rumah tangga tidak disebut.",
+  }),
+  multi(3, "Listening: Multiple Choice, Multiple Answers", {
+    audio:
+      "In our study of remote teams, we expected time-zone differences to be the biggest obstacle. In fact, they ranked only fourth. The problems participants mentioned most often were unclear responsibilities and a lack of informal conversation, which made it hard to build trust. Several teams solved part of the problem by scheduling short weekly video calls with no fixed agenda.",
+    prompt: "Which statements reflect the findings of the study? Pilih semua yang benar.",
+    options: ["Time-zone differences were the most serious obstacle.", "Unclear responsibilities were a common problem.", "Most teams stopped using video calls.", "A lack of informal conversation made trust harder to build.", "Time-zone differences were not the biggest problem."],
+    answers: [1, 3, 4],
+    explain: "Perbedaan zona waktu hanya di peringkat keempat, jadi bukan masalah terbesar. Masalah utamanya tanggung jawab yang tidak jelas dan kurangnya obrolan santai. Panggilan video malah ditambah, bukan dihentikan.",
+  }),
+];
+
+const listeningFibMore = [
+  lfib(1, "The library is open from eight in the morning until ten at night during the exam period.", "The library is open from eight in the morning until ten at night during the exam ___.", "period", undefined, "Kata yang terdengar «period»; «exam period» = masa ujian. Tulis bentuk tunggal, bukan «periods»."),
+  lfib(1, "Students can find their exam timetable on the noticeboard in the main corridor.", "Students can find their exam timetable on the ___ in the main corridor.", "noticeboard", ["notice board", "notice-board"], "«noticeboard» = papan pengumuman; boleh ditulis terpisah «notice board». Jangan tertukar dengan «notebook»."),
+  lfib(1, "Our tutor asked us to choose a favourite topic for the short presentation.", "Our tutor asked us to choose a ___ topic for the short presentation.", "favourite", ["favorite"], "«favourite» (ejaan Inggris Britania) atau «favorite» (Amerika) sama-sama diterima. «favour» tanpa akhiran «-ite» salah."),
+  lfib(2, "The organisation provides free legal advice to people on low incomes.", "The ___ provides free legal advice to people on low incomes.", "organisation", ["organization"], "«organisation» dan «organization» sama-sama benar. Perhatikan akhiran «-tion», bukan «-sion»."),
+  lfib(2, "Researchers analysed the data using a new statistical method.", "Researchers ___ the data using a new statistical method.", "analysed", ["analyzed"], "Kata kerja lampau «analysed» (Britania) atau «analyzed» (Amerika). Bentuk dasar «analyse» salah karena kalimatnya lampau."),
+  lfib(2, "Participants were asked to describe their typical daily routine in detail.", "Participants were asked to describe their typical daily ___ in detail.", "routine", undefined, "«daily routine» = kegiatan rutin sehari-hari. Ejaannya «routine», bukan «rutin» seperti dalam bahasa Indonesia."),
+  lfib(3, "The committee will prioritise funding for projects that benefit the wider community.", "The committee will ___ funding for projects that benefit the wider community.", "prioritise", ["prioritize"], "Setelah «will» perlu kata kerja dasar «prioritise» atau «prioritize» (mengutamakan), bukan kata benda «priority»."),
+  lfib(3, "These findings challenge the widely held assumption that intelligence is fixed at birth.", "These findings challenge the widely held ___ that intelligence is fixed at birth.", "assumption", undefined, "«widely held assumption» = anggapan yang dipegang banyak orang. Jangan tertukar dengan «consumption» atau «assume»."),
+  lfib(3, "Archaeologists believe the settlement was abandoned after a series of severe floods.", "Archaeologists believe the settlement was ___ after a series of severe floods.", "abandoned", undefined, "Kalimat pasif «was abandoned» (ditinggalkan) butuh bentuk -ed. «abandon» tanpa -ed salah secara tata bahasa."),
+];
+
+const correctSummaryMore = [
+  hcs(1, "Our town's community garden opened on an empty piece of land a few years ago. Local families now grow vegetables there, and the school uses it to teach children about nature. Because so many people want a plot, the council is looking for a second site nearby.", [
+    "The community garden is popular with families and the school, so a second site is being sought.",
+    "The community garden is closing because few people use it.",
+    "The school has replaced the garden with a playground.",
+    "Families must pay high fees to use the garden.",
+  ], "Kebun dipakai keluarga dan sekolah, dan karena peminatnya banyak, dewan kota mencari lahan kedua. Ringkasan bahwa kebun ditutup karena sepi justru kebalikannya."),
+  hcs(1, "Drinking enough water is important, especially in hot weather. Even mild dehydration can cause headaches and make it harder to concentrate. Doctors suggest carrying a bottle of water and drinking small amounts regularly throughout the day.", [
+    "Not drinking enough water can affect the body and the mind, so people should drink regularly.",
+    "People should drink large amounts of water only once a day.",
+    "Mild dehydration has no noticeable effects.",
+    "Hot weather makes headaches impossible to prevent.",
+  ], "Rekaman menyebut kurang minum menyebabkan sakit kepala dan sulit konsentrasi, dan dokter menyarankan minum sedikit-sedikit sepanjang hari. «once a day» bertentangan dengan saran itu."),
+  hcs(1, "Many students think they need a quiet room to study well. But one study found that the most important thing is a regular routine. Students who studied at the same time each day remembered more, whether they worked at home, in a café or in the library.", [
+    "A regular study routine matters more than the place where students study.",
+    "Students can only study well in a quiet library.",
+    "Studying in cafés helps students remember more than studying at home.",
+    "Students should study at a different time each day.",
+  ], "Inti rekaman: jadwal belajar yang teratur paling penting, di mana pun tempatnya. Kafe hanya disebut sebagai salah satu tempat, bukan tempat yang lebih baik."),
+  hcs(1, "Sharks have existed for more than four hundred million years, which means they were swimming in the oceans long before dinosaurs appeared. Today, however, many shark species are in danger because of overfishing. Some countries have created protected areas where fishing is banned to help shark numbers recover.", [
+    "Sharks are an ancient group of animals now threatened by overfishing, and some areas protect them.",
+    "Sharks appeared after the dinosaurs disappeared.",
+    "Shark numbers are growing quickly everywhere.",
+    "All countries have banned shark fishing.",
+  ], "Ringkasan yang benar memuat tiga poin: hiu sangat tua, terancam penangkapan berlebihan, dan dilindungi di sebagian wilayah. Larangan hanya di «some countries», bukan semua negara."),
+  hcs(2, "Supermarkets often place everyday items such as milk and bread at the back of the store. This forces shoppers to walk past many other products, increasing the chance that they will buy something they had not planned to. Sweets and snacks, meanwhile, are frequently placed near the checkout, where customers waiting in line may pick them up on impulse.", [
+    "Supermarket layouts are designed to encourage shoppers to make unplanned purchases.",
+    "Supermarkets put milk at the front so that shoppers can find it quickly.",
+    "Shoppers rarely buy anything they had not planned to buy.",
+    "Sweets are placed near the checkout because they are cheap.",
+  ], "Kedua contoh (susu di belakang, permen di dekat kasir) sama-sama bertujuan memancing pembelian tak terencana. Alasan permen murah tidak disebut; alasannya pembelian spontan saat antre."),
+  hcs(3, "Economists distinguish between two types of unemployment that are often confused. Cyclical unemployment rises when the economy slows and falls again when it recovers. Structural unemployment, by contrast, occurs when workers' skills no longer match the jobs available, perhaps because of new technology. Because it does not disappear when the economy improves, structural unemployment usually requires retraining programmes rather than short-term stimulus.", [
+    "Unlike cyclical unemployment, structural unemployment comes from a mismatch of skills and calls for retraining rather than short-term measures.",
+    "Both types of unemployment disappear automatically when the economy recovers.",
+    "Structural unemployment is caused mainly by economic slowdowns and is best solved by short-term stimulus.",
+    "Economists consider cyclical and structural unemployment to be exactly the same.",
+  ], "Pengangguran struktural muncul dari ketidakcocokan keterampilan dan butuh pelatihan ulang. Ringkasan yang mengaitkannya dengan perlambatan ekonomi dan stimulus jangka pendek justru menggambarkan pengangguran siklis."),
+  hcs(3, "For decades, the standard advice to families with a history of peanut allergy was to keep peanuts away from babies. However, a large clinical trial found that introducing peanut-containing foods early, under medical guidance, actually reduced the risk of developing the allergy. As a result, guidelines in several countries have been revised, though parents are still advised to consult a doctor first, especially if their child already has severe eczema.", [
+    "Research showed that early, supervised introduction of peanuts can lower allergy risk, leading to new guidelines that still recommend medical advice.",
+    "Doctors now advise parents to give all babies large amounts of peanuts without consulting anyone.",
+    "A clinical trial confirmed that avoiding peanuts in infancy is the best way to prevent allergy.",
+    "Guidelines have not changed because the trial results were unclear.",
+  ], "Uji klinis menunjukkan pengenalan kacang sejak dini dengan pengawasan menurunkan risiko, pedoman diubah, tetapi tetap disarankan konsultasi dokter. Menghindari kacang adalah saran lama yang justru dibantah."),
+  hcs(3, "Ancient Roman concrete has survived for two thousand years, while many modern concrete structures begin to crack within decades. Researchers have found that small lumps of lime in the Roman mixture, once thought to be a sign of poor mixing, may in fact allow the material to repair itself. When cracks form and water enters, the lime dissolves and then hardens again, sealing the gaps. Engineers hope to apply this principle to make modern concrete more durable.", [
+    "Lime lumps in Roman concrete, once seen as a flaw, may let it seal its own cracks, an idea engineers hope to use today.",
+    "Roman concrete lasted because Roman builders mixed it more carefully than modern builders.",
+    "Modern concrete is more durable than Roman concrete because it contains no lime.",
+    "Water causes Roman concrete to crack and dissolve over time.",
+  ], "Gumpalan kapur yang dulu dikira tanda adukan buruk ternyata bisa menambal retakan sendiri. Ringkasan tentang adukan yang lebih teliti keliru, karena gumpalan itu justru dulu dianggap tanda adukan yang kurang rata."),
+  hcs(3, "Urban planners once believed that building more roads would ease traffic congestion. Experience has shown, however, that new roads often fill up within a few years, a phenomenon known as induced demand. When driving becomes faster and easier, people make more trips by car, choose to live further from work, or switch from public transport. Many planners now argue that congestion is better managed by improving alternatives to driving.", [
+    "Extra roads tend to attract more traffic, so many planners now favour better alternatives to driving.",
+    "Building more roads permanently solves congestion because traffic is spread more widely.",
+    "Induced demand means people make fewer trips when roads become faster.",
+    "Planners argue that public transport increases the need for new roads.",
+  ], "Jalan baru cepat penuh lagi karena menarik lebih banyak perjalanan (induced demand), sehingga perencana kini memilih memperbaiki alternatif selain mobil. «fewer trips» kebalikan dari isi rekaman."),
+];
+
+const listeningMcsMore = [
+  lmcs(1, "Good morning, everyone. Today's chemistry lab has been moved from room twelve to room twenty because the ventilation in room twelve is being repaired. The start time stays the same.", "Why has the lab been moved?", ["The ventilation in room twelve is being repaired.", "Room twenty is larger.", "The start time has changed.", "The teacher is away."], "Alasannya ventilasi ruang dua belas sedang diperbaiki. Jam mulai disebut tetap sama, jadi bukan karena jadwal berubah."),
+  lmcs(1, "Sunflowers get their name because their flower heads seem to follow the sun. In fact, only young plants turn to face the sun during the day. Once the flowers are fully grown, most of them face east and stop moving.", "What does the speaker say about fully grown sunflowers?", ["Most of them face east.", "They follow the sun all day.", "They face west in the evening.", "They turn towards water."], "Bunga matahari dewasa kebanyakan menghadap ke timur dan berhenti bergerak. Yang mengikuti matahari hanya tanaman muda."),
+  lmcs(1, "If you're planning to borrow a laptop from the IT office, please book at least two days in advance. Laptops can be kept for up to one week, and you'll need to show your student card when you collect it.", "How long can students keep a laptop?", ["Up to one week", "Two days", "One month", "Until the end of term"], "Laptop boleh dipinjam paling lama satu minggu. «Two days» adalah batas waktu memesan, bukan lama peminjaman."),
+  lmcs(2, "People often think that the colours of a sunset depend on pollution, but the main reason is the angle of the sun. When the sun is low, its light passes through much more of the atmosphere. Blue light is scattered away, so mostly red and orange light reaches our eyes.", "According to the speaker, what mainly causes the colours of a sunset?", ["The low angle of the sun", "Air pollution", "Clouds reflecting the sea", "Blue light reaching our eyes"], "Penyebab utamanya sudut matahari yang rendah sehingga cahaya menembus lebih banyak atmosfer. Polusi disebut sebagai anggapan umum yang keliru, dan cahaya biru justru dihamburkan."),
+  lmcs(2, "When you write your literature review, don't simply summarise one source after another. Group the studies by theme, and show where researchers agree and where they disagree. That's what turns a list of sources into an argument.", "What is the speaker's main advice?", ["Organise sources by theme and compare their findings.", "Summarise each source separately.", "Use as many sources as possible.", "Only include studies that agree with each other."], "Pembicara menyarankan mengelompokkan studi per tema dan menunjukkan persamaan serta perbedaannya. Meringkas sumber satu per satu justru yang dilarang."),
+  lmcs(3, "I've been asked whether our new reading app actually improves comprehension. The honest answer is that we don't know yet. Students who used it did read more books, but they also chose to sign up, so they may simply have been keener readers to begin with. We'll need a controlled trial before drawing any conclusions.", "Why is the speaker cautious about the app's results?", ["The students who used it may already have been enthusiastic readers.", "Students read fewer books with the app.", "The app has already been tested in a controlled trial.", "The app is too expensive for schools."], "Pengguna aplikasi mendaftar sendiri, jadi mungkin memang sudah gemar membaca sejak awal. Uji terkontrol baru akan dilakukan, belum pernah."),
+  lmcs(3, "The professor began by acknowledging that rent controls can protect tenants from sudden price increases. She went on, however, to point out that if rents are held too low for too long, landlords may stop maintaining their properties or withdraw them from the market altogether, which ultimately reduces the supply of housing.", "What concern does the professor raise about rent controls?", ["They may reduce the supply of housing over time.", "They allow rents to rise suddenly.", "They encourage landlords to build more homes.", "They make tenants less likely to move."], "Kekhawatirannya: pemilik berhenti merawat atau menarik rumahnya dari pasar sehingga pasokan perumahan berkurang. Kenaikan sewa mendadak justru dicegah oleh kontrol sewa."),
+  lmcs(3, "Many people picture Antarctica as a frozen desert where nothing lives. Yet its surrounding waters are among the most productive on the planet. Tiny shrimp-like animals called krill feed on algae that grow under the sea ice, and they in turn support whales, seals and penguins. If the sea ice shrinks, the whole food web could be affected.", "Why is sea ice important to Antarctic wildlife?", ["Algae that krill eat grow beneath it.", "It provides drinking water for whales.", "It keeps the water warm for whales.", "It prevents seals from hunting krill."], "Alga yang dimakan krill tumbuh di bawah es laut, dan krill menopang paus, anjing laut, serta penguin. Rekaman tidak menyebut es sebagai sumber air minum atau penghangat."),
+  lmcs(3, "What fascinates me about the history of the potato in Europe is how long it took to be accepted. When it first arrived from South America, many people regarded it with suspicion, partly because it grew underground and partly because it belonged to a plant family that includes poisonous species. It was only when governments and scientists actively promoted it, particularly during food shortages, that it became a staple.", "According to the speaker, why were Europeans suspicious of the potato at first?", ["It grew underground and was related to poisonous plants.", "It was too expensive to import.", "It could only grow in South America.", "Governments had banned it."], "Dua alasan disebut: tumbuh di dalam tanah dan sekerabat dengan tanaman beracun. Pemerintah justru mempromosikannya, bukan melarangnya."),
+];
+
+const missingWordMore = [
+  smw(1, "The weather forecast says it will rain heavily all afternoon, so if you are going out, don't forget to take your", ["umbrella.", "sunglasses.", "swimsuit.", "homework."], "Hujan deras menuntut payung. Kacamata hitam cocok untuk cuaca cerah, bukan hujan."),
+  smw(1, "Our first lesson begins at nine. Please arrive ten minutes early, so that we can start", ["on time.", "at night.", "next year.", "very late."], "Datang sepuluh menit lebih awal supaya kelas bisa dimulai «on time» (tepat waktu). «very late» bertentangan dengan tujuan datang lebih awal."),
+  smw(1, "Most plants need three things to grow well. They need water, they need nutrients from the soil, and they need plenty of", ["sunlight.", "darkness.", "noise.", "plastic."], "Kebutuhan ketiga tanaman adalah cahaya matahari untuk fotosintesis. Kegelapan justru menghambat pertumbuhan."),
+  smw(2, "The first experiment produced unexpected results, so before publishing anything, the team decided to repeat it in order to confirm their", ["findings.", "holidays.", "salaries.", "mistakes."], "Eksperimen diulang untuk memastikan hasil penelitian, yaitu «findings». Orang tidak berusaha «confirm their mistakes»."),
+  smw(3, "Rising prices reduce the value of savings. If prices rise by five percent in a year while your savings earn only two percent interest, then in real terms your money is actually", ["losing value.", "growing quickly.", "completely safe.", "earning seven percent."], "Harga naik 5% sementara bunga hanya 2%, jadi daya beli uang turun sekitar 3%. «earning seven percent» keliru menjumlahkan kedua angka."),
+  smw(3, "Critics of the proposal argue that it addresses the symptoms of the problem without tackling its underlying causes. In their view, the plan is little more than a temporary", ["fix.", "cause.", "origin.", "foundation."], "Rencana yang hanya mengatasi gejala adalah «a temporary fix» (tambalan sementara). «cause» tidak cocok karena rencana itu tidak menimbulkan masalah."),
+  smw(3, "Early maps of the world were often wildly inaccurate, not because mapmakers were careless, but because they had to rely on travellers' reports that were incomplete and sometimes deliberately", ["exaggerated.", "measured.", "accurate.", "photographed."], "Laporan yang membuat peta tidak akurat adalah laporan yang sengaja dilebih-lebihkan. «deliberately accurate» bertentangan dengan «wildly inaccurate»."),
+];
+
+const incorrectWordsMore = [
+  hiw(1,
+    "The café on the ground floor sells hot drinks and sandwiches until three in the afternoon.",
+    "The café on the first floor sells hot drinks and salads until three in the afternoon.",
+    ["café", "first", "drinks", "salads", "three", "afternoon"],
+    ["first", "salads"],
+    "Rekaman menyebut «ground floor» dan «sandwiches», bukan «first» dan «salads». Kata lain sama persis dengan rekaman.",
+  ),
+  hiw(1,
+    "Please leave your bags in the lockers before entering the reading room.",
+    "Please leave your coats in the lockers before entering the computer room.",
+    ["leave", "coats", "lockers", "before", "computer", "room"],
+    ["coats", "computer"],
+    "Rekaman menyebut «bags» dan «reading room». «room» sendiri benar, yang berbeda kata sebelumnya.",
+  ),
+  hiw(1,
+    "Our biology class will visit the zoo on Wednesday to observe animal behaviour.",
+    "Our biology class will visit the farm on Tuesday to observe animal behaviour.",
+    ["biology", "visit", "farm", "Tuesday", "observe", "behaviour"],
+    ["farm", "Tuesday"],
+    "Rekaman menyebut «zoo» dan «Wednesday». Nama hari mudah tertukar, jadi dengarkan dengan teliti.",
+  ),
+  hiw(2,
+    "The survey showed that most young people get their news from social media rather than newspapers.",
+    "The survey showed that many young people get their news from social media rather than television.",
+    ["survey", "many", "young", "news", "media", "television"],
+    ["many", "television"],
+    "Rekaman menyebut «most» (sebagian besar) dan «newspapers». «many» mirip makna tetapi bukan kata yang diucapkan.",
+  ),
+  hiw(2,
+    "Engineers are testing a lighter material that could make aircraft more fuel efficient.",
+    "Engineers are testing a stronger material that could make aircraft more cost efficient.",
+    ["Engineers", "testing", "stronger", "material", "aircraft", "cost"],
+    ["stronger", "cost"],
+    "Rekaman menyebut «lighter» dan «fuel efficient». «cost» masuk akal secara makna, tetapi tidak diucapkan.",
+  ),
+  hiw(3,
+    "The committee concluded that the proposal was financially viable but environmentally questionable.",
+    "The committee concluded that the proposal was economically viable but environmentally acceptable.",
+    ["committee", "concluded", "economically", "viable", "environmentally", "acceptable"],
+    ["economically", "acceptable"],
+    "Rekaman menyebut «financially» dan «questionable». «economically» hampir sinonim, dan «acceptable» malah membalik makna, jadi keduanya harus dipilih.",
+  ),
+  hiw(3,
+    "Historians question the extent to which the reforms improved living conditions in rural areas.",
+    "Historians debate the extent to which the reforms improved working conditions in rural areas.",
+    ["Historians", "debate", "extent", "reforms", "working", "rural"],
+    ["debate", "working"],
+    "Rekaman menyebut «question» dan «living conditions». «debate» bermakna mirip, tetapi kata yang diucapkan berbeda.",
+  ),
+  hiw(3,
+    "Preliminary results indicate that the treatment significantly reduces symptoms in most patients.",
+    "Preliminary results suggest that the treatment slightly reduces symptoms in most patients.",
+    ["Preliminary", "results", "suggest", "treatment", "slightly", "patients"],
+    ["suggest", "slightly"],
+    "Rekaman menyebut «indicate» dan «significantly». «slightly» membalik kekuatan klaim, sedangkan «suggest» hanya sinonim yang tidak diucapkan.",
+  ),
+];
+
+const grammarBasics = [
+  gv("Grammar", 1, "The results of the survey ___ published next week.", ["will be", "will", "are be", "will being"], "Pasif masa depan: «will be» + bentuk ketiga (published). «will published» tanpa «be» salah karena hasil survei dikenai tindakan."),
+  gv("Grammar", 1, "She has lived in Jakarta ___ 2015.", ["since", "for", "from", "during"], "Dengan present perfect, titik awal waktu memakai «since». «for» dipakai untuk lama waktu, mis. «for ten years»."),
+  gv("Grammar", 1, "Each student must bring ___ own laptop to the workshop.", ["their", "there", "they're", "them"], "Kata ganti kepemilikan «their» lazim dipakai untuk «each student» tanpa menyebut gender («his or her» juga benar tetapi tidak ada di pilihan). «there» dan «they're» hanya mirip bunyinya."),
+  gv("Grammar", 1, "This is the most ___ book I have read this year.", ["interesting", "interested", "interest", "interestingly"], "Benda yang menimbulkan rasa tertarik memakai -ing: «interesting book». «interested» dipakai untuk orang yang merasa tertarik."),
+  gv("Grammar", 1, "I am looking forward to ___ you at the conference.", ["seeing", "see", "saw", "be seeing"], "Dalam «look forward to», kata «to» adalah preposisi, jadi diikuti bentuk -ing: «seeing», bukan «see»."),
+  gv("Grammar", 2, "A large number of students ___ chosen to study abroad.", ["have", "has", "is", "was"], "«A number of» + kata benda jamak dianggap jamak, jadi «have». Berbeda dengan «The number of», yang memakai kata kerja tunggal."),
+  gv("Grammar", 2, "___ the high cost of tuition, the number of applications continued to rise.", ["Despite", "Although", "Because", "However"], "«Despite» diikuti frasa benda (the high cost). «Although» dan «Because» harus diikuti klausa lengkap dengan kata kerja."),
+  gv("Grammar", 2, "By the time the ambulance arrived, the patient ___ consciousness.", ["had regained", "has regained", "regains", "was regained"], "Kejadian yang selesai sebelum kejadian lampau lain («arrived») memakai past perfect «had regained». «has regained» tidak cocok dengan cerita lampau."),
+  gv("Grammar", 2, "The article, ___ was written by two economists, has been widely cited.", ["which", "that", "who", "what"], "Klausa relatif di antara koma (non-defining) memakai «which» untuk benda; «that» tidak dipakai di klausa jenis ini, dan «who» untuk orang."),
+  gv("Grammar", 3, "Not only ___ the experiment fail, but it also damaged the equipment.", ["did", "does", "has", "was"], "Setelah «Not only» di awal kalimat terjadi inversi dengan kata bantu. Kalimatnya lampau («damaged»), jadi «did». «does» tidak sesuai waktunya."),
+  gv("Grammar", 3, "Scarcely ___ the meeting begun when the fire alarm went off.", ["had", "has", "did", "was"], "Pola «Scarcely had + subjek + V3 … when» untuk dua kejadian lampau yang beruntun. «did» tidak bisa dipakai dengan bentuk ketiga «begun»."),
+  gv("Grammar", 3, "The proposal, together with the supporting documents, ___ to be submitted by Friday.", ["needs", "need", "are needing", "have needed"], "Frasa «together with …» tidak mengubah subjek; subjeknya tetap tunggal «The proposal», jadi «needs». «need» terpancing oleh «documents»."),
+  gv("Grammar", 3, "Were the government ___ taxes, consumer spending would likely fall.", ["to raise", "raising", "raised", "raise"], "Pengandaian formal dengan inversi: «Were + subjek + to + V1» = «If the government were to raise». «raised» tidak cocok setelah «Were the government»."),
+  gv("Grammar", 3, "It is high time the university ___ its admissions policy.", ["reviewed", "reviews", "review", "has reviewed"], "Setelah «It is high time» + subjek dipakai bentuk lampau (reviewed) walaupun maknanya sekarang. «reviews» terasa benar tetapi tidak sesuai pola ini."),
+];
+
+const vocabularyBasics = [
+  gv("Vocabulary", 1, "The library will extend its opening hours during the exam period. The word «extend» is closest in meaning to:", ["make longer", "reduce", "close", "announce"], "«extend» = memperpanjang. «reduce» justru kebalikannya (mengurangi)."),
+  gv("Vocabulary", 1, "Which word means «to make something better»?", ["improve", "approve", "prove", "remove"], "«improve» = memperbaiki atau meningkatkan. «approve» (menyetujui) hanya mirip bentuknya."),
+  gv("Vocabulary", 1, "The word «essential» means:", ["absolutely necessary", "slightly useful", "very expensive", "easy to find"], "«essential» = sangat penting atau wajib ada. «slightly useful» terlalu lemah maknanya."),
+  gv("Vocabulary", 1, "The professor asked us to summarise the article. What does «summarise» mean?", ["give the main points briefly", "copy every word", "translate it into another language", "criticise it strongly"], "«summarise» = meringkas, menyampaikan pokok-pokoknya secara singkat. Menyalin semua kata justru kebalikan dari meringkas."),
+  gv("Vocabulary", 1, "Regular exercise can ___ the risk of heart disease.", ["reduce", "fall", "decline", "sink"], "«reduce the risk» = mengurangi risiko; «reduce» bisa diikuti objek. «fall» tidak bisa diikuti objek, dan «decline» + objek berarti menolak."),
+  gv("Vocabulary", 2, "The findings were consistent with earlier research. «Consistent with» means:", ["in agreement with", "opposed to", "unrelated to", "more recent than"], "«consistent with» = sejalan atau cocok dengan. «opposed to» berarti bertentangan, kebalikannya."),
+  gv("Vocabulary", 2, "The government plans to ___ a new tax on sugary drinks.", ["impose", "oppose", "expose", "compose"], "Kolokasinya «impose a tax» = mengenakan pajak. «oppose» berarti menentang, tidak cocok untuk pemerintah yang membuat pajak."),
+  gv("Vocabulary", 2, "The word «obsolete» means:", ["no longer used because something newer exists", "extremely valuable", "recently invented", "difficult to repair"], "«obsolete» = usang, tidak dipakai lagi karena sudah ada yang lebih baru. «recently invented» justru kebalikannya."),
+  gv("Vocabulary", 2, "Which word is the opposite of «scarce»?", ["plentiful", "rare", "limited", "insufficient"], "«scarce» = langka, jadi lawannya «plentiful» (melimpah). «rare», «limited», dan «insufficient» justru bermakna mirip dengan «scarce»."),
+  gv("Vocabulary", 3, "The minister's statement was deliberately ambiguous. This means it was:", ["open to more than one interpretation", "extremely aggressive", "completely clear", "factually incorrect"], "«ambiguous» = bermakna ganda. «factually incorrect» keliru karena pernyataan ambigu belum tentu salah fakta."),
+  gv("Vocabulary", 3, "The new evidence undermines the theory. «Undermines» is closest in meaning to:", ["weakens", "supports", "explains", "proves"], "«undermine» = melemahkan. «supports» justru kebalikannya."),
+  gv("Vocabulary", 3, "The committee's decision was unanimous. This means:", ["everyone agreed", "most people disagreed", "it was made quickly", "it was kept secret"], "«unanimous» = bulat, semua anggota setuju. Kesepakatan mayoritas saja belum disebut «unanimous»."),
+  gv("Vocabulary", 3, "Researchers must ___ for other factors that might explain the results.", ["account", "explain", "consider", "calculate"], "Hanya «account» yang berpasangan dengan «for»: «account for» = memperhitungkan. «consider» dan «explain» langsung diikuti objek tanpa «for»."),
+  gv("Vocabulary", 3, "The author makes a tentative suggestion. «Tentative» means:", ["not certain or fixed", "strongly confident", "widely accepted", "completely new"], "«tentative» = sementara atau belum pasti. «strongly confident» kebalikannya."),
+];
+
 export const pteBank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
   bank: [
     ...readAloud,
@@ -814,6 +1433,19 @@ export const pteBank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
     ...missingWord,
     ...incorrectWords,
     ...dictation,
+    ...rwFibMore,
+    ...readingMcmMore,
+    ...reorderMore,
+    ...readingFibMore,
+    ...readingMcsMore,
+    ...listeningMcmMore,
+    ...listeningFibMore,
+    ...correctSummaryMore,
+    ...listeningMcsMore,
+    ...missingWordMore,
+    ...incorrectWordsMore,
+    ...grammarBasics,
+    ...vocabularyBasics,
   ],
   taskGroups: [
     {

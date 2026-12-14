@@ -2,7 +2,8 @@ import type { Exam, Question } from "../types";
 import { gap, mc } from "../build";
 
 /**
- * Bank soal DELE B2: 9 soal per tarea objektif (3 per tahap), 6 soal per tarea
+ * Bank soal DELE B2: minimal 15 soal per tugas objektif (minimal 5 per tahap,
+ * dihitung bersama soal latihan), 6 soal per tarea
  * menulis, dan 6 soal per tarea lisan, bertahap dari Dasar ke Mahir (semuanya
  * tetap level B2). Semua soal ditulis tim Tutur meniru jenis tugas resmi
  * Instituto Cervantes, bukan salinan soal resmi.
@@ -592,12 +593,307 @@ const oral3: Question[] = [
     ENC, { passage: "ENCUESTA: La vivienda del futuro\n¿Dónde le gustaría vivir dentro de diez años?\n- En una ciudad mediana: 31 %\n- En una gran ciudad: 28 %\n- En un pueblo: 26 %\n- En otro país: 15 %\n¿Qué es lo más importante al elegir una vivienda?\n- El precio: 61 %\n- La cercanía al trabajo: 17 %\n- Las zonas verdes cercanas: 12 %\n- El tamaño: 10 %" }),
 ];
 
+// =====================================================================
+// Tambahan: setiap tugas objektif minimal 15 soal dan 5 per tahap
+// =====================================================================
+
+const GR = "Gramática";
+const LX = "Léxico";
+const CN = "Conectores";
+
+// ---------- Lectura Tarea 1 ----------
+
+const SEMILLAS =
+  "BIBLIOTECAS QUE PRESTAN SEMILLAS\n\nEn la biblioteca municipal de un pequeño pueblo de Teruel, junto a las novelas y los cómics, hay un viejo mueble de farmacia lleno de cajoncitos. En lugar de medicamentos, guardan sobres de papel con semillas de tomate, judías, calabaza o lechuga. Cualquier vecino puede llevarse los sobres que quiera sin pagar nada; solo se le pide una cosa: que, al final de la temporada, deje algunas plantas sin cosechar para que produzcan semillas y devuelva una parte a la biblioteca.\nLa idea fue de Remedios Gil, bibliotecaria del pueblo desde hace veinte años. «Me di cuenta de que en las huertas de los mayores había variedades que no se encuentran en ninguna tienda, como un tomate rosado que solo se cultivaba aquí. Cuando esas personas ya no estuvieran, las semillas desaparecerían con ellas», explica.\nEl proyecto no ha estado libre de dificultades. El primer año, muchos vecinos se llevaron semillas, pero pocos las devolvieron, en parte porque no sabían cómo guardarlas. Desde entonces, la biblioteca organiza cada otoño un taller en el que los hortelanos más veteranos enseñan a secarlas y conservarlas. Para Remedios, ese encuentro entre generaciones se ha convertido en lo mejor de la iniciativa: «Los mayores, que a veces se sentían olvidados, ahora son los expertos a los que todo el mundo consulta».";
+
+const OLVIDO =
+  "ELOGIO DEL OLVIDO\n\nSolemos hablar de la memoria como de un almacén: cuanto más guarda, mejor funciona, y cada olvido sería una pequeña avería. Esta imagen, tan intuitiva, choca sin embargo con lo que la neurociencia viene observando desde hace tiempo. Olvidar no es solo un fallo inevitable del cerebro, sino también, en buena medida, una de sus tareas.\nPiénsese en el caso, citado a menudo en los manuales de psicología, de un periodista ruso que, en la primera mitad del siglo XX, era capaz de recordar listas interminables de números años después de haberlas oído. Lejos de suponerle una ventaja, aquella memoria prodigiosa le complicaba la vida: le costaba entender las metáforas, porque cada palabra le evocaba imágenes concretas que se superponían, y tenía dificultades para reconocer un rostro si su expresión cambiaba. Recordarlo todo le impedía, paradójicamente, abstraer, es decir, quedarse con lo esencial.\nLos investigadores sostienen hoy que el cerebro elimina de manera activa buena parte de la información que recibe, y que lo hace de forma selectiva: tiende a conservar lo que se repite o lo que tiene carga emocional, y a desechar los detalles que no parecen relevantes. Gracias a ello podemos generalizar —saber qué es un perro aunque cada perro sea distinto— y adaptarnos cuando las circunstancias cambian. Un recuerdo que no se actualiza puede convertirse en un estorbo: quien recuerda con precisión el camino a su antigua oficina, pero no el de la nueva, no ha ganado nada.\nNada de esto significa que todo olvido sea saludable. Hay pérdidas de memoria que son síntoma de enfermedad y que exigen atención médica. Pero quizá convendría revisar la angustia con que vivimos los pequeños despistes cotidianos. No recordar dónde aparcamos hace una semana puede ser, sencillamente, la prueba de que el cerebro ha decidido que ese dato ya no merecía ocupar espacio.";
+
+const lectura1Extra: Question[] = [
+  ...choose(L1, 1, { passage: SEMILLAS }, [
+    ["¿Qué se pide a los vecinos que se llevan semillas?", ["Que devuelvan a la biblioteca parte de las semillas de sus plantas.", "Que paguen una pequeña cantidad por cada sobre.", "Que cultiven solo las variedades antiguas del pueblo."], "Syaratnya hanya satu: membiarkan beberapa tanaman menghasilkan biji lalu «devuelva una parte a la biblioteca». Teks justru menyebut «sin pagar nada»."],
+    ["¿Por qué tuvo la idea Remedios Gil?", ["Para que no se perdieran variedades que solo existían en el pueblo.", "Porque las semillas de las tiendas eran demasiado caras.", "Porque la biblioteca tenía pocos lectores."], "Ia melihat varietas seperti tomat merah muda yang tidak dijual di toko dan takut varietas itu hilang bersama para lansia. Harga benih di toko tidak disebut."],
+    ["¿Qué ha sido lo mejor del proyecto para Remedios?", ["Que los mayores se hayan convertido en personas a las que se consulta.", "Que todos los vecinos devuelvan ya las semillas.", "Que el tomate rosado se venda ahora en las tiendas."], "«Ese encuentro entre generaciones»: para lansia yang dulu merasa terlupakan kini menjadi ahli yang dimintai pendapat. Teks tidak mengatakan semua warga sekarang mengembalikan benih."],
+  ]),
+  ...choose(L1, 3, { passage: OLVIDO }, [
+    ["¿Con qué fin menciona el autor el caso del periodista ruso?", ["Para mostrar que recordarlo todo puede dificultar el pensamiento.", "Para demostrar que la memoria se puede entrenar con listas de números.", "Para explicar por qué olvidamos las caras de los desconocidos."], "Ingatan luar biasanya justru menyulitkan: ia sulit memahami metafora dan «le impedía… abstraer». Teks tidak membahas cara melatih ingatan."],
+    ["Según los investigadores, el cerebro…", ["decide en parte qué información conserva y cuál elimina.", "conserva sobre todo los detalles más precisos.", "olvida la información de manera completamente aleatoria."], "Otak menghapus informasi «de forma selectiva»: menyimpan yang berulang atau emosional, membuang detail yang tampak tidak penting. Jadi bukan acak, dan detail justru yang dibuang."],
+    ["¿Qué actitud propone el autor ante los pequeños despistes?", ["Vivirlos con menos preocupación.", "Consultar al médico ante cualquier olvido.", "Entrenar la memoria para evitarlos."], "«Convendría revisar la angustia con que vivimos los pequeños despistes». Dokter hanya disebut untuk kehilangan ingatan yang merupakan gejala penyakit, bukan untuk setiap lupa."],
+  ]),
+];
+
+// ---------- Lectura Tarea 2 ----------
+
+const PRIMER_TRABAJO =
+  "MI PRIMER TRABAJO\n\nA. SERGIO\nMi primer trabajo fue de repartidor de pizzas, a los dieciocho años. Lo encontré yo solo, mirando los anuncios del tablón de la universidad. Ganaba poco y acababa a la una de la madrugada, pero aprendí a conocer la ciudad calle por calle. Aguanté dos años, hasta que terminé la carrera.\n\nB. PAULA\nEmpecé como dependienta en la tienda de ropa de una amiga de mi madre, que me contrató porque mi madre le habló muy bien de mí. Yo no tenía ninguna experiencia y el primer día me equivoqué tantas veces con la caja que quería que me tragara la tierra. Con el tiempo le cogí el gusto a la venta y hoy tengo mi propia tienda.\n\nC. DIEGO\nTrabajé un verano en la cocina de un hotel de la costa. Me habían prometido ocho horas diarias, pero en realidad hacía doce y nadie me pagaba las horas extra. A las tres semanas me harté y me marché. Aun así, no me arrepiento: allí descubrí que me encantaba cocinar y al año siguiente me matriculé en una escuela de hostelería.\n\nD. CELIA\nA los dieciséis años empecé a dar clases particulares de matemáticas a los hijos de los vecinos. Lo hacía en la mesa de la cocina de mi casa, y con lo que ganaba me pagué el carné de conducir. Todavía hoy me escriben algunos de aquellos alumnos para contarme cómo les va.";
+const PRIMER_OPTS = ["A. Sergio", "B. Paula", "C. Diego", "D. Celia"];
+
+const PERROS =
+  "PERROS EN LA OFICINA: ¿SÍ O NO?\n\nA. MARINA GÓMEZ, responsable de recursos humanos\nDesde que permitimos venir con perro, la gente hace más pausas cortas para sacarlo a pasear y, lejos de perder tiempo, vuelve más despejada. Pusimos tres normas claras: el perro tiene que estar vacunado, no puede entrar en la sala de reuniones y, si molesta, su dueño se lo lleva a casa.\n\nB. PABLO REY, programador\nMe encantan los animales, pero tengo alergia al pelo de perro. Desde que llegaron los perros a la oficina estornudo todo el día y he tenido que pedir que me cambien a la planta de arriba. Lo peor es que ahora trabajo lejos de mi equipo.\n\nC. LUCÍA FERRER, veterinaria\nPara muchos perros, pasar ocho horas en un espacio lleno de gente y de ruido no es ningún regalo. Antes de llevarlo a la oficina, conviene preguntarse si de verdad lo hacemos por el animal o por nosotros. Un perro tranquilo y sociable puede adaptarse bien; uno miedoso lo pasará mal.\n\nD. ANDRÉS LUQUE, director de una pequeña agencia\nEn mi empresa lo planteamos el año pasado y lo sometimos a votación. Salió que no por un solo voto, y lo respetamos. Creo que es la única forma justa de hacerlo: una medida así afecta a todos y no puede imponerla la dirección.";
+const PERROS_OPTS = ["A. Marina Gómez", "B. Pablo Rey", "C. Lucía Ferrer", "D. Andrés Luque"];
+
+const MUSEOS =
+  "MUSEOS PEQUEÑOS QUE MERECEN UN DESVÍO\n\nA. Museo del Juguete Antiguo, en un pueblo de Soria\nQuien entre esperando una colección simpática para enseñar a los niños se llevará una sorpresa: a través de muñecas, trenes de hojalata y juegos de mesa, el museo cuenta cómo ha cambiado la infancia en España a lo largo de un siglo. Los paneles, muy bien escritos, explican qué juguetes recibían los niños según su clase social o si eran niños o niñas. Una visita que da mucho más que pensar de lo que su tema promete.\n\nB. Museo de la Radio, en una antigua fábrica textil\nLa colección es extraordinaria: más de trescientos aparatos, algunos muy difíciles de encontrar, reunidos durante cuarenta años por un ingeniero jubilado. Lástima que se amontonen en dos salas estrechas y mal iluminadas, sin apenas espacio para moverse ni carteles que expliquen qué estamos viendo. Unas piezas así merecerían otro edificio.\n\nC. Museo del Agua, junto al embalse\nPantallas táctiles, juegos interactivos, una sala que simula una tormenta... El museo lo ha apostado todo a la tecnología, y los niños salen encantados. Los adultos, en cambio, echarán de menos algo más de contenido: tras dos horas de luces y sonidos, uno sabe poco más sobre el agua que al entrar.\n\nD. Museo Etnográfico, en un valle del Pirineo\nLo mejor del museo no son sus objetos, que son los habituales en este tipo de centros —herramientas del campo, trajes tradicionales, una cocina reconstruida—, sino sus guías. Son vecinos del valle que cuentan, con humor y sin prisa, cómo vivían sus abuelos. Conviene reservar, porque solo hay dos visitas al día.";
+const MUSEOS_OPTS = ["A. Museo del Juguete", "B. Museo de la Radio", "C. Museo del Agua", "D. Museo Etnográfico"];
+
+const lectura2Extra: Question[] = [
+  pick(L2, 1, { passage: PRIMER_TRABAJO }, WHICH("Consiguió el puesto gracias a la recomendación de un familiar."), PRIMER_OPTS, 1, "Paula diterima karena ibunya «le habló muy bien de mí» kepada pemilik toko. Sergio justru mencari sendiri lewat papan pengumuman."),
+  pick(L2, 1, { passage: PRIMER_TRABAJO }, WHICH("Dejó el trabajo poco tiempo después de empezar."), PRIMER_OPTS, 2, "Diego keluar setelah tiga minggu («A las tres semanas me harté y me marché»). Sergio bertahan dua tahun."),
+  pick(L2, 2, { passage: PERROS }, WHICH("Cuenta que la medida le ha causado un problema de salud."), PERROS_OPTS, 1, "Pablo alergi bulu anjing dan bersin sepanjang hari. Lucía membahas kesejahteraan anjing, bukan kesehatan manusia."),
+  pick(L2, 2, { passage: PERROS }, WHICH("Opina que una decisión así deben tomarla todos los empleados."), PERROS_OPTS, 3, "Andrés melakukan pemungutan suara dan menyebutnya «la única forma justa»; aturan tidak boleh dipaksakan direksi. Marina hanya menjelaskan aturan yang sudah dibuat."),
+  pick(L2, 3, { passage: MUSEOS }, WHICH("Plantea cuestiones más serias de lo que su tema hace esperar."), MUSEOS_OPTS, 0, "Museum mainan itu membahas perubahan masa kanak-kanak, kelas sosial, dan perbedaan anak laki-laki dan perempuan: «da mucho más que pensar de lo que su tema promete». Museum Etnografi bagus berkat pemandunya, bukan karena temanya ternyata lebih serius."),
+  pick(L2, 3, { passage: MUSEOS }, WHICH("El espacio no está a la altura de lo que se expone."), MUSEOS_OPTS, 1, "Koleksi radio luar biasa, tetapi ruangannya sempit dan gelap: «Unas piezas así merecerían otro edificio». Museum Air dikritik karena isinya dangkal, bukan karena ruangannya."),
+];
+
+// ---------- Lectura Tarea 3 ----------
+
+const HUMANAS =
+  "BIBLIOTECAS HUMANAS\n\nEn una biblioteca humana no se prestan libros, sino personas. Los «libros» son voluntarios que han vivido experiencias poco comunes o que pertenecen a grupos que a menudo sufren prejuicios: un antiguo preso, una mujer que se quedó ciega de adulta, un refugiado, una bombera. (1) ______. Durante unos treinta minutos, el lector puede hacerle todas las preguntas que quiera, incluso las que nunca se atrevería a plantear en otro lugar.\nLa iniciativa nació en Copenhague en el año 2000 y hoy se organiza en muchos países, a menudo en bibliotecas públicas, universidades o festivales. (2) ______. Muchos lectores reconocen que se acercaron por simple curiosidad y salieron con una idea muy distinta de la que tenían.";
+const HUMANAS_FR = [
+  "Por eso, las bibliotecas tradicionales han dejado de prestar libros.",
+  "Su objetivo es sencillo: combatir los estereotipos a través de la conversación.",
+  "Sin embargo, los voluntarios no pueden contestar a preguntas personales.",
+  "Quien quiere «leer» a uno de ellos lo elige en un catálogo y se sienta a hablar con él.",
+  "Los libros más solicitados se pueden comprar al final de la sesión.",
+];
+
+const MERCADOS =
+  "MERCADOS QUE SE REINVENTAN\n\nDurante décadas, los mercados municipales fueron el lugar donde se hacía la compra diaria en España. Con la llegada de los supermercados y de las jornadas de trabajo más largas, muchos empezaron a perder clientes y algunos puestos cerraron para siempre. (1) ______. En varias ciudades, los ayuntamientos han decidido renovar los edificios, ampliar los horarios y permitir que algunos puestos ofrezcan comida para tomar allí mismo.\nEl cambio ha atraído a un público nuevo, sobre todo joven, que va al mercado tanto a comprar como a tomar algo con los amigos. Los comerciantes de toda la vida, sin embargo, no lo ven todo con buenos ojos. (2) ______. Algunos temen que, si la tendencia continúa, el mercado acabe pareciéndose más a un centro de ocio que a un lugar donde comprar la fruta y el pescado.";
+const MERCADOS_FR = [
+  "Gracias a ello, los comerciantes tradicionales han duplicado sus ventas.",
+  "Su futuro parecía decidido, pero en los últimos años la situación ha empezado a cambiar.",
+  "Por eso, los ayuntamientos han prohibido la venta de comida preparada.",
+  "Se quejan de que los bares ocupan cada vez más espacio y de que el alquiler de los puestos ha subido.",
+  "Los jóvenes, de hecho, prefieren hacer la compra por internet.",
+];
+
+const ESTRELLAS =
+  "VIVIR PENDIENTES DE LAS ESTRELLAS\n\nAntes de elegir un restaurante, un fontanero o incluso un médico, consultamos lo que otros han escrito sobre él en internet. Las valoraciones prometían democratizar la información: ya no dependeríamos del juicio de un crítico profesional, sino de la experiencia acumulada de miles de usuarios. (1) ______. Diversos análisis han mostrado que las puntuaciones tienden a concentrarse en los extremos, porque quien queda razonablemente satisfecho rara vez se molesta en escribir, mientras que quien está encantado o furioso sí lo hace.\nA ello se suma un efecto menos visible sobre quienes son evaluados. Un conductor o un repartidor cuya media baja de cierta cifra puede quedarse sin trabajo en la plataforma, de modo que una sola mala noche puede tener consecuencias desproporcionadas. (2) ______. El resultado es una amabilidad algo forzada, en la que el cliente ya no sabe si le sonríen por cortesía o por miedo a una estrella de menos.";
+const ESTRELLAS_FR = [
+  "No es extraño, por tanto, que muchos trabajadores vivan pendientes de agradar a toda costa.",
+  "De hecho, la mayoría de los usuarios escribe una reseña después de cada compra.",
+  "Por eso, los críticos profesionales han desaparecido por completo.",
+  "La realidad, sin embargo, ha resultado bastante más complicada.",
+  "Afortunadamente, las plataformas no tienen en cuenta las valoraciones de sus trabajadores.",
+];
+
+const lectura3Extra: Question[] = [
+  pick(L3, 1, { passage: HUMANAS }, FRAG(1), HUMANAS_FR, 3, "Fragmen ini menjelaskan cara «meminjam» seorang relawan, sehingga kalimat berikutnya («el lector puede hacerle…») punya rujukan. Fragmen tentang relawan yang tidak boleh ditanya hal pribadi bertentangan dengan «todas las preguntas que quiera»."),
+  pick(L3, 1, { passage: HUMANAS }, FRAG(2), HUMANAS_FR, 1, "«Su objetivo» merujuk pada inisiatif yang baru disebut, dan tujuan melawan stereotip menjelaskan mengapa pembaca pulang dengan pandangan berbeda."),
+  pick(L3, 2, { passage: MERCADOS }, FRAG(1), MERCADOS_FR, 1, "Setelah kemunduran pasar, «pero… la situación ha empezado a cambiar» membuka paragraf tentang renovasi oleh pemerintah kota. Fragmen tentang anak muda yang belanja daring bertentangan dengan «público nuevo, sobre todo joven»."),
+  pick(L3, 2, { passage: MERCADOS }, FRAG(2), MERCADOS_FR, 3, "Keluhan tentang bar dan sewa kios menjelaskan mengapa pedagang lama «no lo ven todo con buenos ojos». Fragmen tentang penjualan yang naik dua kali lipat tidak cocok dengan nada keluhan itu."),
+  pick(L3, 3, { passage: ESTRELLAS }, FRAG(1), ESTRELLAS_FR, 3, "Janji demokratisasi informasi dibantah oleh «La realidad, sin embargo…», lalu dibuktikan dengan data penilaian yang terkumpul di ekstrem. Fragmen «la mayoría… escribe una reseña después de cada compra» bertentangan dengan «rara vez se molesta en escribir»."),
+  pick(L3, 3, { passage: ESTRELLAS }, FRAG(2), ESTRELLAS_FR, 0, "«Por tanto» menarik kesimpulan dari risiko kehilangan pekerjaan, dan sikap «agradar a toda costa» itulah yang menghasilkan «amabilidad algo forzada». Fragmen bahwa platform tidak memakai penilaian bertentangan dengan kalimat sebelumnya."),
+];
+
+// ---------- Lectura Tarea 4 ----------
+
+const lectura4Extra: Question[] = [
+  gap({
+    task: L4, level: 1, prompt: GAP_ASK,
+    text: "Querida Marta:\n¡Cuánto tiempo sin [0] noticias tuyas! Espero que [1] bien tú y toda tu familia. Te escribo porque el mes que viene voy a Sevilla por trabajo y me encantaría que [2] un café juntas.",
+    gaps: [["tener", "tenido", "tengo"], ["estéis", "estáis", "estaréis"], ["tomáramos", "tomamos", "tomaremos"]],
+    explain: "Sin + infinitivo: «sin tener». Esperar que (berharap) + subjuntivo: «estéis». Me encantaría que (condicional) diikuti imperfecto de subjuntivo: «tomáramos»; «tomamos» (indicativo) tidak dipakai setelah encantar que.",
+  }),
+  gap({
+    task: L4, level: 1, prompt: GAP_ASK,
+    text: "El sábado pasado fuimos a ver una exposición de Sorolla. Había tanta gente [0] tuvimos que esperar casi una hora para entrar. Aun así, mereció la pena, sobre todo por la sala [1] estaban los cuadros de playas. Si [2] tiempo, te recomiendo que vayas antes de que la cierren.",
+    gaps: [["que", "como", "porque"], ["donde", "que", "cual"], ["tienes", "tuvieras", "tendrás"]],
+    explain: "Tanto/tanta + kata benda + que menyatakan akibat: «tanta gente que». Untuk tempat dipakai «donde»; «que» saja memerlukan preposisi (la sala en la que). Si + presente untuk syarat nyata karena kalimat utamanya presente (te recomiendo); «tuvieras» menuntut condicional (te recomendaría).",
+  }),
+  gap({
+    task: L4, level: 3, prompt: GAP_ASK,
+    text: "Lamentamos comunicarle que su solicitud no ha podido ser atendida, [0] que la documentación se presentó fuera de plazo. En caso de que [1] presentar una reclamación, deberá hacerlo por escrito en un plazo de diez días hábiles. Le rogamos que, en lo sucesivo, [2] especial atención a las fechas indicadas en la convocatoria.",
+    gaps: [["dado", "debido", "pese"], ["desee", "desea", "deseará"], ["preste", "presta", "prestará"]],
+    explain: "«Dado que» = karena (formal). «Debido» dan «pese» memerlukan «a que» (debido a que, pese a que). En caso de que selalu + subjuntivo: «desee». Rogar que (memohon) + subjuntivo: «preste».",
+  }),
+  gap({
+    task: L4, level: 3, prompt: GAP_ASK,
+    text: "No es que el proyecto me [0] mal; lo que pasa es que, tal y como está planteado, dudo que [1] a tiempo. De haberlo sabido desde el principio, [2] pedido más personal.",
+    gaps: [["parezca", "parece", "parecerá"], ["lleguemos", "llegamos", "llegaremos"], ["habríamos", "hubimos", "habremos"]],
+    explain: "«No es que» untuk menolak suatu alasan selalu + subjuntivo: «me parezca». Dudar que + subjuntivo: «lleguemos». «De haberlo sabido» setara dengan «si lo hubiéramos sabido», jadi kalimat utamanya condicional compuesto: «habríamos pedido».",
+  }),
+];
+
+// ---------- Auditiva Tarea 1 ----------
+
+const auditiva1Extra: Question[] = [
+  ...choose(A1, 1, { audio: "Mujer: Perdona, ¿sabes si la farmacia de la esquina abre los domingos? Hombre: Solo por la mañana, hasta las dos. Si la necesitas por la tarde, la de guardia es la que está al lado del hospital. Mujer: Vale, entonces voy ahora mismo." }, [
+    ["¿Qué dice el hombre de la farmacia de la esquina?", ["Que el domingo cierra a las dos.", "Que hoy es la farmacia de guardia.", "Que está al lado del hospital."], "Apotek di sudut buka hari Minggu «solo por la mañana, hasta las dos». Apotek jaga yang dekat rumah sakit adalah apotek lain."],
+  ]),
+  ...choose(A1, 1, { audio: "Hombre: ¿Has visto mis gafas? Las dejé en la mesa del salón. Mujer: Las he guardado en el cajón de la entrada, que el niño estaba jugando con ellas. Hombre: Ah, menos mal. Pensaba que las había perdido." }, [
+    ["¿Dónde están las gafas?", ["En un cajón de la entrada.", "En la mesa del salón.", "Las tiene el niño."], "Si wanita sudah menyimpannya «en el cajón de la entrada». Meja ruang tamu adalah tempat si pria meninggalkannya sebelumnya, dan si anak tadi hanya memainkannya."],
+  ]),
+  ...choose(A1, 3, { audio: "Mujer: ¿Firmaste por fin el contrato del piso? Hombre: Estuve a punto, pero al leer la letra pequeña vi que el propietario podía subir el alquiler cuando quisiera. Le he pedido que quite esa cláusula y me ha dicho que lo consultará con su abogado. Mujer: Haces bien. Más vale perder unos días que llevarte un disgusto." }, [
+    ["¿En qué situación está el contrato?", ["El hombre no lo ha firmado y espera la respuesta del propietario.", "El hombre lo firmó sin leer todas las condiciones.", "El propietario se ha negado a cambiar la cláusula."], "«Estuve a punto» berarti hampir, jadi belum menandatangani. Pemilik belum menolak; ia akan berkonsultasi dulu dengan pengacaranya."],
+  ]),
+  ...choose(A1, 3, { audio: "Hombre: Al final, ¿te vas a presentar a presidenta de la asociación? Mujer: Me lo han propuesto varias veces y, la verdad, me halaga. Pero este año mi madre está enferma y no podría dedicarle el tiempo que requiere. Si las cosas mejoran, el año que viene ya veremos. Hombre: Es una pena, serías una presidenta estupenda." }, [
+    ["¿Qué decide la mujer?", ["No presentarse este año, aunque no lo descarta más adelante.", "Presentarse aunque tenga poco tiempo.", "No volver a participar nunca en la asociación."], "Tahun ini ia menolak karena ibunya sakit, tetapi «el año que viene ya veremos» berarti kemungkinan itu masih terbuka. Tidak ada keputusan untuk berhenti selamanya."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 2 ----------
+
+const MUDANZA =
+  "Mujer: Javier, ¿me ayudas el sábado con la mudanza? Hombre: Claro. ¿A qué hora empezamos? Mujer: A las nueve. He alquilado una furgoneta, pero no me atrevo a conducirla. Hombre: Tranquila, la conduzco yo. ¿Y quién más viene? Mujer: Mi hermana, pero llegará más tarde porque trabaja por la mañana. Hombre: Pues yo llevo cajas, que en el trabajo nos sobran muchas. Mujer: Genial. Y luego os invito a comer a todos.";
+
+const GIMNASIO =
+  "Hombre: Sara, ¿sigues yendo al gimnasio de la calle Mayor? Mujer: Me di de baja el mes pasado. Subieron la cuota diez euros y, encima, siempre estaba lleno. Ahora salgo a correr por el parque con un grupo del barrio. Hombre: ¿Y no te cuesta motivarte? Mujer: Por eso precisamente voy con el grupo. Si no, me quedaría en el sofá. Hombre: Yo llevo meses diciendo que voy a empezar a hacer ejercicio y nada. Mujer: Pues vente el jueves, salimos a las siete y media. Hombre: Vale, pero si llueve no me esperéis.";
+
+const COMPRAR_PISO =
+  "Mujer: Ramón, ¿has leído el correo del casero? Quiere vender el piso y nos ofrece comprarlo antes que a nadie. Hombre: Sí, lo vi anoche. El precio no está mal para la zona, pero tendríamos que pedir una hipoteca a treinta años. Mujer: A mí eso no me asusta tanto. Al fin y al cabo, lo que pagamos de alquiler es casi lo mismo que pagaríamos al banco cada mes. Hombre: Ya, pero el edificio tiene cincuenta años y habría que cambiar toda la instalación eléctrica. Antes de decidir nada, quiero que lo vea un técnico. Mujer: Me parece bien, aunque no esperemos demasiado, que el casero tendrá otros interesados. Hombre: Mañana llamo a mi primo, que es arquitecto.";
+
+const auditiva2Extra: Question[] = [
+  pick(A2, 1, { audio: MUDANZA }, WHO_SAYS("Conducirá la furgoneta."), WHO_OPTS, 1, "Si wanita tidak berani menyetir, lalu Javier berkata «la conduzco yo»."),
+  pick(A2, 1, { audio: MUDANZA }, WHO_SAYS("Va a invitar a comer a quienes ayuden."), WHO_OPTS, 0, "Si wanita: «luego os invito a comer a todos». Javier menyumbang kardus, bukan makanan."),
+  pick(A2, 2, { audio: GIMNASIO }, WHO_SAYS("Lleva tiempo sin cumplir un propósito."), WHO_OPTS, 1, "Si pria: «llevo meses diciendo que voy a empezar a hacer ejercicio y nada». Sara justru sudah rutin berlari."),
+  pick(A2, 2, { audio: GIMNASIO }, WHO_SAYS("Se queja de que el parque está siempre lleno."), WHO_OPTS, 2, "Yang selalu penuh adalah gym, bukan taman. Tidak ada yang mengeluhkan taman."),
+  pick(A2, 3, { audio: COMPRAR_PISO }, WHO_SAYS("Cree que el gasto mensual apenas cambiaría."), WHO_OPTS, 0, "Si wanita: sewa yang mereka bayar «es casi lo mismo que pagaríamos al banco cada mes». Ramón lebih khawatir soal kondisi gedung."),
+  pick(A2, 3, { audio: COMPRAR_PISO }, WHO_SAYS("Ya ha encargado a un técnico que revise el edificio."), WHO_OPTS, 2, "Ramón baru ingin gedung diperiksa dan akan menelepon sepupunya besok («Mañana llamo»). Belum ada yang memesan pemeriksaan."),
+];
+
+// ---------- Auditiva Tarea 3 ----------
+
+const BICIS =
+  "Periodista: Hoy hablamos con Tomás Ruiz, que hace dos años abrió una tienda de bicicletas de segunda mano en Valladolid. Tomás, ¿de dónde salió la idea? Mecánico: Yo trabajaba en un taller de coches y los fines de semana arreglaba bicis viejas para mis amigos. Un día me di cuenta de que disfrutaba mucho más con eso que con mi trabajo. Periodista: ¿Quiénes son sus clientes? Mecánico: Sobre todo estudiantes, que buscan algo barato para moverse por la ciudad. Pero también vienen muchos jubilados que quieren volver a montar después de años. Periodista: ¿Y de dónde saca las bicicletas? Mecánico: Algunas me las venden particulares, pero la mayoría me las da el ayuntamiento. Son bicis abandonadas en la calle que nadie ha reclamado en varios meses.";
+
+const DOBLAJE =
+  "Periodista: Nos acompaña Leire Andrade, actriz de doblaje desde hace veinte años. Leire, ¿cómo ha cambiado tu profesión? Actriz: Muchísimo. Antes grabábamos en el estudio todos juntos, como en una obra de teatro, y nos dábamos la réplica. Ahora cada uno graba su parte por separado, a veces sin saber siquiera quién pone la voz al otro personaje. Se trabaja más rápido, pero se pierde algo de emoción. Periodista: Cada vez más gente ve las series en versión original. ¿Te preocupa? Actriz: No especialmente. Siempre habrá quien prefiera el doblaje, como las personas mayores o quienes ven la tele mientras hacen otra cosa. Lo que sí me preocupa son las voces sintéticas. Algunas empresas ya las usan para documentales, y no es fácil competir con alguien que no cobra. Periodista: ¿Qué le dirías a alguien que quiere dedicarse a esto? Actriz: Que no basta con tener una voz bonita. Hay que formarse como actor, porque doblar es interpretar.";
+
+const RUIDO =
+  "Periodista: Hablamos con el ingeniero acústico Daniel Ferrer sobre el ruido en las ciudades. Daniel, ¿somos conscientes del problema? Acústico: Lo somos a medias. Nos quejamos de la obra del vecino o de la moto que pasa de madrugada, pero apenas prestamos atención al ruido de fondo, el del tráfico constante, que es el que de verdad nos perjudica porque no cesa nunca. El oído se acostumbra, el organismo no. Periodista: ¿A qué se refiere? Acústico: A que, aunque dejemos de notarlo, el cuerpo sigue reaccionando. Dormimos peor sin llegar a despertarnos, y eso, mantenido durante años, se ha relacionado con problemas cardiovasculares. Periodista: ¿Qué soluciones propone? Acústico: Las ventanas aislantes alivian, pero en verano la gente las abre y el problema vuelve. Yo empezaría por reducir la velocidad en la ciudad y cambiar el tipo de asfalto. No suena tan espectacular como una gran obra, pero da resultados enseguida.";
+
+const auditiva3Extra: Question[] = [
+  ...choose(A3, 1, { audio: BICIS }, [
+    ["¿Por qué decidió Tomás abrir la tienda?", ["Porque disfrutaba más arreglando bicicletas que con su trabajo en el taller.", "Porque cerró el taller de coches donde trabajaba.", "Porque sus amigos le pidieron que lo hiciera."], "Ia sadar «disfrutaba mucho más con eso que con mi trabajo». Bengkel mobilnya tidak disebut tutup."],
+    ["¿De dónde proceden la mayoría de sus bicicletas?", ["Del ayuntamiento, que se las da tras recogerlas abandonadas.", "De particulares que se las venden.", "De estudiantes que terminan la carrera."], "«La mayoría me las da el ayuntamiento»: sepeda telantar yang tidak diklaim. Penjual perorangan hanya «algunas»."],
+  ]),
+  ...choose(A3, 2, { audio: DOBLAJE }, [
+    ["Según Leire, ¿qué ha cambiado en la forma de trabajar?", ["Que los actores ya no graban juntos.", "Que ahora se graba más despacio que antes.", "Que se han dejado de doblar las series."], "Dulu semua merekam bersama, «ahora cada uno graba su parte por separado». Pekerjaan justru lebih cepat («se trabaja más rápido»)."],
+    ["¿Qué es lo que más preocupa a Leire?", ["Que se utilicen voces creadas artificialmente.", "Que el público prefiera la versión original.", "Que las personas mayores dejen de ver la televisión."], "Versi asli «no especialmente» mengkhawatirkannya; yang ia cemaskan «las voces sintéticas» karena sulit bersaing dengan yang tidak dibayar."],
+  ]),
+  ...choose(A3, 3, { audio: RUIDO }, [
+    ["Según Daniel, ¿qué ruido resulta más perjudicial?", ["El del tráfico continuo, al que apenas prestamos atención.", "El de las motos que pasan de madrugada.", "El de las obras de los vecinos."], "Kebisingan yang dikeluhkan orang (motor, renovasi) bukan yang paling berbahaya; yang merugikan adalah «el del tráfico constante… porque no cesa nunca»."],
+    ["¿Qué quiere decir con «el oído se acostumbra, el organismo no»?", ["Que el ruido nos afecta aunque ya no lo notemos.", "Que el oído pierde capacidad con los años.", "Que es imposible dormir en una ciudad ruidosa."], "Ia menjelaskannya sendiri: «aunque dejemos de notarlo, el cuerpo sigue reaccionando». Kita tetap tidur, hanya kualitasnya lebih buruk."],
+    ["¿Qué opina Daniel de las ventanas aislantes?", ["Que su efecto es limitado porque no siempre están cerradas.", "Que son la solución más rápida y barata.", "Que deberían ser obligatorias en todos los edificios."], "Jendela kedap suara «alivian, pero en verano la gente las abre». Solusi cepat menurutnya justru batas kecepatan dan jenis aspal."],
+  ]),
+];
+
+// ---------- Auditiva Tarea 4 ----------
+
+const MUDANZAS = ["Se mudó por motivos de trabajo.", "Echa de menos a sus antiguos vecinos.", "Tuvo problemas con la empresa de mudanzas.", "Ahora vive más cerca de su familia.", "Compró la casa sin haberla visto.", "Ahora vive en una casa más pequeña."];
+const IDIOMAS = ["Aprendió el idioma gracias a la música.", "Abandonó el idioma y lo retomó años después.", "Usa el idioma a diario en su trabajo.", "Aprendió el idioma por amor.", "Le resulta más fácil escribir que hablar.", "Estudió el idioma por obligación."];
+const NEGOCIOS = ["Su negocio fracasó, pero no se arrepiente de haberlo intentado.", "Empezó su negocio sin pedir dinero a nadie.", "Su socio acabó siendo un problema.", "Triunfó con una idea que al principio nadie apoyaba.", "Abrió su negocio en el lugar donde nació.", "Ha decidido vender su empresa."];
+
+const auditiva4Extra: Question[] = [
+  pick(A4, 1, { audio: "Cuando nos mudamos a Granada, contratamos a una empresa que nos había recomendado un amigo. Pues bien, llegaron con tres horas de retraso, rompieron dos cajas de platos y, encima, se dejaron el colchón en Madrid. Tardamos una semana en recuperarlo." }, STMT("Nerea"), MUDANZAS, 2, "Perusahaan pindahan datang terlambat, memecahkan piring, dan meninggalkan kasur. Alasan pindah ke Granada tidak disebut."),
+  pick(A4, 1, { audio: "Durante años vivimos en un piso enorme a las afueras, pero los niños ya se han ido de casa y nos sobraba espacio por todas partes. Así que lo vendimos y ahora tenemos un apartamento de dos habitaciones en el centro. Mi mujer estaba preocupada, pero lo cierto es que no echamos nada de menos." }, STMT("Alberto"), MUDANZAS, 5, "Dari flat besar ke apartemen dua kamar: rumahnya kini lebih kecil. «No echamos nada de menos», jadi ia tidak merindukan tetangga lama."),
+  pick(A4, 2, { audio: "Elegí alemán como optativa en el instituto, pero lo dejé al cabo de un curso porque me parecía imposible. Mucho después, cuando mi hija empezó a estudiarlo en el colegio, decidí volver a intentarlo para poder ayudarla con los deberes. Para mi sorpresa, me acordaba de bastante más de lo que creía." }, STMT("Héctor"), IDIOMAS, 1, "Ia berhenti setelah setahun lalu belajar lagi bertahun-tahun kemudian demi putrinya. Bahasa Jerman dulu mata pelajaran pilihan (optativa), jadi bukan karena kewajiban."),
+  pick(A4, 2, { audio: "Llevo diez años estudiando italiano por mi cuenta, y leo novelas y escribo correos larguísimos a mis amigos de Roma sin ningún problema. Pero en cuanto tengo que hablar, aunque sea por teléfono, me bloqueo y no encuentro las palabras. Dicen que es cuestión de práctica, pero a mí me sigue costando." }, STMT("Yolanda"), IDIOMAS, 4, "Membaca dan menulis lancar, tetapi berbicara membuatnya «me bloqueo». Ia belajar sendiri; pekerjaan sama sekali tidak disebut."),
+  pick(A4, 3, { audio: "Durante tres años tuve una librería con cafetería en Zamora. Puse en ella todos mis ahorros y buena parte de los de mis padres. Las cuentas no salieron y tuve que cerrar. Todavía estoy pagando parte de la deuda, pero, si me preguntan si volvería a hacerlo, digo que sí sin dudarlo. Aprendí más en esos tres años que en toda la carrera." }, STMT("Clara"), NEGOCIOS, 0, "Tokonya tutup (gagal), tetapi ia akan mengulanginya «sin dudarlo», jadi tidak menyesal. Ia memakai uang orang tuanya, jadi bukan «sin pedir dinero a nadie»."),
+  pick(A4, 3, { audio: "Cuando les conté a mis amigos que quería vender calcetines con dibujos de cuadros famosos, se rieron de mí. El banco tampoco me concedió el préstamo, así que empecé con lo que tenía ahorrado, desde el salón de mi casa. Hoy vendemos en doce países, pero no olvido lo solo que me sentí al principio." }, STMT("Mateo"), NEGOCIOS, 3, "Teman-temannya menertawakan ide itu dan bank menolak pinjaman, tetapi kini ia menjual di dua belas negara. Ia sempat meminta pinjaman ke bank, jadi pernyataan «sin pedir dinero a nadie» tidak tepat."),
+];
+
+// ---------- Auditiva Tarea 5 ----------
+
+const FERIA =
+  "Buenas tardes. En «Agenda de la semana» les contamos hoy todo lo que necesitan saber sobre la Feria del Libro de la ciudad, que abre sus puertas este viernes en el paseo del río. Este año participan más de sesenta librerías y editoriales, y por primera vez habrá una carpa dedicada exclusivamente al cómic y a la novela gráfica. Las firmas de autores se concentrarán en las tardes del sábado y del domingo, así que, si quieren conseguir la dedicatoria de su escritor favorito, les aconsejamos ir con tiempo, porque suelen formarse largas colas. Para los más pequeños habrá cuentacuentos todas las mañanas a las once, y no es necesario reservar. Una última cosa. Como el paseo estará cortado al tráfico, la organización recomienda llegar en transporte público. El ayuntamiento ha reforzado las líneas de autobús que pasan por el puente.";
+
+const FECHAS =
+  "Hoy, en «Consumo responsable», hablamos de las fechas que aparecen en los envases de los alimentos, porque muchos las confundimos y eso nos lleva a tirar comida que se podría aprovechar. Hay dos fechas distintas. La fecha de caducidad aparece en productos que se estropean con rapidez, como la carne fresca o el pescado, e indica hasta cuándo es seguro consumirlos. Pasado ese día, no deben comerse. La fecha de consumo preferente, en cambio, se refiere a la calidad, no a la seguridad. Unas galletas o un paquete de arroz pueden perder algo de sabor o de textura después de esa fecha, pero, si el envase está cerrado y bien conservado, normalmente pueden consumirse sin riesgo. Algunos supermercados ya venden con descuento los productos cuya fecha de consumo preferente está a punto de pasar. Y un consejo para casa. Coloquen delante en la nevera lo que hay que consumir antes y dejen al fondo lo que acaban de comprar.";
+
+const PLANIFICACION =
+  "En nuestra sección de psicología cotidiana hablamos hoy de un fenómeno que todos conocemos aunque no sepamos su nombre, la llamada falacia de la planificación. Consiste en calcular una y otra vez que una tarea nos llevará menos tiempo del que en realidad necesitamos. Lo curioso es que no se corrige con la experiencia. Alguien que lleva diez años entregando los informes con retraso sigue convencido de que el próximo lo terminará a tiempo. ¿Por qué? Según los psicólogos que describieron el fenómeno a finales de los años setenta, cuando planificamos imaginamos el mejor escenario posible, paso a paso, y dejamos fuera los imprevistos, que, por definición, no sabemos cuáles serán. Además, tendemos a pensar que nuestros retrasos anteriores se debieron a circunstancias excepcionales que no volverán a repetirse. La solución que proponen los expertos no es volverse pesimista, sino cambiar de perspectiva. En lugar de preguntarse cuánto tardaré yo en este proyecto, conviene preguntarse cuánto tardaron otros en proyectos parecidos. Curiosamente, cuando calculamos el tiempo que necesitará otra persona, somos bastante más realistas que cuando se trata de nosotros mismos.";
+
+const auditiva5Extra: Question[] = [
+  ...choose(A5, 1, { audio: FERIA }, [
+    ["¿Qué novedad tiene la feria este año?", ["Un espacio dedicado al cómic.", "Firmas de autores todos los días.", "Cuentacuentos con reserva previa."], "«Por primera vez habrá una carpa dedicada… al cómic». Penandatanganan buku hanya Sabtu dan Minggu sore, dan dongeng tidak perlu reservasi."],
+    ["¿Qué recomienda la organización?", ["Llegar a la feria en transporte público.", "Reservar plaza para los cuentacuentos.", "Aparcar el coche junto al puente."], "Jalan tepi sungai ditutup untuk kendaraan, jadi disarankan transportasi umum; jalur bus yang melewati jembatan ditambah."],
+  ]),
+  ...choose(A5, 2, { audio: FECHAS }, [
+    ["Según el programa, la fecha de consumo preferente…", ["indica hasta cuándo el producto mantiene su mejor calidad.", "señala el último día en que es seguro comer el producto.", "aparece sobre todo en la carne y el pescado."], "Tanggal ini «se refiere a la calidad, no a la seguridad». Batas keamanan adalah fecha de caducidad, yang ada pada daging dan ikan."],
+    ["¿Qué consejo da el programa para casa?", ["Poner delante en la nevera lo que debe consumirse primero.", "Tirar los productos cuya fecha de consumo preferente ha pasado.", "Comprar solo productos con descuento."], "«Coloquen delante en la nevera lo que hay que consumir antes». Program justru menjelaskan bahwa produk lewat tanggal consumo preferente biasanya masih aman."],
+  ]),
+  ...choose(A5, 3, { audio: PLANIFICACION }, [
+    ["¿Qué tiene de particular este error, según el programa?", ["Que se repite aunque tengamos experiencia.", "Que solo afecta a las personas desorganizadas.", "Que desaparece cuando la tarea ya es conocida."], "«No se corrige con la experiencia»: orang yang sepuluh tahun terlambat tetap yakin kali berikutnya tepat waktu."],
+    ["Según los psicólogos, ¿por qué nos equivocamos al planificar?", ["Porque imaginamos solo cómo saldrían las cosas en el mejor de los casos.", "Porque preferimos no pensar en los plazos.", "Porque nos fijamos demasiado en los retrasos de otros."], "Saat merencanakan kita membayangkan «el mejor escenario posible» dan mengabaikan hal tak terduga. Waktu yang dibutuhkan orang lain untuk proyek serupa justru disarankan sebagai acuan."],
+    ["¿Qué recomiendan los expertos?", ["Tomar como referencia lo que tardaron otros en tareas parecidas.", "Calcular siempre el peor escenario posible.", "Pedir a otra persona que haga el trabajo."], "Solusinya bukan menjadi pesimis, melainkan «preguntarse cuánto tardaron otros en proyectos parecidos». Orang lain hanya disebut karena kita lebih realistis saat menghitung waktu mereka."],
+  ]),
+];
+
+// ---------- Gramática y léxico (latihan dasar) ----------
+
+const gramatica: Question[] = [
+  ...choose(GR, 1, {}, [
+    ["Te lo explico otra vez para que lo ___ bien.", ["entiendas", "entiendes", "entenderás", "entendías"], "Para que (tujuan) diikuti subjuntivo: «entiendas». Bentuk indicativo «entiendes» tidak dipakai setelah para que."],
+    ["Es posible que mañana ___ en el norte del país.", ["llueva", "llueve", "lloverá", "llovía"], "Es posible que menyatakan kemungkinan sehingga diikuti subjuntivo: «llueva». «Lloverá» cocok setelah «seguramente» atau «creo que», bukan setelah es posible que."],
+    ["Ayer el director me pidió que ___ el informe esa misma tarde.", ["terminara", "termino", "terminaré", "terminaría"], "Pedir que + subjuntivo; karena verba utamanya lampau (pidió), dipakai imperfecto de subjuntivo: «terminara». Condicional «terminaría» tidak dipakai setelah pedir que."],
+    ["Todo ___ me contaste ayer resultó ser verdad.", ["lo que", "que", "el cual", "cuyo"], "Setelah «todo» untuk makna «segala yang» dipakai «lo que». «Todo que» tidak berterima, dan «el cual» tidak dipakai dalam klausa relatif restriktif tanpa preposisi."],
+    ["La reunión de mañana ___ en la sala del tercer piso.", ["es", "está", "hay", "queda"], "Untuk tempat berlangsungnya acara (reunión, fiesta, concierto) dipakai ser: «es». Estar dipakai untuk letak benda atau orang, misalnya «la sala está en el tercer piso»."],
+  ]),
+  ...choose(GR, 3, {}, [
+    ["Se marchó de la fiesta sin que nadie se ___ cuenta.", ["diera", "dio", "daba", "daría"], "Sin que selalu diikuti subjuntivo; karena konteksnya lampau, dipakai imperfecto de subjuntivo: «diera». «Dio» (indicativo) tidak mungkin setelah sin que."],
+    ["Pienso estudiar Bellas Artes, digan lo que ___ mis padres.", ["digan", "dicen", "dirán", "dijeran"], "Struktur konsesif berulang «digan lo que digan» (apa pun kata mereka) memakai bentuk subjuntivo yang sama dua kali. «Dijeran» tidak serasi dengan «digan»."],
+    ["Me extrañó que Ana no me ___ felicitado por mi cumpleaños.", ["hubiera", "había", "habría", "ha"], "Extrañar que (reaksi perasaan) + subjuntivo; dengan verba utama lampau dan peristiwa yang terjadi lebih dulu dipakai pluscuamperfecto de subjuntivo: «hubiera felicitado». «Había» adalah indicativo."],
+    ["Habla de la empresa como si ___ el dueño.", ["fuera", "es", "sería", "sea"], "Como si diikuti imperfecto atau pluscuamperfecto de subjuntivo: «fuera». Presente de subjuntivo «sea» tidak dipakai setelah como si."],
+    ["Cuanto más lo pienso, ___ me convence la idea.", ["menos", "poco", "lo menos", "tan poco"], "Struktur korelatif «cuanto más…, menos…» (makin…, makin tidak…) memakai más atau menos tanpa artikel. «Poco» dan «tan poco» tidak membentuk perbandingan bertingkat ini."],
+  ]),
+];
+
+const lexico: Question[] = [
+  ...choose(LX, 1, {}, [
+    ["Para pedir la beca, hay que ___ este formulario con tus datos personales.", ["rellenar", "recoger", "cobrar", "apagar"], "Rellenar un formulario = mengisi formulir. «Recoger» berarti mengambil formulir, tidak cocok dengan «con tus datos personales»."],
+    ["Esta tarde no puedo salir porque tengo que ___ a mi hermano pequeño.", ["cuidar", "criar", "guardar", "mirar"], "Cuidar a alguien = menjaga atau merawat seseorang, termasuk untuk beberapa jam. «Criar» berarti membesarkan anak dalam jangka panjang, tidak cocok dengan «esta tarde»."],
+    ["Hemos pedido un ___ al banco para comprar el piso.", ["préstamo", "prestado", "recibo", "cajero"], "Pedir un préstamo = mengajukan pinjaman. «Prestado» adalah participio (dipinjam), bukan kata benda."],
+    ["«Echar de menos» a la familia significa…", ["sentir su falta", "verla muy poco", "no quererla", "enfadarse con ella"], "Echar de menos = merindukan. Orang itu mungkin memang jarang bertemu keluarganya, tetapi ungkapan ini menyatakan rasa rindu, bukan seberapa sering bertemu."],
+    ["Este verano vamos a ___ las vacaciones en un pueblo de la costa.", ["pasar", "ahorrar", "cumplir", "llevar"], "Pasar las vacaciones = menghabiskan liburan. «Ahorrar» berarti menabung atau menghemat, dan «cumplir» dipakai untuk usia atau janji."],
+  ]),
+  ...choose(LX, 2, {}, [
+    ["La empresa ha decidido ___ el lanzamiento del producto hasta el año que viene.", ["aplazar", "adelantar", "alargar", "cumplir"], "Aplazar = menunda ke waktu yang lebih lambat, cocok dengan «hasta el año que viene». «Adelantar» justru berarti memajukan jadwal."],
+    ["¿Qué significa «estar hasta las narices» de algo?", ["estar harto de ello", "estar resfriado", "tener mucha curiosidad", "estar muy cerca de ello"], "Ungkapan informal ini berarti sudah muak. Kata «narices» (hidung) bisa mengecoh ke arah pilek, tetapi maknanya kiasan."],
+    ["El nuevo horario me permite ___ mejor la vida laboral y la familiar.", ["conciliar", "reconciliar", "concertar", "conseguir"], "Conciliar la vida laboral y familiar = menyeimbangkan pekerjaan dan keluarga (kolokasi tetap). «Reconciliar» berarti mendamaikan orang yang berselisih."],
+  ]),
+  ...choose(LX, 3, {}, [
+    ["El ministro se negó a hacer ___ sobre el escándalo.", ["declaraciones", "dichos", "pronunciaciones", "diálogos"], "Hacer declaraciones = memberi pernyataan (kepada pers). «Pronunciaciones» berarti cara melafalkan; untuk menyatakan sikap dipakai verba «pronunciarse», bukan «hacer pronunciaciones»."],
+    ["Cuando alguien «se lava las manos» en un asunto, …", ["se desentiende de él", "lo resuelve con honradez", "lo investiga a fondo", "pide perdón por él"], "Lavarse las manos = cuci tangan, tidak mau ikut bertanggung jawab. Kesan «bersih» bisa mengecoh ke arah kejujuran, tetapi maknanya justru menghindar."],
+    ["Tras meses de negociaciones, ambas partes ___ un acuerdo.", ["alcanzaron", "llegaron", "acudieron", "ocurrieron"], "Alcanzar un acuerdo = mencapai kesepakatan. «Llegar» juga bisa, tetapi wajib dengan preposisi: «llegaron a un acuerdo»; tanpa «a» kalimatnya salah."],
+    ["La propuesta del alcalde ___ muchas críticas entre los vecinos.", ["suscitó", "sucedió", "sustituyó", "sugirió"], "Suscitar = menimbulkan atau memancing (kritik, minat, polemik). «Sugirió» (menyarankan) bunyinya mirip, tetapi maknanya tidak cocok dengan «críticas»."],
+    ["¿Qué significa «dar gato por liebre»?", ["engañar dando algo de peor calidad", "cambiar de opinión con facilidad", "hablar más de la cuenta", "ser demasiado generoso"], "Harfiahnya «memberi kucing alih-alih terwelu (kelinci liar)»: menipu dengan barang yang lebih buruk daripada yang dijanjikan."],
+  ]),
+];
+
+const conectores: Question[] = [
+  ...choose(CN, 1, {}, [
+    ["___ llovía mucho, decidimos quedarnos en casa.", ["Como", "Por", "Aunque", "Para"], "Sebab yang diletakkan di awal kalimat biasanya diawali «como» + verba terkonjugasi. «Por» dan «para» adalah preposisi sehingga tidak bisa diikuti «llovía». «Aunque» menyatakan pertentangan, tidak logis di sini."],
+    ["Me gusta mucho vivir en esta ciudad; ___, el clima no me convence.", ["en cambio", "por eso", "además", "es decir"], "«En cambio» memperkenalkan kontras: suka kotanya, tetapi tidak suka iklimnya. «Por eso» menyatakan akibat, tidak logis di sini."],
+    ["Estudia todos los días; ___, siempre saca buenas notas.", ["por eso", "aunque", "en cambio", "sin embargo"], "Nilai bagus adalah akibat dari belajar setiap hari, jadi dipakai «por eso». «Sin embargo» menyatakan pertentangan yang tidak ada di sini."],
+    ["Puedes usar mi coche ___ me lo devuelvas con el depósito lleno.", ["siempre que", "ya que", "aunque", "para"], "Siempre que + subjuntivo = asalkan (syarat). «Ya que» menyatakan sebab dan memakai indicativo; «aunque» tidak logis sebagai syarat."],
+    ["El museo abre todos los días, ___ los lunes.", ["excepto", "incluso", "además", "también"], "«Excepto» = kecuali. «Incluso los lunes» tidak menambah apa pun karena «todos los días» sudah mencakup hari Senin."],
+  ]),
+  ...choose(CN, 2, {}, [
+    ["El piso es muy luminoso; ___, tiene una terraza enorme.", ["además", "sin embargo", "por lo tanto", "en cambio"], "Dua keunggulan dihubungkan dengan «además» (selain itu). «Sin embargo» dan «en cambio» menyatakan kontras, sedangkan teras bukan akibat dari terangnya flat, jadi «por lo tanto» tidak logis."],
+    ["___ el mal tiempo, el concierto se celebró al aire libre.", ["A pesar de", "Debido a", "Gracias a", "Ya que"], "A pesar de + kata benda = meskipun. «Debido a» menyatakan sebab, padahal cuaca buruk bukan alasan konser diadakan di luar ruangan."],
+    ["Te llamo ___ sepa algo del resultado.", ["en cuanto", "porque", "aunque", "mientras"], "En cuanto + subjuntivo = begitu (untuk masa depan). «Porque» dalam arti sebab tidak diikuti subjuntivo, dan «aunque» tidak logis."],
+    ["No lo hizo por dinero, ___ por ayudar a su familia.", ["sino", "pero", "sino que", "si no"], "Setelah kalimat negatif, koreksinya memakai «sino». «Sino que» hanya dipakai bila diikuti verba terkonjugasi, dan «si no» berarti «jika tidak»."],
+  ]),
+  ...choose(CN, 3, {}, [
+    ["___ los resultados no fueron los esperados, la empresa cambió de estrategia.", ["Dado que", "Para que", "A no ser que", "Con tal de que"], "Dado que = karena (sebab yang sudah diketahui) dan diikuti indicativo. Tiga lainnya (tujuan dan syarat) menuntut subjuntivo, jadi tidak cocok dengan «fueron»."],
+    ["El informe está muy bien documentado; ___, contiene varios errores de cálculo.", ["ahora bien", "por consiguiente", "o sea", "de ahí que"], "«Ahora bien» memperkenalkan keberatan setelah penilaian positif. «Por consiguiente» dan «de ahí que» menyatakan akibat, padahal kesalahan hitung bukan akibat dari dokumentasi yang baik."],
+    ["Hablaba en voz muy baja, ___ nadie la entendía.", ["de modo que", "de ahí que", "a fin de que", "siempre y cuando"], "«De modo que» + indicativo menyatakan akibat. «De ahí que» juga menyatakan akibat, tetapi menuntut subjuntivo (entendiera), jadi salah dengan «entendía»."],
+    ["Aceptaré el puesto ___ me permitan trabajar desde casa dos días a la semana.", ["con tal de que", "puesto que", "por más que", "así que"], "Con tal de que + subjuntivo = asalkan. «Puesto que» menyatakan sebab dan memakai indicativo; «por más que» bersifat konsesif, tidak logis di sini."],
+    ["Se preparó durante meses; ___, no logró aprobar la oposición.", ["aun así", "así pues", "por ende", "o sea"], "«Aun así» = meskipun begitu, menandai hasil yang berlawanan dengan harapan. «Así pues» dan «por ende» menyatakan akibat, tidak logis karena ia gagal."],
+  ]),
+];
+
 export const deleB2Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
   bank: [
     ...lectura1, ...lectura2, ...lectura3, ...lectura4,
     ...auditiva1, ...auditiva2, ...auditiva3, ...auditiva4, ...auditiva5,
     ...escritura1, ...escritura2,
     ...oral1, ...oral2, ...oral3,
+    ...lectura1Extra, ...lectura2Extra, ...lectura3Extra, ...lectura4Extra,
+    ...auditiva1Extra, ...auditiva2Extra, ...auditiva3Extra, ...auditiva4Extra, ...auditiva5Extra,
+    ...gramatica, ...lexico, ...conectores,
   ],
   taskGroups: [
     { name: "Comprensión de lectura", tasks: [L1, L2, L3, L4] },

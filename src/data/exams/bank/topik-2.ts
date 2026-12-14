@@ -2,8 +2,8 @@ import type { Exam, Question } from "../types";
 import { mc } from "../build";
 
 /**
- * Bank soal TOPIK II: 9 soal per jenis tugas objektif, 12 untuk teks panjang,
- * 9 untuk isian 51/52, dan 6 untuk tulisan 53/54. Bertahap dari Dasar (≈ level 3:
+ * Bank soal TOPIK II: minimal 15 soal (5 per tingkat) untuk setiap jenis tugas
+ * objektif termasuk isian 51/52, dan 6 untuk tulisan 53/54. Bertahap dari Dasar (≈ level 3:
  * -(으)러, -다가, -아서/어서, kosakata sehari-hari) ke Menengah (≈ level 4:
  * -더니, -느라고, -기 마련이다, berita dan wawancara) dan Mahir (≈ level 5–6:
  * -기는커녕, -(으)ㄹ 턱이 없다, kuliah, editorial, sikap penulis). Semua soal
@@ -1485,6 +1485,706 @@ const longsR: Question[] = [
   ]),
 ];
 
+// ======================================================================
+// Tambahan: setiap jenis tugas objektif minimal 15 soal, minimal 5 per tingkat.
+// ======================================================================
+
+// ---------- 듣기: 알맞은 그림·그래프 고르기 (tambahan) ----------
+
+const picturesB: Question[] = [
+  ...picture(1, [
+    [
+      "여자: 저기요, 이 버스가 시청에 가요? 남자: 아니요, 이 버스는 시청에 안 가요. 길 건너편에서 이백일 번 버스를 타세요. 여자: 아, 그렇군요. 감사합니다.",
+      [
+        "Di halte, wanita bertanya kepada pria, dan pria menunjuk ke seberang jalan.",
+        "Wanita dan pria duduk berdampingan di dalam bus menuju balai kota.",
+        "Pria bertanya arah kepada wanita yang mengemudikan bus.",
+        "Wanita membeli tiket bus di loket stasiun.",
+      ],
+      "시청 = balai kota; 길 건너편 = seberang jalan. Wanita bertanya, pria menjawab bus ini tidak ke balai kota dan menyuruhnya naik bus 201 di seberang. Mereka belum naik bus apa pun.",
+    ],
+    [
+      "우리 회사 직원들의 출근 방법을 조사한 결과, 지하철을 이용하는 사람이 절반으로 가장 많았습니다. 버스는 30퍼센트였고, 자가용은 20퍼센트에 그쳤습니다.",
+      [
+        "Diagram lingkaran: kereta bawah tanah 50%, bus 30%, mobil pribadi 20%.",
+        "Diagram lingkaran: bus 50%, kereta bawah tanah 30%, mobil pribadi 20%.",
+        "Diagram lingkaran: kereta bawah tanah 50%, mobil pribadi 30%, bus 20%.",
+        "Diagram lingkaran: mobil pribadi 50%, kereta bawah tanah 30%, bus 20%.",
+      ],
+      "출근 방법 = cara berangkat kerja; 절반 = setengah (50%); 자가용 = mobil pribadi; -에 그치다 = hanya sebesar. Urutannya kereta bawah tanah 50% → bus 30% → mobil pribadi 20%.",
+    ],
+  ]),
+  ...picture(2, [
+    [
+      "남자: 실례지만 사진 좀 찍어 주시겠어요? 여자: 네, 그럴게요. 그런데 뒤에 있는 탑이 다 안 나오는데 세로로 찍을까요? 남자: 네, 탑 꼭대기까지 나오게 부탁드려요. 여자: 그럼 제가 조금 뒤로 물러설게요.",
+      [
+        "Wanita mundur sedikit sambil memegang kamera tegak untuk memotret pria yang berdiri di depan menara.",
+        "Wanita memotret pria dari jarak dekat dengan kamera mendatar.",
+        "Pria memotret wanita yang berdiri di depan menara.",
+        "Pria dan wanita berswafoto bersama di puncak menara.",
+      ],
+      "세로로 = secara vertikal/tegak; 꼭대기 = puncak; 뒤로 물러서다 = mundur. Pria minta difoto, wanita memotret dengan kamera tegak dan mundur agar seluruh menara masuk.",
+    ],
+    [
+      "한 해 동안의 국내 여행객 수를 계절별로 살펴보면 여름이 가장 많았고 가을이 그다음이었습니다. 봄은 가을보다 조금 적었고, 겨울이 가장 적었습니다.",
+      [
+        "Grafik batang: musim panas > musim gugur > musim semi > musim dingin.",
+        "Grafik batang: musim panas > musim semi > musim gugur > musim dingin.",
+        "Grafik batang: musim gugur > musim panas > musim semi > musim dingin.",
+        "Grafik batang: musim panas > musim gugur > musim dingin > musim semi.",
+      ],
+      "계절별로 = per musim; 그다음 = berikutnya; 가을보다 조금 적다 = sedikit lebih sedikit daripada musim gugur. Urutannya musim panas → gugur → semi → dingin. Musim semi berada di bawah gugur, bukan di atasnya.",
+    ],
+  ]),
+  ...picture(3, [
+    [
+      "1인 가구의 한 달 평균 지출을 항목별로 분석한 결과, 주거비가 30퍼센트로 가장 큰 비중을 차지했습니다. 식비는 주거비보다 5퍼센트포인트 낮았으며, 여가 비용은 처음으로 교통비를 앞섰습니다.",
+      [
+        "Tempat tinggal 30% (terbesar), makan 25%, biaya rekreasi lebih besar daripada transportasi.",
+        "Tempat tinggal 30% (terbesar), makan 25%, transportasi lebih besar daripada biaya rekreasi.",
+        "Makan 30% (terbesar), tempat tinggal 25%, biaya rekreasi lebih besar daripada transportasi.",
+        "Tempat tinggal 30% (terbesar), makan 20%, biaya rekreasi lebih besar daripada transportasi.",
+      ],
+      "주거비 = biaya tempat tinggal; 비중을 차지하다 = mengambil porsi; 5퍼센트포인트 낮다 = 5 poin lebih rendah (jadi 25%); 앞서다 = melampaui. Biaya rekreasi kini melampaui transportasi, bukan sebaliknya.",
+    ],
+    [
+      "남자: 부스 배치는 이대로 하면 될까요? 여자: 안내 데스크가 입구를 가로막고 있어서 관람객들이 들어오기 불편하겠어요. 데스크는 입구 옆 벽 쪽으로 붙이고 진열대를 가운데로 옮기는 게 좋겠어요. 남자: 네, 그럼 진열대부터 옮길게요.",
+      [
+        "Di stan pameran, wanita menunjuk meja informasi yang menghalangi pintu masuk, dan pria bersiap memindahkan rak pajangan.",
+        "Wanita memindahkan meja informasi ke samping pintu, sementara pria menata produk di rak.",
+        "Pengunjung mengantre di meja informasi di tengah stan.",
+        "Pria dan wanita membongkar stan setelah pameran selesai.",
+      ],
+      "배치 = tata letak; 가로막다 = menghalangi; 진열대 = rak pajangan; -부터 = mulai dari. Mereka masih menata stan: meja informasi belum dipindah, dan pria baru akan memindahkan rak lebih dulu.",
+    ],
+  ]),
+];
+
+// ---------- 듣기: 이어지는 말 고르기 (tambahan) ----------
+
+const nextsB: Question[] = [
+  ...next(1, [
+    [
+      "여자: 민준 씨, 점심 먹었어요? 남자: 아니요, 아직이요. 오전 내내 회의가 있어서 못 먹었어요.",
+      ["그럼 지금 같이 먹으러 갈래요?", "점심이 정말 맛있었겠네요.", "회의는 내일 하면 돼요.", "벌써 다 먹었군요."],
+      "오전 내내 = sepanjang pagi; 못 먹었어요 = belum sempat makan. Tanggapan wajar: mengajak makan sekarang. 맛있었겠네요 dan 벌써 다 먹었군요 mengira pria sudah makan.",
+    ],
+    [
+      "남자: 이 우산 누구 거예요? 아까부터 여기 있었는데요. 여자: 글쎄요. 아까 왔다 간 손님이 두고 가신 것 같아요.",
+      ["그럼 손님이 찾으러 오실 때까지 보관해 둘게요.", "네, 제가 어제 산 우산이에요.", "오늘은 비가 안 온대요.", "손님이 우산을 사 가셨어요."],
+      "두고 가다 = meninggalkan (barang); 보관하다 = menyimpan. Karena payung itu tertinggal milik tamu, pria akan menyimpannya. Pria sendiri yang bertanya milik siapa, jadi tidak mungkin payung itu miliknya.",
+    ],
+  ]),
+  ...next(2, [
+    [
+      "여자: 이번 달부터 헬스장 회비가 올랐다면서요? 남자: 네, 한 달에 만 원이나 올라서 그만둘까 생각 중이에요.",
+      ["그럼 공원에서 달리기를 해 보는 건 어때요?", "회비가 내려서 좋겠어요.", "헬스장에 벌써 다시 등록했군요.", "만 원이면 너무 싸네요."],
+      "회비 = iuran; -다면서요? = katanya … ya?; -(으)ㄹ까 생각 중이다 = sedang menimbang untuk …. Pria ingin berhenti karena iuran naik, jadi saran olahraga gratis di taman paling wajar. 내려서 bertentangan dengan 올랐다.",
+    ],
+  ]),
+  ...next(3, [
+    [
+      "남자: 이번 신제품 발표회를 온라인으로만 진행하자는 의견이 나왔는데요. 여자: 비용은 줄겠지만 기자들이 제품을 직접 만져 볼 수 없다는 게 마음에 걸리네요. 남자: 그래서 주요 기자들에게는 미리 샘플을 보내는 방안을 생각하고 있어요.",
+      ["그렇게 하면 온라인 발표의 단점을 어느 정도 보완할 수 있겠네요.", "발표회가 끝났으니 샘플을 다시 걷어야겠네요.", "기자들이 발표회장에 많이 와서 다행이에요.", "그럼 샘플은 보내지 않는 게 좋겠네요."],
+      "마음에 걸리다 = mengganjal; 방안 = rencana/cara; 보완하다 = menutupi kekurangan. Kirim sampel menjawab kekhawatiran wanita (wartawan tidak bisa memegang produk). Acara belum berlangsung, jadi 끝났으니 salah.",
+    ],
+    [
+      "여자: 요즘 동네 서점들이 문을 닫는 대신 북카페로 바뀌는 경우가 많더라고요. 남자: 책만 팔아서는 운영이 어려우니까요. 그래도 책을 매개로 사람들이 모이는 공간이 남는다는 건 반가운 일이죠.",
+      ["맞아요. 형태는 달라져도 책 문화가 이어진다는 점에서 의미가 있네요.", "서점이 다시 늘어나서 다행이에요.", "책을 읽는 사람이 없어서 북카페도 문을 닫았대요.", "그래서 저는 앞으로 책을 사지 않을 거예요."],
+      "매개 = perantara; 반가운 일 = hal yang menggembirakan; 이어지다 = berlanjut. Wanita menyetujui sisi positif yang disebut pria. 서점이 다시 늘어나서 bertentangan dengan isi percakapan (toko buku berubah, bukan bertambah).",
+    ],
+  ]),
+];
+
+// ---------- 듣기: 이어질 행동 고르기 (tambahan) ----------
+
+const actionsB: Question[] = [
+  ...action(1, [
+    [
+      "남자: 여보, 냉장고에 우유가 다 떨어졌어요. 여자: 그래요? 그럼 내가 지금 편의점에 가서 사 올게요. 남자: 가는 길에 이 쓰레기도 좀 버려 줄래요? 여자: 네, 이리 주세요.",
+      ["쓰레기를 받아 들고 편의점에 간다.", "냉장고를 청소한다.", "우유를 마신다.", "남자에게 쓰레기를 버리라고 한다."],
+      "떨어지다 = habis; 가는 길에 = sambil lewat/dalam perjalanan; 이리 주세요 = berikan ke sini. Wanita menerima kantong sampah lalu berangkat ke minimarket.",
+    ],
+    [
+      "남자: 통장을 새로 만들고 싶은데요. 여자: 네, 신분증 가져오셨어요? 남자: 네, 여기 있어요. 여자: 그럼 먼저 저쪽에서 번호표를 뽑고 기다려 주세요. 순서가 되면 불러 드릴게요.",
+      ["번호표를 뽑는다.", "통장을 받는다.", "신분증을 가지러 집에 간다.", "직원의 이름을 부른다."],
+      "통장 = buku tabungan; 번호표를 뽑다 = mengambil nomor antrean; 순서가 되다 = tiba gilirannya. Pria sudah membawa KTP; langkah berikutnya mengambil nomor antrean, buku tabungan baru dibuat nanti.",
+      MAN_ACT,
+    ],
+  ]),
+  ...action(2, [
+    [
+      "여자: 팀장님, 내일 워크숍 장소에서 연락이 왔는데요, 빔 프로젝터가 고장 나서 쓸 수 없대요. 남자: 그래요? 그럼 우리 회사 프로젝터를 가져가야겠네요. 여자: 회사 것은 지난주에 다른 팀에서 빌려 갔어요. 남자: 그럼 그 팀에 오늘 중으로 돌려줄 수 있는지 먼저 물어봐 줄래요?",
+      ["다른 팀에 프로젝터를 돌려줄 수 있는지 물어본다.", "새 프로젝터를 산다.", "워크숍 장소를 바꾼다.", "고장 난 프로젝터를 고치러 간다."],
+      "고장 나다 = rusak; 빌려 가다 = meminjam (dan membawa pergi); 오늘 중으로 = hari ini juga. Atasan meminta wanita menanyakan dulu kepada tim lain apakah proyektor bisa dikembalikan hari ini.",
+    ],
+  ]),
+  ...action(3, [
+    [
+      "남자: 이번 학술 대회 발표 순서가 정해졌나요? 여자: 네, 그런데 해외 연구자 한 분이 비행기 일정 때문에 오전 발표가 어렵다고 하셨어요. 남자: 그럼 오후 세션 발표자 중에 순서를 바꿔 줄 수 있는 분이 있는지 알아봐야겠네요. 여자: 네, 제가 오후 발표자들께 메일을 보내 의향을 여쭤보겠습니다.",
+      ["오후 발표자들에게 순서를 바꿀 수 있는지 메일로 묻는다.", "해외 연구자의 비행기 표를 바꾼다.", "확정된 발표 순서표를 인쇄한다.", "오전 세션을 취소한다."],
+      "학술 대회 = konferensi ilmiah; 의향 = kesediaan; 여쭤보다 = menanyakan (hormat). Wanita akan mengirim surel kepada pembicara sesi sore. Urutan belum bisa dicetak karena masih akan diubah.",
+    ],
+    [
+      "여자: 이번 달 전기 요금이 지난달의 두 배 가까이 나왔어요. 남자: 난방기를 좀 많이 쓰긴 했지만 그렇게까지 나올 리가 없는데요. 여자: 혹시 계량기에 문제가 있는 건 아닐까요? 남자: 그럴 수도 있겠네요. 전력 회사에 문의하기 전에 일단 내가 계량기 숫자부터 사진으로 찍어서 고지서와 비교해 볼게요.",
+      ["계량기 숫자를 찍어 고지서와 비교한다.", "전력 회사에 전화로 문의한다.", "난방기를 끈다.", "전기 요금을 낸다."],
+      "계량기 = meteran; 고지서 = lembar tagihan; -기 전에 일단 = sebelum …, terlebih dahulu. Menghubungi perusahaan listrik baru dilakukan nanti; langkah pertama pria adalah memotret angka meteran.",
+      MAN_ACT,
+    ],
+  ]),
+];
+
+// ---------- 듣기: 내용과 같은 것 고르기 (tambahan) ----------
+
+const matchesLB: Question[] = [
+  ...matchL(1, [
+    [
+      "남자: 지은 씨, 다음 주 토요일이 우리 할머니 생신이라서 가족들이 다 모여요. 여자: 그래요? 선물은 준비했어요? 남자: 아직이요. 할머니가 꽃을 좋아하셔서 꽃다발을 사 갈까 해요. 여자: 좋은 생각이네요. 제가 아는 꽃집이 있는데 알려 줄게요.",
+      ["남자는 할머니께 꽃을 사 드릴 생각이다.", "남자는 이미 선물을 샀다.", "여자의 할머니 생신이 다음 주이다.", "여자는 꽃집을 운영한다."],
+      "생신 = ulang tahun (hormat); 꽃다발 = buket bunga; -(으)ㄹ까 하다 = berniat. Yang berulang tahun nenek pria, hadiahnya belum dibeli, dan wanita hanya tahu (bukan pemilik) sebuah toko bunga.",
+    ],
+    [
+      "승객 여러분께 안내 말씀 드립니다. 이 열차는 잠시 후 종착역인 부산역에 도착합니다. 내리실 때에는 두고 내리는 물건이 없는지 다시 한번 확인해 주시기 바랍니다. 김해 공항으로 가실 분은 역 앞 버스 정류장에서 공항버스를 이용하시면 됩니다. 감사합니다.",
+      ["이 열차는 부산역에서 운행을 마친다.", "이 열차는 부산역을 지나 김해 공항까지 간다.", "공항버스는 역 안에서 탄다.", "부산역에 도착하려면 아직 한참 남았다."],
+      "종착역 = stasiun terakhir; 잠시 후 = sebentar lagi; 두고 내리다 = tertinggal saat turun. Busan adalah stasiun terakhir, jadi kereta berhenti beroperasi di sana. Ke bandara naik bus di depan stasiun.",
+    ],
+  ]),
+  ...matchL(3, [
+    [
+      "여자: 요즘 '조용한 퇴사'라는 말을 자주 듣게 되는데요. 어떤 의미인가요? 남자: 실제로 회사를 그만두는 것이 아니라, 정해진 업무만 하고 그 이상의 노력은 하지 않는 태도를 말합니다. 주로 노력에 비해 보상이 부족하다고 느끼는 직장인들에게서 나타납니다. 저는 이를 단순히 개인의 책임감 부족으로 보기보다는 평가와 보상 체계를 점검하는 계기로 삼아야 한다고 봅니다.",
+      ["조용한 퇴사는 실제로 회사를 그만두는 것이 아니다.", "조용한 퇴사는 맡은 업무조차 하지 않는 것이다.", "남자는 이를 개인의 책임감 문제로 본다.", "이런 태도는 보상이 충분한 직장인에게서 주로 나타난다."],
+      "퇴사 = keluar dari perusahaan; 보상 = imbalan; 체계 = sistem; 계기로 삼다 = menjadikan momentum. Istilah itu bukan berhenti kerja sungguhan; pekerjaan pokok tetap dikerjakan. Pria justru menolak melihatnya hanya sebagai soal tanggung jawab pribadi.",
+    ],
+    [
+      "한 시민이 오래된 집을 정리하다가 발견한 조선 시대 문서를 국립 박물관에 기증했습니다. 이 문서는 당시 평범한 농민이 쓴 일기로, 날씨와 농사, 마을 행사가 자세히 기록되어 있습니다. 박물관 측은 왕실 기록과 달리 서민의 일상을 생생하게 보여 주는 자료라며, 보존 처리를 마친 뒤 일반에 공개할 예정이라고 밝혔습니다.",
+      ["이 문서에는 농민의 일상생활이 기록되어 있다.", "이 문서는 왕실에서 작성한 기록이다.", "박물관은 이 문서를 시민에게서 사들였다.", "이 문서는 이미 일반에 공개되었다."],
+      "기증하다 = menyumbangkan (bukan menjual); 서민 = rakyat biasa; 생생하게 = hidup/jelas; 보존 처리 = perawatan konservasi. Buku harian petani itu memuat cuaca, pertanian, dan acara desa, dan baru akan dipamerkan setelah konservasi.",
+    ],
+  ]),
+];
+
+// ---------- 듣기: 중심 생각 고르기 (tambahan) ----------
+
+const mainsLB: Question[] = [
+  ...mainL(1, [
+    [
+      "여자: 요즘 잠을 잘 못 자서 너무 피곤해요. 남자: 혹시 자기 전에 휴대폰을 오래 봐요? 화면 빛 때문에 잠이 잘 안 올 수 있어요. 저는 자기 한 시간 전부터는 휴대폰을 안 보는데 그 후로 훨씬 잘 자요.",
+      ["잠을 잘 자려면 자기 전에 휴대폰을 보지 않는 것이 좋다.", "잠이 안 올 때는 휴대폰을 보는 것이 좋다.", "피곤할 때는 일찍 일어나야 한다.", "휴대폰 화면을 더 밝게 해야 한다."],
+      "잠이 오다 = mengantuk/bisa tidur; 화면 빛 = cahaya layar; 그 후로 = sejak itu. Pria menyarankan tidak melihat ponsel sebelum tidur berdasarkan pengalamannya.",
+    ],
+    [
+      "남자: 이번 여행 계획은 다 세웠어요? 여자: 아니요, 이번에는 아무 계획 없이 가 보려고요. 남자: 그래도 숙소하고 교통편 정도는 미리 알아보는 게 좋아요. 현지에서 갑자기 찾으려면 시간도 버리고 돈도 더 들거든요.",
+      ["여행 전에 숙소와 교통편은 미리 알아봐야 한다.", "여행은 계획 없이 가는 것이 더 재미있다.", "여행은 혼자 가는 것이 좋다.", "현지에서 구하는 숙소가 더 싸다."],
+      "숙소 = penginapan; 교통편 = sarana transportasi; 현지 = tempat tujuan; -거든요 = soalnya. Pergi tanpa rencana adalah niat wanita; pria menyarankan setidaknya penginapan dan transportasi dicari lebih dulu.",
+    ],
+  ]),
+  ...mainL(3, [
+    [
+      "여자: 회사마다 업무 메신저를 쓰다 보니 퇴근 후에도 연락이 계속 오더라고요. 남자: 급한 일이 생길 수는 있죠. 하지만 퇴근 후 연락이 당연해지면 직원들은 제대로 쉬지 못하고, 결국 업무 효율도 떨어지게 됩니다. 정말 긴급한 경우를 제외하고는 근무 시간 외 연락을 자제하는 원칙을 회사 차원에서 정해야 한다고 봅니다.",
+      ["회사가 근무 시간 외 연락을 자제하는 원칙을 정해야 한다.", "퇴근 후에도 업무 연락에 바로 답해야 한다.", "업무 메신저 사용을 전면 금지해야 한다.", "급한 일도 다음 날 처리해야 한다."],
+      "자제하다 = menahan diri; 회사 차원에서 = di tingkat perusahaan; 제외하다 = mengecualikan. Pria tidak melarang messenger sama sekali dan tetap mengecualikan keadaan darurat; ia ingin aturan perusahaan yang membatasi kontak di luar jam kerja.",
+    ],
+    [
+      "여자: 박물관들이 유물을 고화질 영상으로 만들어 온라인에 공개하는 경우가 많잖아요. 그러면 굳이 박물관에 갈 필요가 없어질 것 같아요. 남자: 오히려 반대일 수도 있습니다. 온라인으로 유물을 먼저 접한 사람들이 실물에 관심을 갖고 박물관을 찾는 경우가 적지 않거든요. 디지털 공개는 관람을 대신하는 것이 아니라 새로운 관람객을 끌어들이는 통로라고 생각합니다.",
+      ["유물의 온라인 공개는 새로운 관람객을 끌어들이는 통로가 될 수 있다.", "유물을 온라인에 공개하면 박물관에 갈 필요가 없어진다.", "유물은 실물로만 공개해야 한다.", "고화질 영상을 만들면 유물이 훼손된다."],
+      "유물 = artefak; 굳이 = repot-repot; 실물 = benda aslinya; 통로 = jalan masuk/saluran. Opsi «유물을 온라인에 공개하면 박물관에 갈 필요가 없어진다» adalah pendapat wanita yang dibantah pria (오히려 반대일 수도).",
+    ],
+  ]),
+];
+
+// ---------- 듣기: 담화 상황·태도 고르기 (tambahan) ----------
+
+const stancesB: Question[] = [
+  ...stance(1, [
+    [
+      "남자: 직원 여러분, 잠시 안내 말씀 드리겠습니다. 이번 주 금요일 오후 세 시에 건물 전체에서 화재 대피 훈련이 있습니다. 경보가 울리면 엘리베이터를 이용하지 마시고 계단으로 일 층 주차장까지 내려가 주십시오.",
+      ["대피 훈련에 대해 안내하고 있다.", "화재 원인을 조사하고 있다.", "엘리베이터 고장을 알리고 있다.", "주차장 이용 방법을 설명하고 있다."],
+      "화재 대피 훈련 = latihan evakuasi kebakaran; 경보가 울리다 = alarm berbunyi. Pembicara mengumumkan waktu latihan dan cara evakuasi. Lift tidak rusak, hanya tidak boleh dipakai saat latihan.",
+    ],
+    [
+      "남자: 여보세요, 김 선생님 계세요? 여자: 지금 수업 중이셔서 통화가 어려우신데요. 메모 남겨 드릴까요? 남자: 네, 이민수라고 하는데 전화 좀 부탁드린다고 전해 주세요. 여자: 네, 그럼 연락처를 알려 주시겠어요?",
+      ["전화 메시지를 받아 전하려고 하고 있다.", "김 선생님에게 수업을 부탁하고 있다.", "남자에게 수업 시간을 안내하고 있다.", "자신의 연락처를 알려 주고 있다."],
+      "메모를 남기다 = meninggalkan pesan; 전해 주세요 = tolong sampaikan; 연락처 = nomor kontak. Wanita mencatat pesan untuk Pak Kim dan menanyakan nomor pria, bukan memberikan nomornya sendiri.",
+      WOMAN_DOING,
+    ],
+  ]),
+  ...stance(2, [
+    [
+      "여자: 이번 동창회는 저녁 대신 점심에 하면 어떨까 해요. 남자: 점심이요? 다들 직장에 다니니까 평일 점심에는 모이기 어려울 텐데요. 주말 점심이라면 몰라도요. 아이가 있는 친구들도 주말 낮이 더 편하다고 할 거예요.",
+      ["모임을 주말 점심에 하자고 제안하고 있다.", "동창회에 참석하지 않겠다고 말하고 있다.", "평일 점심 모임에 찬성하고 있다.", "모임 장소를 바꾸자고 하고 있다."],
+      "동창회 = reuni; -(으)ㄹ 텐데요 = pasti … (dugaan); -라면 몰라도 = kalau … sih lain cerita. Pria menolak siang hari kerja dan mengarahkan ke siang akhir pekan.",
+      MAN_INTENT,
+    ],
+    [
+      "남자: 이번에 새로 생긴 무인 식당에 가 봤어요? 키오스크로 주문하니까 빠르고 편하던데요. 여자: 저도 가 봤는데, 메뉴를 찾기가 너무 복잡하더라고요. 글씨도 작고요. 어르신들은 아마 주문하기가 훨씬 어려우실 것 같아요.",
+      ["키오스크 주문 방식의 불편함을 지적하고 있다.", "키오스크 주문에 만족하고 있다.", "식당 음식의 맛을 칭찬하고 있다.", "직원이 불친절한 것에 화를 내고 있다."],
+      "무인 = tanpa petugas; 키오스크 = kios layar sentuh; 어르신 = lansia. Yang puas adalah pria; wanita menyoroti menu yang rumit, huruf kecil, dan kesulitan lansia.",
+      WOMAN_ATTITUDE,
+    ],
+  ]),
+  ...stance(3, [
+    [
+      "여자: 우리 대학이 과제를 할 때 인공 지능 활용을 허용하기로 했는데요. 남자: 인공 지능을 피할 수 없는 현실에서 무조건 금지하는 것보다는 나은 선택이라고 봅니다. 다만 학생이 어느 부분에 인공 지능을 썼는지 밝히게 하고, 결과물보다 생각의 과정을 평가하는 방식이 함께 마련되지 않는다면 오히려 학습 능력이 떨어지는 부작용이 생길 수 있습니다.",
+      ["조건을 붙여 신중하게 찬성하고 있다.", "인공 지능 활용을 전면 반대하고 있다.", "아무 조건 없이 적극 지지하고 있다.", "평가 방식에 대해 무관심하다."],
+      "허용하다 = mengizinkan; 무조건 금지하다 = melarang begitu saja; 결과물 = hasil akhir; 부작용 = efek samping. Pria mendukung (나은 선택), tetapi dengan syarat 다만 …: penggunaan AI diungkapkan dan proses berpikir dinilai.",
+      MAN_ATTITUDE,
+    ],
+    [
+      "남자: 오늘 이 자리에 계신 주민 여러분께 먼저 사과의 말씀을 드립니다. 지난달 정수장 고장으로 사흘 동안 수돗물이 탁하게 나와 큰 불편을 겪으셨습니다. 조사 결과 오래된 여과 장치가 원인으로 확인되었습니다. 이에 따라 이달 안에 장치를 전면 교체하고, 앞으로 수질 검사 결과를 매주 공개하겠습니다.",
+      ["사고 원인을 밝히고 재발 방지 대책을 약속하고 있다.", "수도 요금 인상을 설명하고 있다.", "주민들에게 피해 보상을 요구하고 있다.", "정수장 견학 일정을 안내하고 있다."],
+      "정수장 = instalasi pengolahan air; 탁하다 = keruh; 여과 장치 = alat penyaring; 교체하다 = mengganti; 수질 검사 = uji kualitas air. Pembicara meminta maaf, menyebut penyebab, lalu menjanjikan langkah pencegahan.",
+    ],
+  ]),
+];
+
+// ---------- 듣기: 긴 대화·강연 이해 (tambahan) ----------
+
+const COOKING =
+  "여자: 안녕하세요. 주민 센터 요리 교실에 대해 알아보려고 왔는데요. 남자: 네, 이번 달에는 반찬 만들기 수업이 있습니다. 매주 화요일하고 목요일 저녁 일곱 시에 해요. 여자: 재료는 직접 가져와야 하나요? 남자: 아니요, 재료는 저희가 준비하고 재료비만 한 달에 이만 원 받습니다. 앞치마만 가져오시면 돼요. 여자: 그럼 지금 신청할게요.";
+
+const CONTAINER =
+  "여자: 다회용 배달 용기 사업을 시작하셨다고 들었습니다. 어떤 서비스인가요? 남자: 음식을 일회용 플라스틱 대신 씻어서 다시 쓸 수 있는 용기에 담아 배달하는 서비스입니다. 다 드신 뒤 용기를 문 앞에 내놓으시면 저희가 수거해서 전문 시설에서 세척한 뒤 다시 식당에 보냅니다. 여자: 소비자가 따로 내야 하는 비용은 없나요? 남자: 현재는 시청에서 비용을 지원하고 있어서 소비자는 돈을 내지 않으셔도 됩니다. 다만 참여하는 식당이 아직 많지 않아서 식당을 늘리는 것이 앞으로의 과제입니다.";
+
+const NUDGE =
+  "여러분, 사람들의 행동을 바꾸려면 어떻게 해야 할까요? 흔히 규제를 하거나 벌금을 매기는 방법을 떠올립니다. 그런데 행동 경제학에서는 강요하지 않고도 사람들이 더 나은 선택을 하도록 부드럽게 이끄는 방법에 주목합니다. 예를 들어 한 회사가 구내식당에서 과일과 채소를 눈높이에 진열하고 튀김류를 안쪽에 두었더니, 메뉴를 바꾸지 않았는데도 채소 소비량이 눈에 띄게 늘었습니다. 선택의 자유는 그대로 두면서 환경만 바꾼 것입니다. 다만 이러한 방법은 누가 어떤 목적으로 설계하느냐에 따라 사람들을 교묘하게 조종하는 수단이 될 수도 있습니다. 그러므로 그 의도를 투명하게 공개하는 것이 무엇보다 중요합니다.";
+
+const longsLB: Question[] = [
+  ...longL(1, COOKING, [
+    [
+      "들은 내용과 같은 것을 고르십시오.",
+      ["요리 수업은 일주일에 두 번 있다.", "재료는 각자 가져와야 한다.", "수업은 무료이고 앞치마를 나누어 준다.", "수업은 주말 오전에 있다."],
+      "반찬 = lauk pendamping; 재료비 = biaya bahan; 앞치마 = celemek. Kelas tiap Selasa dan Kamis malam (dua kali seminggu). Bahan disediakan dengan biaya 20 ribu won per bulan, dan celemek dibawa sendiri.",
+    ],
+    [
+      "여자가 수업에 가져가야 할 것을 고르십시오.",
+      ["앞치마", "요리 재료", "냄비", "요리책"],
+      "앞치마만 가져오시면 돼요 = cukup membawa celemek. Bahan masakan disiapkan pihak pusat warga (재료는 저희가 준비하고).",
+    ],
+  ]),
+  ...longL(2, CONTAINER, [
+    [
+      "들은 내용과 같은 것을 고르십시오.",
+      ["사용한 용기는 전문 시설에서 세척된다.", "소비자가 용기를 직접 씻어서 돌려줘야 한다.", "소비자는 용기 비용을 따로 낸다.", "이미 대부분의 식당이 이 서비스에 참여하고 있다."],
+      "다회용 = dapat dipakai berulang; 수거하다 = mengambil/mengumpulkan; 세척하다 = mencuci. Konsumen cukup menaruh wadah di depan pintu; pencucian dilakukan di fasilitas khusus, dan biayanya ditanggung pemerintah kota.",
+    ],
+    [
+      "남자가 말한 앞으로의 과제로 알맞은 것을 고르십시오.",
+      ["참여하는 식당을 늘리는 것", "용기 가격을 낮추는 것", "세척 시설을 줄이는 것", "소비자에게 요금을 받는 것"],
+      "과제 = tantangan/pekerjaan rumah. Kalimat terakhir pria: restoran yang ikut masih sedikit, jadi menambah restoran adalah tantangannya.",
+    ],
+  ]),
+  ...longL(3, NUDGE, [
+    [
+      "무엇에 대한 내용인지 가장 알맞은 것을 고르십시오.",
+      ["강요하지 않고 선택 환경을 바꿔 행동을 이끄는 방법", "벌금 제도가 행동을 바꾸는 효과", "구내식당의 메뉴를 개발하는 방법", "튀김 음식이 건강에 해로운 이유"],
+      "규제 = regulasi; 벌금을 매기다 = mengenakan denda; 이끌다 = mengarahkan; 눈높이에 진열하다 = memajang setinggi mata. Kantin hanyalah contoh; inti kuliah adalah mengubah lingkungan pilihan tanpa paksaan.",
+    ],
+    [
+      "말하는 사람의 태도로 가장 알맞은 것을 고르십시오.",
+      ["이 방법의 효과를 인정하면서도 악용될 가능성을 경계하고 있다.", "이 방법을 전면 금지해야 한다고 주장하고 있다.", "규제와 벌금이 더 효과적이라고 강조하고 있다.", "이 방법에는 부작용이 전혀 없다고 확신하고 있다."],
+      "교묘하게 조종하다 = memanipulasi secara licik; 수단 = alat; 투명하게 = secara transparan. Pembicara memberi contoh keberhasilan, lalu dengan 다만 mengingatkan risiko penyalahgunaan dan meminta keterbukaan, bukan larangan.",
+    ],
+  ]),
+];
+
+// ---------- 쓰기: 51번 실용문 빈칸 (tambahan) ----------
+
+const BIKE = "〈자전거를 팝니다〉\n제가 다음 달에 고향으로 ( ㉠ ).\n그래서 타던 자전거를 싸게 팔려고 합니다.\n산 지 1년밖에 안 돼서 상태가 아주 좋습니다.\n관심이 있으신 분은 이 번호로 ( ㉡ ).\n010-0000-0000";
+
+const NOISE = "〈이웃께 부탁드립니다〉\n안녕하세요. 저는 502호에 사는 사람입니다.\n요즘 밤 11시가 넘으면 위층에서 ( ㉠ ) 잠을 자기가 어렵습니다.\n늦은 시간에는 조금만 ( ㉡ ).\n서로 배려하며 지냈으면 좋겠습니다.";
+
+const LETTER = "교수님께\n안녕하십니까? 저는 지난 학기에 교수님의 '한국 사회의 이해' 수업을 들은 경영학과 3학년 왕리입니다.\n이번에 해외 대학의 여름 연수 프로그램에 지원하려고 하는데 교수님의 추천서가 필요합니다.\n바쁘신 줄 알지만 혹시 추천서를 ( ㉠ )?\n추천서는 다음 달 10일까지 ( ㉡ ) 그 전에 써 주시면 정말 감사하겠습니다.\n왕리 올림";
+
+const w51B: Question[] = [
+  ...fills(W51, 1, BIKE, [
+    [
+      "제가 다음 달에 고향으로 ___.",
+      "돌아가게 되었습니다",
+      ["돌아가게 됐습니다", "돌아갑니다", "돌아갈 예정입니다", "돌아가려고 합니다", "돌아가기로 했습니다", "돌아갈 겁니다", "돌아갈 것입니다", "돌아가게 되었어요", "돌아가요", "가게 되었습니다", "가게 됐습니다", "갑니다", "갈 예정입니다", "돌아가기로 되었습니다", "돌아가야 합니다", "돌아가게 되었다", "돌아가게 됐어요", "돌아갈 예정이에요", "돌아가려고 해요", "돌아가기로 했어요", "돌아갈 거예요", "가게 되었어요", "가려고 합니다", "가기로 했습니다", "갈 겁니다"],
+      "Kalimat berikutnya diawali 그래서 (karena itu) sepeda dijual, jadi bagian kosong adalah alasannya: pulang ke kampung halaman. 고향으로 + 돌아가다 dengan -게 되었습니다 atau -(으)ㄹ 예정입니다 (rencana).",
+    ],
+    [
+      "관심이 있으신 분은 이 번호로 ___.",
+      "연락해 주십시오",
+      ["연락해 주세요", "연락 주십시오", "연락 주세요", "연락하십시오", "연락하세요", "연락해 주시기 바랍니다", "연락 바랍니다", "연락 주시기 바랍니다", "전화해 주십시오", "전화해 주세요", "전화 주십시오", "전화 주세요", "전화하세요", "문자 주세요", "문자 보내 주세요", "문자를 보내 주십시오", "연락해 주시면 됩니다", "연락 부탁드립니다", "연락 부탁드려요", "전화 부탁드립니다", "연락해 주시면 감사하겠습니다", "문자 주십시오", "문자 보내 주십시오"],
+      "Subjek 관심이 있으신 분은 (yang berminat) + 이 번호로 (ke nomor ini) menuntut permintaan sopan: 연락해 주십시오 / 전화해 주세요.",
+    ],
+  ]),
+  ...fills(W51, 2, NOISE, [
+    [
+      "요즘 밤 11시가 넘으면 위층에서 ___ 잠을 자기가 어렵습니다.",
+      "시끄러운 소리가 나서",
+      ["시끄러운 소리가 들려서", "소리가 나서", "소리가 들려서", "소리가 많이 나서", "소음이 나서", "소음이 들려서", "시끄러워서", "발소리가 나서", "발소리가 들려서", "쿵쿵거리는 소리가 들려서", "쿵쿵 소리가 나서", "큰 소리가 나서", "큰 소리가 들려서", "시끄러운 소리가 나기 때문에", "소리가 나기 때문에", "소음 때문에", "시끄러운 소리 때문에", "시끄럽게 해서", "소음이 심해서", "쿵쿵거리는 소리가 나서", "뛰는 소리가 들려서", "시끄러운 소리가 들리기 때문에", "발소리 때문에"],
+      "Judul dan kalimat sesudahnya meminta tetangga atas lebih tenang, jadi bagian kosong adalah sebab sulit tidur: suara bising. Pakai -아서/어서 atau 때문에 karena langsung diikuti akibatnya (잠을 자기가 어렵습니다).",
+    ],
+    [
+      "늦은 시간에는 조금만 ___.",
+      "조용히 해 주시기 바랍니다",
+      ["조용히 해 주세요", "조용히 해 주십시오", "조용히 해 주셨으면 좋겠습니다", "조용히 해 주셨으면 합니다", "조용히 해 주시면 감사하겠습니다", "조심해 주세요", "조심해 주십시오", "조심해 주시기 바랍니다", "조심해 주시면 감사하겠습니다", "주의해 주세요", "주의해 주십시오", "주의해 주시기 바랍니다", "신경 써 주세요", "신경 써 주십시오", "신경 써 주시기 바랍니다", "신경 써 주시면 감사하겠습니다", "배려해 주세요", "배려해 주시기 바랍니다", "조용히 해 주시면 좋겠습니다", "조심해 주셨으면 좋겠습니다", "신경 써 주셨으면 좋겠습니다", "주의해 주셨으면 합니다"],
+      "조금만 (sedikit saja) + permintaan sopan kepada tetangga: 조용히 해 주시기 바랍니다 (mohon lebih tenang) atau 조심해 주세요 / 신경 써 주세요 (mohon lebih berhati-hati).",
+    ],
+  ]),
+  ...fills(W51, 3, LETTER, [
+    [
+      "바쁘신 줄 알지만 혹시 추천서를 ___?",
+      "써 주실 수 있으십니까",
+      ["써 주실 수 있으신지요", "써 주실 수 있으신가요", "써 주실 수 있을까요", "써 주실 수 있으실까요", "써 주실 수 있습니까", "써 주실 수 있겠습니까", "써 주시겠습니까", "써 주시겠어요", "써 주실 수 있으세요", "써 주시면 안 될까요", "써 주실 수 없을까요", "써 주실 수 없으십니까", "써 주실 수 없으신지요", "작성해 주실 수 있으십니까", "작성해 주실 수 있을까요", "작성해 주시겠습니까", "부탁드려도 될까요", "부탁드려도 되겠습니까"],
+      "혹시 + tanda tanya menandai permohonan yang sangat sopan kepada dosen: 써 주실 수 있으십니까? / 써 주실 수 있을까요? Bentuk hormat -(으)시- wajib karena ditujukan kepada 교수님.",
+    ],
+    [
+      "추천서는 다음 달 10일까지 ___ 그 전에 써 주시면 정말 감사하겠습니다.",
+      "제출해야 해서",
+      ["제출해야 하기 때문에", "제출해야 하므로", "제출해야 하는데", "제출해야 하니", "제출해야 되어서", "제출해야 돼서", "내야 해서", "내야 하기 때문에", "내야 하므로", "내야 하는데", "내야 돼서", "보내야 해서", "보내야 하기 때문에", "보내야 하는데", "제출하게 되어 있어서", "제출해야 하니까", "내야 하니까", "보내야 하므로", "보내야 돼서", "제출해야 되기 때문에"],
+      "그 전에 (sebelum itu) merujuk ke tenggat tanggal 10, jadi bagian kosong menyebut alasan: surat harus diserahkan paling lambat tanggal itu. -아/어야 해서 = karena harus ….",
+    ],
+  ]),
+];
+
+// ---------- 쓰기: 52번 설명문 빈칸 (tambahan) ----------
+
+const NAP = "점심을 먹은 후에는 졸음이 오기 쉽다. 이때 15분 정도 짧게 낮잠을 자면 오후에 ( ㉠ ). 그러나 낮잠을 너무 오래 자면 오히려 몸이 더 무겁게 느껴지고 밤에 잠이 잘 오지 않을 수도 있다. 따라서 낮잠은 ( ㉡ ) 것이 좋다.";
+
+const BLUE = "파란색은 식욕을 떨어뜨리는 색으로 알려져 있다. 자연에는 파란색 음식이 드물어서 사람들이 파란 음식을 ( ㉠ ) 여기기 쉽기 때문이다. 반대로 빨간색이나 주황색은 식욕을 돋우는 효과가 있다고 한다. 그래서 많은 식당들이 실내를 꾸밀 때 ( ㉡ ).";
+
+const BYSTANDER = "위급한 상황에서 주변에 사람이 많을수록 오히려 도움을 받기 어려울 수 있다. 사람들이 ( ㉠ ) 생각하여 직접 나서지 않기 때문이다. 이를 '방관자 효과'라고 한다. 따라서 도움이 필요할 때는 막연히 '도와주세요'라고 외치기보다 특정한 사람을 지목하여 ( ㉡ ) 것이 효과적이다.";
+
+const w52B: Question[] = [
+  ...fills(W52, 1, NAP, [
+    [
+      "이때 15분 정도 짧게 낮잠을 자면 오후에 ___.",
+      "집중이 더 잘된다",
+      ["집중이 잘된다", "집중이 잘 된다", "집중이 더 잘 된다", "더 집중할 수 있다", "집중할 수 있다", "집중력이 높아진다", "집중력이 좋아진다", "덜 피곤하다", "덜 피곤해진다", "덜 졸리다", "피로가 풀린다", "피곤이 풀린다", "머리가 맑아진다", "일이 더 잘된다", "일이 더 잘 된다", "공부가 더 잘된다", "공부가 더 잘 된다", "기운이 난다", "힘이 난다", "더 집중이 잘된다", "더 집중이 잘 된다", "졸리지 않다", "피곤하지 않다", "능률이 오른다", "효율이 높아진다", "개운해진다"],
+      "Kalimat sesudahnya diawali 그러나 (namun) lalu menyebut efek buruk tidur siang yang terlalu lama, jadi bagian ini harus efek baik tidur siang singkat: 집중이 더 잘된다 / 덜 피곤하다. Pakai gaya tulis -ㄴ다/-다.",
+    ],
+    [
+      "따라서 낮잠은 ___ 것이 좋다.",
+      "짧게 자는",
+      ["짧게만 자는", "잠깐 자는", "잠깐만 자는", "조금만 자는", "15분 정도만 자는", "15분 정도 자는", "15분만 자는", "오래 자지 않는", "너무 오래 자지 않는", "길게 자지 않는", "짧게 잠깐 자는", "짧게 끝내는", "너무 길지 않게 자는", "15분 정도로 짧게 자는", "짧은 시간 동안 자는", "짧은 시간만 자는", "오래 자지 않도록 하는"],
+      "따라서 (oleh karena itu) menyimpulkan: tidur siang lama berefek buruk, tidur siang singkat berefek baik, jadi sebaiknya tidur sebentar. 것 menuntut bentuk penjelas -는: 짧게 자는.",
+    ],
+  ]),
+  ...fills(W52, 2, BLUE, [
+    [
+      "자연에는 파란색 음식이 드물어서 사람들이 파란 음식을 ___ 여기기 쉽기 때문이다.",
+      "먹을 수 없는 것으로",
+      ["먹을 수 없는 음식으로", "먹으면 안 되는 것으로", "먹으면 안 되는 음식으로", "먹지 못하는 것으로", "먹지 못하는 음식으로", "상한 것으로", "상한 음식으로", "위험한 것으로", "위험한 음식으로", "낯선 것으로", "낯선 음식으로", "먹기 어려운 것으로", "이상한 것으로", "이상한 음식으로", "독이 있는 것으로", "독이 든 것으로", "먹으면 위험한 것으로", "먹을 수 없다고", "먹으면 안 된다고", "위험하다고", "상했다고"],
+      "여기다 memakai pola N(으)로 여기다 (menganggap sebagai N), atau kutipan tak langsung -다고 여기다 (mis. 먹을 수 없다고 / 위험하다고 여기다). Karena makanan biru jarang di alam, orang menganggapnya tidak bisa dimakan atau berbahaya; itulah sebab nafsu makan turun.",
+    ],
+    [
+      "그래서 많은 식당들이 실내를 꾸밀 때 ___.",
+      "빨간색이나 주황색을 많이 사용한다",
+      ["빨간색이나 주황색을 사용한다", "빨간색이나 주황색을 많이 쓴다", "빨간색이나 주황색을 쓴다", "빨간색이나 주황색을 이용한다", "빨간색이나 주황색을 많이 이용한다", "빨간색과 주황색을 많이 사용한다", "빨간색과 주황색을 사용한다", "빨간색과 주황색을 많이 쓴다", "빨간색을 많이 사용한다", "빨간색을 많이 쓴다", "주황색을 많이 사용한다", "빨간색이나 주황색으로 꾸민다", "빨간색이나 주황색을 활용한다", "파란색을 피한다", "파란색을 사용하지 않는다", "파란색을 잘 쓰지 않는다", "파란색을 쓰지 않는다", "빨간색이나 주황색을 주로 사용한다", "빨간색이나 주황색을 자주 사용한다", "빨간색이나 주황색을 많이 활용한다", "빨간색이나 주황색을 사용하는 경우가 많다", "파란색을 잘 사용하지 않는다"],
+      "그래서 (karena itu) menarik akibat dari kalimat sebelumnya: merah dan oranye membangkitkan nafsu makan, jadi restoran banyak memakai warna itu (atau menghindari biru). Gaya tulis -ㄴ다.",
+    ],
+  ]),
+  ...fills(W52, 3, BYSTANDER, [
+    [
+      "사람들이 ___ 생각하여 직접 나서지 않기 때문이다.",
+      "다른 사람이 도와줄 것이라고",
+      ["다른 사람이 도와줄 거라고", "다른 사람이 도와주리라고", "다른 사람이 도울 것이라고", "다른 사람이 나설 것이라고", "다른 사람이 해결할 것이라고", "다른 사람이 신고할 것이라고", "다른 누군가가 도와줄 것이라고", "누군가 도와줄 것이라고", "누군가가 도와줄 것이라고", "누군가 도와줄 거라고", "누군가 도와주리라고", "누군가 도울 것이라고", "누군가 나설 것이라고", "누군가 신고할 것이라고", "누군가가 나설 것이라고", "다른 사람들이 도와줄 것이라고", "다른 사람들이 도와줄 거라고", "다른 사람이 도와줄 것으로", "누군가 도와줄 것으로", "다른 사람이 대신 도와줄 것이라고", "다른 사람이 도와주겠지라고"],
+      "생각하다 di sini butuh kutipan tak langsung -(으)ㄹ 것이라고. Karena banyak orang, masing-masing mengira orang lain akan menolong (다른 사람이 도와줄 것이라고), sehingga tak ada yang bertindak.",
+    ],
+    [
+      "따라서 도움이 필요할 때는 막연히 '도와주세요'라고 외치기보다 특정한 사람을 지목하여 ___ 것이 효과적이다.",
+      "도움을 요청하는",
+      ["도움을 부탁하는", "도움을 청하는", "도움을 구하는", "도와 달라고 부탁하는", "도와 달라고 요청하는", "도와 달라고 말하는", "도와달라고 부탁하는", "도와달라고 요청하는", "도와달라고 말하는", "구체적으로 도움을 요청하는", "구체적으로 부탁하는", "직접 부탁하는", "직접 도움을 요청하는", "부탁하는", "요청하는", "도와 달라고 하는", "도와달라고 하는", "그 사람에게 도움을 요청하는", "그 사람에게 부탁하는", "직접 도와 달라고 부탁하는"],
+      "막연히 (secara samar) dikontraskan dengan 특정한 사람을 지목하여 (menunjuk orang tertentu), lalu meminta pertolongan kepadanya. 것 menuntut bentuk -는: 도움을 요청하는.",
+    ],
+  ]),
+];
+
+// ---------- 읽기: 빈칸에 알맞은 문법 고르기 (tambahan) ----------
+
+const grammarsB: Question[] = [
+  ...grammar(1, [
+    ["내년에 한국 대학에 (　) 지금 열심히 한국어를 공부하고 있다.", ["입학하려고", "입학해서", "입학하거나", "입학하다가"], "-(으)려고 = untuk/dengan maksud. Masuk universitas baru terjadi tahun depan (내년에), jadi itu tujuan belajar sekarang. 입학해서 berarti sudah masuk, bertentangan dengan 내년에."],
+    ["밥을 (　) 손을 깨끗이 씻으세요.", ["먹기 전에", "먹느라고", "먹었더니", "먹는 바람에"], "-기 전에 = sebelum. Kalimat perintah (-으세요) tidak bisa dipakai setelah -느라고 dan -는 바람에, sedangkan -었더니 menceritakan hasil di masa lalu."],
+  ]),
+  ...grammar(3, [
+    ["회사가 이렇게 어려운 (　) 월급을 올려 달라고 하기는 어렵다.", ["마당에", "김에", "덕분에", "대로"], "-(으)ㄴ/는 마당에 = dalam keadaan (yang sudah begini) …, biasanya diikuti hal yang tidak pantas atau sulit dilakukan. -는 김에 = sekalian; 덕분에 = berkat (sebab positif), tidak cocok dengan keadaan sulit."],
+    ["아기가 (　) 엄마는 발소리를 죽이며 조용히 방을 나갔다.", ["깰세라", "깨건대", "깨자니", "깰지언정"], "-(으)ㄹ세라 = khawatir kalau-kalau …, sehingga berhati-hati. 발소리를 죽이다 = melangkah tanpa suara. -(으)ㄹ지언정 = lebih baik … daripada (bertentangan), -자니 = kalau mau … (subjeknya harus sama)."],
+  ]),
+];
+
+// ---------- 읽기: 비슷한 의미 표현 고르기 (tambahan) ----------
+
+const similarsB: Question[] = [
+  ...similar(1, [
+    ["날씨가 ⟨추워서⟩ 두꺼운 옷을 입었다.", ["춥기 때문에", "추운데도", "추우려고", "추운 대신"], "-아서/어서 di sini = karena. -기 때문에 juga menyatakan sebab. -(으)ㄴ데도 = walaupun, maknanya berlawanan."],
+    ["이번 주말에는 집에서 영화를 ⟨볼까 해요⟩.", ["보려고 해요", "본 적이 있어요", "볼 수 없어요", "봐야 해요"], "-(으)ㄹ까 하다 = berniat/kepikiran untuk …. -(으)려고 하다 juga menyatakan niat. -아/어야 하다 = harus, bukan niat."],
+  ]),
+  ...similar(3, [
+    ["준비가 그렇게 부족했으니 그 일은 처음부터 ⟨실패할 수밖에 없었다⟩.", ["실패할 것이 뻔했다", "실패할 뻔했다", "실패할 리가 없었다", "실패하기는커녕"], "-(으)ㄹ 수밖에 없다 = mau tidak mau pasti …. -(으)ㄹ 것이 뻔하다 = sudah jelas pasti …. -(으)ㄹ 뻔했다 = hampir saja (tetapi tidak terjadi), maknanya berbeda."],
+    ["사장님의 말씀을 ⟨듣고 보니⟩ 내 생각이 짧았다는 것을 알게 되었다.", ["듣고 나서 생각해 보니", "듣기 전에", "듣는 대신", "들을 겸"], "-고 보니 = setelah melakukan …, baru menyadari …. Sama dengan -고 나서 생각해 보니. 생각이 짧다 = pemikiran dangkal; -(으)ㄹ 겸 = sekalian."],
+  ]),
+];
+
+// ---------- 읽기: 화제 고르기 (광고·안내문) (tambahan) ----------
+
+const topicsB: Question[] = [
+  ...topic(1, [
+    ["뜨끈한 물에 몸을 담그면 하루의 피로가 싹!\n24시간 영업, 수건 무료 제공", ["목욕탕", "수영장", "세탁소", "미용실"], "뜨끈하다 = hangat-panas; 몸을 담그다 = merendam badan; 피로 = lelah. Berendam air panas untuk melepas lelah = 목욕탕 (pemandian umum). Kolam renang untuk berenang, bukan merendam badan."],
+    ["아이가 밤에 열이 나도 걱정하지 마세요.\n평일 밤 10시까지 진료, 토요일 오후에도 진료합니다.", ["소아과", "약국", "어린이집", "놀이터"], "열이 나다 = demam; 진료 = pemeriksaan dokter. Yang melakukan 진료 untuk anak adalah 소아과 (dokter anak). Apotek tidak melakukan pemeriksaan."],
+  ]),
+  ...topic(2, [
+    ["출발 30일 전까지 예약하시면 20% 할인!\n창가 자리 무료 지정, 짐은 15kg까지 무료", ["항공권", "고속버스 승차권", "호텔 숙박", "여행 가방"], "출발 = keberangkatan; 창가 자리 = kursi dekat jendela; 짐 = bagasi. Batas bagasi gratis dalam kilogram adalah ciri tiket pesawat (항공권)."],
+    ["버리기 전에 한 번 더 생각해 보세요.\n고장 난 우산, 시계, 장난감을 무료로 고쳐 드립니다.", ["무료 수리 서비스", "중고 물품 판매", "분리수거 방법", "장난감 대여"], "고장 나다 = rusak; 고치다 = memperbaiki. Barang rusak diperbaiki gratis = 무료 수리 서비스. Iklan ini tidak menjual atau menyewakan barang."],
+  ]),
+  ...topic(3, [
+    ["책상 앞에 앉기만 하면 딴생각이 드시나요?\n알림은 끄고, 할 일은 25분 단위로 나누고, 쉬는 시간은 꼭 지키세요.", ["집중력을 높이는 방법", "휴대폰 요금 절약", "책상을 고르는 방법", "직장의 휴식 시간 규정"], "딴생각 = pikiran melantur; 알림 = notifikasi; 단위 = satuan. Mematikan notifikasi, membagi waktu kerja, dan menjaga waktu istirahat adalah kiat agar fokus."],
+    ["넷이 따로 타면 차가 네 대, 함께 타면 한 대입니다.\n출퇴근길, 같은 방향 이웃과 한 차로 함께 가세요.", ["승용차 함께 타기", "대중교통 요금 안내", "도로 확장 공사", "중고차 판매"], "따로 타면 네 대, 함께 타면 한 대 = kalau empat orang naik sendiri-sendiri ada empat mobil, kalau naik bersama cukup satu. 같은 방향 이웃과 한 차로 = satu mobil dengan tetangga searah: ajakan berbagi kendaraan (카풀)."],
+  ]),
+];
+
+// ---------- 읽기: 내용과 같은 것 고르기 (tambahan) ----------
+
+const matchesRB: Question[] = [
+  ...matchR(1, [
+    [
+      "〈수영장 이용 안내〉\n이용 시간: 평일 오전 6시~오후 9시 (주말은 오후 6시까지)\n휴관일: 매월 첫째 주 월요일\n수영 모자를 반드시 써야 합니다.\n어린이(만 12세 이하)는 보호자와 함께 이용해야 합니다.",
+      ["주말에는 오후 6시에 문을 닫는다.", "수영 모자는 쓰지 않아도 된다.", "매주 월요일에 쉰다.", "어린이는 혼자 이용할 수 있다."],
+      "휴관일 = hari tutup; 매월 첫째 주 = minggu pertama setiap bulan; 반드시 = wajib; 보호자 = pendamping/wali. Tutup hanya Senin minggu pertama, bukan setiap Senin.",
+    ],
+    [
+      "우리 회사 1층에는 작은 도서 코너가 있다. 직원들이 다 읽은 책을 가져다 놓으면 다른 직원이 자유롭게 빌려 갈 수 있다. 빌린 책은 2주 안에 돌려놓아야 하지만, 마음에 드는 책은 자기 책과 바꿔 가도 된다.",
+      ["직원들은 자기 책과 코너의 책을 바꿀 수 있다.", "도서 코너는 회사 꼭대기 층에 있다.", "책은 한 달 동안 빌릴 수 있다.", "책을 빌리려면 돈을 내야 한다."],
+      "가져다 놓다 = membawa dan menaruh; 돌려놓다 = mengembalikan ke tempatnya; 바꿔 가다 = menukar lalu membawa pulang. Pojok buku ada di lantai 1, batas pinjam 2 minggu, dan gratis (자유롭게).",
+    ],
+  ]),
+  ...matchR(3, [
+    [
+      "한 연구팀이 직장인 2천 명을 조사한 결과, 하루 평균 수면 시간이 6시간 미만인 사람은 7~8시간 자는 사람보다 업무 중 실수를 할 가능성이 1.5배 높은 것으로 나타났다. 흥미로운 점은 잠이 부족한 사람들이 자신의 집중력을 오히려 더 높게 평가했다는 것이다. 연구팀은 피로에 익숙해지면 자신의 상태를 객관적으로 판단하기 어려워진다고 설명했다.",
+      ["잠이 부족한 사람들은 자신의 집중력을 높게 평가했다.", "7~8시간 자는 사람이 실수를 더 많이 했다.", "피로에 익숙해지면 자기 상태를 정확히 판단할 수 있다.", "이 조사는 대학생을 대상으로 했다."],
+      "미만 = kurang dari; 가능성 = kemungkinan; 객관적으로 = secara objektif. Yang kurang tidur lebih sering keliru, tetapi justru menilai konsentrasinya lebih tinggi, karena terbiasa lelah membuat penilaian diri tidak objektif.",
+    ],
+    [
+      "조선 시대에는 궁궐 밖에 '신문고'라는 북이 걸려 있었다. 억울한 일을 당한 백성이 이 북을 치면 왕이 그 사연을 듣고 해결해 주도록 한 제도였다. 그러나 실제로는 절차가 까다로워 지방에 사는 평범한 백성이 이용하기는 쉽지 않았고, 주로 한양에 사는 관리나 양반들이 활용하였다.",
+      ["지방의 평범한 백성은 신문고를 이용하기 어려웠다.", "신문고는 궁궐 안에 걸려 있었다.", "신문고는 주로 지방 농민들이 이용했다.", "신문고는 절차가 간단해서 누구나 쉽게 쳤다."],
+      "억울하다 = merasa diperlakukan tidak adil; 사연 = kisah/keluhan; 절차가 까다롭다 = prosedurnya rumit; 한양 = Seoul masa Joseon. Karena prosedurnya rumit, rakyat daerah sulit memakainya; yang banyak memakai justru pejabat dan bangsawan di ibu kota.",
+    ],
+  ]),
+];
+
+// ---------- 읽기: 순서 배열 (tambahan) ----------
+
+const ordersB: Question[] = [
+  order(
+    1,
+    ["나는 어제 처음으로 혼자 미용실에 갔다.", "미용사에게 머리를 짧게 잘라 달라고 말했다.", "그런데 다 자르고 거울을 보니 생각보다 너무 짧았다.", "그래도 친구들이 잘 어울린다고 해서 기분이 좋아졌다."],
+    "Pembuka (pertama kali ke salon sendirian) → meminta dipotong pendek → 그런데 (ternyata) hasilnya terlalu pendek → 그래도 (meski begitu) teman-teman bilang cocok. 그래도 harus datang sesudah hal yang mengecewakan.",
+  ),
+  order(
+    1,
+    ["우리 동네에는 오래된 빵집이 하나 있다.", "이 빵집은 30년 동안 같은 자리에서 빵을 만들어 왔는데 맛이 변하지 않아 단골손님이 많다.", "특히 아침 일찍 나오는 단팥빵이 유명하다.", "그래서 이 단팥빵을 사려고 문을 열기 전부터 사람들이 줄을 서서 기다린다."],
+    "Pembuka → 이 빵집 (toko roti ini) merujuk ke kalimat pembuka → 특히 (terutama) merinci kepopulerannya → 그래서 이 단팥빵을 사려고 (karena itu, demi membeli roti kacang merah ini) orang antre sebelum toko buka. 이 단팥빵 hanya bisa muncul sesudah kalimat yang memperkenalkan 단팥빵. 단골손님 = pelanggan tetap.",
+  ),
+  order(
+    2,
+    ["어느 도서관에서 '사람 책'이라는 특별한 행사를 열었다.", "이 행사에서는 책 대신 사람을 빌려 그 사람의 이야기를 듣는다.", "예를 들어 소방관을 빌리면 30분 동안 소방관의 경험을 직접 들을 수 있다.", "참가자들은 평소에 만나기 어려운 사람들과 대화할 수 있어서 좋았다고 말했다."],
+    "Pengenalan acara → 이 행사 (acara ini) menjelaskan caranya → 예를 들어 (misalnya) contoh petugas pemadam kebakaran → tanggapan peserta sebagai penutup.",
+  ),
+  order(
+    3,
+    ["많은 사람들이 '빨리빨리'를 한국 사회의 대표적인 특징으로 꼽는다.", "이러한 문화는 짧은 기간에 경제를 성장시키는 원동력이 되기도 했다.", "그러나 속도만을 중시하다 보니 안전이나 절차를 소홀히 하는 문제도 생겼다.", "따라서 이제는 속도와 함께 과정의 질을 돌아보는 균형 잡힌 시각이 필요하다."],
+    "Pernyataan umum → 이러한 문화 (budaya seperti ini) merujuk ke 빨리빨리 dan menyebut sisi positif (원동력 = daya dorong) → 그러나 sisi negatif (소홀히 하다 = mengabaikan) → 따라서 kesimpulan yang menyeimbangkan keduanya.",
+  ),
+  order(
+    3,
+    ["식물은 움직일 수 없기 때문에 위험에 대처하는 독특한 방법을 발달시켜 왔다.", "예를 들어 어떤 식물은 곤충에게 잎을 갉아 먹히면 특정한 화학 물질을 공기 중으로 내보낸다.", "이 물질을 감지한 주변의 식물들은 곤충이 싫어하는 성분을 미리 만들어 공격에 대비한다.", "이처럼 식물들은 말을 하지 않을 뿐 나름의 방식으로 서로 소통하고 있는 셈이다."],
+    "Pernyataan umum → 예를 들어 (misalnya) tanaman yang daunnya digerogoti (갉아 먹히다) melepaskan zat kimia → 이 물질 (zat ini) ditangkap tanaman sekitar (감지하다 = mendeteksi) → 이처럼 (dengan demikian) kesimpulan.",
+  ),
+];
+
+// ---------- 읽기: 신문 기사 제목 이해 (tambahan) ----------
+
+const headlinesB: Question[] = [
+  ...headline(1, [
+    [
+      "폭설에 하늘길 '꽁꽁'… 항공편 무더기 결항",
+      ["눈이 많이 내려 많은 비행기가 뜨지 못했다.", "눈이 그쳐서 비행기 운항이 다시 시작되었다.", "추운 날씨에 공항 이용객이 크게 늘었다.", "폭설 때문에 항공권 가격이 크게 내렸다."],
+      "폭설 = hujan salju lebat; 하늘길 = jalur udara; 꽁꽁 = membeku/terkunci rapat; 무더기 = dalam jumlah banyak sekaligus; 결항 = penerbangan dibatalkan.",
+    ],
+    [
+      "동네 축제 '북적'… 외국인 관광객도 '엄지 척'",
+      ["동네 축제에 사람이 많이 왔고 외국인 관광객도 좋게 평가했다.", "동네 축제에 사람이 적어서 썰렁했다.", "외국인 관광객 때문에 축제가 취소되었다.", "외국인 관광객이 축제가 시끄럽다고 불평했다."],
+      "북적(북적) = ramai berjejal; 엄지 척 = mengacungkan jempol (memuji). Festival ramai dan wisatawan asing pun memuji.",
+    ],
+  ]),
+  ...headline(2, [
+    [
+      "1인 가구 '혼밥' 늘자 편의점 도시락 판매 '껑충'",
+      ["혼자 밥을 먹는 사람이 늘면서 편의점 도시락 판매가 크게 늘었다.", "편의점 도시락 가격이 크게 올랐다.", "혼자 밥을 먹는 사람이 줄어 도시락 판매가 줄었다.", "편의점이 1인 가구를 위해 식당을 열었다."],
+      "혼밥 = makan sendirian; -자 = begitu …; 껑충 = melonjak. Yang melonjak adalah penjualan, bukan harga.",
+    ],
+    [
+      "잇단 개인 정보 유출에 소비자 '불안'… 보안 대책은 '뒷북'",
+      ["개인 정보 유출이 계속되어 소비자는 불안한데 보안 대책은 늦게 나왔다.", "보안 대책을 미리 마련해 정보 유출을 막았다.", "소비자들은 개인 정보 유출에 관심이 없다.", "개인 정보 유출이 처음으로 발생했다."],
+      "잇단 = beruntun; 유출 = kebocoran; 뒷북(을 치다) = bertindak setelah semuanya terlambat. Kebocoran sudah berulang, dan langkah pengamanan baru muncul belakangan.",
+    ],
+  ]),
+  ...headline(3, [
+    [
+      "수출 '훈풍'에도 내수는 '찬바람'… 체감 경기 여전히 싸늘",
+      ["수출은 좋아졌지만 국내 소비는 부진해 사람들이 느끼는 경기는 여전히 나쁘다.", "수출과 국내 소비가 모두 좋아져 경기가 회복되었다.", "수출이 줄어서 국내 소비도 함께 줄었다.", "날씨가 추워져서 수출이 줄어들었다."],
+      "훈풍 = angin hangat (kondisi membaik); 내수 = konsumsi domestik; 찬바람 = angin dingin (lesu); 체감 경기 = kondisi ekonomi yang dirasakan masyarakat; 싸늘하다 = dingin. Kata cuaca di judul adalah kiasan, bukan cuaca sungguhan.",
+    ],
+    [
+      "'백년가게' 지정 늘었지만… 이어받을 사람 없어 '속앓이'",
+      ["오래된 가게로 지정되는 곳은 늘었지만 가게를 이어받을 사람이 없어 고민이다.", "오래된 가게들이 한꺼번에 모두 문을 닫았다.", "가게를 물려받으려는 사람이 많아 다툼이 생겼다.", "지정 기준이 엄격해져 백년가게 지정이 줄었다."],
+      "지정 = penetapan; 이어받다 = meneruskan/mewarisi; 속앓이 = memendam kesusahan. Jumlah toko yang ditetapkan justru bertambah; masalahnya tidak ada penerus.",
+    ],
+  ]),
+];
+
+// ---------- 읽기: 빈칸에 알맞은 내용 고르기 (tambahan) ----------
+
+const contentsB: Question[] = [
+  ...content(1, [
+    [
+      "운동을 하기 전에는 꼭 준비 운동을 해야 한다. 몸이 굳어 있는 상태에서 갑자기 움직이면 (　) 때문이다. 5분 정도 가볍게 몸을 풀어 주면 부상을 막을 수 있다.",
+      ["다치기 쉽기", "살이 빠지기", "잠이 오기", "배가 고프기"],
+      "준비 운동 = pemanasan; 굳다 = kaku; 몸을 풀다 = melemaskan badan; 부상 = cedera. Kalimat terakhir menyebut 부상을 막다 (mencegah cedera), jadi alasannya mudah cedera.",
+    ],
+    [
+      "요즘은 종이 지도 대신 휴대폰 지도를 쓰는 사람이 많다. 휴대폰 지도는 지금 내가 있는 위치를 알려 주고 (　). 그래서 처음 가는 곳도 쉽게 찾아갈 수 있다.",
+      ["가는 길도 안내해 준다", "배터리를 많이 쓴다", "값이 아주 비싸다", "글씨가 너무 작다"],
+      "위치 = lokasi; 안내하다 = memandu; 찾아가다 = menemukan jalan ke. 그래서 (karena itu) tempat baru mudah ditemukan, jadi bagian kosong harus kelebihan peta ponsel, yaitu memandu jalan.",
+    ],
+  ]),
+  ...content(2, [
+    [
+      "물건을 살 때 '1+1'이라는 표시를 보면 왠지 이득을 보는 것 같다. 하지만 필요하지 않은 물건까지 사게 되면 결국 (　). 그러므로 할인 행사를 볼 때는 정말 필요한 물건인지 먼저 따져 보는 것이 좋다.",
+      ["돈을 더 쓰게 되는 셈이다", "돈을 아끼게 되는 셈이다", "물건값이 오르게 된다", "가게가 손해를 보게 된다"],
+      "왠지 = entah kenapa; 이득을 보다 = untung; 따져 보다 = menimbang. 하지만 membalik kesan untung: membeli yang tidak perlu justru berarti mengeluarkan uang lebih banyak.",
+    ],
+  ]),
+  ...content(3, [
+    [
+      "흔히 겸손은 자신을 낮추는 태도로 이해된다. 그러나 자신의 능력을 지나치게 낮춰 말하는 것은 오히려 상대를 불편하게 할 수 있다. 칭찬을 받았을 때 '아니에요, 저는 아무것도 아니에요'라고 거듭 부정하면 칭찬한 사람의 판단을 (　) 것이 되기 때문이다. 진정한 겸손은 자신을 깎아내리는 것이 아니라 상대의 말을 감사히 받아들이는 데 있다.",
+      ["틀렸다고 말하는", "높이 평가하는", "그대로 따르는", "공개적으로 칭찬하는"],
+      "겸손 = kerendahan hati; 거듭 = berulang kali; 부정하다 = menyangkal; 깎아내리다 = merendahkan. Menyangkal pujian berulang kali sama saja dengan mengatakan penilaian si pemuji keliru; itu sebabnya lawan bicara merasa tidak nyaman.",
+    ],
+    [
+      "언어는 끊임없이 변한다. 새로운 단어가 생기고, 한때 자주 쓰이던 말이 사라지기도 한다. 이런 변화를 두고 언어가 오염되고 있다고 걱정하는 사람도 있다. 그러나 언어의 변화는 그 언어를 쓰는 사람들의 삶이 변했다는 증거이기도 하다. 따라서 변화 자체를 막으려 하기보다는 (　) 태도가 필요하다.",
+      ["그 변화가 무엇을 반영하는지 살펴보는", "새로운 단어를 모두 금지하는", "옛날 말만 사용하는", "외국어를 배우지 않는"],
+      "끊임없이 = terus-menerus; 오염되다 = tercemar; 증거 = bukti; 반영하다 = mencerminkan. Karena perubahan bahasa adalah bukti perubahan hidup penuturnya, sikap yang tepat adalah meneliti apa yang dicerminkannya, bukan melarang.",
+    ],
+  ]),
+];
+
+// ---------- 읽기: 주제·필자의 의도 고르기 (tambahan) ----------
+
+const mainsRB: Question[] = [
+  ...mainR(1, [
+    [
+      "하루를 마치고 짧게라도 일기를 쓰면 좋은 점이 많다. 그날 있었던 일을 돌아보며 잘한 점과 아쉬운 점을 정리할 수 있다. 또 속상했던 일도 글로 쓰다 보면 마음이 한결 가벼워진다. 하루에 몇 줄이라도 일기를 써 보자.",
+      ["짧게라도 날마다 일기를 쓰는 것이 좋다.", "일기는 길고 자세하게 써야 한다.", "속상한 일은 다른 사람에게 말해야 한다.", "일기는 아침에 쓰는 것이 좋다."],
+      "돌아보다 = merenungkan kembali; 속상하다 = kesal/sedih; 한결 = jauh lebih. Penulis menyebut manfaat menulis buku harian dan mengajak menulis walau hanya beberapa baris.",
+    ],
+    [
+      "〈화단 가꾸기 행사 안내〉\n우리 아파트 놀이터 옆 화단에 꽃을 심는 행사를 엽니다. 이번 토요일 오전 10시에 시작하며, 꽃과 장갑은 관리사무소에서 준비합니다. 아이들과 함께 오셔서 우리 아파트를 더 예쁘게 꾸며 주시기 바랍니다.",
+      ["꽃 심기 행사에 참여해 달라고 부탁하려고", "놀이터 공사 일정을 알리려고", "관리사무소에서 꽃을 판매하려고", "화단이 망가진 것에 대해 사과하려고"],
+      "화단 = petak bunga; 가꾸다 = merawat/menata; 장갑 = sarung tangan. Kalimat penutup -아/어 주시기 바랍니다 (mohon …) menunjukkan tujuan: mengajak warga ikut menanam bunga. Bunga disediakan, bukan dijual.",
+      PURPOSE,
+    ],
+  ]),
+  ...mainR(3, [
+    [
+      "여러 지자체가 관광객을 끌어들이기 위해 경쟁적으로 대형 조형물을 세우고 있다. 그러나 막대한 예산을 들인 조형물 가운데 상당수는 지역의 역사나 특색과 아무 관련이 없어 관광객의 관심을 끌지 못한 채 방치되고 있다. 보여 주기식 사업에 예산을 쓰기 전에 그 지역만이 가진 이야기가 무엇인지부터 고민해야 한다.",
+      ["보여 주기식 조형물 사업을 비판하고 있다.", "대형 조형물 건설을 적극 지지하고 있다.", "관광객의 무관심을 탓하고 있다.", "조형물 예산을 더 늘리라고 요구하고 있다."],
+      "조형물 = monumen/patung besar; 막대한 = sangat besar; 특색 = ciri khas; 방치되다 = dibiarkan terbengkalai; 보여 주기식 = asal pamer. Penulis menyalahkan proyek yang tidak terkait identitas daerah, bukan wisatawannya.",
+      ATTITUDE,
+    ],
+    [
+      "우리는 흔히 기억력이 좋은 사람을 부러워한다. 그러나 망각은 단순한 기억의 실패가 아니다. 모든 것을 기억한다면 뇌는 불필요한 정보에 짓눌려 정작 중요한 판단을 내리기 어려울 것이다. 잊는다는 것은 뇌가 중요한 정보를 가려내기 위해 덜 중요한 것을 정리하는 과정이며, 이 덕분에 우리는 새로운 것을 배우고 고통스러운 경험에서 벗어날 수도 있다.",
+      ["망각은 뇌가 정보를 정리하는 데 필요한 과정이다.", "기억력이 좋은 사람이 더 행복하다.", "모든 정보를 기억하도록 노력해야 한다.", "망각은 뇌의 기능이 약해졌다는 증거이다."],
+      "망각 = lupa/melupakan; 짓눌리다 = tertindih; 정작 = justru (yang sebenarnya penting); 가려내다 = memilah. Sesudah 그러나 penulis menyatakan lupa bukan kegagalan, melainkan proses merapikan informasi yang bermanfaat.",
+    ],
+  ]),
+];
+
+// ---------- 읽기: 문장 넣기 (tambahan) ----------
+
+const insertsB: Question[] = [
+  insert(
+    1,
+    "나는 지난달부터 회사 근처 공원에서 점심을 먹는다. ( ㉠ ) 전에는 사무실 책상에서 컴퓨터를 보면서 대충 먹었다. ( ㉡ ) 그런데 동료의 권유로 도시락을 들고 공원에 나가 보았다. ( ㉢ ) 나무 그늘 아래에서 밥을 먹으니 오후에 일할 때 머리가 훨씬 맑았다. ( ㉣ )",
+    "그래서 요즘은 비가 오지 않는 날이면 꼭 공원에 나간다.",
+    3,
+    "그래서 (karena itu) butuh alasan di depannya. Alasannya baru muncul di kalimat terakhir: makan di bawah pohon membuat kepala jauh lebih segar saat bekerja. Di tempat lain belum ada alasan untuk rutin ke taman: posisi ㉣.",
+  ),
+  insert(
+    1,
+    "우리 집 고양이는 아침마다 나를 깨운다. ( ㉠ ) 발로 내 얼굴을 톡톡 치기도 하고 귀 옆에서 큰 소리로 울기도 한다. ( ㉡ ) 하지만 덕분에 회사에 한 번도 지각하지 않았다. ( ㉢ ) 이제 고양이는 우리 집의 알람 시계나 마찬가지이다. ( ㉣ )",
+    "처음에는 이런 고양이 때문에 잠을 설쳐서 짜증이 나기도 했다.",
+    1,
+    "이런 고양이 merujuk ke cara kucing membangunkan yang baru dijelaskan, dan 하지만 덕분에 (tetapi berkat itu) membalik perasaan kesal tersebut. Jadi kalimat ini harus di antara keduanya: posisi ㉡. 잠을 설치다 = tidur terganggu.",
+  ),
+  insert(
+    2,
+    "'제로 웨이스트' 가게가 하나둘 생겨나고 있다. ( ㉠ ) 이런 가게에서는 손님들이 집에서 빈 병이나 통을 가져와 세제나 곡물을 필요한 만큼만 담아 간다. ( ㉡ ) 물건값은 담은 양의 무게에 따라 계산한다. ( ㉢ ) 처음에는 번거롭다는 반응도 있었지만 쓰레기를 줄이는 데 동참하려는 손님이 꾸준히 늘고 있다. ( ㉣ )",
+    "제로 웨이스트란 쓰레기가 나오지 않도록 생활하는 것을 말한다.",
+    0,
+    "Definisi (-(이)란 … 을/를 말한다) diletakkan tepat setelah istilah 제로 웨이스트 pertama kali muncul, sebelum contoh cara belanjanya: posisi ㉠. 동참하다 = ikut serta; 번거롭다 = merepotkan.",
+  ),
+  insert(
+    2,
+    "어릴 때는 책을 소리 내어 읽다가 자라면서 대부분 눈으로만 읽게 된다. ( ㉠ ) 그런데 소리 내어 읽기는 어른에게도 도움이 된다. ( ㉡ ) 눈으로만 읽을 때보다 내용이 더 오래 기억에 남는다는 연구 결과도 있다. ( ㉢ ) 글자를 눈으로 보고, 입으로 말하고, 귀로 다시 듣는 과정에서 뇌가 더 활발하게 움직이기 때문이다. ( ㉣ )",
+    "왜 그럴까?",
+    2,
+    "Pertanyaan 왜 그럴까? (mengapa begitu?) harus diikuti jawabannya yang berakhiran -기 때문이다, dan harus didahului fakta yang dipertanyakan (ingatan lebih lama): posisi ㉢.",
+  ),
+  insert(
+    3,
+    "기업들이 앞다투어 '친환경'을 내세우고 있다. ( ㉠ ) 제품 포장에 초록색을 쓰거나 '자연', '에코' 같은 단어를 넣어 환경을 생각하는 기업이라는 이미지를 만드는 것이다. ( ㉡ ) 그러나 실제로는 생산 과정에서 여전히 많은 오염 물질을 배출하면서 겉모습만 친환경으로 꾸미는 경우도 적지 않다. ( ㉢ ) 소비자들은 광고 문구보다 제품의 인증 마크나 생산 과정에 대한 정보를 꼼꼼히 확인할 필요가 있다. ( ㉣ )",
+    "이를 '그린워싱'이라고 부른다.",
+    2,
+    "이를 (hal ini) harus merujuk ke perilaku yang pantas diberi nama khusus, yaitu 겉모습만 친환경으로 꾸미는 경우 (hanya berkedok ramah lingkungan). Itu baru dijelaskan sebelum ㉢. 앞다투어 = berlomba-lomba; 배출하다 = membuang (emisi).",
+  ),
+  insert(
+    3,
+    "( ㉠ ) 조선 시대 여성들은 한글로 많은 편지를 남겼다. 이 편지들에는 집안일과 자녀 교육, 병에 대한 걱정 등 일상의 이야기가 솔직하게 담겨 있다. ( ㉡ ) 이에 비해 공식 역사 기록은 대부분 한문으로 쓰였고 왕실이나 국가의 큰 사건을 중심으로 남겨졌다. ( ㉢ ) 그래서 한글 편지는 당시 사람들의 생활과 감정을 엿볼 수 있는 귀중한 자료로 평가받는다. ( ㉣ )",
+    "예를 들어 멀리 떠난 남편의 건강을 걱정하며 아내가 보낸 편지도 있고, 시집간 딸에게 어머니가 살림하는 법을 꼼꼼히 일러 준 편지도 있다.",
+    1,
+    "예를 들어 (misalnya) memberi contoh untuk 일상의 이야기 (kisah sehari-hari) seperti kekhawatiran dan urusan rumah tangga, lalu 이에 비해 (sebaliknya) beralih ke catatan resmi: posisi ㉡. Di ㉠ belum ada apa pun yang bisa dicontohkan. 살림 = urusan rumah tangga; 일러 주다 = mengajarkan.",
+  ),
+];
+
+// ---------- 읽기: 긴 글 이해 (tambahan) ----------
+
+const SHELTER =
+  "나는 한 달에 한 번 유기견 보호소에서 봉사 활동을 한다. 처음 보호소에 갔을 때 개들은 낯선 사람을 보고 짖거나 구석으로 숨었다. 사람에게 버림받은 기억 때문인지 쉽게 다가오지 않았다. 나는 억지로 만지려고 하지 않고 갈 때마다 같은 자리에 앉아 조용히 기다렸다. 몇 달이 지나자 가장 겁이 많던 '콩이'가 먼저 다가와 내 손을 핥았다. 그 순간 나는 ⟨가슴이 뭉클했다⟩. 얼마 전 콩이는 좋은 가족을 만나 보호소를 떠났다. 앞으로도 더 많은 개들이 따뜻한 가정을 찾을 수 있도록 꾸준히 봉사를 할 생각이다.";
+
+const DRAWER =
+  "과학계에는 흔히 '서랍 속 문제'라고 부르는 현상이 있다. 기대한 결과가 나오지 않은 연구는 학술지에 실리기 어려워 연구자의 서랍 속에 묻히고 만다는 뜻이다. 학술지들이 새롭고 눈에 띄는 성과를 선호하다 보니, 효과가 없다는 결과는 가치가 낮은 것으로 취급되기 쉽다. 그러나 이러한 관행은 심각한 문제를 낳는다. 실패한 결과가 공유되지 않으면 다른 연구자들이 같은 실험을 되풀이하느라 시간과 비용을 낭비하게 된다. 더 큰 문제는 성공한 연구만 발표되면서 어떤 치료법이나 이론의 효과가 실제보다 부풀려질 수 있다는 점이다. 따라서 (　) 학계 차원의 제도적 장치가 마련되어야 한다. 실패도 지식이라는 인식이 자리 잡을 때 과학은 비로소 더 정확해질 수 있다.";
+
+const longsRB: Question[] = [
+  ...longR(1, SHELTER, [
+    [
+      "⟨ ⟩ 안의 부분에 나타난 '나'의 심정으로 가장 알맞은 것을 고르십시오.",
+      ["감동스럽다", "부끄럽다", "무섭다", "귀찮다"],
+      "가슴이 뭉클하다 = dada terasa haru. Anjing yang paling penakut akhirnya mendekat dan menjilat tangannya setelah berbulan-bulan ditunggu, jadi ia terharu (감동스럽다), bukan malu atau takut.",
+    ],
+    [
+      "이 글의 내용과 같은 것을 고르십시오.",
+      ["콩이는 새 가족을 만나 보호소를 떠났다.", "'나'는 매주 보호소에 간다.", "개들은 처음부터 '나'를 반겼다.", "'나'는 개들을 억지로 안아 주었다."],
+      "유기견 보호소 = penampungan anjing telantar; 버림받다 = dibuang; 억지로 = dengan paksa. Ia datang sebulan sekali, anjing-anjing awalnya menggonggong dan bersembunyi, dan ia sengaja tidak menyentuh dengan paksa.",
+    ],
+  ]),
+  ...longR(3, DRAWER, [
+    [
+      "(　)에 들어갈 내용으로 가장 알맞은 것을 고르십시오.",
+      ["기대와 다른 결과도 발표될 수 있도록 하는", "새로운 성과만 학술지에 싣도록 하는", "같은 실험을 되풀이하지 못하게 막는", "연구자의 서랍을 정기적으로 점검하는"],
+      "학술지 = jurnal ilmiah; 관행 = kebiasaan/praktik; 부풀려지다 = dibesar-besarkan; 제도적 장치 = mekanisme kelembagaan. Kalimat penutup 실패도 지식이다 (kegagalan juga pengetahuan) menunjukkan bahwa hasil yang gagal pun harus bisa diterbitkan. 서랍 hanyalah kiasan.",
+    ],
+    [
+      "이 글에 나타난 필자의 태도로 가장 알맞은 것을 고르십시오.",
+      ["성공한 결과만 중시하는 학계의 관행을 비판하고 있다.", "학술지의 편집 방침을 적극 옹호하고 있다.", "실패한 연구는 공개할 가치가 없다고 보고 있다.", "연구 비용을 줄이기 위해 연구를 축소하자고 주장하고 있다."],
+      "선호하다 = lebih menyukai; 옹호하다 = membela; 비로소 = barulah. Sesudah 그러나 penulis menyebut kebiasaan itu menimbulkan masalah serius dan menuntut perubahan: sikap kritis.",
+    ],
+  ]),
+];
+
 export const topik2Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
   bank: [
     ...pictures,
@@ -1508,6 +2208,25 @@ export const topik2Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
     ...mainsR,
     ...inserts,
     ...longsR,
+    ...picturesB,
+    ...nextsB,
+    ...actionsB,
+    ...matchesLB,
+    ...mainsLB,
+    ...stancesB,
+    ...longsLB,
+    ...w51B,
+    ...w52B,
+    ...grammarsB,
+    ...similarsB,
+    ...topicsB,
+    ...matchesRB,
+    ...ordersB,
+    ...headlinesB,
+    ...contentsB,
+    ...mainsRB,
+    ...insertsB,
+    ...longsRB,
   ],
   taskGroups: [
     { name: "듣기", tasks: [L_PICTURE, L_NEXT, L_ACTION, L_MATCH, L_MAIN, L_STANCE, L_LONG] },
