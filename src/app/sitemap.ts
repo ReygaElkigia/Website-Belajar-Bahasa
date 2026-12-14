@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (mediaFor(l.slug)) out.push(page(`${b}tonton/`, 0.6));
     if (["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"].includes(l.slug)) out.push(page(`${b}huruf/tulis/`, 0.6));
     const stages = stagesFor(l.slug);
+    out.push(page(`${b}pustaka/`, 0.6));
     if (stages.length) out.push(page(`${b}tingkat/`, 0.7), ...stages.map((st) => page(`${b}tingkat/${st.id}/`, 0.6)));
     for (const u of unitsFor(l.slug)) out.push(page(`${b}${u.id}/`, 0.5));
   }

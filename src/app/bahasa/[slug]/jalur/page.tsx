@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLanguage, languages, unitVocab } from "@/data";
-import Link from "@/components/Link";
 import { unitsFor } from "@/data/curriculum";
 import { stagesFor } from "@/data/levelPaths";
 import { readingsFor } from "@/data/readings";
@@ -37,7 +36,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
   const t = themeFor(l.slug);
   const stories = readingsFor(l.slug, l.name);
   const units = unitsFor(l.slug);
-  const stages = stagesFor(l.slug);
+  const stageLite = stagesFor(l.slug).map((s) => ({ id: s.id, label: s.label, cefr: s.cefr, goal: s.goal }));
   const top = units[units.length - 1].level;
   // Cerita A2 setelah unit 12; cerita level lain setelah unit terakhir di levelnya.
   const storyAfter = (level: string) => (level === "A2" ? 11 : Math.max(0, units.map((u) => u.level as string).lastIndexOf(level)));
@@ -61,20 +60,8 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
               Pelajaran lima menit, satu lingkaran demi satu lingkaran.
             </p>
             <Suspense>
-              <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title }))} alphabetTitle={l.alphabet.title} />
+              <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title, level: u.level }))} alphabetTitle={l.alphabet.title} stages={stageLite} />
             </Suspense>
-            {stages.length ? (
-              <nav className="stage-chips small" aria-label="Belajar per tingkat">
-                <Link href={`/bahasa/${l.slug}/tingkat/`}>
-                  <strong>Per tingkat:</strong>
-                </Link>
-                {stages.map((s) => (
-                  <Link key={s.id} className="btn btn-sm" href={`/bahasa/${l.slug}/tingkat/${s.id}/`}>
-                    {s.label}
-                  </Link>
-                ))}
-              </nav>
-            ) : null}
           </div>
         </div>
         <VoiceNotice tts={l.tts} name={l.name} />
@@ -85,6 +72,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
             <PathMap
               lang={{ slug: l.slug, name: l.name, tts: l.tts, glyph: l.glyph }}
               units={units.map((u) => ({ id: u.id, title: u.title, level: u.level, words: unitVocab(l, u.id).length }))}
+              stages={stageLite}
               stories={stories.map((s) => ({ after: s.afterUnit ? units.findIndex((u) => u.id === s.afterUnit) : storyAfter(s.level), id: s.id, title: s.title, level: s.level, dialog: s.dialog }))}
             />
           </Suspense>

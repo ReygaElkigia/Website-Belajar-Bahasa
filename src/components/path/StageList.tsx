@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "@/components/Link";
 import { ChevronRight } from "lucide-react";
 import { useProgress } from "@/lib/progress";
-import { stageDone, type StageItem } from "./StageSteps";
+import { stageDone, type StageItem } from "@/lib/stageProgress";
 
 export interface StageCard {
   id: string;
