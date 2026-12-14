@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLanguage, languages, unitVocab } from "@/data";
+import Link from "@/components/Link";
 import { unitsFor } from "@/data/curriculum";
+import { stagesFor } from "@/data/levelPaths";
 import { readingsFor } from "@/data/readings";
 import { themeFor } from "@/data/themes";
 import { PathMap } from "@/components/path/PathMap";
@@ -35,6 +37,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
   const t = themeFor(l.slug);
   const stories = readingsFor(l.slug, l.name);
   const units = unitsFor(l.slug);
+  const stages = stagesFor(l.slug);
   const top = units[units.length - 1].level;
   // Cerita A2 setelah unit 12; cerita level lain setelah unit terakhir di levelnya.
   const storyAfter = (level: string) => (level === "A2" ? 11 : Math.max(0, units.map((u) => u.level as string).lastIndexOf(level)));
@@ -60,6 +63,18 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
             <Suspense>
               <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title }))} alphabetTitle={l.alphabet.title} />
             </Suspense>
+            {stages.length ? (
+              <nav className="stage-chips small" aria-label="Belajar per tingkat">
+                <Link href={`/bahasa/${l.slug}/tingkat/`}>
+                  <strong>Per tingkat:</strong>
+                </Link>
+                {stages.map((s) => (
+                  <Link key={s.id} className="btn btn-sm" href={`/bahasa/${l.slug}/tingkat/${s.id}/`}>
+                    {s.label}
+                  </Link>
+                ))}
+              </nav>
+            ) : null}
           </div>
         </div>
         <VoiceNotice tts={l.tts} name={l.name} />

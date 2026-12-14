@@ -3,8 +3,9 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { BookOpenText, Briefcase, Brush, ChevronLeft, ChevronRight, PenLine, Clapperboard, Compass, Gamepad2, ListOrdered, MessageSquareQuote, Puzzle, Route, Type } from "lucide-react";
+import { BookOpenText, Briefcase, Brush, ChevronLeft, ChevronRight, PenLine, Clapperboard, Compass, Gamepad2, ListOrdered, MessageSquareQuote, Puzzle, Route, Target, Type } from "lucide-react";
 import { unitsFor } from "@/data/curriculum";
+import { stagesFor } from "@/data/levelPaths";
 import { PASS, useProgress } from "@/lib/progress";
 import { preloadReadings, speak } from "@/lib/speech";
 import type { LangMeta } from "@/lib/currentLang";
@@ -46,6 +47,7 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
 
   const items = [
     { href: `${base}jalur/`, label: "Jalur", icon: Route, on: rest === "jalur" || rest === "pelajaran" },
+    ...(stagesFor(lang.slug).length ? [{ href: `${base}tingkat/`, label: "Per tingkat", icon: Target, on: rest === "tingkat" || rest.startsWith("tingkat/") }] : []),
     { href: base, label: "Tentang", icon: Compass, on: rest === "" },
     { href: `${base}huruf/`, label: "Huruf", icon: Type, on: rest === "huruf" || rest.startsWith("huruf/") },
     ...(lang.slug === "jepang" ? [{ href: `${base}kanji/`, label: "Kanji", icon: Brush, on: rest === "kanji" || rest.startsWith("kanji/") }] : []),

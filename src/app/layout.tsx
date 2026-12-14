@@ -12,6 +12,7 @@ import "./sertifikat.css";
 import "./kenalan.css";
 import "./ponsel.css";
 import "./minigame.css";
+import "./tingkat.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";
