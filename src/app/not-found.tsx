@@ -9,7 +9,7 @@ export default function NotFound() {
     <section className="section not-found">
       <div className="wrap">
         <div className="panel not-found-card">
-          <Mascot mood="think" size={140} title="Ikana kebingungan mencari halaman" />
+          <Mascot mood="think" size={140} title="Ikana kebingungan mencari halaman" lazy />
           <div className="stack">
             <p className="level-chip">404</p>
             <h1>Halaman ini tidak ada</h1>
