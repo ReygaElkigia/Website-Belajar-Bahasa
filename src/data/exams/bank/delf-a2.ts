@@ -165,6 +165,38 @@ const annonces: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...oAnn(1, "Chers clients, pour attendre moins longtemps, allez à la caisse numéro six. Elle vient d'ouvrir, à côté du rayon des fruits.", [
+    {
+      q: "Où les clients peuvent-ils payer plus vite ?",
+      opts: ["À la caisse 6", "Au rayon des fruits", "À l'accueil"],
+      explain: "Kasir nomor 6 baru buka (elle vient d'ouvrir). Rayon buah hanya penunjuk letaknya (à côté de = di sebelah), bukan tempat membayar. Accueil tidak disebut.",
+    },
+  ]),
+  ...oAnn(1, "Bienvenue au musée des Beaux-Arts. La visite guidée en français commence à quinze heures, devant le grand escalier. Elle est gratuite.", [
+    {
+      q: "Où commence la visite guidée ?",
+      opts: ["Devant le grand escalier", "À l'entrée du musée", "Dans la boutique du musée"],
+      explain: "« Commence à quinze heures, devant le grand escalier » : di depan tangga besar. Pintu masuk dan toko museum tidak disebut sebagai tempat berkumpul.",
+    },
+  ]),
+  // Tambahan: Mahir
+  ...oAnn(
+    3,
+    "Chers clients, aujourd'hui, notre magasin fête ses dix ans. Jusqu'à dix-huit heures, tous les jouets sont à moitié prix, sauf les jeux vidéo. À seize heures, un clown offre des ballons aux enfants devant l'entrée. Et pour tout achat de plus de cinquante euros, le parking est gratuit. Pour cela, montrez votre ticket de parking à la caisse.",
+    [
+      {
+        q: "Quels articles ne sont pas à moitié prix ?",
+        opts: ["Les jeux vidéo", "Les jeux de société", "Les poupées"],
+        explain: "Semua mainan setengah harga « sauf les jeux vidéo » (kecuali gim video). Jeux de société (permainan papan) dan poupées (boneka) termasuk jouets, jadi tetap diskon.",
+      },
+      {
+        q: "Comment peut-on avoir le parking gratuit ?",
+        opts: ["Acheter pour plus de 50 € et montrer son ticket à la caisse", "Venir avant 16 h avec des enfants", "Acheter un jouet avant 18 h"],
+        explain: "Parkir gratis « pour tout achat de plus de cinquante euros », dengan menunjukkan tiket parkir di kasir. Pukul 16.00 adalah jam badut membagi balon; pukul 18.00 adalah batas diskon mainan, bukan syarat parkir.",
+      },
+    ],
+  ),
 ];
 
 const repondeur: Question[] = [
@@ -242,6 +274,55 @@ const repondeur: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...oRep(1, "Bonsoir Sophie, c'est Martine, ta voisine du premier étage. Ce matin, le facteur a laissé un colis pour toi chez moi. Tu peux venir le chercher ce soir, après dix-neuf heures.", [
+    {
+      q: "Qu'est-ce que Martine a pour Sophie ?",
+      opts: ["Un colis", "Une lettre", "Ses clés"],
+      explain: "Tukang pos (le facteur) menitipkan « un colis » (paket), bukan surat. Kunci tidak disebut sama sekali.",
+    },
+  ]),
+  ...oRep(1, "Salut Bastien, c'est Karim. Tu as oublié ton parapluie chez moi hier soir. Je te le rapporte demain matin au bureau. Bonne soirée !", [
+    {
+      q: "Qu'est-ce que Bastien a oublié chez Karim ?",
+      opts: ["Son parapluie", "Son téléphone", "Son manteau"],
+      explain: "« Tu as oublié ton parapluie chez moi » : payungnya tertinggal. Telepon dan mantel tidak disebut.",
+    },
+  ]),
+  // Tambahan: Menengah
+  ...oRep(
+    2,
+    "Bonjour madame Lopez, ici le secrétariat de l'école Jean Moulin. Votre fils Théo a mal au ventre depuis la récréation. Il est maintenant à l'infirmerie. Il n'a pas de fièvre, mais il veut rentrer à la maison. Est-ce que vous pouvez venir le chercher avant midi ? Merci de nous rappeler rapidement.",
+    [
+      {
+        q: "Où est Théo maintenant ?",
+        opts: ["À l'infirmerie de l'école", "Dans sa classe", "Chez le médecin"],
+        explain: "« Il est maintenant à l'infirmerie » : ruang kesehatan sekolah. Ia tidak lagi di kelas, dan dokter tidak disebut.",
+      },
+      {
+        q: "Qu'est-ce que l'école demande à madame Lopez ?",
+        opts: ["De venir chercher Théo avant midi", "D'apporter des médicaments", "D'emmener Théo chez le médecin"],
+        explain: "« Est-ce que vous pouvez venir le chercher avant midi ? » : menjemput Théo sebelum pukul 12. Obat dan dokter tidak diminta.",
+      },
+    ],
+  ),
+  // Tambahan: Mahir
+  ...oRep(
+    3,
+    "Bonjour monsieur Diallo, ici Sandrine, de l'agence Évasion. Je vous appelle pour votre voyage à Lisbonne. Votre vol du vendredi matin est annulé. Nous avons deux solutions. Vous pouvez partir la veille, le jeudi soir, sans payer plus. Ou vous pouvez partir le samedi matin, et dans ce cas, nous vous remboursons la nuit d'hôtel du vendredi. Votre hôtel, lui, ne change pas. Merci de me rappeler avant mercredi midi. Sans réponse de votre part, je réserve le vol du samedi.",
+    [
+      {
+        q: "Qu'est-ce que l'agence propose à monsieur Diallo ?",
+        opts: ["Partir un jour plus tôt ou un jour plus tard", "Changer d'hôtel à Lisbonne", "Partir le vendredi soir"],
+        explain: "Pilihannya Kamis malam (la veille = sehari sebelumnya) atau Sabtu pagi (sehari sesudahnya). Hotelnya « ne change pas », dan Jumat malam tidak ditawarkan.",
+      },
+      {
+        q: "Si monsieur Diallo ne rappelle pas avant mercredi midi, qu'est-ce qui va se passer ?",
+        opts: ["Il partira le samedi matin.", "Il partira le jeudi soir.", "Son voyage sera annulé."],
+        explain: "« Sans réponse de votre part, je réserve le vol du samedi » : tanpa jawaban, agen memesan penerbangan Sabtu. Kamis malam hanya jika ia memilihnya; perjalanan tidak dibatalkan.",
+      },
+    ],
+  ),
 ];
 
 const radio: Question[] = [
@@ -310,6 +391,55 @@ const radio: Question[] = [
         q: "Combien d'enfants peuvent participer ?",
         opts: ["15", "12", "8"],
         explain: "« Il y a seulement quinze places » : hanya 15 tempat. 8 dan 12 adalah batas usia.",
+      },
+    ],
+  ),
+  // Tambahan: Dasar
+  ...oRad(1, "Vous aimez les animaux ? Ce dimanche, le zoo de la ville est gratuit pour les enfants de moins de douze ans. Pour les adultes, l'entrée coûte huit euros.", [
+    {
+      q: "Qui peut entrer gratuitement au zoo dimanche ?",
+      opts: ["Les enfants de moins de 12 ans", "Tout le monde", "Les adultes avec un enfant"],
+      explain: "Gratis hanya « pour les enfants de moins de douze ans ». Orang dewasa tetap membayar delapan euro, juga jika datang bersama anak.",
+    },
+  ]),
+  ...oRad(1, "C'est l'heure de notre conseil santé. Quand il fait très chaud, buvez souvent de l'eau, même si vous n'avez pas soif. Et ne faites pas de sport entre midi et seize heures.", [
+    {
+      q: "Qu'est-ce que la radio conseille quand il fait très chaud ?",
+      opts: ["Boire de l'eau souvent", "Boire seulement quand on a soif", "Faire du sport à midi"],
+      explain: "« Buvez souvent de l'eau, même si vous n'avez pas soif » : minum sering walau tidak haus, jadi bukan hanya saat haus. Olahraga antara pukul 12 dan 16 justru dilarang.",
+    },
+  ]),
+  // Tambahan: Menengah
+  ...oRad(
+    2,
+    "Aujourd'hui, dans notre émission sur les métiers, nous rencontrons Lucas, vingt-huit ans. Il est boulanger à Lyon. Il commence son travail à trois heures du matin et il finit à onze heures. L'après-midi, il dort deux heures. Il aime son métier parce qu'il travaille avec ses mains et parce que les clients sont contents. Mais il ne prend jamais de vacances en été, parce qu'il y a beaucoup de touristes dans son quartier à cette période.",
+    [
+      {
+        q: "À quelle heure Lucas commence-t-il à travailler ?",
+        opts: ["À 3 h du matin", "À 11 h", "À 2 h du matin"],
+        explain: "« Il commence son travail à trois heures du matin. » Pukul 11 adalah jam selesai kerja, dan « deux heures » adalah lama tidur siangnya.",
+      },
+      {
+        q: "Pourquoi Lucas ne prend-il pas de vacances en été ?",
+        opts: ["Il y a beaucoup de touristes dans son quartier.", "Il fait trop chaud pour voyager.", "Ses clients partent en vacances."],
+        explain: "Musim panas banyak turis di lingkungannya, jadi ia tetap bekerja. Cuaca panas tidak disebut, dan pelanggannya tidak dikatakan pergi berlibur.",
+      },
+    ],
+  ),
+  // Tambahan: Mahir
+  ...oRad(
+    3,
+    "Dans le quartier des Lilas, une association a ouvert une bibliothèque un peu spéciale. Ici, on n'emprunte pas de livres, mais des objets, par exemple une perceuse, une tente ou une machine à pain. L'inscription coûte quinze euros par an. Ensuite, on peut emprunter trois objets en même temps, pour deux semaines maximum. Tous les objets sont donnés par les habitants du quartier. Selon Mathieu, le président de l'association, on utilise une perceuse très rarement, alors ce n'est pas utile d'en acheter une. Le samedi matin, des bénévoles expliquent aussi comment utiliser les objets.",
+    [
+      {
+        q: "Combien d'objets peut-on emprunter en même temps ?",
+        opts: ["Trois", "Deux", "Quinze"],
+        explain: "« On peut emprunter trois objets en même temps. » Dua adalah lama pinjam (deux semaines), lima belas adalah biaya pendaftaran per tahun.",
+      },
+      {
+        q: "D'où viennent les objets ?",
+        opts: ["Les habitants du quartier les donnent.", "L'association les achète.", "Les bénévoles les fabriquent."],
+        explain: "« Tous les objets sont donnés par les habitants du quartier » : disumbangkan warga. Asosiasi tidak membelinya, dan relawan hanya menjelaskan cara memakainya.",
       },
     ],
   ),
@@ -384,6 +514,38 @@ const conversations: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...oConv(1, "Homme: Bonjour madame, qu'est-ce que vous prenez ? Femme: Un thé au citron, s'il vous plaît. Homme: Et avec ça ? Femme: Un croissant. Ah non, plutôt un pain au chocolat. Homme: Très bien, je vous apporte ça.", [
+    {
+      q: "Qu'est-ce que la femme commande ?",
+      opts: ["Un thé et un pain au chocolat", "Un thé et un croissant", "Un café et un pain au chocolat"],
+      explain: "Ia mula-mula menyebut croissant, lalu berubah pikiran: « plutôt un pain au chocolat ». Minumannya teh lemon, bukan kopi.",
+    },
+  ]),
+  ...oConv(1, "Femme: Tu as l'air fatigué. Homme: Oui, j'ai mal à la tête depuis ce matin. Femme: Tu as pris quelque chose ? Homme: Non, pas encore. Je vais passer à la pharmacie après le travail.", [
+    {
+      q: "Quel est le problème de l'homme ?",
+      opts: ["Il a mal à la tête.", "Il a mal au ventre.", "Il a de la fièvre."],
+      explain: "« J'ai mal à la tête depuis ce matin » : sakit kepala. Sakit perut dan demam tidak disebut.",
+    },
+  ]),
+  // Tambahan: Mahir
+  ...oConv(
+    3,
+    "Femme: Allô, Marc ? C'est Élodie. Pour samedi, on part toujours à huit heures ? Homme: Pas exactement, il y a un petit changement. Ma voiture est au garage, alors on prend le train. Femme: Ah bon ? Et les billets ? Homme: Je les ai déjà achetés sur internet. Tu me rembourseras plus tard. Femme: D'accord. On se retrouve où ? Homme: Pas devant chez toi, comme prévu, mais directement à la gare, à sept heures et demie. Le train part à huit heures moins le quart. Femme: Parfait. J'apporte le pique-nique.",
+    [
+      {
+        q: "Pourquoi le programme change-t-il ?",
+        opts: ["La voiture de Marc est au garage.", "Le train est moins cher.", "Élodie ne peut pas conduire."],
+        explain: "« Ma voiture est au garage, alors on prend le train » : mobilnya di bengkel. Harga tiket tidak dibandingkan, dan kemampuan menyetir Élodie tidak dibahas.",
+      },
+      {
+        q: "Où et à quelle heure Élodie et Marc se retrouvent-ils ?",
+        opts: ["À la gare, à 7 h 30", "Devant chez Élodie, à 8 h", "À la gare, à 7 h 45"],
+        explain: "Mereka bertemu « directement à la gare, à sept heures et demie » (07.30). Di depan rumah Élodie adalah rencana lama, dan 07.45 (huit heures moins le quart) adalah jam kereta berangkat.",
+      },
+    ],
+  ),
 ];
 
 // ================================================================
@@ -395,6 +557,9 @@ const ACTIVITES =
 
 const LOGEMENTS =
   "A. Studio de 25 m², centre-ville, 4e étage avec ascenseur. 520 € charges comprises. Animaux non acceptés. Libre en décembre.\nB. Chambre dans une colocation de trois étudiants. Grande cuisine, jardin. 400 € par mois. Animaux acceptés. Libre le 1er octobre.\nC. Appartement de 2 pièces, 45 m², à 3 minutes de la gare. 690 € par mois. Libre tout de suite.\nD. Chambre chez une dame âgée, quartier calme. 250 € par mois, en échange de petits services (courses, ménage). Non-fumeur.";
+
+const RESTAURANTS =
+  "A. Pizzeria Bella. Ouverte tous les soirs, de 19 h à 23 h. Pizzas végétariennes. Pizzas à emporter.\nB. Le Petit Jardin. Cuisine 100 % végétarienne. Ouvert le midi seulement, fermé le dimanche. Menu à 15 €.\nC. Chez Mamie Lou. Cuisine traditionnelle française. Menu à 25 €. Grande salle pour les groupes, jusqu'à 30 personnes. Réservation obligatoire.\nD. Le Saigon. Cuisine vietnamienne. Ouvert 7 jours sur 7, midi et soir. Plats à partir de 22 €. Petite salle privée pour 12 personnes.";
 
 const orienter: Question[] = [
   // Dasar
@@ -437,6 +602,24 @@ const orienter: Question[] = [
   pickAd(3, LOGEMENTS, "Léa a un chat et elle veut vivre avec des jeunes. Quelle annonce l'intéresse ?", 1, "Kamar di colocation tiga mahasiswa menerima hewan (animaux acceptés). Studio A tidak menerima hewan."),
   pickAd(3, LOGEMENTS, "Tom prend le train tous les jours et il doit déménager cette semaine. Quelle annonce l'intéresse ?", 2, "Apartemen C dekat stasiun dan « libre tout de suite » (bisa langsung ditempati). Kamar B baru kosong 1 Oktober."),
   pickAd(3, LOGEMENTS, "Ana ne peut pas payer plus de 300 € par mois et elle aime aider les gens. Quelle annonce l'intéresse ?", 3, "Kamar D hanya 250 € sebagai ganti membantu belanja dan bersih-bersih. Iklan lain di atas 300 €."),
+  // Tambahan: Dasar
+  ...eOri(1, "MUSÉE DE LA MER\nPlein tarif : 7 €\nÉtudiants : 4 €\nGratuit pour les moins de 10 ans\nFermé le mardi", [
+    {
+      q: "Vous êtes étudiant. Combien payez-vous ?",
+      opts: ["4 €", "7 €", "Rien"],
+      explain: "Tarif mahasiswa (Étudiants) 4 €. 7 € adalah harga penuh (plein tarif), dan gratis hanya untuk anak di bawah 10 tahun.",
+    },
+  ]),
+  ...eOri(1, "PERDU !\nPetit chat gris aux yeux verts. Il s'appelle Minou.\nPerdu le 3 mai près du parc des Sports.\nSi vous le voyez, appelez Julie au 06 22 33 44 55.", [
+    {
+      q: "Où Julie a-t-elle perdu son chat ?",
+      opts: ["Près du parc des Sports", "Chez elle", "Devant l'école"],
+      explain: "« Perdu le 3 mai près du parc des Sports » : hilang di dekat taman olahraga. Rumah Julie dan sekolah tidak disebut.",
+    },
+  ]),
+  // Tambahan: Mahir
+  pickAd(3, RESTAURANTS, "Nadia ne mange pas de viande. Samedi, elle veut déjeuner au restaurant pour moins de 20 €. Quelle annonce l'intéresse ?", 1, "Le Petit Jardin (B) sepenuhnya vegetarian, buka siang hari, tutup hanya hari Minggu, menu 15 €. Pizzeria A punya pizza vegetarian tetapi hanya buka malam; Le Saigon (D) mulai 22 €; Chez Mamie Lou (C) menunya 25 €, lebih dari 20 €, dan tidak menyebut menu vegetarian."),
+  pickAd(3, RESTAURANTS, "Pour les soixante ans de son père, Bruno veut inviter vingt personnes de sa famille au restaurant. Quelle annonce l'intéresse ?", 2, "Chez Mamie Lou (C) punya ruang besar untuk rombongan hingga 30 orang. Ruang privat Le Saigon (D) hanya untuk 12 orang; A dan B tidak menyebut tempat untuk rombongan."),
 ];
 
 const instructions: Question[] = [
@@ -505,6 +688,55 @@ const instructions: Question[] = [
         q: "Qu'est-ce que les gagnants reçoivent ?",
         opts: ["Leur photo est exposée à la mairie.", "Un appareil photo", "Un voyage au printemps"],
         explain: "Hadiahnya: tiga foto terbaik « seront exposées à la mairie en juin ».",
+      },
+    ],
+  ),
+  // Tambahan: Dasar
+  ...eIns(1, "ENTRETIEN DE VOTRE PLANTE\nEn été : arrosez deux fois par semaine.\nEn hiver : arrosez une fois par semaine.\nNe mettez pas la plante en plein soleil.", [
+    {
+      q: "En hiver, combien de fois faut-il arroser la plante ?",
+      opts: ["Une fois par semaine", "Deux fois par semaine", "Tous les jours"],
+      explain: "Musim dingin (en hiver): siram « une fois par semaine ». Dua kali seminggu untuk musim panas (en été); setiap hari tidak disebut.",
+    },
+  ]),
+  ...eIns(1, "PULL EN LAINE\nLavage à la main, à 30 °C maximum.\nNe pas mettre au sèche-linge.\nSécher à plat.", [
+    {
+      q: "Comment faut-il laver ce pull ?",
+      opts: ["À la main, à 30 °C maximum", "En machine, à 60 °C", "Au sèche-linge"],
+      explain: "« Lavage à la main, à 30 °C maximum » : cuci tangan, paling panas 30 °C. Mesin cuci 60 °C tidak sesuai, dan sèche-linge (mesin pengering) justru dilarang.",
+    },
+  ]),
+  // Tambahan: Menengah
+  ...eIns(
+    2,
+    "MÉDIATHÈQUE · Emprunter des documents\nAvec votre carte, vous pouvez emprunter 5 livres et 2 DVD pendant 3 semaines.\nPour garder un livre plus longtemps, prolongez-le une fois sur notre site, avant la date de retour.\nLes DVD ne peuvent pas être prolongés.\nEn cas de retard, vous ne pouvez plus emprunter pendant une semaine.",
+    [
+      {
+        q: "Vous voulez garder un DVD une semaine de plus. Qu'est-ce qui est vrai ?",
+        opts: ["Ce n'est pas possible.", "C'est possible sur le site, avant la date de retour.", "C'est possible si vous payez."],
+        explain: "« Les DVD ne peuvent pas être prolongés » : DVD tidak bisa diperpanjang. Perpanjangan lewat situs hanya untuk buku, dan membayar tidak disebut.",
+      },
+      {
+        q: "Qu'est-ce qui se passe si vous rendez un livre en retard ?",
+        opts: ["Vous ne pouvez plus emprunter pendant une semaine.", "Vous payez une amende.", "Vous perdez votre carte."],
+        explain: "« En cas de retard, vous ne pouvez plus emprunter pendant une semaine » : tidak boleh meminjam selama seminggu. Denda (amende) dan kehilangan kartu tidak disebut.",
+      },
+    ],
+  ),
+  // Tambahan: Mahir
+  ...eIns(
+    3,
+    "RÉSIDENCE LES TILLEULS · Tri des déchets\nPoubelle jaune : bouteilles en plastique, boîtes de conserve, cartons. Videz-les avant de les jeter, mais ne les lavez pas.\nPoubelle verte : bouteilles et pots en verre, sans bouchon ni couvercle.\nPoubelle grise : tout le reste.\nLes poubelles sont sorties le mardi soir et le vendredi soir.\nLes gros objets (meubles, frigos, machines à laver) ne vont dans aucune poubelle. Appelez la mairie : elle vient les chercher gratuitement le premier lundi du mois.",
+    [
+      {
+        q: "Où faut-il jeter un pot de confiture en verre vide ?",
+        opts: ["Dans la poubelle verte, sans le couvercle", "Dans la poubelle jaune, après l'avoir lavé", "Dans la poubelle grise, avec le couvercle"],
+        explain: "Stoples kaca (pots en verre) masuk tong hijau « sans bouchon ni couvercle » (tanpa tutup). Tong kuning untuk plastik, kaleng, dan karton, dan sampahnya justru tidak boleh dicuci (ne les lavez pas); tong abu-abu untuk sampah lain.",
+      },
+      {
+        q: "Vous voulez jeter une vieille chaise. Qu'est-ce que vous devez faire ?",
+        opts: ["Appeler la mairie", "La mettre dans la poubelle grise", "La sortir le mardi soir"],
+        explain: "Kursi termasuk perabot (meubles), jadi « ne vont dans aucune poubelle » dan harus menelepon balai kota. Tong abu-abu dan jadwal Selasa malam hanya untuk sampah biasa.",
       },
     ],
   ),
@@ -579,6 +811,60 @@ const informer: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...eInf(1, "Le village de Saint-Aubin organise sa première fête de la soupe le 20 novembre. Les habitants préparent des soupes avec les légumes de leur jardin, et les visiteurs les goûtent. Un bol coûte deux euros.", [
+    {
+      q: "Qu'est-ce que les visiteurs font à cette fête ?",
+      opts: ["Ils goûtent des soupes.", "Ils préparent des soupes.", "Ils achètent des légumes."],
+      explain: "« Les visiteurs les goûtent » : pengunjung mencicipi sup. Yang memasak sup adalah warga desa (les habitants), dan membeli sayuran tidak disebut.",
+    },
+  ]),
+  ...eInf(1, "Une nouvelle ligne de bus relie maintenant la gare et l'aéroport de notre ville. Les bus partent toutes les vingt minutes, de 5 h à 23 h. Le ticket coûte 4 euros et on peut l'acheter dans le bus.", [
+    {
+      q: "Combien de temps y a-t-il entre deux bus ?",
+      opts: ["Vingt minutes", "Cinq minutes", "Quarante minutes"],
+      explain: "« Les bus partent toutes les vingt minutes » : setiap 20 menit. Angka 5 adalah jam bus pertama (5 h), bukan jarak antarbus; 40 menit tidak disebut.",
+    },
+  ]),
+  // Tambahan: Menengah
+  ...eInf(
+    2,
+    "Une classe dans la forêt\nDans un petit village des Vosges, une école a une idée originale. Chaque jeudi, les élèves de CM1 passent toute la journée dans la forêt, même quand il pleut. Ils font des mathématiques avec des feuilles et des branches, ils observent les oiseaux et ils écrivent des poèmes. Selon leur maître, Bastien Roy, les enfants sont plus calmes et plus attentifs en classe le vendredi. Les parents doivent seulement acheter des bottes et un bon manteau.",
+    [
+      {
+        q: "Quand les élèves vont-ils dans la forêt ?",
+        opts: ["Chaque jeudi, même s'il pleut", "Seulement quand il fait beau", "Chaque vendredi"],
+        explain: "« Chaque jeudi […] même quand il pleut » : setiap Kamis, walau hujan, jadi bukan hanya saat cerah. Jumat adalah hari mereka kembali belajar di kelas.",
+      },
+      {
+        q: "Selon le maître, quel est le résultat de ces journées ?",
+        opts: ["Les enfants sont plus calmes en classe.", "Les enfants ont de meilleures notes en mathématiques.", "Les enfants sont moins souvent malades."],
+        explain: "Menurut gurunya, anak-anak « plus calmes et plus attentifs en classe » (lebih tenang dan fokus). Nilai matematika dan kesehatan tidak disebut.",
+      },
+    ],
+  ),
+  // Tambahan: Mahir
+  ...eInf(
+    3,
+    "Acheter d'occasion, une nouvelle habitude\nAvant, beaucoup de gens achetaient des vêtements d'occasion seulement pour économiser de l'argent. Aujourd'hui, les raisons sont souvent différentes. Camille, 27 ans, achète presque tous ses vêtements sur une application de vente entre particuliers : « Je trouve des marques chères à petits prix, mais surtout, je pollue moins. » Les magasins traditionnels ont remarqué ce changement. Certains reprennent maintenant les vieux vêtements de leurs clients et leur donnent un bon d'achat en échange. Mais tout n'est pas parfait. Il faut souvent envoyer les vêtements par la poste, ce qui pollue aussi, et certains acheteurs achètent beaucoup trop, simplement parce que ce n'est pas cher.",
+    [
+      {
+        q: "Pour Camille, quelle est la raison la plus importante d'acheter d'occasion ?",
+        opts: ["Elle pollue moins.", "Elle économise de l'argent.", "Elle aime les vêtements anciens."],
+        explain: "Kata « mais surtout » (tetapi terutama) menandai alasan utama: « je pollue moins ». Harga murah memang disebut, tetapi sebagai alasan tambahan; pakaian kuno tidak disebut.",
+      },
+      {
+        q: "Que font certains magasins traditionnels ?",
+        opts: ["Ils reprennent les vieux vêtements contre un bon d'achat.", "Ils vendent leurs vêtements sur une application.", "Ils baissent le prix des vêtements neufs."],
+        explain: "Toko menerima pakaian lama pelanggan dan memberi « un bon d'achat » (voucher belanja). Aplikasi dipakai Camille, bukan toko; penurunan harga baju baru tidak disebut.",
+      },
+      {
+        q: "Quel problème l'article mentionne-t-il ?",
+        opts: ["Certains acheteurs achètent trop.", "Les vêtements d'occasion sont souvent abîmés.", "Les applications coûtent cher."],
+        explain: "« Certains acheteurs achètent beaucoup trop, simplement parce que ce n'est pas cher. » Pakaian rusak dan biaya aplikasi tidak disebut sebagai masalah.",
+      },
+    ],
+  ),
 ];
 
 const correspondance: Question[] = [
@@ -650,6 +936,85 @@ const correspondance: Question[] = [
       },
     ],
   ),
+  // Tambahan: Dasar
+  ...eCor(1, "Bonjour Madame Girard,\nJe suis votre nouvelle voisine du 3e étage. Samedi soir, je fais une petite fête pour mon anniversaire. Il va peut-être y avoir un peu de bruit. Je m'excuse à l'avance !\nBonne journée,\nClara", [
+    {
+      q: "Pourquoi Clara écrit-elle à Madame Girard ?",
+      opts: ["Pour l'informer de sa fête et s'excuser du bruit", "Pour l'inviter à son anniversaire", "Pour se plaindre du bruit"],
+      explain: "Clara memberi tahu pestanya dan minta maaf lebih dulu (Je m'excuse à l'avance). Ia tidak mengundang tetangganya, dan ia tidak mengeluh: dialah yang mungkin berisik.",
+    },
+  ]),
+  ...eCor(1, "Salut Yanis,\nJe suis à la bibliothèque jusqu'à 17 h. Tu peux acheter du pain et des œufs en rentrant ? Ce soir, je fais une omelette.\nMerci !\nÉmilie", [
+    {
+      q: "Qu'est-ce qu'Émilie demande à Yanis ?",
+      opts: ["D'acheter du pain et des œufs", "De faire une omelette", "De venir à la bibliothèque"],
+      explain: "« Tu peux acheter du pain et des œufs en rentrant ? » Omeletnya akan dibuat Émilie sendiri (je fais), dan perpustakaan adalah tempat Émilie berada.",
+    },
+  ]),
+  // Tambahan: Mahir
+  ...eCor(
+    3,
+    "Objet : Votre candidature\nMadame Nguyen,\nNous avons bien reçu votre candidature pour le poste de vendeuse dans notre magasin de sport. Votre profil nous intéresse et nous souhaitons vous rencontrer. Nous vous proposons un entretien le mardi 9 à 10 h ou le jeudi 11 à 14 h. L'entretien dure environ trente minutes, avec le directeur du magasin. Merci d'apporter une copie de vos diplômes. Le poste commence en juin, mais une formation de deux jours est prévue à la fin du mois de mai. Pouvez-vous nous indiquer, en répondant à ce courriel, le jour qui vous convient ?\nCordialement,\nLéa Fontaine, service du personnel",
+    [
+      {
+        q: "Qu'est-ce que Madame Nguyen doit faire maintenant ?",
+        opts: ["Répondre au courriel pour choisir un jour", "Téléphoner au directeur du magasin", "Envoyer une copie de ses diplômes"],
+        explain: "Ia diminta menjawab email ini untuk memilih hari wawancara. Direktur baru ditemui saat wawancara, dan salinan ijazah dibawa (apporter) saat itu, bukan dikirim sekarang.",
+      },
+      {
+        q: "Qu'est-ce qui est vrai ?",
+        opts: ["Il y a une formation avant le début du travail.", "Le travail commence à la fin du mois de mai.", "L'entretien dure deux jours."],
+        explain: "Pelatihan dua hari di akhir Mei, sebelum kerja dimulai bulan Juni. Akhir Mei adalah waktu pelatihan, bukan awal kerja; « deux jours » adalah lama pelatihan, sedangkan wawancara sekitar 30 menit.",
+      },
+    ],
+  ),
+];
+
+// ================================================================
+// Grammaire et vocabulaire (latihan dasar)
+// ================================================================
+
+const G = "Grammaire";
+const V = "Vocabulaire";
+
+/** Soal kalimat rumpang tanpa dokumen (opsi pertama benar). */
+const blank = (task: string) => (level: Lv, prompt: string, opts: string[], explain: string): Question => mc({ task, level, prompt, opts, explain });
+const gram = blank(G);
+const vocab = blank(V);
+
+const grammaire: Question[] = [
+  // Dasar
+  gram(1, "Ma sœur ___ vingt ans.", ["a", "est", "fait", "va"], "Umur dinyatakan dengan avoir: elle a vingt ans. « Est » meniru pola bahasa Inggris (she is); « fait » dan « va » tidak dipakai untuk umur."),
+  gram(1, "Je n'aime pas ___ café.", ["le", "du", "de", "un"], "Setelah aimer (juga adorer, détester), kata benda umum memakai le/la/les, juga dalam kalimat negatif. « De » hanya menggantikan un/une/des/du sesudah negasi, bukan le; « du » partitif dan « un » tidak cocok untuk makna « kopi secara umum »."),
+  gram(1, "Nous ___ à Lyon depuis deux ans.", ["habitons", "habitez", "habitent", "habite"], "Subjek nous → akhiran -ons. « Habitez » untuk vous, « habitent » untuk ils/elles, « habite » untuk je/il/elle."),
+  gram(1, "Léa cherche ___ sac.", ["son", "sa", "ses", "leur"], "Kata kepunyaan mengikuti jenis benda yang dimiliki, bukan pemiliknya: sac maskulin → son, walaupun Léa perempuan. « Sa » untuk benda feminin tunggal, « ses » untuk benda jamak, « leur » untuk pemilik lebih dari satu orang."),
+  gram(1, "Elle porte une robe ___.", ["blanche", "blanc", "blancs", "blanches"], "Kata sifat menyesuaikan kata benda: robe feminin tunggal → blanche (blanc menjadi blanche, bukan sekadar ditambah -e). « Blanc » maskulin tunggal, « blancs » maskulin jamak, « blanches » feminin jamak."),
+  // Mahir
+  gram(3, "Hier soir, mes sœurs sont ___ au cinéma.", ["allées", "allé", "allés", "allée"], "Dengan auxiliaire être, participe passé menyesuaikan subjek: mes sœurs (feminin jamak) → allées. « Allé » maskulin tunggal, « allés » maskulin jamak, « allée » feminin tunggal."),
+  gram(3, "Combien de cafés buvez-vous par jour ? — Nous ___ buvons trois.", ["en", "les", "y", "leur"], "En menggantikan kata benda yang disertai jumlah: nous en buvons trois (cafés). « Les » menggantikan benda tertentu dan tidak dipakai bersama angka seperti ini, « y » menggantikan tempat atau à + benda, « leur » menggantikan à + orang jamak."),
+  gram(3, "Je ___ la télévision quand le téléphone a sonné.", ["regardais", "ai regardé", "regarde", "regarderai"], "Kegiatan yang sedang berlangsung saat ada kejadian lain memakai imparfait (je regardais); kejadian yang menyela memakai passé composé (a sonné). « Ai regardé » menyatakan kegiatan yang sudah selesai; « regarde » (présent) dan « regarderai » (futur) tidak cocok dengan cerita lampau."),
+  gram(3, "Ce restaurant est ___ que l'autre. Sa cuisine est excellente.", ["meilleur", "meilleure", "plus bon", "meilleurs"], "Perbandingan bon adalah meilleur (« plus bon » tidak dipakai), dan menyesuaikan restaurant (maskulin tunggal). « Meilleure » untuk feminin, « meilleurs » untuk maskulin jamak."),
+  gram(3, "Le film ___ nous avons vu hier était super.", ["que", "qui", "où", "dont"], "Que dipakai jika kata yang diganti adalah objek kata kerja berikutnya (nous avons vu le film). « Qui » untuk subjek (le film qui passe ce soir), « où » untuk tempat atau waktu, « dont » untuk de + kata benda."),
+];
+
+const vocabulaire: Question[] = [
+  // Dasar
+  vocab(1, "Il fait froid, je mets mon ___.", ["manteau", "maillot de bain", "short", "tee-shirt"], "Manteau = mantel, pakaian untuk cuaca dingin. Maillot de bain (baju renang), short (celana pendek), dan tee-shirt (kaus) dipakai saat panas."),
+  vocab(1, "Pour couper la viande, j'utilise un ___.", ["couteau", "verre", "bol", "plat"], "Couteau = pisau, alat untuk memotong. Verre (gelas), bol (mangkuk), dan plat (piring saji) tidak bisa memotong."),
+  vocab(1, "Le père de ma mère, c'est mon ___.", ["grand-père", "oncle", "cousin", "neveu"], "Ayah dari ibu = grand-père (kakek). Oncle (paman) adalah saudara orang tua, cousin (sepupu) anak paman/bibi, neveu (keponakan) anak saudara kita."),
+  vocab(1, "Pour voir l'heure, je regarde ma ___.", ["montre", "lampe", "chaise", "fenêtre"], "Montre = jam tangan, untuk melihat waktu. Lampe (lampu), chaise (kursi), dan fenêtre (jendela) tidak menunjukkan jam."),
+  vocab(1, "Le contraire de « grand », c'est « ___ ».", ["petit", "gros", "long", "haut"], "Lawan kata grand (besar/tinggi) adalah petit (kecil). Gros (gemuk), long (panjang), dan haut (tinggi) bukan lawannya; haut malah bermakna mirip."),
+  // Menengah
+  vocab(2, "Je voudrais envoyer ce colis. Où est le ___ de poste, s'il vous plaît ?", ["bureau", "salon", "rayon", "quai"], "Bureau de poste = kantor pos, tempat mengirim paket. Salon (ruang tamu), rayon (bagian di toko), dan quai (peron) tidak membentuk ungkapan dengan « de poste »."),
+  vocab(2, "Le médecin m'a donné une ___ pour acheter des médicaments à la pharmacie.", ["ordonnance", "addition", "recette", "monnaie"], "Ordonnance = resep dokter. Addition adalah tagihan di restoran, recette adalah resep masakan, monnaie adalah uang kembalian."),
+  vocab(2, "Le train pour Marseille part du ___ numéro 3.", ["quai", "trottoir", "couloir", "comptoir"], "Quai = peron di stasiun, tempat naik kereta. Trottoir (trotoar), couloir (lorong), dan comptoir (meja konter) bukan tempat kereta berangkat."),
+  vocab(2, "Je loue un appartement. Le ___ est de 700 euros par mois.", ["loyer", "salaire", "billet", "chèque"], "Loyer = uang sewa rumah yang dibayar tiap bulan. Salaire adalah gaji yang diterima, billet adalah tiket atau uang kertas, chèque adalah cek."),
+  // Mahir
+  vocab(3, "Il a raté son bus, alors il est arrivé en ___ au travail.", ["retard", "avance", "panne", "avant"], "Ketinggalan bus → datang terlambat (en retard). « En avance » berarti lebih awal, berlawanan dengan konteks; « en panne » (mogok) untuk mesin, bukan orang; « en avant » berarti ke depan."),
+  vocab(3, "Je n'ai plus d'argent liquide, je dois aller au ___ pour retirer de l'argent.", ["distributeur", "répondeur", "ordinateur", "chauffeur"], "Distributeur (de billets) = ATM, untuk menarik uang tunai. Répondeur (mesin penjawab telepon), ordinateur (komputer), dan chauffeur (sopir) tidak mengeluarkan uang."),
+  vocab(3, "Cette chemise est trop petite. Je voudrais l'___ contre une taille plus grande.", ["échanger", "emprunter", "envoyer", "oublier"], "Échanger … contre = menukar dengan; cocok untuk mengganti ukuran di toko. Emprunter (meminjam), envoyer (mengirim), dan oublier (melupakan) tidak dipakai dengan « contre une taille »."),
+  vocab(3, "Mon voisin est très ___ : il parle à tout le monde et il adore organiser des fêtes.", ["sociable", "timide", "avare", "triste"], "Sociable = suka bergaul, sesuai dengan suka bicara dengan semua orang dan mengadakan pesta. Timide (pemalu) berlawanan dengan gambaran itu; triste (sedih) dan avare (pelit) tidak berhubungan."),
+  vocab(3, "Il n'y a pas de bus direct pour l'aéroport. Il faut ___ de bus à la gare : d'abord le 5, puis le 12.", ["changer", "attendre", "conduire", "payer"], "Changer de bus = pindah bus, sesuai dengan naik bus 5 lalu bus 12. « Attendre », « conduire », dan « payer » tidak dipakai dengan pola « ___ de bus » dan tidak menjelaskan perpindahan."),
 ];
 
 // ================================================================
@@ -931,6 +1296,8 @@ export const delfA2Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
     ...entretien,
     ...monologue,
     ...interaction,
+    ...grammaire,
+    ...vocabulaire,
   ],
   taskGroups: [
     { name: "Compréhension de l'oral", tasks: [O_ANN, O_REP, O_RAD, O_CONV] },
@@ -938,7 +1305,7 @@ export const delfA2Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
     { name: "Production écrite", tasks: [W_RAC, W_REP] },
     { name: "Production orale", tasks: [S1, S2, S3] },
     // Bukan bagian resmi DELF, tetapi berguna sebagai dasar sebelum ujian.
-    { name: "Grammaire et vocabulaire (latihan dasar)", tasks: ["Grammaire", "Vocabulaire"] },
+    { name: "Grammaire et vocabulaire (latihan dasar)", tasks: [G, V] },
   ],
   taskAlias: {
     "Compréhension de l'oral": O_ANN,

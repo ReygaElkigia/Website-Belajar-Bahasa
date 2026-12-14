@@ -776,6 +776,691 @@ const speakingPart3 = [
   speak3(3, "Do you think the role of experts in society is changing? Why?"),
 ];
 
+// ================= TAMBAHAN: minimal 15 soal per tugas objektif =================
+
+// ----- Listening: Form completion -----
+
+const formSwim =
+  "Woman: Hello, Lakeside Pool. How can I help? Man: Hi. I'd like to book swimming lessons for my daughter. Woman: Of course. What's her first name? Man: Chloe. That's C, H, L, O, E. Woman: Thank you. And how old is she? Man: She's seven. Woman: For her age group, lessons are on Wednesday afternoons or Saturday mornings. Man: Wednesday is difficult for us, so Saturday, please. Woman: Lovely. The course is six lessons, and it costs forty-two pounds in total. Man: That's fine.";
+
+const formRemoval =
+  "Man: Good morning, Swift Removals. Woman: Hi. I'm moving house at the end of the month and I'd like to book a van and a team. Man: Certainly. What's the address you're moving from? Woman: Forty-seven Brackley Crescent. Brackley is B, R, A, C, K, L, E, Y. Man: Thanks. And the date? Woman: I'd pencilled in the twenty-eighth, but the people in my new flat can't move out until the thirtieth, so it'll have to be the thirtieth. Man: The thirtieth, then. Do you need any packing materials? Woman: We've collected plenty of boxes from the supermarket, thanks. What we're short of is bubble wrap, mainly for a couple of large mirrors. Man: No problem. Now, our standard insurance covers your belongings up to five thousand pounds. Woman: Is that enough? My piano alone is worth more than that. Man: Then I'd recommend our extended cover, which goes up to twelve thousand. Woman: Yes, let's do that.";
+
+const formCompletion2 = [
+  ...fills("Listening: Form completion", 1, { audio: formSwim }, FORM, [
+    ["Child's first name: ___", "Chloe", undefined, "Nama dieja huruf per huruf: C-H-L-O-E. Ejaan yang salah dihitung salah."],
+    ["Age: ___", "7", ["seven"], "She's seven. Angka boleh ditulis sebagai digit."],
+    ["Day of lessons: ___", "Saturday", ["Saturdays"], "Rabu memang ditawarkan, tetapi sang ayah berkata Rabu sulit, jadi ia memilih Sabtu."],
+    ["Total cost: £___", "42", ["forty-two", "forty two", "£42"], "Forty-two pounds in total. Angka 6 adalah jumlah pelajaran, bukan harga."],
+  ]),
+  ...fills("Listening: Form completion", 3, { audio: formRemoval }, FORM, [
+    ["Address: 47 ___ Crescent", "Brackley", undefined, "Nama jalan dieja B-R-A-C-K-L-E-Y; tulis persis seperti ejaan itu."],
+    ["Moving date: the ___", "30th", ["30", "thirtieth"], "Tanggal 28 hanya rencana awal (pengecoh). Penghuni rumah barunya baru keluar tanggal 30, jadi tanggal pindahnya the thirtieth."],
+    ["Packing material needed: ___ wrap", "bubble", undefined, "Kardus sudah cukup banyak (pengecoh); yang kurang adalah bubble wrap untuk cermin."],
+    ["Insurance cover: up to £___", "12,000", ["12000", "twelve thousand", "£12,000", "£12000"], "Asuransi standar hanya sampai 5.000 pound, tidak cukup untuk pianonya, jadi ia memilih extended cover sampai 12.000."],
+  ]),
+];
+
+// ----- Listening: Note completion -----
+
+const notesHostel =
+  "Welcome to Seaview Youth Hostel. I'll just go through a few things. Breakfast is served in the dining room from seven until nine. Towels aren't included in the price, but you can rent one at reception. Please keep any valuables in the lockers on the ground floor. You'll need a padlock, so bring your own or buy one from us. The kitchen is open until eleven at night, and please wash up after you've finished. Oh, and the wifi password is on the board beside the stairs.";
+
+const notesIce =
+  "In today's lecture I'll explain how ice cores are used to reconstruct past climates. When snow falls on an ice sheet and is gradually buried, it's compressed into ice, trapping tiny bubbles of air. These bubbles are effectively samples of the ancient atmosphere, so by analysing them, scientists can measure how much carbon dioxide was present many thousands of years ago. Temperature, however, can't be read directly. Instead, researchers rely on the ratio of different forms of oxygen in the ice itself, which varies with the temperature at the time the snow fell. Layers of volcanic ash are also extremely useful, not for climate as such, but for dating, since major eruptions can be matched to known events. One limitation that's often overlooked is that near the bottom of a sheet, the ice flows and folds under its own weight, which can scramble the sequence of layers, so the oldest sections have to be interpreted with great caution.";
+
+const noteCompletion2 = [
+  ...fills("Listening: Note completion", 1, { audio: notesHostel }, NOTES, [
+    ["Breakfast: in the ___ room, 7 to 9", "dining", undefined, "Breakfast is served in the dining room from seven until nine."],
+    ["Towels: can be rented at ___", "reception", undefined, "Handuk tidak termasuk harga, tetapi bisa disewa di resepsionis (reception)."],
+    ["Lockers: bring your own ___ or buy one", "padlock", undefined, "You'll need a padlock, so bring your own or buy one from us."],
+    ["Wifi password: on the board beside the ___", "stairs", undefined, "The board beside the stairs. Ground floor adalah letak loker, bukan papan."],
+  ]),
+  ...fills("Listening: Note completion", 3, { audio: notesIce }, NOTES, [
+    ["Air bubbles: samples of the ancient ___", "atmosphere", undefined, "These bubbles are effectively samples of the ancient atmosphere."],
+    ["Temperature: estimated from the ___ of different forms of oxygen", "ratio", undefined, "Suhu tidak bisa dibaca langsung; peneliti memakai rasio (ratio) berbagai bentuk oksigen di dalam es."],
+    ["Volcanic ash: useful mainly for ___", "dating", undefined, "Abu vulkanik berguna bukan untuk iklim, melainkan untuk penanggalan (dating), karena letusan besar bisa dicocokkan dengan peristiwa yang sudah diketahui."],
+    ["Problem: near the bottom, the ice ___ and folds, mixing up the layers", "flows", undefined, "The ice flows and folds under its own weight. Kata folds sudah tertulis di catatan, jadi jawabannya flows."],
+  ]),
+];
+
+// ----- Listening: Multiple choice -----
+
+const mcGift =
+  "Man: What shall we get Anna for her birthday? Woman: She loves cooking. How about a recipe book? Man: She's already got loads of those. What about a plant for her new flat? Woman: She travels so much for work that it would probably die. Why don't we get her a place on a cooking class instead? Man: Great idea. Woman: There's one on Thursday evening and one on Sunday morning. Man: She often works late on Thursdays, so let's book Sunday.";
+
+const mcPhotos =
+  "Most of us assume that taking photographs in a museum helps us to remember what we saw. A series of experiments suggests the opposite. Participants who photographed objects later recalled fewer details about them than participants who simply looked at them. The usual explanation is that people unconsciously hand the job of remembering over to the camera. What's interesting, though, is that when participants were asked to zoom in on one particular part of an object, their memory wasn't impaired, either for that part or for the rest of the object. So it seems that the camera itself isn't the problem. The problem is the lack of attention that so often goes with using it. I'd add one note of caution. These were laboratory studies with fairly small groups, so we shouldn't assume the effect is equally strong in every real gallery.";
+
+const listeningMc2 = [
+  ...choose("Listening: Multiple choice", 1, { audio: mcGift }, [
+    ["What will they give Anna?", ["a place on a cooking class", "a recipe book", "a plant for her flat"], "Buku resep ditolak karena Anna sudah punya banyak; tanaman ditolak karena Anna sering bepergian sehingga tanamannya bisa mati."],
+    ["When is the class they choose?", ["on Sunday morning", "on Thursday evening", "on Saturday afternoon"], "Kamis malam ditolak karena Anna sering lembur hari Kamis; Sabtu tidak disebut sama sekali."],
+  ]),
+  ...choose("Listening: Multiple choice", 3, { audio: mcPhotos }, [
+    [
+      "What does the zoom experiment suggest?",
+      ["Paying close attention can prevent the loss of memory.", "Zooming in helps people remember only the part they photograph.", "Any use of a camera reduces memory."],
+      "Saat diminta zoom, daya ingat tidak menurun, baik untuk bagian itu maupun bagian lainnya, jadi masalahnya kurang perhatian. «Only the part» salah karena bagian lain juga tetap diingat; «any use of a camera» salah karena pembicara berkata kamera itu sendiri bukan masalahnya.",
+    ],
+    [
+      "What caution does the speaker give?",
+      ["The results may not apply equally to real museums.", "The studies involved too many different objects.", "Museums should stop allowing photography."],
+      "Laboratory studies with fairly small groups: hasilnya belum tentu sama kuat di galeri sungguhan. Jumlah benda tidak pernah dikritik, dan pembicara tidak menyarankan larangan memotret.",
+    ],
+  ]),
+];
+
+// ----- Listening: Matching -----
+
+const matchStore =
+  "Welcome to Bramley's department store. Here's a quick guide to help you find your way around. Shoes and bags are on the ground floor, near the main entrance. Kitchen equipment is down in the basement. Children's clothes are on the second floor, next to the toys. Sports clothes used to be on the first floor, but they've moved up to the third floor. And our café is right at the top, on the fourth floor, with lovely views over the city.";
+const floorOpts = ["basement", "ground floor", "first floor", "second floor", "third floor", "fourth floor"];
+
+const matchStay =
+  "Woman: Have you looked at the options for the field trip accommodation? Man: Yes. The campsite is the cheapest, but it's a long way from the coast, so we'd need a minibus every day. Woman: And the youth hostel? Man: It's in a perfect spot, right by the harbour, but it's fully booked for our dates. Woman: Shame. What about the guesthouse? Man: It's lovely, and they'd cook breakfast for us, but for twenty students it would cost about twice our budget. Woman: And the university field centre? Man: That's the one I'd choose. The rooms are basic, but meals are included, and there's a lab where we could analyse our samples in the evenings.";
+const stayOpts = ["It has useful facilities.", "It is too noisy.", "It is too far from the coast.", "It does not provide meals.", "It is too expensive.", "It has no space available."];
+
+const matchTraffic =
+  "In this part of the lecture I'll compare how four cities have tried to deal with traffic congestion. Stockbridge introduced a congestion charge. Traffic fell immediately, but the effect has weakened year by year as drivers have grown used to paying. Halford built a ring road to divert through traffic away from the centre. The centre did become quieter, but the queues simply reappeared in the suburbs along the new road. Kingsmere invested heavily in trams. Car use there has barely changed, but the trams are full, largely with people who previously didn't travel into the centre at all. Finally, Ashworth closed several central streets to cars altogether. Shopkeepers predicted that trade would collapse, yet the number of shoppers actually rose.";
+const trafficOpts = [
+  "Fears about its economic impact proved wrong.",
+  "It was abandoned after protests.",
+  "The initial benefit has faded over time.",
+  "It reduced pollution but not congestion.",
+  "It mainly attracted new journeys rather than replacing car trips.",
+  "The problem was moved to another area.",
+];
+
+const matching2 = [
+  pick("Listening: Matching", 1, { audio: matchStore }, "Where can shoppers find kitchen equipment?", floorOpts, 0, "Kitchen equipment is down in the basement."),
+  pick("Listening: Matching", 1, { audio: matchStore }, "Where can shoppers find sports clothes?", floorOpts, 4, "Dulu di lantai satu (pengecoh), sekarang sudah pindah ke lantai tiga (third floor)."),
+  pick("Listening: Matching", 1, { audio: matchStore }, "Where is the café?", floorOpts, 5, "Right at the top, on the fourth floor."),
+  pick("Listening: Matching", 2, { audio: matchStay }, "What does the man say about the campsite?", stayOpts, 2, "Paling murah, tetapi a long way from the coast, jadi perlu minibus setiap hari."),
+  pick("Listening: Matching", 2, { audio: matchStay }, "What does the man say about the youth hostel?", stayOpts, 5, "Letaknya sempurna, tetapi fully booked: tidak ada tempat."),
+  pick("Listening: Matching", 2, { audio: matchStay }, "What does the man say about the guesthouse?", stayOpts, 4, "Mereka akan memasak sarapan, jadi «does not provide meals» salah; masalahnya biayanya dua kali anggaran."),
+  pick("Listening: Matching", 2, { audio: matchStay }, "What does the man say about the field centre?", stayOpts, 0, "Ada lab untuk menganalisis sampel: fasilitas yang berguna. Makan malah sudah termasuk, jadi «does not provide meals» salah."),
+  pick("Listening: Matching", 3, { audio: matchTraffic }, "Which comment does the speaker make about Stockbridge?", trafficOpts, 2, "Lalu lintas langsung turun, tetapi efeknya melemah tiap tahun: manfaat awal memudar."),
+  pick("Listening: Matching", 3, { audio: matchTraffic }, "Which comment does the speaker make about Halford?", trafficOpts, 5, "Pusat kota lebih sepi, tetapi antrean muncul lagi di pinggiran kota: masalahnya hanya pindah tempat."),
+  pick("Listening: Matching", 3, { audio: matchTraffic }, "Which comment does the speaker make about Kingsmere?", trafficOpts, 4, "Pemakaian mobil hampir tidak berubah; trem diisi orang yang sebelumnya tidak bepergian ke pusat kota. Polusi tidak pernah disebut."),
+  pick("Listening: Matching", 3, { audio: matchTraffic }, "Which comment does the speaker make about Ashworth?", trafficOpts, 0, "Pemilik toko meramalkan perdagangan runtuh, tetapi jumlah pembeli justru naik."),
+];
+
+// ----- Listening: Map/plan labelling -----
+
+const planSchool =
+  "Plan of Oakfield Primary School (you enter through the gate on the south side; the playground is in the middle)\nA: just inside the gate, on the left\nB: just inside the gate, on the right\nC: on the west side of the playground\nD: on the east side of the playground\nE: at the back (north side) of the playground, on the left\nF: at the back (north side) of the playground, on the right";
+const mapSchool =
+  "Welcome to Oakfield Primary School. As you come in through the gate, the school office is just on your left, and the building on your right is the music room. The big building on the west side of the playground is the hall, where the children have lunch. The classrooms are on the east side. And if you walk straight across the playground, you'll find the library at the back, on the right-hand side.";
+
+const planMuseum =
+  "Ground floor of the Harbour Museum (you enter from the street on the south side into the entrance hall; a corridor runs east from the hall)\nA: in the entrance hall, on the wall facing the main door\nB: first room on the north side of the corridor\nC: first room on the south side of the corridor\nD: second room on the north side of the corridor\nE: second room on the south side of the corridor\nF: at the far (east) end of the corridor";
+const mapMuseum =
+  "Woman: Excuse me, where's the cloakroom? Man: It's right here in the entrance hall, on the wall opposite the main door. Woman: Thanks. And the shipwreck exhibition? Man: Go along the corridor. The first room on your left, on the north side, is the maps gallery. The shipwreck exhibition used to be next to it, but it's been moved to the very end of the corridor because it needed more space. Woman: So what's in the second room on the left now? Man: That's the children's activity room. And the gift shop is the first room on the south side, opposite the maps gallery.";
+
+const planCastle =
+  "Plan of Castle Hill (the car park is at the southern foot of the hill; the castle ruins are on the summit)\nA: halfway up the western path\nB: halfway up the eastern path\nC: inside the castle ruins on the summit\nD: on the summit, just north of the ruins\nE: at the foot of the hill on the north side\nF: beside the car park";
+const mapCastle =
+  "From the car park, two paths lead up the hill. The western path is steeper, and halfway up it there's a viewpoint with the best views of the river. The café used to be beside the car park, but it has moved to the summit, just outside the northern edge of the ruins, so you can have a drink after the climb. The eastern path is gentler, and about halfway along it you'll find the picnic area. Please note that there are no facilities inside the ruins themselves. And if you carry on down the far side of the hill, you'll find the old well at the bottom, on the north side.";
+
+const mapLabelling2 = [
+  pick("Listening: Map/plan labelling", 1, { audio: mapSchool, passage: planSchool }, "Which letter marks the school office?", AF, 0, "Just on your left saat masuk gerbang: A. Gedung di kanan (B) adalah ruang musik."),
+  pick("Listening: Map/plan labelling", 1, { audio: mapSchool, passage: planSchool }, "Which letter marks the hall?", AF, 2, "On the west side of the playground: C. Sisi timur (D) adalah ruang kelas."),
+  pick("Listening: Map/plan labelling", 1, { audio: mapSchool, passage: planSchool }, "Which letter marks the library?", AF, 5, "Di seberang taman bermain, at the back, on the right-hand side: F."),
+  pick("Listening: Map/plan labelling", 2, { audio: mapMuseum, passage: planMuseum }, "Which letter marks the shipwreck exhibition?", AF, 5, "Dulu di sebelah maps gallery (pengecoh), sekarang di ujung koridor: F."),
+  pick("Listening: Map/plan labelling", 2, { audio: mapMuseum, passage: planMuseum }, "Which letter marks the children's activity room?", AF, 3, "Ruang kedua di kiri (sisi utara) koridor: D."),
+  pick("Listening: Map/plan labelling", 2, { audio: mapMuseum, passage: planMuseum }, "Which letter marks the gift shop?", AF, 2, "Ruang pertama di sisi selatan, berseberangan dengan maps gallery (B): C."),
+  pick("Listening: Map/plan labelling", 3, { audio: mapCastle, passage: planCastle }, "Which letter marks the café?", AF, 3, "Dulu di samping tempat parkir (F, pengecoh), sekarang di puncak, tepat di luar sisi utara reruntuhan: D."),
+  pick("Listening: Map/plan labelling", 3, { audio: mapCastle, passage: planCastle }, "Which letter marks the picnic area?", AF, 1, "Halfway along the eastern path: B. Jalur barat (A) adalah viewpoint."),
+  pick("Listening: Map/plan labelling", 3, { audio: mapCastle, passage: planCastle }, "Which letter marks the old well?", AF, 4, "Turun di sisi seberang bukit, di kaki bukit sebelah utara: E."),
+];
+
+// ----- Listening: Sentence completion -----
+
+const sentTrip =
+  "Here's some information about tomorrow's trip to the science museum. The coach will leave at half past eight from the front of the school, so please don't be late. Bring a packed lunch, because the museum café is closed for repairs. You should wear your school uniform, not your own clothes. We'll be back at school by four o'clock.";
+
+const sentLighthouse =
+  "The lighthouse you're standing in front of was completed in 1842, after a series of shipwrecks on the rocks below. The first lamp burned whale oil. This was later replaced by paraffin, and the light was finally converted to electricity in the 1950s. For more than a century, keepers lived here with their families, and their children travelled to school on the mainland by boat. Today the light is fully automatic and is monitored from a control centre, so nobody lives here any more. The keepers' cottages have been turned into a small museum.";
+
+const sentOffice =
+  "Open-plan offices were promoted as a way to encourage collaboration, on the assumption that removing walls would lead colleagues to talk to each other more. One frequently cited study tracked employees at two companies before and after a move to open-plan space, using wearable sensors to record their interactions. Face-to-face interaction actually fell sharply, while the volume of email and messaging rose. The researchers' interpretation was that, deprived of physical privacy, workers created a kind of virtual privacy instead, wearing headphones and avoiding eye contact. It would be a mistake, however, to conclude that walls are always better. What seems to matter most is choice. Employees who can move between quiet rooms and shared areas report higher satisfaction than those confined to either.";
+
+const listeningSentences2 = [
+  ...fills("Listening: Sentence completion", 1, { audio: sentTrip }, SENT, [
+    ["The coach leaves from the ___ of the school.", "front", undefined, "From the front of the school."],
+    ["Students need to bring a packed ___.", "lunch", undefined, "Kafe museum tutup untuk perbaikan, jadi siswa membawa bekal (packed lunch)."],
+    ["Students must wear their school ___.", "uniform", undefined, "Wear your school uniform, not your own clothes."],
+    ["The group will be back at school by ___.", "four o'clock", ["4 o'clock", "4:00", "4.00", "4", "four", "4 pm", "4pm", "4.00 pm", "16:00", "4 p.m.", "4:00 pm", "4:00pm", "4.00pm", "four pm", "16.00"], "We'll be back by four o'clock. Setengah sembilan adalah jam berangkat, bukan jam kembali."],
+  ]),
+  ...fills("Listening: Sentence completion", 2, { audio: sentLighthouse }, SENT, [
+    ["The lighthouse was built after several ___ on the rocks.", "shipwrecks", undefined, "After a series of shipwrecks on the rocks below."],
+    ["The first lamp burned ___ oil.", "whale", undefined, "The first lamp burned whale oil. Paraffin adalah bahan bakar penggantinya."],
+    ["The keepers' children went to school by ___.", "boat", undefined, "Their children travelled to school on the mainland by boat."],
+    ["The keepers' cottages are now a ___.", "museum", ["small museum"], "The cottages have been turned into a small museum."],
+  ]),
+  ...fills("Listening: Sentence completion", 3, { audio: sentOffice }, SENT, [
+    ["Interactions were recorded with ___ sensors.", "wearable", undefined, "Using wearable sensors to record their interactions."],
+    ["After the move, the amount of email and ___ increased.", "messaging", undefined, "The volume of email and messaging rose, sementara interaksi tatap muka turun."],
+    ["Workers responded by creating virtual ___.", "privacy", undefined, "Kehilangan privasi fisik, pekerja menciptakan virtual privacy (memakai headphone, menghindari kontak mata)."],
+    ["According to the speaker, the most important factor for satisfaction is ___.", "choice", undefined, "What seems to matter most is choice. Pembicara justru menolak kesimpulan bahwa dinding selalu lebih baik."],
+  ]),
+];
+
+// ----- Reading: True / False / Not Given -----
+
+const honey =
+  "Honey\nHoney is made by bees from the nectar of flowers. A single bee makes only a very small amount of honey in its whole life. Honey does not go bad if it is kept in a closed jar, because it contains very little water and bacteria cannot grow in it. Its colour and taste depend on the flowers that the bees visit. For example, honey from orange flowers is light and sweet, while honey from some forest trees is dark and strong.";
+
+const palimpsest =
+  "Reading the erased\nParchment was costly in medieval Europe, and scribes frequently scraped or washed the ink from older manuscripts so that the sheets could be reused. The resulting documents, known as palimpsests, preserve beneath their visible text faint traces of the earlier writing. For centuries these traces were largely illegible. Nineteenth-century scholars sometimes applied chemical reagents to make the lower text reappear, but the treatment often stained the parchment permanently and, in some cases, destroyed the very writing it was meant to reveal.\nModern multispectral imaging avoids this damage entirely. The manuscript is photographed under a sequence of narrow bands of light, from ultraviolet to infrared, and because the residues of the original ink respond differently from the later ink, software can separate the two layers. The technique has recovered works that were otherwise unknown. It is not, however, universally successful: where the scraping was especially thorough, little or nothing of the lower text survives to be imaged.";
+
+const trueFalse2 = [
+  ...tfng(1, honey, [
+    ["Honey quickly goes bad, even in a closed jar.", "F", "Teks berkata honey does not go bad if it is kept in a closed jar. Teks membahas hal ini dan menyatakan kebalikannya, jadi FALSE, bukan NOT GIVEN."],
+    ["Dark honey is healthier than light honey.", "NG", "Teks hanya membandingkan warna dan rasa (light and sweet, dark and strong). Kesehatan tidak disebut sama sekali, jadi teks tidak membenarkan maupun membantah: NOT GIVEN."],
+    ["The flowers that bees visit affect the taste of honey.", "T", "Its colour and taste depend on the flowers that the bees visit."],
+  ]),
+  ...tfng(3, palimpsest, [
+    [
+      "Nineteenth-century chemical treatments revealed hidden writing without permanently affecting the parchment.",
+      "F",
+      "Teks berkata perlakuan kimia itu often stained the parchment permanently. Pernyataan ini bertentangan langsung dengan teks, jadi FALSE.",
+    ],
+    [
+      "Medieval scribes usually reused parchment on the orders of church authorities.",
+      "NG",
+      "Teks hanya menyebut perkamen mahal dan juru tulis sering memakainya ulang. Siapa yang menyuruh tidak dibahas sama sekali; tidak ada kalimat yang membantahnya, jadi NOT GIVEN, bukan FALSE.",
+    ],
+    ["The original ink and the later ink react to light in different ways.", "T", "The residues of the original ink respond differently from the later ink. Respond differently = react in different ways."],
+    [
+      "Multispectral imaging can recover the lower text even where the parchment was scraped very thoroughly.",
+      "F",
+      "Where the scraping was especially thorough, little or nothing survives to be imaged. Teks menyatakan kebalikannya, jadi FALSE.",
+    ],
+  ]),
+];
+
+// ----- Reading: Yes / No / Not Given -----
+
+const walking =
+  "Walk to work\nIn my view, more people should walk to work if they live close enough. Walking is free, and it is good for both the body and the mind. I used to drive the three kilometres to my office, but now I walk every day, and I feel much less stressed. Some people say that walking takes too long, but for short journeys I believe the difference is small, because drivers often spend a long time looking for a parking space. Of course, walking is not practical for everyone. People who live far from their workplace should take the bus or train instead.";
+
+const freeMuseums =
+  "Free museums: a complete answer?\nWhen national museums abolish entrance fees, visitor numbers usually rise, and supporters of free entry often treat this as proof that the policy works. I am less convinced. Much of the increase tends to come from people who were already regular museum-goers and now simply visit more often; the policy does far less to attract groups who rarely visit at all. That does not mean I favour reintroducing fees. A modest charge would raise relatively little money once the cost of collecting it is taken into account, and it would deter precisely the occasional visitors that museums most need. My objection is rather that free entry is too often presented as a complete answer. Reaching new audiences requires sustained work with schools and local communities, and this deserves at least as much funding as the buildings themselves.";
+
+const translation =
+  "Machine translation and the case for learning languages\nIt has become fashionable to argue that improvements in machine translation will soon make foreign-language learning redundant. The argument is not absurd: for routine transactions, such as reading a menu or following a set of instructions, current tools are often entirely adequate, and it would be perverse to deny it. Yet the argument rests on a narrow conception of what languages are for. It treats language as a mere conduit for information, when much of what matters in human communication, such as humour, tact and the gradual building of trust, depends on the speaker's own command of the language rather than on an intermediary, however accurate.\nI would go further. The decline in language study that many universities have reported began before the recent advances in translation software, which suggests that technology is being blamed for a retreat whose causes lie elsewhere, not least in the way language courses have been funded and marketed. Whether better tools will accelerate that decline is another question, and one to which I suspect nobody yet knows the answer.";
+
+const yesNo2 = [
+  ...ynng(1, walking, [
+    ["People who live a short distance from work should walk there.", "Y", "More people should walk to work if they live close enough."],
+    ["Everyone should walk to work, however far away they live.", "N", "Penulis berkata berjalan kaki tidak praktis untuk semua orang; yang tinggal jauh sebaiknya naik bus atau kereta."],
+    ["Walking to work is more popular now than it was in the past.", "NG", "Penulis hanya menceritakan kebiasaannya sendiri; ia tidak membahas apakah berjalan kaki makin populer secara umum."],
+  ]),
+  ...ynng(2, freeMuseums, [
+    ["The rise in visitor numbers proves that free entry attracts new audiences.", "N", "I am less convinced: kenaikan itu kebanyakan dari pengunjung lama yang datang lebih sering, bukan kelompok baru."],
+    ["Work with schools and local communities should receive at least as much funding as museum buildings.", "Y", "This deserves at least as much funding as the buildings themselves."],
+    ["Free entry has made museums uncomfortably crowded.", "NG", "Penulis tidak menyebut keramaian sama sekali; ia membahas siapa pengunjungnya, bukan seberapa padat museumnya."],
+  ]),
+  ...ynng(3, translation, [
+    ["Machine translation is good enough for some everyday tasks.", "Y", "For routine transactions current tools are often entirely adequate, dan penulis berkata menyangkalnya would be perverse."],
+    ["Recent improvements in translation software are the main reason fewer people study languages.", "N", "Penurunan itu dimulai sebelum kemajuan teknologi tersebut, dan penulis berkata penyebabnya lie elsewhere."],
+    [
+      "Better translation tools will make the decline in language study happen faster.",
+      "NG",
+      "Penulis sengaja tidak berpendapat: ia berkata nobody yet knows the answer. Karena ia tidak setuju maupun tidak menolak, jawabannya NOT GIVEN, bukan NO.",
+    ],
+  ]),
+];
+
+// ----- Reading: Matching headings -----
+
+const owls =
+  "A\nOwls hunt mainly at night. Their very large eyes collect as much light as possible, so they can see well in the dark.\n\nB\nAn owl cannot move its eyes. Instead, it can turn its head a very long way round, so it can look behind itself without moving its body.\n\nC\nThe edges of an owl's feathers are soft, so it makes almost no sound when it flies. Its prey does not hear it coming.\n\nD\nOwls usually swallow small animals whole. Later, they bring up the bones and fur that they cannot digest in a small ball called a pellet.";
+const owlHeads = ["Silent flight", "Seeing in the dark", "Where owls build nests", "Getting rid of what cannot be eaten", "Owls in stories and myths", "Turning to see"];
+
+const openSource =
+  "A\nOpen-source software, whose code anyone may inspect, modify and redistribute, now underpins much of the digital infrastructure on which commerce and government depend. Web servers, encryption libraries and programming languages maintained largely by volunteers are embedded in products used by enormous numbers of people.\n\nB\nThat ubiquity conceals a fragility. A component used by thousands of companies may be maintained by one or two individuals working in their spare time, and when a serious flaw is discovered, there may be no one with the time or resources to fix it promptly. Several widely publicised security incidents have been traced to precisely such neglected projects.\n\nC\nWhy, then, do volunteers contribute at all? Surveys of contributors point less to pure altruism than to a mixture of motives: the satisfaction of solving difficult problems, the desire to build a professional reputation, and, increasingly, the fact that employers pay staff to work on projects their businesses rely on.\n\nD\nProposals to put the system on a firmer footing range from foundations that pool corporate donations to government grants for critical projects. Each carries risks. Corporate money may steer development towards the priorities of the largest donors, while public funding raises awkward questions about which projects count as critical and who should decide.";
+const openSourceHeads = [
+  "Hidden dependence on overstretched maintainers",
+  "Why people give their time",
+  "The risks of paying for maintenance",
+  "How open-source licences differ",
+  "Invisible but everywhere",
+  "A history of software piracy",
+  "Governments as software developers",
+];
+
+const headings2 = [
+  pick("Reading: Matching headings", 1, { passage: owls }, HEAD("A"), owlHeads, 1, "Mata besar mengumpulkan cahaya sehingga burung hantu bisa melihat dalam gelap."),
+  pick("Reading: Matching headings", 1, { passage: owls }, HEAD("B"), owlHeads, 5, "Mata tidak bisa bergerak, jadi burung hantu memutar kepalanya untuk melihat ke belakang. Melihat dalam gelap adalah isi paragraf A."),
+  pick("Reading: Matching headings", 1, { passage: owls }, HEAD("C"), owlHeads, 0, "Bulu bertepi lembut membuatnya hampir tanpa suara saat terbang."),
+  pick("Reading: Matching headings", 1, { passage: owls }, HEAD("D"), owlHeads, 3, "Tulang dan bulu yang tidak bisa dicerna dimuntahkan dalam bentuk pellet. Sarang tidak dibahas di paragraf mana pun."),
+  pick("Reading: Matching headings", 3, { passage: openSource }, HEAD("B"), openSourceHeads, 0, "Komponen yang dipakai ribuan perusahaan dirawat satu atau dua orang di waktu luang: ketergantungan tersembunyi pada perawat yang kewalahan."),
+  pick("Reading: Matching headings", 3, { passage: openSource }, HEAD("C"), openSourceHeads, 1, "Paragraf ini menjawab mengapa relawan mau berkontribusi: kepuasan, reputasi, dan dibayar perusahaan."),
+  pick(
+    "Reading: Matching headings",
+    3,
+    { passage: openSource },
+    HEAD("D"),
+    openSourceHeads,
+    2,
+    "Each carries risks: dana perusahaan bisa mengarahkan pengembangan, dana pemerintah memunculkan pertanyaan siapa yang memutuskan. Pemerintah hanya disebut sebagai pemberi hibah, bukan pengembang perangkat lunak.",
+  ),
+];
+
+// ----- Reading: Matching information -----
+
+const market =
+  "A\nHarwick market began more than three hundred years ago, when farmers from nearby villages came to sell sheep and cheese in the town square.\n\nB\nIn 1890, a roof of glass and iron was built over the square, so that the market could stay open in all weathers.\n\nC\nToday the market opens on Fridays and Saturdays. Shoppers can buy fresh fruit, bread, flowers and clothes from more than sixty stalls.\n\nD\nNext year, the town plans to add an evening food market in the summer, with live music and stalls selling dishes from around the world.";
+
+const heatIsland =
+  "A\nCities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island. Dark surfaces such as asphalt and roofing absorb sunlight during the day and release the heat slowly at night.\n\nB\nOne of the simplest responses is to paint roofs white or cover them with reflective materials. A reflective roof can stay much cooler on a sunny afternoon than a dark one, reducing the need for air conditioning in the rooms below.\n\nC\nTrees offer a different kind of cooling. Besides providing shade, they release water vapour through their leaves, which cools the surrounding air. However, they need space, water and years to grow, and in some dense neighbourhoods there is simply no room to plant them.\n\nD\nReflective surfaces are not without drawbacks. In winter, a white roof can increase heating costs, and at street level, light reflected from pale pavements can make pedestrians feel hotter rather than cooler.\n\nE\nResearchers increasingly argue that no single measure is enough, and that the most effective strategies combine reflective materials, vegetation and changes to building design suited to each city's climate.";
+
+const replication =
+  "A\nOver the past two decades, attempts to repeat well-known experiments in psychology have frequently failed to reproduce the original findings. Large collaborative projects, in which many laboratories repeat the same study using an agreed protocol, have found that a substantial proportion of published effects are weaker than reported or disappear altogether.\n\nB\nPart of the explanation lies in the incentives facing researchers. Journals have historically preferred striking, positive results, and careers depend on publication. Under such pressure, it is tempting, often without any conscious dishonesty, to try several analyses and report the one that produces a significant result.\n\nC\nStatistical practice has also come under scrutiny. Many early studies relied on small samples, which not only reduce the chance of detecting a genuine effect but also mean that, when an effect is detected, its size is likely to be exaggerated.\n\nD\nReforms are now widespread. Pre-registration, in which researchers publish their hypotheses and analysis plan before collecting data, makes it harder to adjust analyses after the fact, and some journals now agree to publish studies on the basis of their design, regardless of the results.\n\nE\nNot everyone accepts the language of crisis. Some argue that a failure to replicate may reflect subtle differences between populations or settings rather than a flaw in the original study, and that the episode shows science correcting itself as it should.";
+
+const matchingInfo2 = [
+  pick("Reading: Matching information", 1, { passage: market }, INFO("a plan for the future"), P4, 3, "Paragraf D: next year, the town plans to add an evening food market."),
+  pick("Reading: Matching information", 1, { passage: market }, INFO("the reason a roof was built"), P4, 1, "Paragraf B: atap dibangun agar pasar tetap buka di segala cuaca."),
+  pick("Reading: Matching information", 1, { passage: market }, INFO("the number of stalls at the market today"), P4, 2, "Paragraf C: more than sixty stalls."),
+  pick("Reading: Matching information", 2, { passage: heatIsland }, INFO("a lack of space that prevents one solution being used"), P5, 2, "Paragraf C: di lingkungan yang padat tidak ada ruang untuk menanam pohon."),
+  pick("Reading: Matching information", 2, { passage: heatIsland }, INFO("a disadvantage for people walking in the street"), P5, 3, "Paragraf D: pantulan cahaya dari trotoar pucat membuat pejalan kaki merasa lebih panas."),
+  pick("Reading: Matching information", 2, { passage: heatIsland }, INFO("an explanation of why cities stay warm at night"), P5, 0, "Paragraf A: permukaan gelap menyerap sinar matahari siang hari dan melepaskan panasnya perlahan pada malam hari."),
+  pick("Reading: Matching information", 3, { passage: replication }, INFO("a reason why small studies may overstate their findings"), P5, 2, "Paragraf C: sampel kecil membuat ukuran efek yang terdeteksi cenderung dilebih-lebihkan."),
+  pick("Reading: Matching information", 3, { passage: replication }, INFO("a way of preventing researchers from changing their analysis after seeing the data"), P5, 3, "Paragraf D: pre-registration membuat analisis sulit diubah setelah data terkumpul. Paragraf B hanya menjelaskan godaannya, bukan cara mencegahnya."),
+  pick("Reading: Matching information", 3, { passage: replication }, INFO("the view that a failed replication does not necessarily mean the original study was wrong"), P5, 4, "Paragraf E: kegagalan replikasi bisa mencerminkan perbedaan populasi atau situasi, bukan cacat studi asli."),
+];
+
+// ----- Reading: Multiple choice -----
+
+const autumnLeaves =
+  "Autumn leaves\nIn many countries, tree leaves turn yellow, orange and red in autumn. Leaves are green in spring and summer because they contain a green substance called chlorophyll, which helps the tree make food from sunlight. In autumn, the days become shorter and the tree stops making chlorophyll. As the green colour disappears, the yellow and orange colours, which were in the leaf all the time, can be seen. Red colours are different: they are made in autumn, and they are brightest after sunny days and cool nights.";
+
+const jamChoice =
+  "Too much choice?\nA widely cited experiment found that shoppers offered twenty-four varieties of jam were more likely to stop and look than those offered six, but far less likely to buy. The finding seemed to confirm an intuition that excessive choice paralyses rather than liberates, and it was soon invoked to justify everything from simplified pension menus to shorter restaurant menus.\nSubsequent research has complicated the picture. A large analysis combining dozens of similar studies found that, averaged across them, the effect of the number of options on people's willingness to choose was close to zero. This does not mean the original result was spurious; rather, it appears that choice overload occurs only under particular conditions, for instance when options are difficult to compare, when people have no clear preference beforehand, or when they must decide quickly.\nThe practical lesson, then, is not that fewer options are always better, but that the way options are organised matters. Grouping items into categories or highlighting a small number of recommended choices can preserve variety while reducing the burden of deciding.";
+
+const readingMc2 = [
+  ...choose("Reading: Multiple choice", 1, { passage: autumnLeaves }, [
+    ["Why are leaves green in summer?", ["They contain chlorophyll.", "They receive a lot of rain.", "The nights are cool.", "They are full of red colour."], "Leaves are green because they contain chlorophyll. Hujan tidak disebut; malam yang sejuk dan warna merah berkaitan dengan musim gugur."],
+    [
+      "What does the passage say about yellow and orange colours?",
+      ["They are in the leaf all year.", "They are made only in autumn.", "They are brightest after cool nights.", "They help the tree make food."],
+      "Which were in the leaf all the time. Yang dibuat pada musim gugur dan paling terang setelah malam sejuk adalah warna merah; yang membantu membuat makanan adalah klorofil.",
+    ],
+    ["When are red leaves brightest?", ["after sunny days and cool nights", "after rainy days and warm nights", "in spring and summer", "when the tree makes more chlorophyll"], "Brightest after sunny days and cool nights. Warna merah dibuat pada musim gugur, saat klorofil justru berhenti dibuat."],
+  ]),
+  ...choose("Reading: Multiple choice", 3, { passage: jamChoice }, [
+    [
+      "What does the writer say about the later large analysis?",
+      ["It found no clear overall effect of the number of options.", "It showed that the jam experiment was dishonest.", "It confirmed that more options always reduce buying.", "It only examined food products."],
+      "Rata-ratanya close to zero. Penulis menegaskan hasil awal tidak palsu (not spurious), efeknya tidak selalu muncul, dan jenis produk yang diteliti tidak disebut.",
+    ],
+    [
+      "According to the writer, choice overload is most likely to occur when people",
+      ["have no clear preference in advance.", "see options grouped into categories.", "have plenty of time to decide.", "are offered only a few options."],
+      "No clear preference beforehand adalah salah satu kondisinya. Pengelompokan justru mengurangi beban; yang disebut adalah keputusan cepat, bukan waktu luang; opsi sedikit tidak memicu overload.",
+    ],
+    [
+      "What is the writer's main conclusion?",
+      ["The way options are organised is important, not simply their number.", "Shops should always offer fewer products.", "The original jam experiment should be ignored.", "People prefer to have no choice at all."],
+      "Not that fewer options are always better, but that the way options are organised matters. Penulis tidak menyuruh mengabaikan eksperimen awal, dan tidak ada yang berkata orang ingin tanpa pilihan.",
+    ],
+  ]),
+];
+
+// ----- Reading: Sentence completion -----
+
+const hedgehogs =
+  "Hedgehogs\nHedgehogs are small animals covered in thousands of sharp spines. When they are frightened, they roll into a tight ball to protect their soft faces and stomachs. They mainly eat insects, worms and snails, so many gardeners are happy to see them. In winter, when food is hard to find, hedgehogs hibernate, often in piles of leaves. They are most active at night.";
+
+const glassFrogs =
+  "Now you see it\nGlass frogs, which inhabit the rainforests of Central and South America, are named for the translucent skin on their undersides, through which their internal organs are visible. For a long time, biologists assumed that such transparency could never be complete in a vertebrate, since circulating blood, rich in red cells, absorbs and scatters light and would betray the animal's outline. Research on resting frogs has revealed an ingenious solution. While the frogs sleep, the great majority of their red blood cells are withdrawn from circulation and packed into the liver, whose mirror-like casing conceals them; when the frogs become active, the cells are released again. Remarkably, this dense packing does not appear to cause the dangerous clotting that a comparable concentration of cells would produce in humans, a finding that has attracted the interest of medical researchers.";
+
+const readingSentences2 = [
+  ...fills("Reading: Sentence completion", 1, { passage: hedgehogs }, RSENT, [
+    ["When it is frightened, a hedgehog rolls into a tight ___.", "ball", undefined, "They roll into a tight ball."],
+    ["Gardeners like hedgehogs because they eat insects, worms and ___.", "snails", undefined, "They mainly eat insects, worms and snails."],
+    ["In winter, hedgehogs often hibernate in piles of ___.", "leaves", undefined, "Hedgehogs hibernate, often in piles of leaves."],
+  ]),
+  ...fills("Reading: Sentence completion", 3, { passage: glassFrogs }, RSENT, [
+    ["While glass frogs sleep, most of their red blood cells are stored in the ___.", "liver", ["the liver"], "Packed into the liver selama katak tidur; saat aktif, sel-sel itu dilepas lagi."],
+    ["The cells are hidden by the liver's ___ casing.", "mirror-like", ["mirror like", "mirrorlike"], "Whose mirror-like casing conceals them."],
+    ["Medical researchers are interested because the packed cells do not cause dangerous ___.", "clotting", undefined, "Does not appear to cause the dangerous clotting; pada manusia, kepadatan sel seperti itu akan menimbulkan penggumpalan."],
+  ]),
+];
+
+// ----- Reading: Summary completion -----
+
+const kites =
+  "Kites\nKites were first flown in ancient China. Early kites were made of silk and bamboo, and some were used by soldiers to send messages. Later, kites spread to other parts of Asia, where they became popular at festivals. Today, people fly kites for fun, and some sports, such as kitesurfing, use large kites to pull riders across the water. To fly well, a kite needs a steady wind, not a strong and gusty one.";
+
+const sourdough =
+  "Sourdough\nSourdough bread is made without commercial yeast. Instead, bakers use a starter, a mixture of flour and water in which wild yeasts and bacteria have been allowed to grow. The yeasts produce carbon dioxide, which makes the dough rise, while the bacteria produce acids that give the bread its sour taste. Because these microorganisms work more slowly than commercial yeast, sourdough often needs to rise for many hours, sometimes overnight. Bakers must also 'feed' the starter regularly with fresh flour and water to keep it active. Some people find sourdough easier to digest than ordinary bread, although the scientific evidence for this is still limited.";
+
+const seedBanks =
+  "Banking on seeds\nSeed banks store the seeds of crops and wild plants at low temperature and humidity, conditions under which many species can remain viable for decades or even centuries. The best known, built into a mountainside on a remote Arctic archipelago, holds duplicate samples deposited by institutions around the world, functioning less as a working collection than as a backup should national collections be lost to war, natural disaster or simple mismanagement.\nStorage of this kind has clear limitations. A substantial minority of plants, including many tropical trees, produce so-called recalcitrant seeds, which cannot survive drying and therefore cannot be stored conventionally. Moreover, a seed frozen in a vault is also frozen in evolutionary time: populations growing in the field continue to adapt to changing climates and diseases, whereas stored samples do not. For this reason, most conservationists regard seed banks as a complement to, rather than a substitute for, protecting plants in their natural habitats and on farms.";
+
+const summaries2 = [
+  summ(1, kites, "Kites were first flown in [0], and early ones were made of silk and [1].", [["China", "Japan", "India"], ["bamboo", "paper", "plastic"]], "Kites were first flown in ancient China; early kites were made of silk and bamboo. Asia lain baru disebut belakangan, dan kertas atau plastik tidak disebut."),
+  summ(1, kites, "Soldiers sometimes used kites to send [0]. A kite flies best in a [1] wind.", [["messages", "food", "weapons"], ["steady", "strong", "cold"]], "Some were used by soldiers to send messages; a kite needs a steady wind, not a strong and gusty one."),
+  summ(2, sourdough, "Instead of commercial yeast, sourdough uses a [0] containing wild yeasts and bacteria. The yeasts make the dough [1], and the bacteria give it a sour taste.", [["starter", "sugar", "salt"], ["rise", "sweet", "dry"]], "Bakers use a starter; carbon dioxide dari ragi makes the dough rise. Gula dan garam tidak disebut, dan adonan tidak menjadi manis atau kering."),
+  summ(2, sourdough, "Sourdough rises [0] than bread made with commercial yeast, and the scientific [1] that it is easier to digest is still limited.", [["more slowly", "more quickly", "more evenly"], ["evidence", "flavour", "demand"]], "These microorganisms work more slowly; the scientific evidence for this is still limited."),
+  summ(3, seedBanks, "The Arctic vault serves mainly as a [0] in case national collections are [1].", [["backup", "laboratory", "marketplace"], ["lost", "expanded", "shared"]], "Less as a working collection than as a backup should national collections be lost. Koleksi yang bertambah atau dibagi bukan alasan adanya cadangan."),
+  summ(
+    3,
+    seedBanks,
+    "Some species produce [0] seeds that do not survive drying, and stored seeds, unlike wild populations, cannot [1] to new conditions. Seed banks are therefore seen as a [2] to conservation in natural habitats.",
+    [["recalcitrant", "dormant", "hybrid"], ["adapt", "return", "belong"], ["complement", "substitute", "threat"]],
+    "Recalcitrant seeds cannot survive drying; benih yang disimpan tidak ikut beradaptasi (adapt). Teks berkata a complement to, rather than a substitute for, jadi substitute adalah pengecoh.",
+  ),
+];
+
+// ----- Writing Task 1 (Academic): bahasa laporan -----
+
+const W1 = "Writing Task 1 (Academic)";
+
+const writingTask1Mc = [
+  ...choose(W1, 1, {}, [
+    [
+      "Complete the sentence: The number of visitors rose ___ 2,000 in 2015 to 5,000 in 2020.",
+      ["from", "since", "by", "at"],
+      "Pola from X to Y menyebut nilai awal dan akhir. Since diikuti titik waktu (since 2015), bukan angka; by menyatakan besarnya perubahan (rose by 3,000); at tidak dipakai dengan rose untuk nilai awal.",
+    ],
+    [
+      "Prices increased from $10 to $15. Complete the sentence: Prices increased ___ $5.",
+      ["by", "to", "of", "with"],
+      "By menyatakan selisih perubahan (naik sebesar $5). To menyatakan nilai akhir, padahal nilai akhirnya $15, bukan $5; increased of dan increased with tidak gramatikal.",
+    ],
+    [
+      "Which phrase describes a figure that did not change?",
+      ["remained stable", "fluctuated", "peaked", "plummeted"],
+      "Remained stable = tetap. Fluctuated berarti naik-turun, peaked berarti mencapai titik tertinggi, plummeted berarti anjlok tajam.",
+    ],
+    [
+      "Which sentence is NOT suitable for a Task 1 report?",
+      ["I think the government should build more parks.", "The area used for parks doubled over the period.", "Parks accounted for the largest share of land use.", "By 2020, the area of parks had reached 40 hectares."],
+      "Task 1 hanya melaporkan data, tanpa pendapat pribadi atau saran. Tiga kalimat lainnya melaporkan perubahan, proporsi, dan angka, jadi semuanya cocok.",
+    ],
+    [
+      "The table shows data for 1990. Which sentence uses the correct tense?",
+      ["In 1990, 40% of homes had a computer.", "In 1990, 40% of homes have a computer.", "In 1990, 40% of homes has had a computer.", "In 1990, 40% of homes will have a computer."],
+      "Data tahun lampau memakai past simple (had). Have adalah present, has had adalah present perfect yang tidak cocok dengan keterangan waktu lampau in 1990, dan will have adalah masa depan.",
+    ],
+  ]),
+  ...choose(W1, 2, {}, [
+    [
+      "A line graph shows car, bus and bicycle use from 2000 to 2020. Which sentence is the best overview?",
+      [
+        "Overall, car use increased over the period, while bus and bicycle use both declined.",
+        "In 2000, 45% of people travelled by car.",
+        "The graph shows how people travelled between 2000 and 2020.",
+        "Bicycle use was 12% in 2005 and 9% in 2010.",
+      ],
+      "Overview merangkum tren utama semua kategori tanpa angka rinci. Kalimat 45% dan 12%/9% hanyalah detail; kalimat The graph shows... adalah pendahuluan (parafrase soal), bukan ikhtisar.",
+    ],
+    [
+      "In a survey, 60 students chose French and 30 chose German. Which sentence is correct?",
+      ["Twice as many students chose French as German.", "Twice as much students chose French than German.", "French was two times more popular as German.", "Half as many students chose French as German."],
+      "Pola twice as many ... as ... benar dan sesuai data. Much tidak dipakai untuk benda yang dapat dihitung dan as tidak dipasangkan dengan than; more popular harus diikuti than, bukan as; half as many membalik data (French justru lebih banyak).",
+    ],
+    [
+      "The figure was 49%. Which phrase describes it most accurately?",
+      ["just under half", "just over half", "exactly half", "about a quarter"],
+      "49% sedikit di bawah 50%: just under half. Just over half berarti di atas 50%, exactly half berarti tepat 50%, dan a quarter adalah 25%.",
+    ],
+    [
+      "Complete the sentence: There was a sharp ___ in the number of tourists in 2018.",
+      ["rise", "rose", "risen", "arisen"],
+      "Setelah a sharp dibutuhkan kata benda: rise. Rose adalah bentuk lampau kata kerja, risen adalah past participle, dan arisen berarti muncul (past participle arise), bukan kenaikan.",
+    ],
+  ]),
+  ...choose(W1, 3, {}, [
+    [
+      "Country A: 20% in 2000 and 50% in 2020. Country B: 35% in 2000 and 45% in 2020. Which sentence is accurate?",
+      ["Country A overtook Country B over the period.", "Country B's figure grew more than Country A's.", "Both countries' figures more than doubled.", "The gap between the two countries widened."],
+      "A mula-mula di bawah B (20 vs 35) lalu di atasnya (50 vs 45): overtook. B hanya naik 10 poin dibanding A 30 poin; B tidak berlipat dua (35 ke 45); selisihnya menyempit dari 15 menjadi 5 poin, bukan melebar.",
+    ],
+    [
+      "Unemployment fell from 10% to 8%. Which description is exactly correct?",
+      ["It fell by two percentage points.", "It fell by 2%.", "It fell by eight percentage points.", "It fell to two percentage points."],
+      "Selisih dua angka persen disebut percentage points. Fell by 2% berarti turun 2% dari 10%, yaitu menjadi 9,8% (secara relatif penurunannya 20%); eight adalah nilai akhir, bukan selisih; fell to two salah karena nilai akhirnya 8%.",
+    ],
+    [
+      "Which sentence correctly describes a stage in a process diagram?",
+      [
+        "Once the grapes have been crushed, the juice is transferred to large tanks.",
+        "Once the grapes have crushed, the juice is transferred to large tanks.",
+        "Once the grapes are crushing, the juice is transferring to large tanks.",
+        "Once the grapes crushed, the juice is transferred to large tanks.",
+      ],
+      "Anggur tidak menghancurkan dirinya sendiri, jadi perlu pasif: have been crushed dan is transferred. Have crushed dan crushed membuat anggur menjadi pelaku; are crushing/is transferring juga aktif dan memakai continuous yang tidak cocok untuk tahapan proses.",
+    ],
+    [
+      "Two maps show a town in 1990 and 2020. A factory in 1990 has become flats by 2020. Which sentence is best?",
+      ["The factory was converted into flats.", "The factory was converted by flats.", "The factory has been converting into flats.", "The flats were replaced by the factory."],
+      "Was converted into: pasif dengan preposisi into untuk hasil perubahan. By flats menjadikan flat sebagai pelaku; has been converting aktif seolah pabrik sendiri yang mengubah; «The flats were replaced by the factory» membalik arah perubahan.",
+    ],
+    [
+      "Which sentence correctly combines these two facts? Oil fell to 15%. Solar power rose to 18%.",
+      ["Oil fell to 15%, whereas solar power rose to 18%.", "Oil fell to 15%, despite solar power rose to 18%.", "Oil fell to 15%, however solar power rose to 18%.", "Oil fell to 15%, which solar power rose to 18%."],
+      "Whereas adalah konjungsi pembanding yang bisa menghubungkan dua klausa dengan koma. Despite harus diikuti kata benda/-ing, bukan klausa; however setelah koma saja membuat comma splice (perlu titik koma); which tidak bisa menghubungkan klausa lengkap kedua.",
+    ],
+  ]),
+];
+
+// ----- Writing Task 2: bahasa esai -----
+
+const W2 = "Writing Task 2";
+
+const writingTask2Mc = [
+  ...choose(W2, 1, {}, [
+    [
+      "Complete the sentence: Public transport is cheap. ___, it is good for the environment.",
+      ["Moreover", "However", "Instead", "Otherwise"],
+      "Kalimat kedua menambah keuntungan lain, jadi perlu penanda tambahan: Moreover. However menandai pertentangan, instead berarti sebagai gantinya, dan otherwise berarti jika tidak.",
+    ],
+    [
+      "Complete the sentence: Many people drive to work ___ buses are slow and crowded.",
+      ["because", "although", "so", "unless"],
+      "Bus yang lambat adalah alasan orang menyetir: because. Although menandai pertentangan, so membalik sebab-akibat (bus lambat karena orang menyetir), dan unless berarti kecuali jika.",
+    ],
+    [
+      "Which sentence is most suitable for an academic essay?",
+      ["Many young people spend several hours a day online.", "Loads of kids are online all the time.", "Young people are, like, always on their phones.", "Tons of teens just chill online, you know."],
+      "Esai akademik memakai bahasa formal. Loads of, kids, like, tons of, chill, dan you know adalah bahasa lisan informal.",
+    ],
+    [
+      "The essay question ends: To what extent do you agree or disagree? What must your answer include?",
+      ["your own position on the statement", "a description of a chart", "only other people's opinions", "a list of advantages and disadvantages only"],
+      "Pertanyaan agree/disagree menuntut posisi Anda sendiri. Deskripsi grafik adalah Task 1; hanya pendapat orang lain atau sekadar daftar untung-rugi tidak menjawab seberapa jauh Anda setuju.",
+    ],
+    [
+      "Which phrase is best for starting the final paragraph of an essay?",
+      ["In conclusion,", "For example,", "Firstly,", "In addition,"],
+      "In conclusion menandai kesimpulan. For example memperkenalkan contoh, Firstly membuka poin pertama, dan In addition menambah poin baru, bukan menutup.",
+    ],
+  ]),
+  ...choose(W2, 2, {}, [
+    [
+      "Essay question: Should zoos be closed? Which sentence is the best thesis statement?",
+      [
+        "I believe zoos should remain open, but only if they focus on conservation and education rather than entertainment.",
+        "Zoos are places where people can see animals.",
+        "There are many zoos in the world.",
+        "This essay will talk about zoos.",
+      ],
+      "Thesis statement menyatakan posisi dan arah argumen. «Zoos are places where people can see animals» dan «There are many zoos in the world» hanya fakta umum tanpa posisi, dan This essay will talk about zoos menyebut topik tanpa menjawab pertanyaan.",
+    ],
+    [
+      "Which sentence is the best topic sentence for a paragraph about the benefits of working from home?",
+      ["One major advantage of working from home is the time saved on commuting.", "My friend works from home on Tuesdays.", "For instance, some people commute for two hours a day.", "Working from home and the office."],
+      "Topic sentence menyatakan gagasan utama paragraf. Cerita teman terlalu pribadi dan sempit, kalimat For instance adalah contoh pendukung, dan «Working from home and the office» bukan kalimat lengkap.",
+    ],
+    [
+      "Complete the sentence: ___ online courses are flexible, many students find it hard to stay motivated.",
+      ["Although", "Despite", "However", "Because of"],
+      "Although diikuti klausa lengkap (online courses are flexible). Despite dan because of harus diikuti kata benda atau -ing, bukan klausa; however tidak bisa menghubungkan dua klausa dalam satu kalimat seperti ini.",
+    ],
+    [
+      "Choose the correct collocation: Governments should ___ measures to reduce traffic.",
+      ["take", "do", "make", "give"],
+      "Kolokasi bakunya take measures (mengambil langkah). Do measures, make measures, dan give measures tidak lazim dalam bahasa Inggris.",
+    ],
+  ]),
+  ...choose(W2, 3, {}, [
+    [
+      "Which sentence makes the most appropriately cautious claim?",
+      ["Social media may contribute to feelings of loneliness among some teenagers.", "Social media always makes teenagers lonely.", "Every teenager who uses social media is lonely.", "Social media is the only cause of loneliness."],
+      "May contribute dan some teenagers adalah hedging yang tepat untuk klaim yang sulit dibuktikan mutlak. Always, every, dan the only adalah generalisasi berlebihan yang mudah dibantah.",
+    ],
+    [
+      "Which sentence best presents an opposing view and then responds to it?",
+      [
+        "Critics argue that space exploration wastes money; however, much of the technology it produces, such as satellite weather forecasting, benefits life on Earth.",
+        "Space exploration is good and also bad.",
+        "Some people like space exploration, and some people do not like it.",
+        "Space exploration wastes money, and it also takes a long time.",
+      ],
+      "«Critics argue…» menyebut pendapat lawan lalu membantahnya dengan contoh. Good and also bad dan some people like... hanya menyebut dua sisi tanpa tanggapan; «Space exploration wastes money, and it also takes a long time» hanya menambah kritik tanpa jawaban.",
+    ],
+    [
+      "Complete the text: Many countries now charge customers for plastic bags. ___ measure has greatly reduced the number of bags used in some places.",
+      ["This", "These", "Those", "It"],
+      "This merujuk ke kebijakan pada kalimat sebelumnya dan cocok dengan measure tunggal. These dan those berbentuk jamak, tidak cocok dengan measure; it tidak bisa langsung diikuti kata benda.",
+    ],
+    [
+      "Which version is the most academic?",
+      [
+        "The rapid growth of cities has placed considerable pressure on housing.",
+        "Cities are growing really fast, so housing is getting tough.",
+        "Because cities grow quick, houses is a big problem.",
+        "Cities grow fast and that's bad for housing, I reckon.",
+      ],
+      "«The rapid growth of cities…» memakai frasa benda (the rapid growth of cities) dan kosakata formal (considerable pressure). Really fast/getting tough informal; grow quick dan houses is salah tata bahasa; I reckon terlalu santai.",
+    ],
+    [
+      "Essay question: What are the causes of youth unemployment, and what measures could be taken to solve it? Which essay plan answers the question fully?",
+      [
+        "Body 1: two main causes. Body 2: a solution for each cause.",
+        "Body 1: advantages of having a job. Body 2: disadvantages of having a job.",
+        "Body 1: causes. Body 2: more causes, with no solutions.",
+        "Body 1: my own job history. Body 2: my future plans.",
+      ],
+      "Soal punya dua bagian: penyebab dan solusi. Rencana untung-rugi bekerja tidak menjawab soal, rencana yang hanya membahas penyebab melewatkan solusi, dan riwayat pribadi keluar dari topik.",
+    ],
+  ]),
+];
+
+// ----- Speaking Part 3 (Discussion): strategi menjawab -----
+
+const S3 = "Speaking Part 3 (Discussion)";
+
+const speakingPart3Mc = [
+  ...choose(S3, 1, {}, [
+    [
+      "Examiner: «Why do people like keeping pets?» Which answer is most effective?",
+      ["Mainly for company, I think. A pet can make people feel less lonely, especially if they live alone.", "Yes, I like pets.", "Dogs.", "I don't have a pet, sorry."],
+      "Jawaban terbaik memberi alasan lalu mengembangkannya. Yes, I like pets tidak menjawab mengapa, Dogs hanya satu kata, dan I don't have a pet menghindari pertanyaan yang bersifat umum.",
+    ],
+    [
+      "You do not understand the word «urbanisation» in the examiner's question. What is the best thing to say?",
+      ["Sorry, could you explain what you mean by «urbanisation»?", "What?", "I don't know. Next question, please.", "Urbanisation is a long word."],
+      "Meminta penjelasan dengan sopan dan spesifik itu wajar di Part 3. What? terdengar kasar dan tidak jelas, melewatkan soal membuang kesempatan berbicara, dan komentar soal panjang kata tidak menjawab apa pun.",
+    ],
+    [
+      "Which phrase is the most natural way to begin giving your opinion?",
+      ["Personally, I think...", "In the table...", "Yours sincerely...", "To summarise the chart..."],
+      "Personally, I think menandai pendapat pribadi. In the table dan to summarise the chart adalah bahasa deskripsi data (Writing Task 1), sedangkan Yours sincerely adalah penutup surat.",
+    ],
+    [
+      "Examiner: «Is it better to study alone or with friends?» Which answer is most effective?",
+      ["I'd say with friends, because they can explain things you don't understand.", "With friends.", "Studying is important.", "I studied yesterday."],
+      "Jawaban terbaik memilih dan memberi alasan. With friends tanpa alasan terlalu pendek, Studying is important tidak memilih, dan I studied yesterday tidak relevan.",
+    ],
+    [
+      "Which phrase introduces an example?",
+      ["For instance,", "On the other hand,", "As a result,", "In contrast,"],
+      "For instance = misalnya. On the other hand dan in contrast memperkenalkan sisi berlawanan, sedangkan as a result menyatakan akibat.",
+    ],
+  ]),
+  ...choose(S3, 2, {}, [
+    [
+      "Examiner: «Should children be allowed to have smartphones?» Which answer is most effective?",
+      [
+        "It depends on their age. Teenagers probably need one for safety, but I'm not sure young children do, because they can easily become addicted to games.",
+        "Smartphones are expensive.",
+        "No. Never. Smartphones are terrible.",
+        "I have a smartphone and I use it every day.",
+      ],
+      "«It depends on their age…» bernuansa, membedakan usia, dan memberi alasan. Smartphones are expensive tidak menjawab boleh atau tidak, «No. Never.» hanya memberi penilaian kasar (terrible) tanpa alasan yang jelas, dan «I have a smartphone…» hanya tentang diri sendiri.",
+    ],
+    [
+      "Examiner: «How might shopping change in the future?» Which answer is most appropriate?",
+      ["I imagine more people will probably use virtual fitting rooms instead of trying on clothes in shops.", "I went shopping last weekend.", "Shopping changed a lot in the past.", "Most shops are open until nine."],
+      "Pertanyaan tentang masa depan perlu spekulasi (I imagine, will probably). Kalimat lain membahas pengalaman pribadi, masa lalu, atau fakta sekarang, bukan masa depan.",
+    ],
+    [
+      "Which is the most natural way to give yourself a moment to think?",
+      ["That's an interesting question. I've never really thought about it, but...", "Um... um... um...", "Can I skip this one?", "Wait, I need to check my phone."],
+      "Frasa pengisi yang wajar memberi waktu berpikir sambil tetap lancar. Um berulang terdengar tidak lancar, meminta melewatkan soal membuang kesempatan, dan memeriksa ponsel tidak diizinkan saat ujian.",
+    ],
+    [
+      "Examiner: «How has family life changed compared with the past?» Which answer is most effective?",
+      ["Families used to be much bigger, whereas nowadays many couples have only one or two children.", "My family is big.", "Families are important.", "In the future, families will change."],
+      "Pertanyaan meminta perbandingan dulu dan sekarang: used to ... whereas nowadays. My family is big terlalu pribadi, Families are important tidak membahas perubahan, dan «In the future, families will change» membahas masa depan.",
+    ],
+  ]),
+  ...choose(S3, 3, {}, [
+    [
+      "Which phrase best introduces a point that partly contradicts what you have just said?",
+      ["That said,", "What's more,", "In other words,", "As I mentioned,"],
+      "That said = meski begitu, untuk mengakui sisi lain. What's more menambah poin searah, in other words mengulang dengan kata lain, dan as I mentioned merujuk ke hal yang sudah dikatakan.",
+    ],
+    [
+      "Examiner: «Do international sporting events bring countries together?» Which answer is most effective?",
+      [
+        "To some extent. They create a shared experience, but they can also intensify national rivalries, so the effect probably depends on how the event is reported.",
+        "I like football.",
+        "Yes, because sport is good.",
+        "The Olympics take place every four years.",
+      ],
+      "«To some extent…» menimbang dua sisi dan menyimpulkan dengan syarat. I like football tidak menjawab, sport is good alasannya terlalu dangkal, dan fakta jadwal Olimpiade tidak relevan.",
+    ],
+    [
+      "Examiner: «Why do some people distrust scientists?» Which answer is most effective?",
+      [
+        "Partly because scientific advice sometimes changes as new evidence emerges, which some people interpret as inconsistency rather than progress.",
+        "Because scientists are bad.",
+        "Science is very, very difficult.",
+        "I don't trust scientists, because yes.",
+      ],
+      "«Partly because scientific advice…» memakai kosakata abstrak yang tepat dan menjelaskan mekanismenya. Scientists are bad adalah generalisasi tanpa dasar, very, very difficult tidak menjelaskan ketidakpercayaan, dan because yes bukan alasan.",
+    ],
+    [
+      "Examiner: «But wouldn't banning cars from city centres hurt local businesses?» Which response best develops the discussion?",
+      [
+        "Possibly in the short term, but pedestrian streets can attract more shoppers, because people tend to stay longer when there's no traffic.",
+        "No.",
+        "Cars are useful.",
+        "I don't have a car, so I don't care.",
+      ],
+      "Respons terbaik mengakui keberatan penguji lalu memberi argumen balik dengan alasan. No terlalu singkat, cars are useful tidak membahas bisnis, dan I don't care menutup diskusi.",
+    ],
+    [
+      "Examiner: «What are the long-term effects of people living longer?» Which answer is most effective?",
+      [
+        "One likely consequence is that governments will have to spend more on healthcare and pensions, which may mean people need to work for longer.",
+        "My grandmother is eighty.",
+        "People live long now.",
+        "Old people are very nice.",
+      ],
+      "«One likely consequence…» menjelaskan rangkaian sebab-akibat jangka panjang dengan hedging (likely, may). Umur nenek hanya contoh pribadi tanpa analisis, people live long now mengulang pertanyaan, dan old people are very nice tidak relevan.",
+    ],
+  ]),
+];
+
 export const ieltsBank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
   bank: [
     ...formCompletion,
@@ -796,6 +1481,22 @@ export const ieltsBank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
     ...speakingPart1,
     ...speakingPart2,
     ...speakingPart3,
+    ...formCompletion2,
+    ...noteCompletion2,
+    ...listeningMc2,
+    ...matching2,
+    ...mapLabelling2,
+    ...listeningSentences2,
+    ...trueFalse2,
+    ...yesNo2,
+    ...headings2,
+    ...matchingInfo2,
+    ...readingMc2,
+    ...readingSentences2,
+    ...summaries2,
+    ...writingTask1Mc,
+    ...writingTask2Mc,
+    ...speakingPart3Mc,
   ],
   taskGroups: [
     {

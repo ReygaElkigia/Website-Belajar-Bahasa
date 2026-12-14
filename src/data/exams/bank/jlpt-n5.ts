@@ -2,7 +2,7 @@ import type { Exam, Question } from "../types";
 import { mc } from "../build";
 
 /**
- * Bank soal JLPT N5: 9 soal per jenis tugas (6 untuk tiap jenis 読解), bertahap
+ * Bank soal JLPT N5: bersama soal latihan, minimal 15 soal per jenis tugas, bertahap
  * dari Dasar ke Mahir dalam cakupan N5 (kanji dasar, bentuk です/ます, bentuk て,
  * 〜たい, 〜ている, 〜てもいい). Teks ditulis berspasi per frasa seperti soal N5.
  * Semua soal ditulis tim Tutur meniru jenis tugas resmi, bukan salinan soal resmi.
@@ -453,6 +453,289 @@ const sokujiOto: Question[] = [
   ]),
 ];
 
+// ---------- Tambahan: minimal 15 soal dan 5 per tahap untuk tiap jenis tugas ----------
+
+const kanjiYomi2: Question[] = [
+  ...set("漢字読み", 1, [
+    ["なつやすみに ⟨山⟩ に のぼりました。", ["やま", "かわ", "さん", "やね"], "山 dibaca やま (gunung) bila berdiri sendiri. さん adalah bacaan on yang dipakai di nama gunung seperti ふじさん. かわ = 川 (sungai), やね = atap."],
+    ["⟨白い⟩ シャツを かいました。", ["しろい", "くろい", "あかい", "しらい"], "白い = しろい (putih). くろい = 黒い (hitam), あかい = 赤い (merah), dan しらい bukan bacaan kata sifat ini."],
+  ]),
+  ...set("漢字読み", 3, [
+    ["こどもは 200えん、⟨大人⟩ は 500えんです。", ["おとな", "だいにん", "おおひと", "おとこ"], "大人 punya bacaan khusus おとな (orang dewasa), tidak dibaca per kanji, jadi だいにん dan おおひと salah. おとこ = 男 (laki-laki)."],
+    ["⟨今月⟩ は とても いそがしいです。", ["こんげつ", "こんがつ", "いまげつ", "こんつき"], "今月 = こんげつ (bulan ini). Kata 'bulan ini/lalu/depan' memakai げつ (今月, 先月, 来月); がつ dipakai untuk nama bulan seperti 三月, jadi こんがつ salah. いま adalah bacaan 今 bila berdiri sendiri, dan つき (bulan di langit) tidak dipakai di 今月."],
+  ]),
+];
+
+const hyoki2: Question[] = [
+  ...set("表記", 1, [
+    ["⟨め⟩ が いたいです。", ["目", "日", "月", "白"], "め (mata) ditulis 目: kotak dengan dua garis di dalam. 日 (hari, matahari) hanya punya satu garis di dalam, 月 = bulan, 白 = putih."],
+    ["⟨てーぶる⟩ の うえに おさらが あります。", ["テーブル", "デーブル", "テープル", "テブル"], "テーブル (meja): テ tanpa ゛, ブ dengan ゛ (b), dan ada ー. デーブル salah memberi ゛ pada デ, テープル memakai ゜ (p), テブル kehilangan vokal panjang."],
+  ]),
+  ...set("表記", 3, [
+    ["せんせいの ⟨はなし⟩ を ききました。", ["話", "語", "読", "言"], "はなし (pembicaraan, cerita) ditulis 話 (言 + 舌). 語 dibaca ご (bahasa), 読 dipakai di よむ (membaca), 言 dipakai di いう (berkata)."],
+    ["⟨ごぜん⟩ 十時に あいましょう。", ["午前", "牛前", "午後", "干前"], "ごぜん (pagi, sebelum tengah hari) ditulis 午前. 牛 (うし, sapi) mirip 午 tetapi garis tegaknya menembus ke atas; 午後 dibaca ごご (siang/sore); 干 tidak punya coretan miring di atas seperti 午."],
+  ]),
+];
+
+const bunmyaku2: Question[] = [
+  ...set("文脈規定", 1, [
+    ["ねむいですから、はやく （　）。", ["ねます", "おきます", "はしります", "うたいます"], "Mengantuk (ねむい), jadi cepat tidur: ねます. おきます = bangun, はしります = berlari, うたいます = bernyanyi; tidak ada yang cocok dengan rasa kantuk."],
+    ["この ケーキは とても （　） です。もう ひとつ たべたいです。", ["おいしい", "まずい", "いたい", "わかい"], "Ingin makan satu lagi, jadi kuenya enak: おいしい. まずい = tidak enak (berlawanan), いたい = sakit, わかい = muda (untuk orang)."],
+  ]),
+  ...set("文脈規定", 3, [
+    ["シャツが きたなく なりましたから、（　）。", ["あらいました", "あびました", "みがきました", "はきました"], "Baju yang kotor dicuci: シャツを あらう. あびる dipakai untuk シャワー, みがく untuk gigi (はを みがく), はく untuk celana atau sepatu."],
+    ["わたしは まいにち 1じかん ピアノを （　）。", ["ひきます", "かきます", "はきます", "あそびます"], "Bermain piano atau gitar memakai ひく. かく = menulis/menggambar, はく = memakai celana/sepatu, あそぶ = bermain tetapi tidak dipakai untuk alat musik."],
+  ]),
+];
+
+const iikae2: Question[] = [
+  ...paraphrase(1, [
+    ["わたしは ⟨にくが きらい⟩ です。", ["わたしは にくが すきじゃ ありません。", "わたしは にくが だいすきです。", "わたしは にくを よく たべます。", "わたしは やさいが きらいです。"], "きらい = tidak suka, sama dengan すきじゃ ありません. だいすき = sangat suka (berlawanan); よく たべます = sering makan, justru menunjukkan suka; やさいが きらい membicarakan sayur, bukan daging."],
+    ["きょうは ⟨いい てんき⟩ です。", ["きょうは はれて います。", "きょうは あめが ふって います。", "きょうは ゆきが ふって います。", "きょうは かぜが つよいです。"], "いい てんき = cuaca cerah, yaitu はれて います. Hujan (あめ) bukan cuaca cerah, salju (ゆき) juga bukan, dan かぜが つよい (angin kencang) hanya membicarakan angin."],
+  ]),
+  ...paraphrase(3, [
+    ["たなかさんは いま ⟨でかけて います⟩。", ["たなかさんは いま うちに いません。", "たなかさんは いま うちに います。", "たなかさんは いま ねて います。", "たなかさんは いま かえりました。"], "でかけて います = sedang keluar rumah, jadi うちに いません. うちに います justru kebalikannya, ねて います = sedang tidur (di rumah), いま かえりました = baru pulang sehingga sudah di rumah."],
+    ["あには ⟨ぎんこうに つとめて います⟩。", ["あには ぎんこうで はたらいて います。", "あには ぎんこうへ よく 行きます。", "あには ぎんこうの ちかくに すんで います。", "あには ぎんこうに でんわを します。"], "〜に つとめて いる = bekerja (sebagai pegawai) di, sama dengan 〜で はたらいて いる. Sering pergi (行きます) ke bank tidak berarti bekerja di sana, tinggal di dekat bank hanya soal tempat tinggal, dan menelepon bank juga bukan bekerja."],
+  ]),
+];
+
+const bunpo2: Question[] = [
+  ...set("文法形式の判断", 1, [
+    ["わたしは きのう ともだち （　） でんわを かけました。", ["に", "を", "で", "や"], "Menelepon seseorang: 人に でんわを かける (に = kepada). を sudah dipakai untuk でんわ, で menandai alat atau tempat, や dipakai untuk menyebut beberapa benda."],
+    ["まいにち 7じ （　） おきます。", ["に", "で", "を", "が"], "Jam tertentu memakai に: 7じに おきます. で menandai tempat atau alat, を menandai objek, が menandai subjek; tidak ada yang menandai waktu."],
+  ]),
+  ...set("文法形式の判断", 3, [
+    ["わたしは にほんの アニメを みる （　） が すきです。", ["の", "を", "に", "で"], "Untuk menyukai suatu kegiatan, kata kerja bentuk kamus dibendakan dengan の: みるのが すきです. を menandai objek, に menandai tujuan/waktu, で menandai tempat/alat; tidak ada yang membendakan kata kerja."],
+    ["ここは しずか （　） きれいな こうえんです。", ["で", "くて", "に", "の"], "Kata sifat な disambung dengan で: しずかで きれい (tenang dan indah). くて hanya untuk kata sifat い (mis. ひろくて), に membuat keterangan (しずかに はなす), の tidak dipakai langsung setelah kata sifat な."],
+  ]),
+];
+
+const kumitate2: Question[] = [
+  star(1, "ここ ＿＿ ＿＿ ★ ＿＿ ください。", ["に", "なまえ", "を", "かいて"], "Tolong tulis nama di sini."),
+  star(1, "A「この ＿＿ ★ ＿＿ ＿＿ か。」 B「いいえ、たなかさんのです。」", ["ノートは", "あなた", "の", "です"], "Apakah buku catatan ini milik Anda?"),
+  star(2, "ばんごはんを ＿＿ ＿＿ ★ ＿＿ みます。", ["たべた", "あとで", "テレビ", "を"], "Setelah makan malam, saya menonton TV."),
+  star(3, "きのう ＿＿ ＿＿ ★ ＿＿ は とても おもしろかったです。", ["ともだち", "に", "かりた", "本"], "Buku yang kemarin saya pinjam dari teman sangat menarik."),
+  star(3, "A「＿＿ ＿＿ ★ ＿＿ か。」 B「はい、どうぞ。」", ["この", "いすに", "すわっても", "いいです"], "Bolehkah saya duduk di kursi ini?"),
+];
+
+const BUNSHO_4 =
+  "「わたしの 一日」 ケン\nわたしは まいあさ 7じに おきます。あさごはんは パン （1） たまごです。8じに うちを でて、あるいて 学校へ 行きます。ごごは ともだちと サッカーを します。サッカーは とても たのしいです。\nよるは しゅくだいを （2）、11じに ねます。";
+
+const BUNSHO_5 =
+  "「わたしの まち」 アリ\nわたしは いま、日本の ちいさい まちに すんで います。まちの なかに 大きい かわが あって、とても きれいです。でも、スーパーや びょういんは うちから とおいです。（1）、かいものの ときは バスに のります。\nまえは とうきょうに すんで いました。この まちは とうきょう （2） しずかで、みどりも おおいです。わたしは この まちが とても すきです。";
+
+const BUNSHO_6 =
+  "「はじめての アルバイト」 ナム\nわたしは 先月から えきの ちかくの レストランで アルバイトを して います。はじめは 日本語が よく わかりませんでしたから、たいへんでした。おきゃくさんの 話も はやかったです。\n（1）、みせの 人は みんな やさしかったです。わたしが わからない ときは、ゆっくり もう いちど 話しました。いまは しごとが すこし （2）。もっと 日本語を べんきょうして、おきゃくさんと たくさん 話したいです。";
+
+const bunsho2: Question[] = [
+  ...shared("文章の文法", 1, BUNSHO_4, [
+    [GAP_PROMPT(1), ["と", "を", "が", "で"], "Menyebut dua benda sekaligus: パンと たまご (roti dan telur). を menandai objek, が menandai subjek, で menandai alat/tempat kegiatan; tidak ada yang berarti 'dan'."],
+    [GAP_PROMPT(2), ["して", "した", "する", "しない"], "Dua kegiatan berurutan disambung bentuk て: しゅくだいを して、11じに ねます. した (lampau), する (bentuk kamus), dan しない (negatif) tidak bisa menyambung kalimat dengan 、 seperti ini."],
+  ]),
+  ...shared("文章の文法", 2, BUNSHO_5, [
+    [GAP_PROMPT(1), ["ですから", "でも", "それに", "じゃあ"], "Toko jauh, akibatnya ia naik bus: ですから (karena itu). でも menyatakan pertentangan, それに menambah hal sejenis, じゃあ dipakai untuk menanggapi ucapan lawan bicara."],
+    [GAP_PROMPT(2), ["より", "まで", "から", "と"], "Membandingkan: A は B より 〜 (A lebih … daripada B). まで = sampai, から = dari/karena, と = dan/dengan; ketiganya tidak membandingkan."],
+  ]),
+  ...shared("文章の文法", 3, BUNSHO_6, [
+    [GAP_PROMPT(1), ["でも", "ですから", "それに", "では"], "Setelah hal sulit datang hal baik (staf ramah): でも (tetapi). ですから menyatakan akibat, padahal keramahan staf bukan akibat kesulitan; それに menambah hal sejenis; では berarti 'kalau begitu' atau beralih topik."],
+    [GAP_PROMPT(2), ["かんたんに なりました", "かんたんく なりました", "かんたんな なりました", "かんたんで なりました"], "かんたん adalah kata sifat な, jadi 'menjadi …' memakai に なる: かんたんに なりました. 〜く なる hanya untuk kata sifat い (mis. やさしく なる); bentuk な dan で tidak bisa langsung diikuti なる."],
+  ]),
+];
+
+const TANBUN_4A = "ケンさんへ\nわたしは いま ゆうびんきょくへ 行きます。4じごろ かえります。ごごから あめが ふりますから、へやの まどを しめて ください。\nマリ";
+const TANBUN_4B = "わたしは まいしゅう 土よう日に プールへ 行きます。プールは うちの ちかくに あります。いつも 1じかん およぎます。およいだ あとで、つめたい ジュースを のみます。";
+const TANBUN_4C = "1ねんせいの みなさんへ\nあしたの テストは 9じからです。えんぴつと けしゴムを もって きて ください。じしょは つかっては いけません。\nたなか";
+const TANBUN_5A = "きのう、ともだちと えいがを みに 行きました。えいがは 4じからでしたが、わたしたちは 4じ10ぷんに えいがかんに つきました。はじめの 10ぷんは みませんでした。でも、えいがは とても おもしろかったです。";
+const TANBUN_6A =
+  "リーさんへ\nあしたの ハイキングですが、テレビで あしたは あめだと いって いましたから、らいしゅうの 土よう日に しませんか。あつまる ところは おなじで、えきの まえです。でも、じかんは 9じじゃ なくて、8じはんです。おべんとうは わたしが つくりますから、のみものを おねがいします。\nさとう";
+const TANBUN_6B =
+  "わたしの うちから 学校まで、バスで 20ぷん、じてんしゃで 30ぷん かかります。バスは はやいですが、あさは ひとが おおくて、たいへんです。それに、おかねも かかります。ですから、わたしは いつも じてんしゃで 学校へ 行きます。でも、あめの 日は バスに のります。";
+const TANBUN_6C =
+  "きょうは いそがしい 一日でした。ごぜんは 9じから 12じまで 大学で じゅぎょうが ありました。ひるごはんの あとで、としょかんで しゅくだいを すこし しました。5じから 8じまで コンビニで アルバイトを しました。うちに かえってから、また しゅくだいを して、11じに おわりました。";
+
+const tanbun2: Question[] = [
+  ...shared("内容理解（短文）", 1, TANBUN_4A, [
+    ["ケンさんは なにを しますか。", ["へやの まどを しめます", "ゆうびんきょくへ 行きます", "4じに かえります", "かさを かいます"], "Mari meminta まどを しめて ください (tutup jendela). Yang pergi ke kantor pos adalah Mari, yang pulang sekitar pukul 4 juga Mari, dan membeli payung tidak disebut."],
+  ]),
+  ...shared("内容理解（短文）", 1, TANBUN_4B, [
+    ["この ひとは およいだ あとで なにを しますか。", ["ジュースを のみます", "1じかん ねます", "ごはんを つくります", "テレビを みます"], "Teks: およいだ あとで、つめたい ジュースを のみます. 1じかん adalah lama berenang, bukan tidur; memasak tidak disebut; menonton TV juga tidak disebut."],
+  ]),
+  ...shared("内容理解（短文）", 1, TANBUN_4C, [
+    ["あした なにを もって いきますか。", ["えんぴつと けしゴム", "えんぴつと じしょ", "じしょだけ", "けしゴムと じしょ"], "Yang diminta dibawa: えんぴつと けしゴム (pensil dan penghapus). Kamus tidak boleh dipakai (じしょは つかっては いけません), jadi setiap pilihan yang memuat じしょ salah."],
+  ]),
+  ...shared("内容理解（短文）", 2, TANBUN_5A, [
+    ["えいがかんに ついた とき、えいがは どうでしたか。", ["10ぷん まえに はじまって いました", "まだ はじまって いませんでした", "もう おわって いました", "4じ10ぷんから はじまりました"], "Film mulai pukul 4 dan mereka tiba pukul 4.10, jadi film sudah berjalan 10 menit. 'Belum mulai' salah karena mereka terlambat, 'sudah selesai' salah karena mereka masih menonton, dan 4.10 adalah waktu tiba, bukan waktu mulai."],
+  ]),
+  ...shared("内容理解（短文）", 3, TANBUN_6A, [
+    ["リーさんは らいしゅうの 土よう日 どう しますか。", ["8じはんに えきの まえへ 行って、のみものを もって いきます", "9じに えきの まえへ 行って、のみものを もって いきます", "8じはんに えきの まえへ 行って、おべんとうを もって いきます", "8じはんに やまの まえへ 行って、のみものを もって いきます"], "Jam berubah dari 9 ke 8.30, tempat tetap di depan stasiun, dan Sato membuat bekal sehingga Lee membawa minuman. Pilihan 9じ memakai jam lama, pilihan おべんとう keliru karena bekal dibuat Sato, dan tempatnya bukan di gunung (やまの まえ)."],
+  ]),
+  ...shared("内容理解（短文）", 3, TANBUN_6B, [
+    ["この ひとは どうして いつも じてんしゃで 学校へ 行きますか。", ["バスは ひとが おおくて、おかねも かかるから", "じてんしゃの ほうが はやいから", "バスていが とおいから", "じてんしゃが あたらしいから"], "Alasannya: bus pagi ramai (ひとが おおくて たいへん) dan berbayar (おかねも かかります). Sepeda justru lebih lambat (30 menit, bus 20 menit); halte yang jauh tidak disebut; sepeda baru juga tidak disebut."],
+  ]),
+  ...shared("内容理解（短文）", 3, TANBUN_6C, [
+    ["しゅくだいは いつ おわりましたか。", ["アルバイトの あとで", "ひるごはんの まえに", "じゅぎょうの とき", "アルバイトの まえに"], "Sebelum kerja paruh waktu, di perpustakaan PR baru dikerjakan sedikit (すこし). PR selesai pukul 11 setelah pulang dari kerja paruh waktu. Sebelum makan siang ia kuliah, dan saat kuliah tidak disebut mengerjakan PR."],
+  ]),
+];
+
+const CHUBUN_4 =
+  "わたしの うちには いぬが 2ひき います。大きい いぬは シロで、ちいさい いぬは クロです。\nシロは 5さいで、とても しずかです。いつも にわで ねて います。クロは まだ 1さいで、とても げんきです。よく へやの なかを はしります。\nわたしは まいあさ 学校へ 行く まえに、シロと クロと さんぽします。ばんは あねが さんぽします。日よう日は かぞく みんなで こうえんへ 行きます。";
+
+const CHUBUN_5 =
+  "来週の 金よう日は ははの たんじょうびです。きのう、わたしは あねと いっしょに デパートへ プレゼントを かいに 行きました。\nはじめに、かばんの みせへ 行きました。あおい かばんが きれいでしたが、2まんえんでしたから、かいませんでした。それから、はなやへ 行きました。ははは きいろい はなが すきです。でも、はなは 金よう日の あさに かいます。\nさいごに、ハンカチの みせで しろい ハンカチを 2まい かいました。1まいは あねが ははに あげます。もう 1まいは わたしが あげます。";
+
+const CHUBUN_6 =
+  "わたしは 大学の 1ねんせいです。きょねんまで、まいあさ 7じはんに おきて いました。でも、いまは 6じに おきます。大学は うちから あるいて 10ぷんですから、とおく ありません。\n先月、ともだちの ゆいさんが 「いっしょに あさ こうえんを はしりませんか」と いいました。それで、いまは まいあさ 6じはんから 7じまで、ゆいさんと こうえんを はしって います。はじめは とても つかれましたが、いまは たのしいです。\nはしった あとで、うちで シャワーを あびて、あさごはんを たべます。あさごはんは まえより おいしいです。";
+
+const chubun2: Question[] = [
+  ...shared("内容理解（中文）", 1, CHUBUN_4, [
+    ["クロは どんな いぬですか。", ["ちいさくて げんきな いぬ", "大きくて しずかな いぬ", "5さいの いぬ", "いつも にわで ねて いる いぬ"], "クロ adalah anjing kecil dan berumur 1 tahun yang sangat げんき. Besar dan tenang adalah ciri シロ, umur 5 tahun juga シロ, dan yang selalu tidur di halaman pun シロ."],
+    ["ばんは だれが いぬと さんぽしますか。", ["あね", "わたし", "ちち", "かぞく みんな"], "ばんは あねが さんぽします (malam hari kakak perempuan). わたし berjalan-jalan pagi sebelum sekolah, ayah tidak disebut, dan keluarga bersama-sama hanya pergi ke taman pada hari Minggu."],
+    ["シロは いつも なにを して いますか。", ["にわで ねて います", "へやの なかを はしって います", "こうえんで あそんで います", "学校へ 行きます"], "シロは いつも にわで ねて います. Berlari di dalam kamar adalah kebiasaan クロ, ke taman hanya hari Minggu, dan yang pergi ke sekolah adalah penulis."],
+  ]),
+  ...shared("内容理解（中文）", 2, CHUBUN_5, [
+    ["どうして かばんを かいませんでしたか。", ["たかかったから", "きれいじゃ なかったから", "ははは あおが きらいだから", "みせが やすみだったから"], "Tasnya 2まんえん, jadi tidak dibeli karena mahal. Tasnya justru きれい, tidak disebut bahwa ibu tidak suka biru, dan tokonya buka karena mereka masuk ke sana."],
+    ["はなは いつ かいますか。", ["金よう日の あさ", "きのう", "来週の 月よう日", "土よう日の あさ"], "はなは 金よう日の あさに かいます (Jumat pagi, hari ulang tahun ibu). Kemarin mereka hanya mampir ke toko bunga tanpa membeli; Senin dan Sabtu tidak disebut."],
+    ["きのう かった ものは どれですか。", ["しろい ハンカチ 2まい", "しろい ハンカチ 1まい", "あおい かばん", "きいろい はな"], "Mereka membeli dua saputangan putih (2まい); 1まい adalah bagian masing-masing untuk diberikan, bukan jumlah yang dibeli. Tas biru tidak dibeli karena mahal, dan bunga kuning baru dibeli Jumat."],
+  ]),
+  ...shared("内容理解（中文）", 3, CHUBUN_6, [
+    ["この ひとは どうして いま 6じに おきますか。", ["ゆいさんと こうえんを はしるから", "大学が とおいから", "あさごはんを つくるから", "じゅぎょうが はやいから"], "Sejak diajak Yui, ia berlari di taman mulai 6.30, jadi bangun pukul 6. Kampus justru dekat (10 menit jalan kaki), membuat sarapan tidak disebut, dan jam kuliah juga tidak disebut."],
+    ["この ひとは まいあさ どのぐらい はしりますか。", ["30ぷん", "10ぷん", "1じかん", "1じかんはん"], "Berlari dari 6.30 sampai 7.00, yaitu 30 menit. 10 menit adalah jarak jalan kaki ke kampus, 1 jam adalah selisih bangun (6.00) sampai selesai lari (7.00), dan 1,5 jam adalah selisih jam bangun dulu dan sekarang."],
+    ["ただしい ものは どれですか。", ["いまは はしるのが たのしいです", "はじめから ぜんぜん つかれませんでした", "ゆいさんは 大学の 先生です", "あさごはんを たべてから はしります"], "Teks: いまは たのしいです. Awalnya justru sangat lelah (とても つかれました), Yui adalah teman (ともだち), dan sarapan dimakan setelah berlari (はしった あとで)."],
+  ]),
+];
+
+const JOHO_4 =
+  "さくらまち バス　えき → びょういん\nあさ　7:10　7:40　8:10\nひる　12:10　12:40\nよる　6:10　6:40\n※ 土よう日と 日よう日は、ひるの バスは ありません。";
+const JOHO_5 =
+  "みなみ プール\n【りょうきん】\nおとな（13さいから）　500えん\nこども（6さい〜12さい）　200えん\n5さいまで　0えん\n【じかん】ごぜん 10じ〜ごご 8じ\n水よう日は やすみです。\n※ ひとり 3じかんまで およげます。";
+const JOHO_6 =
+  "日本語で 話しましょう　スピーチの かい\nとき　3月15日（土）ごご 1じ〜4じ\nところ　しみんセンター 2かい\nスピーチ　ひとり 3ぷん。テーマは 「わたしの くに」か 「すきな たべもの」です。\nもうしこみ　スピーチを したい 人は、3月8日（土）までに、なまえと テーマを メールで おくって ください。\n※ スピーチを 聞くだけの 人も 来て ください。もうしこみは いりません。\n※ 3じから、みんなで おちゃを のみます。";
+
+const joho2: Question[] = [
+  ...shared("情報検索", 1, JOHO_4, [
+    ["月よう日の あさ 7じ20ぷんに えきの バスていに つきました。つぎの バスは なんじですか。", ["7じ40ぷん", "7じ10ぷん", "8じ10ぷん", "7じ20ぷん"], "Setelah 7.20, bus berikutnya 7.40. 7.10 sudah lewat, 8.10 adalah bus sesudahnya, dan 7.20 adalah jam tiba, bukan jadwal bus."],
+    ["日よう日の 12じに えきの バスていに 行きました。つぎの バスは なんじですか。", ["ごご 6じ10ぷん", "12じ10ぷん", "12じ40ぷん", "あさ 7じ10ぷん"], "Sabtu dan Minggu tidak ada bus siang (※), jadi bus berikutnya 6.10 malam. 12.10 dan 12.40 hanya ada pada hari kerja, dan 7.10 pagi sudah lewat."],
+    ["この バスは どこへ 行きますか。", ["びょういん", "えき", "がっこう", "デパート"], "えき → びょういん: bus berangkat dari stasiun menuju rumah sakit. えき adalah tempat berangkat, sekolah dan department store tidak disebut."],
+  ]),
+  ...shared("情報検索", 2, JOHO_5, [
+    ["ちちと わたし（10さい）と おとうと（4さい）で 行きます。ぜんぶで いくらですか。", ["700えん", "900えん", "1,000えん", "500えん"], "Ayah 500 + saya (10 tahun) 200 + adik (4 tahun) 0 = 700えん. 900 menghitung adik 200 padahal 5 tahun ke bawah gratis, 1,000 menghitung saya sebagai orang dewasa, dan 500 hanya harga ayah."],
+    ["プールが やすみの 日は いつですか。", ["水よう日", "月よう日", "土よう日", "日よう日"], "水よう日は やすみです (Rabu libur). Senin, Sabtu, dan Minggu kolam buka seperti biasa."],
+    ["ごご 6じに プールに 入りました。なんじまで およげますか。", ["ごご 8じ", "ごご 9じ", "ごご 7じ", "ごご 6じはん"], "Boleh berenang sampai 3 jam (pukul 9), tetapi kolam tutup pukul 8 malam, jadi hanya sampai 8じ. 9じ melewati jam tutup, sedangkan 7じ dan 6じはん lebih awal tanpa alasan."],
+  ]),
+  ...shared("情報検索", 3, JOHO_6, [
+    ["スピーチを したい 人は なにを しますか。", ["3月8日までに なまえと テーマを メールで おくる", "3月15日に なまえと テーマを いう", "3月8日までに でんわを する", "3月15日までに メールを おくる"], "Pendaftaran pembicara: kirim nama dan tema lewat email paling lambat 8 Maret. 15 Maret adalah hari acara, bukan batas daftar; telepon tidak disebut; batas emailnya 8 Maret, bukan 15 Maret."],
+    ["スピーチを 聞くだけの 人は どう しますか。", ["もうしこまないで、3月15日に 行く", "3月8日までに メールを おくる", "3月15日までに もうしこむ", "しみんセンターに でんわを する"], "Pendengar saja tidak perlu daftar (もうしこみは いりません) dan langsung datang. Email sampai 8 Maret hanya untuk pembicara, mendaftar sampai 15 Maret tidak diperlukan, dan menelepon tidak disebut."],
+    ["ただしい ものは どれですか。", ["スピーチは ひとり 3ぷんです", "スピーチは ごご 3じから はじまります", "テーマは 「わたしの かぞく」でも いいです", "おちゃは ごご 1じから のみます"], "スピーチ　ひとり 3ぷん. Acara mulai pukul 1 (pukul 3 adalah waktu minum teh), tema hanya 「わたしの くに」 atau 「すきな たべもの」, dan teh diminum mulai pukul 3, bukan pukul 1."],
+  ]),
+];
+
+const kadaiRikai2: Question[] = [
+  kadai(
+    1,
+    "女の人と 男の人が 話して います。",
+    "男の人は かばんを どこに おきますか。",
+    "男：この かばん、どこに おきましょうか。女：つくえの うえに おいて ください。あ、つくえの うえは 本が たくさん ありますね。じゃあ、いすの したに おいて ください。男：はい、わかりました。",
+    ["いすの した", "つくえの うえ", "いすの うえ", "つくえの した"],
+    "Awalnya di atas meja, tetapi meja penuh buku, jadi diganti いすの した. いすの うえ dan つくえの した tidak disebut.",
+  ),
+  kadai(
+    1,
+    "先生が 学生に 話して います。",
+    "学生は きょう うちで なにを しますか。",
+    "きょうの しゅくだいは 15ページです。16ページは あした クラスで します。それから、あしたは かんじの テストが ありますから、うちで かんじも べんきょうして ください。",
+    ["15ページと かんじの べんきょう", "16ページと かんじの べんきょう", "15ページだけ", "15ページと 16ページ"],
+    "PR halaman 15 ditambah belajar kanji untuk tes besok. Halaman 16 dikerjakan besok di kelas, jadi pilihan yang memuat 16ページ salah; 15ページだけ melupakan belajar kanji.",
+  ),
+  kadai(
+    2,
+    "みせで 女の人と 男の人が 話して います。",
+    "女の人は どの シャツを かいますか。",
+    "女：すみません、この しろい シャツ、もう すこし ちいさいのは ありますか。男：すみません。しろは この 大きいのだけです。くろい シャツは ちいさいのも ありますよ。女：くろは あまり すきじゃ ありません。じゃあ、この しろいのを ください。",
+    ["しろくて 大きい シャツ", "しろくて ちいさい シャツ", "くろくて ちいさい シャツ", "くろくて 大きい シャツ"],
+    "Kemeja putih hanya ada yang besar, dan ia tidak suka hitam, jadi membeli yang putih besar. Putih kecil tidak tersedia, dan kedua pilihan hitam ditolak (くろは あまり すきじゃ ありません).",
+  ),
+  kadai(
+    3,
+    "会社で 女の人と 男の人が 話して います。",
+    "男の人は あした なんじに 会社に 来ますか。",
+    "女：あしたの かいぎは 10じからです。男：じゃあ、9じはんに 来ます。女：かいぎの まえに へやの じゅんびが ありますから、もう すこし はやく 来て ください。9じに おねがいします。男：わかりました。あ、でも、あしたは 9じに びょういんへ 行きます。女：そうですか。じゃあ、かいぎの はじまる じかんに 来て ください。じゅんびは わたしが します。",
+    ["10じ", "9じはん", "9じ", "11じ"],
+    "Usul 9.30 diganti 9.00, tetapi pukul 9 ia ke rumah sakit. Akhirnya ia diminta datang saat rapat mulai, yaitu pukul 10. 9じはん dan 9じ adalah rencana yang batal, 11じ tidak disebut.",
+  ),
+  kadai(
+    3,
+    "どうぶつえんで 男の人と 女の人が 話して います。",
+    "男の人は きっぷを ぜんぶで なんまい かいますか。",
+    "男：すみません、おとな 2まいと こども 2まい ください。女：こどもは なんさいですか。5さいまでは きっぷは いりません。男：上の 子は 8さいで、下の 子は 4さいです。女：じゃあ、おとな 2まいと こども 1まいですね。男：あ、それから、ははも いっしょです。おとなを もう 1まい おねがいします。",
+    ["4まい", "5まい", "3まい", "6まい"],
+    "Anak 4 tahun tidak perlu tiket, lalu ibunya ikut: dewasa 3 + anak 1 = 4 lembar. 5まい masih menghitung anak 4 tahun, 3まい belum menghitung ibu, dan 6まい tidak sesuai hitungan mana pun.",
+  ),
+];
+
+const pointRikai2: Question[] = [
+  point(
+    1,
+    "女の人と 男の人が 話して います。",
+    "男の人は なにを のみますか。",
+    "女：なにを のみますか。コーヒーですか。男：いいえ、コーヒーは きょう もう 3ばい のみました。おちゃを おねがいします。女：つめたい おちゃですか。男：いいえ、あたたかい おちゃを ください。",
+    ["あたたかい おちゃ", "つめたい おちゃ", "コーヒー", "ジュース"],
+    "Ia menolak kopi karena sudah 3 cangkir, lalu meminta teh hangat (あたたかい おちゃ). Teh dingin ditolak (いいえ), dan jus tidak disebut.",
+  ),
+  point(
+    1,
+    "男の人と 女の人が 話して います。",
+    "女の人の へやは なんがいですか。",
+    "男：やまださんの へやは 3がいですか。女：いいえ、3がいは ともだちの へやです。わたしの へやは 5かいです。男：エレベーターは ありますか。女：はい。でも、わたしは いつも かいだんを つかいます。",
+    ["5かい", "3がい", "2かい", "8かい"],
+    "わたしの へやは 5かいです. Lantai 3 adalah kamar temannya, sedangkan lantai 2 dan 8 tidak disebut.",
+  ),
+  point(
+    3,
+    "女の人と 男の人が 話して います。",
+    "男の人は どうして あたらしい じてんしゃを かいましたか。",
+    "女：あたらしい じてんしゃですね。まえの じてんしゃは ふるかったですか。男：いいえ、まえのも いい じてんしゃでした。いまは おとうとが つかって います。女：そうですか。じゃあ、どうして かいましたか。男：らいげつから 会社が とおく なりますから、もっと はやい じてんしゃが ほしかったです。",
+    ["会社が とおく なるから", "まえの じてんしゃが ふるかったから", "おとうとに じてんしゃを あげたかったから", "じてんしゃが やすかったから"],
+    "Alasannya: mulai bulan depan kantornya jadi jauh, jadi ia ingin sepeda yang lebih cepat. Sepeda lama masih bagus (いいえ), adiknya memang memakai sepeda lama tetapi itu bukan alasan membeli, dan harga tidak disebut.",
+  ),
+  point(
+    3,
+    "男の人と 女の人が 話して います。",
+    "二人は いつ テニスを しますか。",
+    "男：こんどの 土よう日、いっしょに テニスを しませんか。女：土よう日は アルバイトが あります。日よう日は どうですか。男：日よう日は あめですよ。女：そうですか。じゃあ、来週の 水よう日は どうですか。男：水よう日は 4じまで じゅぎょうが あります。4じはんからは どうですか。女：いいですよ。",
+    ["水よう日の 4じはん", "土よう日の ごご", "日よう日の ごご", "水よう日の 4じ"],
+    "Sabtu wanita kerja paruh waktu, Minggu hujan, dan Rabu pria kuliah sampai pukul 4, jadi mereka sepakat Rabu pukul 4.30. 水よう日の 4じ salah karena saat itu kuliahnya baru selesai.",
+  ),
+];
+
+const hatsuwaHyogen2: Question[] = [
+  ...hatsuwa(1, [
+    ["ねる まえに、かぞくに なんと いいますか。", ["おやすみなさい。", "おはよう ございます。", "いただきます。"], "Sebelum tidur: おやすみなさい. おはよう ございます adalah salam pagi, いただきます diucapkan sebelum makan."],
+    ["ともだちに プレゼントを もらいました。なんと いいますか。", ["ありがとう。", "どういたしまして。", "どうぞ。"], "Menerima hadiah: ありがとう. どういたしまして adalah jawaban atas ucapan terima kasih, どうぞ diucapkan saat memberi atau mempersilakan."],
+  ]),
+  ...hatsuwa(2, [
+    ["でんしゃで すわって います。おばあさんが 立って います。おばあさんに なんと いいますか。", ["どうぞ、ここに すわって ください。", "ここに すわっても いいですか。", "おばあさん、すわりましょうか。"], "Menawarkan tempat duduk: どうぞ、ここに すわって ください. すわっても いいですか meminta izin untuk duduk sendiri, dan すわりましょうか menawarkan diri untuk duduk, padahal kita sudah duduk."],
+    ["みちが わかりません。えきへ 行きたいです。みちを あるいて いる 人に なんと いいますか。", ["すみません、えきは どこですか。", "すみません、えきへ 行きましょう。", "えきへ 行って ください。"], "Bertanya jalan: すみません、えきは どこですか. 行きましょう adalah ajakan pergi bersama, sedangkan 行って ください adalah permintaan seperti kepada sopir taksi."],
+  ]),
+  ...hatsuwa(3, [
+    ["ともだちが おもい にもつを もって います。てつだいたいです。なんと いいますか。", ["にもつ、もちましょうか。", "にもつ、もって ください。", "にもつ、もちませんか。"], "Menawarkan bantuan memakai 〜ましょうか: もちましょうか (mau saya bawakan?). もって ください justru menyuruh teman membawa, dan もちませんか adalah ajakan agar teman yang membawa."],
+    ["じゅぎょうの あとで、先生に しつもんが あります。なんと いいますか。", ["先生、すみません。しつもんを しても いいですか。", "先生、しつもんを して ください。", "先生、しつもんが ありませんか。"], "Meminta izin bertanya: 〜ても いいですか. しつもんを して ください menyuruh guru yang bertanya, dan しつもんが ありませんか menanyakan apakah guru punya pertanyaan."],
+  ]),
+];
+
+const sokujiOto2: Question[] = [
+  ...sokuji(1, [
+    ["いま なんじですか。", ["3じはんです。", "3じかんです。", "3がいです。"], "なんじ menanyakan jam: 3じはん (pukul setengah empat). 3じかん = lamanya 3 jam, 3がい = lantai 3."],
+    ["おしごとは なんですか。", ["かいしゃいんです。", "げんきです。", "あしたです。"], "Ditanya pekerjaan: かいしゃいんです (karyawan). げんきです menjawab kabar, あしたです menjawab kapan."],
+  ]),
+  ...sokuji(2, [
+    ["この かさ、かりても いいですか。", ["ええ、どうぞ。", "はい、かりました。", "いいえ、かして ください。"], "Dimintai izin meminjam: ええ、どうぞ (silakan). かりました berarti kita sendiri sudah meminjam, dan かして ください justru meminta dipinjami."],
+  ]),
+  ...sokuji(3, [
+    ["けさ、なにか たべましたか。", ["いいえ、なにも たべませんでした。", "はい、なにも たべました。", "いいえ、たべます。"], "なにか (sesuatu) dijawab いいえ、なにも 〜ませんでした (tidak … apa pun). なにも harus diikuti bentuk negatif, jadi なにも たべました salah; たべます adalah bentuk sekarang/akan, padahal yang ditanya tadi pagi."],
+    ["この かんじ、なんと よみますか。", ["「やま」と よみます。", "はい、よみます。", "かんじが すきです。"], "なんと よみますか menanyakan cara baca, jadi dijawab dengan bacaannya: 「やま」と よみます. はい、よみます menjawab pertanyaan ya/tidak, dan かんじが すきです tidak menjawab pertanyaan."],
+  ]),
+];
+
 export const jlptN5Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
   bank: [
     ...kanjiYomi,
@@ -469,6 +752,20 @@ export const jlptN5Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
     ...pointRikai,
     ...hatsuwaHyogen,
     ...sokujiOto,
+    ...kanjiYomi2,
+    ...hyoki2,
+    ...bunmyaku2,
+    ...iikae2,
+    ...bunpo2,
+    ...kumitate2,
+    ...bunsho2,
+    ...tanbun2,
+    ...chubun2,
+    ...joho2,
+    ...kadaiRikai2,
+    ...pointRikai2,
+    ...hatsuwaHyogen2,
+    ...sokujiOto2,
   ],
   taskGroups: [
     { name: "言語知識（文字・語彙）", tasks: ["漢字読み", "表記", "文脈規定", "言い換え類義"] },

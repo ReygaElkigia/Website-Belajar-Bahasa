@@ -229,14 +229,16 @@ export function QuestionView({ q, tts, dir, result, onResult, onNext, last, lang
 /**
  * Memecah naskah dialog berlabel ("男：…女：…", "Woman: … Man: …") menjadi
  * giliran bicara. Label tidak ikut dibacakan; tiap pembicara mendapat nada
- * suara berbeda, seperti dua pengisi suara di ujian asli. Naskah dengan kurang
- * dari dua label dibacakan apa adanya.
+ * suara berbeda, seperti dua pengisi suara di ujian asli. Satu label di awal
+ * naskah dibuang; naskah lain dengan kurang dari dua label dibacakan apa adanya.
  */
 const LABEL = /(?:^|(?<=[\s。．.!?！？؟]))([\p{L}\p{M}][\p{L}\p{M}'’\-]*)\s?[:：]\s*/gu;
 const PITCHES = [0.85, 1.2, 1.0];
 
 function splitDialogue(text: string): { text: string; pitch?: number }[] {
   const hits = [...text.matchAll(LABEL)].filter((m) => m[1].length <= 24);
+  // Monolog berlabel tunggal di awal ("Professor: …", "남자: …"): labelnya tidak dibacakan.
+  if (hits.length === 1 && hits[0].index === 0) return [{ text: text.slice(hits[0][0].length).trim(), pitch: PITCHES[0] }];
   if (hits.length < 2) return [{ text }];
   const who: string[] = [];
   const turns: { text: string; pitch?: number }[] = [];
