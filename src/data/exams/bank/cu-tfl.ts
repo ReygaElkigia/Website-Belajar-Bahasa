@@ -1,0 +1,421 @@
+import type { Exam, Question } from "../types";
+import { mc } from "../build";
+
+/**
+ * Bank soal CU-TFL tingkat awal (Novice), dikelompokkan menurut empat kemampuan
+ * yang diuji: การฟัง, การอ่าน, การเขียน, การพูด. Bertahap dari Dasar (kata,
+ * angka, kalimat sangat pendek) ke Menengah (Novice atas: pesan, pengumuman
+ * sehari-hari) dan Mahir (ambang Intermediate: perubahan rencana, kesimpulan
+ * kecil). Penjelasan memakai romanisasi sederhana. Semua soal ditulis tim Tutur
+ * meniru jenis tugas resmi, bukan salinan soal resmi.
+ */
+
+type Lv = 1 | 2 | 3;
+/** [naskah audio atau bacaan, opsi (pertama benar), penjelasan, perintah khusus?] */
+type Item = [ctx: string, opts: string[], explain: string, prompt?: string];
+type Ask = [prompt: string, opts: string[], explain: string];
+
+// ---------- Nama tugas ----------
+
+const L_DLG = "บทสนทนาสั้น";
+const L_ANN = "ประกาศ";
+const R_SIGN = "ป้ายและประกาศ";
+const R_TEXT = "ข้อความสั้น";
+const R_GAP = "เติมคำ";
+const W_MSG = "เขียนข้อความสั้น";
+const S_INTRO = "แนะนำตัว";
+const S_SIT = "สถานการณ์";
+
+// ---------- Pembuat soal ----------
+
+/** Satu rekaman per soal; opsi pertama benar, letaknya diputar oleh mc(). */
+const listen = (task: string) => (level: Lv, list: Item[]) =>
+  list.map(([audio, opts, explain, prompt]) => mc({ task, level, audio, prompt: prompt ?? "เลือกคำตอบที่ถูกต้อง", opts, explain }));
+
+/** Satu bacaan per soal. */
+const read = (task: string, def: string) => (level: Lv, list: Item[]) =>
+  list.map(([passage, opts, explain, prompt]) => mc({ task, level, passage, prompt: prompt ?? def, opts, explain }));
+
+/** Satu bacaan untuk beberapa soal. */
+const shared = (task: string) => (level: Lv, passage: string, asks: Ask[]) =>
+  asks.map(([prompt, opts, explain]) => mc({ task, level, passage, prompt, opts, explain }));
+
+/** Kalimat rumpang: kalimat di prompt dengan ___. */
+const fill = (level: Lv, list: Ask[]) => list.map(([prompt, opts, explain]) => mc({ task: R_GAP, level, prompt, opts, explain }));
+
+// ---------- การฟัง: บทสนทนาสั้น ----------
+
+const dlg = listen(L_DLG);
+const listenDialog: Question[] = [
+  ...dlg(1, [
+    [
+      "ผู้ชาย: คุณชื่ออะไรครับ ผู้หญิง: ฉันชื่อมาลีค่ะ ผู้ชาย: คุณมาจากไหนครับ ผู้หญิง: มาจากเชียงรายค่ะ",
+      ["เชียงราย", "เชียงใหม่", "กรุงเทพฯ", "ภูเก็ต"],
+      "มาจาก (ma chak) = berasal dari. Ia menyebut เชียงราย (Chiang Rai), bukan เชียงใหม่ (Chiang Mai) yang bunyinya mirip.",
+      "ผู้หญิงมาจากไหน",
+    ],
+    [
+      "ผู้หญิง: กาแฟแก้วละเท่าไรคะ ผู้ชาย: แก้วละสี่สิบบาทครับ ผู้หญิง: เอาสองแก้วค่ะ",
+      ["80 บาท", "40 บาท", "42 บาท", "24 บาท"],
+      "แก้วละสี่สิบบาท (kaeo la si sip bat) = 40 baht per gelas. เอาสองแก้ว (ao song kaeo) = ambil dua gelas, jadi 2 × 40 = 80 baht.",
+      "ผู้หญิงต้องจ่ายเงินเท่าไร",
+    ],
+    [
+      "ผู้ชาย: วันนี้วันอะไรครับ ผู้หญิง: วันพุธค่ะ ผู้ชาย: แล้วตลาดนัดเปิดวันไหนครับ ผู้หญิง: เปิดพรุ่งนี้ค่ะ",
+      ["วันพฤหัสบดี", "วันพุธ", "วันอังคาร", "วันศุกร์"],
+      "วันนี้ (wan ni, hari ini) adalah วันพุธ (wan phut, Rabu). Pasar buka พรุ่งนี้ (phrung ni, besok), jadi hari Kamis: วันพฤหัสบดี (wan pharuehatsabodi).",
+      "ตลาดนัดเปิดวันไหน",
+    ],
+    [
+      "ผู้หญิง: คุณชอบกินอะไรคะ ผู้ชาย: ผมชอบกินส้มตำครับ แต่ไม่ชอบกินเผ็ดมาก",
+      ["ส้มตำ", "ข้าวผัด", "ต้มยำกุ้ง", "ผัดไทย"],
+      "ผมชอบกินส้มตำ (phom chop kin som tam) = saya suka makan som tam. แต่ไม่ชอบกินเผ็ดมาก = tetapi tidak suka yang terlalu pedas; makanan lain tidak disebut.",
+      "ผู้ชายชอบกินอะไร",
+    ],
+  ]),
+  ...dlg(2, [
+    [
+      "ผู้หญิง: ขอโทษค่ะ ไปสถานีรถไฟฟ้ายังไงคะ ผู้ชาย: เดินตรงไปประมาณสองร้อยเมตร แล้วเลี้ยวซ้ายครับ สถานีอยู่ตรงข้ามธนาคาร",
+      ["ตรงข้ามธนาคาร", "ข้างธนาคาร", "หลังธนาคาร", "ในธนาคาร"],
+      "ตรงข้าม (trong kham) = di seberang. ข้าง (khang) = di samping, หลัง (lang) = di belakang.",
+      "สถานีรถไฟฟ้าอยู่ที่ไหน",
+    ],
+    [
+      "ผู้ชาย: พรุ่งนี้ไปดูหนังด้วยกันไหมครับ ผู้หญิง: พรุ่งนี้ไม่ว่างค่ะ ต้องไปหาหมอ วันเสาร์ได้ไหมคะ ผู้ชาย: ได้ครับ",
+      ["วันเสาร์", "พรุ่งนี้", "วันอาทิตย์", "วันนี้"],
+      "ไม่ว่าง (mai wang) = tidak sempat. Perempuan mengusulkan วันเสาร์ (wan sao, Sabtu) dan laki-laki menjawab ได้ (dai, bisa).",
+      "เขาสองคนจะไปดูหนังวันไหน",
+    ],
+    [
+      "ผู้หญิง: คุณเรียนภาษาไทยมานานแค่ไหนแล้วคะ ผู้ชาย: เรียนมาหกเดือนแล้วครับ แต่ยังอ่านไม่ค่อยได้",
+      ["ผู้ชายเรียนภาษาไทยมาครึ่งปีแล้ว", "ผู้ชายเรียนภาษาไทยมาหกปีแล้ว", "ผู้ชายอ่านภาษาไทยได้ดีมาก", "ผู้ชายยังไม่เคยเรียนภาษาไทย"],
+      "หกเดือน (hok duean) = enam bulan = ครึ่งปี (khrueng pi, setengah tahun). ยังอ่านไม่ค่อยได้ (yang an mai khoi dai) = belum begitu bisa membaca, jadi ia tidak membaca dengan baik.",
+      "ข้อใดถูกต้อง",
+    ],
+    [
+      "ผู้ชาย: ห้องเดี่ยวคืนละเท่าไรครับ ผู้หญิง: คืนละแปดร้อยบาทค่ะ รวมอาหารเช้าด้วย ผู้ชาย: ผมจะพักสามคืนครับ",
+      ["2,400 บาท", "800 บาท", "1,600 บาท", "3,800 บาท"],
+      "คืนละแปดร้อยบาท (khuen la paet roi bat) = 800 baht per malam. พักสามคืน (phak sam khuen) = menginap tiga malam: 3 × 800 = 2.400 baht.",
+      "ผู้ชายต้องจ่ายค่าห้องทั้งหมดเท่าไร",
+    ],
+  ]),
+  ...dlg(3, [
+    [
+      "ผู้หญิง: ประชุมเริ่มกี่โมงคะ ผู้ชาย: เดิมเริ่มบ่ายโมง แต่หัวหน้าเลื่อนไปอีกหนึ่งชั่วโมงครับ ผู้หญิง: งั้นฉันไปกินข้าวเที่ยงก่อนก็ได้ค่ะ",
+      ["บ่ายสองโมง", "บ่ายโมง", "เที่ยง", "บ่ายสามโมง"],
+      "เดิม (doem) = semula pukul บ่ายโมง (bai mong, 13.00). เลื่อนไปอีกหนึ่งชั่วโมง (luean pai ik nueng chuamong) = diundur satu jam, jadi บ่ายสองโมง (bai song mong, 14.00).",
+      "ประชุมเริ่มกี่โมง",
+    ],
+    [
+      "ผู้ชาย: เสื้อตัวนี้มีสีอื่นไหมครับ ผู้หญิง: มีสีขาวกับสีดำค่ะ แต่สีดำเหลือแต่ไซซ์เล็ก ผู้ชาย: ผมใส่ไซซ์ใหญ่ครับ งั้นเอาสีขาวก็แล้วกัน",
+      ["สีขาว ไซซ์ใหญ่", "สีดำ ไซซ์ใหญ่", "สีดำ ไซซ์เล็ก", "สีขาว ไซซ์เล็ก"],
+      "สีดำเหลือแต่ไซซ์เล็ก (si dam luea tae sai lek) = yang hitam tinggal ukuran kecil. Ia memakai ukuran besar, maka เอาสีขาวก็แล้วกัน (ao si khao ko laeo kan) = ambil yang putih saja.",
+      "ผู้ชายซื้อเสื้อแบบไหน",
+    ],
+    [
+      "ผู้หญิง: คุณจะไปเชียงใหม่ยังไงคะ ผู้ชาย: ตอนแรกว่าจะนั่งรถทัวร์ แต่ใช้เวลานานเกินไป เลยจองตั๋วเครื่องบินแล้วครับ",
+      ["เครื่องบิน", "รถทัวร์", "รถไฟ", "ขับรถเอง"],
+      "ตอนแรกว่าจะ (ton raek wa cha) = awalnya berniat naik bus. เลย (loei) = maka, จองตั๋วเครื่องบินแล้ว (chong tua khrueangbin laeo) = sudah memesan tiket pesawat.",
+      "ผู้ชายจะไปเชียงใหม่โดยอะไร",
+    ],
+    [
+      "ผู้ชาย: คุณยังไม่ได้กินยาใช่ไหมครับ ผู้หญิง: กินแล้วค่ะ กินหลังอาหารเที่ยง แต่ยังรู้สึกปวดหัวอยู่เลย ผู้ชาย: ถ้าพรุ่งนี้ยังไม่หาย ไปหาหมอนะครับ",
+      ["ผู้หญิงกินยาแล้ว แต่ยังปวดหัว", "ผู้หญิงยังไม่ได้กินยา", "ผู้หญิงหายปวดหัวแล้ว", "ผู้หญิงไปหาหมอมาแล้ว"],
+      "กินแล้ว (kin laeo) = sudah minum obat. ยัง…อยู่ (yang … yu) = masih: ia masih pusing. Ke dokter baru disarankan untuk besok.",
+      "ข้อใดถูกต้อง",
+    ],
+  ]),
+];
+
+// ---------- การฟัง: ประกาศ ----------
+
+const ann = listen(L_ANN);
+const listenAnnounce: Question[] = [
+  ...ann(1, [
+    [
+      "สถานีต่อไป สถานีสยาม ผู้โดยสารสามารถเปลี่ยนขบวนได้ที่สถานีนี้",
+      ["สยาม", "ชิดลม", "อโศก", "สีลม"],
+      "สถานีต่อไป (sathani to pai) = stasiun berikutnya, lalu disebut nama สยาม (Siam).",
+      "สถานีต่อไปคือสถานีอะไร",
+    ],
+    [
+      "วันนี้ผลไม้ทุกอย่างลดราคาครึ่งหนึ่ง มะม่วงเหลือกิโลละห้าสิบบาท",
+      ["กิโลละ 50 บาท", "กิโลละ 100 บาท", "กิโลละ 15 บาท", "กิโลละ 25 บาท"],
+      "เหลือ (luea) = tinggal, yaitu harga setelah diskon: กิโลละห้าสิบบาท (kilo la ha sip bat) = 50 baht per kilo. 100 baht adalah harga sebelum diskon setengah (ครึ่งหนึ่ง khrueng nueng).",
+      "ตอนนี้มะม่วงราคาเท่าไร",
+    ],
+    [
+      "ผู้โดยสารเที่ยวบินไปภูเก็ต กรุณาขึ้นเครื่องที่ประตูหมายเลขห้า",
+      ["ประตู 5", "ประตู 15", "ประตู 50", "ประตู 9"],
+      "ประตูหมายเลขห้า (pratu mai lek ha) = gerbang nomor lima. สิบห้า (sip ha) = 15, ห้าสิบ (ha sip) = 50.",
+      "ผู้โดยสารไปภูเก็ตต้องขึ้นเครื่องที่ประตูไหน",
+    ],
+  ]),
+  ...ann(2, [
+    [
+      "ประกาศจากโรงเรียน พรุ่งนี้นักเรียนทุกคนไม่ต้องมาโรงเรียน เพราะเป็นวันหยุดพิเศษ เปิดเรียนตามปกติวันจันทร์",
+      ["ไม่ต้องไปโรงเรียน", "ไปโรงเรียนตามปกติ", "ไปโรงเรียนเช้ากว่าปกติ", "ไปสอบที่โรงเรียน"],
+      "ไม่ต้อง (mai tong) = tidak perlu. Besok วันหยุดพิเศษ (wan yut phiset) = libur khusus; sekolah normal lagi hari Senin.",
+      "พรุ่งนี้นักเรียนต้องทำอย่างไร",
+    ],
+    [
+      "ขณะนี้ใกล้ถึงเวลาปิดห้างแล้ว ห้างจะปิดในอีกสิบห้านาที ขอบคุณทุกท่านที่มาใช้บริการ",
+      ["อีก 15 นาที", "อีก 50 นาที", "อีก 1 ชั่วโมง", "พรุ่งนี้เช้า"],
+      "อีกสิบห้านาที (ik sip ha nathi) = lima belas menit lagi. ห้าสิบ (ha sip) = 50, jangan tertukar.",
+      "ห้างจะปิดเมื่อไร",
+    ],
+    [
+      "ประกาศหาเจ้าของ มีผู้พบกระเป๋าสตางค์สีน้ำตาลที่หน้าห้องน้ำชั้นสาม เจ้าของกรุณาติดต่อที่จุดประชาสัมพันธ์ชั้นหนึ่ง",
+      ["จุดประชาสัมพันธ์ชั้นหนึ่ง", "หน้าห้องน้ำชั้นสาม", "จุดประชาสัมพันธ์ชั้นสาม", "ห้องน้ำชั้นหนึ่ง"],
+      "Dompet ditemukan di lantai tiga, tetapi pemiliknya diminta ติดต่อ (titto, menghubungi) จุดประชาสัมพันธ์ (chut prachasamphan, meja informasi) di ชั้นหนึ่ง (chan nueng, lantai satu).",
+      "เจ้าของกระเป๋าต้องไปที่ไหน",
+    ],
+  ]),
+  ...ann(3, [
+    [
+      "พยากรณ์อากาศวันนี้ กรุงเทพฯ ช่วงเช้าอากาศแจ่มใส แต่ช่วงบ่ายจะมีฝนตกหนักในหลายพื้นที่ ควรพกร่มติดตัวไว้ด้วย",
+      ["พกร่มไปด้วย", "ใส่เสื้อกันหนาว", "ไม่ต้องเตรียมอะไร", "ทาครีมกันแดดอย่างเดียว"],
+      "ช่วงบ่าย (chuang bai) = siang hari akan ฝนตกหนัก (fon tok nak, hujan deras). Pengumuman menyarankan พกร่ม (phok rom) = membawa payung. Cerah hanya di pagi hari.",
+      "ถ้าจะออกจากบ้านตอนบ่าย ควรทำอย่างไร",
+    ],
+    [
+      "ประกาศจากการรถไฟ รถไฟขบวนไปหัวหิน ซึ่งเดิมออกจากชานชาลาที่สาม วันนี้จะเปลี่ยนไปออกที่ชานชาลาที่หก เวลาออกเดินทางยังเหมือนเดิม",
+      ["รถไฟออกจากชานชาลาที่หก ตรงเวลาเดิม", "รถไฟออกจากชานชาลาที่สาม ตรงเวลาเดิม", "รถไฟออกจากชานชาลาที่หก แต่ออกช้ากว่าเดิม", "รถไฟไปหัวหินถูกยกเลิก"],
+      "เปลี่ยนไปออกที่ชานชาลาที่หก (plian pai ok thi chanchala thi hok) = pindah berangkat dari peron 6. ยังเหมือนเดิม (yang muean doem) = tetap sama, jadi jamnya tidak berubah.",
+      "ข้อใดถูกต้อง",
+    ],
+    [
+      "ขอความร่วมมือผู้เข้าชมทุกท่าน กรุณาอย่าถ่ายรูปโดยใช้แฟลช และห้ามนำอาหารและเครื่องดื่มเข้าไปในห้องจัดแสดง ท่านสามารถรับประทานอาหารได้ที่ร้านอาหารชั้นล่าง",
+      ["ถ่ายรูปโดยไม่ใช้แฟลช", "ถ่ายรูปโดยใช้แฟลช", "ดื่มน้ำในห้องจัดแสดง", "กินขนมในห้องจัดแสดง"],
+      "อย่าถ่ายรูปโดยใช้แฟลช (ya thai rup doi chai flaet) = jangan memotret dengan flash, jadi memotret tanpa flash boleh. Makan dan minum hanya di restoran ชั้นล่าง (chan lang, lantai bawah).",
+      "ผู้เข้าชมทำอะไรได้",
+    ],
+  ]),
+];
+
+// ---------- การอ่าน: ป้ายและประกาศ ----------
+
+const sign = read(R_SIGN, "ป้ายนี้หมายความว่าอะไร");
+const readSigns: Question[] = [
+  ...sign(1, [
+    ["ทางออก", ["Pintu keluar", "Pintu masuk", "Toilet", "Kasir"], "ทางออก (thang ok) = jalan keluar. Pintu masuk adalah ทางเข้า (thang khao)."],
+    ["ห้องน้ำหญิง", ["Toilet perempuan", "Toilet laki-laki", "Ruang tunggu", "Kamar tidur"], "ห้องน้ำ (hong nam) = toilet, หญิง (ying) = perempuan. Laki-laki adalah ชาย (chai)."],
+    ["ห้ามถ่ายรูป", ["Dilarang memotret", "Dilarang merokok", "Dilarang masuk", "Dilarang berbicara"], "ห้าม (ham) = dilarang, ถ่ายรูป (thai rup) = memotret. Merokok adalah สูบบุหรี่ (sup buri)."],
+  ]),
+  ...sign(2, [
+    [
+      "ลดราคา 20% ทุกชิ้น\nวันนี้ – วันอาทิตย์",
+      ["สินค้าทุกชิ้นลดราคาจนถึงวันอาทิตย์", "สินค้าลดราคาเฉพาะวันอาทิตย์", "ร้านปิดวันอาทิตย์", "ซื้อหนึ่งชิ้นแถมหนึ่งชิ้น"],
+      "ลดราคา (lot rakha) = diskon, ทุกชิ้น (thuk chin) = semua barang. Tanda – berarti dari hari ini sampai hari Minggu, bukan hanya hari Minggu.",
+      "ป้ายนี้บอกอะไร",
+    ],
+    [
+      "น้ำดื่ม ขวดละ 10 บาท\nน้ำผลไม้ ขวดละ 25 บาท",
+      ["45 บาท", "35 บาท", "60 บาท", "70 บาท"],
+      "ขวดละ (khuat la) = per botol. Dua botol air minum 2 × 10 = 20 baht, ditambah satu jus 25 baht = 45 baht.",
+      "ถ้าซื้อน้ำดื่มสองขวดและน้ำผลไม้หนึ่งขวด ต้องจ่ายเท่าไร",
+    ],
+    [
+      "เวลาทำการ\nจันทร์ – ศุกร์ 08.30 – 16.30 น.\nเสาร์ – อาทิตย์ ปิด",
+      ["วันเสาร์และวันอาทิตย์ไม่เปิด", "เปิดทุกวัน", "วันจันทร์เปิดเก้าโมงเช้า", "วันศุกร์ปิดหกโมงเย็น"],
+      "เวลาทำการ (wela thamkan) = jam kerja. Sabtu–Minggu ปิด (pit, tutup). Buka pukul 08.30 (แปดโมงครึ่ง paet mong khrueng) dan tutup 16.30, bukan 18.00.",
+      "ข้อใดถูกต้อง",
+    ],
+  ]),
+  ...sign(3, [
+    [
+      "ประกาศ\nหอพักจะหยุดจ่ายน้ำประปาชั่วคราว วันพุธที่ 12 เวลา 09.00 – 15.00 น. เพื่อซ่อมท่อน้ำ ขออภัยในความไม่สะดวก\nสำนักงานหอพัก",
+      ["เก็บน้ำไว้ใช้ก่อนเก้าโมงเช้าวันพุธ", "ย้ายออกจากหอพักวันพุธ", "จ่ายค่าน้ำก่อนวันที่ 12", "ไปซ่อมท่อน้ำเอง"],
+      "หยุดจ่ายน้ำประปา (yut chai nam prapa) = aliran air ledeng dihentikan pukul 09.00–15.00, jadi yang masuk akal adalah menyimpan air sebelumnya. Perbaikan dilakukan pihak asrama, bukan penghuni.",
+      "ผู้พักในหอพักควรทำอย่างไร",
+    ],
+    [
+      "รับสมัครพนักงานร้านกาแฟ\n- ทำงานวันเสาร์ – อาทิตย์\n- พูดภาษาอังกฤษได้\n- ไม่ต้องมีประสบการณ์\nสนใจติดต่อคุณนิด",
+      ["นักศึกษาที่ว่างวันเสาร์อาทิตย์และพูดภาษาอังกฤษได้", "คนที่ว่างเฉพาะวันจันทร์ถึงศุกร์", "คนที่พูดภาษาอังกฤษไม่ได้เลย", "คนที่อยากทำงานกลางคืนทุกวัน"],
+      "รับสมัคร (rap samak) = menerima lamaran. Syaratnya kerja Sabtu–Minggu dan bisa berbahasa Inggris. ไม่ต้องมีประสบการณ์ (mai tong mi prasopkan) = tidak perlu pengalaman.",
+      "ใครเหมาะกับงานนี้ที่สุด",
+    ],
+    [
+      "ห้องสมุด\nยืมหนังสือได้ครั้งละไม่เกิน 5 เล่ม นาน 14 วัน\nส่งช้า ปรับวันละ 5 บาทต่อเล่ม",
+      ["30 บาท", "15 บาท", "10 บาท", "25 บาท"],
+      "ปรับ (prap) = denda, วันละ 5 บาทต่อเล่ม (wan la ha bat to lem) = 5 baht per hari per buku. Dua buku terlambat tiga hari: 5 × 2 × 3 = 30 baht.",
+      "ถ้ายืมหนังสือ 2 เล่ม แล้วส่งช้า 3 วัน ต้องเสียค่าปรับเท่าไร",
+    ],
+  ]),
+];
+
+// ---------- การอ่าน: ข้อความสั้น ----------
+
+const NOTE_TON = "แม่ครับ วันนี้ผมกลับบ้านช้า ไม่ต้องรอกินข้าวเย็นนะครับ ผมกินที่ร้านกับเพื่อน\nต้น";
+
+const NIDA = "ฉันชื่อนิดา อายุยี่สิบห้าปี ฉันเป็นพยาบาล ทำงานที่โรงพยาบาลใกล้บ้าน ฉันมีพี่ชายหนึ่งคนและน้องสาวหนึ่งคน";
+
+const ANNA =
+  "สวัสดีค่ะ คุณสมศักดิ์\nฉันขอเลื่อนนัดเรียนภาษาไทยจากวันอังคารนี้เป็นวันพฤหัสบดีได้ไหมคะ เพราะวันอังคารฉันต้องไปต่างจังหวัดกับบริษัท เวลาเหมือนเดิม คือหกโมงเย็นค่ะ\nขอบคุณค่ะ\nแอนนา";
+
+const ROOM = "ให้เช่าห้องพัก ใกล้มหาวิทยาลัย เดินห้านาทีถึงรถไฟฟ้า ในห้องมีแอร์ เตียง และตู้เสื้อผ้า ค่าเช่าเดือนละ 6,500 บาท ไม่รวมค่าน้ำค่าไฟ";
+
+const MARK =
+  "เมื่อวานนี้มาร์คตั้งใจจะไปเที่ยวทะเลที่บางแสนกับเพื่อนคนไทย แต่ตอนเช้าฝนตกหนักมาก เขาเลยเปลี่ยนแผน ไปเดินดูของที่ห้างสรรพสินค้าในกรุงเทพฯ แทน ตอนเย็นฝนหยุดแล้ว เขากับเพื่อนจึงไปกินอาหารทะเลที่ร้านใกล้บ้าน มาร์คบอกว่าแม้จะไม่ได้ไปทะเล แต่ก็เป็นวันที่สนุกมาก";
+
+const text = shared(R_TEXT);
+const readText: Question[] = [
+  ...text(1, NOTE_TON, [
+    ["ใครเขียนข้อความนี้", ["ต้น", "แม่", "เพื่อนของต้น", "พ่อ"], "Nama penulis ada di bawah pesan: ต้น (Ton). Pesan ditujukan kepada แม่ (mae, ibu)."],
+    ["ต้นจะกินข้าวเย็นที่ไหน", ["ที่ร้านกับเพื่อน", "ที่บ้านกับแม่", "ที่โรงเรียน", "ต้นจะไม่กินข้าวเย็น"], "ผมกินที่ร้านกับเพื่อน (phom kin thi ran kap phuean) = saya makan di warung bersama teman. ไม่ต้องรอ (mai tong ro) = tidak usah menunggu."],
+  ]),
+  ...text(1, NIDA, [
+    ["นิดาทำงานอะไร", ["พยาบาล", "หมอ", "ครู", "แม่ค้า"], "พยาบาล (phayaban) = perawat. หมอ (mo) = dokter; ia memang bekerja di rumah sakit, tetapi sebagai perawat."],
+    ["นิดามีพี่น้องกี่คน", ["สองคน", "หนึ่งคน", "สามคน", "ไม่มีพี่น้อง"], "พี่ชายหนึ่งคน (phi chai, kakak laki-laki) dan น้องสาวหนึ่งคน (nong sao, adik perempuan): jumlahnya dua orang."],
+  ]),
+  ...text(2, ANNA, [
+    ["แอนนาเขียนข้อความนี้เพื่ออะไร", ["ขอเปลี่ยนวันเรียน", "ขอยกเลิกการเรียน", "ชวนคุณสมศักดิ์ไปต่างจังหวัด", "ขอเปลี่ยนเวลาเรียนเป็นหกโมงเย็น"], "ขอเลื่อนนัด (kho luean nat) = minta menggeser janji dari Selasa ke Kamis. Jamnya tetap: เวลาเดิม (wela doem) = waktu semula."],
+    ["ทำไมแอนนาเรียนวันอังคารไม่ได้", ["ต้องไปต่างจังหวัดกับบริษัท", "ไม่สบาย", "ต้องทำงานถึงหกโมงเย็น", "ต้องไปเรียนที่อื่น"], "เพราะ (phro) = karena: ต้องไปต่างจังหวัดกับบริษัท (tong pai tang changwat kap borisat) = harus ke luar kota bersama kantor."],
+  ]),
+  ...text(2, ROOM, [
+    ["ข้อใดถูกต้อง", ["ค่าเช่าเดือนละ 6,500 บาท แต่ต้องจ่ายค่าไฟเพิ่ม", "ค่าเช่ารวมค่าน้ำค่าไฟแล้ว", "ห้องอยู่ไกลจากรถไฟฟ้า", "ในห้องไม่มีเฟอร์นิเจอร์"], "ไม่รวมค่าน้ำค่าไฟ (mai ruam kha nam kha fai) = belum termasuk biaya air dan listrik, jadi listrik dibayar terpisah. Stasiun hanya lima menit jalan kaki dan ada ranjang serta lemari."],
+  ]),
+  ...text(3, MARK, [
+    ["ทำไมมาร์คไม่ได้ไปบางแสน", ["ฝนตกหนัก", "เพื่อนไม่ว่าง", "รถเสีย", "ห้างลดราคา"], "ตอนเช้าฝนตกหนักมาก เขาเลยเปลี่ยนแผน (khao loei plian phaen) = pagi hujan deras, maka ia mengubah rencana."],
+    ["ตอนเย็นมาร์คทำอะไร", ["กินอาหารทะเลที่ร้านใกล้บ้าน", "เดินดูของที่ห้างสรรพสินค้า", "เล่นน้ำทะเลที่บางแสน", "นอนพักอยู่ที่บ้าน"], "ตอนเย็น (ton yen) = sore hari: ไปกินอาหารทะเล (pai kin ahan thale) = makan hidangan laut. Ke mal terjadi sebelumnya, menggantikan rencana pagi."],
+    ["มาร์ครู้สึกอย่างไรกับวันนั้น", ["สนุก แม้จะไม่ได้ไปทะเล", "เสียใจมากที่ไม่ได้ไปทะเล", "เบื่อเพราะฝนตกทั้งวัน", "เหนื่อยเพราะเดินทางไกล"], "แม้จะไม่ได้ไปทะเล แต่ก็เป็นวันที่สนุกมาก (mae cha mai dai pai thale tae ko pen wan thi sanuk mak) = walau tidak ke pantai, harinya sangat menyenangkan. Hujan pun berhenti sore hari."],
+  ]),
+];
+
+// ---------- การอ่าน: เติมคำ ----------
+
+const readGap: Question[] = [
+  ...fill(1, [
+    ["ผมมีพี่สาวสอง ___", ["คน", "ตัว", "เล่ม", "อัน"], "คน (khon) adalah kata penggolong untuk manusia. ตัว (tua) untuk hewan atau baju, เล่ม (lem) untuk buku."],
+    ["คุณสบายดี ___ ครับ", ["ไหม", "อะไร", "ที่ไหน", "เท่าไร"], "ไหม (mai) = partikel tanya ya/tidak: คุณสบายดีไหมครับ = apa kabar? อะไร (apa), ที่ไหน (di mana), เท่าไร (berapa) tidak cocok."],
+    ["นิดเป็นผู้หญิง เธอพูดกับครูว่า \"ขอบคุณ ___\"", ["ค่ะ", "ครับ", "คะ", "ไหม"], "Perempuan menutup pernyataan dengan ค่ะ (kha, nada turun). คะ (kha, nada tinggi) dipakai untuk pertanyaan, ครับ (khrap) oleh laki-laki."],
+    ["ฉันดื่มกาแฟวันละสอง ___", ["แก้ว", "ตัว", "คัน", "เล่ม"], "แก้ว (kaeo) = gelas, dipakai untuk menghitung minuman: กาแฟสองแก้ว = dua gelas kopi. คัน (khan) untuk kendaraan."],
+  ]),
+  ...fill(2, [
+    ["เขา ___ มาถึงเลย รอสักครู่นะคะ", ["ยังไม่", "ไม่ได้", "เคย", "แล้ว"], "ยังไม่ (yang mai) = belum: ia belum tiba, jadi diminta menunggu. ไม่ได้ (mai dai) menyangkal kejadian lampau yang sudah selesai, tidak cocok dengan รอสักครู่ (tunggu sebentar)."],
+    ["เมื่อวานฉัน ___ ไปทำงาน เพราะไม่สบาย", ["ไม่ได้", "ยังไม่", "กำลัง", "จะ"], "Untuk kejadian lampau (เมื่อวาน muea wan, kemarin) bentuk negatifnya ไม่ได้ + kata kerja (mai dai pai) = tidak pergi. ยังไม่ (belum) tidak cocok untuk kemarin."],
+    ["พรุ่งนี้คุณว่าง ___ ครับ", ["หรือเปล่า", "อะไร", "ใคร", "ที่ไหน"], "หรือเปล่า (rue plao) = atau tidak, partikel tanya ya/tidak seperti ไหม: besok kamu senggang atau tidak? Kata tanya lain tidak masuk akal dengan ว่าง (wang)."],
+    ["ตอนนี้สองทุ่ม คือเวลา ___", ["20.00 น.", "14.00 น.", "08.00 น.", "02.00 น."], "ทุ่ม (thum) menghitung jam malam mulai 19.00 (หนึ่งทุ่ม). สองทุ่ม (song thum) = 20.00. Pukul 14.00 adalah บ่ายสองโมง (bai song mong)."],
+  ]),
+  ...fill(3, [
+    ["ร่มที่ร้านนี้ราคา ___ ละ 150 บาท", ["คัน", "ตัว", "ใบ", "เล่ม"], "ร่ม (rom, payung) memakai penggolong คัน (khan), sama seperti mobil, karena bergagang: ร่มคันละ 150 บาท."],
+    ["ฉันได้รับจดหมายจากแม่สอง ___", ["ฉบับ", "คัน", "เล่ม", "ตัว"], "ฉบับ (chabap) adalah penggolong untuk surat, koran, dan dokumen. เล่ม (lem) untuk buku, bukan surat."],
+    ["ก: กินข้าว ___ ครับ\nข: ยังค่ะ กำลังจะไปกิน", ["หรือยัง", "ไหม", "หรือเปล่า", "แล้ว"], "…หรือยัง (rue yang) = sudah … belum? dan dijawab ยัง (yang, belum) atau แล้ว (laeo, sudah). Jawaban ยังค่ะ hanya cocok dengan หรือยัง; กินข้าวไหม berarti mengajak makan."],
+    ["ฉันเรียนภาษาไทยมาสองปีแล้ว แต่ ___ พูดไม่ค่อยคล่อง", ["ยัง", "เคย", "จะ", "กำลัง"], "ยัง (yang) + bentuk negatif = masih belum: masih belum begitu lancar (คล่อง khlong) berbicara. เคย (pernah) dan กำลัง (sedang) tidak cocok dengan keadaan yang masih berlangsung ini."],
+  ]),
+];
+
+// ---------- การเขียน: เขียนข้อความสั้น ----------
+
+const LEN: Record<Lv, { minWords: number; maxWords: number; minutes: number }> = {
+  1: { minWords: 15, maxWords: 60, minutes: 10 },
+  2: { minWords: 30, maxWords: 90, minutes: 15 },
+  3: { minWords: 50, maxWords: 130, minutes: 20 },
+};
+
+const write = (level: Lv, prompt: string, checklist: string[], model: string): Question => ({
+  type: "write",
+  task: W_MSG,
+  level,
+  prompt,
+  ...LEN[level],
+  checklist: [...checklist, "Mengakhiri kalimat dengan ครับ/ค่ะ bila sopan diperlukan, dan ejaan aksara Thai (tanda nada, letak vokal) benar."],
+  model,
+});
+
+const writing: Question[] = [
+  write(
+    1,
+    "เขียนข้อความถึงเพื่อน บอกว่าคุณจะไปถึงช้า (Tulis pesan kepada teman: kamu terlambat sekitar 15 menit, sebutkan alasannya, dan minta ia menunggu di depan restoran.)",
+    ["Menyebut terlambat berapa lama (สิบห้านาที).", "Memberi alasan dengan เพราะ atau kalimat sederhana.", "Meminta tolong dengan ช่วย…หน่อยนะ / รอ…ก่อนนะ."],
+    "เมย์ ขอโทษนะ ฉันจะไปถึงช้าประมาณสิบห้านาที เพราะรถติดมาก ช่วยรอฉันที่หน้าร้านอาหารก่อนนะ ขอบคุณมาก",
+  ),
+  write(
+    1,
+    "เขียนเรื่องครอบครัวของคุณ 3–4 ประโยค (Tulis 3 sampai 4 kalimat tentang keluargamu: jumlah anggota, siapa saja, dan pekerjaan mereka.)",
+    ["Menyebut jumlah dengan penggolong คน (สี่คน).", "Memakai kata keluarga: พ่อ แม่ พี่ชาย น้องสาว.", "Memakai เป็น + pekerjaan (พ่อเป็นครู)."],
+    "ครอบครัวของผมมีสี่คน คือพ่อ แม่ น้องสาว และผม พ่อเป็นครู แม่ทำงานที่ธนาคาร น้องสาวยังเป็นนักเรียนอยู่ ผมรักครอบครัวมากครับ",
+  ),
+  write(
+    2,
+    "เขียนข้อความถึงอาจารย์ บอกว่าพรุ่งนี้มาเรียนไม่ได้ (Tulis pesan kepada dosen: besok kamu tidak bisa masuk kelas karena sakit; jelaskan gejalanya dan minta informasi tugas.)",
+    ["Salam pembuka formal (เรียนอาจารย์) dan nama di akhir.", "Memakai ไม่สามารถ…ได้ atau …ไม่ได้ untuk ketidakmampuan.", "Menjelaskan alasan dengan เพราะ.", "Permintaan sopan dengan รบกวน…ด้วยนะคะ/ครับ."],
+    "เรียนอาจารย์ค่ะ พรุ่งนี้ดิฉันไม่สามารถมาเรียนได้ เพราะไม่สบาย มีไข้และปวดหัวตั้งแต่เมื่อวาน ดิฉันจะไปหาหมอตอนเช้า รบกวนอาจารย์ช่วยบอกการบ้านทางอีเมลด้วยนะคะ ขอบคุณมากค่ะ ลินดา",
+  ),
+  write(
+    2,
+    "เขียนข้อความถึงเจ้าของห้องเช่า (Tulis pesan kepada pemilik kamar sewa: AC di kamarmu rusak sejak kemarin malam; minta dikirimkan tukang dan sebutkan kapan kamu ada di kamar.)",
+    ["Menyebut nomor kamar dan masalahnya (แอร์เสีย).", "Menyebut sejak kapan dengan ตั้งแต่.", "Permintaan sopan: รบกวน…ได้ไหมครับ/คะ.", "Menyebut waktu kamu ada di kamar."],
+    "สวัสดีครับ คุณป้า ผมพักอยู่ห้อง 305 ครับ แอร์ในห้องเสียตั้งแต่เมื่อคืน เปิดแล้วไม่เย็นเลย รบกวนช่วยส่งช่างมาซ่อมได้ไหมครับ ผมอยู่ห้องทุกวันหลังห้าโมงเย็น วันเสาร์อยู่ทั้งวันครับ ขอบคุณครับ",
+  ),
+  write(
+    3,
+    "เล่าเรื่องอาหารไทยที่คุณชอบที่สุด (Ceritakan makanan Thai favoritmu: rasanya, kapan pertama kali mencoba, dan bandingkan dengan makanan Indonesia.)",
+    ["Menyebut alasan dengan เพราะ dan kata rasa (เปรี้ยว เผ็ด หวาน เค็ม).", "Menceritakan pengalaman lampau (ครั้งแรก… เมื่อปีที่แล้ว).", "Membandingkan dengan คล้ายกับ, เหมือนกัน, หรือ …มากกว่า.", "Paragraf runtut dengan penutup."],
+    "อาหารไทยที่ฉันชอบที่สุดคือต้มยำกุ้ง เพราะมีรสเปรี้ยว เผ็ด และหอมสมุนไพร ฉันกินครั้งแรกที่กรุงเทพฯ เมื่อปีที่แล้ว ต้มยำกุ้งคล้ายกับอาหารอินโดนีเซียบางอย่าง เพราะใช้ตะไคร้และพริกเหมือนกัน แต่อาหารอินโดนีเซียมักใช้กะทิมากกว่า ตอนนี้ฉันทำต้มยำกุ้งเองที่บ้านได้แล้ว",
+  ),
+  write(
+    3,
+    "เขียนอีเมลถึงโรงแรมเพื่อจองห้องและสอบถามข้อมูล (Tulis email ke hotel: pesan kamar untuk dua orang selama dua malam, lalu tanyakan harga per malam, apakah termasuk sarapan, dan apakah ada antar-jemput dari bandara.)",
+    ["Salam pembuka (เรียนเจ้าหน้าที่…) dan penutup dengan nama.", "Menyebut tanggal dan jumlah malam dengan jelas.", "Tiga pertanyaan: harga (เท่าไร), sarapan (…หรือเปล่า), antar-jemput (…ไหม).", "Memakai อยากทราบว่า… untuk bertanya dengan sopan."],
+    "เรียนเจ้าหน้าที่โรงแรม ผมชื่อบุดีครับ ผมต้องการจองห้องพักสำหรับสองคน วันที่ 10 ถึง 12 ตุลาคม รวมสองคืน อยากทราบว่าห้องราคาคืนละเท่าไร รวมอาหารเช้าหรือเปล่า และโรงแรมมีบริการรถรับส่งจากสนามบินไหม ถ้ามี ค่าบริการเท่าไรครับ ขอบคุณครับ บุดี",
+  ),
+];
+
+// ---------- การพูด ----------
+
+const SEC: Record<Lv, number> = { 1: 30, 2: 45, 3: 60 };
+
+const speak = (task: string, level: Lv, prompt: string, checklist: string[], model: string): Question => ({
+  type: "speak",
+  task,
+  level,
+  prompt,
+  prepSeconds: 15,
+  speakSeconds: SEC[level],
+  checklist: [...checklist, "Memakai ครับ/ค่ะ secara konsisten dan nada kata penting terdengar jelas."],
+  model,
+});
+
+const speakIntro: Question[] = [
+  speak(S_INTRO, 1, "Penguji bertanya: คุณชื่ออะไรครับ มาจากไหน — Sebutkan nama dan asalmu.", ["Memakai ผม/ฉัน + ชื่อ… dengan benar.", "Menyebut negara dan kota asal dengan มาจาก.", "Salam pembuka dan penutup (ยินดีที่ได้รู้จัก)."], "สวัสดีครับ ผมชื่ออารีฟ มาจากประเทศอินโดนีเซีย จากเมืองบันดุงครับ ยินดีที่ได้รู้จักครับ"),
+  speak(S_INTRO, 1, "Penguji bertanya: คุณทำงานอะไร หรือเรียนอะไรคะ — Jawab tentang pekerjaan atau studimu.", ["Memakai เป็น + pekerjaan atau เรียน + bidang.", "Menyebut tempat dengan ที่.", "Satu informasi tambahan (tahun ke berapa, sejak kapan)."], "ฉันเป็นนักศึกษาค่ะ เรียนบริหารธุรกิจที่มหาวิทยาลัยในกรุงเทพฯ ปีนี้เป็นปีที่สองค่ะ"),
+  speak(S_INTRO, 2, "Penguji bertanya: ครอบครัวของคุณมีกี่คน แต่ละคนทำอะไรบ้างครับ — Ceritakan keluargamu.", ["Jumlah anggota dengan penggolong คน.", "Pekerjaan atau kegiatan tiap anggota.", "Menyebut tempat tinggal mereka sekarang."], "ครอบครัวของฉันมีห้าคนค่ะ มีพ่อ แม่ พี่ชาย น้องชาย และฉัน พ่อเป็นวิศวกร แม่เปิดร้านขายขนม พี่ชายทำงานที่จาการ์ตา ส่วนน้องชายยังเรียนมัธยมอยู่ค่ะ ตอนนี้ทุกคนอยู่ที่อินโดนีเซีย มีฉันคนเดียวที่อยู่เมืองไทยค่ะ"),
+  speak(S_INTRO, 2, "Penguji bertanya: คุณมาอยู่เมืองไทยนานเท่าไรแล้ว ชอบอะไรที่เมืองไทยคะ — Jawab lama tinggal dan hal yang kamu sukai.", ["Lama tinggal dengan …มา…แล้ว (มาอยู่ได้หนึ่งปีแล้ว).", "Dua hal yang disukai dengan alasan (เพราะ).", "Kalimat tersambung, bukan kata lepas."], "ผมมาอยู่เมืองไทยได้หนึ่งปีแล้วครับ ผมชอบอาหารไทยมาก โดยเฉพาะผัดกะเพรา และชอบคนไทยเพราะใจดีและยิ้มเก่งครับ แต่ไม่ค่อยชอบรถติดในกรุงเทพฯ ครับ"),
+  speak(S_INTRO, 3, "Penguji bertanya: ทำไมคุณถึงเรียนภาษาไทย แล้วเรียนอย่างไรบ้างครับ — Jelaskan alasan dan caramu belajar.", ["Dua alasan yang jelas (เพราะ…, และ…).", "Cara belajar sehari-hari (ดูละคร, คุยกับเพื่อน).", "Menyebut kesulitan (วรรณยุกต์) dan rencana ke depan (อยากจะ…)."], "ฉันเรียนภาษาไทยเพราะบริษัทของฉันมีลูกค้าคนไทยเยอะค่ะ และฉันอยากคุยกับเพื่อนร่วมงานได้เอง ทุกวันฉันเรียนกับครูหนึ่งชั่วโมง แล้วดูละครไทยที่มีซับไตเติล สิ่งที่ยากที่สุดคือวรรณยุกต์ค่ะ ปีหน้าฉันอยากจะสอบให้ได้ระดับที่สูงขึ้นค่ะ"),
+  speak(S_INTRO, 3, "Penguji bertanya: วันหยุดคุณชอบทำอะไรคะ — Ceritakan hobimu dengan contoh akhir pekan lalu.", ["Menyebut hobi dan seberapa sering (ทุกอาทิตย์, บ่อยๆ).", "Contoh lampau: เมื่อวันเสาร์ที่แล้ว ผม/ฉันได้…", "Perasaan atau alasan (เพราะ…, รู้สึก…)."], "วันหยุดผมชอบปั่นจักรยานครับ เกือบทุกอาทิตย์ผมจะไปปั่นที่สวนลุมพินีตอนเช้า เพราะอากาศไม่ร้อนมาก เมื่อวันเสาร์ที่แล้ว ผมได้ไปปั่นกับเพื่อนคนไทยที่บางกระเจ้า สนุกมากครับ หลังจากนั้นเราก็ไปกินก๋วยเตี๋ยวเรือด้วยกันครับ"),
+];
+
+const speakSituation: Question[] = [
+  speak(S_SIT, 1, "Situasi: kamu di restoran. Pesan satu makanan dan satu minuman, dan minta makanannya tidak pedas.", ["Memakai ขอ… + jumlah + penggolong (จาน, แก้ว, ขวด).", "Menyebut ไม่เผ็ด.", "Kalimat sopan diakhiri ครับ/ค่ะ."], "ขอข้าวผัดกุ้งหนึ่งจานครับ ไม่เผ็ดนะครับ แล้วก็ขอน้ำเปล่าหนึ่งขวดครับ"),
+  speak(S_SIT, 1, "Situasi: kamu di pasar buah. Tanyakan harga jeruk, minta potongan harga, lalu beli dua kilo.", ["Bertanya harga: …กิโลละเท่าไร.", "Menawar: ลดได้ไหม.", "Menyebut jumlah yang dibeli."], "ส้มกิโลละเท่าไรคะ ลดหน่อยได้ไหมคะ ถ้าลดได้ ขอสองกิโลค่ะ"),
+  speak(S_SIT, 2, "Situasi: kamu naik taksi. Sebutkan tujuan, minta sopir menyalakan argo, lalu minta berhenti di depan pintu masuk.", ["Tujuan dengan ไป… ครับ/ค่ะ.", "Permintaan: เปิดมิเตอร์ด้วยนะ.", "Minta berhenti: จอด…ได้เลย."], "ไปสยามพารากอนครับ เปิดมิเตอร์ด้วยนะครับ ถึงแล้ว จอดตรงหน้าทางเข้าได้เลยครับ ขอบคุณครับ"),
+  speak(S_SIT, 2, "Situasi: kamu menelepon klinik gigi untuk membuat janji. Sebutkan nama, masalahmu, dan hari/jam yang kamu inginkan.", ["Membuka percakapan telepon (สวัสดีค่ะ ขอนัด…).", "Menyebut masalah (ปวดฟัน) dan sejak kapan.", "Mengusulkan hari dan jam; bertanya ว่างไหม."], "สวัสดีค่ะ ฉันชื่อเดวีค่ะ อยากนัดหมอฟันค่ะ ฉันปวดฟันมาสองวันแล้ว วันพฤหัสบดีตอนบ่ายสามโมงหมอว่างไหมคะ ถ้าไม่ว่าง วันศุกร์ตอนเช้าก็ได้ค่ะ"),
+  speak(S_SIT, 3, "Situasi: kemarin kamu membeli celana, tetapi ternyata terlalu kecil. Jelaskan masalahnya kepada penjual dan minta tukar dengan ukuran lebih besar.", ["Menceritakan kejadian lampau (เมื่อวาน…ซื้อ…).", "Menjelaskan masalah dengan เล็กเกินไป / ใส่ไม่ได้.", "Meminta dengan sopan: ขอเปลี่ยน…ได้ไหม; menyebut struk (ใบเสร็จ).", "Menanggapi bila ukuran tidak ada (ถ้าไม่มี…)."], "สวัสดีค่ะ เมื่อวานฉันซื้อกางเกงตัวนี้ที่ร้านนี้ค่ะ แต่กลับไปลองที่บ้านแล้วเล็กเกินไป ใส่ไม่ได้ค่ะ ขอเปลี่ยนเป็นไซซ์ใหญ่กว่านี้ได้ไหมคะ นี่ใบเสร็จค่ะ ถ้าไม่มีไซซ์ใหญ่ ขอเปลี่ยนเป็นสีอื่นก็ได้ค่ะ"),
+  speak(S_SIT, 3, "Situasi: kamu tersesat. Tanyakan jalan ke stasiun kereta terdekat kepada orang di jalan, lalu ulangi petunjuknya untuk memastikan.", ["Membuka dengan ขอโทษครับ/ค่ะ.", "Bertanya: …ไปทางไหน / ไกลไหม.", "Mengulangi petunjuk (เดินตรงไป… แล้วเลี้ยว…ใช่ไหม).", "Berterima kasih di akhir."], "ขอโทษครับ สถานีรถไฟฟ้าที่ใกล้ที่สุดไปทางไหนครับ ไกลไหมครับ … เดินตรงไปจนถึงไฟแดง แล้วเลี้ยวขวา สถานีอยู่ทางซ้ายมือ ใช่ไหมครับ ขอบคุณมากครับ"),
+];
+
+export const cuTflBank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
+  bank: [...listenDialog, ...listenAnnounce, ...readSigns, ...readText, ...readGap, ...writing, ...speakIntro, ...speakSituation],
+  taskGroups: [
+    { name: "การฟัง", tasks: [L_DLG, L_ANN] },
+    { name: "การอ่าน", tasks: [R_SIGN, R_TEXT, R_GAP] },
+    { name: "การเขียน", tasks: [W_MSG] },
+    { name: "การพูด", tasks: [S_INTRO, S_SIT] },
+  ],
+  taskAlias: {
+    // Bagian latihan utama (tanpa task): soal pertamanya pengumuman jam buka.
+    "Menyimak dan membaca": L_ANN,
+    การเขียน: W_MSG,
+    การฟัง: L_DLG,
+    "การฟัง: ประกาศ": L_ANN,
+    การอ่าน: R_TEXT,
+    "การอ่าน: ป้าย": R_SIGN,
+    "การอ่าน: ประกาศ": R_SIGN,
+    คำลักษณนาม: R_GAP,
+    ลักษณนาม: R_GAP,
+    ไวยากรณ์: R_GAP,
+    คำศัพท์: R_GAP,
+    ภาษาสุภาพ: R_GAP,
+  },
+};

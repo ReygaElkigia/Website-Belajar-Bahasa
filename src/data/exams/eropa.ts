@@ -39,7 +39,7 @@ export const goethe: Exam = {
       questions: [
         {
           type: "mc",
-          task: "Teil 1",
+          task: "Hören Teil 1",
           audio: "Frau Müller, hier ist die Praxis Doktor Schmidt. Ihr Termin ist am Dienstag um halb zehn.",
           prompt: "Wann ist der Termin?",
           options: ["Dienstag, 9:30 Uhr", "Dienstag, 10:30 Uhr", "Donnerstag, 9:30 Uhr"],

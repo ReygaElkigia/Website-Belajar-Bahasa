@@ -346,14 +346,15 @@ export const cutfl: Exam = {
       questions: [
         {
           type: "mc",
+          task: "ประกาศ",
           audio: "ร้านนี้เปิดทุกวัน ตั้งแต่แปดโมงเช้าถึงสามทุ่ม",
           prompt: "Toko ini tutup pukul berapa?",
           options: ["15.00", "21.00", "09.00", "18.00"],
           answer: 1,
           explain: "สามทุ่ม (sam thum) = pukul 21.00. Malam hari dihitung dengan ทุ่ม mulai pukul 19.00.",
         },
-        { type: "mc", passage: "ห้ามสูบบุหรี่", prompt: "Apa arti tanda ini?", options: ["Dilarang merokok", "Dilarang masuk", "Dilarang parkir", "Dilarang makan"], answer: 0 },
-        { type: "mc", prompt: "ฉันมีแมวสอง ___", options: ["ตัว", "คน", "เล่ม", "คัน"], answer: 0, explain: "ตัว adalah kata penggolong untuk hewan; คน untuk orang, เล่ม untuk buku, คัน untuk kendaraan." },
+        { type: "mc", task: "ป้ายและประกาศ", passage: "ห้ามสูบบุหรี่", prompt: "Apa arti tanda ini?", options: ["Dilarang merokok", "Dilarang masuk", "Dilarang parkir", "Dilarang makan"], answer: 0 },
+        { type: "mc", task: "เติมคำ", prompt: "ฉันมีแมวสอง ___", options: ["ตัว", "คน", "เล่ม", "คัน"], answer: 0, explain: "ตัว adalah kata penggolong untuk hewan; คน untuk orang, เล่ม untuk buku, คัน untuk kendaraan." },
       ],
     },
     {
@@ -402,12 +403,13 @@ export const hindiTest: Exam = {
       instructions: "Jawab setiap soal.",
       minutes: 6,
       questions: [
-        { type: "mc", audio: "मेरा नाम राहुल है। मैं दिल्ली में रहता हूँ। मैं डॉक्टर हूँ।", prompt: "राहुल कहाँ रहता है?", options: ["दिल्ली", "मुंबई", "आगरा", "जकार्ता"], answer: 0 },
-        { type: "mc", audio: "मेरा नाम राहुल है। मैं दिल्ली में रहता हूँ। मैं डॉक्टर हूँ।", prompt: "राहुल क्या काम करता है?", options: ["डॉक्टर", "अध्यापक", "छात्र", "ड्राइवर"], answer: 0 },
-        { type: "mc", prompt: "मैं घर ___ हूँ।", options: ["में", "पर", "से", "को"], answer: 0, explain: "में = di dalam: मैं घर में हूँ (saya di rumah)." },
-        { type: "mc", prompt: "लड़की स्कूल ___ है।", options: ["जाती", "जाता", "जाते", "जाना"], answer: 0, explain: "Subjek perempuan (लड़की) → kata kerja berakhiran -ī: जाती." },
+        { type: "mc", task: "छोटी बातचीत", audio: "मेरा नाम राहुल है। मैं दिल्ली में रहता हूँ। मैं डॉक्टर हूँ।", prompt: "राहुल कहाँ रहता है?", options: ["दिल्ली", "मुंबई", "आगरा", "जकार्ता"], answer: 0 },
+        { type: "mc", task: "छोटी बातचीत", audio: "मेरा नाम राहुल है। मैं दिल्ली में रहता हूँ। मैं डॉक्टर हूँ।", prompt: "राहुल क्या काम करता है?", options: ["डॉक्टर", "अध्यापक", "छात्र", "ड्राइवर"], answer: 0 },
+        { type: "mc", task: "व्याकरण", prompt: "मैं घर ___ हूँ।", options: ["में", "पर", "से", "को"], answer: 0, explain: "में = di dalam: मैं घर में हूँ (saya di rumah)." },
+        { type: "mc", task: "व्याकरण", prompt: "लड़की स्कूल ___ है।", options: ["जाती", "जाता", "जाते", "जाना"], answer: 0, explain: "Subjek perempuan (लड़की) → kata kerja berakhiran -ī: जाती." },
         {
           type: "mc",
+          task: "छोटा पाठ",
           passage: "सीता के परिवार में चार लोग हैं। उसके पिता अध्यापक हैं और उसकी माँ डॉक्टर हैं। उसका एक छोटा भाई है।",
           prompt: "सीता की माँ क्या करती हैं?",
           options: ["वह डॉक्टर हैं।", "वह अध्यापक हैं।", "वह छात्रा हैं।", "वह घर पर रहती हैं।"],

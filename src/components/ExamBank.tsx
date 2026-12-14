@@ -72,7 +72,7 @@ export function ExamBank({ exam, tts, dir }: Props) {
           <span className="bank-head-title">
             <strong lang={tts}>{shortName(t.name, t.group)}</strong>
             <span className="small muted">
-              {t.group} · Soal {view.n + 1} dari {t.questions.length}
+              <bdi lang={tts}>{t.group}</bdi> · Soal {view.n + 1} dari {t.questions.length}
               {t.leveled && (
                 <span className="bank-level" data-level={levelOf(q)}>
                   {LEVELS[levelOf(q)]}
@@ -128,7 +128,7 @@ export function ExamBank({ exam, tts, dir }: Props) {
           <span className="bank-head-title">
             <strong lang={tts}>{shortName(t.name, t.group)}</strong>
             <span className="small muted">
-              {t.group} · {done} dari {t.questions.length} soal dikerjakan
+              <bdi lang={tts}>{t.group}</bdi> · {done} dari {t.questions.length} soal dikerjakan
             </span>
           </span>
         </div>
@@ -179,7 +179,7 @@ export function ExamBank({ exam, tts, dir }: Props) {
     <div ref={top} className="bank" style={{ scrollMarginTop: 80 }}>
       {groups.map((g) => (
         <section key={g.name} className="bank-group">
-          <h3>{g.name}</h3>
+          <h3 lang={g.name === "Lainnya" ? undefined : tts} dir="auto">{g.name}</h3>
           <ul className="bank-tasks">
             {g.tasks.map((t) => {
               const done = doneIn(t.name, t.questions.length);
