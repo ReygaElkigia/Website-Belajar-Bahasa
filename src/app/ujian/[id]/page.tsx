@@ -3,7 +3,7 @@ import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { ExternalLink, Info } from "lucide-react";
 import { getLanguage } from "@/data";
-import { baseExams, examById, exams, questionCount } from "@/data/exams";
+import { examById, exams, isFreeExam, questionCount } from "@/data/exams";
 import { PremiumGate } from "@/components/account/PremiumGate";
 import { ExamParts } from "@/components/ExamParts";
 import { ExamBank } from "@/components/ExamBank";
@@ -95,7 +95,7 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
                 soal yang ingin dikerjakan. Jawaban langsung dinilai, dan soal yang sudah dikerjakan ditandai.
                 {e.bank?.some((q) => q.level) && " Soal di setiap tugas berurutan dari tahap Dasar, Menengah, sampai Mahir."}
               </p>
-              <PremiumGate locked={!baseExams.some((b) => b.id === e.id)} what="bank soal ujian tingkat lanjut ini">
+              <PremiumGate locked={!isFreeExam(e.id)} what="bank soal ujian tingkat lanjut ini">
                 <ExamBank exam={e} tts={l.tts} dir={l.dir} />
               </PremiumGate>
             </section>
@@ -108,7 +108,7 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
               </p>
               <VoiceNotice tts={l.tts} name={l.name} />
               <div className="mt-4">
-                <PremiumGate locked={!baseExams.some((b) => b.id === e.id)} what="latihan ujian tingkat lanjut ini">
+                <PremiumGate locked={!isFreeExam(e.id)} what="latihan ujian tingkat lanjut ini">
                   <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate cbt={{ examName: e.name }} />
                 </PremiumGate>
               </div>

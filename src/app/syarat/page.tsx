@@ -39,8 +39,8 @@ export default function TermsPage() {
       <h2>3. Materi gratis dan Tutur Premium</h2>
       <ul>
         <li>
-          Gratis: unit dan bacaan level A1 dan A2, kamus, latihan kartu hafalan, dan latihan ujian level pertama tiap
-          ujian.
+          Gratis: unit dan bacaan level A1 dan A2, kamus, latihan kartu hafalan, dan latihan ujian sampai
+          setingkat A2 (misalnya JLPT N4, HSK 2, Goethe A2, DELF A2).
         </li>
         <li>Premium: semua unit dan bacaan B1 sampai C2, serta latihan ujian tingkat lanjut.</li>
         <li>
