@@ -159,7 +159,12 @@ export function PathMap({ lang, units, stories }: Props) {
                   const r = results[d.key];
                   const open = openKey === d.key;
                   return (
-                    <li key={d.key} className="path-node-row" style={{ "--off": `${off}px`, zIndex: open ? 30 : undefined } as React.CSSProperties}>
+                    <li
+                      key={d.key}
+                      className="path-node-row"
+                      // Sisi Tuu di HP: berlawanan dengan arah geseran node agar tidak keluar layar.
+                      data-tuu={off > 0 ? "left" : off < 0 ? "right" : undefined}
+                      style={{ "--off": `${off}px`, zIndex: open ? 30 : undefined } as React.CSSProperties}>
                       <div className="path-node-wrap" ref={st === "current" ? currentRef : undefined}>
                         {st === "current" && (
                           <span className="path-tuu" aria-hidden>

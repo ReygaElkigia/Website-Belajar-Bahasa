@@ -4272,8 +4272,28 @@ body:has(.lang-subnav) [id] {
   .path-node-row {
     transform: translateX(calc(var(--off, 0) * 0.7));
   }
+  /* Kartu cerita selebar judulnya: di HP digeser zigzag, ujungnya keluar
+     layar dan membuat seluruh halaman melebar. Taruh di tengah, judul boleh
+     turun baris. */
+  .path-story {
+    max-width: 100%;
+    transform: none;
+  }
+  .path-story > span:last-child {
+    min-width: 0;
+  }
   .path-tuu {
     transform: scale(0.85);
+  }
+  /* Di desktop sisi Tuu mengikuti urutan pelajaran dalam unit; di HP itu bisa
+     searah geseran node dan keluar layar, jadi taruh di sisi yang lapang. */
+  .path-node-row[data-tuu="left"] .path-tuu {
+    left: auto;
+    right: calc(100% + 10px);
+  }
+  .path-node-row[data-tuu="right"] .path-tuu {
+    right: auto;
+    left: calc(100% + 10px);
   }
 }
 
