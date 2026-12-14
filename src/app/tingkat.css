@@ -174,3 +174,224 @@
   gap: 8px;
   align-items: center;
 }
+
+/* ---------- Materi penjelasan di halaman tahap ---------- */
+
+.stage-guide {
+  display: grid;
+  gap: 12px;
+  margin-bottom: var(--s-5);
+  padding: var(--s-5);
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+}
+
+.stage-guide p {
+  margin: 0;
+}
+
+.stage-points {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.stage-tip {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border-radius: var(--r-2);
+  background: color-mix(in srgb, var(--pop) 22%, transparent);
+}
+
+.stage-tip svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.stage-item-more {
+  display: block;
+  min-height: 0;
+}
+
+.stage-item-more > details,
+.stage-more {
+  border: 1px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+}
+
+.stage-item-more summary,
+.stage-more summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.stage-item-more summary::-webkit-details-marker,
+.stage-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.stage-more summary {
+  justify-content: space-between;
+  min-height: 40px;
+  font-weight: 600;
+}
+
+.stage-item-title {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.stage-chev {
+  flex: none;
+  transition: transform 160ms var(--ease);
+}
+
+details[open] > summary .stage-chev {
+  transform: rotate(180deg);
+}
+
+.stage-item-more summary:focus-visible,
+.stage-more summary:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.stage-detail {
+  display: grid;
+  gap: 12px;
+  padding: 4px 14px 14px;
+  border-top: 1px dashed var(--rule);
+  padding-top: 12px;
+}
+
+.stage-detail p {
+  margin: 0;
+}
+
+.stage-detail .btn-row {
+  margin: 0;
+}
+
+.stage-sub {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+}
+
+.stage-vocab {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage-vocab li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.stage-vocab li:last-child {
+  border-bottom: 0;
+}
+
+.stage-phrases li {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) auto;
+}
+
+.stage-vocab .term {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.stage-kanji {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage-kanji li {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 8px 4px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  text-align: center;
+}
+
+.stage-kanji-char {
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.stage-kanji .tiny {
+  overflow-wrap: anywhere;
+}
+
+.stage-table-wrap {
+  overflow-x: auto;
+}
+
+.stage-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.stage-table th,
+.stage-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+.stage-table thead th {
+  font-size: 0.8rem;
+  color: var(--ink-2);
+}
+
+.stage-tips {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+@media (max-width: 640px) {
+  .stage-guide {
+    padding: var(--s-4);
+  }
+  .stage-vocab li,
+  .stage-phrases li {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .stage-vocab li > .small {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .stage-vocab li > button {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
