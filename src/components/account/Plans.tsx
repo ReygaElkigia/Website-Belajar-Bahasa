@@ -9,7 +9,7 @@ import { maoSay } from "@/lib/maoVoice";
 import { LEGAL } from "@/lib/legal";
 import { MaoLive2D } from "@/components/mao/MaoLive2D";
 
-const FREE = ["Unit A1 dan A2 di 12 bahasa", "Kamus, huruf, dan latihan kartu hafalan", "Bacaan A1 dan A2", "Latihan ujian level pertama (JLPT N5, HSK 1, TOPIK I, dan lainnya)"];
+const FREE = ["Unit A1 dan A2 di 12 bahasa", "Kamus, huruf, dan latihan kartu hafalan", "Bacaan A1 dan A2", "Latihan ujian sampai setingkat A2 (JLPT N4, HSK 2, TOPIK I, Goethe A2, dan lainnya)"];
 const PREMIUM = [
   "Semua unit B1 sampai C2",
   "Bacaan B1 sampai C2",

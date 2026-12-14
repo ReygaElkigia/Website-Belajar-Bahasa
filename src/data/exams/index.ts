@@ -107,6 +107,13 @@ export const baseExams: Exam[] = [...inggrisExams, ...inggrisExams2, ...asiaExam
 
 export const exams: Exam[] = [...inggrisExams, ...inggrisExams2, ...withLevels(asiaExams), ...withLevels(eropaExams)];
 
+/** Ujian setingkat A2 yang gratis, di samping ujian level pertama tiap keluarga (baseExams). */
+const FREE_A2 = ["jlpt-n4", "hsk-2", "goethe-a2", "delf-a2", "dele-a2", "trki-tbu", "cils-a2", "cima-a2", "hindi-a2"];
+const FREE_EXAMS = new Set([...baseExams.map((e) => e.id), ...FREE_A2]);
+
+/** Ujian level pertama dan ujian setingkat A2 terbuka untuk semua; level di atasnya termasuk Premium. */
+export const isFreeExam = (id: string) => FREE_EXAMS.has(id);
+
 // Bagian latihan tambahan (minimal 15 soal per ujian).
 const EXTRAS: Record<string, PracticePart[]>[] = [EXTRA_1, EXTRA_2, EXTRA_3, EXTRA_4, EXTRA_5, EXTRA_6, EXTRA_7, EXTRA_8];
 for (const e of exams) for (const x of EXTRAS) if (x[e.id]) e.parts.push(...x[e.id].filter((p) => !e.parts.some((q) => q.id === p.id)));
