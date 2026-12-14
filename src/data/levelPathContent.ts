@@ -7,7 +7,7 @@ import { examById, isFreeExam, questionCount } from "./exams";
 import { kanjiIndex } from "./kanji";
 import { LEVEL_INFO } from "./kanji/meta";
 import { stagesFor, type LevelStage } from "./levelPaths";
-import type { StageData } from "@/components/path/StageSteps";
+import type { StageData } from "@/lib/stageProgress";
 
 export function stageContent(l: Language, stage: LevelStage): StageData {
   const lv = new Set<string>(stage.cefr);

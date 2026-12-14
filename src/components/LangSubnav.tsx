@@ -3,10 +3,11 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { BookOpenText, Briefcase, Brush, ChevronLeft, ChevronRight, PenLine, Clapperboard, Compass, Gamepad2, ListOrdered, MessageSquareQuote, Puzzle, Route, Target, Type } from "lucide-react";
+import { BookOpenText, ChevronLeft, ChevronRight, Library, Route } from "lucide-react";
 import { unitsFor } from "@/data/curriculum";
 import { stagesFor } from "@/data/levelPaths";
 import { PASS, useProgress } from "@/lib/progress";
+import { useActiveStage } from "@/lib/stageChoice";
 import { preloadReadings, speak } from "@/lib/speech";
 import type { LangMeta } from "@/lib/currentLang";
 import { Flag } from "@/components/Flag";
@@ -45,20 +46,20 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
   }, [measure]);
   const nudge = (dir: 1 | -1) => scroller.current?.scrollBy({ left: dir * Math.max(160, (scroller.current?.clientWidth ?? 0) * 0.6), behavior: "smooth" });
 
-  const items = [
-    { href: `${base}jalur/`, label: "Jalur", icon: Route, on: rest === "jalur" || rest === "pelajaran" },
-    ...(stagesFor(lang.slug).length ? [{ href: `${base}tingkat/`, label: "Per tingkat", icon: Target, on: rest === "tingkat" || rest.startsWith("tingkat/") }] : []),
-    { href: base, label: "Tentang", icon: Compass, on: rest === "" },
-    { href: `${base}huruf/`, label: "Huruf", icon: Type, on: rest === "huruf" || rest.startsWith("huruf/") },
-    ...(lang.slug === "jepang" ? [{ href: `${base}kanji/`, label: "Kanji", icon: Brush, on: rest === "kanji" || rest.startsWith("kanji/") }] : []),
-    { href: `${base}${units[0].id}/`, label: "Unit", icon: ListOrdered, on: unitIdx >= 0 },
-    { href: `${base}tata-bahasa/`, label: "Tata bahasa", icon: Puzzle, on: rest === "tata-bahasa" || rest.startsWith("tata-bahasa/") },
-    { href: `${base}bacaan/`, label: "Bacaan", icon: BookOpenText, on: rest === "bacaan" },
-    { href: `${base}kalimat/`, label: "Kalimat", icon: MessageSquareQuote, on: rest === "kalimat" },
-    { href: `${base}game/`, label: "Game", icon: Gamepad2, on: rest === "game" },
-    { href: `${base}menulis/`, label: "Menulis", icon: PenLine, on: rest === "menulis" },
-    { href: `${base}kerja/`, label: "Kerja", icon: Briefcase, on: rest === "kerja" },
-    { href: `${base}tonton/`, label: "Tonton", icon: Clapperboard, on: rest === "tonton" },
+  // Tiga pintu saja: belajar berurutan (Jalur), membaca (Buku pelajaran), dan rujukan (Pustaka).
+  // Huruf, Ujian, dan Mini game sudah ada di menu utama, jadi tidak diulang di sini.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const stages = stagesFor(lang.slug);
+  const { stage } = useActiveStage(lang.slug, units, stages, progress, mounted);
+  const first = rest.split("/")[0];
+  const LIBRARY = ["", "pustaka", "huruf", "kanji", "tata-bahasa", "bacaan", "kalimat", "menulis", "kerja", "tonton"];
+  const items: { href: string; label: string; short?: string; icon: typeof Route; on: boolean }[] = [
+    { href: `${base}jalur/`, label: "Jalur", icon: Route, on: first === "jalur" || first === "pelajaran" || first === "penempatan" || unitIdx >= 0 },
+    ...(stages.length
+      ? [{ href: stage ? `${base}tingkat/${stage.id}/` : `${base}tingkat/`, label: "Buku pelajaran", short: "Buku", icon: BookOpenText, on: first === "tingkat" }]
+      : []),
+    { href: `${base}pustaka/`, label: "Pustaka", icon: Library, on: LIBRARY.includes(first) },
   ];
 
   // Geser tab aktif ke tengah pada layar sempit.
@@ -85,11 +86,17 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
             </button>
           )}
           <div className="lang-subnav-tabs" ref={scroller} onScroll={measure}>
-            {items.map(({ href, label, icon: Icon, on }) => (
+            {items.map(({ href, label, short, icon: Icon, on }) => (
               <Link key={label} href={href} aria-current={on ? "page" : undefined}>
                 <Icon size={16} strokeWidth={2} aria-hidden />
-                {label}
-                {label === "Unit" && unitIdx >= 0 && <span className="lang-subnav-count">{unitIdx + 1}/{units.length}</span>}
+                {short ? (
+                  <>
+                    <span className="lang-subnav-long">{label}</span>
+                    <span className="lang-subnav-short">{short}</span>
+                  </>
+                ) : (
+                  label
+                )}
               </Link>
             ))}
           </div>

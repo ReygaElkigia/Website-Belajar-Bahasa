@@ -57,139 +57,7 @@
   min-width: 80px;
 }
 
-.stage-summary {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-  padding: var(--s-4);
-  border: 1px solid var(--rule);
-  border-radius: var(--r-2);
-  background: var(--sheet);
-}
-
-.stage-summary .bar {
-  flex: 1 1 160px;
-}
-
-.stage-steps {
-  display: grid;
-  gap: var(--s-5);
-  margin: var(--s-5) 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.stage-step {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 14px;
-}
-
-.stage-body {
-  display: grid;
-  gap: 10px;
-  min-width: 0;
-}
-
-.stage-body > .btn {
-  justify-self: start;
-}
-
-.stage-title {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 2px 0 0;
-  font-size: 1.1rem;
-}
-
-.stage-body p {
-  margin: 0;
-}
-
-.stage-items {
-  display: grid;
-  gap: 6px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.stage-item {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 36px;
-}
-
-.stage-item a {
-  flex: 1;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.stage-check {
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  width: 20px;
-  height: 20px;
-  border: 2px solid var(--rule);
-  border-radius: 6px;
-}
-
-.stage-item[data-done] .stage-check {
-  border-color: var(--pen);
-  background: var(--pen);
-  color: #fff;
-}
-
-.stage-exam {
-  display: grid;
-  gap: 4px;
-  padding: 10px 12px;
-  border: 1px solid var(--rule);
-  border-radius: var(--r-2);
-  background: var(--sheet);
-}
-
-.stage-exam-name {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 700;
-}
-
-.stage-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.stage-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-}
-
 /* ---------- Materi penjelasan di halaman tahap ---------- */
-
-.stage-guide {
-  display: grid;
-  gap: 12px;
-  margin-bottom: var(--s-5);
-  padding: var(--s-5);
-  border: 2px solid var(--stroke);
-  border-radius: var(--r-2);
-  background: var(--sheet);
-}
-
-.stage-guide p {
-  margin: 0;
-}
 
 .stage-points {
   display: grid;
@@ -210,113 +78,6 @@
 .stage-tip svg {
   flex: none;
   margin-top: 2px;
-}
-
-.stage-item-more {
-  display: block;
-  min-height: 0;
-}
-
-.stage-item-more > details,
-.stage-more {
-  border: 1px solid var(--rule);
-  border-radius: var(--r-2);
-  background: var(--sheet);
-}
-
-.stage-item-more summary,
-.stage-more summary {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 6px 12px;
-  cursor: pointer;
-  list-style: none;
-}
-
-.stage-item-more summary::-webkit-details-marker,
-.stage-more summary::-webkit-details-marker {
-  display: none;
-}
-
-.stage-more summary {
-  justify-content: space-between;
-  min-height: 40px;
-  font-weight: 600;
-}
-
-.stage-item-title {
-  flex: 1;
-  min-width: 0;
-  font-weight: 600;
-  overflow-wrap: anywhere;
-}
-
-.stage-chev {
-  flex: none;
-  transition: transform 160ms var(--ease);
-}
-
-details[open] > summary .stage-chev {
-  transform: rotate(180deg);
-}
-
-.stage-item-more summary:focus-visible,
-.stage-more summary:focus-visible {
-  outline: 3px solid var(--pen);
-  outline-offset: 2px;
-}
-
-.stage-detail {
-  display: grid;
-  gap: 12px;
-  padding: 4px 14px 14px;
-  border-top: 1px dashed var(--rule);
-  padding-top: 12px;
-}
-
-.stage-detail p {
-  margin: 0;
-}
-
-.stage-detail .btn-row {
-  margin: 0;
-}
-
-.stage-sub {
-  margin: 4px 0 0;
-  font-size: 0.95rem;
-}
-
-.stage-vocab {
-  display: grid;
-  gap: 6px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.stage-vocab li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.stage-vocab li:last-child {
-  border-bottom: 0;
-}
-
-.stage-phrases li {
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) auto;
-}
-
-.stage-vocab .term {
-  min-width: 0;
-  overflow-wrap: anywhere;
 }
 
 .stage-kanji {
@@ -378,20 +139,448 @@ details[open] > summary .stage-chev {
   padding-left: 1.25em;
 }
 
+/* ---------- Pilihan tingkat kemampuan di Jalur ---------- */
+
+.path-level {
+  display: grid;
+  gap: 10px;
+  margin-bottom: var(--s-5);
+  padding: var(--s-4);
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+}
+
+.path-level-title {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.path-level-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.path-level-chip {
+  display: grid;
+  justify-items: center;
+  gap: 0;
+  min-width: 64px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 2px solid var(--rule);
+  border-radius: 999px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.15;
+  cursor: pointer;
+}
+
+.path-level-chip .tiny {
+  color: var(--ink-2);
+}
+
+.path-level-chip:hover {
+  border-color: var(--stroke);
+}
+
+.path-level-chip[aria-pressed="true"] {
+  border-color: var(--stroke);
+  background: var(--pen);
+  color: #fff;
+}
+
+.path-level-chip[aria-pressed="true"] .tiny {
+  color: #fff;
+}
+
+.path-level-chip:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.path-level-goal {
+  margin: 0;
+}
+
+.path-level-book {
+  justify-self: start;
+}
+
+.path-end .btn {
+  margin-top: 4px;
+}
+
+/* ---------- Buku pelajaran per tingkat ---------- */
+
+.book {
+  display: grid;
+  gap: var(--s-5);
+  scroll-margin-top: 140px;
+}
+
+.book-bar {
+  position: sticky;
+  top: 124px;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+}
+
+.book-toc {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.book-toc select {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  text-overflow: ellipsis;
+}
+
+.book-count {
+  white-space: nowrap;
+}
+
+.book-progress {
+  display: block;
+  grid-column: 1 / -1;
+}
+
+.book-page {
+  display: grid;
+  gap: var(--s-4);
+  padding: var(--s-5);
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  min-width: 0;
+}
+
+.book-page[hidden] {
+  display: none;
+}
+
+.book-head {
+  display: grid;
+  gap: 4px;
+  padding-bottom: var(--s-3);
+  border-bottom: 2px dashed var(--rule);
+}
+
+.book-kicker {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink-2);
+  letter-spacing: 0.02em;
+}
+
+.book-head h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.book-done {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--pen);
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.book-body {
+  display: grid;
+  gap: var(--s-4);
+  min-width: 0;
+}
+
+.book-body > h3,
+.book-body h3 {
+  margin: var(--s-3) 0 0;
+  font-size: 1.15rem;
+}
+
+.book-body p {
+  margin: 0;
+}
+
+.book-lead {
+  font-size: 1.05rem;
+}
+
+.book-grammar-list {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.book-grammar {
+  display: grid;
+  gap: 10px;
+}
+
+.book-grammar h4,
+.book-reading h4,
+.book-exam h4 {
+  margin: 0;
+}
+
+.book-grammar > .btn {
+  justify-self: start;
+}
+
+.book-reading,
+.book-exam {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.book-exam h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.book-glyphs {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.book-practice {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: var(--s-4);
+  border-radius: var(--r-2);
+  background: color-mix(in srgb, var(--pop) 22%, transparent);
+}
+
+.book-practice svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.book-practice > div {
+  display: grid;
+  gap: 6px;
+}
+
+.book-practice .btn-row {
+  margin: 4px 0 0;
+}
+
+.book-contents h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.book-contents ol {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.book-contents button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.book-contents button:hover {
+  border-color: var(--stroke);
+}
+
+.book-contents button:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.book-contents button > span:nth-child(2) {
+  display: grid;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.book-contents-check {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--rule);
+  border-radius: 6px;
+}
+
+.book-contents button[data-done] .book-contents-check {
+  border-color: var(--pen);
+  background: var(--pen);
+  color: #fff;
+}
+
+.book-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.book-pager .btn {
+  min-height: 52px;
+  max-width: 48%;
+}
+
+.book-pager-text {
+  display: grid;
+  min-width: 0;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.book-pager-text > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 @media (max-width: 640px) {
-  .stage-guide {
+  .book-page {
     padding: var(--s-4);
   }
-  .stage-vocab li,
-  .stage-phrases li {
-    grid-template-columns: minmax(0, 1fr) auto;
+  .book-pager .btn {
+    max-width: none;
+    flex: 1;
   }
-  .stage-vocab li > .small {
-    grid-column: 1;
-    grid-row: 2;
+  .book-pager > span:empty {
+    display: none;
   }
-  .stage-vocab li > button {
-    grid-column: 2;
-    grid-row: 1 / span 2;
+}
+
+/* HP dan tablet: header dan subnav menyingkir saat menggulir ke bawah, bilah buku ikut naik. */
+@media (max-width: 859px) {
+  .book-bar {
+    top: 120px;
+    transition: transform 220ms var(--ease);
+  }
+  html[data-scroll-dir="down"] .book-bar {
+    transform: translateY(-60px);
+  }
+}
+
+/* ---------- Pustaka bahasa ---------- */
+
+.library {
+  display: grid;
+  gap: var(--s-6, 40px);
+  max-width: 960px;
+}
+
+.library-group h2 {
+  margin: 0 0 var(--s-3);
+  font-size: 1.2rem;
+}
+
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.library-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  height: 100%;
+  min-height: 72px;
+  padding: 14px;
+  border: 2px solid var(--stroke);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--hard-sm);
+  transition: box-shadow 160ms var(--ease), translate 160ms var(--ease);
+}
+
+.library-card:hover {
+  color: var(--ink);
+  translate: -2px -2px;
+  box-shadow: var(--hard);
+}
+
+.library-card:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.library-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background: var(--pop);
+  color: #1b1f3b;
+}
+
+.library-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+/* Menu bahasa: label pendek di layar sempit agar ketiga tab muat tanpa digeser. */
+.lang-subnav-short {
+  display: none;
+}
+
+@media (max-width: 479px) {
+  .lang-subnav-long {
+    display: none;
+  }
+  .lang-subnav-short {
+    display: inline;
   }
 }

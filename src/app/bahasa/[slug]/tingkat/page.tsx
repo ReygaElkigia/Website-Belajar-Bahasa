@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   const labels = stagesFor(slug).map((s) => s.label);
   return {
-    title: `Jalur belajar bahasa ${l.name} per tingkat`,
+    title: `Buku pelajaran bahasa ${l.name} per tingkat`,
     description: `Belajar bahasa ${l.name} bertahap dengan target yang jelas: ${labels.join(", ")}. Setiap tahap berisi unit, tata bahasa, bacaan, dan latihan ujian.`,
   };
 }
@@ -53,12 +53,11 @@ export default async function LevelPathsPage({ params }: { params: Promise<{ slu
             <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/jalur/`}>{l.name}</Link>
             <span aria-hidden>/</span>
-            <span aria-current="page">Per tingkat</span>
+            <span aria-current="page">Buku pelajaran</span>
           </nav>
-          <h1>Belajar {l.name} per tingkat</h1>
+          <h1>Buku pelajaran bahasa {l.name}</h1>
           <p className="lead">
-            Pilih target, lalu ikuti langkahnya satu per satu: unit pelajaran, tata bahasa, bacaan, dan latihan ujian. Kesetaraan dengan level
-            CEFR adalah perkiraan.
+            Satu buku untuk setiap tingkat kemampuan. Setiap buku dibaca bab demi bab di satu halaman: kosakata, frasa, tata bahasa, bacaan, dan persiapan ujian. Kesetaraan dengan level CEFR adalah perkiraan.
           </p>
           <p className="small">
             Belum tahu levelmu? <Link href={`/bahasa/${l.slug}/penempatan/`}>Ikuti tes penempatan</Link>.

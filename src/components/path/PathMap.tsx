@@ -3,13 +3,14 @@
 import Link from "@/components/Link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, BookOpenText, Check, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, RotateCcw, Timer, Trophy, Type, Volume2, VolumeX } from "lucide-react";
+import { BookOpen, BookOpenText, Check, ChevronRight, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, RotateCcw, Timer, Trophy, Type, Volume2, VolumeX } from "lucide-react";
 import { fmtDuration, heartsNow, MAX_HEARTS, mistakeIds, PASS, setPlacement, setRelaxed, streak, today, useProgress } from "@/lib/progress";
 import { lessonDefs, type LessonDef } from "@/lib/lessons";
 import { sfxOn, setSfx } from "@/lib/sfx";
 import { TuuSprite } from "../companion/TuuSprite";
 import { Flag } from "@/components/Flag";
 import { UnitIcon } from "@/components/UnitIcon";
+import { unitsOfStage, useActiveStage, type StageLite } from "@/lib/stageChoice";
 
 interface UnitInfo {
   id: string;
@@ -23,6 +24,8 @@ interface Props {
   units: UnitInfo[];
   /** Cerita bacaan yang disisipkan setelah unit tertentu (indeks unit). */
   stories: { after: number; id: string; title: string; level: string; dialog?: boolean }[];
+  /** Tingkat kemampuan yang bisa dipilih, mis. JLPT N5 sampai N1. Kosong: tampilkan semua unit. */
+  stages?: StageLite[];
 }
 
 type NodeState = "done" | "current" | "open" | "locked";
@@ -39,7 +42,7 @@ function fmt(ms: number) {
  * berurutan, ditandai bintang sesuai akurasi. Tuu menunggu di pelajaran
  * berikutnya.
  */
-export function PathMap({ lang, units, stories }: Props) {
+export function PathMap({ lang, units, stories, stages = [] }: Props) {
   const p = useProgress();
   const params = useSearchParams();
   const router = useRouter();
@@ -50,6 +53,11 @@ export function PathMap({ lang, units, stories }: Props) {
   const [mounted, setMounted] = useState(false);
   const currentRef = useRef<HTMLDivElement>(null);
   const results = p.path[lang.slug] ?? {};
+  const { stage, setStage } = useActiveStage(lang.slug, units, stages, p, mounted);
+  const stageIdx = stages.findIndex((s) => s.id === stage?.id);
+  const nextStage = stageIdx >= 0 ? stages[stageIdx + 1] : undefined;
+  // Hanya unit di tingkat yang dipilih; nomor unit tetap mengikuti jalur lengkap.
+  const shown = useMemo(() => unitsOfStage(units, stage), [units, stage]);
 
   useEffect(() => {
     setMounted(true);
@@ -58,7 +66,7 @@ export function PathMap({ lang, units, stories }: Props) {
     return () => window.clearInterval(t);
   }, []);
 
-  const flat = useMemo(() => units.flatMap((u) => lessonDefs(u.id).map((d) => ({ unit: u, def: d }))), [units]);
+  const flat = useMemo(() => shown.flatMap(({ u }) => lessonDefs(u.id).map((d) => ({ unit: u, def: d }))), [shown]);
   // Hasil tes penempatan: jalur dimulai dari unit itu, unit sebelumnya tetap terbuka untuk diulang.
   const placedUnit = mounted ? p.placed?.[lang.slug] : undefined;
   const startIdx = Math.max(0, placedUnit ? flat.findIndex((f) => f.unit.id === placedUnit) : 0);
@@ -108,7 +116,7 @@ export function PathMap({ lang, units, stories }: Props) {
   const doneCount = Object.keys(results).length;
   const totalCount = flat.length;
   const mistakes = mistakeIds(p, lang.slug).length;
-  const unitsPassed = units.filter((u) => (p.done[lang.slug]?.[u.id] ?? 0) >= PASS).length;
+  const unitsPassed = shown.filter(({ u }) => (p.done[lang.slug]?.[u.id] ?? 0) >= PASS).length;
 
   const icon = (d: LessonDef, st: NodeState) => {
     if (st === "locked") return <Lock size={26} strokeWidth={2.4} />;
@@ -123,15 +131,39 @@ export function PathMap({ lang, units, stories }: Props) {
   return (
     <div className="path-layout">
       <div className="path-col">
-        <Link href={`/bahasa/${lang.slug}/huruf/`} className="path-banner path-banner-intro">
-          <Type size={22} aria-hidden />
-          <span>
-            <strong>Mulai dari huruf</strong>
-            <span className="small">Kenali aksara dan bunyinya sebelum unit pertama.</span>
-          </span>
-        </Link>
+        {stages.length > 1 && stage ? (
+          <section className="path-level" aria-labelledby="path-level-title">
+            <h2 id="path-level-title" className="path-level-title">
+              Tingkat kemampuan
+            </h2>
+            <div className="path-level-chips" role="group" aria-label="Pilih tingkat kemampuan">
+              {stages.map((s) => (
+                <button key={s.id} type="button" className="path-level-chip" aria-pressed={s.id === stage.id} onClick={() => setStage(s.id)}>
+                  <strong>{s.label}</strong>
+                  <span className="tiny">{s.cefr.join("–")}</span>
+                </button>
+              ))}
+            </div>
+            <p className="small path-level-goal">
+              <strong>Target {stage.label}:</strong> {stage.goal}
+            </p>
+            <Link className="btn btn-sm path-level-book" href={`/bahasa/${lang.slug}/tingkat/${stage.id}/`}>
+              <BookOpenText size={16} aria-hidden /> Baca buku pelajaran {stage.label}
+            </Link>
+          </section>
+        ) : null}
 
-        {units.map((u, ui) => {
+        {stageIdx <= 0 ? (
+          <Link href={`/bahasa/${lang.slug}/huruf/`} className="path-banner path-banner-intro">
+            <Type size={22} aria-hidden />
+            <span>
+              <strong>Mulai dari huruf</strong>
+              <span className="small">Kenali aksara dan bunyinya sebelum unit pertama.</span>
+            </span>
+          </Link>
+        ) : null}
+
+        {shown.map(({ u, index: ui }) => {
           const defs = lessonDefs(u.id);
           const unitStories = stories.filter((s) => s.after === ui);
           const unitDone = (p.done[lang.slug]?.[u.id] ?? 0) >= PASS;
@@ -242,11 +274,31 @@ export function PathMap({ lang, units, stories }: Props) {
         })}
         <div className="path-end">
           <TuuSprite mood="proud" size={110} />
-          <p>
-            <strong>Garis akhir jalur bahasa {lang.name}.</strong>
-            <br />
-            <span className="small muted">Lanjutkan dengan latihan ujian resmi dan menonton klip asli.</span>
-          </p>
+          {nextStage && stage ? (
+            <>
+              <p>
+                <strong>Akhir tingkat {stage.label}.</strong>
+                <br />
+                <span className="small muted">Sudah siap? Naik ke tingkat berikutnya, atau uji diri lewat latihan ujian.</span>
+              </p>
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={() => {
+                  setStage(nextStage.id);
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }}
+              >
+                Lanjut ke {nextStage.label} <ChevronRight size={18} aria-hidden />
+              </button>
+            </>
+          ) : (
+            <p>
+              <strong>Garis akhir jalur bahasa {lang.name}.</strong>
+              <br />
+              <span className="small muted">Lanjutkan dengan latihan ujian resmi dan menonton klip asli.</span>
+            </p>
+          )}
         </div>
       </div>
 
