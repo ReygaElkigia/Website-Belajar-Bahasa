@@ -21,6 +21,14 @@ import { trkiTeuBank } from "./bank/trki-teu";
 import { toaflBank } from "./bank/toafl";
 import { cuTflBank } from "./bank/cu-tfl";
 import { hindiA1Bank } from "./bank/hindi-a1";
+import { jlptN3Bank } from "./bank/jlpt-n3";
+import { topik2Bank } from "./bank/topik-2";
+import { hsk3Bank } from "./bank/hsk-3";
+import { goetheA2Bank } from "./bank/goethe-a2";
+import { delfA2Bank } from "./bank/delf-a2";
+import { deleA2Bank } from "./bank/dele-a2";
+import { cilsA2Bank } from "./bank/cils-a2";
+import { trkiTbuBank } from "./bank/trki-tbu";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
@@ -85,7 +93,15 @@ const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = {
   "trki-teu": trkiTeuBank,
   toafl: toaflBank,
   "cu-tfl": cuTflBank,
-  "hindi-a1": hindiA1Bank };
+  "hindi-a1": hindiA1Bank,
+  "jlpt-n3": jlptN3Bank,
+  "topik-2": topik2Bank,
+  "hsk-3": hsk3Bank,
+  "goethe-a2": goetheA2Bank,
+  "delf-a2": delfA2Bank,
+  "dele-a2": deleA2Bank,
+  "cils-a2": cilsA2Bank,
+  "trki-tbu": trkiTbuBank };
 for (const e of exams) if (BANKS[e.id]) Object.assign(e, BANKS[e.id]);
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));
