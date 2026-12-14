@@ -4,6 +4,7 @@ import { unitsFor } from "@/data/curriculum";
 import { exams } from "@/data/exams";
 import { mediaFor } from "@/data/media";
 import { KANJI_LEVELS } from "@/data/kanji/meta";
+import { stagesFor } from "@/data/levelPaths";
 import { siteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -32,6 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     out.push(page(b, 0.9), page(`${b}jalur/`, 0.8), page(`${b}huruf/`, 0.7), page(`${b}tata-bahasa/`, 0.7), page(`${b}bacaan/`, 0.7), page(`${b}menulis/`, 0.6), page(`${b}kerja/`, 0.6), page(`${b}penempatan/`, 0.6), page(`${b}game/`, 0.6));
     if (mediaFor(l.slug)) out.push(page(`${b}tonton/`, 0.6));
     if (["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"].includes(l.slug)) out.push(page(`${b}huruf/tulis/`, 0.6));
+    const stages = stagesFor(l.slug);
+    if (stages.length) out.push(page(`${b}tingkat/`, 0.7), ...stages.map((st) => page(`${b}tingkat/${st.id}/`, 0.6)));
     for (const u of unitsFor(l.slug)) out.push(page(`${b}${u.id}/`, 0.5));
   }
   out.push(page("bahasa/jepang/kanji/", 0.7), ...KANJI_LEVELS.map((lv) => page(`bahasa/jepang/kanji/${lv}/`, 0.6)));

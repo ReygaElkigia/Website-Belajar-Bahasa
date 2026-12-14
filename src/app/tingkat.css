@@ -1,0 +1,176 @@
+/* ---------- Jalur per tingkat ---------- */
+
+.stage-list {
+  display: grid;
+  gap: var(--s-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage-card h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.stage-card-head {
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.stage-card[data-current] {
+  border-color: var(--pen);
+  box-shadow: 0 0 0 2px var(--pen);
+}
+
+.stage-here {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--pen);
+  color: #fff;
+  font-weight: 700;
+}
+
+.stage-num {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--pop);
+  color: #1b1f3b;
+  font: 800 14px/1 var(--font-display);
+}
+
+.stage-meter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stage-meter .bar {
+  display: block;
+  flex: 1;
+  min-width: 80px;
+}
+
+.stage-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: var(--s-4);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+}
+
+.stage-summary .bar {
+  flex: 1 1 160px;
+}
+
+.stage-steps {
+  display: grid;
+  gap: var(--s-5);
+  margin: var(--s-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage-step {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px;
+}
+
+.stage-body {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.stage-body > .btn {
+  justify-self: start;
+}
+
+.stage-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 2px 0 0;
+  font-size: 1.1rem;
+}
+
+.stage-body p {
+  margin: 0;
+}
+
+.stage-items {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+}
+
+.stage-item a {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.stage-check {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--rule);
+  border-radius: 6px;
+}
+
+.stage-item[data-done] .stage-check {
+  border-color: var(--pen);
+  background: var(--pen);
+  color: #fff;
+}
+
+.stage-exam {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+}
+
+.stage-exam-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+}
+
+.stage-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.stage-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
