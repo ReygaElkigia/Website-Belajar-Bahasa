@@ -69,7 +69,7 @@ export const hsk2: Exam = {
       minutes: 5,
       questions: [
         mc({ task: "选词填空", prompt: "这个西瓜（　）甜啊！", opts: ["真", "再", "已经", "一起"], explain: "真 + kata sifat + 啊 = sungguh ...!" }),
-        tf({ task: "判断对错", passage: "我下午三点要去机场接妹妹，现在已经两点了，我得走了。", prompt: "Pernyataan: ★ 现在是三点。", ok: false, explain: "Sekarang jam dua; jam tiga adalah waktu menjemput." }),
+        tf({ task: "阅读: 判断对错", passage: "我下午三点要去机场接妹妹，现在已经两点了，我得走了。", prompt: "Pernyataan: ★ 现在是三点。", ok: false, explain: "Sekarang jam dua; jam tiga adalah waktu menjemput." }),
         mc({ task: "句子匹配", prompt: "你什么时候回来？", opts: ["下个星期二。", "我在火车站。", "因为我生病了。", "是我哥哥。"] }),
       ],
     },
@@ -524,7 +524,7 @@ hsk2.parts.push({
     mc({ task: "对话理解", audio: "男：这儿离火车站远吗？女：不远，走路十分钟就到了。", prompt: "从这儿到火车站要多长时间？", opts: ["十分钟", "一个小时", "两分钟"] }),
     mc({ task: "选词填空", prompt: "他（　）在打电话，你等一下吧。", opts: ["正", "也", "再", "很"], explain: "正在 = sedang." }),
     mc({ task: "选词填空", prompt: "外面下雨了，你（　）带伞吧。", opts: ["最好", "已经", "一起", "非常"] }),
-    tf({ task: "判断对错", passage: "我今天起床晚了，没吃早饭就去公司了，现在很饿。", prompt: "Pernyataan: ★ 他吃了早饭。", ok: false }),
+    tf({ task: "阅读: 判断对错", passage: "我今天起床晚了，没吃早饭就去公司了，现在很饿。", prompt: "Pernyataan: ★ 他吃了早饭。", ok: false }),
     mc({ task: "句子匹配", prompt: "你为什么不去看电影？", opts: ["因为明天有考试。", "电影很好看。", "下午三点。", "我和朋友去。"] }),
   ],
 });

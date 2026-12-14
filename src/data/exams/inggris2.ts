@@ -245,7 +245,7 @@ export const toeic: Exam = {
   ],
   official: { label: "ets.org/toeic", url: "https://www.ets.org/toeic/about/listening-reading.html" },
   sources: [{ label: "ETS: About the TOEIC Listening and Reading Test", url: "https://www.ets.org/toeic/about/listening-reading.html" }],
-  note: "Part 1 (Photographs) memakai foto, jadi belum tersedia di latihan ini.",
+  note: "Part 1 (Photographs) memakai foto. Di latihan per bagian belum ada; di Bank soal, fotonya diganti uraian teks.",
   parts: [
     {
       id: "listening",
