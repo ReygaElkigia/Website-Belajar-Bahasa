@@ -584,3 +584,49 @@
     display: inline;
   }
 }
+
+/* ---------- Jalur: pelajaran huruf dan kanji ---------- */
+
+.path-node-glyph {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.path-node-glyph:lang(ar),
+.path-node-glyph:lang(hi),
+.path-node-glyph:lang(th) {
+  font-size: 26px;
+}
+
+.path-banner-glyph {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.path-track .path-banner {
+  background: color-mix(in srgb, var(--pen) 82%, #1b1f3b);
+}
+
+/* Kartu latihan (bacaan, tata bahasa) tidak boleh melebarkan kolom Jalur di layar sempit. */
+.path-col {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.path-story {
+  max-width: 100%;
+}
+
+.path-story > span:last-child {
+  min-width: 0;
+}
+
+.path-story strong {
+  overflow-wrap: anywhere;
+}
+
+.path-grammar .path-story-icon {
+  background: color-mix(in srgb, var(--pen) 22%, var(--sheet));
+}

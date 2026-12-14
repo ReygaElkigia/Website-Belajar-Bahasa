@@ -7,6 +7,7 @@ import { pictureFor } from "@/data/conceptPictures";
 import { LessonRunner } from "@/components/lesson/LessonRunner";
 import { Themed } from "@/components/anime/Themed";
 import type { UnitPack } from "@/lib/lessons";
+import { alphabetTrack } from "@/lib/pathTracks";
 
 export const dynamicParams = false;
 
@@ -31,11 +32,13 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     words: unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, baca: v.term.baca, meaning: v.meaning, note: v.term.note, kind: "word" as const, pic: pictureFor(v.id), pos: v.pos })),
     phrases: unitPhrases(l, u.id).map((p) => ({ id: p.id, word: p.term.word, roman: p.term.roman, baca: p.term.baca, meaning: p.meaning, note: p.term.note, kind: "phrase" as const })),
   }));
+  // Pelajaran huruf di Jalur; kanji dimuat terpisah oleh LessonRunner saat dibuka.
+  const tracks = [alphabetTrack(l.alphabet)];
   return (
     <Themed slug={l.slug}>
       <h1 className="sr-only">Pelajaran bahasa {l.name}</h1>
       <Suspense>
-        <LessonRunner lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} units={packs} />
+        <LessonRunner lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} units={packs} tracks={tracks} />
       </Suspense>
     </Themed>
   );

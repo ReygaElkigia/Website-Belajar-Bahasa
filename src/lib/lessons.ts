@@ -21,7 +21,14 @@ export interface Item {
   pic?: string;
   /** Kelas kata (nomina, verba, ...) dari kurikulum; dipakai untuk latihan menyusun frasa. */
   pos?: string;
+  /** Teks yang dibacakan bila berbeda dari tulisannya (mis. huruf "th" dibacakan "think, this"). */
+  say?: string;
+  /** Pelajaran huruf atau kanji di Jalur: teks soal menyesuaikan ("Huruf baru", "Bagaimana bunyinya?"). */
+  glyph?: "huruf" | "kanji";
 }
+
+/** Teks yang dibacakan untuk sebuah kata, frasa, atau huruf. */
+export const voiceOf = (it: Item) => it.say ?? it.word;
 
 export interface UnitPack {
   id: string;
@@ -357,6 +364,31 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   ex.push({ type: "meaning", item: ws[6] ?? ws[1], options: options(ws[6] ?? ws[1], pool) });
   if (ps[2]) ex.push({ type: "listen", item: ps[2], options: options(ps[2], phrasePool.length >= 4 ? phrasePool : pool) });
   ex.push({ type: "word", item: ws[7] ?? ws[2], options: options(ws[7] ?? ws[2], pool) });
+  return ex;
+}
+
+/**
+ * Pelajaran huruf atau kanji di Jalur: kenalkan setiap huruf baru, lalu
+ * latihan arti, bentuk, dengar (khusus huruf), dan pasangkan. Pelajaran
+ * ulangan mengacak seluruh kumpulan tanpa pengenalan.
+ */
+export function buildTrackLesson(fresh: Item[], pool: Item[], listen: boolean, review = false): Exercise[] {
+  const src = pool.length >= 4 ? pool : [...pool, ...fresh];
+  const kinds: ("meaning" | "word" | "listen")[] = listen ? ["meaning", "word", "listen"] : ["meaning", "word"];
+  const ex: Exercise[] = [];
+  const quiz = (list: Item[]) => list.forEach((w, i) => ex.push({ type: kinds[i % kinds.length], item: w, options: options(w, src) }));
+  if (review) {
+    const picked = sample(fresh, 10);
+    quiz(picked.slice(0, 5));
+    ex.push({ type: "match", items: matchSet(shuffle(fresh)) });
+    quiz(picked.slice(5));
+    return ex;
+  }
+  for (const w of fresh) ex.push({ type: "intro", item: w, options: options(w, src) });
+  const mix = shuffle(fresh);
+  quiz(mix.slice(0, 4));
+  if (fresh.length >= 3) ex.push({ type: "match", items: matchSet(shuffle(fresh)) });
+  quiz(mix.slice(4, 7));
   return ex;
 }
 

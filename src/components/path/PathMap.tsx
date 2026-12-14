@@ -3,14 +3,14 @@
 import Link from "@/components/Link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, BookOpenText, Check, ChevronRight, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, RotateCcw, Timer, Trophy, Type, Volume2, VolumeX } from "lucide-react";
+import { BookOpen, BookOpenText, Check, ChevronRight, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, Puzzle, RotateCcw, Table2, Timer, Trophy, Volume2, VolumeX } from "lucide-react";
 import { fmtDuration, heartsNow, MAX_HEARTS, mistakeIds, PASS, setPlacement, setRelaxed, streak, today, useProgress } from "@/lib/progress";
-import { lessonDefs, type LessonDef } from "@/lib/lessons";
 import { sfxOn, setSfx } from "@/lib/sfx";
 import { TuuSprite } from "../companion/TuuSprite";
 import { Flag } from "@/components/Flag";
 import { UnitIcon } from "@/components/UnitIcon";
 import { unitsOfStage, useActiveStage, type StageLite } from "@/lib/stageChoice";
+import { buildPathSections, pathState, type NodeState, type PathExtras, type PathLesson } from "@/lib/pathPlan";
 
 interface UnitInfo {
   id: string;
@@ -26,9 +26,11 @@ interface Props {
   stories: { after: number; id: string; title: string; level: string; dialog?: boolean }[];
   /** Tingkat kemampuan yang bisa dipilih, mis. JLPT N5 sampai N1. Kosong: tampilkan semua unit. */
   stages?: StageLite[];
+  /** Pelajaran huruf (tingkat pertama) dan kanji per tingkat, disisipkan seperti bab Buku pelajaran. */
+  extras?: PathExtras;
+  /** Latihan tata bahasa per unit (id unit → topik), sama dengan pembagian di Buku pelajaran. */
+  grammar?: Record<string, { id: string; title: string }[]>;
 }
-
-type NodeState = "done" | "current" | "open" | "locked";
 
 const OFFSETS = [0, 58, 92, 58, 0, -58, -92, -58];
 
@@ -38,11 +40,12 @@ function fmt(ms: number) {
 }
 
 /**
- * Peta jalur belajar: setiap unit berisi empat pelajaran yang terbuka
- * berurutan, ditandai bintang sesuai akurasi. Tuu menunggu di pelajaran
- * berikutnya.
+ * Peta jalur belajar untuk tingkat yang dipilih, urutannya sama dengan Buku
+ * pelajaran: huruf, lalu unit demi unit (dengan kanji di sela-selanya untuk
+ * bahasa Jepang). Pelajaran terbuka berurutan dan ditandai bintang sesuai
+ * akurasi; tata bahasa dan bacaan unit tampil sebagai kartu latihan.
  */
-export function PathMap({ lang, units, stories, stages = [] }: Props) {
+export function PathMap({ lang, units, stories, stages = [], extras, grammar = {} }: Props) {
   const p = useProgress();
   const params = useSearchParams();
   const router = useRouter();
@@ -66,18 +69,11 @@ export function PathMap({ lang, units, stories, stages = [] }: Props) {
     return () => window.clearInterval(t);
   }, []);
 
-  const flat = useMemo(() => shown.flatMap(({ u }) => lessonDefs(u.id).map((d) => ({ unit: u, def: d }))), [shown]);
-  // Hasil tes penempatan: jalur dimulai dari unit itu, unit sebelumnya tetap terbuka untuk diulang.
+  const sections = useMemo(() => buildPathSections(lang.slug, shown, stage, stageIdx <= 0, extras), [lang.slug, shown, stage, stageIdx, extras]);
+  const flat = useMemo(() => sections.flatMap((sec) => sec.lessons.map((l) => ({ key: l.key, unit: sec.kind === "unit" ? sec.u.id : undefined }))), [sections]);
+  // Hasil tes penempatan: jalur dimulai dari unit itu, pelajaran sebelumnya tetap terbuka untuk diulang.
   const placedUnit = mounted ? p.placed?.[lang.slug] : undefined;
-  const startIdx = Math.max(0, placedUnit ? flat.findIndex((f) => f.unit.id === placedUnit) : 0);
-  const currentKey = flat.find((f, k) => k >= startIdx && !results[f.def.key])?.def.key ?? flat.find((f) => !results[f.def.key])?.def.key ?? null;
-  const flatIdx = useMemo(() => new Map(flat.map((f, k) => [f.def.key, k])), [flat]);
-  const stateOf = (key: string): NodeState => {
-    if (results[key]) return "done";
-    if (key === currentKey) return "current";
-    if ((flatIdx.get(key) ?? 0) < startIdx) return "open";
-    return "locked";
-  };
+  const { stateOf } = pathState(flat, results, placedUnit);
 
   // Setelah menyelesaikan pelajaran, gulir ke pelajaran berikutnya di jalur.
   useEffect(() => {
@@ -113,14 +109,20 @@ export function PathMap({ lang, units, stories, stages = [] }: Props) {
   const run = streak(p.days, p.frozen);
   const todayXp = p.xpDays[today()] ?? 0;
   const goalPct = Math.min(100, Math.round((todayXp / p.goal) * 100));
-  const doneCount = Object.keys(results).length;
+  const doneCount = flat.filter((f) => results[f.key]).length;
   const totalCount = flat.length;
   const mistakes = mistakeIds(p, lang.slug).length;
   const unitsPassed = shown.filter(({ u }) => (p.done[lang.slug]?.[u.id] ?? 0) >= PASS).length;
 
-  const icon = (d: LessonDef, st: NodeState) => {
+  const icon = (d: PathLesson, st: NodeState) => {
     if (st === "locked") return <Lock size={26} strokeWidth={2.4} />;
     if (st === "done" && d.icon !== "trophy") return <Check size={30} strokeWidth={3} />;
+    if (d.icon === "glyph")
+      return (
+        <span className="path-node-glyph" lang={lang.tts}>
+          {d.face}
+        </span>
+      );
     if (d.icon === "trophy") return <Trophy size={28} strokeWidth={2.4} />;
     if (d.icon === "chat") return <MessageCircle size={28} strokeWidth={2.4} />;
     return <BookOpen size={28} strokeWidth={2.4} />;
@@ -153,22 +155,109 @@ export function PathMap({ lang, units, stories, stages = [] }: Props) {
           </section>
         ) : null}
 
-        {stageIdx <= 0 ? (
-          <Link href={`/bahasa/${lang.slug}/huruf/`} className="path-banner path-banner-intro">
-            <Type size={22} aria-hidden />
-            <span>
-              <strong>Mulai dari huruf</strong>
-              <span className="small">Kenali aksara dan bunyinya sebelum unit pertama.</span>
-            </span>
-          </Link>
-        ) : null}
+        {sections.map((sec) => {
+          const nodes = (
+            <ol className="path-nodes">
+              {sec.lessons.map((d) => {
+                const st = stateOf(d.key);
+                const off = OFFSETS[step++ % OFFSETS.length];
+                const r = results[d.key];
+                const open = openKey === d.key;
+                return (
+                  <li
+                    key={d.key}
+                    className="path-node-row"
+                    // Sisi Tuu di HP: berlawanan dengan arah geseran node agar tidak keluar layar.
+                    data-tuu={off > 0 ? "left" : off < 0 ? "right" : undefined}
+                    style={{ "--off": `${off}px`, zIndex: open ? 30 : undefined } as React.CSSProperties}>
+                    <div className="path-node-wrap" ref={st === "current" ? currentRef : undefined}>
+                      {st === "current" && (
+                        <span className="path-tuu" aria-hidden>
+                          <TuuSprite mood={doneCount === 0 ? "wave" : "happy"} size={84} live />
+                          <span className="path-tuu-bubble">{doneCount === 0 ? "Mulai!" : "Ayo lanjut!"}</span>
+                        </span>
+                      )}
+                      <button
+                        type="button"
+                        className="path-node"
+                        data-state={st}
+                        data-kind={d.icon}
+                        data-just={just === d.key || undefined}
+                        aria-expanded={open}
+                        aria-label={`${d.owner}: ${d.title}. ${st === "done" ? `Selesai, ${r?.stars} bintang${r?.ms !== undefined ? `, rekor ${fmtDuration(r.ms)}` : ""}` : st === "current" ? "Pelajaran berikutnya" : st === "open" ? "Terbuka" : "Terkunci"}`}
+                        onClick={() => setOpenKey(open ? null : d.key)}
+                      >
+                        <span className="path-node-face">{icon(d, st)}</span>
+                      </button>
+                      {st === "done" && r && (
+                        <span className="path-stars" aria-hidden>
+                          {[1, 2, 3].map((s) => (
+                            <i key={s} data-on={s <= r.stars || undefined}>
+                              ★
+                            </i>
+                          ))}
+                        </span>
+                      )}
+                      {st === "done" && r?.ms !== undefined && (
+                        <span className="path-best" title="Waktu tercepat" aria-hidden>
+                          <Timer size={12} strokeWidth={2} /> {fmtDuration(r.ms)}
+                        </span>
+                      )}
+                      {open && (
+                        <div className="path-pop" data-state={st} role="dialog" aria-label={d.title}>
+                          <strong>{d.title}</strong>
+                          <span className="small" lang={d.icon === "glyph" ? lang.tts : undefined}>
+                            {st === "locked" ? "Selesaikan pelajaran sebelumnya untuk membuka ini." : d.about}
+                          </span>
+                          {st === "done" && r && (
+                            <span className="tiny">
+                              Akurasi terbaik {r.best}%{r.ms !== undefined ? ` · rekor ${fmtDuration(r.ms)}` : ""} · {r.times}× dikerjakan
+                            </span>
+                          )}
+                          {st !== "locked" && (
+                            <Link className="btn btn-sm path-pop-go" href={d.href}>
+                              {st === "done" ? <RotateCcw size={16} aria-hidden /> : <Play size={16} aria-hidden />}
+                              {st === "done" ? "Ulangi +XP" : `Mulai +${d.xp} XP`}
+                            </Link>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          );
+          const lifted = sec.lessons.some((d) => d.key === openKey) ? { zIndex: 30 } : undefined;
 
-        {shown.map(({ u, index: ui }) => {
-          const defs = lessonDefs(u.id);
+          if (sec.kind === "track") {
+            const allDone = sec.lessons.every((d) => results[d.key]);
+            return (
+              <section key={sec.id} className="path-unit path-track" aria-labelledby={`pt-${sec.id}`} style={lifted}>
+                <header className="path-banner" data-done={allDone || undefined}>
+                  <span className="path-banner-icon path-banner-glyph" lang={lang.tts} aria-hidden>
+                    {sec.glyph}
+                  </span>
+                  <div className="path-banner-text">
+                    <span className="path-banner-kicker">{sec.kicker}</span>
+                    <h2 id={`pt-${sec.id}`}>{sec.title}</h2>
+                  </div>
+                  <Link href={sec.more.href} className="path-banner-book" title={`${sec.more.label} lengkap`}>
+                    <Table2 size={20} aria-hidden />
+                    <span>{sec.more.label}</span>
+                  </Link>
+                </header>
+                {nodes}
+              </section>
+            );
+          }
+
+          const { u, ui } = sec;
           const unitStories = stories.filter((s) => s.after === ui);
+          const unitGrammar = grammar[u.id] ?? [];
           const unitDone = (p.done[lang.slug]?.[u.id] ?? 0) >= PASS;
           return (
-            <section key={u.id} className="path-unit" aria-labelledby={`pu-${u.id}`} style={defs.some((d) => d.key === openKey) ? { zIndex: 30 } : undefined}>
+            <section key={u.id} className="path-unit" aria-labelledby={`pu-${u.id}`} style={lifted}>
               <header className="path-banner" data-done={unitDone || undefined}>
                 <span className="path-banner-icon">
                   <UnitIcon id={u.id} size={26} />
@@ -184,89 +273,41 @@ export function PathMap({ lang, units, stories, stages = [] }: Props) {
                   <span>Catatan</span>
                 </Link>
               </header>
-              <ol className="path-nodes">
-                {defs.map((d) => {
-                  const st = stateOf(d.key);
-                  const off = OFFSETS[step++ % OFFSETS.length];
-                  const r = results[d.key];
-                  const open = openKey === d.key;
-                  return (
-                    <li
-                      key={d.key}
-                      className="path-node-row"
-                      // Sisi Tuu di HP: berlawanan dengan arah geseran node agar tidak keluar layar.
-                      data-tuu={off > 0 ? "left" : off < 0 ? "right" : undefined}
-                      style={{ "--off": `${off}px`, zIndex: open ? 30 : undefined } as React.CSSProperties}>
-                      <div className="path-node-wrap" ref={st === "current" ? currentRef : undefined}>
-                        {st === "current" && (
-                          <span className="path-tuu" aria-hidden>
-                            <TuuSprite mood={doneCount === 0 ? "wave" : "happy"} size={84} live />
-                            <span className="path-tuu-bubble">{doneCount === 0 ? "Mulai!" : "Ayo lanjut!"}</span>
-                          </span>
-                        )}
-                        <button
-                          type="button"
-                          className="path-node"
-                          data-state={st}
-                          data-kind={d.icon}
-                          data-just={just === d.key || undefined}
-                          aria-expanded={open}
-                          aria-label={`${u.title}: ${d.title}. ${st === "done" ? `Selesai, ${r?.stars} bintang${r?.ms !== undefined ? `, rekor ${fmtDuration(r.ms)}` : ""}` : st === "current" ? "Pelajaran berikutnya" : "Terkunci"}`}
-                          onClick={() => setOpenKey(open ? null : d.key)}
-                        >
-                          <span className="path-node-face">{icon(d, st)}</span>
-                        </button>
-                        {st === "done" && r && (
-                          <span className="path-stars" aria-hidden>
-                            {[1, 2, 3].map((s) => (
-                              <i key={s} data-on={s <= r.stars || undefined}>
-                                ★
-                              </i>
-                            ))}
-                          </span>
-                        )}
-                        {st === "done" && r?.ms !== undefined && (
-                          <span className="path-best" title="Waktu tercepat" aria-hidden>
-                            <Timer size={12} strokeWidth={2} /> {fmtDuration(r.ms)}
-                          </span>
-                        )}
-                        {open && (
-                          <div className="path-pop" data-state={st} role="dialog" aria-label={d.title}>
-                            <strong>{d.title}</strong>
-                            <span className="small">{st === "locked" ? "Selesaikan pelajaran sebelumnya untuk membuka ini." : d.about}</span>
-                            {st === "done" && r && (
-                              <span className="tiny">
-                                Akurasi terbaik {r.best}%{r.ms !== undefined ? ` · rekor ${fmtDuration(r.ms)}` : ""} · {r.times}× dikerjakan
-                              </span>
-                            )}
-                            {st !== "locked" && (
-                              <Link className="btn btn-sm path-pop-go" href={`/bahasa/${lang.slug}/pelajaran/?u=${u.id}&l=${d.n}`}>
-                                {st === "done" ? <RotateCcw size={16} aria-hidden /> : <Play size={16} aria-hidden />}
-                                {st === "done" ? "Ulangi +XP" : `Mulai +${d.n === 4 ? 15 : 10} XP`}
-                              </Link>
-                            )}
-                          </div>
-                        )}
-                      </div>
-                    </li>
-                  );
-                })}
-              </ol>
+              {nodes}
+              {unitGrammar.map((g) => {
+                const best = p.grammar?.[lang.slug]?.[g.id]?.best ?? 0;
+                const ok = best >= PASS;
+                return (
+                  <Link
+                    key={g.id}
+                    href={`/bahasa/${lang.slug}/tata-bahasa/latihan/?t=${g.id}&dari=jalur`}
+                    className="path-story path-grammar"
+                    data-done={ok || undefined}
+                    style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}
+                  >
+                    <span className="path-story-icon">{ok ? <Check size={26} strokeWidth={3} aria-hidden /> : <Puzzle size={26} aria-hidden />}</span>
+                    <span>
+                      <span className="tiny">Tata bahasa{ok ? " · selesai" : ""}</span>
+                      <strong>{g.title}</strong>
+                    </span>
+                  </Link>
+                );
+              })}
               {unitStories.map((story) => {
                 const read = (p.reads[lang.slug]?.[story.id] ?? 0) >= PASS;
                 return (
-                <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" data-done={read || undefined} style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
-                  <span className="path-story-icon">
-                    {read ? <Check size={26} strokeWidth={3} aria-hidden /> : <BookOpenText size={26} aria-hidden />}
-                  </span>
-                  <span>
-                    <span className="tiny">
-                      {story.dialog ? "Dialog" : "Cerita"} {story.level}
-                      {read ? " · selesai" : ""}
+                  <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" data-done={read || undefined} style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
+                    <span className="path-story-icon">
+                      {read ? <Check size={26} strokeWidth={3} aria-hidden /> : <BookOpenText size={26} aria-hidden />}
                     </span>
-                    <strong>{story.title}</strong>
-                  </span>
-                </Link>
+                    <span>
+                      <span className="tiny">
+                        {story.dialog ? "Dialog" : "Cerita"} {story.level}
+                        {read ? " · selesai" : ""}
+                      </span>
+                      <strong>{story.title}</strong>
+                    </span>
+                  </Link>
                 );
               })}
             </section>

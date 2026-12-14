@@ -10,7 +10,8 @@ import { ClipboardCheck, Dumbbell, Lightbulb, NotebookPen, Play } from "lucide-r
 import type { Language } from "@/data/types";
 import { unitPhrases, unitVocab } from "@/data";
 import { unitsFor } from "@/data/curriculum";
-import { grammarGroups, type GrammarTopic } from "@/data/grammarPractice";
+import type { GrammarTopic } from "@/data/grammarPractice";
+import { grammarByUnit } from "@/data/stagePlan";
 import { readingsFor, type Reading } from "@/data/readings";
 import { examById, questionCount } from "@/data/exams";
 import { kanjiIndex } from "@/data/kanji";
@@ -90,13 +91,7 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
   let n = 0;
 
   // Tata bahasa: topik yang terikat ke unit masuk bab unit itu; sisanya dibagi rata ke bab unit secara berurutan.
-  const topics = grammarGroups(l.slug)
-    .filter((g) => lv.has(g.key))
-    .flatMap((g) => g.topics);
-  const byUnit = new Map<string, GrammarTopic[]>(units.map((u) => [u.id, []]));
-  const loose = topics.filter((t) => !(t.unit && unitIds.has(t.unit.id)));
-  topics.filter((t) => t.unit && unitIds.has(t.unit.id)).forEach((t) => byUnit.get(t.unit!.id)!.push(t));
-  loose.forEach((t, i) => byUnit.get(units[Math.min(units.length - 1, Math.floor((i * units.length) / loose.length))].id)!.push(t));
+  const byUnit = grammarByUnit(l.slug, all, stage.cefr);
 
   // Bacaan: setelah unit yang ditentukan, atau setelah unit terakhir di levelnya (aturan yang sama dengan Jalur).
   const readings = readingsFor(l.slug, l.name).filter((r) => lv.has(r.level));

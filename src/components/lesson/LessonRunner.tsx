@@ -7,7 +7,9 @@ import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
 import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
 import { Baca } from "@/components/Term";
-import { buildGrammar, buildLesson, buildPractice, buildReview, checkBuild, checkTyped, lessonDefs, type Exercise, type GrammarPack, type Item, type UnitPack } from "@/lib/lessons";
+import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, checkBuild, checkTyped, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
+import { kanjiTrack, type Track } from "@/lib/pathTracks";
+import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
 import { fullSentence } from "@/data/grammarDrills/parse";
 import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
@@ -29,6 +31,8 @@ interface Props {
   units: UnitPack[];
   /** Mode latihan tata bahasa: ?t=<id topik> atau ?lv=<kelompok level> untuk latihan campuran. */
   grammar?: { topics: GrammarPack[]; groups: { key: string; chip: string; ids: string[] }[] };
+  /** Pelajaran huruf dan kanji di Jalur: ?u=<id jalur>&l=<nomor>. */
+  tracks?: Track[];
 }
 
 /** Jawaban benar untuk tombol Lewati. */
@@ -39,7 +43,7 @@ function skipAnswer(ex: Exercise) {
   }
   if (!("item" in ex)) return { ok: false, solution: "" };
   const target = ex.type === "word" || ("pics" in ex && !!ex.pics) || (ex.type === "build" && ex.dir === "to-target");
-  return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: ex.item.word };
+  return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: voiceOf(ex.item) };
 }
 
 type Phase = "learn" | "play" | "done" | "nohearts" | "quit";
@@ -134,9 +138,27 @@ function useNarrow() {
 /** Unit B1 ke atas khusus Premium; latihan tata bahasa tidak dikunci. */
 function LessonAccess(props: Props) {
   const params = useSearchParams();
-  const unit = props.units.find((u) => u.id === params.get("u")) ?? props.units[0];
-  const locked = usePremiumLocked(unit.level, props.grammar ? false : undefined);
-  if (!locked) return <LessonScreen {...props} />;
+  const uid = params.get("u") ?? "";
+  const unit = props.units.find((u) => u.id === uid) ?? props.units[0];
+  // Daftar kanji (2.211 kanji) baru diunduh saat pelajaran kanji dibuka, agar halaman pelajaran lain tetap ringan.
+  const needKanji = !props.grammar && uid.startsWith("kanji-");
+  const [kanji, setKanji] = useState<Track[] | null>(null);
+  useEffect(() => {
+    if (!needKanji || kanji) return;
+    let live = true;
+    import("@/data/kanji").then(({ kanjiIndex }) => {
+      if (live) setKanji(KANJI_LEVELS.map((lv) => kanjiTrack(lv, LEVEL_INFO[lv].label, kanjiIndex[lv])));
+    });
+    return () => {
+      live = false;
+    };
+  }, [needKanji, kanji]);
+  const tracks = useMemo(() => [...(props.tracks ?? []), ...(kanji ?? [])], [props.tracks, kanji]);
+  // Huruf dan kanji terbuka untuk semua, seperti halaman Huruf dan Kanji.
+  const track = needKanji || tracks.some((t) => t.id === uid);
+  const locked = usePremiumLocked(unit.level, props.grammar || track ? false : undefined);
+  if (needKanji && !kanji) return <div className="lesson" aria-busy="true" />;
+  if (!locked) return <LessonScreen {...props} tracks={tracks} />;
   return (
     <div className="lesson lesson-locked">
       <Link href={`/bahasa/${props.lang.slug}/jalur/`} className="lesson-locked-back" aria-label="Kembali ke jalur belajar">
@@ -148,7 +170,7 @@ function LessonAccess(props: Props) {
   );
 }
 
-function LessonScreen({ lang, units, grammar }: Props) {
+function LessonScreen({ lang, units, grammar, tracks }: Props) {
   const params = useSearchParams();
   const router = useRouter();
   const progress = useProgress();
@@ -168,10 +190,15 @@ function LessonScreen({ lang, units, grammar }: Props) {
   // Sesi ulangan kesalahan dan latihan tata bahasa diperlakukan seperti latihan: tanpa hati dan tanpa mengubah jalur.
   const practice = params.get("mode") === "latihan" || review || !!grammar;
   const unit = units.find((u) => u.id === unitId) ?? units[0];
-  const def = lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0];
+  const track = grammar ? undefined : tracks?.find((t) => t.id === unitId);
+  const tLesson = track ? (track.lessons.find((l) => l.n === n) ?? track.lessons[0]) : undefined;
+  const def: LessonDef = tLesson
+    ? { n: tLesson.n, key: tLesson.key, title: tLesson.title, about: tLesson.about, icon: "book" }
+    : (lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0]);
+  const fromPath = params.get("dari") === "jalur";
   const allItems = useMemo<Item[]>(() => units.flatMap((u) => [...u.words, ...u.phrases]), [units]);
   const grammarBase = `/bahasa/${lang.slug}/tata-bahasa/`;
-  const pathBack = grammar
+  const pathBack = grammar && !fromPath
     ? `${grammarBase}#${gTopic ? gTopic.id : (gGroup?.key ?? "").toLowerCase()}`
     : `/bahasa/${lang.slug}/jalur/`;
 
@@ -222,6 +249,9 @@ function LessonScreen({ lang, units, grammar }: Props) {
       const opened = units.filter((u) => Object.keys(getProgress().path[lang.slug] ?? {}).some((k) => k.startsWith(`${u.id}:`)));
       const src = (opened.length ? opened : units.slice(0, 2)).flatMap((u) => [...u.words, ...u.phrases]);
       ex = buildPractice(src, lang.tts, canSpeak);
+    } else if (track && tLesson) {
+      const pool = track.lessons.filter((l) => l.part === tLesson.part).flatMap((l) => l.items);
+      ex = buildTrackLesson(tLesson.items, [...new Map(pool.map((i) => [i.id, i])).values()], track.listen, tLesson.review);
     } else ex = buildLesson(unit, def.n, allItems.filter((i) => i.kind === "word"), lang.tts, canSpeak);
     setSlots(ex.map((e) => ({ ex: e, key: ++seq.current })));
     // Latihan tata bahasa sudah punya penjelasan di halaman topiknya; sisanya dikenalkan dulu.
@@ -240,7 +270,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
     const p = getProgress();
     setPhase(!practice && !p.relaxed && heartsNow(p).n <= 0 ? "nohearts" : toLearn.length ? "learn" : "play");
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [unit.id, def.n, practice, review, topicId, groupKey]);
+  }, [unitId, unit.id, def.n, practice, review, topicId, groupKey]);
 
   // Kunci scroll halaman di belakang pelajaran
   useEffect(() => {
@@ -275,7 +305,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
         gainHeart(1);
         stars = 0;
       } else {
-        const tantangan = def.n === 4;
+        const tantangan = !track && def.n === 4;
         passed = !tantangan || acc >= PASS;
         xp = (tantangan ? 15 : 10) + (wrong === 0 ? 5 : 0) + Math.min(6, Math.floor(best / 5) * 2);
         const r = completeLesson(lang.slug, def.key, acc, xp, tantangan ? { unit: unit.id, score: acc } : undefined, ms);
@@ -286,7 +316,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
       setSummary({ xp, acc, ms, stars, passed, rec });
       setPhase("done");
     },
-    [practice, def, lang.slug, unit.id, grammar, gTopic, gGroup],
+    [practice, def, lang.slug, unit.id, grammar, gTopic, gGroup, track],
   );
 
   const applyAnswer = useCallback(
@@ -296,7 +326,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
       tuu({ type: "answer", correct: a.ok, source: "quiz" });
       // Catat kata yang salah; di sesi ulangan, jawaban benar menghapusnya dari daftar.
       const it = "item" in slot.ex ? slot.ex.item : null;
-      if (it && !grammar && slot.ex.type !== "intro" && slot.ex.type !== "speak") {
+      if (it && !grammar && !track && slot.ex.type !== "intro" && slot.ex.type !== "speak") {
         if (!a.ok) noteMistake(lang.slug, it.id);
         else if (review && !slot.retry) clearMistake(lang.slug, it.id);
       }
@@ -328,7 +358,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
         }, Math.max(a.ok ? 150 : 350, voiceBusyMs() + 80));
       }
     },
-    [slot, combo, practice, review, lang.slug, lang.tts, hint, grammar],
+    [slot, combo, practice, review, lang.slug, lang.tts, hint, grammar, track],
   );
 
   const check = useCallback(() => {
@@ -443,7 +473,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
               ? "Satu hati terisi kembali. Terus latih kata-kata yang sudah kamu pelajari."
               : !summary.passed
                 ? "Tantangan unit lulus dengan akurasi 70%. Ulangi sekali lagi, kamu pasti bisa."
-                : `${def.title}, ${unit.title.toLowerCase()}.`}
+                : track ? `${def.title}.` : `${def.title}, ${unit.title.toLowerCase()}.`}
           </p>
           {(!practice || grammar) && summary.stars > 0 && (
             <div className="lesson-stars" aria-label={`${summary.stars} dari 3 bintang`}>
@@ -492,7 +522,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
                 Ulangi
               </button>
             )}
-            {grammar && gNext ? (
+            {grammar && gNext && !fromPath ? (
               <>
                 <Link className="btn btn-quiet btn-lg" href={pathBack}>
                   Kembali
@@ -548,11 +578,12 @@ function LessonScreen({ lang, units, grammar }: Props) {
 
   /* ---------- Kenali dulu: arti kata sebelum soal pertama ---------- */
   if (phase === "learn") {
-    const heading = review ? "Kata yang pernah salah" : practice ? "Kata yang akan dilatih" : def.n === 4 ? "Ulas dulu sebelum tantangan" : "Kenali dulu artinya";
-    const where = review ? "Ulangan kesalahan" : practice ? "Latihan isi hati" : `${def.title}, ${unit.title.toLowerCase()}`;
+    const heading = review ? "Kata yang pernah salah" : practice ? "Kata yang akan dilatih" : !track && def.n === 4 ? "Ulas dulu sebelum tantangan" : track?.listen ? "Kenali dulu bunyinya" : "Kenali dulu artinya";
+    const where = review ? "Ulangan kesalahan" : practice ? "Latihan isi hati" : track ? def.title : `${def.title}, ${unit.title.toLowerCase()}`;
     const words = learn.filter((i) => i.kind === "word").length;
     const phrases = learn.length - words;
-    const count = [words && `${words} kata`, phrases && `${phrases} frasa`].filter(Boolean).join(" dan ");
+    const unitWord = learn[0]?.glyph ?? "kata";
+    const count = [words && `${words} ${unitWord}`, phrases && `${phrases} frasa`].filter(Boolean).join(" dan ");
     return (
       <div className="lesson lesson-learn">
         <header className="lesson-top">
@@ -580,7 +611,7 @@ function LessonScreen({ lang, units, grammar }: Props) {
               <ul className="learn-list">
                 {learn.map((it) => (
                   <li key={it.id}>
-                    <button type="button" className="learn-card" onClick={() => speak(it.word.split(" / ")[0], lang.tts)}>
+                    <button type="button" className="learn-card" onClick={() => speak(voiceOf(it).split(" / ")[0], lang.tts)}>
                       {it.pic ? (
                         <span className="learn-speak learn-pic" aria-hidden>
                           <PicImage pic={it.pic} />

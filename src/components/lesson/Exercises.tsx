@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Lightbulb, Mic, Snail, Volume2 } from "lucide-react";
 import { speak } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
-import { mainForm, speechScore, type Exercise, type Item } from "@/lib/lessons";
+import { mainForm, speechScore, voiceOf, type Exercise, type Item } from "@/lib/lessons";
 import { GAP } from "@/data/grammarDrills/parse";
 import { Baca } from "@/components/Term";
 import { MaoPortrait } from "@/components/mao/MaoPortrait";
@@ -70,7 +70,7 @@ const say = (text: string, tts: string, slow = false) => speak(mainForm(text), t
 export function TargetText({ item, tts, dir, big = true, hint }: { item: Item; tts: string; dir: "ltr" | "rtl"; big?: boolean; hint?: string }) {
   return (
     <div className="ex-target">
-      <button type="button" className="ex-speak" onClick={() => say(item.word, tts)} aria-label="Dengarkan">
+      <button type="button" className="ex-speak" onClick={() => say(voiceOf(item), tts)} aria-label="Dengarkan">
         <Volume2 size={24} strokeWidth={2} />
       </button>
       <div className="ex-target-text">
@@ -99,7 +99,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
   const struck = new Set(wrongOrder.slice(0, hint).map((o) => o.id));
 
   useEffect(() => {
-    if (!showWord) say(item.word, tts);
+    if (!showWord) say(voiceOf(item), tts);
   }, [ex, item.word, tts, showWord]);
 
   useEffect(() => {
@@ -109,7 +109,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
             ok: picked === item.id,
             solution: showWord ? item.word : item.meaning,
             solutionRoman: showWord ? item.roman : undefined,
-            say: item.word,
+            say: voiceOf(item),
           })
         : null,
     );
@@ -122,7 +122,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
       if (n >= 1 && n <= ex.options.length && !struck.has(ex.options[n - 1].id)) {
         setPicked(ex.options[n - 1].id);
         sfx.tap();
-        if (showWord) say(ex.options[n - 1].word, tts);
+        if (showWord) say(voiceOf(ex.options[n - 1]), tts);
       }
     };
     window.addEventListener("keydown", key);
@@ -132,16 +132,28 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
 
   return (
     <div className="ex">
-      {ex.type === "intro" && <span className="ex-badge">Kata baru</span>}
+      {ex.type === "intro" && <span className="ex-badge">{item.glyph === "huruf" ? "Huruf baru" : item.glyph === "kanji" ? "Kanji baru" : "Kata baru"}</span>}
       <h2 className="ex-title">
-        {pics ? `Mana yang artinya “${item.meaning}”?` : ex.type === "word" ? `Mana yang berarti “${item.meaning}”?` : ex.type === "listen" ? "Dengarkan, lalu pilih artinya" : "Apa artinya?"}
+        {item.glyph === "huruf"
+          ? ex.type === "word"
+            ? `Huruf mana yang dibaca “${item.meaning}”?`
+            : ex.type === "listen"
+              ? "Dengarkan, lalu pilih bunyinya"
+              : "Bagaimana bunyinya?"
+          : pics
+            ? `Mana yang artinya “${item.meaning}”?`
+            : ex.type === "word"
+              ? `${item.glyph === "kanji" ? "Kanji mana" : "Mana"} yang berarti “${item.meaning}”?`
+              : ex.type === "listen"
+                ? "Dengarkan, lalu pilih artinya"
+                : "Apa artinya?"}
       </h2>
       {ex.type === "listen" ? (
         <div className="ex-listen">
-          <button type="button" className="ex-listen-btn" onClick={() => say(item.word, tts)} aria-label="Putar lagi">
+          <button type="button" className="ex-listen-btn" onClick={() => say(voiceOf(item), tts)} aria-label="Putar lagi">
             <Volume2 size={40} strokeWidth={2} />
           </button>
-          <button type="button" className="ex-listen-btn ex-listen-slow" onClick={() => say(item.word, tts, true)} aria-label="Putar pelan">
+          <button type="button" className="ex-listen-btn ex-listen-slow" onClick={() => say(voiceOf(item), tts, true)} aria-label="Putar pelan">
             <Snail size={26} strokeWidth={2} />
           </button>
         </div>
@@ -162,7 +174,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
               onClick={() => {
                 setPicked(o.id);
                 sfx.tap();
-                if (showWord) say(o.word, tts);
+                if (showWord) say(voiceOf(o), tts);
               }}
             >
               <kbd aria-hidden>{i + 1}</kbd>
@@ -308,7 +320,7 @@ export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exer
 
   const pick = (side: "l" | "r", id: string, item: Item) => {
     if (done.includes(id)) return;
-    if (side === "l") say(item.word, tts);
+    if (side === "l") say(voiceOf(item), tts);
     if (!sel || sel.side === side) {
       setSel({ side, id });
       sfx.tap();
@@ -378,7 +390,7 @@ export function TypeIn({ ex, tts, dir, locked, setChecker, check, hint = 0 }: Ex
   const [v, setV] = useState("");
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    say(ex.item.word, tts);
+    say(voiceOf(ex.item), tts);
     input.current?.focus();
   }, [ex, tts]);
   useEffect(() => {
@@ -386,7 +398,7 @@ export function TypeIn({ ex, tts, dir, locked, setChecker, check, hint = 0 }: Ex
       v.trim()
         ? () => {
             const r = check(v);
-            return { ok: r !== "wrong", typo: r === "typo", solution: ex.item.meaning, say: ex.item.word };
+            return { ok: r !== "wrong", typo: r === "typo", solution: ex.item.meaning, say: voiceOf(ex.item) };
           }
         : null,
     );
@@ -424,7 +436,7 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
   const toTarget = ex.dir === "to-target";
 
   useEffect(() => {
-    if (!toTarget) say(ex.item.word, tts);
+    if (!toTarget) say(voiceOf(ex.item), tts);
   }, [ex, toTarget, tts]);
 
   useEffect(() => {
@@ -437,7 +449,7 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
             ),
             solution: toTarget ? ex.item.word : ex.item.meaning,
             solutionRoman: toTarget ? ex.item.roman : undefined,
-            say: ex.item.word,
+            say: voiceOf(ex.item),
           })
         : null,
     );
@@ -462,7 +474,7 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
         // Ikana mengucapkan kalimatnya dalam gelembung bicara.
         <div className="ex-speaker">
           <MaoPortrait mood="happy" size={92} className="ex-speaker-mao" />
-          <button type="button" className="ex-bubble" onClick={() => say(ex.item.word, tts)} aria-label={`Dengarkan: ${ex.item.word}`}>
+          <button type="button" className="ex-bubble" onClick={() => say(voiceOf(ex.item), tts)} aria-label={`Dengarkan: ${ex.item.word}`}>
             <Volume2 size={22} aria-hidden />
             <span className="ex-bubble-text">
               {ex.item.roman && <span className="ex-bubble-roman">{ex.item.roman}</span>}
@@ -525,7 +537,7 @@ export function Speak({ ex, tts, dir, locked, autoDone }: ExProps<Extract<Exerci
   const [err, setErr] = useState<string | null>(null);
   const rec = useRef<Rec | null>(null);
   useEffect(() => {
-    say(ex.item.word, tts);
+    say(voiceOf(ex.item), tts);
     return () => rec.current?.stop();
   }, [ex, tts]);
 
@@ -541,7 +553,7 @@ export function Speak({ ex, tts, dir, locked, autoDone }: ExProps<Extract<Exerci
       const alts = Array.from(e.results[0] ?? []).map((a) => a.transcript);
       const best = Math.max(...alts.map((a) => speechScore(a, ex.item.word)), 0);
       setHeard(alts[0] ?? "");
-      autoDone({ ok: best >= 0.6, solution: ex.item.word, solutionRoman: ex.item.roman, say: ex.item.word });
+      autoDone({ ok: best >= 0.6, solution: ex.item.word, solutionRoman: ex.item.roman, say: voiceOf(ex.item) });
     };
     r.onerror = (e) => setErr(e.error === "not-allowed" ? "Izin mikrofon ditolak." : "Suara tidak tertangkap. Coba lagi.");
     r.onend = () => setListening(false);
