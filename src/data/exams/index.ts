@@ -13,6 +13,14 @@ import { jlptN4Bank } from "./bank/jlpt-n4";
 import { topik1Bank } from "./bank/topik-1";
 import { hsk1Bank } from "./bank/hsk-1";
 import { hsk2Bank } from "./bank/hsk-2";
+import { goetheA1Bank } from "./bank/goethe-a1";
+import { delfA1Bank } from "./bank/delf-a1";
+import { deleA1Bank } from "./bank/dele-a1";
+import { cilsA1Bank } from "./bank/cils-a1";
+import { trkiTeuBank } from "./bank/trki-teu";
+import { toaflBank } from "./bank/toafl";
+import { cuTflBank } from "./bank/cu-tfl";
+import { hindiA1Bank } from "./bank/hindi-a1";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
@@ -69,7 +77,15 @@ const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = {
   "jlpt-n4": jlptN4Bank,
   "topik-1": topik1Bank,
   "hsk-1": hsk1Bank,
-  "hsk-2": hsk2Bank };
+  "hsk-2": hsk2Bank,
+  "goethe-a1": goetheA1Bank,
+  "delf-a1": delfA1Bank,
+  "dele-a1": deleA1Bank,
+  "cils-a1": cilsA1Bank,
+  "trki-teu": trkiTeuBank,
+  toafl: toaflBank,
+  "cu-tfl": cuTflBank,
+  "hindi-a1": hindiA1Bank };
 for (const e of exams) if (BANKS[e.id]) Object.assign(e, BANKS[e.id]);
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));
