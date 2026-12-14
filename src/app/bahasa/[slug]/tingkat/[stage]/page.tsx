@@ -6,6 +6,8 @@ import { getLanguage, languages } from "@/data";
 import { stageById, stagesFor } from "@/data/levelPaths";
 import { stageContent } from "@/data/levelPathContent";
 import { StageSteps } from "@/components/path/StageSteps";
+import { stageMaterials } from "@/components/path/StageMaterial";
+import { stageGuide } from "@/data/stageGuides";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
 export const dynamicParams = false;
@@ -21,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l || !s) return {};
   return {
     title: `Jalur belajar ${s.label}: bahasa ${l.name} ${s.cefr.join("–")}`,
-    description: `Langkah demi langkah menuju ${s.label}: unit pelajaran, tata bahasa, bacaan, dan latihan ujian bahasa ${l.name} tingkat ${s.cefr.join("–")}.`,
+    description: `Langkah demi langkah menuju ${s.label} dengan materi penjelasan: unit pelajaran, tata bahasa, bacaan, dan latihan ujian bahasa ${l.name} tingkat ${s.cefr.join("–")}.`,
   };
 }
 
@@ -60,7 +62,7 @@ export default async function StagePage({ params }: { params: Promise<{ slug: st
       </PageHero>
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="wrap stack" style={{ maxWidth: 860, display: "grid", gap: 32 }}>
-          <StageSteps data={stageContent(l, s)} />
+          <StageSteps data={stageContent(l, s)} guide={stageGuide(l.slug, s.id)} materials={stageMaterials(l, s)} />
           <nav className="stage-nav" aria-label="Tahap lain">
             {prev ? (
               <Link className="btn btn-sm" href={`${base}${prev.id}/`}>

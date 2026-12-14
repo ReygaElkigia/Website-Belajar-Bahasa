@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import Link from "@/components/Link";
-import { BookOpenText, Brush, Check, ClipboardCheck, ListOrdered, Lock, Puzzle, Type } from "lucide-react";
+import { BookOpenText, Brush, Check, ChevronDown, ClipboardCheck, Compass, Lightbulb, ListOrdered, Lock, Puzzle, Type } from "lucide-react";
 import { PASS, useProgress, type ProgressState } from "@/lib/progress";
 import { useBankScores } from "@/lib/examBank";
 import { isPremium, isPremiumLevel, useAccount } from "@/lib/account";
+import type { StageGuide } from "@/data/stageGuides/types";
 
 export interface StageItem {
   id: string;
@@ -60,7 +61,40 @@ function Meter({ value, max, label }: { value: number; max: number; label: strin
   );
 }
 
-function ItemRow({ href, title, level, done, premium }: { href: string; title: string; level: string; done: boolean; premium: boolean }) {
+function ItemRow({
+  href,
+  title,
+  level,
+  done,
+  premium,
+  detail,
+}: {
+  href: string;
+  title: string;
+  level: string;
+  done: boolean;
+  premium: boolean;
+  /** Materi penjelasan; bila ada, baris bisa dibuka untuk membacanya. */
+  detail?: ReactNode;
+}) {
+  if (detail)
+    return (
+      <li className="stage-item stage-item-more" data-done={done || undefined}>
+        <details>
+          <summary>
+            <span className="stage-check" aria-hidden>
+              {done ? <Check size={14} /> : null}
+            </span>
+            <span className="stage-item-title">{title}</span>
+            <span className="level-chip">{level}</span>
+            {premium ? <Lock size={14} aria-label="Premium" /> : null}
+            {done ? <span className="sr-only">(selesai)</span> : null}
+            <ChevronDown className="stage-chev" size={16} aria-hidden />
+          </summary>
+          <div className="stage-detail">{detail}</div>
+        </details>
+      </li>
+    );
   return (
     <li className="stage-item" data-done={done || undefined}>
       <span className="stage-check" aria-hidden>
@@ -74,7 +108,7 @@ function ItemRow({ href, title, level, done, premium }: { href: string; title: s
   );
 }
 
-function ExamRow({ exam, locked }: { exam: StageExam; locked: boolean }) {
+function ExamRow({ exam, locked, detail }: { exam: StageExam; locked: boolean; detail?: ReactNode }) {
   const scores = useBankScores(exam.id);
   const mounted = useMounted();
   const answered = mounted ? Object.keys(scores).length : 0;
@@ -85,12 +119,20 @@ function ExamRow({ exam, locked }: { exam: StageExam; locked: boolean }) {
         {locked ? <Lock size={14} aria-label="Premium" /> : null}
       </Link>
       <Meter value={Math.min(answered, exam.total)} max={exam.total} label="soal bank dijawab" />
+      {detail ? (
+        <details className="stage-more">
+          <summary>
+            Tentang ujian ini: format dan tips <ChevronDown className="stage-chev" size={16} aria-hidden />
+          </summary>
+          <div className="stage-detail">{detail}</div>
+        </details>
+      ) : null}
     </li>
   );
 }
 
 /** Langkah berurutan satu tahap, lengkap dengan progres yang tersimpan di perangkat. */
-export function StageSteps({ data }: { data: StageData }) {
+export function StageSteps({ data, guide, materials = {} }: { data: StageData; guide?: StageGuide; materials?: Record<string, ReactNode> }) {
   const p = useProgress();
   const account = useAccount();
   const mounted = useMounted();
@@ -104,6 +146,26 @@ export function StageSteps({ data }: { data: StageData }) {
   let n = 0;
   return (
     <div className="stage-steps-wrap">
+      {guide ? (
+        <section className="stage-guide" aria-labelledby="stage-guide-title">
+          <h2 id="stage-guide-title" className="stage-title">
+            <Compass size={18} aria-hidden /> Yang dipelajari di tahap ini
+          </h2>
+          <p>{guide.intro}</p>
+          <ul className="stage-points">
+            {guide.points.map((x) => (
+              <li key={x}>{x}</li>
+            ))}
+          </ul>
+          <p className="stage-tip">
+            <Lightbulb size={18} aria-hidden />
+            <span>
+              <strong>Saran belajar:</strong> {guide.tip}
+            </span>
+          </p>
+        </section>
+      ) : null}
+
       <div className="stage-summary">
         <div className="bar" aria-hidden>
           <i style={{ width: `${mounted ? done.pct : 0}%` }} />
@@ -140,11 +202,19 @@ export function StageSteps({ data }: { data: StageData }) {
             <h2 className="stage-title">
               <ListOrdered size={18} aria-hidden /> Unit pelajaran
             </h2>
-            <p className="small muted">Kosakata, frasa, dan percakapan. Unit lulus bila skornya minimal {PASS}%.</p>
+            <p className="small muted">Ketuk unit untuk membaca ringkasan, kata kunci, dan frasanya, lalu mulai pelajarannya. Unit lulus bila skornya minimal {PASS}%.</p>
             <Meter value={mounted ? done.units : 0} max={data.units.length} label="unit lulus" />
             <ul className="stage-items">
               {data.units.map((u) => (
-                <ItemRow key={u.id} href={`${base}${u.id}/`} title={u.title} level={u.level} done={unitOk(u.id)} premium={lock(u.level)} />
+                <ItemRow
+                  key={u.id}
+                  href={`${base}${u.id}/`}
+                  title={u.title}
+                  level={u.level}
+                  done={unitOk(u.id)}
+                  premium={lock(u.level)}
+                  detail={materials[`unit:${u.id}`]}
+                />
               ))}
             </ul>
           </div>
@@ -160,6 +230,7 @@ export function StageSteps({ data }: { data: StageData }) {
               <p className="small muted">
                 {data.kanji.count} kanji lengkap dengan bacaan on dan kun, contoh kata, dan urutan goresan.
               </p>
+              {materials.kanji}
               <Link className="btn btn-sm" href={data.kanji.href}>
                 Pelajari kanji {data.kanji.label}
               </Link>
@@ -174,7 +245,7 @@ export function StageSteps({ data }: { data: StageData }) {
               <h2 className="stage-title">
                 <Puzzle size={18} aria-hidden /> Tata bahasa
               </h2>
-              <p className="small muted">Baca catatannya, lalu kerjakan latihannya. Topik dihitung selesai setelah dilatih sekali.</p>
+              <p className="small muted">Ketuk topik untuk membaca penjelasan dan contohnya, lalu kerjakan latihannya. Topik dihitung selesai setelah dilatih sekali.</p>
               <Meter value={mounted ? done.grammar : 0} max={data.grammar.length} label="topik dilatih" />
               <ul className="stage-items">
                 {data.grammar.map((g) => (
@@ -185,6 +256,7 @@ export function StageSteps({ data }: { data: StageData }) {
                     level={g.level}
                     done={mounted && !!p.grammar?.[data.slug]?.[g.id]}
                     premium={false}
+                    detail={materials[`grammar:${g.id}`]}
                   />
                 ))}
               </ul>
@@ -227,7 +299,7 @@ export function StageSteps({ data }: { data: StageData }) {
               <p className="small muted">Uji hasil belajar tahap ini dengan soal yang meniru format ujian aslinya, dari tahap Dasar sampai Mahir.</p>
               <ul className="stage-items stage-exams">
                 {data.exams.map((e) => (
-                  <ExamRow key={e.id} exam={e} locked={!premium && !e.free} />
+                  <ExamRow key={e.id} exam={e} locked={!premium && !e.free} detail={materials[`exam:${e.id}`]} />
                 ))}
               </ul>
             </div>
