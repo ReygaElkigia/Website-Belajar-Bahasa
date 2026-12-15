@@ -7,7 +7,7 @@ import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
 import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
 import { Baca } from "@/components/Term";
-import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, checkBuild, checkTyped, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
+import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, checkBuild, checkTyped, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
 import { kanjiTrack, type Track } from "@/lib/pathTracks";
 import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
 import { fullSentence } from "@/data/grammarDrills/parse";
@@ -22,6 +22,7 @@ import { MaoLive2D } from "../mao/MaoLive2D";
 import { PremiumLock, usePremiumLocked } from "../account/PremiumGate";
 import { Build, Choice, Gap, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
 import { PicImage } from "./PicImage";
+import { WriteExercise } from "./WriteExercise";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
 export const HINTS_PER_LESSON = 3;
@@ -42,6 +43,8 @@ function skipAnswer(ex: Exercise) {
     return { ok: false, solution: full, solutionRoman: ex.drill.roman, say: full, note: ex.drill.why };
   }
   if (!("item" in ex)) return { ok: false, solution: "" };
+  // Soal menulis yang dilewati bernilai 0 agar ikut menurunkan akurasi menulis.
+  if (ex.type === "write") return { ok: false, solution: ex.item.word, solutionRoman: ex.item.meaning, say: voiceOf(ex.item), score: 0 };
   const target = ex.type === "word" || ("pics" in ex && !!ex.pics) || (ex.type === "build" && ex.dir === "to-target");
   return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: voiceOf(ex.item) };
 }
@@ -221,6 +224,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
   const checker = useRef<(() => Answer) | null>(null);
   const started = useRef(Date.now());
   const seq = useRef(0);
+  /** Nilai soal menulis (0..100) di percobaan pertama; rata-ratanya menjadi akurasi pelajaran menulis. */
+  const scores = useRef<number[]>([]);
   // Pelafalan jawaban yang dijadwalkan setelah seruan Ikana; dibatalkan saat soal berganti.
   const sayTimer = useRef<number | undefined>(undefined);
   const hushAnswer = useCallback(() => {
@@ -249,13 +254,15 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
       const opened = units.filter((u) => Object.keys(getProgress().path[lang.slug] ?? {}).some((k) => k.startsWith(`${u.id}:`)));
       const src = (opened.length ? opened : units.slice(0, 2)).flatMap((u) => [...u.words, ...u.phrases]);
       ex = buildPractice(src, lang.tts, canSpeak);
+    } else if (track && tLesson?.write && track.write) {
+      ex = buildWriteLesson(tLesson.items, track.write);
     } else if (track && tLesson) {
       const pool = track.lessons.filter((l) => l.part === tLesson.part).flatMap((l) => l.items);
       ex = buildTrackLesson(tLesson.items, [...new Map(pool.map((i) => [i.id, i])).values()], track.listen, tLesson.review);
     } else ex = buildLesson(unit, def.n, allItems.filter((i) => i.kind === "word"), lang.tts, canSpeak);
     setSlots(ex.map((e) => ({ ex: e, key: ++seq.current })));
     // Latihan tata bahasa sudah punya penjelasan di halaman topiknya; sisanya dikenalkan dulu.
-    const toLearn = grammar ? [] : itemsToLearn(ex);
+    const toLearn = grammar || tLesson?.write ? [] : itemsToLearn(ex);
     setLearn(toLearn);
     setTotal(ex.length);
     setIdx(0);
@@ -265,6 +272,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     setHint(0);
     setCombo(0);
     setStats({ right: 0, wrong: 0, best: 0 });
+    scores.current = [];
     setSummary(null);
     started.current = Date.now();
     const p = getProgress();
@@ -290,7 +298,11 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
   const finish = useCallback(
     (right: number, wrong: number, best: number) => {
       const answered = right + wrong;
-      const acc = answered ? Math.round((right / answered) * 100) : 100;
+      const acc = scores.current.length
+        ? Math.round(scores.current.reduce((a, b) => a + b, 0) / scores.current.length)
+        : answered
+          ? Math.round((right / answered) * 100)
+          : 100;
       const ms = Date.now() - started.current;
       let xp: number;
       let stars = acc >= 95 ? 3 : acc >= 80 ? 2 : 1;
@@ -323,6 +335,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     (a: Answer) => {
       if (!slot) return;
       setResult(a);
+      if (a.score !== undefined && !slot.retry) scores.current.push(a.score);
       tuu({ type: "answer", correct: a.ok, source: "quiz" });
       // Catat kata yang salah; di sesi ulangan, jawaban benar menghapusnya dari daftar.
       const it = "item" in slot.ex ? slot.ex.item : null;
@@ -341,7 +354,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
         setCombo(0);
         sfx.wrong();
         setStats((s) => ({ ...s, wrong: s.wrong + (slot.retry ? 0 : 1) }));
-        if (!practice) {
+        // Menulis dengan jari atau mouse tidak mengurangi hati: tulisan kurang rapi cukup diulang.
+        if (!practice && slot.ex.type !== "write") {
           loseHeart();
           window.setTimeout(() => sfx.heart(), 250);
         }
@@ -730,6 +744,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
             <Build ex={ex} {...common} check={checkBuild} />
           ) : ex.type === "gap" ? (
             <Gap ex={ex} {...common} />
+          ) : ex.type === "write" ? (
+            <WriteExercise ex={ex} {...common} />
           ) : (
             <Speak ex={ex} {...common} />
           )}

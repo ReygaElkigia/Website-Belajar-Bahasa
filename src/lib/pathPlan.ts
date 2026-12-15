@@ -13,7 +13,7 @@ export interface PathLesson {
   key: string;
   title: string;
   about: string;
-  icon: "book" | "chat" | "trophy" | "glyph";
+  icon: "book" | "chat" | "trophy" | "glyph" | "write";
   /** Huruf atau kanji yang tampil di lingkaran pelajaran huruf/kanji. */
   face?: string;
   href: string;
@@ -43,7 +43,7 @@ const trackLesson = (slug: string, track: TrackLite, l: TrackLessonLite, owner: 
   key: l.key,
   title: l.title,
   about: l.about,
-  icon: "glyph",
+  icon: l.write ? "write" : "glyph",
   face: l.face,
   href: `/bahasa/${slug}/pelajaran/?u=${track.id}&l=${l.n}`,
   owner,
@@ -95,14 +95,21 @@ export function buildPathSections<U extends UnitLike>(
     });
     // Kanji tingkat ini dibagi rata ke sela-sela unit.
     if (kanji?.lessons.length && U) {
-      const L = kanji.lessons.length;
-      const part = kanji.lessons.slice(Math.floor((i * L) / U), Math.floor(((i + 1) * L) / U));
+      // Pelajaran menulis tetap menempel pada pelajaran kanji sebelumnya.
+      const groups: TrackLessonLite[][] = [];
+      for (const l of kanji.lessons) {
+        if (l.write && groups.length) groups[groups.length - 1].push(l);
+        else groups.push([l]);
+      }
+      const G = groups.length;
+      const part = groups.slice(Math.floor((i * G) / U), Math.floor(((i + 1) * G) / U)).flat();
+      const learn = part.filter((l) => !l.write).length;
       if (part.length)
         out.push({
           kind: "track",
           id: `${kanji.id}-${i}`,
           kicker: `${kanji.title} · bagian ${i + 1} dari ${U}`,
-          title: `${part.length} pelajaran kanji`,
+          title: learn < part.length ? `${learn} kelompok kanji, kenali dan tulis` : `${learn} pelajaran kanji`,
           more: { href: `/bahasa/${slug}/kanji/${kanji.id.replace("kanji-", "")}/`, label: "Daftar" },
           glyph: part[0].face ?? "",
           lessons: part.map((l) => trackLesson(slug, kanji, l, kanji.title)),

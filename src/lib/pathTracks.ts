@@ -6,8 +6,8 @@
  */
 
 import type { Alphabet } from "@/data/types";
-import type { KanjiRow } from "@/data/kanji/meta";
-import type { Item } from "@/lib/lessons";
+import { CHUNK, type KanjiRow } from "@/data/kanji/meta";
+import type { Item, WriteInfo } from "@/lib/lessons";
 
 export interface TrackLesson {
   n: number;
@@ -18,6 +18,8 @@ export interface TrackLesson {
   part: string;
   /** Ulangan seluruh kumpulan, bukan huruf baru. */
   review?: boolean;
+  /** Latihan menulis huruf pelajaran sebelumnya (jiplak lalu tulis dari ingatan). */
+  write?: boolean;
   items: Item[];
 }
 
@@ -27,14 +29,17 @@ export interface Track {
   title: string;
   /** Soal dengar hanya untuk huruf; satu kanji punya banyak cara baca. */
   listen: boolean;
+  /** Bahan latihan menulis; kosong bila aksara ini tidak dilatih menulis. */
+  write?: WriteInfo;
   lessons: TrackLesson[];
 }
 
 /** Ringkasan pelajaran untuk peta Jalur; face = huruf pertama untuk lingkaran pelajaran. */
 export type TrackLessonLite = Omit<TrackLesson, "items"> & { face?: string };
-export type TrackLite = Omit<Track, "lessons"> & { lessons: TrackLessonLite[] };
+export type TrackLite = Omit<Track, "lessons" | "write"> & { lessons: TrackLessonLite[] };
 
-export const GLYPHS_PER_LESSON = 8;
+/** Satu paket huruf paling banyak 6 huruf, mis. satu baris tabel あいうえお. */
+export const GLYPHS_PER_PACK = 6;
 export const KANJI_PER_LESSON = 10;
 
 /** Bagi rata: 46 huruf per 8 menjadi 8, 8, 8, 8, 7, 7. */
@@ -52,43 +57,84 @@ export function chunk<T>(list: T[], size: number): T[][] {
 
 const preview = (items: Item[]) => items.slice(0, 6).map((i) => i.word).join(" ") + (items.length > 6 ? " …" : "");
 
-export function alphabetTrack(alphabet: Alphabet): Track {
+/** Huruf yang dilatih menulis: aksara non-Latin, satu huruf atau suku kata pendek. */
+const writable = (it: Item) => !/[A-Za-z\sـ]/.test(it.word) && [...it.word].length <= 3;
+
+/**
+ * Paket huruf mengikuti baris tabel di bab Huruf (あいうえお, かきくけこ, …).
+ * Baris yang terlalu pendek digabung dengan baris berikutnya (わを + ん),
+ * baris yang terlalu panjang dibagi dua (ㄱㄴㄷㄹ + ㅁㅂㅅ).
+ */
+function packs<T>(rows: T[][]): T[][] {
+  const out: T[][] = [];
+  let carry: T[] = [];
+  for (const row of rows) {
+    const r = [...carry, ...row];
+    carry = [];
+    if (r.length < 3 && row !== rows[rows.length - 1]) carry = r;
+    else if (r.length > GLYPHS_PER_PACK) out.push(...chunk(r, 5));
+    else out.push(r);
+  }
+  if (carry.length) {
+    if (out.length && out[out.length - 1].length + carry.length <= GLYPHS_PER_PACK) out[out.length - 1].push(...carry);
+    else out.push(carry);
+  }
+  return out;
+}
+
+export function alphabetTrack(alphabet: Alphabet, write?: WriteInfo): Track {
   const seen = new Set<string>();
   const lessons: TrackLesson[] = [];
+  const add = (l: Omit<TrackLesson, "n" | "key">) => {
+    const n = lessons.length + 1;
+    lessons.push({ n, key: `huruf:${n}`, ...l });
+  };
   for (const s of alphabet.sections) {
-    // Huruf yang sudah dikenalkan di kumpulan sebelumnya tidak diulang (mis. "huruf yang menipu" bahasa Rusia).
-    const items: Item[] = s.items
-      .filter((g): g is NonNullable<typeof g> => !!g && !seen.has(g.char))
-      .map((g) => {
-        seen.add(g.char);
-        return { id: `huruf:${g.char}`, word: g.char, meaning: g.roman, note: g.note, say: g.say, kind: "word" as const, glyph: "huruf" as const };
-      });
-    if (!items.length) continue;
-    const parts = chunk(items, GLYPHS_PER_LESSON);
-    parts.forEach((part, i) => {
-      const n = lessons.length + 1;
-      lessons.push({ n, key: `huruf:${n}`, title: parts.length > 1 ? `${s.title} ${i + 1}` : s.title, about: `Kenali ${preview(part)}`, part: s.title, items: part });
-    });
-    if (parts.length > 1) {
-      const n = lessons.length + 1;
-      lessons.push({ n, key: `huruf:${n}`, title: `Ulangan ${s.title.toLowerCase()}`, about: `Semua ${items.length} huruf ${s.title.toLowerCase()} diacak.`, part: s.title, review: true, items });
+    // Baris tabel; huruf yang sudah dikenalkan di kumpulan sebelumnya tidak diulang (mis. "huruf yang menipu" bahasa Rusia).
+    const cols = s.cols || GLYPHS_PER_PACK;
+    const rows: Item[][] = [];
+    for (let i = 0; i < s.items.length; i += cols)
+      rows.push(
+        s.items
+          .slice(i, i + cols)
+          .filter((g): g is NonNullable<typeof g> => !!g && !seen.has(g.char))
+          .map((g) => {
+            seen.add(g.char);
+            return { id: `huruf:${g.char}`, word: g.char, meaning: g.roman, note: g.note, say: g.say, kind: "word" as const, glyph: "huruf" as const };
+          }),
+      );
+    const parts = packs(rows.filter((r) => r.length));
+    if (!parts.length) continue;
+    for (const part of parts) {
+      const face = part.map((i) => i.word).join(part.some((i) => [...i.word].length > 1) ? " " : "");
+      add({ title: face, about: `Kenali bunyi ${part.map((i) => i.meaning.split(" / ")[0]).join(", ")}`, part: s.title, items: part });
+      if (write && part.every(writable))
+        add({ title: `Menulis ${face}`, about: "Jiplak urutan goresannya, lalu tulis dari ingatan.", part: s.title, write: true, items: part });
     }
+    const all = parts.flat();
+    if (parts.length > 1)
+      add({ title: `Ulangan ${s.title.toLowerCase()}`, about: `Semua ${all.length} huruf ${s.title.toLowerCase()} diacak.`, part: s.title, review: true, items: all });
   }
-  return { id: "huruf", title: alphabet.title, listen: true, lessons };
+  return { id: "huruf", title: alphabet.title, listen: true, write, lessons };
 }
 
 export function kanjiTrack(level: string, label: string, rows: KanjiRow[]): Track {
   const items: Item[] = rows.map(([k, meaning]) => ({ id: `kanji:${k}`, word: k, meaning, kind: "word" as const, glyph: "kanji" as const }));
-  const parts = chunk(items, KANJI_PER_LESSON);
-  return {
-    id: `kanji-${level}`,
-    title: `Kanji ${label}`,
-    listen: false,
-    lessons: parts.map((part, i) => ({ n: i + 1, key: `kanji-${level}:${i + 1}`, title: `Kanji ${label} ${i + 1}`, about: `Kenali arti ${preview(part)}`, part: label, items: part })),
-  };
+  // Urutan goresan dari berkas kanji yang sama dengan halaman Kanji: 60 kanji per berkas.
+  const files = Object.fromEntries(rows.map(([k], i) => [k, `kanji/${level.toUpperCase()}-${Math.floor(i / CHUNK)}`]));
+  const lessons: TrackLesson[] = [];
+  chunk(items, KANJI_PER_LESSON).forEach((part, i) => {
+    const add = (l: Omit<TrackLesson, "n" | "key">) => {
+      const n = lessons.length + 1;
+      lessons.push({ n, key: `kanji-${level}:${n}`, ...l });
+    };
+    add({ title: `Kanji ${label} ${i + 1}`, about: `Kenali arti ${preview(part)}`, part: label, items: part });
+    add({ title: `Menulis kanji ${label} ${i + 1}`, about: `Jiplak urutan goresan ${preview(part)}`, part: label, write: true, items: part });
+  });
+  return { id: `kanji-${level}`, title: `Kanji ${label}`, listen: false, write: { guides: "cjk", files }, lessons };
 }
 
 /** Bagian pendek tulisan untuk lingkaran pelajaran: "c + a, o, u" menjadi "c". */
 const faceOf = (word = "") => word.split(/[\s/+,]+/)[0] || word;
 
-export const liteTrack = (t: Track): TrackLite => ({ ...t, lessons: t.lessons.map(({ items, ...rest }) => ({ ...rest, face: faceOf(items[0]?.word) })) });
+export const liteTrack = ({ write: _write, ...t }: Track): TrackLite => ({ ...t, lessons: t.lessons.map(({ items, ...rest }) => ({ ...rest, face: faceOf(items[0]?.word) })) });

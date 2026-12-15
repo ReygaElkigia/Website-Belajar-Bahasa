@@ -33,7 +33,7 @@ export function PathStart({
   const flat = useMemo(
     () =>
       buildPathSections(slug, unitsOfStage(units, stage), stage, firstStage, extras).flatMap((sec) =>
-        sec.lessons.map((l) => ({ key: l.key, unit: sec.kind === "unit" ? sec.u.id : undefined, l, where: sec.kind === "unit" ? `Unit ${sec.ui + 1}: ${sec.u.title} · ` : "" })),
+        sec.lessons.map((l) => ({ key: l.key, unit: sec.kind === "unit" ? sec.u.id : undefined, l, where: sec.kind === "unit" ? `Unit ${sec.ui + 1}: ${sec.u.title} · ` : sec.id.startsWith("huruf") ? `${sec.title} · ` : "" })),
       ),
     [slug, units, stage, firstStage, extras],
   );

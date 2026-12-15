@@ -47,7 +47,18 @@ export type Exercise =
   | { type: "type"; item: Item }
   | { type: "build"; item: Item; dir: "to-id" | "to-target"; tiles: string[]; answer: string[] }
   | { type: "speak"; item: Item }
-  | { type: "gap"; id: string; drill: Drill; options: DrillOpt[] };
+  | { type: "gap"; id: string; drill: Drill; options: DrillOpt[] }
+  /** Menulis huruf: ghost = jiplak huruf samar; tanpa ghost = tulis dari ingatan. file = data urutan goresan di public/strokes. */
+  | { type: "write"; item: Item; file?: string; guides: WriteGuides; ghost: boolean };
+
+/** Garis bantu kotak tulis per aksara (sama dengan latihan menulis di halaman Huruf). */
+export type WriteGuides = "cjk" | "latin" | "arab" | "thai" | "deva";
+
+/** Bahan latihan menulis untuk satu aksara: garis bantu dan berkas data goresan per huruf. */
+export interface WriteInfo {
+  guides: WriteGuides;
+  files: Record<string, string>;
+}
 
 /** Bahan satu topik tata bahasa untuk dilatih. */
 export interface GrammarPack {
@@ -389,6 +400,16 @@ export function buildTrackLesson(fresh: Item[], pool: Item[], listen: boolean, r
   quiz(mix.slice(0, 4));
   if (fresh.length >= 3) ex.push({ type: "match", items: matchSet(shuffle(fresh)) });
   quiz(mix.slice(4, 7));
+  return ex;
+}
+
+/**
+ * Latihan menulis satu paket huruf: jiplak setiap huruf sesuai urutan
+ * goresan, lalu tulis beberapa dari ingatan tanpa contoh.
+ */
+export function buildWriteLesson(items: Item[], write: WriteInfo, memory = 2): Exercise[] {
+  const ex: Exercise[] = items.map((it) => ({ type: "write", item: it, file: write.files[it.word], guides: write.guides, ghost: true }));
+  for (const it of sample(items, Math.min(memory, items.length))) ex.push({ type: "write", item: it, file: write.files[it.word], guides: write.guides, ghost: false });
   return ex;
 }
 
