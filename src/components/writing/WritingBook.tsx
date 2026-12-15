@@ -226,7 +226,17 @@ export function WritingBook({ slug, sets, tts, dir, speakable = true }: Props) {
 
   const pages: Page[] = useMemo(() => {
     const out: Page[] = [];
-    for (let i = 0; i < chars.length; i += CHARS_PER_PAGE) out.push({ kind: "chars", items: chars.slice(i, i + CHARS_PER_PAGE) });
+    if (set?.pages) {
+      // Halaman tetap (baris tabel), hanya huruf yang punya data; huruf lain di akhir.
+      const has = new Set(chars);
+      const used = new Set(set.pages.flat());
+      for (const pg of set.pages) {
+        const items = pg.filter((c) => has.has(c));
+        if (items.length) out.push({ kind: "chars", items });
+      }
+      const rest = chars.filter((c) => !used.has(c));
+      for (let i = 0; i < rest.length; i += CHARS_PER_PAGE) out.push({ kind: "chars", items: rest.slice(i, i + CHARS_PER_PAGE) });
+    } else for (let i = 0; i < chars.length; i += CHARS_PER_PAGE) out.push({ kind: "chars", items: chars.slice(i, i + CHARS_PER_PAGE) });
     const words = set?.words ?? [];
     for (let i = 0; i < words.length; i += WORDS_PER_PAGE) out.push({ kind: "words", items: words.slice(i, i + WORDS_PER_PAGE) });
     return out;

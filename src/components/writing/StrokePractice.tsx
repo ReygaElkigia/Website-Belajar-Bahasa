@@ -43,6 +43,8 @@ export interface PracticeSet {
   glyphs?: { char: string; roman: string }[];
   /** Hanya huruf ini (dan urutannya) dari berkas data yang dipakai bersama */
   only?: string[];
+  /** Pembagian halaman di Buku latihan menulis (mis. per baris tabel kana); default lima huruf per halaman */
+  pages?: string[][];
   guides: Guides;
 }
 

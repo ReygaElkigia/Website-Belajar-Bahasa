@@ -54,6 +54,24 @@ export const WRITING_RULES: Record<WritingSlug, { title: string; rules: string[]
 
 type Glyph = { char: string; roman: string };
 
+/**
+ * Baris tabel huruf (sepanjang cols), tanpa sel kosong. Baris pendek yang
+ * berurutan digabung selama muat lima huruf, jadi わ・を dan ん satu halaman.
+ */
+function tableRows(sec: Language["alphabet"]["sections"][number] | undefined): string[][] {
+  if (!sec) return [];
+  const cols = sec.cols ?? 5;
+  const rows: string[][] = [];
+  for (let i = 0; i < sec.items.length; i += cols) {
+    const row = sec.items.slice(i, i + cols).filter((g): g is NonNullable<typeof g> => !!g).map((g) => g.char);
+    if (!row.length) continue;
+    const last = rows[rows.length - 1];
+    if (last && last.length < cols && row.length < cols && last.length + row.length <= cols) last.push(...row);
+    else rows.push(row);
+  }
+  return rows;
+}
+
 const sectionGlyphs = (l: Language, i: number): Glyph[] =>
   (l.alphabet.sections[i]?.items ?? []).filter((g): g is NonNullable<typeof g> => !!g).map((g) => ({ char: g.char, roman: g.roman }));
 
@@ -62,11 +80,14 @@ export function writingSets(l: Language): PracticeSet[] {
   const s = l.slug as WritingSlug;
   // Romanisasi huruf dari halaman Huruf, untuk label kotak huruf.
   const glyphs: Glyph[] = l.alphabet.sections.flatMap((_, i) => sectionGlyphs(l, i));
-  if (s === "jepang")
+  if (s === "jepang") {
+    // Halaman buku mengikuti baris tabel kana (あ行, か行, ...); dakuten dan handakuten ikut hiragana.
+    const kanaRows = (...idx: number[]) => idx.flatMap((i) => tableRows(l.alphabet.sections[i]));
     return [
-      { id: "hiragana", title: "Hiragana", file: "jepang-hiragana", glyphs, guides: "cjk" },
-      { id: "katakana", title: "Katakana", file: "jepang-katakana", glyphs, guides: "cjk" },
+      { id: "hiragana", title: "Hiragana", file: "jepang-hiragana", glyphs, guides: "cjk", pages: kanaRows(0, 2) },
+      { id: "katakana", title: "Katakana", file: "jepang-katakana", glyphs, guides: "cjk", pages: kanaRows(1) },
     ];
+  }
   if (s === "korea")
     return [
       { id: "konsonan", title: "Konsonan dasar", file: "korea-jamo", only: [..."ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ"], glyphs, guides: "cjk" },
