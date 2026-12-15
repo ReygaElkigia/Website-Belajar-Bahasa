@@ -83,9 +83,19 @@ export function writingSets(l: Language): PracticeSet[] {
   if (s === "jepang") {
     // Halaman buku mengikuti baris tabel kana (あ行, か行, ...); dakuten dan handakuten ikut hiragana.
     const kanaRows = (...idx: number[]) => idx.flatMap((i) => tableRows(l.alphabet.sections[i]));
+    // Tabel dakuten di halaman Huruf hanya hiragana; katakananya ガ〜ポ diturunkan (titik kode + 0x60).
+    const toKata = (c: string) => String.fromCodePoint(c.codePointAt(0)! + 0x60);
+    const kataDaku = sectionGlyphs(l, 2).map((g) => ({ char: toKata(g.char), roman: g.roman }));
     return [
       { id: "hiragana", title: "Hiragana", file: "jepang-hiragana", glyphs, guides: "cjk", pages: kanaRows(0, 2) },
-      { id: "katakana", title: "Katakana", file: "jepang-katakana", glyphs, guides: "cjk", pages: kanaRows(1) },
+      {
+        id: "katakana",
+        title: "Katakana",
+        file: "jepang-katakana",
+        glyphs: [...glyphs, ...kataDaku],
+        guides: "cjk",
+        pages: [...kanaRows(1), ...kanaRows(2).map((row) => row.map(toKata))],
+      },
     ];
   }
   if (s === "korea")
