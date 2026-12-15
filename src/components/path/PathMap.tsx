@@ -194,6 +194,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
     if (d.icon === "chat") return <MessageCircle size={28} strokeWidth={2.4} />;
     if (d.icon === "talk") return <MessagesSquare size={28} strokeWidth={2.4} />;
     if (d.icon === "free") return <Mic size={28} strokeWidth={2.4} />;
+    if (d.icon === "puzzle") return <Puzzle size={28} strokeWidth={2.4} />;
     return <BookOpen size={28} strokeWidth={2.4} />;
   };
 
