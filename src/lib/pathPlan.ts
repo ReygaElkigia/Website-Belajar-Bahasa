@@ -13,7 +13,7 @@ export interface PathLesson {
   key: string;
   title: string;
   about: string;
-  icon: "book" | "chat" | "trophy" | "glyph" | "write";
+  icon: "book" | "chat" | "talk" | "trophy" | "glyph" | "write";
   /** Huruf atau kanji yang tampil di lingkaran pelajaran huruf/kanji. */
   face?: string;
   href: string;

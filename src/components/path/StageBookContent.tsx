@@ -8,7 +8,9 @@ import type { ReactNode } from "react";
 import Link from "@/components/Link";
 import { ClipboardCheck, Dumbbell, Lightbulb, NotebookPen, Play } from "lucide-react";
 import type { Language } from "@/data/types";
-import { unitPhrases, unitVocab } from "@/data";
+import { unitVocab } from "@/data";
+import { dialogFor, unitPhrasesAll } from "@/data/speaking";
+import { LESSON_DIALOG } from "@/data/speaking/units";
 import { unitsFor } from "@/data/curriculum";
 import type { GrammarTopic } from "@/data/grammarPractice";
 import { grammarByUnit } from "@/data/stagePlan";
@@ -185,7 +187,8 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
   for (const u of units) {
     const ui = all.findIndex((x) => x.id === u.id);
     const vocab = unitVocab(l, u.id);
-    const phrases = unitPhrases(l, u.id);
+    const phrases = unitPhrasesAll(l, u.id);
+    const dialog = dialogFor(l, u.id);
     const grammar = byUnit.get(u.id) ?? [];
     const reads = readAfter.get(u.id) ?? [];
     chapters.push({
@@ -230,6 +233,25 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
                     </li>
                   ))}
                 </ul>
+              </>
+            ) : null}
+            {dialog ? (
+              <>
+                <h3>Percakapan: {dialog.title}</h3>
+                <p className="small muted">{dialog.scene}</p>
+                <ul className="vocab book-dialog">
+                  {dialog.lines.map((d) => (
+                    <li key={d.id} className="vocab-row" data-who={d.who}>
+                      <span className="book-dialog-who">{d.who === "a" ? dialog.partner : "Kamu"}</span>
+                      <TermView term={{ word: d.word, roman: d.roman, baca: d.baca }} lang={l} showNote={false} />
+                      <span className="vocab-meaning">{d.meaning}</span>
+                      <SpeakButton text={d.word} lang={l.tts} />
+                    </li>
+                  ))}
+                </ul>
+                <p className="small">
+                  <Link href={`/bahasa/${l.slug}/pelajaran/?u=${u.id}&l=${LESSON_DIALOG}`}>Latih percakapan ini dengan bermain peran</Link>
+                </p>
               </>
             ) : null}
             {grammar.length ? (

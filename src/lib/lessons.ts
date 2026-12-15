@@ -5,7 +5,8 @@
  * yang dibuat dari kosakata dan frasa unit itu.
  */
 
-import { concepts } from "@/data/curriculum";
+import { concepts, phraseConcepts } from "@/data/curriculum";
+import { EXTRA_PHRASES_PER_UNIT, LESSON_DIALOG, LESSON_PHRASES_2, SPEAKING_UNITS } from "@/data/speaking/units";
 import type { Drill, DrillOpt } from "@/data/grammarDrills/parse";
 
 export interface Item {
@@ -36,6 +37,20 @@ export interface UnitPack {
   level: string;
   words: Item[];
   phrases: Item[];
+  /** Dialog untuk pelajaran Percakapan (unit A1–B1). */
+  dialog?: DialogPack;
+}
+
+/** Satu baris dialog: a = lawan bicara (diperankan Ikana), b = pengguna. */
+export interface DialogLine extends Item {
+  who: "a" | "b";
+}
+
+export interface DialogPack {
+  title: string;
+  partner: string;
+  scene: string;
+  lines: DialogLine[];
 }
 
 export type Exercise =
@@ -49,7 +64,13 @@ export type Exercise =
   | { type: "speak"; item: Item }
   | { type: "gap"; id: string; drill: Drill; options: DrillOpt[] }
   /** Menulis huruf: ghost = jiplak huruf samar; tanpa ghost = tulis dari ingatan. file = data urutan goresan di public/strokes. */
-  | { type: "write"; item: Item; file?: string; guides: WriteGuides; ghost: boolean };
+  | { type: "write"; item: Item; file?: string; guides: WriteGuides; ghost: boolean }
+  /** Percakapan: baca dan dengarkan seluruh dialog dulu. */
+  | { type: "dialog"; dialog: DialogPack }
+  /** Percakapan: pilih balasan untuk baris lawan bicara sebelum baris ke-at. */
+  | { type: "reply"; dialog: DialogPack; at: number; options: Item[] }
+  /** Percakapan: bermain peran, ucapkan baris ke-at setelah mendengar lawan bicara. */
+  | { type: "roleplay"; dialog: DialogPack; at: number };
 
 /** Garis bantu kotak tulis per aksara (sama dengan latihan menulis di halaman Huruf). */
 export type WriteGuides = "cjk" | "latin" | "arab" | "thai" | "deva";
@@ -74,7 +95,7 @@ export interface LessonDef {
   key: string;
   title: string;
   about: string;
-  icon: "book" | "chat" | "trophy";
+  icon: "book" | "chat" | "talk" | "trophy";
 }
 
 /** Jumlah kata baru per pelajaran. */
@@ -82,6 +103,9 @@ export const WORDS_PER_LESSON = 5;
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 
 const wordsInUnit = (unit: string) => concepts.filter((c) => c.unit === unit).length;
+const phrasesInUnit = (unit: string) => phraseConcepts.filter((p) => p.unit === unit).length + (SPEAKING_UNITS.has(unit) ? EXTRA_PHRASES_PER_UNIT : 0);
+/** Frasa dibagi dua pelajaran bila lebih dari 6. */
+const splitPhrases = (unit: string) => phrasesInUnit(unit) > 6;
 
 /**
  * Pelajaran satu unit, berurutan. Nomor pelajaran (n) dan kuncinya tetap:
@@ -101,14 +125,20 @@ export function lessonDefs(unit: string): LessonDef[] {
     { n: 1, key: `${unit}:1`, title: "Kata baru I", about: "Kenali lima kata pertama.", icon: "book" },
     { n: 2, key: `${unit}:2`, title: "Kata baru II", about: "Lima kata berikutnya, plus ulangan.", icon: "book" },
     ...extra,
-    { n: 3, key: `${unit}:3`, title: "Frasa", about: "Susun kalimat dan dengarkan frasa unit.", icon: "chat" },
+    { n: 3, key: `${unit}:3`, title: splitPhrases(unit) ? "Frasa I" : "Frasa", about: "Susun kalimat dan dengarkan frasa unit.", icon: "chat" },
+    ...(splitPhrases(unit)
+      ? [{ n: LESSON_PHRASES_2, key: `${unit}:${LESSON_PHRASES_2}`, title: "Frasa II", about: "Frasa berikutnya, plus ulangan.", icon: "chat" as const }]
+      : []),
+    ...(SPEAKING_UNITS.has(unit)
+      ? [{ n: LESSON_DIALOG, key: `${unit}:${LESSON_DIALOG}`, title: "Percakapan", about: "Dengarkan dialog, pilih balasan, lalu bermain peran dan bicara.", icon: "talk" as const }]
+      : []),
     { n: 4, key: `${unit}:4`, title: "Tantangan unit", about: "Campuran semua latihan. Lulus dengan akurasi 70% untuk menamatkan unit.", icon: "trophy" },
   ];
 }
 
 /** Pelajaran kata baru ke-berapa (0, 1, 2, ...) untuk nomor pelajaran n; -1 bila bukan pelajaran kata. */
 export function wordLessonIndex(n: number) {
-  return n === 1 || n === 2 ? n - 1 : n >= 5 ? n - 3 : -1;
+  return n === 1 || n === 2 ? n - 1 : n >= 5 && n < LESSON_PHRASES_2 ? n - 3 : -1;
 }
 
 /* ---------- Utilitas ---------- */
@@ -347,8 +377,13 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     return ex;
   }
 
-  if (n === 3) {
-    const phrases = unit.phrases.length ? unit.phrases : words.slice(0, 3);
+  if (n === LESSON_DIALOG && unit.dialog) return buildDialogLesson(unit.dialog, canSpeak, locale);
+
+  if (n === 3 || n === LESSON_PHRASES_2) {
+    // Lebih dari 6 frasa: Frasa I separuh pertama, Frasa II sisanya plus dua ulangan.
+    const all = unit.phrases.length ? unit.phrases : words.slice(0, 3);
+    const half = all.length > 6 ? Math.ceil(all.length / 2) : all.length;
+    const phrases = n === 3 ? all.slice(0, half) : [...all.slice(half), ...sample(all.slice(0, half), 2)];
     const phrasePool = [...phrases, ...pool.filter((p) => p.kind === "phrase")];
     for (const p of phrases) {
       ex.push({ type: "meaning", item: p, options: options(p, phrasePool.length >= 4 ? phrasePool : [...phrasePool, ...pool]) });
@@ -410,6 +445,25 @@ export function buildTrackLesson(fresh: Item[], pool: Item[], listen: boolean, r
 export function buildWriteLesson(items: Item[], write: WriteInfo, memory = 2): Exercise[] {
   const ex: Exercise[] = items.map((it) => ({ type: "write", item: it, file: write.files[it.word], guides: write.guides, ghost: true }));
   for (const it of sample(items, Math.min(memory, items.length))) ex.push({ type: "write", item: it, file: write.files[it.word], guides: write.guides, ghost: false });
+  return ex;
+}
+
+/**
+ * Pelajaran Percakapan: baca dan dengarkan dialog, pilih balasan untuk setiap
+ * baris lawan bicara, lalu bermain peran dengan mengucapkan baris sendiri.
+ * Tanpa pengenal suara, bermain peran diganti menyusun kalimat balasan.
+ */
+export function buildDialogLesson(dialog: DialogPack, canSpeak: boolean, locale: string): Exercise[] {
+  const ex: Exercise[] = [{ type: "dialog", dialog }];
+  const mine = dialog.lines.map((l, i) => ({ l, i })).filter(({ l }) => l.who === "b");
+  for (const { l, i } of mine) {
+    const others = shuffle(mine.filter((m) => m.i !== i).map((m) => m.l)).slice(0, 2);
+    ex.push({ type: "reply", dialog, at: i, options: shuffle([l, ...others]) });
+  }
+  for (const { l, i } of mine) {
+    if (canSpeak) ex.push({ type: "roleplay", dialog, at: i });
+    else ex.push(buildExercise(l, "to-target", locale, dialog.lines));
+  }
   return ex;
 }
 
