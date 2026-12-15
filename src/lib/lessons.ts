@@ -414,7 +414,43 @@ const ARTICLES = new Set(["der", "die", "das", "den", "dem", "des", "ein", "eine
  * sandang juga dicari tanpa kata sandangnya. Kata satu huruf CJK dilewati
  * karena mudah tertukar dengan bagian kata lain (日 di 日本).
  */
-function findWord(text: string, w: Item, locale: string): { at: number; text: string } | null {
+/**
+ * Bentuk kata Jepang yang dicari di kalimat (shape): 0 bentuk kamus, 1 tanpa する
+ * (勉強する → 勉強します), 2 tanpa kana terakhir (食べる → 食べません), 3 kanji
+ * awalnya saja (働く → 働いて, 辛い → 辛く). Bentuk 1–3 hanya untuk verba dan
+ * adjektiva; pengecohnya memakai bentuk yang sama agar tidak tertebak dari bentuknya.
+ */
+const JA_SHAPES: ((w: string) => string | null)[] = [
+  (w) => w,
+  (w) => (w.endsWith("する") && [...w].length > 2 ? w.slice(0, -2) : null),
+  (w) => (/[\u3041-\u3096]$/.test(w) && /\p{Script=Han}/u.test(w) && [...w].length >= 2 ? w.slice(0, -1) : null),
+  (w) => w.match(/^\p{Script=Han}+/u)?.[0] ?? null,
+];
+const JA_INFLECTS = new Set(["verba", "adjektiva"]);
+
+/**
+ * Kata Jepang di kalimat, hanya bila awal dan akhirnya tepat di batas kata
+ * (お/水/を cocok untuk 水; 大学生 tidak cocok untuk 学生).
+ */
+function findJa(text: string, w: Item): { at: number; text: string; shape: number } | null {
+  const Seg = (Intl as unknown as { Segmenter?: new (l: string, o: { granularity: "word" }) => { segment(s: string): Iterable<{ segment: string; index: number }> } }).Segmenter;
+  if (!Seg) return null;
+  const edges = new Set<number>([text.length]);
+  for (const p of new Seg("ja-JP", { granularity: "word" }).segment(text)) edges.add(p.index);
+  // Kanji awal (話 dari 話す) dicoba sebelum "tanpa kana terakhir" agar pengecohnya rapi (知, 住, 分), bukan 分か.
+  const shapes = JA_INFLECTS.has(w.pos ?? "") ? [0, 1, 3, 2] : [0];
+  for (const alt of w.word.split(" / ").map((x) => x.trim()).filter(Boolean))
+    for (const shape of shapes) {
+      const form = JA_SHAPES[shape](alt);
+      if (!form || (shape > 0 && form === alt)) continue;
+      for (let at = text.indexOf(form); at >= 0; at = text.indexOf(form, at + 1))
+        if (edges.has(at) && edges.has(at + form.length)) return { at, text: form, shape };
+    }
+  return null;
+}
+
+function findWord(text: string, w: Item, locale: string): { at: number; text: string; shape?: number } | null {
+  if (/^ja/.test(locale)) return findJa(text, w);
   const main = mainForm(w.word);
   const parts = main.split(/\s+/);
   const forms = [main, ...(parts.length === 2 && ARTICLES.has(parts[0].toLowerCase()) ? [parts[1]] : [])];
@@ -448,7 +484,8 @@ const bare = (s: string) => s.replace(/^[¡¿"“‘(«]+|[.,!?;:"”’)»。�
 const caseLike = (model: string, s: string) => (/^\p{Lu}/u.test(model) && /^\p{Ll}/u.test(s) ? s[0].toUpperCase() + s.slice(1) : s);
 
 /** "Lengkapi kalimat": kata unit dikosongkan dari frasa, pilihannya kata unit lain (kelas kata sama dulu). */
-function wordCloze(phrase: Item, w: Item, hit: { at: number; text: string }, pool: Item[]): Exercise | null {
+function wordCloze(phrase: Item, w: Item, hit: { at: number; text: string; shape?: number }, pool: Item[]): Exercise | null {
+  const shape = hit.shape ?? 0;
   const lower = phrase.word.toLowerCase();
   const used = new Set([hit.text.toLowerCase()]);
   const wrong: DrillOpt[] = [];
@@ -458,15 +495,19 @@ function wordCloze(phrase: Item, w: Item, hit: { at: number; text: string }, poo
   const sentence = ` ${phrase.meaning.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ")} `;
   const fits = (p: Item) => meaningParts(p.meaning).some((x) => mine.has(x) || sentence.includes(` ${x} `));
   const others = pool.filter((p) => p.id !== w.id && p.meaning !== w.meaning && !fits(p));
-  for (const p of [...shuffle(others.filter((p) => p.pos === w.pos)), ...shuffle(others.filter((p) => p.pos !== w.pos))]) {
-    const text = caseLike(hit.text, bare(mainForm(p.word)));
+  // Bentuk berubah (shape > 0): pengecoh dari kelas kata yang sama dengan bentuk yang sama, tanpa romanisasi.
+  const order = shape > 0 ? shuffle(others.filter((p) => p.pos === w.pos)) : [...shuffle(others.filter((p) => p.pos === w.pos)), ...shuffle(others.filter((p) => p.pos !== w.pos))];
+  for (const p of order) {
+    const form = shape > 0 ? JA_SHAPES[shape](mainForm(p.word)) : mainForm(p.word);
+    if (!form || (shape > 0 && form === mainForm(p.word))) continue;
+    const text = caseLike(hit.text, bare(form));
     if (!text || used.has(text.toLowerCase()) || lower.includes(text.toLowerCase())) continue;
     used.add(text.toLowerCase());
-    wrong.push({ text, roman: p.roman ? mainForm(p.roman) : undefined });
+    wrong.push({ text, roman: shape === 0 && p.roman ? mainForm(p.roman) : undefined });
     if (wrong.length === 3) break;
   }
   if (wrong.length < 2) return null;
-  const whole = hit.text.length === mainForm(w.word).length;
+  const whole = shape === 0 && hit.text.length === mainForm(w.word).length;
   const answer: DrillOpt = { text: hit.text, roman: whole && w.roman ? mainForm(w.roman) : undefined };
   const drill: Drill = {
     kind: "gap",
@@ -474,7 +515,7 @@ function wordCloze(phrase: Item, w: Item, hit: { at: number; text: string }, poo
     answer,
     wrong,
     meaning: phrase.meaning,
-    why: `“${hit.text}” artinya ${plainMeaning(w.meaning)}.`,
+    why: shape > 0 ? `“${hit.text}” dari ${mainForm(w.word)}, artinya ${plainMeaning(w.meaning)}.` : `“${hit.text}” artinya ${plainMeaning(w.meaning)}.`,
     roman: phrase.roman,
   };
   return { type: "gap", id: `cloze:${phrase.id}:${w.id}`, drill, options: shuffle([answer, ...wrong]), badge: "Kosakata" };
@@ -525,6 +566,55 @@ function tokenCloze(phrase: Item, others: Item[], locale: string): Exercise | nu
   return { type: "gap", id: `cloze:${phrase.id}:${t}`, drill, options: shuffle([answer, ...wrong]), badge: "Kosakata" };
 }
 
+/** Partikel bahasa Jepang untuk soal isian: bacaan dan fungsinya. */
+const JA_PARTICLES: Record<string, [string, string]> = {
+  は: ["wa", "menandai topik kalimat"],
+  が: ["ga", "menandai subjek"],
+  を: ["o", "menandai objek"],
+  に: ["ni", "menandai tujuan, waktu, atau tempat keberadaan"],
+  へ: ["e", "menandai arah"],
+  で: ["de", "menandai tempat kegiatan atau alat"],
+  と: ["to", "berarti “dan” atau “bersama”"],
+  も: ["mo", "berarti “juga”"],
+  の: ["no", "menandai kepemilikan atau keterangan"],
+  から: ["kara", "berarti “dari” atau “karena”"],
+  まで: ["made", "berarti “sampai”"],
+  か: ["ka", "menandai pertanyaan"],
+};
+/** Pasangan yang sering sama-sama benar tidak dijadikan pengecoh satu sama lain. */
+const JA_CLASH: Record<string, string[]> = { は: ["が", "も"], が: ["は"], に: ["へ", "で"], へ: ["に"], で: ["に"], も: ["は"] };
+
+/** "Lengkapi kalimat" partikel: satu partikel dikosongkan (bukan kata pertama), pilih partikel yang tepat. */
+function particleCloze(phrase: Item, locale: string): Exercise | null {
+  const Seg = (Intl as unknown as { Segmenter?: new (l: string, o: { granularity: "word" }) => { segment(s: string): Iterable<{ segment: string; index: number }> } }).Segmenter;
+  if (!/^ja/.test(locale) || !Seg) return null;
+  const parts = [...new Seg("ja-JP", { granularity: "word" }).segment(phrase.word)];
+  const pick = sample(
+    parts.filter((p, i) => i > 0 && JA_PARTICLES[p.segment]),
+    1,
+  )[0];
+  if (!pick) return null;
+  const ans = pick.segment;
+  const wrong = sample(
+    Object.keys(JA_PARTICLES).filter((x) => x !== ans && x !== "か" && !(JA_CLASH[ans] ?? []).includes(x)),
+    3,
+  ).map((text) => ({ text, roman: JA_PARTICLES[text][0] }));
+  const answer: DrillOpt = { text: ans, roman: JA_PARTICLES[ans][0] };
+  const drill: Drill = {
+    kind: "gap",
+    prompt: `${phrase.word.slice(0, pick.index)}___${phrase.word.slice(pick.index + ans.length)}`,
+    answer,
+    wrong,
+    meaning: phrase.meaning,
+    why: `Partikel “${ans}” (${JA_PARTICLES[ans][0]}) ${JA_PARTICLES[ans][1]}.`,
+    roman: phrase.roman,
+  };
+  return { type: "gap", id: `cloze:${phrase.id}:p${pick.index}`, drill, options: shuffle([answer, ...wrong]), badge: "Partikel" };
+}
+
+/** Kalimat sumber soal isian: frasa unit; bahasa Jepang juga baris dialog unit. */
+const clozeSentences = (unit: UnitPack, locale: string): Item[] => (/^ja/.test(locale) ? [...unit.phrases, ...(unit.dialog?.lines ?? [])] : unit.phrases);
+
 /** Satu soal lengkapi kalimat untuk frasa ini: kata unit bila ada, kalau tidak potongan terpanjang. */
 function clozeFor(phrase: Item, words: Item[], pool: Item[], phrases: Item[], locale: string): Exercise | null {
   for (const w of shuffle(words)) {
@@ -533,7 +623,7 @@ function clozeFor(phrase: Item, words: Item[], pool: Item[], phrases: Item[], lo
     const ex = wordCloze(phrase, w, hit, pool);
     if (ex) return ex;
   }
-  return tokenCloze(phrase, phrases, locale);
+  return particleCloze(phrase, locale) ?? tokenCloze(phrase, phrases, locale);
 }
 
 /**
@@ -543,31 +633,37 @@ function clozeFor(phrase: Item, words: Item[], pool: Item[], phrases: Item[], lo
 function clozes(phrases: Item[], words: Item[], pool: Item[], locale: string, n: number, used = new Set<string>(), fallback = true): Exercise[] {
   const out: Exercise[] = [];
   const usedWords = new Set<string>();
-  for (const p of shuffle(phrases)) {
-    if (out.length >= n) break;
-    if (used.has(p.id)) continue;
-    for (const w of shuffle(words.filter((w) => !usedWords.has(w.id)))) {
-      const hit = findWord(p.word, w, locale);
-      if (!hit || hit.text.length >= p.word.replace(PUNCT, "").trim().length) continue;
-      const ex = wordCloze(p, w, hit, pool);
-      if (ex) {
-        out.push(ex);
-        used.add(p.id);
-        usedWords.add(w.id);
-        break;
+  const ja = /^ja/.test(locale);
+  const wordPass = (cap: number) => {
+    for (const p of shuffle(phrases)) {
+      if (out.length >= cap) break;
+      if (used.has(p.id)) continue;
+      for (const w of shuffle(words.filter((w) => !usedWords.has(w.id)))) {
+        const hit = findWord(p.word, w, locale);
+        if (!hit || hit.text.length >= p.word.replace(PUNCT, "").trim().length) continue;
+        const ex = wordCloze(p, w, hit, pool);
+        if (ex) {
+          out.push(ex);
+          used.add(p.id);
+          usedWords.add(w.id);
+          break;
+        }
       }
     }
-  }
+  };
+  // Bahasa Jepang: sebagian soal untuk partikel, inti pemakaian kata dalam kalimat.
+  wordPass(ja && fallback ? Math.ceil(n * 0.6) : n);
   if (fallback)
     for (const p of shuffle(phrases)) {
       if (out.length >= n) break;
       if (used.has(p.id)) continue;
-      const ex = tokenCloze(p, phrases, locale);
+      const ex = ja ? particleCloze(p, locale) : tokenCloze(p, phrases, locale);
       if (ex) {
         out.push(ex);
         used.add(p.id);
       }
     }
+  if (ja) wordPass(n);
   return out;
 }
 
@@ -605,8 +701,9 @@ function buildUseLesson(unit: UnitPack, k: number, pool: Item[], locale: string)
   const used = new Set<string>();
   const focusCloze = k % USE_KINDS.length === 0;
   const gaps = unitGaps(unit, focusCloze ? 1 : 3);
+  const more = /^ja/.test(locale) ? 1 : 0;
   // Unit tanpa soal tata bahasa: tambah soal isian dari frasa.
-  const cl = clozes(phrases, learned, optPool, locale, (focusCloze ? 5 : 3) + (focusCloze ? 1 : 3) - gaps.length, used);
+  const cl = clozes(clozeSentences(unit, locale), learned, optPool, locale, (focusCloze ? 5 : 3) + more + (focusCloze ? 1 : 3) - gaps.length, used);
   const free = shuffle(phrases.filter((p) => !used.has(p.id)));
   const dict = free.map((p) => dictation(p, locale, phrasePool)).filter((e): e is Exercise => !!e).slice(0, focusCloze ? 1 : 2);
   dict.forEach((d) => "item" in d && used.add(d.item.id));
@@ -650,8 +747,9 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     if (builds[0]) ex.push(builds[0]);
     ex.push({ type: "match", items: matchSet(shuffle([...fresh, ...review])) });
     if (builds[1]) ex.push(builds[1]);
-    const cloze = clozes(unit.phrases, fresh, words, locale, 1, new Set(), false)[0];
-    if (cloze) ex.push(cloze);
+    // Bahasa Jepang: dua isian (kata baru dan partikel); bahasa lain satu isian kata baru.
+    const ja = /^ja/.test(locale);
+    ex.push(...clozes(clozeSentences(unit, locale), fresh, words, locale, ja ? 2 : 1, new Set(), ja));
     ex.push({ type: "type", item: sample(fresh, 1)[0] });
     if (fresh.length > 3) ex.push({ type: "meaning", item: mix[3], options: options(mix[3], pool) });
     return ex;
@@ -679,6 +777,8 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     ex.push({ type: "listen", item: sample(phrases, 1)[0], options: options(sample(phrases, 1)[0], phrasePool.length >= 4 ? phrasePool : pool) });
     ex.push({ type: "match", items: matchSet(shuffle(words)) });
     ex.push(...unitGaps(unit, 1));
+    // Bahasa Jepang: dua isian tambahan dari baris dialog unit.
+    if (/^ja/.test(locale) && unit.dialog) ex.push(...clozes(unit.dialog.lines, words, words, locale, 2));
     return interleave(ex);
   }
 
@@ -691,7 +791,8 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   ex.push({ type: "type", item: ws[2] });
   ex.push({ type: "match", items: matchSet(ws.slice(3)) });
   if (ps[0]) ex.push(buildExercise(ps[0], "to-target", locale, phrasePool));
-  ex.push(clozes(unit.phrases, words, words, locale, 1, new Set(ps.slice(0, 3).map((p) => p.id)))[0] ?? { type: "type", item: ws[4] ?? ws[0] });
+  const tc = clozes(clozeSentences(unit, locale), words, words, locale, /^ja/.test(locale) ? 2 : 1, new Set(ps.slice(0, 3).map((p) => p.id)));
+  ex.push(...(tc.length ? tc : [{ type: "type" as const, item: ws[4] ?? ws[0] }]));
   if (ps[1]) ex.push(buildExercise(ps[1], "to-id", locale, phrasePool));
   ex.push(...unitGaps(unit, 1));
   if (canSpeak) ex.push({ type: "speak", item: ws[5] ?? ws[0] });
