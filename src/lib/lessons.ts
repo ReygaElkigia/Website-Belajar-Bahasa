@@ -403,7 +403,9 @@ function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, p
 /* ---------- Latihan kalimat: lengkapi, dengar dan susun, tata bahasa, balasan ---------- */
 
 /** Bahasa dengan soal isian yang diperbanyak: kalimat dialog ikut jadi sumber, isian kata tugas, soal lebih banyak per pelajaran. */
-const RICH_CLOZE = /^(ja|zh|ko)/;
+const RICH_CLOZE = /^(ja|zh|ko|th|en|de|fr|es|it|ru|ar|hi)/;
+/** Bahasa yang soal isiannya hanya kata unit dan partikel/kata tugas (tanpa cadangan potongan kalimat). */
+const FUNC_ONLY = /^(ja|zh|ko)/;
 /** Awal teks berupa tanda baca: kata sebelumnya ada di akhir kalimat atau anak kalimat. */
 const PUNCT_START = /^[\s。．.!！?？,，、;；:：…]/u;
 
@@ -504,6 +506,22 @@ function setNouns(words: Item[]) {
     nounCache.set(words, set);
   }
   koNouns = set;
+  let info = infoCache.get(words);
+  if (!info) {
+    info = { nouns: new Set(), adjs: new Set(), art: new Map() };
+    for (const w of words) {
+      const main = mainForm(w.word);
+      const parts = main.split(/\s+/);
+      if (w.pos === "nomina") {
+        info.nouns.add(unmark(parts[parts.length - 1]));
+        if (parts.length === 2) info.art.set(parts[1].toLowerCase(), parts[0].toLowerCase());
+      } else if (w.pos === "adjektiva" && parts.length === 1) info.adjs.add(unmark(main));
+    }
+    infoCache.set(words, info);
+  }
+  vocabNouns = info.nouns;
+  vocabAdjs = info.adjs;
+  nounArt = info.art;
 }
 
 /** Partikel Korea yang bisa dikosongkan: kata benda yang dikenal + satu partikel di akhir kata. */
@@ -575,9 +593,13 @@ function findWord(text: string, w: Item, locale: string): { at: number; text: st
       }
       // Mandarin: tolak potongan di dalam kata yang lebih panjang (学生 di 大学生); kata yang
       // dipecah pemecah kata (印度/尼西亚) tetap diterima.
-      const toks = /^zh/.test(locale) ? segments(text, locale) : [];
-      for (let at = text.indexOf(f); at >= 0; at = text.indexOf(f, at + 1))
-        if (!toks.some((t) => t.index <= at && at + f.length <= t.index + t.segment.length && t.segment.length > f.length)) return { at, text: f };
+      const toks = /^(zh|th)/.test(locale) ? segments(text, locale) : [];
+      // Thai: awal dan akhir kata harus di batas kata (ดี tidak di dalam ดีใจ).
+      const edges = new Set(toks.flatMap((t) => [t.index, t.index + t.segment.length]));
+      for (let at = text.indexOf(f); at >= 0; at = text.indexOf(f, at + 1)) {
+        if (/^th/.test(locale) ? !(edges.has(at) && edges.has(at + f.length)) : toks.some((t) => t.index <= at && at + f.length <= t.index + t.segment.length && t.segment.length > f.length)) continue;
+        return { at, text: f };
+      }
     } else {
       const m = new RegExp(`(^|[^\\p{L}\\p{M}])(${escapeRe(f)})(?=$|[^\\p{L}\\p{M}])`, "iu").exec(text);
       if (m) return { at: m.index + m[1].length, text: m[2] };
@@ -739,8 +761,253 @@ const ZH_WRONG_LINK = ["很", "吗", "吧", "也"];
 const ZH_PRED = new Set(["是", "很", "也", "都", "不", "没", "在", "把", "从"]);
 const ZH_FINAL_ONLY = new Set(["吗", "呢", "吧"]);
 
+/* ---------- Bahasa lain: kata tugas, kata sandang, kesesuaian kata kerja ---------- */
+
+type FGap = { index: number; ans: string; roman?: string; role: string; wrong: DrillOpt[]; badge: string };
+
+/** Kata dan kosakata kata benda/sifat bahasa yang sedang dipelajari (dari setNouns). */
+let vocabNouns = new Set<string>();
+let vocabAdjs = new Set<string>();
+/** Kata benda → kata sandangnya di kosakata ("der Hund" → hund: der). */
+let nounArt = new Map<string, string>();
+const infoCache = new WeakMap<Item[], { nouns: Set<string>; adjs: Set<string>; art: Map<string, string> }>();
+const unmark = (s: string) => s.normalize("NFC").replace(/[ً-ْٰ]/g, "").toLowerCase();
+
+/** Kata (huruf dan tanda) beserta posisinya; apostrof di tengah ikut (c'est, l'ami). */
+const wordToks = (text: string) => [...text.matchAll(/[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*/gu)].map((m) => ({ t: m[0], at: m.index ?? 0, end: (m.index ?? 0) + m[0].length }));
+
+/* Thai: kata tugas. Pengecoh dipilih agar salah di posisi itu (mis. ไม่ tidak bisa di akhir kalimat tanya). */
+const TH_POLITE = /^(?:ครับผม|ครับ|ค่ะ|คะ|นะ|จ้ะ|จ้า|ล่ะ)+$/u;
+const TH_PRON = new Set(["ฉัน", "ผม", "คุณ", "เขา", "เธอ", "เรา", "พวกเรา", "พวกเขา", "พวกคุณ", "มัน", "ท่าน", "หนู"]);
+const TH_FUNC: Record<string, { roman: string; role: string; at: "final" | "mid" | "pron" | "yu"; wrong: string[] }> = {
+  ไหม: { roman: "mai", role: "menandai pertanyaan ya/tidak di akhir kalimat", at: "final", wrong: ["ไม่", "ของ", "จาก"] },
+  ไม่: { roman: "mai", role: "menyangkal: “tidak”, di depan kata kerja atau kata sifat", at: "mid", wrong: ["ไหม", "ของ", "กับ"] },
+  ของ: { roman: "khong", role: "berarti “milik”: … ของฉัน = … saya", at: "pron", wrong: ["ไหม", "ไม่", "จะ"] },
+  จะ: { roman: "cha", role: "menandai kejadian yang akan datang, di depan kata kerja", at: "mid", wrong: ["ไหม", "ของ", "กับ"] },
+  แล้ว: { roman: "laeo", role: "berarti “sudah”, di akhir kalimat", at: "final", wrong: ["ของ", "จาก", "กับ"] },
+  ที่: { roman: "thi", role: "berarti “di”: อยู่ที่ … = berada di …", at: "yu", wrong: ["ไหม", "ไม่", "ของ"] },
+  กับ: { roman: "kap", role: "berarti “dengan” atau “dan”", at: "mid", wrong: ["ไหม", "ไม่", "จะ"] },
+  จาก: { roman: "chak", role: "berarti “dari”", at: "mid", wrong: ["ไหม", "ไม่", "ของ"] },
+};
+function thGaps(text: string): FGap[] {
+  const toks = segments(text, "th-TH").filter((p) => /[฀-๿]/.test(p.segment));
+  return toks.flatMap((p, i) => {
+    const r = TH_FUNC[p.segment];
+    if (i === 0 || !r) return [];
+    const after = text.slice(p.index + p.segment.length);
+    const chunk = after.split(/[\s.!?…,"“”]/u)[0];
+    const final = chunk === "" || TH_POLITE.test(chunk);
+    const next = toks[i + 1]?.segment ?? "";
+    const ok =
+      r.at === "final" ? final : r.at === "mid" ? !final && !TH_POLITE.test(next) && toks[i - 1].segment !== "หรือ" : r.at === "pron" ? TH_PRON.has(next) && !final : toks[i - 1].segment === "อยู่" && !final;
+    if (!ok) return [];
+    const wrong = r.wrong.filter((x) => !text.includes(x));
+    if (wrong.length < 2) return [];
+    return [{ index: p.index, ans: p.segment, roman: r.roman, role: r.role, wrong: wrong.map((t) => ({ text: t, roman: TH_FUNC[t].roman })), badge: "Kata tugas" }];
+  });
+}
+
+/* Kata sandang Jerman, Prancis, Spanyol, Italia: di depan kata benda yang gendernya diketahui dari kosakata.
+   Pengecohnya kata sandang yang mustahil untuk kata benda tunggal itu, dalam kasus apa pun. */
+const GENDER_NAME: Record<string, string> = { m: "maskulin", f: "feminin", n: "netral" };
+const ART_GENDER: Record<string, Record<string, string>> = {
+  de: { der: "m", die: "f", das: "n" },
+  fr: { le: "m", la: "f" },
+  es: { el: "m", la: "f" },
+  it: { il: "m", lo: "m", la: "f" },
+};
+function articleWrong(lang: string, art: string, ans: string, noun: string): string[] | null {
+  const g = ART_GENDER[lang]?.[art];
+  if (!g) return null;
+  if (lang === "de") {
+    const possible: Record<string, string[]> = { m: ["der", "den", "dem", "des", "ein", "einen", "einem", "eines"], f: ["die", "der", "eine", "einer"], n: ["das", "dem", "des", "ein", "einem", "eines"] };
+    if (!possible[g].includes(ans)) return null;
+    let bad: Record<string, string[]> = { m: ["die", "das", "eine"], f: ["das", "den", "dem", "ein", "einen"], n: ["der", "die", "den", "eine", "einen"] };
+    // Jamak sama dengan tunggal (der Lehrer → die Lehrer, den Mädchen): kata sandang jamak tidak dipakai sebagai pengecoh.
+    if (g !== "f" && /(?:er|el|en|chen|lein)$/.test(noun)) bad = { ...bad, [g]: bad[g].filter((x) => !["die", "der", "den"].includes(x)) };
+    return bad[g];
+  }
+  if (lang === "fr") {
+    const own = g === "m" ? ["le", "un"] : ["la", "une"];
+    if (!own.includes(ans)) return null;
+    // Kata benda berakhiran s/x/z sama bentuk jamaknya (le pays → les pays).
+    return [...(g === "m" ? ["la", "une"] : ["le", "un"]), ...(/[sxz]$/.test(noun) ? [] : ["les"])];
+  }
+  if (lang === "es") {
+    const own = g === "m" ? ["el", "un"] : ["la", "una"];
+    if (!own.includes(ans)) return null;
+    return [...(g === "m" ? ["la", "una"] : ["el", "un"]), ...(/s$/.test(noun) ? [] : ["los", "las"])];
+  }
+  const own = art === "lo" ? ["lo", "uno"] : g === "m" ? ["il", "un"] : ["la", "una"];
+  if (!own.includes(ans)) return null;
+  const wrong: Record<string, string[]> = { il: ["la", "lo", "una", "uno"], lo: ["il", "la", "una"], un: ["una", "uno", "la"], uno: ["un", "una", "la"], la: ["il", "lo", "un"], una: ["un", "uno", "il"] };
+  return wrong[ans];
+}
+function articleGaps(text: string, lang: string): FGap[] {
+  const toks = wordToks(text);
+  return toks.flatMap((w, i) => {
+    const next = toks[i + 1];
+    if (!next || !/^\s+$/.test(text.slice(w.end, next.at))) return [];
+    const noun = next.t.toLowerCase();
+    const art = nounArt.get(noun);
+    const ans = w.t.toLowerCase();
+    if (!art) return [];
+    const bad = articleWrong(lang, art, ans, noun);
+    if (!bad || bad.length < 2) return [];
+    const wrong = sample(bad, 3).map((t) => ({ text: caseLike(w.t, t) }));
+    const g = GENDER_NAME[ART_GENDER[lang][art]];
+    return [{ index: w.at, ans: w.t, role: `cocok untuk ${next.t}, kata benda ${g} (${art} ${next.t})`, wrong, badge: "Kata sandang" }];
+  });
+}
+
+/* Kesesuaian kata kerja dengan kata ganti subjek (I am, ich bin, je suis, yo soy, io sono).
+   Orang: 1 saya, 2 kamu, 3 dia, 4 kami, 5 kalian, 6 mereka. */
+const AGREE: Record<string, { pron: Record<string, string>; verbs: Record<string, string>[]; after: "space" | "hyphen" | "none" }> = {
+  en: {
+    pron: { i: "1", you: "2", we: "4", they: "6", he: "3", she: "3", it: "3" },
+    verbs: [{ am: "1", is: "3", are: "2456" }, { have: "12456", has: "3" }, { do: "12456", does: "3" }],
+    after: "space",
+  },
+  de: {
+    pron: { ich: "1", du: "2", er: "3", es: "3", wir: "4", ihr: "5" },
+    verbs: [{ bin: "1", bist: "2", ist: "3", sind: "46", seid: "5" }, { habe: "1", hast: "2", hat: "3", haben: "46", habt: "5" }],
+    after: "space",
+  },
+  fr: {
+    pron: { je: "1", tu: "2", il: "3", elle: "3", on: "3", nous: "4", vous: "5", ils: "6", elles: "6" },
+    verbs: [{ suis: "1", es: "2", est: "3", sommes: "4", "êtes": "5", sont: "6" }, { ai: "1", as: "2", a: "3", avons: "4", avez: "5", ont: "6" }],
+    after: "hyphen",
+  },
+  es: {
+    pron: { yo: "1", "tú": "2", "él": "3", ella: "3", usted: "3", nosotros: "4", nosotras: "4", ellos: "6", ellas: "6", ustedes: "6" },
+    verbs: [{ soy: "1", eres: "2", es: "3", somos: "4", son: "6" }, { estoy: "1", "estás": "2", "está": "3", estamos: "4", "están": "6" }, { tengo: "1", tienes: "2", tiene: "3", tenemos: "4", tienen: "6" }],
+    after: "none",
+  },
+  it: {
+    pron: { io: "1", tu: "2", lui: "3", lei: "3", noi: "4", voi: "5", loro: "6" },
+    verbs: [{ sono: "16", sei: "2", "è": "3", siamo: "4", siete: "5" }, { ho: "1", hai: "2", ha: "3", abbiamo: "4", avete: "5", hanno: "6" }],
+    after: "none",
+  },
+};
+function agreeGaps(text: string, lang: string): FGap[] {
+  const A = AGREE[lang];
+  const toks = wordToks(text);
+  return toks.flatMap((w, i) => {
+    const ans = w.t.toLowerCase();
+    const vi = A.verbs.findIndex((v) => v[ans]);
+    if (vi < 0) return [];
+    const prev = toks[i - 1];
+    const next = toks[i + 1];
+    let pron: { t: string; person: string } | null = null;
+    if (prev && /^\s+$/.test(text.slice(prev.end, w.at)) && A.pron[prev.t.toLowerCase()]) {
+      // Bahasa yang subjeknya boleh dilesapkan (es, it): kata ganti harus di awal kalimat atau anak kalimat (bukan "para ella es").
+      const before = text.slice(0, prev.at);
+      if (A.after === "none" && !/(^|[.,;:!?¿¡"“«—]\s*)$/u.test(before)) return [];
+      pron = { t: prev.t, person: A.pron[prev.t.toLowerCase()] };
+    } else if (next && A.after !== "none" && A.pron[next.t.toLowerCase()]) {
+      const gap = text.slice(w.end, next.at);
+      if (A.after === "space" ? /^\s+$/.test(gap) : gap === "-") pron = { t: next.t, person: A.pron[next.t.toLowerCase()] };
+    }
+    if (!pron) return [];
+    const forms = A.verbs[vi];
+    // Kata kerja harus sudah sesuai dengan kata gantinya (bukan "can he have", "il vous a").
+    if (!forms[ans].includes(pron.person)) return [];
+    let bad = Object.keys(forms).filter((f) => !forms[f].includes(pron.person));
+    if (lang === "de" && pron.t.toLowerCase() === "es") bad = bad.filter((f) => f !== "sind"); // es sind viele …
+    // Inggris: have/do hanya punya satu bentuk lain; tambah satu bentuk be yang juga tidak sesuai.
+    if (bad.length < 2 && vi > 0) bad.push(sample(Object.keys(A.verbs[0]).filter((f) => !A.verbs[0][f].includes(pron.person)), 1)[0]);
+    if (bad.length < 2) return [];
+    const wrong = sample(bad, 3).map((t) => ({ text: caseLike(w.t, t) }));
+    return [{ index: w.at, ans: w.t, role: `dipakai bersama “${pron.t}”`, wrong, badge: "Kata kerja" }];
+  });
+}
+
+/* Rusia: kata ganti milik dan "satu" harus sesuai jenis kata benda bentuk dasar sesudahnya (моя книга). */
+const RU_FAMILIES: [string, string][][] = [
+  [["мой", "moy"], ["моя", "moya"], ["моё", "moyo"], ["мои", "moi"]],
+  [["твой", "tvoy"], ["твоя", "tvoya"], ["твоё", "tvoyo"], ["твои", "tvoi"]],
+  [["наш", "nash"], ["наша", "nasha"], ["наше", "nashe"], ["наши", "nashi"]],
+  [["ваш", "vash"], ["ваша", "vasha"], ["ваше", "vashe"], ["ваши", "vashi"]],
+  [["один", "odin"], ["одна", "odna"], ["одно", "odno"], ["одни", "odni"]],
+  [["свой", "svoy"], ["своя", "svoya"], ["своё", "svoyo"], ["свои", "svoi"]],
+  [["какой", "kakoy"], ["какая", "kakaya"], ["какое", "kakoye"], ["какие", "kakiye"]],
+  [["чей", "chey"], ["чья", "ch'ya"], ["чьё", "ch'yo"], ["чьи", "ch'i"]],
+  [["этот", "etot"], ["эта", "eta"], ["это", "eto"], ["эти", "eti"]],
+];
+/** "это" juga berarti "ini adalah" (Это книга): tidak dijadikan jawaban maupun pengecoh. */
+const RU_SKIP = new Set(["это"]);
+const ruKey = (s: string) => s.toLowerCase().replace(/ё/g, "е");
+function ruGaps(text: string): FGap[] {
+  const toks = wordToks(text);
+  return toks.flatMap((w, i) => {
+    const fam = RU_FAMILIES.find((f) => f.some(([x]) => ruKey(x) === ruKey(w.t)));
+    const next = toks[i + 1];
+    if (!fam || !next || !/^\s+$/.test(text.slice(w.end, next.at)) || !vocabNouns.has(next.t.toLowerCase())) return [];
+    const me = fam.find(([x]) => ruKey(x) === ruKey(w.t))!;
+    if (RU_SKIP.has(ruKey(me[0]))) return [];
+    const wrong = fam.filter((x) => x !== me && !RU_SKIP.has(x[0])).map(([t, roman]) => ({ text: caseLike(w.t, t), roman }));
+    return [{ index: w.at, ans: w.t, roman: me[1], role: `harus sesuai jenis kata benda “${next.t}”`, wrong, badge: "Kata ganti" }];
+  });
+}
+
+/* Arab: kata tunjuk sesuai gender kata sesudahnya (kata benda ber-ال, kosakata kata benda/sifat, هو/هي). */
+const AR_DEM: Record<string, { roman: string; role: string; wrong: string[] }> = {
+  هذا: { roman: "hādhā", role: "berarti “ini”, untuk kata maskulin", wrong: ["هذه", "تلك"] },
+  هذه: { roman: "hādhihi", role: "berarti “ini”, untuk kata feminin (juga benda jamak)", wrong: ["هذا", "ذلك"] },
+  ذلك: { roman: "dhālika", role: "berarti “itu”, untuk kata maskulin", wrong: ["تلك", "هذه"] },
+  تلك: { roman: "tilka", role: "berarti “itu”, untuk kata feminin (juga benda jamak)", wrong: ["ذلك", "هذا"] },
+};
+function arGaps(text: string): FGap[] {
+  const toks = wordToks(text);
+  return toks.flatMap((w, i) => {
+    const r = AR_DEM[unmark(w.t)];
+    const next = toks[i + 1];
+    if (!r || !next || !/^\s+$/.test(text.slice(w.end, next.at))) return [];
+    const n = unmark(next.t);
+    if (!(n.startsWith("ال") || n === "هو" || n === "هي" || vocabNouns.has(n) || vocabAdjs.has(n))) return [];
+    return [{ index: w.at, ans: w.t, roman: r.roman, role: r.role, wrong: r.wrong.map((t) => ({ text: t, roman: AR_DEM[t].roman })), badge: "Kata tunjuk" }];
+  });
+}
+
+/* Hindi: kata kerja "adalah" sesuai subjek kata ganti di awal kalimat (मैं … हूँ, आप … हैं). */
+const HI_COP: Record<string, string> = { "हूँ": "hūṃ", "हूं": "hūṃ", "है": "hai", "हैं": "haiṃ", "हो": "ho" };
+const HI_PRON: Record<string, { want: string[]; wrong: string[] }> = {
+  मैं: { want: ["हूँ", "हूं"], wrong: ["है", "हैं", "हो"] },
+  तुम: { want: ["हो"], wrong: ["हूँ", "है", "हैं"] },
+  आप: { want: ["हैं"], wrong: ["हूँ", "है", "हो"] },
+  हम: { want: ["हैं"], wrong: ["हूँ", "है", "हो"] },
+  // वह/यह/वे/ये: है dan हैं (hormat) sama-sama mungkin.
+  वह: { want: ["है", "हैं"], wrong: ["हूँ", "हो"] },
+  यह: { want: ["है", "हैं"], wrong: ["हूँ", "हो"] },
+  वे: { want: ["है", "हैं"], wrong: ["हूँ", "हो"] },
+  ये: { want: ["है", "हैं"], wrong: ["हूँ", "हो"] },
+};
+const HI_POSTP = new Set(["का", "की", "के", "को", "से", "ने", "में", "पर", "तक"]);
+function hiGaps(text: string): FGap[] {
+  const toks = wordToks(text);
+  const s = toks[0]?.t === "क्या" ? 1 : 0;
+  const pron = toks[s] && HI_PRON[toks[s].t];
+  if (!pron || HI_POSTP.has(toks[s + 1]?.t ?? "")) return [];
+  const cops = toks.filter((t) => HI_COP[t.t]);
+  if (cops.length !== 1 || toks.some((t, i) => i !== s && HI_PRON[t.t])) return [];
+  const c = cops[0];
+  if (!pron.want.includes(c.t)) return [];
+  return [{ index: c.at, ans: c.t, roman: HI_COP[c.t], role: `dipakai bersama “${toks[s].t}”`, wrong: pron.wrong.map((t) => ({ text: t, roman: HI_COP[t] })), badge: "Kata kerja" }];
+}
+
+/** Isian tata bahasa untuk bahasa selain Jepang, Mandarin, dan Korea. */
+function otherGaps(text: string, locale: string): FGap[] {
+  const lang = locale.slice(0, 2);
+  if (lang === "th") return thGaps(text);
+  if (lang === "ru") return ruGaps(text);
+  if (lang === "ar") return arGaps(text);
+  if (lang === "hi") return hiGaps(text);
+  if (!AGREE[lang]) return [];
+  return [...(ART_GENDER[lang] ? articleGaps(text, lang) : []), ...agreeGaps(text, lang)];
+}
+
 /** Satu kata tugas yang bisa dikosongkan (bukan kata pertama) beserta pengecohnya. */
-function funcGap(text: string, locale: string): { index: number; ans: string; roman: string; role: string; wrong: DrillOpt[]; badge: string } | null {
+function funcGap(text: string, locale: string): FGap | null {
   const parts = segments(text, locale);
   if (/^ja/.test(locale)) {
     const pick = sample(parts.filter((p, i) => i > 0 && JA_PARTICLES[p.segment]), 1)[0];
@@ -756,7 +1023,7 @@ function funcGap(text: string, locale: string): { index: number; ans: string; ro
     const wrong = KO_WRONG[pick.key].map((k) => koForm(k, pick.stem)).filter((x) => x.text !== ans.text);
     return { index: pick.at, ans: ans.text, roman: ans.roman, role: KO_PARTICLES[pick.key].role, wrong: wrong.map((x) => ({ text: x.text, roman: x.roman })), badge: "Partikel" };
   }
-  if (!/^zh/.test(locale)) return null;
+  if (!/^zh/.test(locale)) return sample(otherGaps(text, locale), 1)[0] ?? null;
   const words = parts.filter((p) => p.segment.trim());
   const opts = words.flatMap((p, i) => {
     if (i === 0 || !ZH_FUNC[p.segment]) return [];
@@ -785,7 +1052,7 @@ function particleCloze(phrase: Item, locale: string): Exercise | null {
     answer,
     wrong: g.wrong,
     meaning: phrase.meaning,
-    why: `${g.badge === "Partikel" ? "Partikel" : "Kata"} “${g.ans}” (${g.roman}) ${g.role}.`,
+    why: `${g.badge === "Partikel" ? "Partikel" : "Kata"} “${g.ans}”${g.roman ? ` (${g.roman})` : ""} ${g.role}.`,
     roman: phrase.roman,
   };
   return { type: "gap", id: `cloze:${phrase.id}:p${g.index}`, drill, options: shuffle([answer, ...g.wrong]), badge: g.badge };
@@ -836,7 +1103,7 @@ function clozes(phrases: Item[], words: Item[], pool: Item[], locale: string, n:
     for (const p of shuffle(phrases)) {
       if (out.length >= n) break;
       if (used.has(p.id)) continue;
-      const ex = rich ? particleCloze(p, locale) : tokenCloze(p, phrases, locale);
+      const ex = rich ? particleCloze(p, locale) ?? (FUNC_ONLY.test(locale) ? null : tokenCloze(p, phrases, locale)) : tokenCloze(p, phrases, locale);
       if (ex) {
         out.push(ex);
         used.add(p.id);
