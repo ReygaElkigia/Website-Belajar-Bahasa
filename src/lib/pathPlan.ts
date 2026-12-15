@@ -39,6 +39,26 @@ export interface PathExtras {
   kanji?: Record<string, TrackLite>;
 }
 
+/** Isi satu tingkat, untuk penjelasan "yang dipelajari" di kotak Tingkat kemampuan. */
+export interface StageCover {
+  /** Kumpulan huruf (mis. Hiragana, Katakana); hanya di tingkat pertama. */
+  letters?: string[];
+  /** Judul unit tema di tingkat ini. */
+  units: string[];
+  words: number;
+  phrases: number;
+  kanji?: { label: string; count: number };
+  /** Judul topik tata bahasa. */
+  grammar: string[];
+  stories: number;
+  dialogs: number;
+  /** Banyaknya unit dengan latihan Percakapan dan Bicara bebas. */
+  talk: number;
+  free: number;
+  /** Nama ujian yang dilatih di akhir tingkat. */
+  exams: string[];
+}
+
 const trackLesson = (slug: string, track: TrackLite, l: TrackLessonLite, owner: string): PathLesson => ({
   key: l.key,
   title: l.title,
