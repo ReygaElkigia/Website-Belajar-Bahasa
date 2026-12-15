@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, BookOpenText, Check, ChevronRight, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, Play, Puzzle, RotateCcw, Table2, Timer, Trophy, Volume2, VolumeX } from "lucide-react";
+import { BookOpen, BookOpenText, Check, ChevronRight, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, Notebook, PenLine, Play, Puzzle, RotateCcw, Table2, Timer, Trophy, Volume2, VolumeX } from "lucide-react";
 import { fmtDuration, heartsNow, MAX_HEARTS, mistakeIds, PASS, setPlacement, setRelaxed, streak, today, useProgress } from "@/lib/progress";
 import { sfxOn, setSfx } from "@/lib/sfx";
 import { TuuSprite } from "../companion/TuuSprite";
@@ -123,6 +123,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
           {d.face}
         </span>
       );
+    if (d.icon === "write") return <PenLine size={28} strokeWidth={2.4} />;
     if (d.icon === "trophy") return <Trophy size={28} strokeWidth={2.4} />;
     if (d.icon === "chat") return <MessageCircle size={28} strokeWidth={2.4} />;
     return <BookOpen size={28} strokeWidth={2.4} />;
@@ -206,7 +207,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
                       {open && (
                         <div className="path-pop" data-state={st} role="dialog" aria-label={d.title}>
                           <strong>{d.title}</strong>
-                          <span className="small" lang={d.icon === "glyph" ? lang.tts : undefined}>
+                          <span className="small">
                             {st === "locked" ? "Selesaikan pelajaran sebelumnya untuk membuka ini." : d.about}
                           </span>
                           {st === "done" && r && (

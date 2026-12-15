@@ -16,13 +16,13 @@ import { speak } from "@/lib/speech";
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 /** Data urutan goresan satu huruf: garis goresan (atau garis luar), garis tengah, dan titik awal tiap goresan. */
-interface StrokeChar {
+export interface StrokeChar {
   s: string[];
   m?: string[];
   n?: number[][];
 }
 
-interface StrokeData {
+export interface StrokeData {
   box: number;
   /** line: goresan berupa garis; outline: bentuk terisi (Hanzi) yang dianimasikan lewat garis tengahnya */
   kind: "line" | "outline";
@@ -57,7 +57,7 @@ interface Props {
 }
 
 const cache = new Map<string, Promise<StrokeData>>();
-function load(file: string) {
+export function load(file: string) {
   if (!cache.has(file))
     cache.set(
       file,
@@ -112,7 +112,7 @@ interface GlyphProps {
   lang?: string;
 }
 
-function Glyph({
+export function Glyph({
   data,
   ch,
   upto,

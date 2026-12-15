@@ -14,7 +14,8 @@ import { PageHero, Themed } from "@/components/anime/Themed";
 import { kanjiIndex } from "@/data/kanji";
 import { LEVEL_INFO } from "@/data/kanji/meta";
 import { grammarByUnit } from "@/data/stagePlan";
-import { alphabetTrack, kanjiTrack, liteTrack } from "@/lib/pathTracks";
+import { kanjiTrack, liteTrack } from "@/lib/pathTracks";
+import { letterTrack } from "@/lib/writeInfo";
 import type { PathExtras } from "@/lib/pathPlan";
 
 export const dynamicParams = false;
@@ -43,9 +44,10 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
   const units = unitsFor(l.slug);
   const stages = stagesFor(l.slug);
   const stageLite = stages.map((s) => ({ id: s.id, label: s.label, cefr: s.cefr, goal: s.goal }));
+  const hurufTrack = letterTrack(l.slug, l.alphabet);
   // Urutan sama dengan Buku pelajaran: huruf di tingkat pertama, kanji di setiap tingkat (Jepang), tata bahasa per unit.
   const extras: PathExtras = {
-    huruf: liteTrack(alphabetTrack(l.alphabet)),
+    huruf: hurufTrack ? liteTrack(hurufTrack) : undefined,
     kanji: Object.fromEntries(stages.flatMap((s) => (s.kanji ? [[s.id, liteTrack(kanjiTrack(s.kanji, LEVEL_INFO[s.kanji].label, kanjiIndex[s.kanji]))]] : []))),
   };
   const grammar: Record<string, { id: string; title: string }[]> = {};
