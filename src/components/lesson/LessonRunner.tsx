@@ -55,7 +55,7 @@ function skipAnswer(ex: Exercise) {
   if (!("item" in ex)) return { ok: false, solution: "" };
   // Soal menulis yang dilewati bernilai 0 agar ikut menurunkan akurasi menulis.
   if (ex.type === "write") return { ok: false, solution: ex.item.word, solutionRoman: ex.item.meaning, say: voiceOf(ex.item), score: 0 };
-  const target = ex.type === "word" || ("pics" in ex && !!ex.pics) || (ex.type === "build" && ex.dir === "to-target");
+  const target = ex.type === "word" || ("pics" in ex && !!ex.pics) || (ex.type === "build" && ex.dir === "to-target") || (ex.type === "listen" && ex.item.glyph === "huruf");
   return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: voiceOf(ex.item) };
 }
 
@@ -265,7 +265,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
       const src = (opened.length ? opened : units.slice(0, 2)).flatMap((u) => [...u.words, ...u.phrases]);
       ex = buildPractice(src, lang.tts, canSpeak);
     } else if (track && tLesson?.write && track.write) {
-      ex = buildWriteLesson(tLesson.items, track.write);
+      // Huruf: semua huruf paket ditulis lagi dari ingatan; kanji (10 per pelajaran) cukup sebagian.
+      ex = buildWriteLesson(tLesson.items, track.write, track.listen ? tLesson.items.length : 2);
     } else if (track && tLesson) {
       const pool = track.lessons.filter((l) => l.part === tLesson.part).flatMap((l) => l.items);
       ex = buildTrackLesson(tLesson.items, [...new Map(pool.map((i) => [i.id, i])).values()], track.listen, tLesson.review);
@@ -370,7 +371,9 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
           window.setTimeout(() => sfx.heart(), 250);
         }
         // Soal yang salah diulang di akhir pelajaran.
-        setSlots((ss) => [...ss, { ex: slot.ex, key: ++seq.current, retry: true }]);
+        // Pengenalan huruf yang diulang menjadi soal biasa tanpa suara, agar bunyinya tidak membocorkan jawaban.
+        const again: Exercise = slot.ex.type === "intro" && slot.ex.item.glyph === "huruf" ? { ...slot.ex, type: "meaning" } : slot.ex;
+        setSlots((ss) => [...ss, { ex: again, key: ++seq.current, retry: true }]);
       }
       // Pelafalan menunggu seruan Ikana ("Yatta!") selesai agar tidak bertumpuk.
       window.clearTimeout(sayTimer.current);
