@@ -22,6 +22,8 @@ export interface Answer {
   note?: string;
   /** Nilai 0..100 untuk soal yang dinilai bertingkat (menulis huruf); dipakai sebagai akurasi pelajaran. */
   score?: number;
+  /** Label jawaban di umpan balik; bila diisi, jawaban selalu ditampilkan (mis. "Contoh jawaban"). */
+  solutionLabel?: string;
 }
 
 export interface ExProps<E extends Exercise> {
@@ -39,7 +41,7 @@ export interface ExProps<E extends Exercise> {
 
 /** Berapa petunjuk yang bisa dibuka untuk satu soal. */
 export function hintSteps(ex: Exercise): number {
-  if (ex.type === "speak" || ex.type === "write" || ex.type === "dialog" || ex.type === "roleplay") return 0;
+  if (ex.type === "speak" || ex.type === "write" || ex.type === "dialog" || ex.type === "roleplay" || ex.type === "free") return 0;
   if (ex.type === "reply") return 1;
   if (ex.type === "match") return 1;
   if (ex.type === "build") return Math.min(2, Math.max(0, ex.answer.length - 1));

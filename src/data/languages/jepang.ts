@@ -816,6 +816,167 @@ konotasi | コノテーション | konotēshon | juga 言外の意味 (gengai no
 dongeng | おとぎ話 | otogibanashi | おとぎばなし; juga 童話 (dōwa)
 fabel | 寓話 | gūwa | ぐうわ
 puitis | 詩的な | shiteki na | してきな
+# Gelombang 3 B2–C2
+magang | インターンシップ | intānshippu | singkat: インターン; juga 実習 (jisshū)
+riwayathidup | 履歴書 | rirekisho | りれきしょ; CV pengalaman kerja: 職務経歴書 (shokumu keirekisho)
+jabatan | 役職 | yakushoku | やくしょく; juga 地位 (chii)
+tunjangan | 手当 | teate | てあて; tunjangan karyawan secara umum: 福利厚生 (fukuri kōsei)
+kinerja | 業績 | gyōseki | ぎょうせき; juga パフォーマンス
+pelatihan | 研修 | kenshū | けんしゅう; juga トレーニング
+kantorpusat | 本社 | honsha | ほんしゃ
+pensiun | 退職 | taishoku | たいしょく; pensiun karena usia: 定年退職 (teinen taishoku); masa setelah pensiun: 老後 (rōgo)
+mendelegasikan | 任せる | makaseru | まかせる; formal: 委任する (inin suru)
+mengelola | 管理する | kanri suru | かんりする; mengelola usaha: 経営する (keiei suru)
+judulberita | 見出し | midashi | みだし
+komentar | コメント | komento
+tautan | リンク | rinku
+siniar | ポッドキャスト | poddokyasuto
+majalah | 雑誌 | zasshi | ざっし
+sensor | 検閲 | ken'etsu | けんえつ
+kreatorkonten | コンテンツクリエイター | kontentsu kurieitā | juga クリエイター
+liputan | 報道 | hōdō | ほうどう; liputan khusus: 特集 (tokushū)
+memverifikasi | 検証する | kenshō suru | けんしょうする; cek fakta: ファクトチェックする
+membagikan | シェアする | shea suru | juga 共有する (kyōyū suru)
+limbah | 廃棄物 | haikibutsu | はいきぶつ; air limbah: 排水 (haisui)
+ekosistem | 生態系 | seitaikei | せいたいけい
+keanekaragamanhayati | 生物多様性 | seibutsu tayōsei | せいぶつたようせい
+panelsurya | ソーラーパネル | sōrā paneru | juga 太陽光パネル (taiyōkō paneru)
+bahanbakarfosil | 化石燃料 | kaseki nenryō | かせきねんりょう
+jejakkarbon | カーボンフットプリント | kābon futtopurinto
+kompos | 堆肥 | taihi | たいひ; juga コンポスト
+banjir | 洪水 | kōzui | こうずい
+melestarikan | 保護する | hogo suru | ほごする; melestarikan alam: 自然を守る (shizen o mamoru)
+menanam | 植える | ueru | うえる
+akibatnya | そのため | sono tame | formal: したがって (shitagatte)
+disisilain | 一方で | ippō de | いっぽうで; juga その一方で
+padadasarnya | 基本的に | kihonteki ni | きほんてきに
+bagaimanapun | いずれにしても | izure ni shite mo | juga とにかく (tonikaku)
+secaraumum | 一般的に | ippanteki ni | いっぱんてきに
+kompromi | 妥協 | dakyō | だきょう; jalan tengah: 折衷案 (setchūan)
+keberatan | 反論 | hanron | はんろん; keberatan resmi: 異議 (igi)
+topik | 話題 | wadai | わだい; juga テーマ
+menanggapi | 応じる | ōjiru | おうじる; juga 反応する (hannō suru)
+mempertanyakan | 疑問視する | gimonshi suru | ぎもんしする
+resesi | 景気後退 | keiki kōtai | けいきこうたい; juga 不況 (fukyō)
+subsidi | 補助金 | hojokin | ほじょきん
+nilaitukar | 為替レート | kawase rēto | かわせレート
+perdagangan | 貿易 | bōeki | ぼうえき; perdagangan secara umum: 商業 (shōgyō)
+tabungan | 貯金 | chokin | ちょきん; simpanan di bank: 預金 (yokin)
+asuransi | 保険 | hoken | ほけん
+kebangkrutan | 倒産 | tōsan | とうさん; perorangan: 破産 (hasan)
+monopoli | 独占 | dokusen | どくせん
+berinvestasi | 投資する | tōshi suru | とうしする
+menabung | 貯金する | chokin suru | ちょきんする; juga 貯める (tameru)
+kuesioner | アンケート | ankēto | formal: 質問票 (shitsumonhyō)
+responden | 回答者 | kaitōsha | かいとうしゃ
+korelasi | 相関 | sōkan | そうかん; juga 相関関係 (sōkan kankei)
+makalah | レポート | repōto | makalah ilmiah: 論文 (ronbun)
+referensi | 参考文献 | sankō bunken | さんこうぶんけん
+beasiswa | 奨学金 | shōgakukin | しょうがくきん
+gelarakademik | 学位 | gakui | がくい
+dosen | 大学教員 | daigaku kyōin | だいがくきょういん; sapaan: 先生 (sensei); profesor: 教授 (kyōju)
+meneliti | 研究する | kenkyū suru | けんきゅうする
+menerbitkan | 出版する | shuppan suru | しゅっぱんする; artikel ilmiah: 発表する (happyō suru)
+pemilih | 有権者 | yūkensha | ゆうけんしゃ
+oposisi | 野党 | yatō | やとう; partai berkuasa: 与党 (yotō)
+kampanyepolitik | 選挙運動 | senkyo undō | せんきょうんどう
+saksi | 証人 | shōnin | しょうにん; saksi mata: 目撃者 (mokugekisha)
+terdakwa | 被告人 | hikokunin | ひこくにん; singkat: 被告 (hikoku)
+putusan | 判決 | hanketsu | はんけつ
+denda | 罰金 | bakkin | ばっきん
+rancanganuu | 法案 | hōan | ほうあん
+mengesahkan | 可決する | kaketsu suru | かけつする; RUU disahkan: 法案が成立する
+memberisuara | 投票する | tōhyō suru | とうひょうする
+sutradara | 映画監督 | eiga kantoku | えいがかんとく; singkat: 監督 (kantoku)
+galeri | ギャラリー | gyararī | juga 画廊 (garō)
+kerajinantangan | 手工芸品 | shukōgeihin | しゅこうげいひん; seni kerajinan: 工芸 (kōgei)
+pertunjukan | 公演 | kōen | こうえん; juga ショー
+naskah | 脚本 | kyakuhon | きゃくほん; juga 台本 (daihon)
+orkestra | オーケストラ | ōkesutora | juga 管弦楽団 (kangengakudan)
+kostum | 衣装 | ishō | いしょう; juga コスチューム
+motif | 模様 | moyō | もよう; motif kain: 柄 (gara)
+menampilkan | 披露する | hirō suru | ひろうする; memamerkan karya: 展示する (tenji suru)
+melestarikanbudaya | 継承する | keishō suru | けいしょうする; melestarikan budaya: 文化を守る (bunka o mamoru)
+diabetes | 糖尿病 | tōnyōbyō | とうにょうびょう
+kolesterol | コレステロール | koresuterōru
+rontgen | レントゲン写真 | rentogen shashin | レントゲンしゃしん
+rujukan | 紹介状 | shōkaijō | しょうかいじょう
+rekammedis | カルテ | karute | formal: 診療録 (shinryōroku)
+kesehatanmental | 心の健康 | kokoro no kenkō | こころのけんこう; juga メンタルヘルス
+pencegahan | 予防 | yobō | よぼう
+kekebalantubuh | 免疫 | men'eki | めんえき; daya tahan: 免疫力 (men'ekiryoku)
+mendiagnosis | 診断する | shindan suru | しんだんする
+merawat | 看護する | kango suru | かんごする; mengobati: 治療する (chiryō suru); merawat keluarga yang sakit: 看病する (kanbyō suru)
+pengaturan | 設定 | settei | せってい
+pesangalat | エラーメッセージ | erā messēji
+jaringannirkabel | 無線ネットワーク | musen nettowāku | むせんネットワーク; sehari-hari: Wi-Fi (waifai)
+pemeliharaan | メンテナンス | mentenansu | juga 保守 (hoshu)
+autentikasi | 認証 | ninshō | にんしょう
+akses | アクセス | akusesu
+pusatdata | データセンター | dēta sentā
+fitur | 機能 | kinō | きのう
+mulaiulang | 再起動する | saikidō suru | さいきどうする
+mencadangkan | バックアップする | bakkuappu suru
+tarif | 料金 | ryōkin | りょうきん
+cagarbudaya | 文化財 | bunkazai | ぶんかざい; situs warisan dunia: 世界遺産 (sekai isan)
+brosur | パンフレット | panfuretto
+tiketmasuk | 入場券 | nyūjōken | にゅうじょうけん; biaya masuk: 入場料 (nyūjōryō)
+ekowisata | エコツーリズム | ekotsūrizumu
+kuliner | グルメ | gurume | masakan khas daerah: 郷土料理 (kyōdo ryōri)
+resor | リゾート | rizōto
+lapormasuk | チェックイン | chekku in
+memperpanjang | 延長する | enchō suru | えんちょうする; menginap lebih lama: 延泊する (enpaku suru)
+menjelajahi | 探検する | tanken suru | たんけんする; berkeliling melihat-lihat: 見て回る (mite mawaru)
+ulasan | レビュー | rebyū | dari mulut ke mulut: 口コミ (kuchikomi)
+loyalitas | ロイヤルティ | roiyaruti | kesetiaan secara umum: 忠誠心 (chūseishin)
+segmenpasar | 市場セグメント | shijō segumento | しじょうセグメント
+citramerek | ブランドイメージ | burando imēji
+distribusi | 流通 | ryūtsū | りゅうつう
+kemasan | パッケージ | pakkēji | juga 包装 (hōsō)
+pemasok | 仕入れ先 | shiiresaki | しいれさき; juga サプライヤー
+komisi | 手数料 | tesūryō | てすうりょう; komisi penjualan: 歩合 (buai)
+mempromosikan | 宣伝する | senden suru | せんでんする; juga プロモーションする
+menargetkan | ターゲットにする | tāgetto ni suru | juga 狙う (nerau)
+kejujuran | 正直さ | shōjikisa | しょうじきさ; juga 誠実さ (seijitsusa)
+empati | 共感 | kyōkan | きょうかん; kepedulian: 思いやり (omoiyari)
+ambisi | 野心 | yashin | やしん; semangat untuk maju: 向上心 (kōjōshin)
+penderitaan | 苦しみ | kurushimi | くるしみ; juga 苦痛 (kutsū)
+pengorbanan | 犠牲 | gisei | ぎせい
+kerinduan | 恋しさ | koishisa | こいしさ; rindu kampung halaman: 郷愁 (kyōshū)
+keyakinan | 信念 | shinnen | しんねん; yakin akan sesuatu: 確信 (kakushin)
+integritas | 誠実さ | seijitsusa | せいじつさ; juga 高潔さ (kōketsusa)
+merenungkan | 熟考する | jukkō suru | じゅっこうする; merenungkan masa lalu: 振り返る (furikaeru)
+menyadari | 気づく | kizuku | きづく; juga 自覚する (jikaku suru)
+lampiran | 添付資料 | tenpu shiryō | てんぷしりょう; lampiran surel: 添付ファイル (tenpu fairu)
+tembusan | 写し | utsushi | うつし; surel: CC (shī-shī)
+perihal | 件名 | kenmei | けんめい; juga 用件 (yōken)
+undanganresmi | 招待状 | shōtaijō | しょうたいじょう
+notakesepahaman | 覚書 | oboegaki | おぼえがき; juga 了解覚書 (ryōkai oboegaki)
+laporantahunan | 年次報告書 | nenji hōkokusho | ねんじほうこくしょ
+sambutan | 挨拶 | aisatsu | あいさつ; dalam upacara: 式辞 (shikiji)
+protokol | 儀礼 | girei | ぎれい; susunan acara: 式次第 (shikishidai)
+meresmikan | 開所する | kaisho suru | かいしょする; meresmikan gedung baru: 落成式を行う (rakuseishiki o okonau)
+menandatangani | 署名する | shomei suru | しょめいする; juga サインする
+nada | 口調 | kuchō | くちょう; nada tulisan: 論調 (ronchō)
+bias | 偏り | katayori | かたより; prasangka: 偏見 (henken); juga バイアス
+propaganda | プロパガンダ | puropaganda | juga 宣伝 (senden)
+eufemisme | 婉曲表現 | enkyoku hyōgen | えんきょくひょうげん
+generalisasi | 一般化 | ippanka | いっぱんか
+sarkasme | 皮肉 | hiniku | ひにく
+analogi | 類推 | ruisui | るいすい; juga アナロジー
+penekanan | 強調 | kyōchō | きょうちょう
+mengutarakan | 述べる | noberu | のべる; mengutarakan pendapat: 意見を述べる (iken o noberu)
+memelintir | 歪曲する | waikyoku suru | わいきょくする; memelintir fakta: 事実を歪曲する
+personifikasi | 擬人法 | gijinhō | ぎじんほう
+alegori | 寓意 | gūi | ぐうい; juga アレゴリー
+pantun | パントゥン | pantun | puisi rakyat Melayu empat baris; tidak ada padanan Jepang
+ungkapan | 言い回し | iimawashi | いいまわし; juga 表現 (hyōgen)
+maknaganda | 二重の意味 | nijū no imi | にじゅうのいみ; permainan makna dalam puisi: 掛詞 (kakekotoba)
+sajak | 韻文 | inbun | いんぶん; rima: 韻 (in)
+mitos | 神話 | shinwa | しんわ; kepercayaan keliru: 迷信 (meishin)
+perbandingan | 比較 | hikaku | ひかく; majas perbandingan (simile): 直喩 (chokuyu)
+mengibaratkan | 例える | tatoeru | たとえる
+melambangkan | 象徴する | shōchō suru | しょうちょうする
 `,
   phrases: `
 s1 | お元気ですか？ | o-genki desu ka?

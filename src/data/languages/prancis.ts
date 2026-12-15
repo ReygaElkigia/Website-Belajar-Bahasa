@@ -816,6 +816,167 @@ konotasi | la connotation
 dongeng | le conte | | dongeng peri: le conte de fées
 fabel | la fable
 puitis | poétique
+# Gelombang 3 B2–C2
+magang | le stage | | peserta magang: le stagiaire, la stagiaire
+riwayathidup | le CV | | lengkap: le curriculum vitae
+jabatan | le poste | | juga: la fonction
+tunjangan | l'indemnité | | feminin; fasilitas karyawan: les avantages sociaux
+kinerja | la performance | | juga: le rendement
+pelatihan | la formation | | pelatihan kerja: la formation professionnelle
+kantorpusat | le siège social
+pensiun | la retraite | | pensiunan: le retraité
+mendelegasikan | déléguer
+mengelola | gérer | | juga: diriger
+judulberita | le titre | | judul besar halaman depan: la une
+komentar | le commentaire
+tautan | le lien
+siniar | le podcast
+majalah | le magazine | | juga: la revue
+sensor | la censure
+kreatorkonten | le créateur de contenu | | perempuan: la créatrice de contenu
+liputan | le reportage | | juga: la couverture médiatique
+memverifikasi | vérifier
+membagikan | partager | | partager sur les réseaux sociaux = membagikan di media sosial
+limbah | les déchets | | limbah industri: les déchets industriels
+ekosistem | l'écosystème | | maskulin
+keanekaragamanhayati | la biodiversité
+panelsurya | le panneau solaire | | jamak: les panneaux solaires
+bahanbakarfosil | les combustibles fossiles
+jejakkarbon | l'empreinte carbone | | feminin
+kompos | le compost
+banjir | l'inondation | | feminin
+melestarikan | préserver | | juga: protéger
+menanam | planter
+akibatnya | par conséquent | | santai: du coup
+disisilain | d'un autre côté | | juga: en revanche
+padadasarnya | au fond | | juga: en gros
+bagaimanapun | quoi qu'il en soit | | juga: de toute façon
+secaraumum | en général | | juga: dans l'ensemble
+kompromi | le compromis
+keberatan | l'objection | | feminin
+topik | le sujet | | juga: le thème
+menanggapi | réagir | | réagir à … = menanggapi …; juga: répondre
+mempertanyakan | remettre en question
+resesi | la récession
+subsidi | la subvention
+nilaitukar | le taux de change
+perdagangan | le commerce | | perdagangan bebas: le libre-échange
+tabungan | l'épargne | | feminin; rekening tabungan: le livret d'épargne
+asuransi | l'assurance | | feminin
+kebangkrutan | la faillite
+monopoli | le monopole
+berinvestasi | investir
+menabung | épargner | | santai: mettre de l'argent de côté
+kuesioner | le questionnaire
+responden | la personne interrogée | | jamak: les personnes interrogées; juga: le répondant
+korelasi | la corrélation
+makalah | l'article scientifique | | maskulin; makalah konferensi: la communication
+referensi | la référence | | daftar pustaka: la bibliographie
+beasiswa | la bourse d'études | | singkat: la bourse
+gelarakademik | le diplôme universitaire | | juga: le grade universitaire
+dosen | l'enseignant-chercheur | | perempuan: l'enseignante-chercheuse; santai: le prof de fac
+meneliti | faire des recherches | | juga: étudier
+menerbitkan | publier
+pemilih | l'électeur | | perempuan: l'électrice
+oposisi | l'opposition | | feminin
+kampanyepolitik | la campagne électorale
+saksi | le témoin | | juga untuk perempuan: le témoin
+terdakwa | l'accusé | | perempuan: l'accusée
+putusan | le jugement | | juga: le verdict
+denda | l'amende | | feminin
+rancanganuu | le projet de loi
+mengesahkan | adopter | | adopter une loi = mengesahkan undang-undang
+memberisuara | voter
+sutradara | le réalisateur | | perempuan: la réalisatrice; teater: le metteur en scène
+galeri | la galerie | | galeri seni: la galerie d'art
+kerajinantangan | l'artisanat | | maskulin
+pertunjukan | le spectacle
+naskah | le scénario | | naskah drama: le texte; naskah kuno: le manuscrit
+orkestra | l'orchestre | | maskulin
+kostum | le costume | | pakaian adat: le costume traditionnel
+motif | le motif
+menampilkan | présenter | | karya seni: exposer
+melestarikanbudaya | perpétuer | | perpétuer une tradition = melestarikan tradisi; juga: sauvegarder
+diabetes | le diabète
+kolesterol | le cholestérol
+rontgen | la radiographie | | santai: la radio
+rujukan | la lettre d'orientation | | dari dokter umum ke dokter spesialis
+rekammedis | le dossier médical
+kesehatanmental | la santé mentale
+pencegahan | la prévention
+kekebalantubuh | l'immunité | | feminin; sistem kekebalan: le système immunitaire
+mendiagnosis | diagnostiquer
+merawat | soigner | | juga: prendre soin de
+pengaturan | les paramètres | | juga: les réglages
+pesangalat | le message d'erreur
+jaringannirkabel | le réseau sans fil | | santai: le wifi
+pemeliharaan | la maintenance
+autentikasi | l'authentification | | feminin
+akses | l'accès | | maskulin
+pusatdata | le centre de données
+fitur | la fonctionnalité
+mulaiulang | redémarrer
+mencadangkan | sauvegarder | | cadangan data: la sauvegarde
+tarif | le tarif
+cagarbudaya | le site classé | | juga: le monument historique
+brosur | la brochure | | juga: le dépliant
+tiketmasuk | le billet d'entrée
+ekowisata | l'écotourisme | | maskulin
+kuliner | la gastronomie | | juga: la cuisine locale
+resor | le complexe hôtelier | | resor pantai: la station balnéaire
+lapormasuk | l'enregistrement | | maskulin; di hotel juga: le check-in
+memperpanjang | prolonger | | memperpanjang paspor: renouveler
+menjelajahi | explorer
+ulasan | l'avis | | maskulin; ulasan pelanggan: l'avis client
+loyalitas | la fidélité | | loyalitas pelanggan: la fidélité client
+segmenpasar | le segment de marché
+citramerek | l'image de marque | | feminin
+distribusi | la distribution
+kemasan | l'emballage | | maskulin
+pemasok | le fournisseur
+komisi | la commission
+mempromosikan | promouvoir
+menargetkan | cibler
+kejujuran | l'honnêteté | | feminin
+empati | l'empathie | | feminin
+ambisi | l'ambition | | feminin
+penderitaan | la souffrance
+pengorbanan | le sacrifice
+kerinduan | la nostalgie | | rindu pada seseorang: le manque
+keyakinan | la conviction | | kepercayaan agama: la croyance
+integritas | l'intégrité | | feminin
+merenungkan | réfléchir | | réfléchir à … = merenungkan …
+menyadari | se rendre compte | | se rendre compte de … = menyadari …
+lampiran | la pièce jointe | | di surel; lampiran dokumen: l'annexe
+tembusan | la copie | | di surat: Copie à …
+perihal | l'objet | | maskulin; di surat: Objet : …
+undanganresmi | l'invitation officielle | | feminin
+notakesepahaman | le protocole d'accord
+laporantahunan | le rapport annuel
+sambutan | le discours de bienvenue | | juga: l'allocution
+protokol | le protocole
+meresmikan | inaugurer
+menandatangani | signer
+nada | le ton
+bias | le parti pris | | juga: le biais
+propaganda | la propagande
+eufemisme | l'euphémisme | | maskulin
+generalisasi | la généralisation
+sarkasme | le sarcasme
+analogi | l'analogie | | feminin
+penekanan | l'accent | | maskulin; mettre l'accent sur … = menekankan …
+mengutarakan | exprimer
+memelintir | déformer | | déformer les faits = memelintir fakta
+personifikasi | la personnification
+alegori | l'allégorie | | feminin
+pantun | le pantoum | | ejaan Prancis untuk pantun Melayu
+ungkapan | l'expression | | feminin
+maknaganda | le double sens
+sajak | le poème | | baris sajak: le vers
+mitos | le mythe
+perbandingan | la comparaison
+mengibaratkan | comparer | | comparer … à … = mengibaratkan … dengan …
+melambangkan | symboliser
 `,
   phrases: `
 s1 | Comment ça va ?

@@ -816,6 +816,167 @@ konotasi | 함축적 의미 | hamchukjeok uimi | istilah linguistik: 내포
 dongeng | 동화 | donghwa | cerita rakyat: 옛날이야기
 fabel | 우화 | uhwa
 puitis | 시적인 | sijeogin
+# Gelombang 3 B2–C2
+magang | 인턴십 | inteonsip | juga: 인턴
+riwayathidup | 이력서 | iryeokseo
+jabatan | 직위 | jigwi | juga: 직책
+tunjangan | 수당 | sudang | tunjangan karyawan secara umum: 복리 후생
+kinerja | 성과 | seonggwa | juga: 실적
+pelatihan | 연수 | yeonsu | juga: 교육, 훈련
+kantorpusat | 본사 | bonsa
+pensiun | 은퇴 | euntoe | pensiun karena usia: 정년퇴직; masa setelah pensiun: 노후
+mendelegasikan | 위임하다 | wiimhada | sehari-hari: 맡기다
+mengelola | 관리하다 | gwallihada | mengelola usaha: 경영하다
+judulberita | 헤드라인 | hedeurain | juga: 기사 제목
+komentar | 댓글 | daetgeul | komentar di internet; tanggapan resmi: 논평
+tautan | 링크 | ringkeu
+siniar | 팟캐스트 | patkaeseuteu
+majalah | 잡지 | japji
+sensor | 검열 | geomyeol
+kreatorkonten | 콘텐츠 크리에이터 | kontencheu keurieiteo | singkat: 크리에이터
+liputan | 보도 | bodo | kegiatan meliput: 취재
+memverifikasi | 검증하다 | geomjeunghada | cek fakta: 팩트 체크하다
+membagikan | 공유하다 | gongyuhada
+limbah | 폐기물 | pyegimul | air limbah: 폐수
+ekosistem | 생태계 | saengtaegye
+keanekaragamanhayati | 생물 다양성 | saengmul dayangseong
+panelsurya | 태양광 패널 | taeyanggwang paeneol
+bahanbakarfosil | 화석 연료 | hwaseok yeollyo
+jejakkarbon | 탄소 발자국 | tanso baljaguk
+kompos | 퇴비 | toebi
+banjir | 홍수 | hongsu
+melestarikan | 보호하다 | bohohada | juga: 보전하다
+menanam | 심다 | simda
+akibatnya | 따라서 | ttaraseo | sehari-hari: 그래서
+disisilain | 반면에 | banmyeone | juga: 한편
+padadasarnya | 기본적으로 | gibonjeogeuro
+bagaimanapun | 어쨌든 | eojjaetdeun | juga: 아무튼
+secaraumum | 일반적으로 | ilbanjeogeuro
+kompromi | 타협 | tahyeop
+keberatan | 반론 | ballon | keberatan resmi: 이의
+topik | 주제 | juje | topik obrolan: 화제
+menanggapi | 반응하다 | baneunghada | menjawab: 답하다
+mempertanyakan | 의문을 제기하다 | uimuneul jegihada
+resesi | 경기 침체 | gyeonggi chimche | juga: 불황
+subsidi | 보조금 | bojogeum
+nilaitukar | 환율 | hwanyul
+perdagangan | 무역 | muyeok | perdagangan secara umum: 상업
+tabungan | 저축 | jeochuk | simpanan di bank: 예금
+asuransi | 보험 | boheom
+kebangkrutan | 파산 | pasan | perusahaan: 도산
+monopoli | 독점 | dokjeom
+berinvestasi | 투자하다 | tujahada
+menabung | 저축하다 | jeochukada | sehari-hari: 돈을 모으다
+kuesioner | 설문지 | seolmunji
+responden | 응답자 | eungdapja
+korelasi | 상관관계 | sanggwangwangye
+makalah | 보고서 | bogoseo | makalah ilmiah: 논문; tugas kuliah: 리포트
+referensi | 참고 문헌 | chamgo munheon
+beasiswa | 장학금 | janghakgeum
+gelarakademik | 학위 | hagwi
+dosen | 교수 | gyosu | dosen tidak tetap: 강사
+meneliti | 연구하다 | yeonguhada
+menerbitkan | 출판하다 | chulpanhada | artikel ilmiah: 발표하다
+pemilih | 유권자 | yugwonja
+oposisi | 야당 | yadang | partai berkuasa: 여당
+kampanyepolitik | 선거 운동 | seongeo undong
+saksi | 증인 | jeungin | saksi mata: 목격자
+terdakwa | 피고인 | pigoin
+putusan | 판결 | pangyeol
+denda | 벌금 | beolgeum
+rancanganuu | 법안 | beoban
+mengesahkan | 통과시키다 | tonggwasikida | RUU disahkan: 법안이 통과되다; juga: 가결하다
+memberisuara | 투표하다 | tupyohada
+sutradara | 영화감독 | yeonghwagamdok | singkat: 감독
+galeri | 갤러리 | gaelleori | juga: 화랑
+kerajinantangan | 수공예품 | sugongyepum | seni kerajinan: 공예
+pertunjukan | 공연 | gongyeon
+naskah | 대본 | daebon | naskah film: 각본
+orkestra | 오케스트라 | okeseuteura | juga: 관현악단
+kostum | 의상 | uisang
+motif | 무늬 | munui | motif tradisional: 문양
+menampilkan | 선보이다 | seonboida | memamerkan karya: 전시하다
+melestarikanbudaya | 계승하다 | gyeseunghada | melestarikan budaya: 문화를 보존하다
+diabetes | 당뇨병 | dangnyobyeong
+kolesterol | 콜레스테롤 | kolleseuterol
+rontgen | 엑스레이 | ekseurei | juga: 엑스선 사진
+rujukan | 진료 의뢰서 | jillyo uiroeseo
+rekammedis | 진료 기록 | jillyo girok | juga: 의무 기록
+kesehatanmental | 정신 건강 | jeongsin geongang | juga: 멘탈 헬스
+pencegahan | 예방 | yebang
+kekebalantubuh | 면역력 | myeonyeongnyeok | istilah medis: 면역
+mendiagnosis | 진단하다 | jindanhada
+merawat | 간호하다 | ganhohada | mengobati: 치료하다; merawat keluarga yang sakit: 간병하다
+pengaturan | 설정 | seoljeong
+pesangalat | 오류 메시지 | oryu mesiji | juga: 에러 메시지
+jaringannirkabel | 무선 네트워크 | museon neteuwokeu | sehari-hari: 와이파이
+pemeliharaan | 유지 보수 | yuji bosu | pemeriksaan berkala: 점검
+autentikasi | 인증 | injeung
+akses | 접근 | jeopgeun | juga: 액세스
+pusatdata | 데이터 센터 | deiteo senteo
+fitur | 기능 | gineung
+mulaiulang | 재부팅하다 | jaebutinghada | juga: 다시 시작하다
+mencadangkan | 백업하다 | baegeopada
+tarif | 요금 | yogeum
+cagarbudaya | 문화재 | munhwajae | istilah resmi baru: 국가유산; situs warisan dunia: 세계 유산
+brosur | 안내 책자 | annae chaekja | juga: 팸플릿, 브로슈어
+tiketmasuk | 입장권 | ipjanggwon | biaya masuk: 입장료
+ekowisata | 생태 관광 | saengtae gwangwang
+kuliner | 먹거리 | meokgeori | wisata kuliner: 미식 여행; tempat makan enak: 맛집
+resor | 리조트 | rijoteu
+lapormasuk | 체크인 | chekeuin
+memperpanjang | 연장하다 | yeonjanghada
+menjelajahi | 탐험하다 | tamheomhada | berkeliling melihat-lihat: 둘러보다
+ulasan | 리뷰 | ribyu | juga: 후기
+loyalitas | 충성도 | chungseongdo | loyalitas pelanggan: 고객 충성도
+segmenpasar | 세분 시장 | sebun sijang | juga: 시장 세그먼트
+citramerek | 브랜드 이미지 | beuraendeu imiji
+distribusi | 유통 | yutong
+kemasan | 포장 | pojang | juga: 패키지
+pemasok | 공급업체 | gonggeubeopche
+komisi | 수수료 | susuryo
+mempromosikan | 홍보하다 | hongbohada
+menargetkan | 겨냥하다 | gyeonyanghada | juga: 타깃으로 하다
+kejujuran | 정직 | jeongjik | juga: 정직함
+empati | 공감 | gonggam
+ambisi | 야망 | yamang | juga: 야심
+penderitaan | 고통 | gotong
+pengorbanan | 희생 | huisaeng
+kerinduan | 그리움 | geurium
+keyakinan | 신념 | sinnyeom | yakin akan sesuatu: 확신
+integritas | 진실성 | jinsilseong | dalam jabatan: 청렴
+merenungkan | 성찰하다 | seongchalhada | juga: 곰곰이 생각하다
+menyadari | 깨닫다 | kkaedatda | juga: 알아차리다
+lampiran | 첨부 서류 | cheombu seoryu | lampiran surel: 첨부 파일
+tembusan | 참조 | chamjo | surel: CC
+perihal | 제목 | jemok | juga: 건명
+undanganresmi | 초청장 | chocheongjang | undangan biasa: 초대장
+notakesepahaman | 양해 각서 | yanghae gakseo | singkat: MOU
+laporantahunan | 연례 보고서 | yeollye bogoseo | perusahaan: 연차 보고서
+sambutan | 인사말 | insamal | sambutan pembukaan: 개회사; ucapan selamat: 축사
+protokol | 의전 | uijeon | susunan acara: 식순
+meresmikan | 개관하다 | gaegwanhada | membuka resmi gedung; meresmikan organisasi: 출범시키다
+menandatangani | 서명하다 | seomyeonghada
+nada | 어조 | eojo | nada tulisan: 논조
+bias | 편향 | pyeonhyang | prasangka: 편견
+propaganda | 선전 | seonjeon | juga: 프로파간다
+eufemisme | 완곡어법 | wangogeobeop | ungkapan halus: 완곡한 표현
+generalisasi | 일반화 | ilbanhwa
+sarkasme | 빈정거림 | binjeonggeorim | juga: 비꼬기
+analogi | 유추 | yuchu | juga: 비유
+penekanan | 강조 | gangjo
+mengutarakan | 표명하다 | pyomyeonghada | mengutarakan pendapat: 의견을 말하다
+memelintir | 왜곡하다 | waegokada | memelintir fakta: 사실을 왜곡하다
+personifikasi | 의인법 | uiinbeop
+alegori | 우의 | uui | juga: 알레고리
+pantun | 판툰 | pantun | puisi rakyat Melayu empat baris; tidak ada padanan Korea
+ungkapan | 표현 | pyohyeon | ungkapan tetap: 관용 표현
+maknaganda | 이중 의미 | ijung uimi | juga: 중의성
+sajak | 운문 | unmun | rima: 운
+mitos | 신화 | sinhwa | kepercayaan keliru: 미신
+perbandingan | 비교 | bigyo | majas perbandingan (simile): 직유
+mengibaratkan | 비유하다 | biyuhada
+melambangkan | 상징하다 | sangjinghada
 `,
   phrases: `
 s1 | 잘 지내세요? | jal jinaeseyo?

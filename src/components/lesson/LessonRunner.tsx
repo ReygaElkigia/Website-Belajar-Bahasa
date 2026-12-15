@@ -24,6 +24,7 @@ import { Build, Choice, Gap, Match, Speak, TypeIn, hintSteps, speechSupported, t
 import { PicImage } from "./PicImage";
 import { WriteExercise } from "./WriteExercise";
 import { DialogReply, DialogRoleplay, DialogView } from "./DialogExercises";
+import { FreeSpeak } from "./FreeSpeak";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
 export const HINTS_PER_LESSON = 3;
@@ -46,6 +47,10 @@ function skipAnswer(ex: Exercise) {
   if (ex.type === "reply" || ex.type === "roleplay") {
     const l = ex.dialog.lines[ex.at];
     return { ok: false, solution: l.word, solutionRoman: l.roman ?? l.baca, say: voiceOf(l), note: `Artinya: “${l.meaning}”` };
+  }
+  if (ex.type === "free") {
+    const a = ex.prompt.answer;
+    return { ok: false, score: 0, solution: a.word, solutionRoman: a.roman ?? a.baca, say: voiceOf(a), solutionLabel: "Contoh jawaban", note: `Artinya: “${a.meaning}”` };
   }
   if (!("item" in ex)) return { ok: false, solution: "" };
   // Soal menulis yang dilewati bernilai 0 agar ikut menurunkan akurasi menulis.
@@ -359,8 +364,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
         setCombo(0);
         sfx.wrong();
         setStats((s) => ({ ...s, wrong: s.wrong + (slot.retry ? 0 : 1) }));
-        // Menulis dan bermain peran tidak mengurangi hati: tulisan atau ucapan yang kurang pas cukup diulang.
-        if (!practice && slot.ex.type !== "write" && slot.ex.type !== "roleplay") {
+        // Menulis, bermain peran, dan bicara bebas tidak mengurangi hati: tulisan atau ucapan yang kurang pas cukup diulang.
+        if (!practice && slot.ex.type !== "write" && slot.ex.type !== "roleplay" && slot.ex.type !== "free") {
           loseHeart();
           window.setTimeout(() => sfx.heart(), 250);
         }
@@ -685,7 +690,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     setHint((h) => h + 1);
     setHintsLeft((n) => n - 1);
   };
-  const selfChecking = ex.type === "match" || ex.type === "speak" || ex.type === "dialog" || ex.type === "roleplay";
+  const selfChecking = ex.type === "match" || ex.type === "speak" || ex.type === "dialog" || ex.type === "roleplay" || ex.type === "free";
 
   return (
     <div className="lesson" data-result={result ? (result.ok ? "right" : "wrong") : undefined}>
@@ -757,6 +762,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
             <DialogReply ex={ex} {...common} />
           ) : ex.type === "roleplay" ? (
             <DialogRoleplay ex={ex} {...common} />
+          ) : ex.type === "free" ? (
+            <FreeSpeak ex={ex} {...common} />
           ) : (
             <Speak ex={ex} {...common} />
           )}
@@ -779,9 +786,9 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
                     </span>
                   )}
                 </strong>
-                {(!result.ok || result.typo) && (
+                {(!result.ok || result.typo || result.solutionLabel) && (
                   <p className="lesson-solution">
-                    <span className="tiny">Jawaban benar:</span> <span>{result.solution}</span>
+                    <span className="tiny">{result.solutionLabel ?? "Jawaban benar"}:</span> <span>{result.solution}</span>
                     {result.solutionRoman && <span className="ex-roman"> {result.solutionRoman}</span>}
                     {result.say && (
                       <button type="button" className="speak" onClick={() => speak(result.say!.split(" / ")[0], lang.tts)} aria-label="Dengarkan jawaban">

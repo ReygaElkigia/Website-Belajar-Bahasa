@@ -7,7 +7,7 @@
     "build": "next build && node scripts/postbuild.mjs",
     "start": "npx serve out",
     "typecheck": "tsc --noEmit",
-    "check": "node scripts/check-build.mjs && node scripts/check-speaking.mjs && node scripts/check-pelafalan.mjs && node scripts/check-moc.mjs",
+    "check": "node scripts/check-build.mjs && node scripts/check-kosakata.mjs && node scripts/check-speaking.mjs && node scripts/check-pelafalan.mjs && node scripts/check-moc.mjs",
     "pack:moc": "node scripts/pack-moc.mjs"
   },
   "dependencies": {

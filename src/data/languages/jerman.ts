@@ -816,6 +816,167 @@ konotasi | die Konnotation
 dongeng | das Märchen
 fabel | die Fabel
 puitis | poetisch | | juga: dichterisch
+# Gelombang 3 B2–C2
+magang | das Praktikum | | pemagang: der Praktikant
+riwayathidup | der Lebenslauf
+jabatan | die Position | | juga: die Stelle
+tunjangan | die Zulage | | jamak: die Zulagen; fasilitas: die Zusatzleistungen
+kinerja | die Leistung
+pelatihan | die Schulung | | juga: die Weiterbildung
+kantorpusat | der Hauptsitz | | juga: die Zentrale
+pensiun | der Ruhestand | | in den Ruhestand gehen = pensiun
+mendelegasikan | delegieren
+mengelola | verwalten | | memimpin (tim): leiten
+judulberita | die Schlagzeile
+komentar | der Kommentar | | jamak: die Kommentare
+tautan | der Link
+siniar | der Podcast
+majalah | die Zeitschrift | | juga: das Magazin
+sensor | die Zensur
+kreatorkonten | der Content-Creator | | perempuan: die Content-Creatorin
+liputan | die Berichterstattung | | satu liputan: der Bericht
+memverifikasi | überprüfen | | juga: verifizieren
+membagikan | teilen
+limbah | der Abfall | | jamak: die Abfälle; juga: der Müll
+ekosistem | das Ökosystem
+keanekaragamanhayati | die Artenvielfalt | | juga: die Biodiversität
+panelsurya | die Solaranlage | | satu panel: das Solarmodul
+bahanbakarfosil | die fossilen Brennstoffe | | bentuk jamak
+jejakkarbon | der CO2-Fußabdruck
+kompos | der Kompost
+banjir | die Überschwemmung | | juga: das Hochwasser
+melestarikan | erhalten | | juga: schützen; die Natur erhalten = melestarikan alam
+menanam | pflanzen
+akibatnya | folglich | | juga: infolgedessen
+disisilain | andererseits | | einerseits … andererseits = di satu sisi … di sisi lain
+padadasarnya | im Grunde | | juga: grundsätzlich
+bagaimanapun | jedenfalls | | juga: wie auch immer
+secaraumum | im Allgemeinen | | juga: allgemein
+kompromi | der Kompromiss
+keberatan | der Einwand | | jamak: die Einwände
+topik | das Thema | | jamak: die Themen
+menanggapi | reagieren | | reagieren auf = menanggapi …; juga: erwidern
+mempertanyakan | infrage stellen | | juga: hinterfragen
+resesi | die Rezession
+subsidi | die Subvention | | jamak: die Subventionen
+nilaitukar | der Wechselkurs
+perdagangan | der Handel
+tabungan | die Ersparnisse | | bentuk jamak
+asuransi | die Versicherung
+kebangkrutan | die Insolvenz | | santai: die Pleite
+monopoli | das Monopol
+berinvestasi | investieren | | investieren in = berinvestasi di
+menabung | Geld sparen | | sparen saja juga berarti menghemat
+kuesioner | der Fragebogen
+responden | der Befragte | | perempuan: die Befragte
+korelasi | die Korrelation
+makalah | der Aufsatz | | makalah ilmiah: der Fachartikel
+referensi | die Quellenangabe | | juga: die Referenz
+beasiswa | das Stipendium
+gelarakademik | der akademische Grad
+dosen | der Dozent | | perempuan: die Dozentin
+meneliti | forschen | | forschen über = meneliti tentang
+menerbitkan | veröffentlichen
+pemilih | der Wähler | | perempuan: die Wählerin
+oposisi | die Opposition
+kampanyepolitik | der Wahlkampf
+saksi | der Zeuge | | perempuan: die Zeugin
+terdakwa | der Angeklagte | | perempuan: die Angeklagte
+putusan | das Urteil
+denda | die Geldstrafe | | denda tilang: das Bußgeld
+rancanganuu | der Gesetzentwurf
+mengesahkan | verabschieden | | ein Gesetz verabschieden = mengesahkan undang-undang
+memberisuara | wählen | | juga: abstimmen
+sutradara | der Regisseur | | perempuan: die Regisseurin
+galeri | die Galerie
+kerajinantangan | das Kunsthandwerk
+pertunjukan | die Aufführung | | juga: die Vorstellung
+naskah | das Skript | | naskah film: das Drehbuch
+orkestra | das Orchester
+kostum | das Kostüm
+motif | das Muster | | istilah seni: das Motiv
+menampilkan | aufführen | | juga: zeigen
+melestarikanbudaya | bewahren
+diabetes | der Diabetes
+kolesterol | das Cholesterin
+rontgen | die Röntgenaufnahme | | juga: das Röntgenbild
+rujukan | die Überweisung
+rekammedis | die Krankenakte | | juga: die Patientenakte
+kesehatanmental | die psychische Gesundheit
+pencegahan | die Vorbeugung | | juga: die Prävention
+kekebalantubuh | das Immunsystem
+mendiagnosis | diagnostizieren
+merawat | pflegen | | mengobati: behandeln
+pengaturan | die Einstellungen | | bentuk jamak
+pesangalat | die Fehlermeldung
+jaringannirkabel | das WLAN | | juga: das drahtlose Netzwerk
+pemeliharaan | die Wartung
+autentikasi | die Authentifizierung
+akses | der Zugang | | juga: der Zugriff
+pusatdata | das Rechenzentrum
+fitur | die Funktion | | jamak: die Funktionen; juga: das Feature
+mulaiulang | neu starten
+mencadangkan | sichern | | cadangan: die Sicherung
+tarif | der Tarif | | harga: der Preis
+cagarbudaya | die Kulturstätte | | warisan budaya: das Kulturerbe
+brosur | die Broschüre | | juga: der Prospekt
+tiketmasuk | die Eintrittskarte | | biaya masuk: der Eintritt
+ekowisata | der Ökotourismus
+kuliner | die Küche | | masakan daerah: die regionale Küche
+resor | das Resort | | juga: die Ferienanlage
+lapormasuk | der Check-in | | lapor keluar: der Check-out
+memperpanjang | verlängern
+menjelajahi | erkunden
+ulasan | die Bewertung | | juga: die Rezension
+loyalitas | die Treue | | loyalitas pelanggan: die Kundentreue
+segmenpasar | das Marktsegment
+citramerek | das Markenimage
+distribusi | der Vertrieb | | juga: die Distribution
+kemasan | die Verpackung
+pemasok | der Lieferant | | perempuan: die Lieferantin
+komisi | die Provision
+mempromosikan | bewerben
+menargetkan | anvisieren | | menyasar kelompok: ansprechen
+kejujuran | die Ehrlichkeit
+empati | die Empathie | | juga: das Einfühlungsvermögen
+ambisi | der Ehrgeiz
+penderitaan | das Leid
+pengorbanan | das Opfer | | juga berarti 'korban'
+kerinduan | die Sehnsucht
+keyakinan | die Überzeugung
+integritas | die Integrität
+merenungkan | nachdenken | | nachdenken über = merenungkan …
+menyadari | erkennen | | juga: sich bewusst werden
+lampiran | die Anlage | | lampiran e-mail: der Anhang
+tembusan | die Kopie | | dalam e-mail: CC
+perihal | der Betreff | | singkatan: Betr.
+undanganresmi | die offizielle Einladung
+notakesepahaman | die Absichtserklärung
+laporantahunan | der Jahresbericht
+sambutan | das Grußwort | | juga: die Begrüßungsrede
+protokol | das Zeremoniell | | Protokoll juga berarti notulen
+meresmikan | einweihen | | juga: eröffnen
+menandatangani | unterschreiben | | juga: unterzeichnen
+nada | der Ton
+bias | die Voreingenommenheit | | juga: der Bias
+propaganda | die Propaganda
+eufemisme | der Euphemismus
+generalisasi | die Verallgemeinerung
+sarkasme | der Sarkasmus
+analogi | die Analogie
+penekanan | die Betonung
+mengutarakan | äußern | | eine Meinung äußern = mengutarakan pendapat
+memelintir | verdrehen | | die Fakten verdrehen = memelintir fakta
+personifikasi | die Personifikation
+alegori | die Allegorie
+pantun | der malaiische Vierzeiler | | istilah asli: das Pantun
+ungkapan | der Ausdruck | | ungkapan tetap: die Redewendung
+maknaganda | die Doppeldeutigkeit
+sajak | der Vers | | puisi: das Gedicht
+mitos | der Mythos | | jamak: die Mythen
+perbandingan | der Vergleich
+mengibaratkan | vergleichen | | vergleichen mit = mengibaratkan dengan
+melambangkan | symbolisieren | | juga: stehen für
 `,
   phrases: `
 s1 | Wie geht's?

@@ -9,8 +9,8 @@ import Link from "@/components/Link";
 import { ClipboardCheck, Dumbbell, Lightbulb, NotebookPen, Play } from "lucide-react";
 import type { Language } from "@/data/types";
 import { unitVocab } from "@/data";
-import { dialogFor, unitPhrasesAll } from "@/data/speaking";
-import { LESSON_DIALOG } from "@/data/speaking/units";
+import { dialogFor, freeFor, unitPhrasesAll } from "@/data/speaking";
+import { LESSON_DIALOG, LESSON_FREE } from "@/data/speaking/units";
 import { unitsFor } from "@/data/curriculum";
 import type { GrammarTopic } from "@/data/grammarPractice";
 import { grammarByUnit } from "@/data/stagePlan";
@@ -189,6 +189,7 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
     const vocab = unitVocab(l, u.id);
     const phrases = unitPhrasesAll(l, u.id);
     const dialog = dialogFor(l, u.id);
+    const free = freeFor(l, u.id);
     const grammar = byUnit.get(u.id) ?? [];
     const reads = readAfter.get(u.id) ?? [];
     chapters.push({
@@ -251,6 +252,24 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
                 </ul>
                 <p className="small">
                   <Link href={`/bahasa/${l.slug}/pelajaran/?u=${u.id}&l=${LESSON_DIALOG}`}>Latih percakapan ini dengan bermain peran</Link>
+                </p>
+              </>
+            ) : null}
+            {free ? (
+              <>
+                <h3>Bicara bebas</h3>
+                <p className="small muted">Jawab pertanyaan ini dengan kalimatmu sendiri. Contoh jawaban ada di pelajaran.</p>
+                <ul className="vocab book-dialog">
+                  {free.map((f) => (
+                    <li key={f.id} className="vocab-row" data-who="a">
+                      <TermView term={{ word: f.question.word, roman: f.question.roman, baca: f.question.baca }} lang={l} showNote={false} />
+                      <span className="vocab-meaning">{f.question.meaning}</span>
+                      <SpeakButton text={f.question.word} lang={l.tts} />
+                    </li>
+                  ))}
+                </ul>
+                <p className="small">
+                  <Link href={`/bahasa/${l.slug}/pelajaran/?u=${u.id}&l=${LESSON_FREE}`}>Latih bicara bebas</Link>
                 </p>
               </>
             ) : null}

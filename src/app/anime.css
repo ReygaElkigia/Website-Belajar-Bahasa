@@ -9864,3 +9864,63 @@ h3 {
 .book-dialog [data-who="b"] .book-dialog-who {
   color: var(--pen-strong);
 }
+
+/* Bicara bebas: kata kunci penilai, jawaban ketik, dan tombol cadangan. */
+.ex-free .free-keys {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+}
+.ex-free .free-keys p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+.ex-free .free-keys ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ex-free .free-keys li {
+  display: inline-flex;
+  flex-direction: column;
+  padding: 6px 10px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  background: var(--sheet);
+  line-height: 1.25;
+}
+.ex-free .free-key-roman,
+.ex-free .free-key-meaning {
+  font-size: 0.78rem;
+  color: var(--ink-2);
+}
+.ex-free .free-type {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+}
+.ex-free .free-type textarea {
+  width: 100%;
+  min-height: 88px;
+  padding: 10px 12px;
+  border: 2px solid var(--stroke);
+  border-radius: 12px;
+  font: inherit;
+  resize: vertical;
+  background: var(--sheet);
+  color: inherit;
+}
+.ex-free .free-type .btn {
+  justify-self: start;
+}
+.ex-free .free-alt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}

@@ -816,6 +816,167 @@ konotasi | la connotación
 dongeng | el cuento | | dongeng peri: el cuento de hadas
 fabel | la fábula
 puitis | poético
+# Gelombang 3 B2–C2
+magang | las prácticas | | peserta magang: el becario, la becaria
+riwayathidup | el currículum | | juga: el CV
+jabatan | el puesto | | juga: el cargo
+tunjangan | el complemento salarial | | juga: el plus
+kinerja | el rendimiento | | juga: el desempeño
+pelatihan | la formación
+kantorpusat | la sede central | | juga: la oficina central
+pensiun | la jubilación | | pensiunan: el jubilado
+mendelegasikan | delegar
+mengelola | gestionar | | juga: administrar
+judulberita | el titular
+komentar | el comentario
+tautan | el enlace | | juga: el vínculo
+siniar | el pódcast
+majalah | la revista
+sensor | la censura
+kreatorkonten | el creador de contenido | | perempuan: la creadora de contenido
+liputan | el reportaje | | juga: la cobertura informativa
+memverifikasi | verificar | | juga: comprobar
+membagikan | compartir | | compartir en redes sociales = membagikan di media sosial
+limbah | los residuos | | air limbah: las aguas residuales
+ekosistem | el ecosistema | | maskulin walau berakhiran -a
+keanekaragamanhayati | la biodiversidad
+panelsurya | el panel solar | | jamak: los paneles solares
+bahanbakarfosil | los combustibles fósiles
+jejakkarbon | la huella de carbono
+kompos | el compost | | juga: el abono orgánico
+banjir | la inundación
+melestarikan | conservar | | juga: preservar
+menanam | plantar
+akibatnya | por consiguiente | | juga: como consecuencia
+disisilain | por otro lado | | juga: en cambio
+padadasarnya | en el fondo | | juga: básicamente
+bagaimanapun | de todos modos | | juga: en cualquier caso
+secaraumum | en general | | juga: por lo general
+kompromi | el término medio | | mencapai kompromi: llegar a un acuerdo
+keberatan | la objeción
+topik | el tema | | maskulin walau berakhiran -a
+menanggapi | responder | | menanggapi …: reaccionar ante …
+mempertanyakan | cuestionar | | juga: poner en duda
+resesi | la recesión
+subsidi | la subvención | | juga: el subsidio
+nilaitukar | el tipo de cambio
+perdagangan | el comercio | | perdagangan bebas: el libre comercio
+tabungan | los ahorros | | rekening tabungan: la cuenta de ahorro
+asuransi | el seguro
+kebangkrutan | la quiebra | | juga: la bancarrota
+monopoli | el monopolio
+berinvestasi | invertir
+menabung | ahorrar
+kuesioner | el cuestionario
+responden | el encuestado | | perempuan: la encuestada
+korelasi | la correlación
+makalah | el artículo académico | | makalah konferensi: la ponencia
+referensi | la referencia | | daftar pustaka: la bibliografía
+beasiswa | la beca
+gelarakademik | el título universitario | | juga: el grado académico
+dosen | el profesor universitario | | perempuan: la profesora universitaria
+meneliti | investigar
+menerbitkan | publicar
+pemilih | el votante | | juga: el elector; perempuan: la votante
+oposisi | la oposición
+kampanyepolitik | la campaña electoral
+saksi | el testigo | | perempuan: la testigo
+terdakwa | el acusado | | perempuan: la acusada
+putusan | la sentencia | | juga: el fallo
+denda | la multa
+rancanganuu | el proyecto de ley
+mengesahkan | promulgar | | oleh parlemen: aprobar una ley
+memberisuara | votar
+sutradara | el director de cine | | perempuan: la directora de cine
+galeri | la galería | | galeri seni: la galería de arte
+kerajinantangan | la artesanía
+pertunjukan | el espectáculo
+naskah | el guion | | naskah drama: el texto; naskah kuno: el manuscrito
+orkestra | la orquesta
+kostum | el vestuario | | kostum pesta: el disfraz; pakaian adat: el traje típico
+motif | el motivo | | motif kain: el estampado
+menampilkan | presentar | | karya seni: exhibir
+melestarikanbudaya | preservar | | preservar una tradición = melestarikan tradisi
+diabetes | la diabetes
+kolesterol | el colesterol
+rontgen | la radiografía
+rujukan | el volante | | surat dari dokter umum; prosesnya: la derivación
+rekammedis | el historial médico | | juga: la historia clínica
+kesehatanmental | la salud mental
+pencegahan | la prevención
+kekebalantubuh | la inmunidad | | sistem kekebalan: el sistema inmunitario
+mendiagnosis | diagnosticar
+merawat | atender | | juga: cuidar
+pengaturan | la configuración | | juga: los ajustes
+pesangalat | el mensaje de error
+jaringannirkabel | la red inalámbrica | | santai: el wifi
+pemeliharaan | el mantenimiento
+autentikasi | la autenticación
+akses | el acceso
+pusatdata | el centro de datos
+fitur | la función | | juga: la funcionalidad
+mulaiulang | reiniciar
+mencadangkan | hacer una copia de seguridad | | cadangan: la copia de seguridad
+tarif | la tarifa
+cagarbudaya | el patrimonio cultural | | juga: el monumento histórico
+brosur | el folleto
+tiketmasuk | la entrada | | Amerika Latin: el boleto
+ekowisata | el ecoturismo
+kuliner | la gastronomía | | juga: la cocina local
+resor | el complejo turístico | | juga: el resort
+lapormasuk | el registro de entrada | | juga: el check-in
+memperpanjang | prolongar | | memperpanjang paspor: renovar
+menjelajahi | explorar
+ulasan | la reseña | | juga: la opinión
+loyalitas | la fidelidad | | loyalitas pelanggan: la fidelización de clientes
+segmenpasar | el segmento de mercado
+citramerek | la imagen de marca
+distribusi | la distribución
+kemasan | el envase | | kemasan pengiriman: el embalaje
+pemasok | el proveedor
+komisi | la comisión
+mempromosikan | promocionar
+menargetkan | dirigirse a | | dirigirse a los jóvenes = menargetkan anak muda
+kejujuran | la honestidad
+empati | la empatía
+ambisi | la ambición
+penderitaan | el sufrimiento
+pengorbanan | el sacrificio
+kerinduan | la añoranza | | juga: la nostalgia
+keyakinan | la convicción | | kepercayaan agama: la creencia
+integritas | la integridad
+merenungkan | reflexionar | | reflexionar sobre … = merenungkan …
+menyadari | darse cuenta | | darse cuenta de … = menyadari …
+lampiran | el archivo adjunto | | lampiran dokumen: el anexo
+tembusan | la copia | | di surat: con copia a …
+perihal | el asunto
+undanganresmi | la invitación oficial
+notakesepahaman | el memorando de entendimiento
+laporantahunan | el informe anual | | juga: la memoria anual
+sambutan | el discurso de bienvenida
+protokol | el protocolo
+meresmikan | inaugurar
+menandatangani | firmar
+nada | el tono
+bias | el sesgo
+propaganda | la propaganda
+eufemisme | el eufemismo
+generalisasi | la generalización
+sarkasme | el sarcasmo
+analogi | la analogía
+penekanan | el énfasis | | menekankan: hacer hincapié en
+mengutarakan | expresar
+memelintir | tergiversar | | tergiversar los hechos = memelintir fakta
+personifikasi | la personificación
+alegori | la alegoría
+pantun | el pantun | | puisi tradisional Melayu
+ungkapan | la expresión
+maknaganda | el doble sentido
+sajak | el poema | | maskulin; baris sajak: el verso
+mitos | el mito
+perbandingan | la comparación
+mengibaratkan | comparar | | comparar … con … = mengibaratkan … dengan …
+melambangkan | simbolizar
 `,
   phrases: `
 s1 | ¿Cómo estás?

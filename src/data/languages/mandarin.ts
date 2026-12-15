@@ -816,6 +816,167 @@ konotasi | 内涵 | nèihán | konotasi negatif: 贬义 (biǎnyì), positif: 褒
 dongeng | 童话 | tónghuà | cerita rakyat: 民间故事
 fabel | 寓言 | yùyán
 puitis | 富有诗意的 | fùyǒu shīyì de | singkat: 诗意的
+# Gelombang 3 B2–C2
+magang | 实习 | shíxí | pemagang: 实习生 (shíxíshēng)
+riwayathidup | 简历 | jiǎnlì
+jabatan | 职务 | zhíwù | juga: 职位 (zhíwèi)
+tunjangan | 津贴 | jīntiē | juga: 补贴 (bǔtiē)
+kinerja | 绩效 | jìxiào | penilaian kinerja: 绩效考核
+pelatihan | 培训 | péixùn
+kantorpusat | 总部 | zǒngbù
+pensiun | 退休 | tuìxiū | uang pensiun: 退休金 (tuìxiūjīn)
+mendelegasikan | 委派 | wěipài | juga: 分配任务 (fēnpèi rènwu)
+mengelola | 管理 | guǎnlǐ
+judulberita | 新闻标题 | xīnwén biāotí | singkat: 标题 (biāotí)
+komentar | 评论 | pínglùn
+tautan | 链接 | liànjiē
+siniar | 播客 | bōkè
+majalah | 杂志 | zázhì
+sensor | 审查 | shěnchá | sensor berita: 新闻审查
+kreatorkonten | 内容创作者 | nèiróng chuàngzuòzhě | santai: 博主 (bózhǔ)
+liputan | 报道 | bàodào
+memverifikasi | 核实 | héshí
+membagikan | 分享 | fēnxiǎng | meneruskan unggahan: 转发 (zhuǎnfā)
+limbah | 废物 | fèiwù | limbah cair: 废水 (fèishuǐ)
+ekosistem | 生态系统 | shēngtài xìtǒng
+keanekaragamanhayati | 生物多样性 | shēngwù duōyàngxìng
+panelsurya | 太阳能板 | tàiyángnéng bǎn | resmi: 太阳能电池板
+bahanbakarfosil | 化石燃料 | huàshí ránliào
+jejakkarbon | 碳足迹 | tàn zújì
+kompos | 堆肥 | duīféi
+banjir | 洪水 | hóngshuǐ | bencana banjir: 水灾 (shuǐzāi)
+melestarikan | 保护自然 | bǎohù zìrán | melindungi: 保护 (bǎohù)
+menanam | 种植 | zhòngzhí | menanam pohon: 种树 (zhòng shù)
+akibatnya | 结果 | jiéguǒ | resmi: 因而 (yīn'ér)
+disisilain | 另一方面 | lìng yì fāngmiàn
+padadasarnya | 基本上 | jīběnshang
+bagaimanapun | 无论如何 | wúlùn rúhé
+secaraumum | 总的来说 | zǒng de lái shuō | juga: 一般来说 (yìbān lái shuō)
+kompromi | 妥协 | tuǒxié | jalan tengah: 折中 (zhézhōng)
+keberatan | 异议 | yìyì | juga: 反对意见 (fǎnduì yìjiàn)
+topik | 话题 | huàtí | topik rapat: 议题 (yìtí)
+menanggapi | 回应 | huíyìng
+mempertanyakan | 质疑 | zhìyí
+resesi | 经济衰退 | jīngjì shuāituì
+subsidi | 补贴 | bǔtiē
+nilaitukar | 汇率 | huìlǜ
+perdagangan | 贸易 | màoyì
+tabungan | 存款 | cúnkuǎn | rekening tabungan: 储蓄账户
+asuransi | 保险 | bǎoxiǎn
+kebangkrutan | 破产 | pòchǎn
+monopoli | 垄断 | lǒngduàn
+berinvestasi | 做投资 | zuò tóuzī | cukup juga: 投资 (sama dengan nominanya)
+menabung | 存钱 | cún qián | resmi: 储蓄 (chǔxù)
+kuesioner | 问卷 | wènjuàn | lengkap: 调查问卷
+responden | 受访者 | shòufǎngzhě
+korelasi | 相关性 | xiāngguānxìng
+makalah | 课程论文 | kèchéng lùnwén | makalah konferensi: 会议论文
+referensi | 参考文献 | cānkǎo wénxiàn
+beasiswa | 奖学金 | jiǎngxuéjīn
+gelarakademik | 学位 | xuéwèi
+dosen | 讲师 | jiǎngshī | umum: 大学老师; profesor: 教授 (jiàoshòu)
+meneliti | 做研究 | zuò yánjiū | cukup juga: 研究 (sama dengan nominanya)
+menerbitkan | 出版 | chūbǎn | menerbitkan makalah: 发表 (fābiǎo)
+pemilih | 选民 | xuǎnmín
+oposisi | 反对党 | fǎnduìdǎng
+kampanyepolitik | 竞选活动 | jìngxuǎn huódòng | berkampanye: 竞选 (jìngxuǎn)
+saksi | 证人 | zhèngrén
+terdakwa | 被告 | bèigào
+putusan | 判决 | pànjué
+denda | 罚款 | fákuǎn
+rancanganuu | 法律草案 | fǎlǜ cǎo'àn | singkat: 草案 (cǎo'àn)
+mengesahkan | 通过 | tōngguò | 通过法案 = mengesahkan RUU
+memberisuara | 投票 | tóupiào
+sutradara | 导演 | dǎoyǎn
+galeri | 画廊 | huàláng | galeri seni besar: 美术馆 (měishùguǎn)
+kerajinantangan | 手工艺品 | shǒugōngyìpǐn | seni kerajinan: 手工艺
+pertunjukan | 演出 | yǎnchū | pertunjukan seni: 文艺演出
+naskah | 剧本 | jùběn | naskah lama (tulisan tangan): 手稿 (shǒugǎo)
+orkestra | 管弦乐团 | guǎnxián yuètuán | singkat: 乐团 (yuètuán)
+kostum | 服装 | fúzhuāng | kostum panggung: 戏服 (xìfú)
+motif | 图案 | tú'àn | motif tradisional: 纹样 (wényàng)
+menampilkan | 展示 | zhǎnshì | di panggung: 表演 (biǎoyǎn)
+melestarikanbudaya | 传承 | chuánchéng | juga: 保护文化 (bǎohù wénhuà)
+diabetes | 糖尿病 | tángniàobìng
+kolesterol | 胆固醇 | dǎngùchún
+rontgen | X光片 | X guāngpiàn | difoto rontgen: 拍X光
+rujukan | 转诊单 | zhuǎnzhěndān | merujuk: 转诊 (zhuǎnzhěn)
+rekammedis | 病历 | bìnglì
+kesehatanmental | 心理健康 | xīnlǐ jiànkāng
+pencegahan | 预防 | yùfáng
+kekebalantubuh | 免疫力 | miǎnyìlì
+mendiagnosis | 确诊 | quèzhěn | 'memastikan diagnosis'; juga: 诊断 (sama dengan nominanya)
+merawat | 护理 | hùlǐ | merawat keluarga yang sakit: 照顾 (zhàogù)
+pengaturan | 设置 | shèzhì
+pesangalat | 错误提示 | cuòwù tíshì | santai: 报错 (bàocuò)
+jaringannirkabel | 无线网络 | wúxiàn wǎngluò | Wi-Fi juga disebut 无线网
+pemeliharaan | 维护 | wéihù | 系统维护中 = sistem sedang dalam pemeliharaan
+autentikasi | 身份验证 | shēnfèn yànzhèng | juga: 认证 (rènzhèng)
+akses | 访问权限 | fǎngwèn quánxiàn | mengakses: 访问 (fǎngwèn)
+pusatdata | 数据中心 | shùjù zhōngxīn
+fitur | 功能 | gōngnéng
+mulaiulang | 重启 | chóngqǐ
+mencadangkan | 备份数据 | bèifèn shùjù | cukup juga: 备份 (sama dengan nominanya)
+tarif | 收费 | shōufèi | tarif tiket: 票价 (piàojià); tarif kamar: 房价 (fángjià)
+cagarbudaya | 古迹 | gǔjì | resmi: 文物保护单位
+brosur | 宣传册 | xuānchuáncè | juga: 小册子 (xiǎocèzi)
+tiketmasuk | 门票 | ménpiào
+ekowisata | 生态旅游 | shēngtài lǚyóu
+kuliner | 美食 | měishí | wisata kuliner: 美食之旅
+resor | 度假村 | dùjiàcūn
+lapormasuk | 入住登记 | rùzhù dēngjì | melakukan check-in: 办理入住 (bànlǐ rùzhù)
+memperpanjang | 延长 | yáncháng | memperpanjang menginap: 续住 (xùzhù)
+menjelajahi | 探索 | tànsuǒ | berkeliling melihat: 游览 (yóulǎn)
+ulasan | 评价 | píngjià | ulasan positif: 好评 (hǎopíng), negatif: 差评 (chàpíng)
+loyalitas | 忠诚度 | zhōngchéngdù | loyalitas pelanggan: 客户忠诚度
+segmenpasar | 细分市场 | xìfēn shìchǎng
+citramerek | 品牌形象 | pǐnpái xíngxiàng
+distribusi | 分销 | fēnxiāo | saluran distribusi: 分销渠道
+kemasan | 包装 | bāozhuāng
+pemasok | 供应商 | gōngyìngshāng
+komisi | 佣金 | yòngjīn | komisi penjualan: 提成 (tíchéng)
+mempromosikan | 推广 | tuīguǎng | juga: 宣传 (xuānchuán)
+menargetkan | 瞄准 | miáozhǔn | juga: 面向 (miànxiàng)
+kejujuran | 诚实 | chéngshí
+empati | 同理心 | tónglǐxīn | juga: 共情 (gòngqíng)
+ambisi | 雄心 | xióngxīn | bernada negatif: 野心 (yěxīn)
+penderitaan | 苦难 | kǔnàn | rasa sakit: 痛苦 (tòngkǔ)
+pengorbanan | 牺牲 | xīshēng
+kerinduan | 思念 | sīniàn | rindu kampung halaman: 乡愁 (xiāngchóu)
+keyakinan | 信念 | xìnniàn | keyakinan agama: 信仰 (xìnyǎng)
+integritas | 正直 | zhèngzhí | integritas dalam bisnis: 诚信 (chéngxìn)
+merenungkan | 反思 | fǎnsī | juga: 沉思 (chénsī)
+menyadari | 意识到 | yìshí dào | juga: 认识到 (rènshi dào)
+lampiran | 附录 | fùlù | lampiran surel: 附件 (fùjiàn)
+tembusan | 抄送 | chāosòng
+perihal | 事由 | shìyóu | di surel: 主题 (zhǔtí)
+undanganresmi | 邀请函 | yāoqǐnghán
+notakesepahaman | 谅解备忘录 | liàngjiě bèiwànglù
+laporantahunan | 年度报告 | niándù bàogào | singkat: 年报 (niánbào)
+sambutan | 致辞 | zhìcí | juga: 讲话 (jiǎnghuà)
+protokol | 礼仪 | lǐyí | protokol diplomatik: 礼宾 (lǐbīn)
+meresmikan | 揭幕 | jiēmù | juga: 正式启用 (zhèngshì qǐyòng)
+menandatangani | 签署 | qiānshǔ | santai: 签字 (qiānzì)
+nada | 语气 | yǔqì
+bias | 偏见 | piānjiàn | berat sebelah: 偏颇 (piānpō)
+propaganda | 宣传 | xuānchuán | lengkap: 政治宣传
+eufemisme | 委婉语 | wěiwǎnyǔ
+generalisasi | 一概而论 | yígài ér lùn | generalisasi keliru: 以偏概全 (yǐ piān gài quán)
+sarkasme | 冷嘲热讽 | lěng cháo rè fěng
+analogi | 类比 | lèibǐ
+penekanan | 重点 | zhòngdiǎn | memberi penekanan: 强调 (qiángdiào)
+mengutarakan | 表达 | biǎodá | mengutarakan pendapat: 发表看法
+memelintir | 歪曲 | wāiqū | 歪曲事实 = memelintir fakta
+personifikasi | 拟人 | nǐrén | lengkap: 拟人手法
+alegori | 讽喻 | fěngyù
+pantun | 马来四行诗 | Mǎlái sìxíngshī | transliterasi: 班顿 (bāndùn)
+ungkapan | 惯用语 | guànyòngyǔ
+maknaganda | 双重含义 | shuāngchóng hányì
+sajak | 诗 | shī | rima: 韵 (yùn)
+mitos | 神话 | shénhuà | anggapan keliru: 迷思 (mísī)
+perbandingan | 比较 | bǐjiào
+mengibaratkan | 比作 | bǐzuò | 把A比作B = mengibaratkan A dengan B
+melambangkan | 代表 | dàibiǎo | juga: 象征 (sama dengan nominanya)
 `,
   phrases: `
 s1 | 你好吗？ | nǐ hǎo ma?

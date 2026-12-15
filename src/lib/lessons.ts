@@ -6,7 +6,7 @@
  */
 
 import { concepts, phraseConcepts } from "@/data/curriculum";
-import { EXTRA_PHRASES_PER_UNIT, LESSON_DIALOG, LESSON_PHRASES_2, SPEAKING_UNITS } from "@/data/speaking/units";
+import { EXTRA_PHRASES_PER_UNIT, FREE_UNITS, LESSON_DIALOG, LESSON_FREE, LESSON_PHRASES_2, SPEAKING_UNITS } from "@/data/speaking/units";
 import type { Drill, DrillOpt } from "@/data/grammarDrills/parse";
 
 export interface Item {
@@ -37,8 +37,18 @@ export interface UnitPack {
   level: string;
   words: Item[];
   phrases: Item[];
-  /** Dialog untuk pelajaran Percakapan (unit A1–B1). */
+  /** Dialog untuk pelajaran Percakapan. */
   dialog?: DialogPack;
+  /** Pertanyaan terbuka untuk pelajaran Bicara bebas (unit B2–C2). */
+  free?: FreePack[];
+}
+
+/** Satu pertanyaan Bicara bebas: pertanyaan, contoh jawaban, dan kata kunci penilai. */
+export interface FreePack {
+  id: string;
+  question: Item;
+  answer: Item;
+  keywords: { word: string; reading?: string; meaning: string }[];
 }
 
 /** Satu baris dialog: a = lawan bicara (diperankan Ikana), b = pengguna. */
@@ -72,7 +82,9 @@ export type Exercise =
   /** Percakapan: pilih balasan untuk baris lawan bicara sebelum baris ke-at. */
   | { type: "reply"; dialog: DialogPack; at: number; options: Item[] }
   /** Percakapan: bermain peran, ucapkan baris ke-at setelah mendengar lawan bicara. */
-  | { type: "roleplay"; dialog: DialogPack; at: number };
+  | { type: "roleplay"; dialog: DialogPack; at: number }
+  /** Bicara bebas: jawab pertanyaan terbuka dengan kalimat sendiri. */
+  | { type: "free"; prompt: FreePack };
 
 /** Garis bantu kotak tulis per aksara (sama dengan latihan menulis di halaman Huruf). */
 export type WriteGuides = "cjk" | "latin" | "arab" | "thai" | "deva";
@@ -97,7 +109,7 @@ export interface LessonDef {
   key: string;
   title: string;
   about: string;
-  icon: "book" | "chat" | "talk" | "trophy";
+  icon: "book" | "chat" | "talk" | "free" | "trophy";
 }
 
 /** Jumlah kata baru per pelajaran. */
@@ -133,6 +145,9 @@ export function lessonDefs(unit: string): LessonDef[] {
       : []),
     ...(SPEAKING_UNITS.has(unit)
       ? [{ n: LESSON_DIALOG, key: `${unit}:${LESSON_DIALOG}`, title: "Percakapan", about: "Dengarkan dialog, pilih balasan, lalu bermain peran dan bicara.", icon: "talk" as const }]
+      : []),
+    ...(FREE_UNITS.has(unit)
+      ? [{ n: LESSON_FREE, key: `${unit}:${LESSON_FREE}`, title: "Bicara bebas", about: "Jawab pertanyaan terbuka dengan kalimatmu sendiri.", icon: "free" as const }]
       : []),
     { n: 4, key: `${unit}:4`, title: "Tantangan unit", about: "Campuran semua latihan. Lulus dengan akurasi 70% untuk menamatkan unit.", icon: "trophy" },
   ];
@@ -380,6 +395,7 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   }
 
   if (n === LESSON_DIALOG && unit.dialog) return buildDialogLesson(unit.dialog, canSpeak, locale);
+  if (n === LESSON_FREE && unit.free?.length) return unit.free.map((prompt) => ({ type: "free" as const, prompt }));
 
   if (n === 3 || n === LESSON_PHRASES_2) {
     // Lebih dari 6 frasa: Frasa I separuh pertama, Frasa II sisanya plus dua ulangan.
@@ -592,6 +608,58 @@ export function checkTyped(input: string, item: Item): "right" | "typo" | "wrong
 export function checkBuild(picked: string[], answer: string[]) {
   const join = (a: string[]) => norm(a.join(" ")).replace(/\s/g, "");
   return join(picked) === join(answer);
+}
+
+/** Teks untuk mencocokkan kata kunci: huruf kecil, tanpa tanda baca dan tanda diakritik. */
+function looseText(s: string) {
+  return s
+    .normalize("NFKD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/[\p{P}\p{S}]/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** Bahasa yang ditulis tanpa spasi antarkata. */
+const NO_SPACES = /^(ja|zh|th)/;
+
+export interface FreeGrade {
+  ok: boolean;
+  /** 0..100 */
+  score: number;
+  words: number;
+  used: string[];
+  missing: string[];
+}
+
+/** Jawaban Bicara bebas lulus bila memakai minimal 2 kata kunci dan cukup panjang. */
+export const FREE_MIN_KEYWORDS = 2;
+export const FREE_MIN_WORDS = 6;
+
+/**
+ * Menilai jawaban bebas: kata kunci unit yang terpakai dan panjang jawaban dalam
+ * kata. Kata kunci cocok di awal kata (akar kata tetap terhitung walau berakhiran,
+ * tetapi "tos" tidak cocok di dalam "datos"). Bahasa Arab dan Jerman cukup cocok
+ * sebagian karena awalan (ال, و) dan kata majemuk menempel. Untuk bahasa tanpa
+ * spasi, kata kunci cocok di mana saja dan dua aksara dihitung satu kata.
+ * Aturan yang sama ada di scripts/check-speaking.mjs untuk menguji contoh jawaban.
+ */
+export function gradeFree(text: string, keywords: string[], locale: string): FreeGrade {
+  const noSpace = NO_SPACES.test(locale);
+  const anywhere = /^(ar|de)/.test(locale);
+  const t = looseText(text);
+  const hay = noSpace ? t.replace(/\s/g, "") : ` ${t} `;
+  const used: string[] = [];
+  const missing: string[] = [];
+  for (const k of keywords) {
+    const n = looseText(k);
+    const hit = !!n && hay.includes(noSpace ? n.replace(/\s/g, "") : anywhere ? n : ` ${n}`);
+    (hit ? used : missing).push(k);
+  }
+  const words = !t ? 0 : noSpace ? Math.round(t.replace(/\s/g, "").length / 2) : t.split(" ").length;
+  const score = Math.round(100 * (0.6 * Math.min(1, used.length / 3) + 0.4 * Math.min(1, words / 12)));
+  return { ok: used.length >= FREE_MIN_KEYWORDS && words >= FREE_MIN_WORDS, score, words, used, missing };
 }
 
 /** Kemiripan ucapan (pengenalan suara) dengan target, 0..1. */

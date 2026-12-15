@@ -816,6 +816,167 @@ konotasi | la connotazione
 dongeng | la fiaba
 fabel | la favola
 puitis | poetico
+# Gelombang 3 B2–C2
+magang | il tirocinio | | juga: lo stage; peserta magang: il tirocinante
+riwayathidup | il curriculum vitae | | santai: il CV
+jabatan | la posizione | | juga: il ruolo; jabatan resmi: la carica
+tunjangan | l'indennità | | tunjangan keluarga: gli assegni familiari
+kinerja | il rendimento | | juga: la prestazione
+pelatihan | la formazione | | kursus pelatihan: il corso di formazione
+kantorpusat | la sede centrale | | juga: la sede
+pensiun | la pensione | | pensiun (berhenti kerja) = andare in pensione
+mendelegasikan | delegare
+mengelola | gestire | | gestisco, gestisci …
+judulberita | il titolo
+komentar | il commento
+tautan | il link | | juga: il collegamento
+siniar | il podcast | | jamak: i podcast
+majalah | la rivista
+sensor | la censura
+kreatorkonten | il creatore di contenuti | | perempuan: la creatrice di contenuti
+liputan | il servizio | | liputan langsung: la diretta
+memverifikasi | verificare
+membagikan | condividere | | lampau: ho condiviso
+limbah | i rifiuti | | bentuk jamak; limbah industri: gli scarti industriali
+ekosistem | l'ecosistema | | jamak: gli ecosistemi
+keanekaragamanhayati | la biodiversità
+panelsurya | il pannello solare | | jamak: i pannelli solari
+bahanbakarfosil | i combustibili fossili | | bentuk jamak
+jejakkarbon | l'impronta di carbonio
+kompos | il compost
+banjir | l'alluvione | | juga: l'inondazione; genangan: l'allagamento
+melestarikan | tutelare | | tutelare la natura = melestarikan alam; juga: preservare
+menanam | piantare
+akibatnya | di conseguenza
+disisilain | d'altra parte | | juga: dall'altro lato
+padadasarnya | in fondo | | juga: fondamentalmente
+bagaimanapun | comunque | | resmi: in ogni caso
+secaraumum | in generale
+kompromi | il compromesso
+keberatan | l'obiezione
+topik | l'argomento | | juga: il tema
+menanggapi | rispondere | | lampau: ho risposto; juga: replicare
+mempertanyakan | mettere in dubbio | | juga: mettere in discussione
+resesi | la recessione
+subsidi | il sussidio | | jamak: i sussidi
+nilaitukar | il tasso di cambio
+perdagangan | il commercio
+tabungan | i risparmi | | bentuk jamak
+asuransi | l'assicurazione
+kebangkrutan | il fallimento | | bangkrut: fallire
+monopoli | il monopolio
+berinvestasi | investire
+menabung | risparmiare
+kuesioner | il questionario
+responden | l'intervistato | | perempuan: l'intervistata; jamak: gli intervistati
+korelasi | la correlazione
+makalah | l'articolo scientifico | | makalah konferensi: la relazione; tugas kuliah: la tesina
+referensi | il riferimento bibliografico | | daftar pustaka: la bibliografia
+beasiswa | la borsa di studio
+gelarakademik | il titolo di studio | | gelar sarjana: la laurea
+dosen | il docente universitario | | perempuan: la docente universitaria
+meneliti | fare ricerca | | meneliti sesuatu: studiare, indagare
+menerbitkan | pubblicare
+pemilih | l'elettore | | perempuan: l'elettrice
+oposisi | l'opposizione
+kampanyepolitik | la campagna elettorale
+saksi | il testimone | | perempuan: la testimone
+terdakwa | l'imputato | | perempuan: l'imputata
+putusan | la sentenza
+denda | la multa | | resmi: la sanzione pecuniaria
+rancanganuu | il disegno di legge
+mengesahkan | approvare | | approvare una legge = mengesahkan undang-undang
+memberisuara | votare
+sutradara | il regista | | perempuan: la regista
+galeri | la galleria | | galeri seni: la galleria d'arte
+kerajinantangan | l'artigianato | | barang kerajinan: i prodotti artigianali
+pertunjukan | lo spettacolo
+naskah | il copione | | naskah film: la sceneggiatura
+orkestra | l'orchestra
+kostum | il costume | | jamak: i costumi
+motif | il motivo | | motif hias: il motivo decorativo
+menampilkan | presentare | | tampil di panggung: esibirsi
+melestarikanbudaya | salvaguardare | | juga: conservare
+diabetes | il diabete
+kolesterol | il colesterolo
+rontgen | la radiografia | | santai: la lastra
+rujukan | l'impegnativa | | surat dokter untuk spesialis atau tes
+rekammedis | la cartella clinica
+kesehatanmental | la salute mentale
+pencegahan | la prevenzione
+kekebalantubuh | il sistema immunitario | | kekebalan: l'immunità
+mendiagnosis | diagnosticare
+merawat | curare | | merawat orang sakit di rumah: assistere
+pengaturan | le impostazioni | | bentuk jamak
+pesangalat | il messaggio di errore
+jaringannirkabel | la rete wireless | | santai: il Wi-Fi
+pemeliharaan | la manutenzione
+autentikasi | l'autenticazione
+akses | l'accesso
+pusatdata | il data center | | juga: il centro dati
+fitur | la funzione | | juga: la funzionalità
+mulaiulang | riavviare
+mencadangkan | fare il backup | | juga: salvare una copia
+tarif | la tariffa
+cagarbudaya | il bene culturale | | warisan budaya: il patrimonio culturale
+brosur | l'opuscolo | | lembar lipat: il dépliant
+tiketmasuk | il biglietto d'ingresso
+ekowisata | l'ecoturismo
+kuliner | la gastronomia | | masakan khas: la cucina tipica
+resor | il resort | | juga: il villaggio turistico
+lapormasuk | il check-in
+memperpanjang | prolungare | | memperpanjang visa atau kontrak: rinnovare
+menjelajahi | esplorare
+ulasan | la recensione
+loyalitas | la fedeltà | | loyalitas pelanggan: la fedeltà dei clienti
+segmenpasar | il segmento di mercato
+citramerek | l'immagine del marchio | | juga: la brand image
+distribusi | la distribuzione
+kemasan | la confezione | | juga: l'imballaggio
+pemasok | il fornitore
+komisi | la commissione | | komisi penjualan: la provvigione
+mempromosikan | promuovere | | lampau: ho promosso
+menargetkan | puntare a | | menyasar kelompok: rivolgersi a
+kejujuran | l'onestà
+empati | l'empatia
+ambisi | l'ambizione
+penderitaan | la sofferenza
+pengorbanan | il sacrificio
+kerinduan | la nostalgia | | rindu seseorang: Mi manchi = aku rindu kamu
+keyakinan | la convinzione | | kepercayaan agama: la fede
+integritas | l'integrità
+merenungkan | riflettere | | riflettere su …
+menyadari | rendersi conto | | mi rendo conto = saya menyadari
+lampiran | l'allegato
+tembusan | la copia per conoscenza | | singkatan: c.c.
+perihal | l'oggetto | | di surat: Oggetto: …
+undanganresmi | l'invito ufficiale
+notakesepahaman | il protocollo d'intesa
+laporantahunan | la relazione annuale | | juga: il rapporto annuale
+sambutan | il discorso di benvenuto | | juga: il saluto
+protokol | il cerimoniale | | protokol medis atau teknis: il protocollo
+meresmikan | inaugurare
+menandatangani | firmare
+nada | il tono
+bias | il pregiudizio | | istilah: il bias; berat sebelah: di parte
+propaganda | la propaganda
+eufemisme | l'eufemismo
+generalisasi | la generalizzazione
+sarkasme | il sarcasmo
+analogi | l'analogia
+penekanan | l'enfasi | | memberi penekanan: mettere l'accento su …
+mengutarakan | esprimere | | lampau: ho espresso
+memelintir | distorcere | | distorcere i fatti = memelintir fakta
+personifikasi | la personificazione
+alegori | l'allegoria
+pantun | il pantun | | puisi Melayu empat baris; bait empat baris: la quartina
+ungkapan | l'espressione
+maknaganda | il doppio senso
+sajak | il verso | | jamak: i versi; rima: la rima
+mitos | il mito
+perbandingan | il paragone | | juga: il confronto
+mengibaratkan | paragonare | | paragonare A a B = mengibaratkan A dengan B
+melambangkan | simboleggiare | | juga: rappresentare
 `,
   phrases: `
 s1 | Come stai?
