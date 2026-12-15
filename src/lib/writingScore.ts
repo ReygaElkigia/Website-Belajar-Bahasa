@@ -36,6 +36,8 @@ export interface WriteGrade {
   order?: number;
   strokes: number;
   expected?: number;
+  /** Penjelasan goresan yang tertukar atau terbalik, mis. "Goresan 2 seharusnya garis mendatar, bukan garis tegak kanan." */
+  hint?: string;
 }
 
 const N = 64;
@@ -266,6 +268,12 @@ const gap = (a: Pt[], b: Pt[]) => Math.hypot(a[a.length - 1][0] - b[0][0], a[a.l
  * seperempat.
  */
 function strokeMatch(mine: Pt[], exp: Pt[]): number {
+  const { near, rev } = strokeFit(mine, exp);
+  return rev ? near * 0.25 : near;
+}
+
+/** Kecocokan goresan tanpa memperhitungkan arah (near) dan apakah arahnya jelas terbalik (rev). */
+function strokeFit(mine: Pt[], exp: Pt[]): { near: number; rev: boolean } {
   const a = resample(mine), b = resample(exp);
   const ca = centroid(a), cb = centroid(b);
   const ra = spread(a, ca), rb = spread(b, cb);
@@ -282,7 +290,74 @@ function strokeMatch(mine: Pt[], exp: Pt[]): number {
   const size = 1 - clamp((Math.abs(Math.log(Math.max(ra, 0.03) / Math.max(rb, 0.03))) - Math.log(STROKE.sizeOk)) / Math.log(STROKE.sizeRatio), 0, 1);
   const near = form * (1 - STROKE.placeWeight + STROKE.placeWeight * place) * (1 - STROKE.sizeWeight + STROKE.sizeWeight * size);
   // Arah terbalik hanya bila jelas berbeda (goresan titik/pendek bisa sama dari dua arah).
-  return back < fwd && fwd - back > 0.15 * unit ? near * 0.25 : near;
+  return { near, rev: back < fwd && fwd - back > 0.15 * unit };
+}
+
+/** Arah utama goresan: dari awal ke titik terjauh (kait kecil di ujung, mis. goresan 1 け, diabaikan). */
+function mainRun(st: Pt[]): { dx: number; dy: number; curved: boolean } {
+  const [x0, y0] = st[0];
+  let far = 0;
+  st.forEach(([x, y], i) => {
+    if (Math.hypot(x - x0, y - y0) > Math.hypot(st[far][0] - x0, st[far][1] - y0)) far = i;
+  });
+  const dx = st[far][0] - x0, dy = st[far][1] - y0;
+  return { dx, dy, curved: strokeLen(st.slice(0, far + 1)) > 1.25 * Math.hypot(dx, dy) + 0.02 };
+}
+
+/** Jenis goresan contoh: mendatar, tegak, miring, atau lengkung. */
+function strokeKind(st: Pt[]): string {
+  const { dx, dy, curved } = mainRun(st);
+  return curved ? "lengkung" : Math.abs(dx) > 2 * Math.abs(dy) ? "mendatar" : Math.abs(dy) > 2 * Math.abs(dx) ? "tegak" : "miring";
+}
+
+/** Nama goresan contoh untuk pesan, plus letaknya bila ada goresan sejenis (garis tegak kiri/kanan). */
+function strokeName(st: Pt[], all: Pt[][]): string {
+  const kind = strokeKind(st);
+  const name = `garis ${kind}`;
+  const same = all.filter((o) => o !== st && strokeKind(o) === kind);
+  if (!same.length) return name;
+  const [cx, cy] = centroid(st);
+  const others = same.map((o) => centroid(o));
+  if (kind === "mendatar") return `${name} ${others.every((o) => o[1] > cy) ? "atas" : others.every((o) => o[1] < cy) ? "bawah" : "tengah"}`;
+  return `${name} ${others.every((o) => o[0] > cx) ? "kiri" : others.every((o) => o[0] < cx) ? "kanan" : "tengah"}`;
+}
+
+/** Awal goresan contoh dalam kata-kata: "dari kiri", "dari atas", "dari kiri atas". */
+function startOf(st: Pt[]): string {
+  const { dx, dy } = mainRun(st);
+  const h = dx > 0 ? "kiri" : "kanan", v = dy > 0 ? "atas" : "bawah";
+  return Math.abs(dx) > 2 * Math.abs(dy) ? h : Math.abs(dy) > 2 * Math.abs(dx) ? v : `${h} ${v}`;
+}
+
+/**
+ * Goresan yang tertukar atau terbalik, bila jumlah goresannya sudah benar:
+ * pasangkan tiap goresan tulisan dengan goresan contoh yang paling mirip
+ * (tanpa memandang urutan). reversed = ada goresan yang jelas ditulis terbalik.
+ */
+function diagnose(mine: Pt[][], exp: Pt[][]): { hint?: string; reversed: boolean } {
+  if (mine.length !== exp.length || exp.length > 30) return { reversed: false };
+  const pairs: { i: number; j: number; near: number }[] = [];
+  for (let i = 0; i < mine.length; i++) for (let j = 0; j < exp.length; j++) pairs.push({ i, j, near: strokeFit(mine[i], exp[j]).near });
+  pairs.sort((a, b) => b.near - a.near);
+  const pick = new Array<number>(mine.length).fill(-1);
+  const taken = new Set<number>();
+  for (const p of pairs) if (pick[p.i] < 0 && !taken.has(p.j) && p.near >= 0.5) {
+    pick[p.i] = p.j;
+    taken.add(p.j);
+  }
+  const named = (j: number) => strokeName(exp[j], exp);
+  // Urutan tertukar: goresan pertama yang dipasangkan dengan goresan contoh lain.
+  const k = pick.findIndex((j, i) => j >= 0 && j !== i);
+  if (k >= 0 && pick[k] >= 0 && pick.every((j) => j >= 0)) {
+    return { hint: `Goresan ${k + 1} seharusnya ${named(k)}, bukan ${named(pick[k])} (goresan ${pick[k] + 1}).`, reversed: false };
+  }
+  // Arah terbalik pada goresan yang urutannya sudah benar.
+  for (let i = 0; i < mine.length; i++) {
+    if (pick[i] !== i) continue;
+    const f = strokeFit(mine[i], exp[i]);
+    if (f.rev && f.near >= 0.5) return { hint: `Goresan ${i + 1} (${named(i)}) arahnya terbalik: tulis mulai dari ${startOf(exp[i])}.`, reversed: true };
+  }
+  return { reversed: false };
 }
 
 /**
@@ -345,8 +420,10 @@ export function gradeWriting(raw: Ink, target: WriteTarget, _fromMemory = false)
       // Goresan lebih menentukan daripada bentuk: huruf mirip (あ/お, ぬ/め, ほ/は) bentuknya banyak bertumpuk.
       // Goresan yang jauh dari contoh (salah arah, salah urutan, kurang goresan) tidak lulus walau bentuknya mirip.
       let score = Math.round((0.3 * shape + 0.7 * order) * 100);
-      if (order < ORDER_MIN || shape < SHAPE_MIN) score = Math.min(score, PASS - 1);
-      g = { score, shape, order, strokes, expected: exp.length };
+      const why = diagnose(cand, exp);
+      // Goresan yang jelas ditulis terbalik tidak lulus walau goresan lain benar.
+      if (order < ORDER_MIN || shape < SHAPE_MIN || why.reversed) score = Math.min(score, PASS - 1);
+      g = { score, shape, order, strokes, expected: exp.length, hint: score < PASS ? why.hint : undefined };
     }
     if (!best || g.score > best.score) best = g;
   }

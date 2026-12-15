@@ -144,7 +144,9 @@ export function WriteExercise({ ex, tts, dir, locked, setChecker }: ExProps<Extr
             const tip =
               g.expected !== undefined && g.strokes !== g.expected
                 ? ` Huruf ini ditulis dengan ${g.expected} goresan.`
-                : g.score >= 85
+                : g.hint
+                  ? ` ${g.hint}${ghost ? " Tekan “Urutan goresan” untuk melihat contohnya." : ""}`
+                  : g.score >= 85
                 ? ""
                 : g.order !== undefined && g.order < 0.6
                   ? " Perhatikan urutan dan arah goresannya."
