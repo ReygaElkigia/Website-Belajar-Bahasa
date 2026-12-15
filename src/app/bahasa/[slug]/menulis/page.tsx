@@ -46,7 +46,7 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
           </p>
           {["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"].includes(l.slug) && (
             <p className="small">
-              Belum lancar menulis hurufnya? Mulai dari <Link href={`/bahasa/${l.slug}/huruf/tulis/`}>latihan menulis huruf dengan urutan goresan</Link>.
+              Belum lancar menulis hurufnya? Mulai dari <Link href={`/bahasa/${l.slug}/huruf/buku/`}>buku latihan menulis huruf</Link>.
             </p>
           )}
         </div>
