@@ -43,8 +43,11 @@ export default async function AlphabetPage({ params }: { params: Promise<{ slug:
           <p className="small muted">Ketuk setiap huruf untuk mendengar bunyinya.</p>
           {WRITE.has(l.slug) && (
             <div className="btn-row">
-              <Link className="btn btn-primary" href={`/bahasa/${l.slug}/huruf/tulis/`}>
-                Latihan menulis dan urutan goresan
+              <Link className="btn btn-primary" href={`/bahasa/${l.slug}/huruf/buku/`}>
+                Buku latihan menulis
+              </Link>
+              <Link className="btn" href={`/bahasa/${l.slug}/huruf/tulis/`}>
+                Urutan goresan dan lembar cetak
               </Link>
             </div>
           )}
