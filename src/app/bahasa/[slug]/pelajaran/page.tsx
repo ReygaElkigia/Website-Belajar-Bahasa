@@ -9,6 +9,7 @@ import { LessonRunner } from "@/components/lesson/LessonRunner";
 import { Themed } from "@/components/anime/Themed";
 import type { UnitPack } from "@/lib/lessons";
 import { letterTrack } from "@/lib/writeInfo";
+import { grammarByUnit } from "@/data/stagePlan";
 
 export const dynamicParams = false;
 
@@ -26,7 +27,10 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
   const { slug } = await params;
   const l = getLanguage(slug);
   if (!l) notFound();
-  const packs: UnitPack[] = unitsFor(l.slug).map((u) => ({
+  const units = unitsFor(l.slug);
+  // Soal isian tata bahasa per unit, sama dengan kartu tata bahasa di Jalur, dipakai di dalam pelajaran.
+  const topics = grammarByUnit(l.slug, units, ["A1", "A2", "B1", "B2", "C1", "C2"]);
+  const packs: UnitPack[] = units.map((u) => ({
     id: u.id,
     title: u.title,
     level: u.level,
@@ -34,6 +38,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     phrases: unitPhrasesAll(l, u.id).map((p) => ({ id: p.id, word: p.term.word, roman: p.term.roman, baca: p.term.baca, meaning: p.meaning, note: p.term.note, kind: "phrase" as const })),
     dialog: dialogFor(l, u.id),
     free: freeFor(l, u.id),
+    drills: (topics.get(u.id) ?? []).flatMap((t) => t.drills.map((drill, i) => ({ id: `${t.id}:${i}`, drill }))),
   }));
   // Pelajaran huruf di Jalur; kanji dimuat terpisah oleh LessonRunner saat dibuka.
   const huruf = letterTrack(l.slug, l.alphabet);

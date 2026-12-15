@@ -1,8 +1,10 @@
 /**
  * Penyusun pelajaran jalur belajar. Setiap unit dipecah menjadi pelajaran
- * singkat: satu pelajaran "Kata baru" untuk setiap lima kata, lalu Frasa dan
- * Tantangan unit. Setiap pelajaran berisi sekitar sepuluh latihan beragam
- * yang dibuat dari kosakata dan frasa unit itu.
+ * singkat: satu pelajaran "Kata baru" untuk setiap lima kata, diselingi
+ * latihan kalimat (Lengkapi kalimat, Pakai kata) setiap dua pelajaran kata,
+ * lalu Frasa dan Tantangan unit. Setiap pelajaran berisi sekitar sepuluh
+ * latihan beragam yang dibuat dari kosakata, frasa, tata bahasa, dan dialog
+ * unit itu.
  */
 
 import { concepts, phraseConcepts } from "@/data/curriculum";
@@ -41,6 +43,8 @@ export interface UnitPack {
   dialog?: DialogPack;
   /** Pertanyaan terbuka untuk pelajaran Bicara bebas (unit B2–C2). */
   free?: FreePack[];
+  /** Soal isian tata bahasa dari topik unit ini (id = <topik>:<nomor>). */
+  drills?: { id: string; drill: Drill }[];
 }
 
 /** Satu pertanyaan Bicara bebas: pertanyaan, contoh jawaban, dan kata kunci penilai. */
@@ -72,9 +76,11 @@ export type Exercise =
   | { type: "listen"; item: Item; options: Item[] }
   | { type: "match"; items: Item[] }
   | { type: "type"; item: Item }
-  | { type: "build"; item: Item; dir: "to-id" | "to-target"; tiles: string[]; answer: string[] }
+  /** listen: kalimat hanya diperdengarkan (tanpa tulisan), lalu disusun dari ubin. */
+  | { type: "build"; item: Item; dir: "to-id" | "to-target"; tiles: string[]; answer: string[]; listen?: boolean }
   | { type: "speak"; item: Item }
-  | { type: "gap"; id: string; drill: Drill; options: DrillOpt[] }
+  /** Isian: soal tata bahasa, atau "Lengkapi kalimat" dari frasa unit (badge Kosakata). */
+  | { type: "gap"; id: string; drill: Drill; options: DrillOpt[]; badge?: string }
   /** Menulis huruf: ghost = jiplak huruf samar; tanpa ghost = tulis dari ingatan. file = data urutan goresan di public/strokes. */
   | { type: "write"; item: Item; file?: string; guides: WriteGuides; ghost: boolean }
   /** Percakapan: baca dan dengarkan seluruh dialog dulu. */
@@ -109,7 +115,7 @@ export interface LessonDef {
   key: string;
   title: string;
   about: string;
-  icon: "book" | "chat" | "talk" | "free" | "trophy";
+  icon: "book" | "chat" | "talk" | "free" | "trophy" | "puzzle";
 }
 
 /** Jumlah kata baru per pelajaran. */
@@ -121,10 +127,24 @@ const phrasesInUnit = (unit: string) => phraseConcepts.filter((p) => p.unit === 
 /** Frasa dibagi dua pelajaran bila lebih dari 6. */
 const splitPhrases = (unit: string) => phrasesInUnit(unit) > 6;
 
+/** Latihan kalimat di sela pelajaran kata: n = LESSON_USE + k (k = 0, 1, ...). */
+export const LESSON_USE = 50;
+const USE_KINDS = [
+  { title: "Lengkapi kalimat", about: "Isi kata yang hilang dalam kalimat, lalu dengarkan dan susun kalimatnya." },
+  { title: "Pakai kata", about: "Pilih kata dan bentuk yang tepat, susun kalimat, dan balas percakapan." },
+] as const;
+
+/** Latihan kalimat ke-berapa (0, 1, ...) untuk nomor pelajaran n; -1 bila bukan. */
+export function useLessonIndex(n: number) {
+  return n >= LESSON_USE && n < LESSON_USE + 20 ? n - LESSON_USE : -1;
+}
+
 /**
  * Pelajaran satu unit, berurutan. Nomor pelajaran (n) dan kuncinya tetap:
  * 1 dan 2 untuk sepuluh kata pertama, 3 Frasa, 4 Tantangan; kata tambahan
- * mendapat n = 5, 6, ... dan disisipkan sebelum Frasa. Progres lama tetap cocok.
+ * mendapat n = 5, 6, ... dan disisipkan sebelum Frasa. Setiap dua pelajaran
+ * kata (bila masih ada kata berikutnya) disela latihan kalimat n = 50, 51, ...
+ * agar jalur tidak berisi "Kata baru" terus. Progres lama tetap cocok.
  */
 export function lessonDefs(unit: string): LessonDef[] {
   const chunks = Math.max(2, Math.ceil(wordsInUnit(unit) / WORDS_PER_LESSON));
@@ -135,10 +155,22 @@ export function lessonDefs(unit: string): LessonDef[] {
     about: "Lima kata berikutnya, plus ulangan kata sebelumnya.",
     icon: "book",
   }));
-  return [
+  const wordDefs: LessonDef[] = [
     { n: 1, key: `${unit}:1`, title: "Kata baru I", about: "Kenali lima kata pertama.", icon: "book" },
     { n: 2, key: `${unit}:2`, title: "Kata baru II", about: "Lima kata berikutnya, plus ulangan.", icon: "book" },
     ...extra,
+  ];
+  const words: LessonDef[] = [];
+  wordDefs.forEach((d, i) => {
+    words.push(d);
+    if (i % 2 === 1 && i < wordDefs.length - 1) {
+      const k = (i - 1) / 2;
+      const kind = USE_KINDS[k % USE_KINDS.length];
+      words.push({ n: LESSON_USE + k, key: `${unit}:${LESSON_USE + k}`, title: kind.title, about: kind.about, icon: "puzzle" });
+    }
+  });
+  return [
+    ...words,
     { n: 3, key: `${unit}:3`, title: splitPhrases(unit) ? "Frasa I" : "Frasa", about: "Susun kalimat dan dengarkan frasa unit.", icon: "chat" },
     ...(splitPhrases(unit)
       ? [{ n: LESSON_PHRASES_2, key: `${unit}:${LESSON_PHRASES_2}`, title: "Frasa II", about: "Frasa berikutnya, plus ulangan.", icon: "chat" as const }]
@@ -241,7 +273,8 @@ function pictureChoice(type: "intro" | "meaning", item: Item, pool: Item[], near
 /** Bentuk utama kata (sebelum " / "), dipakai untuk suara dan pengetikan. */
 export const mainForm = (w: string) => w.split(" / ")[0].trim();
 
-const PUNCT = /[.,!?;:"“”‘’¿¡。、！？「」…()«»—–-]/g;
+// Termasuk tanda baca Arab (، ؛ ؟) dan Dewanagari (। ॥) agar tidak menempel pada ubin kata.
+const PUNCT = /[.,!?;:"“”‘’¿¡。、！？「」…()«»—–\-،؛؟।॥]/g;
 
 /** Pecah kalimat menjadi ubin kata. Bahasa tanpa spasi memakai Intl.Segmenter. */
 export function segment(text: string, locale: string): string[] {
@@ -353,7 +386,7 @@ function phraseBuilds(fresh: Item[], locale: string): Exercise[] {
   return out;
 }
 
-function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, pool: Item[]): Exercise {
+function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, pool: Item[]): Extract<Exercise, { type: "build" }> {
   const answer = dir === "to-id" ? segment(item.meaning, "id") : segment(item.word, locale);
   const extraSource = pool.filter((p) => p.id !== item.id);
   const extra = new Set<string>();
@@ -365,6 +398,234 @@ function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, p
     if (extra.size >= 3) break;
   }
   return { type: "build", item, dir, answer, tiles: shuffle([...answer, ...extra]) };
+}
+
+/* ---------- Latihan kalimat: lengkapi, dengar dan susun, tata bahasa, balasan ---------- */
+
+/** Bahasa yang katanya menempel pada partikel atau tanpa spasi: cari sebagai potongan teks. */
+const SUBSTRING_LANG = /^(ja|zh|th|ko)/;
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, (c) => `\\${c}`);
+
+/** Kata sandang di depan kata benda: "der Hund" juga dicari sebagai "Hund" (mis. di "den Hund"). */
+const ARTICLES = new Set(["der", "die", "das", "den", "dem", "des", "ein", "eine", "the", "a", "an", "le", "la", "les", "l'", "un", "une", "el", "los", "las", "il", "lo", "gli", "i", "uno", "una"]);
+
+/**
+ * Letak sebuah kata unit di dalam kalimat, atau null. Kata dengan kata
+ * sandang juga dicari tanpa kata sandangnya. Kata satu huruf CJK dilewati
+ * karena mudah tertukar dengan bagian kata lain (日 di 日本).
+ */
+function findWord(text: string, w: Item, locale: string): { at: number; text: string } | null {
+  const main = mainForm(w.word);
+  const parts = main.split(/\s+/);
+  const forms = [main, ...(parts.length === 2 && ARTICLES.has(parts[0].toLowerCase()) ? [parts[1]] : [])];
+  for (const f of forms) {
+    if (!f) continue;
+    if (SUBSTRING_LANG.test(locale)) {
+      if ([...f].length < 2) continue;
+      const at = text.indexOf(f);
+      if (at >= 0) return { at, text: f };
+    } else {
+      const m = new RegExp(`(^|[^\\p{L}\\p{M}])(${escapeRe(f)})(?=$|[^\\p{L}\\p{M}])`, "iu").exec(text);
+      if (m) return { at: m.index + m[1].length, text: m[2] };
+    }
+  }
+  return null;
+}
+
+/** Bagian arti kata: "permisi / maaf (sopan)" menjadi ["permisi", "maaf"]. */
+const meaningParts = (m: string) =>
+  m
+    .toLowerCase()
+    .replace(/\s*\([^)]*\)/g, "")
+    .split(/\s*[/,;]\s*/)
+    .map((x) => x.replace(/[^\p{L}\p{N}]+/gu, " ").trim())
+    .filter((x) => x.length >= 2);
+
+/** Tanpa tanda baca di ujung, mis. "¡Bienvenido!" menjadi "Bienvenido" sebagai pilihan isian. */
+const bare = (s: string) => s.replace(/^[¡¿"“‘(«]+|[.,!?;:"”’)»。、！？،؛؟।]+$/g, "").trim();
+
+/** Huruf besar di awal pilihan bila jawaban di awal kalimat juga berhuruf besar. */
+const caseLike = (model: string, s: string) => (/^\p{Lu}/u.test(model) && /^\p{Ll}/u.test(s) ? s[0].toUpperCase() + s.slice(1) : s);
+
+/** "Lengkapi kalimat": kata unit dikosongkan dari frasa, pilihannya kata unit lain (kelas kata sama dulu). */
+function wordCloze(phrase: Item, w: Item, hit: { at: number; text: string }, pool: Item[]): Exercise | null {
+  const lower = phrase.word.toLowerCase();
+  const used = new Set([hit.text.toLowerCase()]);
+  const wrong: DrillOpt[] = [];
+  // Pengecoh tidak boleh juga benar: artinya tidak sama dengan jawaban dan tidak ada di terjemahan kalimat
+  // (mis. ごめんなさい "maaf" untuk 遅れて___ "Maaf, saya terlambat").
+  const mine = new Set(meaningParts(w.meaning));
+  const sentence = ` ${phrase.meaning.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ")} `;
+  const fits = (p: Item) => meaningParts(p.meaning).some((x) => mine.has(x) || sentence.includes(` ${x} `));
+  const others = pool.filter((p) => p.id !== w.id && p.meaning !== w.meaning && !fits(p));
+  for (const p of [...shuffle(others.filter((p) => p.pos === w.pos)), ...shuffle(others.filter((p) => p.pos !== w.pos))]) {
+    const text = caseLike(hit.text, bare(mainForm(p.word)));
+    if (!text || used.has(text.toLowerCase()) || lower.includes(text.toLowerCase())) continue;
+    used.add(text.toLowerCase());
+    wrong.push({ text, roman: p.roman ? mainForm(p.roman) : undefined });
+    if (wrong.length === 3) break;
+  }
+  if (wrong.length < 2) return null;
+  const whole = hit.text.length === mainForm(w.word).length;
+  const answer: DrillOpt = { text: hit.text, roman: whole && w.roman ? mainForm(w.roman) : undefined };
+  const drill: Drill = {
+    kind: "gap",
+    prompt: `${phrase.word.slice(0, hit.at)}___${phrase.word.slice(hit.at + hit.text.length)}`,
+    answer,
+    wrong,
+    meaning: phrase.meaning,
+    why: `“${hit.text}” artinya ${plainMeaning(w.meaning)}.`,
+    roman: phrase.roman,
+  };
+  return { type: "gap", id: `cloze:${phrase.id}:${w.id}`, drill, options: shuffle([answer, ...wrong]), badge: "Kosakata" };
+}
+
+/**
+ * Cadangan bila frasa tidak memuat kata unit: kosongkan potongan terpanjang,
+ * pengecohnya potongan dari frasa lain di unit yang sama.
+ */
+function tokenCloze(phrase: Item, others: Item[], locale: string): Exercise | null {
+  // Pemecah kata bahasa Jepang menghasilkan potongan kana yang tidak bermakna (にし, った): lewati.
+  if (/^ja/.test(locale)) return null;
+  const toks = [...new Set(segment(phrase.word, locale))].filter((t) => [...t].length >= 2 && !/^\d+$/.test(t));
+  if (toks.length < 2) return null;
+  const t = toks.reduce((a, b) => ([...b].length > [...a].length ? b : a));
+  const hit = findWord(phrase.word, { id: "", word: t, meaning: "", kind: "word" }, locale);
+  if (!hit) return null;
+  const initial = hit.at === 0;
+  const seen = new Set(toks.map((x) => x.toLowerCase()));
+  const pool: string[] = [];
+  // Kata pertama kalimat lain berhuruf besar hanya karena di awal kalimat: dipakai bila jawabannya juga di awal.
+  for (const o of others) {
+    if (o.id === phrase.id) continue;
+    segment(o.word, locale).forEach((x, i) => {
+      if ([...x].length < 2 || /^\d+$/.test(x) || (i === 0 && !initial)) return;
+      const text = caseLike(hit.text, x);
+      if (seen.has(text.toLowerCase())) return;
+      seen.add(text.toLowerCase());
+      pool.push(text);
+    });
+  }
+  // Pengecoh yang panjangnya mirip lebih sulit ditebak dari bentuknya saja.
+  const wrong = shuffle(pool)
+    .sort((a, b) => Math.abs([...a].length - [...t].length) - Math.abs([...b].length - [...t].length))
+    .slice(0, 3)
+    .map((text) => ({ text }));
+  if (wrong.length < 2) return null;
+  const answer: DrillOpt = { text: hit.text };
+  const drill: Drill = {
+    kind: "gap",
+    prompt: `${phrase.word.slice(0, hit.at)}___${phrase.word.slice(hit.at + hit.text.length)}`,
+    answer,
+    wrong,
+    meaning: phrase.meaning,
+    why: `Artinya: “${phrase.meaning}”`,
+    roman: phrase.roman,
+  };
+  return { type: "gap", id: `cloze:${phrase.id}:${t}`, drill, options: shuffle([answer, ...wrong]), badge: "Kosakata" };
+}
+
+/** Satu soal lengkapi kalimat untuk frasa ini: kata unit bila ada, kalau tidak potongan terpanjang. */
+function clozeFor(phrase: Item, words: Item[], pool: Item[], phrases: Item[], locale: string): Exercise | null {
+  for (const w of shuffle(words)) {
+    const hit = findWord(phrase.word, w, locale);
+    if (!hit || hit.text.length >= phrase.word.replace(PUNCT, "").trim().length) continue;
+    const ex = wordCloze(phrase, w, hit, pool);
+    if (ex) return ex;
+  }
+  return tokenCloze(phrase, phrases, locale);
+}
+
+/**
+ * Beberapa soal lengkapi kalimat dari frasa unit, utamakan yang mengosongkan
+ * kata yang sudah dipelajari (words). used = frasa yang sudah terpakai.
+ */
+function clozes(phrases: Item[], words: Item[], pool: Item[], locale: string, n: number, used = new Set<string>(), fallback = true): Exercise[] {
+  const out: Exercise[] = [];
+  const usedWords = new Set<string>();
+  for (const p of shuffle(phrases)) {
+    if (out.length >= n) break;
+    if (used.has(p.id)) continue;
+    for (const w of shuffle(words.filter((w) => !usedWords.has(w.id)))) {
+      const hit = findWord(p.word, w, locale);
+      if (!hit || hit.text.length >= p.word.replace(PUNCT, "").trim().length) continue;
+      const ex = wordCloze(p, w, hit, pool);
+      if (ex) {
+        out.push(ex);
+        used.add(p.id);
+        usedWords.add(w.id);
+        break;
+      }
+    }
+  }
+  if (fallback)
+    for (const p of shuffle(phrases)) {
+      if (out.length >= n) break;
+      if (used.has(p.id)) continue;
+      const ex = tokenCloze(p, phrases, locale);
+      if (ex) {
+        out.push(ex);
+        used.add(p.id);
+      }
+    }
+  return out;
+}
+
+/** "Dengar dan susun": kalimat hanya diperdengarkan, lalu disusun dari ubin. */
+function dictation(p: Item, locale: string, pool: Item[]): Exercise | null {
+  if (!buildable(p.word, locale)) return null;
+  return { ...buildExercise(p, "to-target", locale, pool), listen: true };
+}
+
+/** Soal isian tata bahasa dari topik unit ini, acak. */
+function unitGaps(unit: UnitPack, n: number): Exercise[] {
+  return sample(unit.drills ?? [], n).map(({ id, drill }) => ({ type: "gap" as const, id, drill, options: shuffle([drill.answer, ...drill.wrong]) }));
+}
+
+/** Pilih balasan untuk satu baris dialog unit (bukan baris pertama). */
+function dialogReply(dialog?: DialogPack): Exercise | null {
+  if (!dialog) return null;
+  const mine = dialog.lines.map((l, i) => ({ l, i })).filter(({ l, i }) => l.who === "b" && i > 0);
+  const pick = sample(mine, 1)[0];
+  if (!pick || mine.length < 3) return null;
+  const others = sample(mine.filter((m) => m.i !== pick.i), 2).map((m) => m.l);
+  return { type: "reply", dialog, at: pick.i, options: shuffle([pick.l, ...others]) };
+}
+
+/**
+ * Latihan kalimat di sela pelajaran kata. Hanya memakai kata yang sudah
+ * dipelajari sampai titik ini. k = 0: Lengkapi kalimat (banyak isian), k = 1:
+ * Pakai kata (tata bahasa unit, dengar dan susun, balasan dialog).
+ */
+function buildUseLesson(unit: UnitPack, k: number, pool: Item[], locale: string): Exercise[] {
+  const learned = unit.words.slice(0, Math.min(unit.words.length, (2 * k + 2) * WORDS_PER_LESSON));
+  const optPool = learned.length >= 4 ? learned : unit.words;
+  const phrases = unit.phrases;
+  const phrasePool = [...phrases, ...pool.filter((p) => p.kind === "phrase")];
+  const used = new Set<string>();
+  const focusCloze = k % USE_KINDS.length === 0;
+  const gaps = unitGaps(unit, focusCloze ? 1 : 3);
+  // Unit tanpa soal tata bahasa: tambah soal isian dari frasa.
+  const cl = clozes(phrases, learned, optPool, locale, (focusCloze ? 5 : 3) + (focusCloze ? 1 : 3) - gaps.length, used);
+  const free = shuffle(phrases.filter((p) => !used.has(p.id)));
+  const dict = free.map((p) => dictation(p, locale, phrasePool)).filter((e): e is Exercise => !!e).slice(0, focusCloze ? 1 : 2);
+  dict.forEach((d) => "item" in d && used.add(d.item.id));
+  const build = free.find((p) => !used.has(p.id) && buildable(p.word, locale));
+  if (build) used.add(build.id);
+  const ex: Exercise[] = [{ type: "match", items: matchSet(shuffle(learned)) }, ...cl, ...gaps, ...dict];
+  if (build) ex.push(buildExercise(build, focusCloze ? "to-target" : "to-id", locale, phrasePool));
+  const reply = focusCloze ? null : dialogReply(unit.dialog);
+  if (reply) ex.push(reply);
+  if (!focusCloze) ex.push({ type: "type", item: sample(learned, 1)[0] });
+  // Frasa yang jarang memuat kata unit (mis. bahasa Jepang): lengkapi sampai 9 soal dengan dengar dan susun atau susun arti.
+  for (const p of free) {
+    if (ex.length >= 9) break;
+    if (used.has(p.id)) continue;
+    used.add(p.id);
+    ex.push((ex.length % 2 ? dictation(p, locale, phrasePool) : null) ?? buildExercise(p, "to-id", locale, phrasePool));
+  }
+  // Pasangkan tetap di awal sebagai pemanasan; sisanya diacak tanpa dua jenis sama berturut-turut.
+  return [ex[0], ...interleave(shuffle(ex.slice(1)))];
 }
 
 /* ---------- Penyusun pelajaran ---------- */
@@ -389,10 +650,15 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     if (builds[0]) ex.push(builds[0]);
     ex.push({ type: "match", items: matchSet(shuffle([...fresh, ...review])) });
     if (builds[1]) ex.push(builds[1]);
+    const cloze = clozes(unit.phrases, fresh, words, locale, 1, new Set(), false)[0];
+    if (cloze) ex.push(cloze);
     ex.push({ type: "type", item: sample(fresh, 1)[0] });
     if (fresh.length > 3) ex.push({ type: "meaning", item: mix[3], options: options(mix[3], pool) });
     return ex;
   }
+
+  const ui = useLessonIndex(n);
+  if (ui >= 0) return buildUseLesson(unit, ui, pool, locale);
 
   if (n === LESSON_DIALOG && unit.dialog) return buildDialogLesson(unit.dialog, canSpeak, locale);
   if (n === LESSON_FREE && unit.free?.length) return unit.free.map((prompt) => ({ type: "free" as const, prompt }));
@@ -403,13 +669,16 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     const half = all.length > 6 ? Math.ceil(all.length / 2) : all.length;
     const phrases = n === 3 ? all.slice(0, half) : [...all.slice(half), ...sample(all.slice(0, half), 2)];
     const phrasePool = [...phrases, ...pool.filter((p) => p.kind === "phrase")];
-    for (const p of phrases) {
+    // Soal kedua tiap frasa bergantian: susun arti, lengkapi kalimat, atau dengar dan susun.
+    phrases.forEach((p, i) => {
       ex.push({ type: "meaning", item: p, options: options(p, phrasePool.length >= 4 ? phrasePool : [...phrasePool, ...pool]) });
-      ex.push(buildExercise(p, "to-id", locale, phrasePool));
-    }
+      const alt = i % 3 === 1 ? clozeFor(p, words, words, all, locale) : i % 3 === 2 ? dictation(p, locale, phrasePool) : null;
+      ex.push(alt ?? buildExercise(p, "to-id", locale, phrasePool));
+    });
     for (const p of sample(phrases, Math.min(2, phrases.length))) ex.push(buildExercise(p, "to-target", locale, phrasePool));
     ex.push({ type: "listen", item: sample(phrases, 1)[0], options: options(sample(phrases, 1)[0], phrasePool.length >= 4 ? phrasePool : pool) });
     ex.push({ type: "match", items: matchSet(shuffle(words)) });
+    ex.push(...unitGaps(unit, 1));
     return interleave(ex);
   }
 
@@ -422,8 +691,9 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   ex.push({ type: "type", item: ws[2] });
   ex.push({ type: "match", items: matchSet(ws.slice(3)) });
   if (ps[0]) ex.push(buildExercise(ps[0], "to-target", locale, phrasePool));
-  ex.push({ type: "type", item: ws[4] ?? ws[0] });
+  ex.push(clozes(unit.phrases, words, words, locale, 1, new Set(ps.slice(0, 3).map((p) => p.id)))[0] ?? { type: "type", item: ws[4] ?? ws[0] });
   if (ps[1]) ex.push(buildExercise(ps[1], "to-id", locale, phrasePool));
+  ex.push(...unitGaps(unit, 1));
   if (canSpeak) ex.push({ type: "speak", item: ws[5] ?? ws[0] });
   ex.push({ type: "meaning", item: ws[6] ?? ws[1], options: options(ws[6] ?? ws[1], pool) });
   if (ps[2]) ex.push({ type: "listen", item: ps[2], options: options(ps[2], phrasePool.length >= 4 ? phrasePool : pool) });

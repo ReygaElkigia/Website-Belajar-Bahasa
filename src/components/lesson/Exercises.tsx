@@ -257,7 +257,7 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
 
   return (
     <div className="ex">
-      <span className="ex-badge">Tata bahasa</span>
+      <span className="ex-badge">{ex.badge ?? "Tata bahasa"}</span>
       <h2 className="ex-title">{pick ? "Pilih kalimat yang benar" : "Lengkapi kalimatnya"}</h2>
       <div className="ex-target ex-gap-target">
         {!pick && (
@@ -439,10 +439,13 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
   const tiles = useMemo(() => ex.tiles.map((t, i) => ({ t, k: `${i}` })), [ex]);
   const [chosen, setChosen] = useState<string[]>([]);
   const toTarget = ex.dir === "to-target";
+  // Dengar dan susun: tulisan disembunyikan; arti bisa dibuka bila suara tidak terdengar.
+  const listen = toTarget && !!ex.listen;
+  const [showMeaning, setShowMeaning] = useState(false);
 
   useEffect(() => {
-    if (!toTarget) say(voiceOf(ex.item), tts);
-  }, [ex, toTarget, tts]);
+    if (!toTarget || listen) say(voiceOf(ex.item), tts);
+  }, [ex, toTarget, listen, tts]);
 
   useEffect(() => {
     setChecker(
@@ -465,13 +468,31 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
     sfx.tap();
     setChosen((c) => (c.includes(k) ? c.filter((x) => x !== k) : [...c, k]));
     const t = tiles[Number(k)].t;
-    if (toTarget && !chosen.includes(k)) speak(t, tts);
+    if (toTarget && !listen && !chosen.includes(k)) speak(t, tts);
   };
 
   return (
     <div className="ex">
-      <h2 className="ex-title">{toTarget ? "Susun dalam bahasa yang dipelajari" : "Tuliskan dalam bahasa Indonesia"}</h2>
-      {toTarget ? (
+      {listen && <span className="ex-badge">Dengar dan susun</span>}
+      <h2 className="ex-title">{listen ? "Susun kalimat yang kamu dengar" : toTarget ? "Susun dalam bahasa yang dipelajari" : "Tuliskan dalam bahasa Indonesia"}</h2>
+      {listen ? (
+        <div className="ex-speaker">
+          <MaoPortrait mood="happy" size={92} className="ex-speaker-mao" />
+          <div className="ex-listen-box">
+            <button type="button" className="ex-bubble ex-bubble-listen" onClick={() => say(voiceOf(ex.item), tts)} aria-label="Dengarkan kalimatnya lagi">
+              <Volume2 size={26} aria-hidden />
+              <span className="ex-bubble-text">Putar lagi</span>
+            </button>
+            {showMeaning || locked ? (
+              <span className="ex-listen-meaning">{ex.item.meaning}</span>
+            ) : (
+              <button type="button" className="btn btn-sm btn-quiet" onClick={() => setShowMeaning(true)}>
+                Lihat artinya
+              </button>
+            )}
+          </div>
+        </div>
+      ) : toTarget ? (
         <div className="ex-target ex-target-id">
           <span className="ex-phrase">{ex.item.meaning}</span>
         </div>
