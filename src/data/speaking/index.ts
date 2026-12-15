@@ -1,5 +1,5 @@
 /**
- * Latihan berbicara per bahasa: frasa tambahan dan dialog Percakapan unit A1–B1.
+ * Latihan berbicara per bahasa: frasa tambahan dan dialog Percakapan unit A1–C2.
  * Hanya dipakai halaman server (pelajaran, unit, Buku pelajaran) agar tidak
  * ikut termuat di komponen klien yang memuat semua bahasa, seperti Kamus.
  */
@@ -21,12 +21,38 @@ import rusia from "./rusia";
 import italia from "./italia";
 import thai from "./thai";
 import hindi from "./hindi";
+import inggrisL from "./lanjut/inggris";
+import jepangL from "./lanjut/jepang";
+import koreaL from "./lanjut/korea";
+import mandarinL from "./lanjut/mandarin";
+import arabL from "./lanjut/arab";
+import jermanL from "./lanjut/jerman";
+import prancisL from "./lanjut/prancis";
+import spanyolL from "./lanjut/spanyol";
+import rusiaL from "./lanjut/rusia";
+import italiaL from "./lanjut/italia";
+import thaiL from "./lanjut/thai";
+import hindiL from "./lanjut/hindi";
 
-const FILES: Record<string, string> = { inggris, jepang, korea, mandarin, arab, jerman, prancis, spanyol, rusia, italia, thai, hindi };
+/** Terjemahan A1–B1 dan B2–C2 per bahasa (B2–C2 di ./lanjut). */
+const FILES: Record<string, string[]> = {
+  inggris: [inggris, inggrisL],
+  jepang: [jepang, jepangL],
+  korea: [korea, koreaL],
+  mandarin: [mandarin, mandarinL],
+  arab: [arab, arabL],
+  jerman: [jerman, jermanL],
+  prancis: [prancis, prancisL],
+  spanyol: [spanyol, spanyolL],
+  rusia: [rusia, rusiaL],
+  italia: [italia, italiaL],
+  thai: [thai, thaiL],
+  hindi: [hindi, hindiL],
+};
 
 const parsed = new Map<string, Record<string, SpokenLine>>();
 function rows(slug: string) {
-  if (!parsed.has(slug)) parsed.set(slug, FILES[slug] ? parseSpoken(FILES[slug]) : {});
+  if (!parsed.has(slug)) parsed.set(slug, Object.assign({}, ...(FILES[slug] ?? []).map(parseSpoken)));
   return parsed.get(slug)!;
 }
 
@@ -57,5 +83,5 @@ export function dialogFor(lang: Language, unitId: string): DialogPack | undefine
     return { id, who: l.who, word: tm.word, roman: tm.roman, baca: tm.baca, meaning: r.meaning ?? l.text, kind: "phrase" as const };
   });
   if (lines.some((l) => !l)) return undefined;
-  return { title: s.title, partner: s.partner, scene: s.scene, lines: lines as DialogPack["lines"] };
+  return { title: s.title, partner: s.partner, ...(s.you ? { you: s.you } : {}), scene: s.scene, lines: lines as DialogPack["lines"] };
 }

@@ -46,7 +46,7 @@ function Bubble({
   );
 }
 
-const whoOf = (d: DialogPack, l: DialogLine) => (l.who === "a" ? d.partner : "Kamu");
+const whoOf = (d: DialogPack, l: DialogLine) => (l.who === "a" ? d.partner : (d.you ?? "Kamu"));
 
 /* ---------- 1. Baca dan dengarkan seluruh dialog ---------- */
 
@@ -82,7 +82,7 @@ export function DialogView({ ex, tts, dir, locked, autoDone }: ExProps<Extract<E
       <span className="ex-badge">Percakapan</span>
       <h2 className="ex-title">{dialog.title}</h2>
       <p className="dlg-scene">
-        {dialog.scene} Ikana memerankan {dialog.partner.toLowerCase()}, kamu menjadi dirimu sendiri.
+        {dialog.scene} Ikana memerankan {dialog.partner.toLowerCase()}, kamu {dialog.you ? `memerankan ${dialog.you.toLowerCase()}` : "menjadi dirimu sendiri"}.
       </p>
       <div className="dlg-tools">
         <button type="button" className="btn btn-sm" onClick={() => (at === null ? playFrom(0) : stop())} disabled={locked}>
@@ -183,7 +183,7 @@ export function DialogReply({ ex, tts, dir, locked, setChecker, hint = 0 }: ExPr
           <Bubble key={l.id} line={l} who={whoOf(dialog, l)} tts={tts} dir={dir} meaning={l.who === "a"} />
         ))}
         <li className="dlg-line dlg-yours" data-who="b">
-          <span className="dlg-who">Kamu</span>
+          <span className="dlg-who">{dialog.you ?? "Kamu"}</span>
           <div className="dlg-bubble dlg-empty" aria-hidden>
             …
           </div>
@@ -284,7 +284,7 @@ export function DialogRoleplay({ ex, tts, dir, locked, autoDone }: ExProps<Extra
       <ol className="dlg-chat">
         {prev && <Bubble line={prev} who={whoOf(dialog, prev)} tts={tts} dir={dir} />}
         <li className="dlg-line dlg-yours" data-who="b">
-          <span className="dlg-who">Kamu</span>
+          <span className="dlg-who">{dialog.you ?? "Kamu"}</span>
           <div className="dlg-bubble dlg-say">
             <span className="dlg-meaning">Katakan: “{line.meaning}”</span>
             {peek || locked ? (
