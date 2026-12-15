@@ -403,7 +403,7 @@ function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, p
 /* ---------- Latihan kalimat: lengkapi, dengar dan susun, tata bahasa, balasan ---------- */
 
 /** Bahasa dengan soal isian yang diperbanyak: kalimat dialog ikut jadi sumber, isian kata tugas, soal lebih banyak per pelajaran. */
-const RICH_CLOZE = /^(ja|zh)/;
+const RICH_CLOZE = /^(ja|zh|ko)/;
 /** Awal teks berupa tanda baca: kata sebelumnya ada di akhir kalimat atau anak kalimat. */
 const PUNCT_START = /^[\s。．.!！?？,，、;；:：…]/u;
 
@@ -432,6 +432,98 @@ const JA_SHAPES: ((w: string) => string | null)[] = [
   (w) => w.match(/^\p{Script=Han}+/u)?.[0] ?? null,
 ];
 const JA_INFLECTS = new Set(["verba", "adjektiva"]);
+
+/* ---------- Bahasa Korea: batchim, kata benda, partikel ---------- */
+
+/** Huruf akhir suku kata Hangul: 0 tanpa batchim, 1 batchim ㄹ, 2 batchim lain; -1 bukan Hangul. */
+function koFinal(word: string): number {
+  const c = word.codePointAt(word.length - 1) ?? 0;
+  if (c < 0xac00 || c > 0xd7a3) return -1;
+  const jong = (c - 0xac00) % 28;
+  return jong === 0 ? 0 : jong === 8 ? 1 : 2;
+}
+
+/** Partikel Korea: bentuk [setelah konsonan, setelah vokal], romanisasi, dan fungsinya. */
+const KO_PARTICLES: Record<string, { forms: [string, string]; roman: [string, string]; role: string }> = {
+  topic: { forms: ["은", "는"], roman: ["eun", "neun"], role: "menandai topik kalimat (은 setelah konsonan, 는 setelah vokal)" },
+  subj: { forms: ["이", "가"], roman: ["i", "ga"], role: "menandai subjek (이 setelah konsonan, 가 setelah vokal)" },
+  obj: { forms: ["을", "를"], roman: ["eul", "reul"], role: "menandai objek (을 setelah konsonan, 를 setelah vokal)" },
+  dir: { forms: ["으로", "로"], roman: ["euro", "ro"], role: "menandai arah, alat, atau peran (으로 setelah konsonan selain ㄹ)" },
+  and: { forms: ["과", "와"], roman: ["gwa", "wa"], role: "berarti “dan” atau “dengan” (과 setelah konsonan, 와 setelah vokal)" },
+  e: { forms: ["에", "에"], roman: ["e", "e"], role: "menandai tujuan, waktu, atau tempat keberadaan" },
+  eseo: { forms: ["에서", "에서"], roman: ["eseo", "eseo"], role: "menandai tempat kegiatan atau asal (“dari”)" },
+  ui: { forms: ["의", "의"], roman: ["ui", "ui"], role: "menandai kepemilikan" },
+  ege: { forms: ["에게", "에게"], roman: ["ege", "ege"], role: "berarti “kepada” (untuk orang atau hewan)" },
+  hante: { forms: ["한테", "한테"], roman: ["hante", "hante"], role: "berarti “kepada” (untuk orang atau hewan, lisan)" },
+  buteo: { forms: ["부터", "부터"], roman: ["buteo", "buteo"], role: "berarti “mulai dari”" },
+  kkaji: { forms: ["까지", "까지"], roman: ["kkaji", "kkaji"], role: "berarti “sampai”" },
+  hago: { forms: ["하고", "하고"], roman: ["hago", "hago"], role: "berarti “dan” atau “dengan”" },
+  do: { forms: ["도", "도"], roman: ["do", "do"], role: "berarti “juga”" },
+};
+/**
+ * Pengecoh per partikel, dipilih agar tidak bermakna sama: 은/는, 이/가, 을/를
+ * saling bisa menggantikan, begitu pula 에/로 (arah) dan 에게/한테.
+ */
+const KO_WRONG: Record<string, string[]> = {
+  topic: ["e", "eseo", "dir"],
+  subj: ["e", "eseo", "dir"],
+  obj: ["e", "eseo", "dir"],
+  // 에 dan 에서 tidak saling jadi pengecoh: 자카르타에/에서 살아요 sama-sama benar.
+  e: ["subj", "ui", "and"],
+  eseo: ["subj", "ui", "and"],
+  ui: ["e", "eseo", "dir"],
+  dir: ["ui", "and", "eseo"],
+  and: ["eseo", "dir", "obj"],
+  hago: ["eseo", "dir", "obj"],
+  ege: ["eseo", "ui", "dir"],
+  hante: ["eseo", "ui", "dir"],
+  buteo: ["ui", "and", "obj"],
+  kkaji: ["ui", "and", "obj"],
+  do: ["eseo", "ui", "dir"],
+};
+/** Bentuk partikel yang cocok untuk kata benda ini. */
+function koForm(key: string, stem: string): { text: string; roman: string } {
+  const p = KO_PARTICLES[key];
+  const fin = koFinal(stem);
+  const i = key === "dir" ? (fin === 2 ? 0 : 1) : fin === 0 ? 1 : 0;
+  return { text: p.forms[i], roman: p.roman[i] };
+}
+/** Akhiran yang boleh menempel pada kata benda Korea (partikel, jamak, kopula). */
+const KO_SUFFIX = /^(?:에서|에게|한테|부터|까지|하고|께서|으로|로|은|는|이|가|을|를|에|의|와|과|도|만|들|이에요|예요|이야|야|입니다|이죠|죠|요)*$/u;
+/** Kata benda umum yang belum ada di kosakata tetapi sering dipakai di kalimat. */
+const KO_EXTRA_NOUNS = ["저희", "나", "오늘", "내일", "어제", "여기", "거기", "저기", "근처", "내년", "작년", "올해", "요즘", "이분", "음식", "요리", "일정", "정보", "결과", "내용", "경우", "관심", "영향", "연습", "시골", "바닷가", "부분", "제안", "자카르타", "일주일", "주말", "아침", "저녁", "점심"];
+const nounCache = new WeakMap<Item[], Set<string>>();
+let koNouns = new Set<string>(KO_EXTRA_NOUNS);
+const NOUN_POS = new Set(["nomina", "kata ganti", "kata tanya", "arah", "kata tunjuk"]);
+/** Kata benda bahasa yang sedang dipelajari (bentuk utama), dari seluruh kosakata. */
+function setNouns(words: Item[]) {
+  let set = nounCache.get(words);
+  if (!set) {
+    set = new Set(KO_EXTRA_NOUNS);
+    for (const w of words) if (NOUN_POS.has(w.pos ?? "")) set.add(mainForm(w.word));
+    nounCache.set(words, set);
+  }
+  koNouns = set;
+}
+
+/** Partikel Korea yang bisa dikosongkan: kata benda yang dikenal + satu partikel di akhir kata. */
+function koGaps(text: string): { at: number; stem: string; key: string; text: string }[] {
+  const out: { at: number; stem: string; key: string; text: string }[] = [];
+  const keys = Object.keys(KO_PARTICLES);
+  for (const m of text.matchAll(/[\p{L}\p{M}]+/gu)) {
+    const tok = m[0];
+    for (const key of keys) {
+      const forms = new Set(KO_PARTICLES[key].forms);
+      const form = [...forms].find((x) => tok.endsWith(x) && tok.length > x.length);
+      if (!form) continue;
+      const stem = tok.slice(0, -form.length);
+      if (!koNouns.has(stem) || koForm(key, stem).text !== form) continue;
+      out.push({ at: (m.index ?? 0) + stem.length, stem, key, text: form });
+      break;
+    }
+  }
+  return out;
+}
 
 /** Potongan kata beserta posisinya (Intl.Segmenter), kosong bila peramban tidak mendukung. */
 function segments(text: string, locale: string): { segment: string; index: number }[] {
@@ -467,6 +559,13 @@ function findWord(text: string, w: Item, locale: string): { at: number; text: st
   const forms = [main, ...(parts.length === 2 && ARTICLES.has(parts[0].toLowerCase()) ? [parts[1]] : [])];
   for (const f of forms) {
     if (!f) continue;
+    if (/^ko/.test(locale)) {
+      // Kata benda Korea di awal satu kata, diikuti partikel atau kopula saja (물을, 학생이에요),
+      // bukan di tengah kata lain (학생 di 대학생, 한국 di 한국어).
+      for (const m of text.matchAll(/[\p{L}\p{M}]+/gu))
+        if (m[0].startsWith(f) && KO_SUFFIX.test(m[0].slice(f.length))) return { at: m.index ?? 0, text: f };
+      continue;
+    }
     if (SUBSTRING_LANG.test(locale)) {
       if ([...f].length < 2) {
         // Mandarin: 水 di 请给我一杯/水 diterima, tetapi tidak di dalam kata lain (水 di 水果).
@@ -513,9 +612,13 @@ function wordCloze(phrase: Item, w: Item, hit: { at: number; text: string; shape
   const mine = new Set(meaningParts(w.meaning));
   const sentence = ` ${phrase.meaning.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ")} `;
   const fits = (p: Item) => meaningParts(p.meaning).some((x) => mine.has(x) || sentence.includes(` ${x} `));
-  const others = pool.filter((p) => p.id !== w.id && p.meaning !== w.meaning && !fits(p));
+  // Entri imbuhan (-에서, -ing) bukan kata utuh: tidak dipakai sebagai pengecoh.
+  const others = pool.filter((p) => p.id !== w.id && p.meaning !== w.meaning && !fits(p) && !/^-|-$/.test(mainForm(p.word)));
   // Bentuk berubah (shape > 0): pengecoh dari kelas kata yang sama dengan bentuk yang sama, tanpa romanisasi.
-  const order = shape > 0 ? shuffle(others.filter((p) => p.pos === w.pos)) : [...shuffle(others.filter((p) => p.pos === w.pos)), ...shuffle(others.filter((p) => p.pos !== w.pos))];
+  let order = shape > 0 ? shuffle(others.filter((p) => p.pos === w.pos)) : [...shuffle(others.filter((p) => p.pos === w.pos)), ...shuffle(others.filter((p) => p.pos !== w.pos))];
+  // Korea: partikel yang menempel ikut huruf akhir (이름이, 학교가), jadi pengecoh harus berakhiran sama.
+  const fin = koFinal(hit.text);
+  if (fin >= 0 && /^[\uac00-\ud7a3]/.test(phrase.word.slice(hit.at + hit.text.length))) order = order.filter((p) => koFinal(bare(mainForm(p.word))) === fin && (!NOUN_POS.has(w.pos ?? "") || NOUN_POS.has(p.pos ?? "")));
   for (const p of order) {
     const form = shape > 0 ? JA_SHAPES[shape](mainForm(p.word)) : mainForm(p.word);
     if (!form || (shape > 0 && form === mainForm(p.word))) continue;
@@ -645,6 +748,13 @@ function funcGap(text: string, locale: string): { index: number; ans: string; ro
     const ans = pick.segment;
     const wrong = sample(Object.keys(JA_PARTICLES).filter((x) => x !== ans && x !== "か" && !(JA_CLASH[ans] ?? []).includes(x)), 3).map((t) => ({ text: t, roman: JA_PARTICLES[t][0] }));
     return { index: pick.index, ans, roman: JA_PARTICLES[ans][0], role: JA_PARTICLES[ans][1], wrong, badge: "Partikel" };
+  }
+  if (/^ko/.test(locale)) {
+    const pick = sample(koGaps(text), 1)[0];
+    if (!pick) return null;
+    const ans = koForm(pick.key, pick.stem);
+    const wrong = KO_WRONG[pick.key].map((k) => koForm(k, pick.stem)).filter((x) => x.text !== ans.text);
+    return { index: pick.at, ans: ans.text, roman: ans.roman, role: KO_PARTICLES[pick.key].role, wrong: wrong.map((x) => ({ text: x.text, roman: x.roman })), badge: "Partikel" };
   }
   if (!/^zh/.test(locale)) return null;
   const words = parts.filter((p) => p.segment.trim());
@@ -800,6 +910,7 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   const words = unit.words;
   const ex: Exercise[] = [];
   const pool = allWords.length >= 4 ? allWords : words;
+  setNouns(pool);
   const wi = wordLessonIndex(n);
 
   if (wi >= 0) {
