@@ -1009,7 +1009,7 @@ export function buildTrackLesson(fresh: Item[], pool: Item[], listen: boolean, r
 
 /**
  * Latihan menulis satu paket huruf: jiplak setiap huruf sesuai urutan
- * goresan, lalu tulis beberapa dari ingatan tanpa contoh.
+ * goresan, lalu tulis dari ingatan tanpa contoh (memory huruf, acak).
  */
 export function buildWriteLesson(items: Item[], write: WriteInfo, memory = 2): Exercise[] {
   const ex: Exercise[] = items.map((it) => ({ type: "write", item: it, file: write.files[it.word], guides: write.guides, ghost: true }));

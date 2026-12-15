@@ -72,12 +72,14 @@ function HintNote({ children }: { children: React.ReactNode }) {
 
 const say = (text: string, tts: string, slow = false) => speak(mainForm(text), tts, { slow });
 
-export function TargetText({ item, tts, dir, big = true, hint }: { item: Item; tts: string; dir: "ltr" | "rtl"; big?: boolean; hint?: string }) {
+export function TargetText({ item, tts, dir, big = true, hint, mute = false }: { item: Item; tts: string; dir: "ltr" | "rtl"; big?: boolean; hint?: string; mute?: boolean }) {
   return (
     <div className="ex-target">
-      <button type="button" className="ex-speak" onClick={() => say(voiceOf(item), tts)} aria-label="Dengarkan">
-        <Volume2 size={24} strokeWidth={2} />
-      </button>
+      {!mute && (
+        <button type="button" className="ex-speak" onClick={() => say(voiceOf(item), tts)} aria-label="Dengarkan">
+          <Volume2 size={24} strokeWidth={2} />
+        </button>
+      )}
       <div className="ex-target-text">
         <span className={big ? "ex-word" : "ex-phrase"} lang={tts} dir={dir}>
           {item.word}
@@ -98,14 +100,18 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
   // Kartu bergambar di awal latihan (seperti Duolingo): "Mana yang artinya …?"
   // dengan pilihan gambar + kata dalam bahasa tujuan, dibacakan saat diketuk.
   const pics = "pics" in ex && !!ex.pics;
-  const showWord = ex.type === "word" || pics;
+  // Soal huruf (bukan pengenalan): tanpa suara sebelum dijawab, karena bunyinya adalah jawabannya.
+  // Soal dengar huruf memutar bunyi lalu meminta memilih hurufnya, bukan romajinya.
+  const glyphQuiz = item.glyph === "huruf" && ex.type !== "intro";
+  const showWord = ex.type === "word" || pics || (glyphQuiz && ex.type === "listen");
+  const optionVoice = showWord && !glyphQuiz;
   // Urutan pilihan salah yang dicoret oleh petunjuk, ditentukan sekali per soal.
   const wrongOrder = useMemo(() => ex.options.filter((o) => o.id !== item.id).sort(() => Math.random() - 0.5), [ex, item.id]);
   const struck = new Set(wrongOrder.slice(0, hint).map((o) => o.id));
 
   useEffect(() => {
-    if (!showWord) say(voiceOf(item), tts);
-  }, [ex, item.word, tts, showWord]);
+    if (ex.type === "listen" || (!showWord && !glyphQuiz)) say(voiceOf(item), tts);
+  }, [ex, item, tts, showWord, glyphQuiz]);
 
   useEffect(() => {
     setChecker(
@@ -127,13 +133,13 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
       if (n >= 1 && n <= ex.options.length && !struck.has(ex.options[n - 1].id)) {
         setPicked(ex.options[n - 1].id);
         sfx.tap();
-        if (showWord) say(voiceOf(ex.options[n - 1]), tts);
+        if (optionVoice) say(voiceOf(ex.options[n - 1]), tts);
       }
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ex.options, locked, showWord, tts, hint]);
+  }, [ex.options, locked, optionVoice, tts, hint]);
 
   return (
     <div className="ex">
@@ -143,7 +149,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
           ? ex.type === "word"
             ? `Huruf mana yang dibaca “${item.meaning}”?`
             : ex.type === "listen"
-              ? "Dengarkan, lalu pilih bunyinya"
+              ? "Dengarkan, lalu pilih hurufnya"
               : "Bagaimana bunyinya?"
           : pics
             ? `Mana yang artinya “${item.meaning}”?`
@@ -163,7 +169,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
           </button>
         </div>
       ) : !showWord ? (
-        <TargetText item={item} tts={tts} dir={dir} big={item.kind === "word"} />
+        <TargetText item={item} tts={tts} dir={dir} big={item.kind === "word"} mute={glyphQuiz} />
       ) : null}
       {hint > 0 && <HintNote>{hint === 1 ? "Satu pilihan yang salah sudah dicoret." : "Dua pilihan yang salah sudah dicoret."}</HintNote>}
       <ul className={`ex-options${showWord ? " ex-options-target" : ""}${pics ? " ex-options-pics" : ""}`}>
@@ -179,7 +185,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
               onClick={() => {
                 setPicked(o.id);
                 sfx.tap();
-                if (showWord) say(voiceOf(o), tts);
+                if (optionVoice) say(voiceOf(o), tts);
               }}
             >
               <kbd aria-hidden>{i + 1}</kbd>
@@ -325,7 +331,8 @@ export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exer
 
   const pick = (side: "l" | "r", id: string, item: Item) => {
     if (done.includes(id)) return;
-    if (side === "l") say(voiceOf(item), tts);
+    // Huruf tidak dibacakan saat dipasangkan: bunyinya sama dengan pasangannya (あ = a).
+    if (side === "l" && item.glyph !== "huruf") say(voiceOf(item), tts);
     if (!sel || sel.side === side) {
       setSel({ side, id });
       sfx.tap();
