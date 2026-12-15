@@ -41,7 +41,9 @@ export interface WriteGrade {
 const N = 64;
 /** Nilai lulus (sama dengan WRITE_PASS di latihan) dan kecocokan goresan minimal untuk lulus. */
 const PASS = 75;
-const ORDER_MIN = 0.72;
+const ORDER_MIN = 0.75;
+/** Bentuk keseluruhan minimal untuk lulus (rendah: goresan tangan jarang menutupi garis contoh yang tebal). */
+const SHAPE_MIN = 0.45;
 const SAMPLES = 16;
 /**
  * Kelonggaran bentuk: jarak (dalam satuan kotak) yang masih dianggap "di garis".
@@ -249,15 +251,38 @@ function shapeOf(ink: Ink, tThin: Uint8Array, tWide: Uint8Array, slack: number):
   return recall + precision ? (2 * recall * precision) / (recall + precision) : 0;
 }
 
-/** Kecocokan satu goresan (atau sambungan goresan) dengan goresan contoh: 0..1, arah terbalik dihitung seperempat. */
+const centroid = (a: Pt[]): Pt => [a.reduce((n, p) => n + p[0], 0) / a.length, a.reduce((n, p) => n + p[1], 0) / a.length];
+const spread = (a: Pt[], c: Pt) => Math.sqrt(a.reduce((n, p) => n + (p[0] - c[0]) ** 2 + (p[1] - c[1]) ** 2, 0) / a.length);
+
+/** Kelonggaran pencocokan goresan (lihat strokeMatch). */
+export const STROKE = { formOk: 0.3, formSpan: 0.7, placeOk: 0.06, placeSpan: 0.22, placeWeight: 0.75, sizeRatio: 1.6, sizeOk: 1.3, sizeWeight: 0.35, extra: 0.8, missing: 0.3, lift: 0.12 };
+const gap = (a: Pt[], b: Pt[]) => Math.hypot(a[a.length - 1][0] - b[0][0], a[a.length - 1][1] - b[0][1]);
+
+/**
+ * Kecocokan satu goresan (atau sambungan goresan) dengan goresan contoh: 0..1.
+ * Bentuk goresan dibandingkan setelah dipusatkan dan disamakan ukurannya,
+ * jadi goresan yang sedikit bergeser, lebih pendek, atau lebih kecil tetap
+ * cocok; letaknya dinilai terpisah dan lebih longgar. Arah terbalik dihitung
+ * seperempat.
+ */
 function strokeMatch(mine: Pt[], exp: Pt[]): number {
   const a = resample(mine), b = resample(exp);
-  const fwd = meanDist(a, b);
-  const back = meanDist([...a].reverse(), b);
-  // Meleset sampai 3% kotak dianggap tepat; lebih dari 17% dianggap tidak cocok.
-  // Posisi seluruh tulisan sudah disejajarkan, jadi ini menilai letak goresan terhadap goresan lain.
-  const near = Math.max(0, 1 - Math.max(0, Math.min(fwd, back) - 0.03) / 0.14);
-  return back < fwd ? near * 0.25 : near;
+  const ca = centroid(a), cb = centroid(b);
+  const ra = spread(a, ca), rb = spread(b, cb);
+  const k = ra > 0.004 && rb > 0.004 ? clamp(rb / ra, 1 / STROKE.sizeRatio, STROKE.sizeRatio) : 1;
+  const A = a.map(([x, y]) => [(x - ca[0]) * k, (y - ca[1]) * k] as Pt);
+  const B = b.map(([x, y]) => [x - cb[0], y - cb[1]] as Pt);
+  const fwd = meanDist(A, B), back = meanDist([...A].reverse(), B);
+  // Selisih bentuk relatif terhadap ukuran goresan contoh (goresan sangat pendek dianggap sedikitnya 5% kotak).
+  const unit = Math.max(rb, 0.05);
+  const form = 1 - clamp((Math.min(fwd, back) / unit - STROKE.formOk) / STROKE.formSpan, 0, 1);
+  const place = 1 - clamp((Math.hypot(ca[0] - cb[0], ca[1] - cb[1]) - STROKE.placeOk) / STROKE.placeSpan, 0, 1);
+  // Panjang/ukuran goresan: beda sampai 1,3 kali dimaafkan (い dan り dibedakan dari panjang goresannya).
+  // Titik dan goresan sangat pendek dianggap sedikitnya 3% kotak, supaya titik tulisan tangan tidak dianggap terlalu besar.
+  const size = 1 - clamp((Math.abs(Math.log(Math.max(ra, 0.03) / Math.max(rb, 0.03))) - Math.log(STROKE.sizeOk)) / Math.log(STROKE.sizeRatio), 0, 1);
+  const near = form * (1 - STROKE.placeWeight + STROKE.placeWeight * place) * (1 - STROKE.sizeWeight + STROKE.sizeWeight * size);
+  // Arah terbalik hanya bila jelas berbeda (goresan titik/pendek bisa sama dari dua arah).
+  return back < fwd && fwd - back > 0.15 * unit ? near * 0.25 : near;
 }
 
 /**
@@ -278,13 +303,15 @@ function orderOf(mine: Pt[][], exp: Pt[][]): number {
       const up = (ii: number, jj: number, add: number) => {
         if (ii <= n && jj <= m && v + add > dp[ii][jj]) dp[ii][jj] = v + add;
       };
-      up(i + 1, j, 0); // coretan lebih
-      up(i, j + 1, 0); // goresan contoh terlewat
+      up(i + 1, j, -STROKE.extra); // coretan lebih (mis. ほ ditulis untuk は): mengurangi nilai
+      up(i, j + 1, -STROKE.missing); // goresan contoh terlewat (mis. は ditulis untuk ほ): mengurangi nilai
       if (i < n && j < m) up(i + 1, j + 1, strokeMatch(mine[i], exp[j]));
-      if (i + 1 < n && j < m) up(i + 2, j + 1, 0.95 * strokeMatch([...mine[i], ...mine[i + 1]], exp[j]));
+      // Satu goresan yang terputus (pena terangkat): hanya bila ujung tarikan pertama dekat awal tarikan kedua,
+      // bukan dua goresan terpisah (dua garis mendatar ほ yang ditulis untuk は).
+      if (i + 1 < n && j < m && gap(mine[i], mine[i + 1]) <= STROKE.lift) up(i + 2, j + 1, 0.95 * strokeMatch([...mine[i], ...mine[i + 1]], exp[j]));
       if (i < n && j + 1 < m) up(i + 1, j + 2, 2 * 0.8 * strokeMatch(mine[i], [...exp[j], ...exp[j + 1]]));
     }
-  return dp[n][m] / Math.max(m, 1);
+  return Math.max(0, dp[n][m]) / Math.max(m, 1);
 }
 
 /**
@@ -318,7 +345,7 @@ export function gradeWriting(raw: Ink, target: WriteTarget, _fromMemory = false)
       // Goresan lebih menentukan daripada bentuk: huruf mirip (あ/お, ぬ/め, ほ/は) bentuknya banyak bertumpuk.
       // Goresan yang jauh dari contoh (salah arah, salah urutan, kurang goresan) tidak lulus walau bentuknya mirip.
       let score = Math.round((0.3 * shape + 0.7 * order) * 100);
-      if (order < ORDER_MIN) score = Math.min(score, PASS - 1);
+      if (order < ORDER_MIN || shape < SHAPE_MIN) score = Math.min(score, PASS - 1);
       g = { score, shape, order, strokes, expected: exp.length };
     }
     if (!best || g.score > best.score) best = g;
