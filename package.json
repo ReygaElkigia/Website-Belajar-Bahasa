@@ -13,8 +13,6 @@
   "dependencies": {
     "@fontsource-variable/nunito": "^5.3.0",
     "@fontsource/m-plus-rounded-1c": "^5.3.0",
-    "@fontsource/noto-naskh-arabic": "^5.3.1",
-    "@fontsource/sarabun": "^5.3.1",
     "@pixi/constants": "6.5.10",
     "@pixi/core": "6.5.10",
     "@pixi/display": "6.5.10",

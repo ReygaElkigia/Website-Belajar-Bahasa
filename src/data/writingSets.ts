@@ -8,10 +8,8 @@ import mandarinSets from "./strokeSetsMandarin.json";
 import kanjiLevels from "./kanji/levels.json";
 import type { PracticeSet } from "@/components/writing/StrokePractice";
 
-/** Bahasa beraksara non-Latin (yang memakai romanisasi) mendapat latihan menulis huruf. */
-export const WRITING_SLUGS = ["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"] as const;
-export type WritingSlug = (typeof WRITING_SLUGS)[number];
-export const isWritingSlug = (s: string): s is WritingSlug => (WRITING_SLUGS as readonly string[]).includes(s);
+import { WRITING_SLUGS, isWritingSlug, type WritingSlug } from "./writingSlugs";
+export { WRITING_SLUGS, isWritingSlug, type WritingSlug };
 
 /** Aturan menulis per aksara, seperti di halaman depan buku latihan. */
 export const WRITING_RULES: Record<WritingSlug, { title: string; rules: string[]; source: string }> = {

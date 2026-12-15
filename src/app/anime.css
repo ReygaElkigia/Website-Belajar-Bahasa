@@ -3349,6 +3349,13 @@ body:has(.lang-subnav) [id] {
   display: none;
 }
 
+/* Empat pintu (bahasa dengan Latihan menulis) di HP sempit: tanpa ikon agar semuanya muat tanpa digeser. */
+@media (max-width: 420px) {
+  .lang-subnav-tabs[data-count="4"] a > svg {
+    display: none;
+  }
+}
+
 .lang-subnav-tabs a {
   position: relative;
   display: inline-flex;

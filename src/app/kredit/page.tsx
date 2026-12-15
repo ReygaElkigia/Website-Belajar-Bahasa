@@ -252,7 +252,6 @@ export default function CreditsPage() {
             <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
               <li>M PLUS Rounded 1c oleh M+ Fonts Project, SIL Open Font License.</li>
               <li>Nunito oleh Vernon Adams, Cyreal, dan Jacques Le Bailly, SIL Open Font License.</li>
-              <li>Contoh huruf latihan menulis: Klee One oleh Fontworks (dipotong untuk kana dan kanji N5–N4), Sarabun oleh Cadson Demak, dan Noto Naskh Arabic oleh Google, semuanya SIL Open Font License.</li>
               <li>Ikon Lucide, lisensi ISC.</li>
               <li>
                 Gambar kata bergambar di pelajaran:{" "}
