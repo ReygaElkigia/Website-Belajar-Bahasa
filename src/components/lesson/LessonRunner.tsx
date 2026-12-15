@@ -23,6 +23,7 @@ import { PremiumLock, usePremiumLocked } from "../account/PremiumGate";
 import { Build, Choice, Gap, Match, Speak, TypeIn, hintSteps, speechSupported, type Answer } from "./Exercises";
 import { PicImage } from "./PicImage";
 import { WriteExercise } from "./WriteExercise";
+import { DialogReply, DialogRoleplay, DialogView } from "./DialogExercises";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
 export const HINTS_PER_LESSON = 3;
@@ -41,6 +42,10 @@ function skipAnswer(ex: Exercise) {
   if (ex.type === "gap") {
     const full = fullSentence(ex.drill);
     return { ok: false, solution: full, solutionRoman: ex.drill.roman, say: full, note: ex.drill.why };
+  }
+  if (ex.type === "reply" || ex.type === "roleplay") {
+    const l = ex.dialog.lines[ex.at];
+    return { ok: false, solution: l.word, solutionRoman: l.roman ?? l.baca, say: voiceOf(l), note: `Artinya: “${l.meaning}”` };
   }
   if (!("item" in ex)) return { ok: false, solution: "" };
   // Soal menulis yang dilewati bernilai 0 agar ikut menurunkan akurasi menulis.
@@ -354,8 +359,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
         setCombo(0);
         sfx.wrong();
         setStats((s) => ({ ...s, wrong: s.wrong + (slot.retry ? 0 : 1) }));
-        // Menulis dengan jari atau mouse tidak mengurangi hati: tulisan kurang rapi cukup diulang.
-        if (!practice && slot.ex.type !== "write") {
+        // Menulis dan bermain peran tidak mengurangi hati: tulisan atau ucapan yang kurang pas cukup diulang.
+        if (!practice && slot.ex.type !== "write" && slot.ex.type !== "roleplay") {
           loseHeart();
           window.setTimeout(() => sfx.heart(), 250);
         }
@@ -680,7 +685,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     setHint((h) => h + 1);
     setHintsLeft((n) => n - 1);
   };
-  const selfChecking = ex.type === "match" || ex.type === "speak";
+  const selfChecking = ex.type === "match" || ex.type === "speak" || ex.type === "dialog" || ex.type === "roleplay";
 
   return (
     <div className="lesson" data-result={result ? (result.ok ? "right" : "wrong") : undefined}>
@@ -746,6 +751,12 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
             <Gap ex={ex} {...common} />
           ) : ex.type === "write" ? (
             <WriteExercise ex={ex} {...common} />
+          ) : ex.type === "dialog" ? (
+            <DialogView ex={ex} {...common} />
+          ) : ex.type === "reply" ? (
+            <DialogReply ex={ex} {...common} />
+          ) : ex.type === "roleplay" ? (
+            <DialogRoleplay ex={ex} {...common} />
           ) : (
             <Speak ex={ex} {...common} />
           )}

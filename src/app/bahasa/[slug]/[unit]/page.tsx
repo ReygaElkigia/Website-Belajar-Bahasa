@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
-import { concepts, getLanguage, languages, unitById, unitPhrases, unitVocab } from "@/data";
+import { concepts, getLanguage, languages, unitById, unitVocab } from "@/data";
+import { dialogFor, unitPhrasesAll } from "@/data/speaking";
 import { unitsFor } from "@/data/curriculum";
 import { Quiz, type QuizItem } from "@/components/Quiz";
 import { SpeakButton } from "@/components/Speak";
@@ -47,7 +48,7 @@ export default async function UnitPage({ params }: { params: Params }) {
   const next = units[idx + 1];
   const prev = units[idx - 1];
   const vocab = unitVocab(l, u.id);
-  const phrases = unitPhrases(l, u.id);
+  const phrases = unitPhrasesAll(l, u.id);
 
   const items: QuizItem[] = vocab.map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, meaning: v.meaning }));
   // Pengecoh diambil dari seluruh kosakata agar kuis tidak terlalu mudah ditebak.

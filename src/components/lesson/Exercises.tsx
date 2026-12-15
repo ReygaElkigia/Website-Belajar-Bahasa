@@ -39,7 +39,8 @@ export interface ExProps<E extends Exercise> {
 
 /** Berapa petunjuk yang bisa dibuka untuk satu soal. */
 export function hintSteps(ex: Exercise): number {
-  if (ex.type === "speak" || ex.type === "write") return 0;
+  if (ex.type === "speak" || ex.type === "write" || ex.type === "dialog" || ex.type === "roleplay") return 0;
+  if (ex.type === "reply") return 1;
   if (ex.type === "match") return 1;
   if (ex.type === "build") return Math.min(2, Math.max(0, ex.answer.length - 1));
   if (ex.type === "type") return 2;
