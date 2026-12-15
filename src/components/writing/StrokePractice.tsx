@@ -12,6 +12,10 @@ import {
   Volume2,
 } from "lucide-react";
 import { speak } from "@/lib/speech";
+import { SetTabs } from "./SetTabs";
+import "@fontsource/sarabun/thai-400.css";
+import "@fontsource/noto-naskh-arabic/arabic-400.css";
+import "./tulisFonts.css";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -45,6 +49,8 @@ export interface PracticeSet {
   only?: string[];
   /** Pembagian halaman di Buku latihan menulis (mis. per baris tabel kana); default lima huruf per halaman */
   pages?: string[][];
+  /** Kelompok tab di atas (mis. "HSK 1"); set dengan group yang sama tampil sebagai sub-tab */
+  group?: string;
   guides: Guides;
 }
 
@@ -412,40 +418,7 @@ export function StrokePractice({
 
   return (
     <div className="sp">
-      {sets.length > 1 && (
-        <div
-          className="chips sp-sets"
-          role="tablist"
-          aria-label="Pilih kelompok huruf"
-        >
-          {sets.length > 8 ? (
-            <label className="sp-select">
-              <span className="small muted">Kelompok</span>
-              <select value={set.id} onChange={(e) => setSetId(e.target.value)}>
-                {sets.map((s) => (
-                  <option key={s.id} value={s.id}>
-                    {s.title}
-                  </option>
-                ))}
-              </select>
-            </label>
-          ) : (
-            sets.map((s) => (
-              <button
-                key={s.id}
-                type="button"
-                role="tab"
-                className="chip"
-                aria-pressed={s.id === set.id}
-                aria-selected={s.id === set.id}
-                onClick={() => setSetId(s.id)}
-              >
-                {s.title}
-              </button>
-            ))
-          )}
-        </div>
-      )}
+      <SetTabs sets={sets} value={set.id} onChange={setSetId} label="Pilih kelompok huruf" />
       {set.note && <p className="small muted sp-note">{set.note}</p>}
 
       {loading ? (

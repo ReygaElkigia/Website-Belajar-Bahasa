@@ -6699,20 +6699,45 @@ button.world-flag[aria-current="true"] {
   margin: 0;
 }
 
-.sp-select {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+/* Tab kelompok huruf (Hiragana, Katakana, ...): satu baris yang bisa digeser di HP. */
+.sp-tabset {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
 }
 
-.sp-select select {
-  padding: 8px 12px;
-  border: 2px solid var(--stroke);
-  border-radius: 12px;
-  background: var(--sheet);
-  color: var(--ink);
-  font: inherit;
+.chips.sp-tabs {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  padding: 2px 2px 8px;
+  margin: 0 -2px;
+  min-width: 0;
+}
+
+.sp-tabs .chip {
+  flex: none;
+  min-height: 42px;
+  padding: 0 18px;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.sp-tabs-sub .chip {
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 0.875rem;
   font-weight: 600;
+}
+
+@media (min-width: 860px) {
+  /* Di layar lebar semua tab utama muat; unit Hanzi tetap satu baris geser. */
+  .chips.sp-tabs:not(.sp-tabs-sub) {
+    flex-wrap: wrap;
+    overflow: visible;
+    padding-bottom: 2px;
+  }
 }
 
 .sp-grid {
@@ -9938,11 +9963,6 @@ h3 {
 .wb-bar {
   display: grid;
   gap: 10px;
-}
-.wb-bar .sp-select {
-  display: grid;
-  gap: 4px;
-  max-width: 320px;
 }
 .wb-dots {
   display: flex;

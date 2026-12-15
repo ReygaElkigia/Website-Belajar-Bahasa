@@ -5,9 +5,14 @@
  *
  * Bentuk: tulisan dan huruf contoh digambar kecil (64×64), lalu dihitung
  * berapa bagian huruf yang tertutup tulisan dan berapa bagian tulisan yang
- * jatuh di huruf, dengan sedikit kelonggaran. Untuk huruf yang punya data
- * urutan goresan (kana, Hangul, Kiril, Hanzi), setiap goresan juga dicocokkan
- * dengan goresan ke-n contohnya: posisi, bentuk, dan arahnya.
+ * jatuh di huruf, dengan kelonggaran. Tulisan yang sedikit bergeser atau
+ * sedikit lebih besar/kecil dari contoh disejajarkan dulu, karena pemula yang
+ * menjiplak jarang tepat di garisnya.
+ *
+ * Untuk huruf yang punya data urutan goresan (kana, Hangul, Kiril, Hanzi),
+ * setiap goresan juga dicocokkan dengan goresan contohnya: posisi, bentuk, dan
+ * arahnya. Pencocokan memaafkan goresan yang terputus (pena terangkat di
+ * tengah) atau dua goresan yang tersambung, dan coretan tak sengaja.
  */
 
 import type { StrokeChar, StrokeData } from "@/components/writing/StrokePractice";
@@ -33,6 +38,12 @@ export interface WriteGrade {
 
 const N = 64;
 const SAMPLES = 16;
+/**
+ * Kelonggaran bentuk: jarak (dalam satuan kotak) yang masih dianggap "di garis".
+ * Huruf dari fon (Thai, Arab, Devanagari) hanya dinilai dari bentuk, jadi
+ * kelonggarannya lebih kecil agar huruf lain yang mirip tidak ikut lolos.
+ */
+const SLACK = { strokes: 0.07, text: 0.03 } as const;
 
 function mask(draw: (ctx: CanvasRenderingContext2D) => void): Uint8Array {
   const c = document.createElement("canvas");
@@ -94,6 +105,8 @@ function drawTarget(ctx: CanvasRenderingContext2D, t: WriteTarget, extra: number
   ctx.restore();
 }
 
+const strokeLen = (s: Pt[]) => s.reduce((n, p, i) => (i ? n + Math.hypot(p[0] - s[i - 1][0], p[1] - s[i - 1][1]) : 0), 0);
+
 /** Titik-titik berjarak sama di sepanjang goresan. */
 function resample(pts: Pt[], n = SAMPLES): Pt[] {
   if (pts.length < 2) return Array.from({ length: n }, () => pts[0] ?? [0, 0]);
@@ -111,7 +124,7 @@ function resample(pts: Pt[], n = SAMPLES): Pt[] {
   return out;
 }
 
-/** Goresan contoh sebagai titik 0..1, dari garis goresan (atau garis tengah untuk Hanzi). */
+/** Goresan contoh sebagai titik 0..1 (rapat), dari garis goresan (atau garis tengah untuk Hanzi). */
 function expectedStrokes(data: StrokeData, char: StrokeChar): Pt[][] | null {
   const paths = data.kind === "outline" ? char.m : char.s;
   if (!paths?.length) return null;
@@ -124,8 +137,9 @@ function expectedStrokes(data: StrokeData, char: StrokeChar): Pt[][] | null {
       p.setAttribute("d", d);
       svg.appendChild(p);
       const len = p.getTotalLength();
-      return Array.from({ length: SAMPLES }, (_, i) => {
-        const q = p.getPointAtLength((len * i) / (SAMPLES - 1));
+      const n = 32;
+      return Array.from({ length: n }, (_, i) => {
+        const q = p.getPointAtLength((len * i) / (n - 1));
         const y = data.kind === "outline" && data.flip ? 900 - q.y : q.y;
         return [q.x / data.box, y / data.box] as Pt;
       });
@@ -137,49 +151,39 @@ function expectedStrokes(data: StrokeData, char: StrokeChar): Pt[][] | null {
 
 const meanDist = (a: Pt[], b: Pt[]) => a.reduce((s, p, i) => s + Math.hypot(p[0] - b[i][0], p[1] - b[i][1]), 0) / a.length;
 
-/** Kotak pembatas titik-titik 0..1: [kiri, atas, kanan, bawah]. */
-function bounds(pts: Pt[]): [number, number, number, number] {
-  let a = 1, b = 1, c = 0, d = 0;
-  for (const [x, y] of pts) {
-    a = Math.min(a, x);
-    b = Math.min(b, y);
-    c = Math.max(c, x);
-    d = Math.max(d, y);
+/** Kotak pembatas sebuah mask: [kiri, atas, kanan, bawah] dalam 0..1, atau null bila kosong. */
+function maskBounds(m: Uint8Array): [number, number, number, number] | null {
+  let a = N, b = N, c = -1, d = -1;
+  for (let i = 0; i < m.length; i++) {
+    if (!m[i]) continue;
+    const x = i % N, y = (i / N) | 0;
+    if (x < a) a = x;
+    if (y < b) b = y;
+    if (x > c) c = x;
+    if (y > d) d = y;
   }
-  return [a, b, c, d];
-}
-
-/** Geser dan skalakan tulisan agar menempati kotak yang sama dengan huruf contoh. */
-function fitTo(ink: Ink, mask: Uint8Array): Ink {
-  const on: Pt[] = [];
-  for (let i = 0; i < mask.length; i++) if (mask[i]) on.push([(i % N) / N, Math.floor(i / N) / N]);
-  if (!on.length) return ink;
-  const [ta, tb, tc, td] = bounds(on);
-  const [ia, ib, ic, id] = bounds(ink.flat());
-  const k = Math.max(tc - ta, td - tb) / Math.max(ic - ia, id - ib, 0.02);
-  const s = Math.min(3, Math.max(1 / 3, k));
-  const [tx, ty, ix, iy] = [(ta + tc) / 2, (tb + td) / 2, (ia + ic) / 2, (ib + id) / 2];
-  return ink.map((st) => st.map(([x, y]) => [tx + (x - ix) * s, ty + (y - iy) * s] as Pt));
+  return c < 0 ? null : [a / N, b / N, (c + 1) / N, (d + 1) / N];
 }
 
 /**
- * Nilai tulisan. fit = tulisan dari ingatan: posisi dan ukuran tidak dinilai,
- * hanya bentuk serta urutan dan arah goresan.
+ * Geser dan skalakan tulisan agar menempati kotak yang sama dengan huruf
+ * contoh. Skala dibatasi: saat menjiplak hanya sedikit, saat menulis dari
+ * ingatan bebas (ukuran tidak dinilai).
  */
-export function gradeWriting(raw: Ink, target: WriteTarget, fit = false): WriteGrade {
-  const strokes = raw.filter((s) => s.length).length;
-  if (!strokes) return { score: 0, shape: 0, strokes };
+function fitTo(ink: Ink, target: Uint8Array, inkMask: Uint8Array, range: [number, number]): Ink {
+  const t = maskBounds(target), u = maskBounds(inkMask);
+  if (!t || !u) return ink;
+  const k = Math.max(t[2] - t[0], t[3] - t[1]) / Math.max(u[2] - u[0], u[3] - u[1], 0.02);
+  const s = Math.min(range[1], Math.max(range[0], k));
+  const [tx, ty, ix, iy] = [(t[0] + t[2]) / 2, (t[1] + t[3]) / 2, (u[0] + u[2]) / 2, (u[1] + u[3]) / 2];
+  return ink.map((st) => st.map(([x, y]) => [tx + (x - ix) * s, ty + (y - iy) * s] as Pt));
+}
 
-  // Bentuk: F1 antara huruf dan tulisan, dengan kelonggaran ±3% kotak.
-  const tThin = mask((c) => drawTarget(c, target, 0));
-  const ink = fit ? fitTo(raw.filter((s) => s.length), tThin) : raw;
-  const tWide = mask((c) => drawTarget(c, target, 0.06));
+/** F1 antara huruf contoh dan tulisan, dengan kelonggaran slack. */
+function shapeOf(ink: Ink, tThin: Uint8Array, tWide: Uint8Array, slack: number): number {
   const uThin = mask((c) => drawInk(c, ink, 0.06));
-  const uWide = mask((c) => drawInk(c, ink, 0.12));
-  let t = 0,
-    tHit = 0,
-    u = 0,
-    uHit = 0;
+  const uWide = mask((c) => drawInk(c, ink, 0.06 + 2 * slack));
+  let t = 0, tHit = 0, u = 0, uHit = 0;
   for (let i = 0; i < tThin.length; i++) {
     if (tThin[i]) {
       t++;
@@ -192,22 +196,77 @@ export function gradeWriting(raw: Ink, target: WriteTarget, fit = false): WriteG
   }
   const recall = t ? tHit / t : 0;
   const precision = u ? uHit / u : 0;
-  const shape = recall + precision ? (2 * recall * precision) / (recall + precision) : 0;
+  return recall + precision ? (2 * recall * precision) / (recall + precision) : 0;
+}
 
-  if (target.kind === "text") return { score: Math.round(shape * 100), shape, strokes };
+/** Kecocokan satu goresan (atau sambungan goresan) dengan goresan contoh: 0..1, arah terbalik dihitung separuh. */
+function strokeMatch(mine: Pt[], exp: Pt[]): number {
+  const a = resample(mine), b = resample(exp);
+  const fwd = meanDist(a, b);
+  const back = meanDist([...a].reverse(), b);
+  // Meleset sampai 3% kotak dianggap tepat; lebih dari 17% dianggap tidak cocok.
+  const near = Math.max(0, 1 - Math.max(0, Math.min(fwd, back) - 0.03) / 0.14);
+  return back < fwd ? near * 0.5 : near;
+}
 
-  // Urutan dan arah: goresan ke-n dibandingkan dengan goresan ke-n contoh.
-  const exp = expectedStrokes(target.data, target.char);
-  if (!exp) return { score: Math.round(shape * 100), shape, strokes };
-  const mine = ink.filter((s) => s.length).map((s) => resample(s));
-  let sum = 0;
-  for (let k = 0; k < Math.min(mine.length, exp.length); k++) {
-    const fwd = meanDist(mine[k], exp[k]);
-    const back = meanDist([...mine[k]].reverse(), exp[k]);
-    const near = Math.max(0, 1 - Math.min(fwd, back) / 0.15);
-    // Arah terbalik masih dihitung separuh.
-    sum += back < fwd ? near * 0.5 : near;
+/**
+ * Urutan dan arah goresan. Goresan tulisan dipasangkan berurutan dengan
+ * goresan contoh; satu goresan contoh boleh ditulis dalam dua tarikan
+ * (pena terangkat), dua goresan contoh boleh tersambung dalam satu tarikan
+ * (nilai sedikit dikurangi), dan coretan lebih/kurang tidak menggeser
+ * pasangan goresan sesudahnya.
+ */
+function orderOf(mine: Pt[][], exp: Pt[][]): number {
+  const n = mine.length, m = exp.length;
+  const dp = Array.from({ length: n + 1 }, () => new Array<number>(m + 1).fill(-Infinity));
+  dp[0][0] = 0;
+  for (let i = 0; i <= n; i++)
+    for (let j = 0; j <= m; j++) {
+      const v = dp[i][j];
+      if (v === -Infinity) continue;
+      const up = (ii: number, jj: number, add: number) => {
+        if (ii <= n && jj <= m && v + add > dp[ii][jj]) dp[ii][jj] = v + add;
+      };
+      up(i + 1, j, 0); // coretan lebih
+      up(i, j + 1, 0); // goresan contoh terlewat
+      if (i < n && j < m) up(i + 1, j + 1, strokeMatch(mine[i], exp[j]));
+      if (i + 1 < n && j < m) up(i + 2, j + 1, 0.95 * strokeMatch([...mine[i], ...mine[i + 1]], exp[j]));
+      if (i < n && j + 1 < m) up(i + 1, j + 2, 2 * 0.8 * strokeMatch(mine[i], [...exp[j], ...exp[j + 1]]));
+    }
+  return dp[n][m] / Math.max(m, 1);
+}
+
+/**
+ * Nilai tulisan. fit = tulisan dari ingatan: posisi dan ukuran tidak dinilai,
+ * hanya bentuk serta urutan dan arah goresan.
+ */
+export function gradeWriting(raw: Ink, target: WriteTarget, fit = false): WriteGrade {
+  let ink = raw.filter((s) => s.length);
+  const strokes = ink.length;
+  if (!strokes) return { score: 0, shape: 0, strokes };
+  // Titik tak sengaja (sentuhan sangat pendek) diabaikan bila masih ada goresan lain.
+  const real = ink.filter((s) => strokeLen(s) >= 0.012);
+  if (real.length) ink = real;
+
+  const tThin = mask((c) => drawTarget(c, target, 0));
+  const slack = SLACK[target.kind];
+  const tWide = mask((c) => drawTarget(c, target, 2 * slack));
+  const inkMask = mask((c) => drawInk(c, ink, 0.06));
+  const fitted = fitTo(ink, tThin, inkMask, fit ? [1 / 3, 3] : [0.8, 1.25]);
+  // Saat menjiplak, posisi tetap dinilai: dipakai yang lebih baik antara tulisan apa adanya dan yang disejajarkan.
+  const options = fit ? [fitted] : [ink, fitted];
+
+  let best: WriteGrade | null = null;
+  const exp = target.kind === "strokes" ? expectedStrokes(target.data, target.char) : null;
+  for (const cand of options) {
+    const shape = shapeOf(cand, tThin, tWide, slack);
+    let g: WriteGrade;
+    if (!exp) g = { score: Math.round(shape * 100), shape, strokes };
+    else {
+      const order = orderOf(cand, exp);
+      g = { score: Math.round((0.5 * shape + 0.5 * order) * 100), shape, order, strokes, expected: exp.length };
+    }
+    if (!best || g.score > best.score) best = g;
   }
-  const order = sum / Math.max(mine.length, exp.length);
-  return { score: Math.round((0.5 * shape + 0.5 * order) * 100), shape, order, strokes, expected: exp.length };
+  return best!;
 }

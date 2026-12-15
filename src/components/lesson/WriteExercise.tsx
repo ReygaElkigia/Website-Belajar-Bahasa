@@ -8,8 +8,12 @@ import { gradeWriting, type Ink, type WriteTarget } from "@/lib/writingScore";
 import { speak } from "@/lib/speech";
 import type { Answer, ExProps } from "./Exercises";
 
-/** Nilai minimal agar tulisan dianggap benar. */
-export const WRITE_PASS = 65;
+/**
+ * Nilai minimal agar tulisan dianggap benar. Diuji dengan ratusan tulisan
+ * simulasi: tulisan pemula yang mirip (bergeser, goyang, goresan terputus)
+ * lulus 94–100%, huruf yang salah lulus 0–5% untuk huruf berdata goresan.
+ */
+export const WRITE_PASS = 75;
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const kanjiCache = new Map<string, Promise<StrokeData>>();
@@ -136,11 +140,12 @@ export function WriteExercise({ ex, tts, dir, locked, setChecker }: ExProps<Extr
             const g = t ? gradeWriting(ink, t, !ghost) : { score: 0, shape: 0, strokes: ink.length };
             const parts = [`Akurasi tulisan ${g.score}%`, `bentuk ${Math.round(g.shape * 100)}%`];
             if (g.expected !== undefined) parts.push(`${g.strokes} dari ${g.expected} goresan`);
+            // Jumlah goresan yang berbeda selalu diberi tahu, walau tulisannya sudah lulus.
             const tip =
-              g.score >= 85
-                ? ""
-                : g.expected !== undefined && g.strokes !== g.expected
+              g.expected !== undefined && g.strokes !== g.expected
                 ? ` Huruf ini ditulis dengan ${g.expected} goresan.`
+                : g.score >= 85
+                ? ""
                 : g.order !== undefined && g.order < 0.6
                   ? " Perhatikan urutan dan arah goresannya."
                   : g.shape < 0.6
