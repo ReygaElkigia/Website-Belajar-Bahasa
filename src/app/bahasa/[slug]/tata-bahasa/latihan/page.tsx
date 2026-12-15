@@ -25,7 +25,7 @@ export default async function GrammarDrillPage({ params }: { params: Promise<{ s
   if (!l) notFound();
   const groups = grammarGroups(l.slug);
   const topics: GrammarPack[] = groups.flatMap((g) =>
-    g.topics.map((t) => ({ id: t.id, title: t.title, level: g.chip, drills: t.drills, examples: t.examples })),
+    g.topics.map((t) => ({ id: t.id, title: t.title, level: g.chip, drills: t.drills, examples: t.examples, body: t.body })),
   );
   const grammar = { topics, groups: groups.map((g) => ({ key: g.key, chip: g.chip, ids: g.topics.map((t) => t.id) })) };
   // Mode tata bahasa tidak memakai unit; satu unit kosong cukup untuk memenuhi antarmuka pelajaran.

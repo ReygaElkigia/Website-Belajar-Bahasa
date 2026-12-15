@@ -1132,34 +1132,34 @@ pm4 | 請求書はメールでお送りします。 | seikyūsho wa mēru de o-o
   grammar: [
     {
       title: "Kata kerja selalu di akhir",
-      body: "Urutan dasarnya subjek, objek, lalu kata kerja. Bayangkan 'saya nasi makan'.",
+      body: "Bahasa Indonesia berurutan subjek, kata kerja, objek, tetapi bahasa Jepang menaruh kata kerja paling akhir. Bayangkan 'saya nasi makan': 私はご飯を食べます. Semua objek dan keterangan, seperti tempat dengan で atau tujuan dengan に, datang lebih dulu, dan partikel selalu menempel di belakang katanya. Jebakannya, terbawa urutan bahasa Indonesia lalu menaruh objek setelah kata kerja, seperti 私は食べますパンを.",
       examples: `
 私はご飯を食べます。 | watashi wa gohan o tabemasu. | Saya makan nasi.
 駅に行きます。 | eki ni ikimasu. | (Saya) pergi ke stasiun.`,
     },
     {
       title: "Partikel menandai fungsi kata",
-      body: "は (wa) menandai topik, を (o) menandai objek, に (ni) menandai tujuan atau waktu, と (to) berarti 'dan/dengan'. Partikel diletakkan setelah kata yang ditandainya.",
+      body: "Bahasa Indonesia menunjukkan fungsi kata lewat urutan dan kata depan, sedangkan bahasa Jepang memakai partikel yang diletakkan setelah katanya. は (dibaca wa) menandai topik, を (o) menandai objek, に (ni) menandai tujuan, waktu, atau penerima, dan と (to) berarti 'dan' atau 'bersama'. Jadi 'ke Osaka' menjadi 大阪に, bukan に大阪. Jebakannya, memakai に atau が untuk benda yang dikenai perbuatan, misalnya 本に読みます, padahal yang benar 本を読みます.",
       examples: `
 これは本です。 | kore wa hon desu. | Ini buku.
 友達と話します。 | tomodachi to hanashimasu. | Berbicara dengan teman.`,
     },
     {
       title: "Bentuk sopan です dan ます",
-      body: "Untuk orang yang baru dikenal, akhiri kalimat dengan です (desu) atau kata kerja bentuk ます (masu). Bentuk ini aman dipakai di mana saja.",
+      body: "Bahasa Jepang membedakan gaya akrab dan gaya sopan, dan pemula sebaiknya mulai dari gaya sopan yang aman kepada siapa saja, termasuk orang yang baru dikenal. Kalimat berpredikat kata benda diakhiri です (desu): 学生です. Kata kerja memakai batang kata kerja + ます (masu): 行きます, dan bentuk negatifnya ません: 食べません. Jebakannya, menggabungkan keduanya seperti しますです atau 見るです, padahal ます sudah sopan tanpa です.",
       examples: `
 学生です。 | gakusei desu. | Saya pelajar.
 日本語を勉強します。 | nihongo o benkyō shimasu. | Saya belajar bahasa Jepang.`,
     },
     {
       title: "Pertanyaan cukup ditambah か",
-      body: "Tambahkan か (ka) di akhir kalimat, mirip partikel 'kah' dalam bahasa Indonesia.",
+      body: "Bahasa Indonesia sering membuka pertanyaan dengan 'apakah', tetapi bahasa Jepang cukup menambah か (ka) di akhir kalimat, mirip partikel '-kah'. Urutan kata tidak berubah: 学生です menjadi 学生ですか, dan setelah ます langsung tambahkan か tanpa です. Kata tanya seperti 何 atau どこ tetap di posisi jawabannya: 駅はどこですか. Jebakannya, menaruh か di awal seperti 'apakah', atau menempelkannya pada kata tanya sehingga 何か berubah arti menjadi 'sesuatu'.",
       examples: `
 日本人ですか？ | nihonjin desu ka? | Apakah Anda orang Jepang?`,
     },
     {
       title: "Subjek sering dihilangkan",
-      body: "Jika konteksnya jelas, 'saya' atau 'kamu' tidak diucapkan. Tidak ada bentuk jamak maupun artikel.",
+      body: "Bahasa Jepang sangat hemat kata: jika konteksnya jelas, 'saya', 'kamu', bahkan objeknya tidak diucapkan. Jawaban untuk コーヒーを飲みますか cukup はい、飲みます. Kata benda juga tidak punya kata sandang dan tidak diulang untuk jamak, jadi 本 bisa berarti 'buku', 'sebuah buku', atau 'buku-buku'. Jebakannya, terlalu sering memakai あなた untuk 'kamu', padahal lawan bicara lebih sopan dipanggil dengan nama atau jabatan, seperti 先生.",
       examples: `
 行きます。 | ikimasu. | (Saya) pergi.`,
     },

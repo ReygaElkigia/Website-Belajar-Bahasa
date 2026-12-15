@@ -1125,7 +1125,7 @@ pm4 | Die Rechnung wird Ihnen per E-Mail zugeschickt.
   grammar: [
     {
       title: "Tiga gender kata benda",
-      body: "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Gendernya sering tidak bisa ditebak, jadi hafalkan artikel bersama katanya.",
+      body: "Bahasa Indonesia tidak punya gender kata benda, tetapi bahasa Jerman punya tiga, terlihat dari artikelnya: der (maskulin), die (feminin), dan das (netral). Gendernya sering tidak bisa ditebak, jadi hafalkan setiap kata bersama artikelnya: der Tisch, die Lampe, das Buch. Ada petunjuk akhiran: -ung selalu feminin, -chen selalu netral, dan banyak kata berakhiran -e feminin. Jebakannya, menebak dari arti: das Mädchen (anak perempuan) justru netral.",
       examples: `
 der Tisch | meja
 die Lampe | lampu
@@ -1133,27 +1133,27 @@ das Buch | buku`,
     },
     {
       title: "Kata benda selalu berhuruf kapital",
-      body: "Semua kata benda ditulis dengan huruf awal kapital, di mana pun letaknya dalam kalimat. Ini membantu Anda mengenali kata benda saat membaca.",
+      body: "Dalam bahasa Indonesia, huruf kapital hanya untuk awal kalimat dan nama diri. Bahasa Jerman menulis semua kata benda dengan huruf awal kapital, di mana pun letaknya: Ich trinke Kaffee im Haus. Nama hari seperti am Sonntag juga termasuk. Ciri ini membantu Anda mengenali kata benda saat membaca. Jebakannya, ikut mengkapitalkan kata sifat di depan kata benda: yang benar ein großes Haus, bukan ein Großes Haus.",
       examples: `
 Ich trinke Kaffee im Haus. | Saya minum kopi di rumah.`,
     },
     {
       title: "Kata kerja di posisi kedua",
-      body: "Dalam kalimat pernyataan, kata kerja selalu menjadi unsur kedua. Jika kalimat diawali keterangan, subjek pindah ke belakang kata kerja.",
+      body: "Dalam bahasa Indonesia, subjek tetap di depan kata kerja walaupun kalimat diawali keterangan: 'Hari ini saya belajar'. Bahasa Jerman lebih ketat: dalam kalimat pernyataan, kata kerja yang dikonjugasi selalu menjadi unsur kedua. Jika diawali keterangan seperti Heute, subjek pindah ke belakang kata kerja: Heute lerne ich Deutsch. Frasa seperti Nach dem Essen dihitung satu unsur. Jebakannya, menyalin urutan Indonesia: Heute ich lerne Deutsch.",
       examples: `
 Ich lerne heute Deutsch. | Saya belajar bahasa Jerman hari ini.
 Heute lerne ich Deutsch. | Hari ini saya belajar bahasa Jerman.`,
     },
     {
       title: "Konjugasi menurut subjek",
-      body: "Akhiran kata kerja berubah sesuai pelakunya.",
+      body: "Bahasa Indonesia memakai 'belajar' untuk semua pelaku, tetapi akhiran kata kerja Jerman berubah sesuai subjeknya. Dari lernen, buang -en lalu tambahkan akhiran: ich lerne, du lernst, er/sie/es lernt, wir lernen, ihr lernt, sie/Sie lernen. Jika batang kata berakhir -t atau -d, sisipkan -e- sebelum akhiran: er arbeitet. Jebakannya, memakai bentuk dasar untuk semua pelaku, seperti Er arbeiten atau Meine Freundin heißen Lena.",
       examples: `
 ich lerne, du lernst | saya belajar, kamu belajar
 er lernt, wir lernen | dia belajar, kami belajar`,
     },
     {
       title: "du dan Sie",
-      body: "Pakai du untuk teman, keluarga, dan anak-anak. Pakai Sie (selalu kapital) untuk orang asing, atasan, dan situasi resmi.",
+      body: "Seperti 'kamu' dan 'Anda' dalam bahasa Indonesia, bahasa Jerman punya du untuk teman, keluarga, dan anak-anak, serta Sie (selalu kapital) untuk orang asing, atasan, dan situasi resmi, misalnya kepada Herr Schmidt atau Frau Müller. Kata kerjanya ikut berubah: du memakai akhiran -st (Kommst du?), sedangkan Sie memakai bentuk -en seperti wir (Kommen Sie?). Jebakannya, menulis sie kecil, padahal sie berarti 'dia' atau 'mereka'.",
       examples: `
 Wie heißt du? | Siapa namamu? (akrab)
 Wie heißen Sie? | Siapa nama Anda? (formal)`,

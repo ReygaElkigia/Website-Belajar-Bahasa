@@ -13,7 +13,7 @@ export interface PathLesson {
   key: string;
   title: string;
   about: string;
-  icon: "book" | "chat" | "talk" | "free" | "trophy" | "glyph" | "write" | "puzzle";
+  icon: "book" | "chat" | "talk" | "free" | "trophy" | "glyph" | "write" | "puzzle" | "teach";
   /** Huruf atau kanji yang tampil di lingkaran pelajaran huruf/kanji. */
   face?: string;
   href: string;
@@ -33,6 +33,8 @@ export type PathSection<U extends UnitLike = UnitLike> =
   | { kind: "track"; id: string; kicker: string; title: string; more: { href: string; label: string }; glyph: string; lessons: PathLesson[] };
 
 export interface PathExtras {
+  /** Pelajaran pembuka "Mengenal bahasa …" di awal tingkat pertama (nama bahasa, huruf khasnya). */
+  intro?: { name: string; glyph: string };
   /** Pelajaran huruf, hanya di tingkat pertama. */
   huruf?: TrackLite;
   /** Pelajaran kanji per tingkat (id tingkat → jalur kanji). */
@@ -78,7 +80,30 @@ export function buildPathSections<U extends UnitLike>(
   extras: PathExtras = {},
 ): PathSection<U>[] {
   const out: PathSection<U>[] = [];
-  const { huruf } = extras;
+  const { huruf, intro } = extras;
+  if (firstStage && intro) {
+    // Pertemuan pertama, seperti les: Ikana mengenalkan ciri bahasa ini sebelum huruf dan unit.
+    const title = `Mengenal bahasa ${intro.name}`;
+    out.push({
+      kind: "track",
+      id: "kenal",
+      kicker: "Pertemuan pertama",
+      title,
+      more: { href: `/bahasa/${slug}/tata-bahasa/`, label: "Tata bahasa" },
+      glyph: intro.glyph,
+      lessons: [
+        {
+          key: "kenal:1",
+          title,
+          about: "Ikana menjelaskan ciri bahasa ini: susunan kalimat, perubahan kata, dan kesopanan.",
+          icon: "teach",
+          href: `/bahasa/${slug}/pelajaran/?u=kenal&l=1`,
+          owner: title,
+          xp: 10,
+        },
+      ],
+    });
+  }
   if (firstStage && huruf?.lessons.length) {
     // Satu bagian per kumpulan huruf (mis. Hiragana, Katakana), seperti tabel di bab Huruf.
     const parts = [...new Set(huruf.lessons.map((l) => l.part))];

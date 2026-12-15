@@ -109,7 +109,10 @@ export function ForYou({ languages, examNames }: { languages: ForYouLang[]; exam
   const flat = units.flatMap((u, ui) => lessonDefs(u.id).map((d) => ({ u, ui, d })));
   const placed = p.placed?.[l.slug];
   const startIdx = Math.max(0, placed ? flat.findIndex((f) => f.u.id === placed) : 0);
-  const next = flat.find((f, k) => k >= startIdx && !results[f.d.key]) ?? flat.find((f) => !results[f.d.key]);
+  // Lanjutkan dari pelajaran terjauh yang sudah dikerjakan, seperti Jalur: pelajaran yang terlewat (mis. Pengantar unit lama) tidak menarik mundur.
+  const furthest = flat.reduce((m, f, k) => (results[f.d.key] ? k : m), -1);
+  const from = Math.max(startIdx, furthest + 1);
+  const next = flat.find((f, k) => k >= from && !results[f.d.key]) ?? flat.find((f) => !results[f.d.key]);
   const fresh = !Object.keys(results).length;
   const todayXp = p.xpDays[today()] ?? 0;
   const pct = Math.min(100, Math.round((todayXp / p.goal) * 100));

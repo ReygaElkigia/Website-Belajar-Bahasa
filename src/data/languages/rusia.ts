@@ -1125,14 +1125,14 @@ pm4 | Счёт будет отправлен по электронной поч�
   grammar: [
     {
       title: "Tanpa 'adalah' dan tanpa artikel",
-      body: "Di masa kini, kata kerja 'adalah' tidak diucapkan. Bahasa Rusia juga tidak punya kata seperti 'the' atau 'a'.",
+      body: "Seperti 'saya pelajar' dalam bahasa Indonesia, bahasa Rusia tidak memakai 'adalah' di masa kini. Я студент berarti saya pelajar, dan Это дом berarti ini rumah. Bahasa Rusia juga tidak punya artikel seperti 'the' atau 'a'. Untuk 'bukan' cukup pakai не: Он не студент. Kata 'adalah' baru muncul di masa lampau (был, была) dan masa depan (буду). Jebakannya, menyisipkan есть atau один karena terbawa bahasa Inggris, seperti Мой папа есть врач.",
       examples: `
 Я студент. | ya student. | Saya pelajar.
 Это дом. | eto dom. | Ini rumah.`,
     },
     {
       title: "Tiga gender dari akhiran kata",
-      body: "Gender biasanya bisa ditebak dari huruf terakhir: konsonan untuk maskulin, -а/-я untuk feminin, dan -о/-е untuk netral.",
+      body: "Bahasa Indonesia tidak punya gender kata benda, tetapi bahasa Rusia punya tiga, dan biasanya gender terlihat dari huruf terakhir. Berakhiran konsonan berarti maskulin (дом), berakhiran -а atau -я feminin (мама), dan berakhiran -о atau -е netral (окно). Gender ini menentukan bentuk kata lain: мой дом, моя мама, моё окно. Jebakannya, kata untuk laki-laki seperti папа tetap maskulin walau berakhiran -а, jadi мой папа, bukan моя папа.",
       examples: `
 дом | dom | rumah (maskulin)
 мама | mama | ibu (feminin)
@@ -1140,14 +1140,14 @@ pm4 | Счёт будет отправлен по электронной поч�
     },
     {
       title: "Kasus: akhiran berubah menurut fungsi",
-      body: "Kata benda punya enam kasus. Akhirannya berubah saat menjadi objek, menunjukkan tempat, kepemilikan, dan sebagainya. Mulailah dengan kasus lokatif untuk 'di'.",
+      body: "Dalam bahasa Indonesia, kata 'Jakarta' tetap sama, entah menjadi subjek, objek, atau tempat. Dalam bahasa Rusia, akhiran kata benda berubah menurut fungsinya dalam kalimat, dan sistem ini disebut kasus. Ada enam kasus, tetapi mulailah dari lokatif untuk 'di': setelah в atau на, akhirannya biasanya menjadi -е, seperti Москва menjadi в Москве dan стол menjadi на столе. Jebakannya, kata berakhiran -ия menjadi -ии, bukan -ие: в Индонезии.",
       examples: `
 Москва → в Москве | Moskva → v Moskve | Moskwa → di Moskwa
 Джакарта → в Джакарте | Dzhakarta → v Dzhakarte | Jakarta → di Jakarta`,
     },
     {
       title: "Tekanan suku kata mengubah bunyi",
-      body: "Tekanan tidak ditulis, tetapi menentukan bunyi. Huruf о tanpa tekanan dibaca seperti 'a'.",
+      body: "Dalam bahasa Indonesia, tekanan kata tidak banyak mengubah bunyi. Dalam bahasa Rusia, setiap kata punya satu suku kata bertekanan yang diucapkan lebih kuat, tetapi letaknya tidak ditulis dalam teks biasa. Tekanan ini mengubah bunyi vokal: о tanpa tekanan dibaca seperti 'a', jadi молоко dibaca malakó dan хорошо dibaca kharashó. Jebakannya, kebiasaan menekan suku kedua dari belakang, padahal бабушка dibaca bábushka dan комната dibaca kómnata.",
       examples: `
 хорошо | kharashó | baik
 молоко | malakó | susu`,

@@ -1125,7 +1125,7 @@ pm4 | La facture vous sera envoyée par e-mail.
   grammar: [
     {
       title: "Dua gender: le dan la",
-      body: "Kata benda maskulin memakai le, feminin memakai la. Sebelum vokal keduanya menjadi l', dan bentuk jamaknya les.",
+      body: "Bahasa Indonesia cukup berkata 'buku' atau 'meja', tetapi dalam bahasa Prancis setiap kata benda punya gender yang ditandai kata sandangnya: le untuk maskulin (le livre), la untuk feminin (la table). Sebelum vokal atau h bisu, keduanya disingkat menjadi l' (l'eau, l'hôpital), dan untuk jamak keduanya menjadi les. Jebakannya, menghafal kata tanpa kata sandangnya, padahal gender tidak bisa ditebak dari arti: hafalkan la voiture, bukan voiture saja.",
       examples: `
 le livre | buku
 la table | meja
@@ -1133,27 +1133,27 @@ l'eau, les amis | air, teman-teman`,
     },
     {
       title: "Kata sifat di belakang kata benda",
-      body: "Seperti bahasa Indonesia, kebanyakan kata sifat diletakkan setelah kata benda. Kata sifat ikut berubah mengikuti gender.",
+      body: "Seperti bahasa Indonesia, kebanyakan kata sifat diletakkan setelah kata benda: un café noir (kopi hitam), une maison blanche (rumah putih). Bedanya, kata sifat ikut gender dan jumlah kata bendanya, biasanya dengan -e untuk feminin dan -s untuk jamak: vert menjadi verte. Beberapa kata sifat pendek seperti petit, grand, dan bon justru di depan: une petite voiture. Jebakannya, lupa menyesuaikannya dengan kata benda feminin: une maison blanc.",
       examples: `
 une maison blanche | sebuah rumah putih
 un café noir | kopi hitam`,
     },
     {
       title: "Konjugasi kata kerja",
-      body: "Akhiran kata kerja berubah menurut subjek. Untungnya, beberapa bentuk diucapkan sama.",
+      body: "Dalam bahasa Indonesia, kata 'bicara' tidak berubah siapa pun pelakunya. Dalam bahasa Prancis, akhiran kata kerja berubah menurut subjek. Untuk kata kerja berakhiran -er seperti parler polanya je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Kabar baiknya, akhiran -e, -es, dan -ent tidak dibaca, jadi parle, parles, dan parlent terdengar sama. Jebakannya, memakai bentuk dasar seperti il manger, padahal yang benar il mange.",
       examples: `
 je parle, tu parles, il parle | saya, kamu, dia berbicara
 nous parlons, vous parlez | kami, kalian berbicara`,
     },
     {
       title: "Negasi ne ... pas",
-      body: "Kalimat negatif mengapit kata kerja dengan ne dan pas. Dalam percakapan santai, ne sering dihilangkan.",
+      body: "Bahasa Indonesia cukup menaruh 'tidak' di depan kata kerja. Bahasa Prancis memakai dua bagian yang mengapit kata kerja: ne sebelum kata kerja dan pas tepat sesudahnya, seperti je ne parle pas français. Sebelum vokal, ne menjadi n': je n'aime pas. Setelah negasi, un, une, du, dan des berubah menjadi de: il n'a pas de voiture. Dalam percakapan santai ne sering dihilangkan. Jebakannya, menaruh pas sebelum kata kerja, seperti je ne pas comprends.",
       examples: `
 Je ne parle pas français. | Saya tidak berbicara bahasa Prancis.`,
     },
     {
       title: "Liaison: huruf akhir yang tiba-tiba dibaca",
-      body: "Huruf akhir yang biasanya diam akan diucapkan jika kata berikutnya diawali vokal.",
+      body: "Banyak huruf di akhir kata Prancis biasanya diam, misalnya s pada les atau x pada deux. Namun jika kata berikutnya dalam frasa yang sama diawali vokal atau h bisu, huruf akhir itu tiba-tiba dibaca dan disambung ke kata berikutnya. Inilah liaison: les amis dibaca lé-za-mi, deux heures dibaca deu-zeur. Perhatikan bahwa s dan x di sini berbunyi z. Jebakannya, membaca liaison di depan konsonan: les livres tetap dibaca lé-livr, tanpa bunyi z.",
       examples: `
 les amis | lé-za-mi | teman-teman`,
     },

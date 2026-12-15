@@ -7,10 +7,11 @@ import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
 import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
 import { Baca } from "@/components/Term";
-import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, checkBuild, checkTyped, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
+import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, checkBuild, checkTyped, gapExercises, LESSON_INTRO, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
 import { kanjiTrack, type Track } from "@/lib/pathTracks";
 import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
-import { fullSentence } from "@/data/grammarDrills/parse";
+import { fullSentence, type Drill } from "@/data/grammarDrills/parse";
+import type { TeachSlide } from "@/data/languageIntro";
 import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
@@ -25,6 +26,7 @@ import { PicImage } from "./PicImage";
 import { WriteExercise } from "./WriteExercise";
 import { DialogReply, DialogRoleplay, DialogView } from "./DialogExercises";
 import { FreeSpeak } from "./FreeSpeak";
+import { TeachScreen } from "./TeachScreen";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
 export const HINTS_PER_LESSON = 3;
@@ -36,7 +38,12 @@ interface Props {
   grammar?: { topics: GrammarPack[]; groups: { key: string; chip: string; ids: string[] }[] };
   /** Pelajaran huruf dan kanji di Jalur: ?u=<id jalur>&l=<nomor>. */
   tracks?: Track[];
+  /** Pelajaran Mengenal bahasa (?u=kenal): penjelasan Ikana lalu tiga soal. */
+  intro?: { slides: TeachSlide[]; drills: Drill[] };
 }
+
+/** ?u= untuk pelajaran Mengenal bahasa. */
+const KENAL = "kenal";
 
 /** Jawaban benar untuk tombol Lewati. */
 function skipAnswer(ex: Exercise) {
@@ -59,7 +66,7 @@ function skipAnswer(ex: Exercise) {
   return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: voiceOf(ex.item) };
 }
 
-type Phase = "learn" | "play" | "done" | "nohearts" | "quit";
+type Phase = "teach" | "learn" | "play" | "done" | "nohearts" | "quit";
 
 /** Paling banyak kartu di layar "kenali dulu" sebelum soal pertama. */
 const LEARN_MAX = 12;
@@ -183,7 +190,7 @@ function LessonAccess(props: Props) {
   );
 }
 
-function LessonScreen({ lang, units, grammar, tracks }: Props) {
+function LessonScreen({ lang, units, grammar, tracks, intro }: Props) {
   const params = useSearchParams();
   const router = useRouter();
   const progress = useProgress();
@@ -205,10 +212,26 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
   const unit = units.find((u) => u.id === unitId) ?? units[0];
   const track = grammar ? undefined : tracks?.find((t) => t.id === unitId);
   const tLesson = track ? (track.lessons.find((l) => l.n === n) ?? track.lessons[0]) : undefined;
-  const def: LessonDef = tLesson
-    ? { n: tLesson.n, key: tLesson.key, title: tLesson.title, about: tLesson.about, icon: "book" }
-    : (lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0]);
+  // Pelajaran pembuka jalur: Mengenal bahasa ini.
+  const kenal = !grammar && !practice && unitId === KENAL && intro ? intro : undefined;
+  const def: LessonDef = kenal
+    ? { n: 1, key: `${KENAL}:1`, title: `Mengenal bahasa ${lang.name}`, about: "", icon: "teach" }
+    : tLesson
+      ? { n: tLesson.n, key: tLesson.key, title: tLesson.title, about: tLesson.about, icon: "book" }
+      : (lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0]);
   const fromPath = params.get("dari") === "jalur";
+  // Penjelasan Ikana sebelum soal: Mengenal bahasa, Pengantar unit, atau topik tata bahasa yang dibuka dari Jalur.
+  const teach = useMemo<TeachSlide[] | null>(() => {
+    if (kenal) return kenal.slides;
+    if (grammar) {
+      if (!fromPath || !gTopic?.body) return null;
+      return [{ kicker: `Tata bahasa ${gTopic.level}`, title: gTopic.title, say: gTopic.body, examples: gTopic.examples.slice(0, 3), mood: "think" }];
+    }
+    if (!track && def.n === LESSON_INTRO) return unit.teach?.length ? unit.teach : null;
+    return null;
+  }, [kenal, grammar, fromPath, gTopic, track, def.n, unit.teach]);
+  // Pelajaran penjelasan (Mengenal bahasa, Pengantar unit): soal ceknya tidak memakai hati, seperti latihan.
+  const gentle = practice || !!kenal || (!track && !grammar && def.n === LESSON_INTRO);
   const allItems = useMemo<Item[]>(() => units.flatMap((u) => [...u.words, ...u.phrases]), [units]);
   const grammarBase = `/bahasa/${lang.slug}/tata-bahasa/`;
   const pathBack = grammar && !fromPath
@@ -264,6 +287,8 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
       const opened = units.filter((u) => Object.keys(getProgress().path[lang.slug] ?? {}).some((k) => k.startsWith(`${u.id}:`)));
       const src = (opened.length ? opened : units.slice(0, 2)).flatMap((u) => [...u.words, ...u.phrases]);
       ex = buildPractice(src, lang.tts, canSpeak);
+    } else if (kenal) {
+      ex = gapExercises(kenal.drills.map((drill, i) => ({ id: `${KENAL}:${i}`, drill })));
     } else if (track && tLesson?.write && track.write) {
       // Huruf: semua huruf paket ditulis lagi dari ingatan; kanji (10 per pelajaran) cukup sebagian.
       ex = buildWriteLesson(tLesson.items, track.write, track.listen ? tLesson.items.length : 2);
@@ -273,7 +298,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     } else ex = buildLesson(unit, def.n, allItems.filter((i) => i.kind === "word"), lang.tts, canSpeak);
     setSlots(ex.map((e) => ({ ex: e, key: ++seq.current })));
     // Latihan tata bahasa sudah punya penjelasan di halaman topiknya; sisanya dikenalkan dulu.
-    const toLearn = grammar || tLesson?.write ? [] : itemsToLearn(ex);
+    const toLearn = grammar || tLesson?.write || teach ? [] : itemsToLearn(ex);
     setLearn(toLearn);
     setTotal(ex.length);
     setIdx(0);
@@ -287,7 +312,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     setSummary(null);
     started.current = Date.now();
     const p = getProgress();
-    setPhase(!practice && !p.relaxed && heartsNow(p).n <= 0 ? "nohearts" : toLearn.length ? "learn" : "play");
+    setPhase(!gentle && !p.relaxed && heartsNow(p).n <= 0 ? "nohearts" : teach ? "teach" : toLearn.length ? "learn" : "play");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [unitId, unit.id, def.n, practice, review, topicId, groupKey]);
 
@@ -366,7 +391,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
         sfx.wrong();
         setStats((s) => ({ ...s, wrong: s.wrong + (slot.retry ? 0 : 1) }));
         // Menulis, bermain peran, dan bicara bebas tidak mengurangi hati: tulisan atau ucapan yang kurang pas cukup diulang.
-        if (!practice && slot.ex.type !== "write" && slot.ex.type !== "roleplay" && slot.ex.type !== "free") {
+        if (!gentle && slot.ex.type !== "write" && slot.ex.type !== "roleplay" && slot.ex.type !== "free") {
           loseHeart();
           window.setTimeout(() => sfx.heart(), 250);
         }
@@ -385,7 +410,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
         }, Math.max(a.ok ? 150 : 350, voiceBusyMs() + 80));
       }
     },
-    [slot, combo, practice, review, lang.slug, lang.tts, hint, grammar, track],
+    [slot, combo, practice, gentle, review, lang.slug, lang.tts, hint, grammar, track],
   );
 
   const check = useCallback(() => {
@@ -401,7 +426,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     setReady(false);
     checker.current = null;
     const p = getProgress();
-    if (!practice && !p.relaxed && heartsNow(p).n <= 0 && ni < slots.length) {
+    if (!gentle && !p.relaxed && heartsNow(p).n <= 0 && ni < slots.length) {
       setPhase("nohearts");
       return;
     }
@@ -410,7 +435,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
       return;
     }
     setIdx(ni);
-  }, [idx, slots.length, practice, finish, stats, hushAnswer]);
+  }, [idx, slots.length, gentle, finish, stats, hushAnswer]);
 
   const autoDone = useCallback(
     (a: Answer | "skip") => {
@@ -454,10 +479,12 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     return () => window.removeEventListener("keydown", key);
   }, [result, next, check, phase, begin]);
 
-  const pct = Math.min(100, Math.round((solved / Math.max(1, total)) * 100));
+  // Sesudah penjelasan Ikana (35% pertama bilah), soal mengisi sisanya.
+  const taught = teach ? 35 : 0;
+  const pct = Math.min(100, Math.round(taught + (solved / Math.max(1, total)) * (100 - taught)));
   const praise = PRAISE[lang.slug];
   // Ekspresi Ikana mengikuti keadaan: benar, salah, combo, memakai petunjuk, dan hati yang menipis.
-  const lowHearts = !relaxed && !practice && hearts.n <= 1;
+  const lowHearts = !relaxed && !gentle && hearts.n <= 1;
   const mood: TuuMood = result
     ? result.ok
       ? combo >= 5
@@ -481,7 +508,23 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
     else router.push(pathBack);
   };
 
-  if (!mounted || !slots.length) return <div className="lesson" aria-busy="true" />;
+  if (!mounted || (!slots.length && phase !== "teach" && phase !== "done")) return <div className="lesson" aria-busy="true" />;
+
+  /* ---------- Penjelasan Ikana sebelum soal ---------- */
+  if (phase === "teach" && teach) {
+    return (
+      <TeachScreen
+        slides={teach}
+        tts={lang.tts}
+        dir={lang.dir}
+        narrow={narrow}
+        share={slots.length ? 0.35 : 1}
+        doneLabel={slots.length ? "Mulai latihan" : "Selesai"}
+        onDone={slots.length ? begin : () => finish(0, 0, 0)}
+        onLeave={leave}
+      />
+    );
+  }
 
   /* ---------- Layar selesai ---------- */
   if (phase === "done" && summary) {
@@ -500,7 +543,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
               ? "Satu hati terisi kembali. Terus latih kata-kata yang sudah kamu pelajari."
               : !summary.passed
                 ? "Tantangan unit lulus dengan akurasi 70%. Ulangi sekali lagi, kamu pasti bisa."
-                : track ? `${def.title}.` : `${def.title}, ${unit.title.toLowerCase()}.`}
+                : track || kenal ? `${def.title}.` : `${def.title}, ${unit.title.toLowerCase()}.`}
           </p>
           {(!practice || grammar) && summary.stars > 0 && (
             <div className="lesson-stars" aria-label={`${summary.stars} dari 3 bintang`}>
@@ -720,7 +763,7 @@ function LessonScreen({ lang, units, grammar, tracks }: Props) {
         >
           {sound ? <Volume2 size={20} /> : <VolumeX size={20} />}
         </button>
-        <span className="lesson-hearts" data-low={!relaxed && !practice && hearts.n <= 1 || undefined} title={relaxed ? "Mode santai: hati tak terbatas" : `${hearts.n} dari ${MAX_HEARTS} hati`}>
+        <span className="lesson-hearts" data-low={!relaxed && !gentle && hearts.n <= 1 || undefined} title={relaxed ? "Mode santai: hati tak terbatas" : `${hearts.n} dari ${MAX_HEARTS} hati`}>
           <Heart size={22} fill="currentColor" aria-hidden />
           {relaxed || practice ? <InfinityIcon size={18} aria-label="Tak terbatas" /> : <span key={hearts.n}>{hearts.n}</span>}
         </span>
