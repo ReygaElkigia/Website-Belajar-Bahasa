@@ -1119,21 +1119,21 @@ pm4 | La factura se enviará por correo electrónico.
   grammar: [
     {
       title: "Dua gender: el dan la",
-      body: "Kata benda maskulin memakai el, feminin memakai la. Biasanya yang berakhiran -o maskulin dan yang berakhiran -a feminin.",
+      body: "Bahasa Indonesia tidak mengenal gender kata benda, tetapi bahasa Spanyol punya dua: maskulin dan feminin. Maskulin memakai el, feminin memakai la, dan jamaknya los dan las. Umumnya kata berakhiran -o maskulin (el libro) dan berakhiran -a feminin (la casa), sedangkan akhiran -dad dan -ción selalu feminin. Jebakannya, ada pengecualian yang sering dipakai, seperti el mapa, el día, dan la mano, jadi hafalkan kata benda bersama artikelnya.",
       examples: `
 el libro | buku
 la casa | rumah`,
     },
     {
       title: "Subjek boleh dihilangkan",
-      body: "Akhiran kata kerja sudah menunjukkan pelakunya, jadi yo, tú, dan lainnya sering tidak diucapkan.",
+      body: "Dalam bahasa Indonesia, 'saya' atau 'kamu' harus disebut agar jelas siapa pelakunya. Dalam bahasa Spanyol, akhiran kata kerja sudah memberi tahu pelakunya: hablo pasti saya, hablas pasti kamu, hablamos pasti kami. Karena itu yo, tú, dan nosotros biasanya dihilangkan, dan hanya dipakai untuk menegaskan atau membedakan. Jebakannya, kata gantinya boleh hilang tetapi akhirannya tidak: dengan atau tanpa yo, bentuknya tetap vivo, bukan vive.",
       examples: `
 (Yo) hablo español. | Saya berbicara bahasa Spanyol.
 ¿Hablas inglés? | Kamu bisa bahasa Inggris?`,
     },
     {
       title: "Dua kata 'adalah': ser dan estar",
-      body: "Ser untuk identitas dan sifat yang tetap. Estar untuk keadaan sementara dan lokasi.",
+      body: "Bahasa Indonesia sering tanpa 'adalah' (saya pelajar, saya lelah), tetapi bahasa Spanyol wajib memilih salah satu dari dua kata kerja. Ser dipakai untuk identitas: pekerjaan, kebangsaan, asal, dan sifat dasar, seperti soy estudiante atau es de Chile. Estar dipakai untuk keadaan saat ini dan letak: estoy cansado, estoy en Madrid. Jebakannya, letak tempat selalu memakai estar meskipun tidak pernah berubah, jadi Barcelona está en Cataluña, bukan es.",
       examples: `
 Soy estudiante. | Saya pelajar.
 Estoy cansado. | Saya (sedang) lelah.
@@ -1141,7 +1141,7 @@ Estoy en Madrid. | Saya (sedang) di Madrid.`,
     },
     {
       title: "Konjugasi kata kerja",
-      body: "Akhiran kata kerja berubah sesuai subjek. Polanya teratur untuk sebagian besar kata kerja.",
+      body: "Dalam bahasa Indonesia, 'bicara' sama untuk semua pelaku; dalam bahasa Spanyol akhirannya berubah. Kata kerja dibagi tiga kelompok menurut akhirannya: -ar, -er, dan -ir. Untuk hablar polanya hablo, hablas, habla, hablamos, hablan. Kelompok -er memakai vokal e: como, comes, come, comemos, comen, dan kelompok -ir hampir sama, kecuali vivimos. Jebakannya, memakai infinitif sebagai kata kerja utama, seperti yo comer, padahal yang benar yo como.",
       examples: `
 hablo, hablas, habla | saya, kamu, dia berbicara
 hablamos, hablan | kami, mereka berbicara`,

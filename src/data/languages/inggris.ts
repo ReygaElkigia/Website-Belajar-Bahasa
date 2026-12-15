@@ -1126,14 +1126,14 @@ pm4 | The invoice will be sent by email.
   grammar: [
     {
       title: "Urutan kata sama: subjek, predikat, objek",
-      body: "Kalimat dasar bahasa Inggris tersusun seperti bahasa Indonesia. Anda bisa langsung menyusun kalimat sederhana.",
+      body: "Kabar baiknya, kalimat dasar bahasa Inggris tersusun seperti bahasa Indonesia: subjek, kata kerja, lalu objek. I eat rice sama urutannya dengan 'Saya makan nasi', dan keterangan waktu biasanya di akhir: We watch TV in the evening. Bedanya ada pada kata sifat, yang justru diletakkan sebelum kata benda: a new phone, bukan a phone new. Jebakannya, pemula sering menambah is di depan kata kerja biasa, seperti She is cook rice.",
       examples: `
 I eat rice. | Saya makan nasi.
 She reads a book. | Dia membaca buku.`,
     },
     {
       title: "Kata kerja berubah menurut waktu",
-      body: "Bahasa Indonesia memakai kata keterangan seperti 'sudah' atau 'akan'. Bahasa Inggris mengubah bentuk kata kerjanya (tense).",
+      body: "Bahasa Indonesia menunjukkan waktu dengan kata seperti 'sudah', 'kemarin', atau 'akan', sementara kata kerjanya tetap. Bahasa Inggris mengubah kata kerjanya sendiri (tense): eat untuk kebiasaan dan masa kini, ate untuk masa lalu, will eat untuk masa depan. Kata kerja beraturan cukup ditambah -ed (watched, lived), tetapi yang tak beraturan seperti ate perlu dihafal. Jebakannya, menulis I eat rice yesterday karena merasa kata yesterday sudah cukup.",
       examples: `
 I eat. | Saya makan.
 I ate. | Saya (sudah) makan.
@@ -1141,7 +1141,7 @@ I will eat. | Saya akan makan.`,
     },
     {
       title: "'To be' wajib ada",
-      body: "Kalimat tanpa kata kerja tetap butuh am, is, atau are. Dalam bahasa Indonesia kata 'adalah' sering boleh dihilangkan, dalam bahasa Inggris tidak.",
+      body: "Dalam bahasa Indonesia, 'Saya pelajar' atau 'Makanannya enak' sudah lengkap tanpa kata kerja. Bahasa Inggris tidak mengizinkan itu: kalimat tanpa kata kerja biasa harus diisi to be. Pakai am untuk I, is untuk he, she, it, dan satu orang atau benda, serta are untuk you, we, dan they. Untuk bertanya, cukup pindahkan to be ke depan: Is your father a doctor? Jebakannya, menghilangkan to be seperti The food delicious atau They at home.",
       examples: `
 I am a student. | Saya pelajar.
 She is a teacher. | Dia guru.
@@ -1149,14 +1149,14 @@ They are my friends. | Mereka teman saya.`,
     },
     {
       title: "Artikel a, an, dan the",
-      body: "A dan an berarti 'sebuah/seorang' untuk hal yang baru disebut. The untuk hal yang sudah diketahui. An dipakai sebelum bunyi vokal.",
+      body: "Bahasa Indonesia sering tidak memakai kata sandang, tetapi bahasa Inggris hampir selalu butuh artikel di depan kata benda tunggal yang bisa dihitung. A atau an berarti 'sebuah' atau 'seorang' untuk hal yang baru disebut, sedangkan the untuk hal yang sudah jelas. Pilihan a atau an ditentukan bunyi, bukan huruf: an apple, an hour, tetapi a university. Jebakannya, melupakan artikel untuk profesi: She is teacher, seharusnya She is a teacher.",
       examples: `
 a book, an apple | sebuah buku, sebuah apel
 the book on the table | buku (itu) di atas meja`,
     },
     {
       title: "Akhiran -s untuk dia",
-      body: "Pada masa kini, kata kerja untuk he, she, dan it mendapat akhiran -s.",
+      body: "Bahasa Indonesia memakai 'bekerja' untuk siapa saja. Dalam bahasa Inggris masa kini (present simple), kata kerja untuk he, she, it, atau satu orang atau benda seperti my father mendapat akhiran -s: I work, she works. Kata berakhiran -ch, -sh, -s, -x, atau -o mendapat -es (watches), konsonan + y menjadi -ies (studies), dan have menjadi has. Jebakannya, lupa -s karena bahasa Indonesia tidak membedakannya: My brother study English.",
       examples: `
 I work. She works. | Saya bekerja. Dia bekerja.`,
     },

@@ -1163,27 +1163,27 @@ pm4 | बिल ईमेल से भेजा जाएगा। | bil īmel 
   grammar: [
     {
       title: "Kata kerja di akhir kalimat",
-      body: "Urutan dasarnya subjek, objek, kata kerja. Kata kerja bantu है / हूँ / हैं (adalah) selalu di ujung.",
+      body: "Bahasa Indonesia memakai urutan subjek, kata kerja, objek: saya makan nasi. Bahasa Hindi menaruh kata kerja di akhir, jadi urutannya subjek, objek, kata kerja: मैं चावल खाता हूँ (maiṃ chāval khātā hūṃ), harfiahnya 'saya nasi makan'. Kata kerja bantu yang berarti 'adalah' menutup kalimat dan ikut subjek: मैं हूँ, वह है, हम हैं. Jebakannya, menaruh objek setelah kata kerja seperti bahasa Indonesia, misalnya मैं पीता चाय हूँ.",
       examples: `
 मैं चावल खाता हूँ। | maiṃ chāval khātā hūṃ. | Saya makan nasi.`,
     },
     {
       title: "Postposisi, bukan preposisi",
-      body: "Kata depan seperti 'di' dan 'dari' diletakkan setelah kata benda.",
+      body: "Dalam bahasa Indonesia, kata depan seperti 'di' dan 'dari' diletakkan sebelum kata benda. Bahasa Hindi membaliknya: kata ini diletakkan sesudah kata benda, sehingga disebut postposisi. घर में (ghar meṃ) berarti di rumah, harfiahnya 'rumah di', dan भारत से (Bhārat se) berarti dari India. Yang paling sering: में (di dalam), पर (di atas), से (dari), dan तक (sampai). Jebakannya, menaruh में sebelum kata benda seperti 'di' dalam bahasa Indonesia.",
       examples: `
 घर में | ghar meṃ | di rumah (harfiah: rumah di)
 भारत से | Bhārat se | dari India`,
     },
     {
       title: "Gender memengaruhi kata kerja",
-      body: "Bentuk kata kerja dan kata sifat mengikuti gender pembicara atau subjek. Pria memakai akhiran -ā, wanita memakai -ī.",
+      body: "Dalam bahasa Indonesia, 'saya makan' sama untuk pria dan wanita. Dalam bahasa Hindi, kata kerja ikut gender subjeknya. Untuk maskulin tunggal akhirannya -ā (राम जाता है), untuk feminin -ī (सीता बोलती है), dan untuk maskulin jamak -e (लड़के खेलते हैं). Dengan मैं, yang menentukan adalah jenis kelamin pembicara sendiri. Jebakannya, pelajar wanita meniru contoh untuk pria dan berkata मैं खाता हूँ, padahal seharusnya मैं खाती हूँ.",
       examples: `
 मैं खाता हूँ। | maiṃ khātā hūṃ. | Saya makan. (pria)
 मैं खाती हूँ। | maiṃ khātī hūṃ. | Saya makan. (wanita)`,
     },
     {
       title: "Kata serapan yang sama",
-      body: "Bahasa Indonesia dan Hindi sama-sama menyerap dari bahasa Sanskerta. Manfaatkan kemiripan ini untuk menghafal lebih cepat.",
+      body: "Bahasa Indonesia dan Hindi sama-sama menyerap banyak kata dari bahasa Sanskerta, jadi Anda sudah mengenal sebagian kosakata Hindi tanpa sadar. भाषा (bhāshā) berarti bahasa, गुरु (guru) berarti guru, पुस्तक (pustak) berarti buku, seperti 'pustaka', dan समुद्र (samudra) berarti laut. Manfaatkan kemiripan ini untuk menghafal lebih cepat. Jebakannya, arti kata serapan bisa bergeser: देश (desh) berarti negara, bukan desa.",
       examples: `
 भाषा | bhāshā | bahasa
 गुरु | guru | guru

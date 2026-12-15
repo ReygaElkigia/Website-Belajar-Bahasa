@@ -112,7 +112,7 @@ const loading = new Map<string, Promise<Clip | null>>();
 const ready = new Map<string, Clip>();
 const lastPick: Partial<Record<MaoLine, number>> = {};
 
-let speaking: { start: number; end: number; env: Float32Array } | null = null;
+let speaking: { start: number; end: number; env: Float32Array; silent?: boolean } | null = null;
 let current: { stop: (at: number) => void } | null = null;
 
 /** Amplop buka mulut 0..1 per bingkai, dari kerasnya (RMS) rekaman. */
@@ -197,9 +197,34 @@ export function mouthLevel() {
   return a + (b - a) * (f - i);
 }
 
+/**
+ * Gerak mulut tanpa suara selama ms: Ikana "menjelaskan" sambil teks
+ * penjelasannya muncul. Tidak memotong rekaman yang sedang berbunyi; berhenti
+ * sendiri begitu pelafalan contoh dimulai.
+ */
+export function maoMouth(ms: number) {
+  const now = performance.now();
+  if (current || ms <= 0) return;
+  const n = Math.ceil(ms / 1000 / FRAME);
+  const env = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i * FRAME;
+    // Suku kata sekitar 4–5 per detik, dengan jeda kecil seperti orang berbicara.
+    const syl = Math.max(0, Math.sin(t * Math.PI * 2 * 4.4));
+    const breath = Math.sin(t * Math.PI * 2 * 0.45) > -0.75 ? 1 : 0.15;
+    env[i] = Math.min(1, syl * (0.35 + 0.25 * Math.abs(Math.sin(t * 2.3))) * breath);
+  }
+  speaking = { start: now, end: now + ms, env, silent: true };
+}
+
+/** Hentikan gerak mulut tanpa suara (mis. saat slide berganti). */
+export function maoMouthStop() {
+  if (speaking?.silent) speaking = null;
+}
+
 /** Sisa waktu (ms) Ikana masih berbicara; 0 bila diam. */
 export function voiceBusyMs() {
-  return speaking ? Math.max(0, speaking.end - performance.now()) : 0;
+  return speaking && !speaking.silent ? Math.max(0, speaking.end - performance.now()) : 0;
 }
 
 function play(b: Bus, clip: Clip, delay: number) {

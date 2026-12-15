@@ -1,6 +1,7 @@
 /**
  * Penyusun pelajaran jalur belajar. Setiap unit dipecah menjadi pelajaran
- * singkat: satu pelajaran "Kata baru" untuk setiap lima kata, diselingi
+ * singkat: Pengantar (Ikana menjelaskan tujuan dan tata bahasa unit), lalu
+ * satu pelajaran "Kata baru" untuk setiap lima kata, diselingi
  * latihan kalimat (Lengkapi kalimat, Pakai kata) setiap dua pelajaran kata,
  * lalu Frasa dan Tantangan unit. Setiap pelajaran berisi sekitar sepuluh
  * latihan beragam yang dibuat dari kosakata, frasa, tata bahasa, dan dialog
@@ -10,6 +11,7 @@
 import { concepts, phraseConcepts } from "@/data/curriculum";
 import { EXTRA_PHRASES_PER_UNIT, FREE_UNITS, LESSON_DIALOG, LESSON_FREE, LESSON_PHRASES_2, SPEAKING_UNITS } from "@/data/speaking/units";
 import type { Drill, DrillOpt } from "@/data/grammarDrills/parse";
+import type { TeachSlide } from "@/data/languageIntro";
 
 export interface Item {
   id: string;
@@ -45,6 +47,10 @@ export interface UnitPack {
   free?: FreePack[];
   /** Soal isian tata bahasa dari topik unit ini (id = <topik>:<nomor>). */
   drills?: { id: string; drill: Drill }[];
+  /** Slide penjelasan Ikana untuk pelajaran Pengantar (tujuan unit dan tata bahasanya). */
+  teach?: TeachSlide[];
+  /** Unit tanpa aturan baru: soal ulasan aturan unit sebelumnya untuk Pengantar. */
+  review?: { id: string; drill: Drill }[];
 }
 
 /** Satu pertanyaan Bicara bebas: pertanyaan, contoh jawaban, dan kata kunci penilai. */
@@ -108,6 +114,8 @@ export interface GrammarPack {
   level: string;
   drills: Drill[];
   examples: { text: string; roman?: string; meaning: string }[];
+  /** Penjelasan topik, ditampilkan Ikana sebelum soal bila dibuka dari Jalur. */
+  body?: string;
 }
 
 export interface LessonDef {
@@ -115,8 +123,11 @@ export interface LessonDef {
   key: string;
   title: string;
   about: string;
-  icon: "book" | "chat" | "talk" | "free" | "trophy" | "puzzle";
+  icon: "book" | "chat" | "talk" | "free" | "trophy" | "puzzle" | "teach";
 }
+
+/** Pelajaran Pengantar di awal setiap unit: Ikana menjelaskan tujuan dan tata bahasa unit, lalu soal singkat. */
+export const LESSON_INTRO = 0;
 
 /** Jumlah kata baru per pelajaran. */
 export const WORDS_PER_LESSON = 5;
@@ -141,7 +152,7 @@ export function useLessonIndex(n: number) {
 
 /**
  * Pelajaran satu unit, berurutan. Nomor pelajaran (n) dan kuncinya tetap:
- * 1 dan 2 untuk sepuluh kata pertama, 3 Frasa, 4 Tantangan; kata tambahan
+ * 0 Pengantar (penjelasan Ikana), 1 dan 2 untuk sepuluh kata pertama, 3 Frasa, 4 Tantangan; kata tambahan
  * mendapat n = 5, 6, ... dan disisipkan sebelum Frasa. Setiap dua pelajaran
  * kata (bila masih ada kata berikutnya) disela latihan kalimat n = 50, 51, ...
  * agar jalur tidak berisi "Kata baru" terus. Progres lama tetap cocok.
@@ -170,6 +181,7 @@ export function lessonDefs(unit: string): LessonDef[] {
     }
   });
   return [
+    { n: LESSON_INTRO, key: `${unit}:${LESSON_INTRO}`, title: "Pengantar", about: "Ikana menjelaskan tujuan unit dan aturan tata bahasanya.", icon: "teach" },
     ...words,
     { n: 3, key: `${unit}:3`, title: splitPhrases(unit) ? "Frasa I" : "Frasa", about: "Susun kalimat dan dengarkan frasa unit.", icon: "chat" },
     ...(splitPhrases(unit)
@@ -1121,7 +1133,12 @@ function dictation(p: Item, locale: string, pool: Item[]): Exercise | null {
 
 /** Soal isian tata bahasa dari topik unit ini, acak. */
 function unitGaps(unit: UnitPack, n: number): Exercise[] {
-  return sample(unit.drills ?? [], n).map(({ id, drill }) => ({ type: "gap" as const, id, drill, options: shuffle([drill.answer, ...drill.wrong]) }));
+  return gapExercises(sample(unit.drills ?? [], n));
+}
+
+/** Soal isian/pilih kalimat dari daftar soal tata bahasa, urutan tetap. */
+export function gapExercises(drills: { id: string; drill: Drill }[]): Exercise[] {
+  return drills.map(({ id, drill }) => ({ type: "gap" as const, id, drill, options: shuffle([drill.answer, ...drill.wrong]) }));
 }
 
 /** Pilih balasan untuk satu baris dialog unit (bukan baris pertama). */
@@ -1179,6 +1196,20 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   const pool = allWords.length >= 4 ? allWords : words;
   setNouns(pool);
   const wi = wordLessonIndex(n);
+
+  // Pengantar: setelah penjelasan Ikana, tiga soal tata bahasa unit untuk cek pemahaman.
+  if (n === LESSON_INTRO) {
+    const per = new Map<string, { id: string; drill: Drill }[]>();
+    for (const d of unit.drills?.length ? unit.drills : (unit.review ?? [])) {
+      const t = d.id.slice(0, d.id.lastIndexOf(":"));
+      per.set(t, [...(per.get(t) ?? []), d]);
+    }
+    // Soal dibagi rata dari setiap topik unit.
+    const groups = [...per.values()].map((g) => shuffle(g));
+    const picked: { id: string; drill: Drill }[] = [];
+    for (let i = 0; picked.length < 3 && groups.some((g) => g[i]); i++) for (const g of groups) if (g[i] && picked.length < 3) picked.push(g[i]);
+    return gapExercises(picked);
+  }
 
   if (wi >= 0) {
     // Unit lama berisi 10 kata: pelajaran 1 dan 2 masing-masing lima kata, seperti sebelumnya.

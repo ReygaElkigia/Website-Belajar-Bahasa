@@ -1119,28 +1119,28 @@ pm4 | La fattura le sarà inviata per email.
   grammar: [
     {
       title: "Dua gender dari akhiran",
-      body: "Kata yang berakhiran -o umumnya maskulin (il), yang berakhiran -a umumnya feminin (la).",
+      body: "Bahasa Indonesia tidak punya gender kata benda, tetapi bahasa Italia membaginya menjadi maskulin dan feminin. Untungnya, akhiran kata sering memberi petunjuk: berakhiran -o umumnya maskulin dengan artikel il (il libro), berakhiran -a umumnya feminin dengan artikel la (la casa). Artikel tak tentunya un dan una. Kata berakhiran -e bisa keduanya, jadi perlu dihafal. Jebakannya, lupa bahwa kata sifat juga ikut gender: la pizza è buona, bukan buono.",
       examples: `
 il libro | buku
 la casa | rumah`,
     },
     {
       title: "Jamak dengan mengganti vokal akhir",
-      body: "Tidak ada pengulangan kata seperti 'buku-buku'. Vokal terakhir diganti: -o menjadi -i, -a menjadi -e.",
+      body: "Bahasa Indonesia membuat jamak dengan mengulang kata (buku-buku) atau cukup dengan angka (dua buku). Bahasa Italia mengganti vokal terakhirnya: maskulin -o menjadi -i (libro, libri) dan feminin -a menjadi -e (casa, case). Kata sifat ikut berubah dengan pola yang sama: le ragazze italiane. Setelah angka pun bentuk jamak tetap wajib: tre banane. Jebakannya, menambah -s seperti bahasa Inggris atau Spanyol, padahal yang benar piatti, bukan piattos.",
       examples: `
 libro → libri | buku → buku-buku
 casa → case | rumah → rumah-rumah`,
     },
     {
       title: "Konjugasi dan subjek yang dihilangkan",
-      body: "Akhiran kata kerja sudah menunjukkan pelakunya, jadi io, tu, dan lainnya biasanya tidak diucapkan.",
+      body: "Dalam bahasa Indonesia, pelaku harus disebut karena kata kerjanya tidak berubah. Dalam bahasa Italia, akhiran kata kerja sudah menunjukkan pelakunya, jadi io, tu, dan noi biasanya dihilangkan. Untuk kata kerja -are polanya parlo (saya), parli (kamu), parla (dia), parliamo (kami), parlate (kalian), parlano (mereka). Jebakannya, memakai bentuk dasar atau bentuk dia untuk diri sendiri, seperti io leggere atau io legge, padahal yang benar leggo.",
       examples: `
 parlo, parli, parla | saya, kamu, dia berbicara
 Parlo italiano. | Saya berbicara bahasa Italia.`,
     },
     {
       title: "Tu dan Lei",
-      body: "Pakai tu untuk teman dan keluarga. Pakai Lei, yang secara tata bahasa adalah kata ganti orang ketiga, untuk orang asing dan situasi resmi.",
+      body: "Seperti bahasa Indonesia yang membedakan 'kamu' dan 'Anda', bahasa Italia memakai tu untuk teman, keluarga, dan anak-anak, serta Lei untuk orang asing, orang yang lebih tua, dan situasi resmi. Uniknya, Lei memakai bentuk kata kerja orang ketiga, sama dengan 'dia': come stai? kepada teman, come sta? kepada orang yang dihormati. Jebakannya, sudah memilih Lei tetapi kata kerjanya masih bentuk tu, misalnya Signora, come stai?",
       examples: `
 Come stai? | Apa kabarmu? (akrab)
 Come sta? | Apa kabar Anda? (formal)`,

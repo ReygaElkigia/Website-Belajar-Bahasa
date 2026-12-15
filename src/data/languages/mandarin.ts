@@ -1134,26 +1134,26 @@ pm4 | 发票会通过电子邮件发送。 | fāpiào huì tōngguò diànzǐ y�
   grammar: [
     {
       title: "Urutan kata seperti bahasa Indonesia",
-      body: "Subjek, kata kerja, lalu objek. Anda bisa menerjemahkan kalimat sederhana kata demi kata.",
+      body: "Kabar baiknya, urutan dasar bahasa Mandarin sama dengan bahasa Indonesia: subjek, kata kerja, lalu objek. 我吃米饭 berarti 'saya makan nasi', kata demi kata. Tempat tujuan langsung mengikuti kata kerja tanpa kata 'ke': 去学校. Dengan 教, orangnya disebut dulu, baru pelajarannya: 老师教我们中文. Jebakannya, terbawa pola bahasa lain lalu menaruh objek sebelum kata kerja, seperti 我米饭吃, padahal yang benar tetap 我吃米饭.",
       examples: `
 我吃米饭。 | wǒ chī mǐfàn. | Saya makan nasi.`,
     },
     {
       title: "Kata kerja tidak berubah",
-      body: "Tidak ada konjugasi. Waktu ditunjukkan dengan kata keterangan (昨天 kemarin, 明天 besok) atau partikel 了 (le) untuk tindakan yang sudah selesai.",
+      body: "Seperti bahasa Indonesia, kata kerja Mandarin tidak pernah berubah bentuk, siapa pun pelakunya dan kapan pun kejadiannya. Waktu ditunjukkan dengan keterangan seperti 昨天 (kemarin), 明天 (besok), atau 每天 (setiap hari), yang diletakkan sebelum kata kerja. Partikel 了 (le) menandai tindakan yang sudah selesai: 我昨天吃了米饭. Jebakannya, memakai 了 untuk kebiasaan atau rencana, seperti 我明天买了, padahal 了 hanya untuk yang sudah terjadi.",
       examples: `
 我昨天吃了米饭。 | wǒ zuótiān chī le mǐfàn. | Kemarin saya makan nasi.`,
     },
     {
       title: "Pertanyaan ya/tidak dengan 吗",
-      body: "Tambahkan 吗 (ma) di akhir kalimat pernyataan.",
+      body: "Bahasa Indonesia sering membuka pertanyaan dengan 'apakah'. Bahasa Mandarin cukup menambah 吗 (ma) di akhir kalimat pernyataan, tanpa mengubah urutan kata: 你是学生 menjadi 你是学生吗. Jawabannya biasanya mengulang kata kerja: 是 atau 不是, 有 atau 没有. Jebakannya, menaruh 吗 di depan seperti 'apakah', atau memakainya bersama kata tanya lain seperti 什么 dan 几, padahal kalimat itu sudah berupa pertanyaan.",
       examples: `
 你是学生。 | nǐ shì xuéshēng. | Kamu pelajar.
 你是学生吗？ | nǐ shì xuéshēng ma? | Apakah kamu pelajar?`,
     },
     {
       title: "Kata penggolong",
-      body: "Seperti 'seorang', 'sebuah', 'segelas' dalam bahasa Indonesia. 个 (ge) adalah penggolong umum yang paling sering dipakai.",
+      body: "Seperti 'seorang', 'sebuah', atau 'segelas' dalam bahasa Indonesia, bahasa Mandarin memakai penggolong di antara angka dan benda. Polanya angka + penggolong + benda: 一本书, 一杯水. 个 (ge) adalah penggolong umum, 本 untuk buku, 张 untuk benda tipis seperti tiket, 只 untuk hewan kecil, dan 杯 untuk minuman segelas. Jebakannya, penggolong di sini wajib: 我有一哥哥 salah, yang benar 我有一个哥哥.",
       examples: `
 一个人 | yí ge rén | seorang
 一本书 | yì běn shū | sebuah buku

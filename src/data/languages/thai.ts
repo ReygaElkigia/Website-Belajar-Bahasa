@@ -1132,27 +1132,27 @@ pm4 | เราจะส่งใบแจ้งหนี้ทางอีเ�
   grammar: [
     {
       title: "Urutan kata seperti bahasa Indonesia",
-      body: "Subjek, kata kerja, objek. Kata sifat diletakkan setelah kata benda, persis seperti bahasa Indonesia.",
+      body: "Kabar baik: urutan kata bahasa Thai sangat mirip bahasa Indonesia. Polanya subjek, kata kerja, lalu objek, seperti ฉันกินข้าว (chan kin khao, saya makan nasi). Kata sifat diletakkan setelah kata bendanya tanpa kata penghubung: บ้านใหญ่ (ban yai, rumah besar). Pemilik datang paling akhir: เพื่อนใหม่ของฉัน, teman baru saya. Jebakannya, terbawa urutan bahasa Inggris dan menaruh kata sifat di depan, seperti ใหญ่บ้าน.",
       examples: `
 ฉันกินข้าว | chan kin khao | Saya makan nasi.
 บ้านใหญ่ | ban yai | rumah besar`,
     },
     {
       title: "Partikel sopan ครับ dan ค่ะ",
-      body: "Akhiri kalimat dengan ครับ (khrap) jika Anda pria atau ค่ะ (kha) jika Anda wanita. Tanpa partikel ini, ucapan terdengar kurang sopan.",
+      body: "Bahasa Indonesia bersopan santun lewat kata seperti 'Anda' atau 'Bapak'. Bahasa Thai menambahkan partikel di akhir kalimat, dan pilihannya bergantung pada jenis kelamin pembicara, bukan lawan bicara. Pria memakai ครับ (khrap) untuk pernyataan dan pertanyaan. Wanita memakai ค่ะ (kha, nada turun) untuk pernyataan dan คะ (kha, nada tinggi) untuk pertanyaan. Jebakannya, pria ikut memakai ค่ะ karena sering mendengarnya dari penutur wanita.",
       examples: `
 สวัสดีครับ | sawatdi khrap | Halo (penutur pria)
 ขอบคุณค่ะ | khop khun kha | Terima kasih (penutur wanita)`,
     },
     {
       title: "Pertanyaan dengan ไหม",
-      body: "Tambahkan ไหม (mai) di akhir kalimat untuk pertanyaan ya/tidak.",
+      body: "Bahasa Indonesia bisa bertanya cukup dengan nada naik atau kata 'apakah'. Bahasa Thai menambahkan ไหม (mai) di akhir kalimat untuk pertanyaan ya atau tidak: คุณหิวไหม (khun hiu mai), kamu lapar? Kata ini selalu paling akhir, juga setelah ได้: คุณพูดภาษาไทยได้ไหม. Untuk menjawab, ulangi kata kerjanya: หิว (ya, lapar) atau ไม่หิว (tidak lapar). Jebakannya, tertukar dengan ไม่ yang berarti tidak: ไหม bernada naik, ไม่ bernada turun.",
       examples: `
 คุณหิวไหม | khun hiu mai? | Kamu lapar?`,
     },
     {
       title: "Nada mengubah arti",
-      body: "ใกล้ (klai, nada turun) berarti dekat, sedangkan ไกล (klai, nada tengah) berarti jauh. Dengarkan contoh suara dan tirukan naik-turunnya.",
+      body: "Dalam bahasa Indonesia, nada suara hanya menambah emosi. Dalam bahasa Thai, nada adalah bagian dari kata itu sendiri, dan ada lima nada: tengah, rendah, turun, tinggi, dan naik. Kata yang romanisasinya sama bisa berbeda arti: ใกล้ (klai, nada turun) berarti dekat, sedangkan ไกล (klai, nada tengah) berarti jauh. Jebakannya, membaca semua kata dengan nada datar seperti bahasa Indonesia, sehingga 'dekat' terdengar seperti 'jauh'.",
       examples: `
 ใกล้ | klai (turun) | dekat
 ไกล | klai (tengah) | jauh`,

@@ -1163,28 +1163,28 @@ pm4 | سيتم إرسال الفاتورة عبر البريد الإلكترو�
   grammar: [
     {
       title: "Kalimat tanpa 'adalah'",
-      body: "Seperti bahasa Indonesia, kalimat nominal di masa kini tidak butuh kata kerja 'adalah'.",
+      body: "Kabar baiknya, seperti bahasa Indonesia, kalimat nominal bahasa Arab di masa kini tidak memakai kata 'adalah'. Cukup susun subjek lalu predikat: أنا طالب (saya pelajar). Biasanya subjeknya tentu dengan ال, sedangkan predikatnya tak tentu tanpa ال: البيت كبير berarti 'rumah itu besar'. Jebakannya, memberi ال pada predikat, sebab البيت الكبير hanya frasa 'rumah besar itu', bukan kalimat. Jangan pula menambah يكون sebagai 'adalah'.",
       examples: `
 أنا طالب. | anā ṭālib. | Saya pelajar.
 البيت كبير. | al-baytu kabīr. | Rumah itu besar.`,
     },
     {
       title: "Maskulin dan feminin",
-      body: "Kata benda dan kata sifat punya gender. Bentuk feminin sering berakhiran ة (tāʾ marbūṭa).",
+      body: "Bahasa Indonesia tidak membedakan gender kata, tetapi dalam bahasa Arab setiap kata benda dan kata sifat bergender maskulin atau feminin. Bentuk feminin umumnya ditandai akhiran ة (tāʾ marbūṭa): طالب menjadi طالبة, معلم menjadi معلمة. Kata sifat harus mengikuti gender kata benda yang diterangkannya: السيارة صغيرة. Jebakannya, ada kata feminin tanpa ة, seperti شمس (matahari), sehingga kata sifatnya tetap feminin: الشمس حارة.",
       examples: `
 طالب / طالبة | ṭālib / ṭāliba | pelajar laki-laki / perempuan
 معلم / معلمة | muʿallim / muʿallima | guru laki-laki / perempuan`,
     },
     {
       title: "Kata sandang ال",
-      body: "Awalan ال (al-) berarti kata benda itu sudah tentu, seperti 'itu' atau 'the'.",
+      body: "Awalan ال (al-) menjadikan kata benda tentu, mirip 'itu' dalam bahasa Indonesia atau the dalam bahasa Inggris: بيت adalah 'sebuah rumah', البيت adalah 'rumah itu'. Benda yang baru disebut pertama kali tanpa ال, lalu memakainya saat disebut lagi. Kata sifat untuk kata benda ber-ال juga memakai ال: البيت الكبير. Jebakannya, benda yang dibicarakan secara umum justru memakai ال, berbeda dengan bahasa Indonesia: أحب الشاي berarti 'saya suka teh'.",
       examples: `
 بيت | bayt | sebuah rumah
 البيت | al-bayt | rumah itu`,
     },
     {
       title: "Akar tiga huruf",
-      body: "Sebagian besar kata dibangun dari akar tiga konsonan. Mengenali akar membantu menebak arti kata baru.",
+      body: "Sebagian besar kata Arab dibangun dari akar tiga konsonan yang membawa makna dasar, lalu dituang ke dalam pola. Akar ك ت ب berkaitan dengan menulis: كتب (ia menulis), كاتب (penulis), مكتب (kantor). Pola فاعل menunjukkan pelaku, sedangkan pola مفعل sering menunjukkan tempat, seperti مسجد dari akar س ج د (sujud). Jebakannya, salah memilih pola: لاعب berarti pemain, sedangkan tempat bermain adalah ملعب.",
       examples: `
 كتب | kataba | ia menulis
 كتاب | kitāb | buku (kitab)
