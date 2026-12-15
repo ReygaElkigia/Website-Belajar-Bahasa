@@ -402,6 +402,11 @@ function buildExercise(item: Item, dir: "to-id" | "to-target", locale: string, p
 
 /* ---------- Latihan kalimat: lengkapi, dengar dan susun, tata bahasa, balasan ---------- */
 
+/** Bahasa dengan soal isian yang diperbanyak: kalimat dialog ikut jadi sumber, isian kata tugas, soal lebih banyak per pelajaran. */
+const RICH_CLOZE = /^(ja|zh)/;
+/** Awal teks berupa tanda baca: kata sebelumnya ada di akhir kalimat atau anak kalimat. */
+const PUNCT_START = /^[\s。．.!！?？,，、;；:：…]/u;
+
 /** Bahasa yang katanya menempel pada partikel atau tanpa spasi: cari sebagai potongan teks. */
 const SUBSTRING_LANG = /^(ja|zh|th|ko)/;
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, (c) => `\\${c}`);
@@ -427,6 +432,12 @@ const JA_SHAPES: ((w: string) => string | null)[] = [
   (w) => w.match(/^\p{Script=Han}+/u)?.[0] ?? null,
 ];
 const JA_INFLECTS = new Set(["verba", "adjektiva"]);
+
+/** Potongan kata beserta posisinya (Intl.Segmenter), kosong bila peramban tidak mendukung. */
+function segments(text: string, locale: string): { segment: string; index: number }[] {
+  const Seg = (Intl as unknown as { Segmenter?: new (l: string, o: { granularity: "word" }) => { segment(s: string): Iterable<{ segment: string; index: number }> } }).Segmenter;
+  return Seg ? [...new Seg(locale, { granularity: "word" }).segment(text)] : [];
+}
 
 /**
  * Kata Jepang di kalimat, hanya bila awal dan akhirnya tepat di batas kata
@@ -457,9 +468,17 @@ function findWord(text: string, w: Item, locale: string): { at: number; text: st
   for (const f of forms) {
     if (!f) continue;
     if (SUBSTRING_LANG.test(locale)) {
-      if ([...f].length < 2) continue;
-      const at = text.indexOf(f);
-      if (at >= 0) return { at, text: f };
+      if ([...f].length < 2) {
+        // Mandarin: 水 di 请给我一杯/水 diterima, tetapi tidak di dalam kata lain (水 di 水果).
+        const tok = /^zh/.test(locale) ? segments(text, locale).find((p) => p.segment === f) : undefined;
+        if (tok) return { at: tok.index, text: f };
+        continue;
+      }
+      // Mandarin: tolak potongan di dalam kata yang lebih panjang (学生 di 大学生); kata yang
+      // dipecah pemecah kata (印度/尼西亚) tetap diterima.
+      const toks = /^zh/.test(locale) ? segments(text, locale) : [];
+      for (let at = text.indexOf(f); at >= 0; at = text.indexOf(f, at + 1))
+        if (!toks.some((t) => t.index <= at && at + f.length <= t.index + t.segment.length && t.segment.length > f.length)) return { at, text: f };
     } else {
       const m = new RegExp(`(^|[^\\p{L}\\p{M}])(${escapeRe(f)})(?=$|[^\\p{L}\\p{M}])`, "iu").exec(text);
       if (m) return { at: m.index + m[1].length, text: m[2] };
@@ -584,36 +603,86 @@ const JA_PARTICLES: Record<string, [string, string]> = {
 /** Pasangan yang sering sama-sama benar tidak dijadikan pengecoh satu sama lain. */
 const JA_CLASH: Record<string, string[]> = { は: ["が", "も"], が: ["は"], に: ["へ", "で"], へ: ["に"], で: ["に"], も: ["は"] };
 
-/** "Lengkapi kalimat" partikel: satu partikel dikosongkan (bukan kata pertama), pilih partikel yang tepat. */
-function particleCloze(phrase: Item, locale: string): Exercise | null {
-  const Seg = (Intl as unknown as { Segmenter?: new (l: string, o: { granularity: "word" }) => { segment(s: string): Iterable<{ segment: string; index: number }> } }).Segmenter;
-  if (!/^ja/.test(locale) || !Seg) return null;
-  const parts = [...new Seg("ja-JP", { granularity: "word" }).segment(phrase.word)];
-  const pick = sample(
-    parts.filter((p, i) => i > 0 && JA_PARTICLES[p.segment]),
-    1,
-  )[0];
+/**
+ * Kata tugas bahasa Mandarin: pinyin dan fungsinya. Hanya dipakai bila pemecah
+ * kata memisahkannya sebagai satu kata (了 di 我饿/了, bukan di 了解).
+ */
+const ZH_FUNC: Record<string, [string, string]> = {
+  吗: ["ma", "menandai pertanyaan ya/tidak"],
+  呢: ["ne", "menandai pertanyaan balik (“bagaimana dengan…?”)"],
+  吧: ["ba", "menandai ajakan, saran, atau dugaan"],
+  了: ["le", "menandai tindakan selesai atau perubahan keadaan"],
+  的: ["de", "menghubungkan keterangan atau pemilik dengan kata benda"],
+  是: ["shì", "berarti “adalah”"],
+  很: ["hěn", "berarti “sangat”, biasa di depan kata sifat"],
+  也: ["yě", "berarti “juga”"],
+  都: ["dōu", "berarti “semua” atau “sama-sama”"],
+  不: ["bù", "menyangkal: “tidak”"],
+  没: ["méi", "menyangkal 有 atau kejadian yang sudah lewat: “tidak/belum”"],
+  在: ["zài", "berarti “di” atau menandai kegiatan yang sedang berlangsung"],
+  和: ["hé", "berarti “dan” atau “dengan”"],
+  把: ["bǎ", "menaruh objek di depan kata kerja"],
+  从: ["cóng", "berarti “dari”"],
+};
+/**
+ * Pengecoh kata tugas Mandarin per posisi, dipilih agar tidak gramatikal di
+ * tempat itu: di akhir kalimat kata keterangan/preposisi; di depan predikat
+ * partikel akhir; setelah kata kerja atau di depan kata benda kata yang tidak
+ * bisa di situ.
+ */
+const ZH_WRONG_FINAL = ["很", "和", "从", "把"];
+const ZH_WRONG_PRED = ["吗", "呢", "吧", "了"];
+const ZH_WRONG_LINK = ["很", "吗", "吧", "也"];
+const ZH_PRED = new Set(["是", "很", "也", "都", "不", "没", "在", "把", "从"]);
+const ZH_FINAL_ONLY = new Set(["吗", "呢", "吧"]);
+
+/** Satu kata tugas yang bisa dikosongkan (bukan kata pertama) beserta pengecohnya. */
+function funcGap(text: string, locale: string): { index: number; ans: string; roman: string; role: string; wrong: DrillOpt[]; badge: string } | null {
+  const parts = segments(text, locale);
+  if (/^ja/.test(locale)) {
+    const pick = sample(parts.filter((p, i) => i > 0 && JA_PARTICLES[p.segment]), 1)[0];
+    if (!pick) return null;
+    const ans = pick.segment;
+    const wrong = sample(Object.keys(JA_PARTICLES).filter((x) => x !== ans && x !== "か" && !(JA_CLASH[ans] ?? []).includes(x)), 3).map((t) => ({ text: t, roman: JA_PARTICLES[t][0] }));
+    return { index: pick.index, ans, roman: JA_PARTICLES[ans][0], role: JA_PARTICLES[ans][1], wrong, badge: "Partikel" };
+  }
+  if (!/^zh/.test(locale)) return null;
+  const words = parts.filter((p) => p.segment.trim());
+  const opts = words.flatMap((p, i) => {
+    if (i === 0 || !ZH_FUNC[p.segment]) return [];
+    const after = text.slice(p.index + p.segment.length);
+    const final = after === "" || PUNCT_START.test(after);
+    if (ZH_FINAL_ONLY.has(p.segment) && !final) return [];
+    const pool = final ? ZH_WRONG_FINAL : ZH_PRED.has(p.segment) ? ZH_WRONG_PRED : ZH_WRONG_LINK;
+    // Pengecoh yang sudah ada di kalimat tidak dipakai agar tidak membingungkan.
+    const wrong = sample(pool.filter((x) => x !== p.segment && !text.includes(x)), 3);
+    return wrong.length >= 2 ? [{ p, wrong }] : [];
+  });
+  const pick = sample(opts, 1)[0];
   if (!pick) return null;
-  const ans = pick.segment;
-  const wrong = sample(
-    Object.keys(JA_PARTICLES).filter((x) => x !== ans && x !== "か" && !(JA_CLASH[ans] ?? []).includes(x)),
-    3,
-  ).map((text) => ({ text, roman: JA_PARTICLES[text][0] }));
-  const answer: DrillOpt = { text: ans, roman: JA_PARTICLES[ans][0] };
-  const drill: Drill = {
-    kind: "gap",
-    prompt: `${phrase.word.slice(0, pick.index)}___${phrase.word.slice(pick.index + ans.length)}`,
-    answer,
-    wrong,
-    meaning: phrase.meaning,
-    why: `Partikel “${ans}” (${JA_PARTICLES[ans][0]}) ${JA_PARTICLES[ans][1]}.`,
-    roman: phrase.roman,
-  };
-  return { type: "gap", id: `cloze:${phrase.id}:p${pick.index}`, drill, options: shuffle([answer, ...wrong]), badge: "Partikel" };
+  const ans = pick.p.segment;
+  return { index: pick.p.index, ans, roman: ZH_FUNC[ans][0], role: ZH_FUNC[ans][1], wrong: pick.wrong.map((t) => ({ text: t, roman: ZH_FUNC[t][0] })), badge: "Kata tugas" };
 }
 
-/** Kalimat sumber soal isian: frasa unit; bahasa Jepang juga baris dialog unit. */
-const clozeSentences = (unit: UnitPack, locale: string): Item[] => (/^ja/.test(locale) ? [...unit.phrases, ...(unit.dialog?.lines ?? [])] : unit.phrases);
+/** "Lengkapi kalimat" partikel/kata tugas: satu dikosongkan (bukan kata pertama), pilih yang tepat. */
+function particleCloze(phrase: Item, locale: string): Exercise | null {
+  const g = funcGap(phrase.word, locale);
+  if (!g) return null;
+  const answer: DrillOpt = { text: g.ans, roman: g.roman };
+  const drill: Drill = {
+    kind: "gap",
+    prompt: `${phrase.word.slice(0, g.index)}___${phrase.word.slice(g.index + g.ans.length)}`,
+    answer,
+    wrong: g.wrong,
+    meaning: phrase.meaning,
+    why: `${g.badge === "Partikel" ? "Partikel" : "Kata"} “${g.ans}” (${g.roman}) ${g.role}.`,
+    roman: phrase.roman,
+  };
+  return { type: "gap", id: `cloze:${phrase.id}:p${g.index}`, drill, options: shuffle([answer, ...g.wrong]), badge: g.badge };
+}
+
+/** Kalimat sumber soal isian: frasa unit; bahasa RICH_CLOZE juga baris dialog unit. */
+const clozeSentences = (unit: UnitPack, locale: string): Item[] => (RICH_CLOZE.test(locale) ? [...unit.phrases, ...(unit.dialog?.lines ?? [])] : unit.phrases);
 
 /** Satu soal lengkapi kalimat untuk frasa ini: kata unit bila ada, kalau tidak potongan terpanjang. */
 function clozeFor(phrase: Item, words: Item[], pool: Item[], phrases: Item[], locale: string): Exercise | null {
@@ -633,7 +702,7 @@ function clozeFor(phrase: Item, words: Item[], pool: Item[], phrases: Item[], lo
 function clozes(phrases: Item[], words: Item[], pool: Item[], locale: string, n: number, used = new Set<string>(), fallback = true): Exercise[] {
   const out: Exercise[] = [];
   const usedWords = new Set<string>();
-  const ja = /^ja/.test(locale);
+  const rich = RICH_CLOZE.test(locale);
   const wordPass = (cap: number) => {
     for (const p of shuffle(phrases)) {
       if (out.length >= cap) break;
@@ -651,19 +720,19 @@ function clozes(phrases: Item[], words: Item[], pool: Item[], locale: string, n:
       }
     }
   };
-  // Bahasa Jepang: sebagian soal untuk partikel, inti pemakaian kata dalam kalimat.
-  wordPass(ja && fallback ? Math.ceil(n * 0.6) : n);
+  // Bahasa RICH_CLOZE: sebagian soal untuk partikel/kata tugas, inti pemakaian kata dalam kalimat.
+  wordPass(rich && fallback ? Math.ceil(n * 0.6) : n);
   if (fallback)
     for (const p of shuffle(phrases)) {
       if (out.length >= n) break;
       if (used.has(p.id)) continue;
-      const ex = ja ? particleCloze(p, locale) : tokenCloze(p, phrases, locale);
+      const ex = rich ? particleCloze(p, locale) : tokenCloze(p, phrases, locale);
       if (ex) {
         out.push(ex);
         used.add(p.id);
       }
     }
-  if (ja) wordPass(n);
+  if (rich) wordPass(n);
   return out;
 }
 
@@ -701,7 +770,7 @@ function buildUseLesson(unit: UnitPack, k: number, pool: Item[], locale: string)
   const used = new Set<string>();
   const focusCloze = k % USE_KINDS.length === 0;
   const gaps = unitGaps(unit, focusCloze ? 1 : 3);
-  const more = /^ja/.test(locale) ? 1 : 0;
+  const more = RICH_CLOZE.test(locale) ? 1 : 0;
   // Unit tanpa soal tata bahasa: tambah soal isian dari frasa.
   const cl = clozes(clozeSentences(unit, locale), learned, optPool, locale, (focusCloze ? 5 : 3) + more + (focusCloze ? 1 : 3) - gaps.length, used);
   const free = shuffle(phrases.filter((p) => !used.has(p.id)));
@@ -747,9 +816,9 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     if (builds[0]) ex.push(builds[0]);
     ex.push({ type: "match", items: matchSet(shuffle([...fresh, ...review])) });
     if (builds[1]) ex.push(builds[1]);
-    // Bahasa Jepang: dua isian (kata baru dan partikel); bahasa lain satu isian kata baru.
-    const ja = /^ja/.test(locale);
-    ex.push(...clozes(clozeSentences(unit, locale), fresh, words, locale, ja ? 2 : 1, new Set(), ja));
+    // Bahasa RICH_CLOZE: dua isian (kata baru dan partikel/kata tugas); bahasa lain satu isian kata baru.
+    const rich = RICH_CLOZE.test(locale);
+    ex.push(...clozes(clozeSentences(unit, locale), fresh, words, locale, rich ? 2 : 1, new Set(), rich));
     ex.push({ type: "type", item: sample(fresh, 1)[0] });
     if (fresh.length > 3) ex.push({ type: "meaning", item: mix[3], options: options(mix[3], pool) });
     return ex;
@@ -777,8 +846,8 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
     ex.push({ type: "listen", item: sample(phrases, 1)[0], options: options(sample(phrases, 1)[0], phrasePool.length >= 4 ? phrasePool : pool) });
     ex.push({ type: "match", items: matchSet(shuffle(words)) });
     ex.push(...unitGaps(unit, 1));
-    // Bahasa Jepang: dua isian tambahan dari baris dialog unit.
-    if (/^ja/.test(locale) && unit.dialog) ex.push(...clozes(unit.dialog.lines, words, words, locale, 2));
+    // Bahasa RICH_CLOZE: dua isian tambahan dari baris dialog unit.
+    if (RICH_CLOZE.test(locale) && unit.dialog) ex.push(...clozes(unit.dialog.lines, words, words, locale, 2));
     return interleave(ex);
   }
 
@@ -791,7 +860,7 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   ex.push({ type: "type", item: ws[2] });
   ex.push({ type: "match", items: matchSet(ws.slice(3)) });
   if (ps[0]) ex.push(buildExercise(ps[0], "to-target", locale, phrasePool));
-  const tc = clozes(clozeSentences(unit, locale), words, words, locale, /^ja/.test(locale) ? 2 : 1, new Set(ps.slice(0, 3).map((p) => p.id)));
+  const tc = clozes(clozeSentences(unit, locale), words, words, locale, RICH_CLOZE.test(locale) ? 2 : 1, new Set(ps.slice(0, 3).map((p) => p.id)));
   ex.push(...(tc.length ? tc : [{ type: "type" as const, item: ws[4] ?? ws[0] }]));
   if (ps[1]) ex.push(buildExercise(ps[1], "to-id", locale, phrasePool));
   ex.push(...unitGaps(unit, 1));
