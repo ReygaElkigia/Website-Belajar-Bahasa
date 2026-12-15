@@ -3,9 +3,10 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { BookOpenText, ChevronLeft, ChevronRight, Library, Route } from "lucide-react";
+import { BookOpenText, ChevronLeft, ChevronRight, Library, PenLine, Route } from "lucide-react";
 import { unitsFor } from "@/data/curriculum";
 import { stagesFor } from "@/data/levelPaths";
+import { isWritingSlug } from "@/data/writingSlugs";
 import { PASS, useProgress } from "@/lib/progress";
 import { useActiveStage } from "@/lib/stageChoice";
 import { preloadReadings, speak } from "@/lib/speech";
@@ -46,7 +47,8 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
   }, [measure]);
   const nudge = (dir: 1 | -1) => scroller.current?.scrollBy({ left: dir * Math.max(160, (scroller.current?.clientWidth ?? 0) * 0.6), behavior: "smooth" });
 
-  // Tiga pintu saja: belajar berurutan (Jalur), membaca (Buku pelajaran), dan rujukan (Pustaka).
+  // Pintu utama: belajar berurutan (Jalur), membaca (Buku pelajaran), latihan menulis huruf
+  // (hanya bahasa beraksara goresan), dan rujukan (Pustaka).
   // Huruf, Ujian, dan Mini game sudah ada di menu utama, jadi tidak diulang di sini.
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
@@ -54,12 +56,16 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
   const { stage } = useActiveStage(lang.slug, units, stages, progress, mounted);
   const first = rest.split("/")[0];
   const LIBRARY = ["", "pustaka", "huruf", "kanji", "tata-bahasa", "bacaan", "kalimat", "menulis", "kerja", "tonton"];
+  const writing = /^huruf\/(buku|tulis)(\/|$)/.test(rest);
   const items: { href: string; label: string; short?: string; icon: typeof Route; on: boolean }[] = [
     { href: `${base}jalur/`, label: "Jalur", icon: Route, on: first === "jalur" || first === "pelajaran" || first === "penempatan" || unitIdx >= 0 },
     ...(stages.length
       ? [{ href: stage ? `${base}tingkat/${stage.id}/` : `${base}tingkat/`, label: "Buku pelajaran", short: "Buku", icon: BookOpenText, on: first === "tingkat" }]
       : []),
-    { href: `${base}pustaka/`, label: "Pustaka", icon: Library, on: LIBRARY.includes(first) },
+    ...(isWritingSlug(lang.slug)
+      ? [{ href: `${base}huruf/buku/`, label: "Latihan menulis", short: "Menulis", icon: PenLine, on: writing }]
+      : []),
+    { href: `${base}pustaka/`, label: "Pustaka", icon: Library, on: LIBRARY.includes(first) && !writing },
   ];
 
   // Geser tab aktif ke tengah pada layar sempit.
@@ -85,7 +91,7 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
               <ChevronLeft size={18} strokeWidth={2.5} aria-hidden />
             </button>
           )}
-          <div className="lang-subnav-tabs" ref={scroller} onScroll={measure}>
+          <div className="lang-subnav-tabs" ref={scroller} onScroll={measure} data-count={items.length}>
             {items.map(({ href, label, short, icon: Icon, on }) => (
               <Link key={label} href={href} aria-current={on ? "page" : undefined}>
                 <Icon size={16} strokeWidth={2} aria-hidden />

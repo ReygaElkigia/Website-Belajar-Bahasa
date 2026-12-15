@@ -13,9 +13,6 @@ import {
 } from "lucide-react";
 import { speak } from "@/lib/speech";
 import { SetTabs } from "./SetTabs";
-import "@fontsource/sarabun/thai-400.css";
-import "@fontsource/noto-naskh-arabic/arabic-400.css";
-import "./tulisFonts.css";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
