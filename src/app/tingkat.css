@@ -206,6 +206,114 @@
   margin: 0;
 }
 
+/* Penjelasan isi tingkat: satu baris per bagian, ikonnya sama dengan lingkaran pelajaran di jalur. */
+.path-level-cover {
+  display: grid;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 2px dashed var(--rule);
+}
+
+.path-level-cover-title {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.path-level-cover ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.path-level-cover li {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: start;
+  gap: 8px;
+}
+
+.path-level-cover-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+}
+
+/* HP: tombol lipat dengan ringkasan satu baris; layar lebar: judul biasa, rincian selalu tampil. */
+.path-level-cover-toggle {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.path-level-cover-toggle .tiny {
+  grid-column: 1;
+  font-weight: 600;
+}
+
+.path-level-cover-toggle svg {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  transition: transform 0.2s var(--ease);
+}
+
+.path-level-cover[data-open] .path-level-cover-toggle svg {
+  transform: rotate(180deg);
+}
+
+.path-level-cover-toggle:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.path-level-cover:not([data-open]) ul,
+.path-level-cover-heading {
+  display: none;
+}
+
+@media (min-width: 860px) {
+  .path-level-cover-toggle {
+    display: none;
+  }
+
+  .path-level-cover-heading {
+    display: inline;
+  }
+
+  /* Dua kolom hanya bila kotaknya sendiri cukup lebar (kolom jalur bisa sempit karena panel samping). */
+  .path-level-cover:not([data-open]) ul,
+  .path-level-cover ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+    column-gap: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .path-level-cover-toggle svg {
+    transition: none;
+  }
+}
+
 .path-level-book {
   justify-self: start;
 }

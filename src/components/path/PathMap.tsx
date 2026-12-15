@@ -2,15 +2,15 @@
 
 import Link from "@/components/Link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, BookOpenText, Check, ChevronRight, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, MessagesSquare, Mic, Notebook, PenLine, Play, Puzzle, RotateCcw, Table2, Timer, Trophy, Volume2, VolumeX } from "lucide-react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { BookOpen, BookOpenText, Check, ChevronDown, ChevronRight, Flame, Heart, Infinity as InfinityIcon, Lock, MessageCircle, MessagesSquare, Mic, Notebook, PenLine, Play, Puzzle, RotateCcw, Table2, Timer, Trophy, Volume2, VolumeX } from "lucide-react";
 import { fmtDuration, heartsNow, MAX_HEARTS, mistakeIds, PASS, setPlacement, setRelaxed, streak, today, useProgress } from "@/lib/progress";
 import { sfxOn, setSfx } from "@/lib/sfx";
 import { TuuSprite } from "../companion/TuuSprite";
 import { Flag } from "@/components/Flag";
 import { UnitIcon } from "@/components/UnitIcon";
 import { unitsOfStage, useActiveStage, type StageLite } from "@/lib/stageChoice";
-import { buildPathSections, pathState, type NodeState, type PathExtras, type PathLesson } from "@/lib/pathPlan";
+import { buildPathSections, pathState, type NodeState, type PathExtras, type PathLesson, type StageCover } from "@/lib/pathPlan";
 
 interface UnitInfo {
   id: string;
@@ -30,9 +30,75 @@ interface Props {
   extras?: PathExtras;
   /** Latihan tata bahasa per unit (id unit → topik), sama dengan pembagian di Buku pelajaran. */
   grammar?: Record<string, { id: string; title: string }[]>;
+  /** Isi tiap tingkat (id tingkat → ringkasan) untuk penjelasan di kotak Tingkat kemampuan. */
+  covers?: Record<string, StageCover>;
 }
 
 const OFFSETS = [0, 58, 92, 58, 0, -58, -92, -58];
+
+/** "a · b · c"; daftar panjang dipotong: "a · b · c · dan 5 lainnya". Titik tengah, karena judulnya sendiri sering memuat koma dan "dan". */
+function listOf(names: string[], max = 4) {
+  const shown = names.length > max ? names.slice(0, max - 1) : names;
+  const rest = names.length - shown.length;
+  return shown.join(" · ") + (rest > 0 ? ` · dan ${rest} lainnya` : "");
+}
+
+const num = (n: number) => n.toLocaleString("id-ID");
+
+/** Penjelasan isi satu tingkat: huruf, unit tema, kanji, tata bahasa, bacaan, berbicara, dan ujian. */
+function StageCoverList({ cover }: { cover: StageCover }) {
+  // Di HP rinciannya terlipat (ringkasan satu baris tetap tampil); di layar lebar CSS selalu membukanya.
+  const [open, setOpen] = useState(false);
+  const id = useId();
+  const rows: { icon: React.ReactNode; head: string; text: string }[] = [];
+  if (cover.letters?.length) rows.push({ icon: <Table2 size={18} aria-hidden />, head: "Huruf", text: `${listOf(cover.letters)}. Dengar bunyinya dan tulis urutan goresannya.` });
+  if (cover.units.length)
+    rows.push({
+      icon: <Notebook size={18} aria-hidden />,
+      head: `${cover.units.length} unit · ${num(cover.words)} kata${cover.phrases ? ` · ${num(cover.phrases)} frasa` : ""}`,
+      text: `Tema: ${listOf(cover.units, 5)}.`,
+    });
+  if (cover.kanji) rows.push({ icon: <PenLine size={18} aria-hidden />, head: `${num(cover.kanji.count)} kanji ${cover.kanji.label}`, text: "Kenali artinya, lalu tulis dengan urutan goresan yang benar." });
+  if (cover.grammar.length) rows.push({ icon: <Puzzle size={18} aria-hidden />, head: `${cover.grammar.length} topik tata bahasa`, text: `${listOf(cover.grammar, 3)}.` });
+  const reads = [cover.stories ? `${cover.stories} cerita` : "", cover.dialogs ? `${cover.dialogs} dialog` : ""].filter(Boolean);
+  if (reads.length) rows.push({ icon: <BookOpenText size={18} aria-hidden />, head: `Bacaan: ${reads.join(" dan ")}`, text: "Latihan membaca dan memahami teks utuh." });
+  const talk = [cover.talk ? `percakapan bermain peran di ${cover.talk} unit` : "", cover.free ? `bicara bebas di ${cover.free} unit` : ""].filter(Boolean);
+  const said = talk.join(", lalu ");
+  if (said) rows.push({ icon: <MessagesSquare size={18} aria-hidden />, head: "Berbicara", text: `${said[0].toUpperCase()}${said.slice(1)}.` });
+  if (cover.exams.length) rows.push({ icon: <Trophy size={18} aria-hidden />, head: "Penutup", text: `Latihan ujian ${cover.exams.join(" dan ")}.` });
+  if (!rows.length) return null;
+  const brief = [
+    cover.letters?.length ? "huruf" : "",
+    cover.units.length ? `${cover.units.length} unit` : "",
+    cover.kanji ? `${num(cover.kanji.count)} kanji` : "",
+    cover.grammar.length ? `${cover.grammar.length} tata bahasa` : "",
+    cover.stories + cover.dialogs ? `${cover.stories + cover.dialogs} bacaan` : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  return (
+    <div className="path-level-cover" data-open={open || undefined}>
+      <h3 className="path-level-cover-title">
+        <button type="button" className="path-level-cover-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen((o) => !o)}>
+          <span>Yang dipelajari di tingkat ini</span>
+          <span className="tiny muted">{brief}</span>
+          <ChevronDown size={20} aria-hidden />
+        </button>
+        <span className="path-level-cover-heading">Yang dipelajari di tingkat ini</span>
+      </h3>
+      <ul id={id}>
+        {rows.map((r) => (
+          <li key={r.head}>
+            <span className="path-level-cover-icon">{r.icon}</span>
+            <span>
+              <strong>{r.head}</strong> <span className="muted">{r.text}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 function fmt(ms: number) {
   const m = Math.max(0, Math.ceil(ms / 60000));
@@ -45,7 +111,7 @@ function fmt(ms: number) {
  * bahasa Jepang). Pelajaran terbuka berurutan dan ditandai bintang sesuai
  * akurasi; tata bahasa dan bacaan unit tampil sebagai kartu latihan.
  */
-export function PathMap({ lang, units, stories, stages = [], extras, grammar = {} }: Props) {
+export function PathMap({ lang, units, stories, stages = [], extras, grammar = {}, covers = {} }: Props) {
   const p = useProgress();
   const params = useSearchParams();
   const router = useRouter();
@@ -152,6 +218,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
             <p className="small path-level-goal">
               <strong>Target {stage.label}:</strong> {stage.goal}
             </p>
+            {covers[stage.id] ? <StageCoverList cover={covers[stage.id]} /> : null}
             <Link className="btn btn-sm path-level-book" href={`/bahasa/${lang.slug}/tingkat/${stage.id}/`}>
               <BookOpenText size={16} aria-hidden /> Baca buku pelajaran {stage.label}
             </Link>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { getLanguage, languages, unitVocab } from "@/data";
+import { getLanguage, languages, unitPhrases, unitVocab } from "@/data";
 import { unitsFor } from "@/data/curriculum";
 import { stagesFor } from "@/data/levelPaths";
 import { readingsFor } from "@/data/readings";
@@ -14,9 +14,11 @@ import { PageHero, Themed } from "@/components/anime/Themed";
 import { kanjiIndex } from "@/data/kanji";
 import { LEVEL_INFO } from "@/data/kanji/meta";
 import { grammarByUnit } from "@/data/stagePlan";
+import { examById } from "@/data/exams";
+import { FREE_UNITS, SPEAKING_UNITS } from "@/data/speaking/units";
 import { kanjiTrack, liteTrack } from "@/lib/pathTracks";
 import { letterTrack } from "@/lib/writeInfo";
-import type { PathExtras } from "@/lib/pathPlan";
+import type { PathExtras, StageCover } from "@/lib/pathPlan";
 
 export const dynamicParams = false;
 
@@ -56,6 +58,27 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
   const top = units[units.length - 1].level;
   // Cerita A2 setelah unit 12; cerita level lain setelah unit terakhir di levelnya.
   const storyAfter = (level: string) => (level === "A2" ? 11 : Math.max(0, units.map((u) => u.level as string).lastIndexOf(level)));
+  const storyRows = stories.map((s) => ({ after: s.afterUnit ? units.findIndex((u) => u.id === s.afterUnit) : storyAfter(s.level), id: s.id, title: s.title, level: s.level, dialog: s.dialog }));
+  // Penjelasan isi tiap tingkat: dihitung dari unit, kanji, tata bahasa, dan bacaan yang sama dengan jalurnya.
+  const covers: Record<string, StageCover> = {};
+  stages.forEach((s, i) => {
+    const us = units.filter((u) => (s.cefr as string[]).includes(u.level));
+    const ids = new Set(us.map((u) => u.id));
+    const read = storyRows.filter((r) => ids.has(units[r.after]?.id));
+    covers[s.id] = {
+      letters: i === 0 && hurufTrack ? [...new Set(hurufTrack.lessons.map((x) => x.part))] : undefined,
+      units: us.map((u) => u.title),
+      words: us.reduce((n, u) => n + unitVocab(l, u.id).length, 0),
+      phrases: us.reduce((n, u) => n + unitPhrases(l, u.id).length, 0),
+      kanji: s.kanji ? { label: LEVEL_INFO[s.kanji].label, count: kanjiIndex[s.kanji].length } : undefined,
+      grammar: us.flatMap((u) => (grammar[u.id] ?? []).map((t) => t.title)),
+      stories: read.filter((r) => !r.dialog).length,
+      dialogs: read.filter((r) => r.dialog).length,
+      talk: us.filter((u) => SPEAKING_UNITS.has(u.id)).length,
+      free: us.filter((u) => FREE_UNITS.has(u.id)).length,
+      exams: s.exams.map((e) => examById[e]?.name ?? e),
+    };
+  });
 
   return (
     <Themed slug={l.slug}>
@@ -91,7 +114,8 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
               stages={stageLite}
               extras={extras}
               grammar={grammar}
-              stories={stories.map((s) => ({ after: s.afterUnit ? units.findIndex((u) => u.id === s.afterUnit) : storyAfter(s.level), id: s.id, title: s.title, level: s.level, dialog: s.dialog }))}
+              covers={covers}
+              stories={storyRows}
             />
           </Suspense>
         </div>
