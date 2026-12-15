@@ -19,6 +19,22 @@ export const SPEAKING_UNITS = new Set([
   "perjalanan",
   "perasaan",
   "cerita",
+  "karier",
+  "media",
+  "lingkungan",
+  "diskusi",
+  "ekonomi",
+  "ilmu",
+  "hukum",
+  "budaya",
+  "medis",
+  "teknologi",
+  "pariwisata",
+  "pemasaran",
+  "abstrak",
+  "formal",
+  "wacana",
+  "kiasan",
 ]);
 
 /** Frasa tambahan per unit di naskah (script.ts). */

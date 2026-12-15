@@ -49,6 +49,8 @@ export interface DialogLine extends Item {
 export interface DialogPack {
   title: string;
   partner: string;
+  /** Peran pengguna bila bukan dirinya sendiri, mis. "Resepsionis". */
+  you?: string;
   scene: string;
   lines: DialogLine[];
 }

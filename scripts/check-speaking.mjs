@@ -1,5 +1,6 @@
 /**
- * Memeriksa terjemahan latihan berbicara (src/data/speaking/<bahasa>.ts):
+ * Memeriksa terjemahan latihan berbicara (src/data/speaking/<bahasa>.ts untuk
+ * A1–B1, src/data/speaking/lanjut/<bahasa>.ts untuk B2–C2):
  * setiap frasa tambahan dan baris dialog di naskah ada, teksnya tidak kosong,
  * kolom romanisasi atau cara baca terisi, dan tidak ada id asing.
  * Membutuhkan Node 23.6+.
@@ -25,14 +26,21 @@ const BACA = /^[a-zA-ZéüöÉÜÖ \-,.?!/']+$/;
 
 let failed = 0;
 for (const slug of process.argv[2] ? [process.argv[2]] : SLUGS) {
-  const file = `src/data/speaking/${slug}.ts`;
-  if (!existsSync(resolve(ROOT, file))) {
-    console.log(`${slug}: belum ada`);
+  const files = [`src/data/speaking/${slug}.ts`, `src/data/speaking/lanjut/${slug}.ts`];
+  const missing = files.filter((f) => !existsSync(resolve(ROOT, f)));
+  if (missing.length) {
+    console.log(`${slug}: belum ada ${missing.join(", ")}`);
     failed++;
     continue;
   }
-  const rows = parseSpoken((await imp(file)).default);
   const errs = [];
+  const rows = {};
+  for (const f of files) {
+    for (const [id, r] of Object.entries(parseSpoken((await imp(f)).default))) {
+      if (rows[id]) errs.push(`${id}: ganda di dua berkas`);
+      rows[id] = r;
+    }
+  }
   for (const id of want.keys()) {
     const r = rows[id];
     if (!r) errs.push(`${id}: tidak ada`);

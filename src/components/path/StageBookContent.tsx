@@ -242,7 +242,7 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
                 <ul className="vocab book-dialog">
                   {dialog.lines.map((d) => (
                     <li key={d.id} className="vocab-row" data-who={d.who}>
-                      <span className="book-dialog-who">{d.who === "a" ? dialog.partner : "Kamu"}</span>
+                      <span className="book-dialog-who">{d.who === "a" ? dialog.partner : (dialog.you ?? "Kamu")}</span>
                       <TermView term={{ word: d.word, roman: d.roman, baca: d.baca }} lang={l} showNote={false} />
                       <span className="vocab-meaning">{d.meaning}</span>
                       <SpeakButton text={d.word} lang={l.tts} />
