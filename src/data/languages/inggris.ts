@@ -816,6 +816,167 @@ konotasi | connotation
 dongeng | fairy tale | | cerita rakyat: folk tale
 fabel | fable
 puitis | poetic
+# Gelombang 3 B2–C2
+magang | internship | | pemagang: intern
+riwayathidup | CV | | AmE: résumé
+jabatan | position | | juga: job title
+tunjangan | benefits | | bentuk jamak; tunjangan uang: allowance
+kinerja | performance
+pelatihan | training
+kantorpusat | headquarters | | singkatan: HQ; juga: head office
+pensiun | retirement | | pensiun (verba): to retire
+mendelegasikan | to delegate
+mengelola | to manage
+judulberita | headline
+komentar | comment
+tautan | link
+siniar | podcast
+majalah | magazine
+sensor | censorship
+kreatorkonten | content creator
+liputan | coverage | | satu liputan: a report
+memverifikasi | to verify | | juga: to fact-check
+membagikan | to share | | share on social media = membagikan di media sosial
+limbah | industrial waste | | limbah cair: wastewater
+ekosistem | ecosystem
+keanekaragamanhayati | biodiversity
+panelsurya | solar panel
+bahanbakarfosil | fossil fuels | | bentuk jamak
+jejakkarbon | carbon footprint
+kompos | compost
+banjir | flood
+melestarikan | to conserve | | juga: to protect
+menanam | to plant
+akibatnya | as a result | | juga: consequently
+disisilain | on the other hand
+padadasarnya | basically | | juga: essentially
+bagaimanapun | after all | | juga: in any case
+secaraumum | in general | | juga: generally
+kompromi | compromise
+keberatan | objection
+topik | topic
+menanggapi | to respond | | respond to = menanggapi …
+mempertanyakan | to question
+resesi | recession
+subsidi | subsidy
+nilaitukar | exchange rate
+perdagangan | trade
+tabungan | savings | | bentuk jamak
+asuransi | insurance
+kebangkrutan | bankruptcy | | bangkrut: bankrupt
+monopoli | monopoly
+berinvestasi | to invest | | invest in = berinvestasi di
+menabung | to save money | | juga: to put money aside
+kuesioner | questionnaire
+responden | respondent
+korelasi | correlation
+makalah | paper | | juga: academic paper
+referensi | reference
+beasiswa | scholarship
+gelarakademik | academic degree
+dosen | lecturer | | AmE: professor
+meneliti | to research | | juga: to study
+menerbitkan | to publish
+pemilih | voter
+oposisi | opposition
+kampanyepolitik | election campaign | | juga: political campaign
+saksi | witness
+terdakwa | defendant | | juga: the accused
+putusan | verdict | | juga: ruling
+denda | fine
+rancanganuu | bill
+mengesahkan | to pass | | to pass a law = mengesahkan undang-undang
+memberisuara | to vote | | vote for = memilih …
+sutradara | director | | juga: film director
+galeri | gallery
+kerajinantangan | handicraft | | juga: crafts
+pertunjukan | show | | resmi: performance
+naskah | script | | naskah kuno: manuscript
+orkestra | orchestra
+kostum | costume
+motif | pattern | | istilah seni: motif
+menampilkan | to present | | di panggung: to perform
+melestarikanbudaya | to preserve
+diabetes | diabetes
+kolesterol | cholesterol
+rontgen | X-ray
+rujukan | referral letter | | juga: referral
+rekammedis | medical records | | bentuk jamak
+kesehatanmental | mental health
+pencegahan | prevention
+kekebalantubuh | immune system | | kekebalan: immunity
+mendiagnosis | to diagnose
+merawat | to treat | | merawat orang sakit: to care for
+pengaturan | settings | | bentuk jamak
+pesangalat | error message
+jaringannirkabel | wireless network | | juga: Wi-Fi
+pemeliharaan | maintenance
+autentikasi | authentication
+akses | access
+pusatdata | data center | | BrE: data centre
+fitur | feature
+mulaiulang | to restart | | juga: to reboot
+mencadangkan | to back up | | cadangan: a backup
+tarif | rate | | ongkos naik kendaraan: fare
+cagarbudaya | heritage site
+brosur | brochure
+tiketmasuk | admission ticket | | biaya masuk: admission fee
+ekowisata | ecotourism
+kuliner | cuisine | | makanan setempat: local food
+resor | resort
+lapormasuk | check-in | | lapor keluar: check-out
+memperpanjang | to extend
+menjelajahi | to explore
+ulasan | review
+loyalitas | loyalty | | loyalitas pelanggan: customer loyalty
+segmenpasar | market segment
+citramerek | brand image
+distribusi | distribution
+kemasan | packaging
+pemasok | supplier
+komisi | commission
+mempromosikan | to promote
+menargetkan | to target
+kejujuran | honesty
+empati | empathy
+ambisi | ambition
+penderitaan | suffering
+pengorbanan | sacrifice
+kerinduan | longing | | juga: yearning
+keyakinan | belief | | percaya diri: confidence
+integritas | integrity
+merenungkan | to reflect | | reflect on = merenungkan …
+menyadari | to realize | | BrE: realise
+lampiran | attachment | | dalam surat cetak: enclosure
+tembusan | cc | | singkatan dari carbon copy
+perihal | subject | | dalam surat juga: Re:
+undanganresmi | formal invitation
+notakesepahaman | memorandum of understanding | | singkatan: MoU
+laporantahunan | annual report
+sambutan | welcome speech | | juga: opening remarks
+protokol | protocol
+meresmikan | to inaugurate | | juga: to officially open
+menandatangani | to sign
+nada | tone
+bias | bias
+propaganda | propaganda
+eufemisme | euphemism
+generalisasi | generalization | | BrE: generalisation
+sarkasme | sarcasm
+analogi | analogy
+penekanan | emphasis
+mengutarakan | to voice | | juga: to express; to voice an opinion = mengutarakan pendapat
+memelintir | to twist | | to twist the facts = memelintir fakta
+personifikasi | personification
+alegori | allegory
+pantun | Malay quatrain | | dalam bahasa Inggris juga disebut pantun
+ungkapan | expression | | idiom: idiom
+maknaganda | double meaning
+sajak | verse | | puisi: poem
+mitos | myth
+perbandingan | comparison | | perumpamaan: simile
+mengibaratkan | to compare | | compare A to B = mengibaratkan A dengan B
+melambangkan | to symbolize | | BrE: symbolise
 `,
   phrases: `
 s1 | How are you?

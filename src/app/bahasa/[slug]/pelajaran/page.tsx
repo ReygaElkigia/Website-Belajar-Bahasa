@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLanguage, languages, unitVocab } from "@/data";
-import { dialogFor, unitPhrasesAll } from "@/data/speaking";
+import { dialogFor, freeFor, unitPhrasesAll } from "@/data/speaking";
 import { unitsFor } from "@/data/curriculum";
 import { pictureFor } from "@/data/conceptPictures";
 import { LessonRunner } from "@/components/lesson/LessonRunner";
@@ -33,6 +33,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     words: unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, baca: v.term.baca, meaning: v.meaning, note: v.term.note, kind: "word" as const, pic: pictureFor(v.id), pos: v.pos })),
     phrases: unitPhrasesAll(l, u.id).map((p) => ({ id: p.id, word: p.term.word, roman: p.term.roman, baca: p.term.baca, meaning: p.meaning, note: p.term.note, kind: "phrase" as const })),
     dialog: dialogFor(l, u.id),
+    free: freeFor(l, u.id),
   }));
   // Pelajaran huruf di Jalur; kanji dimuat terpisah oleh LessonRunner saat dibuka.
   const huruf = letterTrack(l.slug, l.alphabet);

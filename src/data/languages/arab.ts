@@ -832,6 +832,183 @@ konotasi | دلالة ضمنية | dalāla ḍimniyya
 dongeng | حكاية خرافية | ḥikāya khurāfiyya
 fabel | حكاية على لسان الحيوان | ḥikāya ʿalā lisān al-ḥayawān
 puitis | شاعري | shāʿirī
+# Gelombang 3 B2–C2
+# ---------- karier
+magang | تدريب عملي | tadrīb ʿamalī | peserta magang: متدرب
+riwayathidup | سيرة ذاتية | sīra dhātiyya
+jabatan | منصب | manṣib | jamak: مناصب
+tunjangan | بدل | badal | tunjangan transportasi: بدل مواصلات; juga: علاوة
+kinerja | أداء | adāʾ | penilaian kinerja: تقييم الأداء
+pelatihan | تدريب | tadrīb | kursus pelatihan: دورة تدريبية
+kantorpusat | المقر الرئيسي | al-maqarr ar-raʾīsī
+pensiun | تقاعد | taqāʿud | pensiunan: متقاعد
+mendelegasikan | يفوّض | yufawwiḍ | kata dasar: فوّض; mendelegasikan tugas: يفوّض المهام
+mengelola | يدير | yudīr | kata dasar: أدار
+# ---------- media
+judulberita | عنوان الخبر | ʿunwān al-khabar | jamak: عناوين الأخبار
+komentar | تعليق | taʿlīq | jamak: تعليقات
+tautan | رابط | rābiṭ | jamak: روابط
+siniar | بودكاست | būdkāst
+majalah | مجلة | majalla | jamak: مجلات
+sensor | رقابة | raqāba | sensor media: الرقابة على الإعلام
+kreatorkonten | صانع محتوى | ṣāniʿ muḥtawā | perempuan: صانعة محتوى
+liputan | تغطية إخبارية | taghṭiya ikhbāriyya
+memverifikasi | يتحقق من | yataḥaqqaq min | kata dasar: تحقق
+membagikan | يشارك | yushārik | kata dasar: شارك; membagikan unggahan: يشارك منشورا
+# ---------- lingkungan
+limbah | نفايات | nifāyāt | limbah industri: نفايات صناعية
+ekosistem | نظام بيئي | niẓām bīʾī
+keanekaragamanhayati | التنوع البيولوجي | at-tanawwuʿ al-biyūlūjī | juga: التنوع الحيوي
+panelsurya | لوح شمسي | lawḥ shamsī | jamak: ألواح شمسية
+bahanbakarfosil | الوقود الأحفوري | al-waqūd al-aḥfūrī
+jejakkarbon | البصمة الكربونية | al-baṣma al-karbūniyya
+kompos | سماد عضوي | samād ʿuḍwī
+banjir | فيضان | fayaḍān | jamak: فيضانات
+melestarikan | يحافظ على | yuḥāfiẓ ʿalā | kata dasar: حافظ; melestarikan alam: يحافظ على الطبيعة
+menanam | يزرع | yazraʿ | kata dasar: زرع; menanam pohon: يزرع الأشجار
+# ---------- diskusi
+akibatnya | نتيجة لذلك | natījatan li-dhālik | juga: وبالتالي
+disisilain | من ناحية أخرى | min nāḥiya ukhrā
+padadasarnya | في الأساس | fī al-asās | juga: أساسا
+bagaimanapun | على أي حال | ʿalā ayy ḥāl
+secaraumum | بشكل عام | bi-shakl ʿāmm | juga: عموما
+kompromi | حل وسط | ḥall wasaṭ | juga: تسوية
+keberatan | اعتراض | iʿtirāḍ | jamak: اعتراضات
+topik | موضوع | mawḍūʿ | jamak: مواضيع
+menanggapi | يردّ على | yarudd ʿalā | kata dasar: ردّ
+mempertanyakan | يشكّك في | yushakkik fī | kata dasar: شكّك
+# ---------- ekonomi
+resesi | ركود اقتصادي | rukūd iqtiṣādī
+subsidi | دعم حكومي | daʿm ḥukūmī | subsidi bahan bakar: دعم الوقود
+nilaitukar | سعر الصرف | siʿr aṣ-ṣarf
+perdagangan | تجارة | tijāra | perdagangan internasional: التجارة الدولية
+tabungan | مدخرات | muddakharāt | rekening tabungan: حساب توفير
+asuransi | تأمين | taʾmīn | asuransi kesehatan: تأمين صحي
+kebangkrutan | إفلاس | iflās
+monopoli | احتكار | iḥtikār
+berinvestasi | يستثمر | yastathmir | kata dasar: استثمر
+menabung | يدّخر | yaddakhir | kata dasar: ادّخر; juga: يوفّر
+# ---------- ilmu
+kuesioner | استبيان | istibyān
+responden | مشارك في الاستبيان | mushārik fī al-istibyān | istilah: مستجيب
+korelasi | ارتباط | irtibāṭ
+makalah | ورقة بحثية | waraqa baḥthiyya | juga: بحث
+referensi | مرجع | marjiʿ | jamak: مراجع
+beasiswa | منحة دراسية | minḥa dirāsiyya
+gelarakademik | درجة علمية | daraja ʿilmiyya
+dosen | محاضر | muḥāḍir | perempuan: محاضرة; juga: أستاذ جامعي
+meneliti | يبحث | yabḥath | kata dasar: بحث; meneliti tentang: يبحث في
+menerbitkan | ينشر | yanshur | kata dasar: نشر
+# ---------- hukum
+pemilih | ناخب | nākhib | jamak: ناخبون
+oposisi | المعارضة | al-muʿāraḍa
+kampanyepolitik | حملة انتخابية | ḥamla intikhābiyya
+saksi | شاهد | shāhid | jamak: شهود
+terdakwa | متهم | muttaham | perempuan: متهمة
+putusan | حكم | ḥukm | putusan pengadilan: حكم المحكمة
+denda | غرامة | gharāma | jamak: غرامات
+rancanganuu | مشروع قانون | mashrūʿ qānūn
+mengesahkan | يقرّ | yuqirr | kata dasar: أقرّ; mengesahkan undang-undang: يقرّ القانون
+memberisuara | يصوّت | yuṣawwit | kata dasar: صوّت; memilih seseorang: يصوّت لـ
+# ---------- budaya
+sutradara | مخرج | mukhrij | perempuan: مخرجة
+galeri | معرض فني | maʿraḍ fannī | juga: صالة عرض
+kerajinantangan | حرف يدوية | ḥiraf yadawiyya | satu jenis: حرفة يدوية
+pertunjukan | عرض | ʿarḍ | pertunjukan teater: عرض مسرحي
+naskah | نص | naṣṣ | naskah film: سيناريو
+orkestra | أوركسترا | urkistrā
+kostum | زي | ziyy | kostum tradisional: زي تقليدي
+motif | زخرفة | zakhrafa | jamak: زخارف
+menampilkan | يعرض | yaʿriḍ | kata dasar: عرض
+melestarikanbudaya | يصون | yaṣūn | kata dasar: صان; melestarikan warisan budaya: يصون التراث الثقافي
+# ---------- medis
+diabetes | السكري | as-sukkarī | lengkap: داء السكري
+kolesterol | الكوليسترول | al-kūlīstirūl
+rontgen | صورة أشعة | ṣūrat ashiʿʿa | sinar-X: الأشعة السينية
+rujukan | خطاب تحويل | khiṭāb taḥwīl | juga: إحالة طبية
+rekammedis | السجل الطبي | as-sijill aṭ-ṭibbī
+kesehatanmental | الصحة النفسية | aṣ-ṣiḥḥa an-nafsiyya
+pencegahan | الوقاية | al-wiqāya | pepatah: الوقاية خير من العلاج
+kekebalantubuh | المناعة | al-manāʿa | sistem kekebalan: جهاز المناعة
+mendiagnosis | يشخّص | yushakhkhiṣ | kata dasar: شخّص
+merawat | يعالج | yuʿālij | kata dasar: عالج; mengurus pasien: يعتني بالمريض
+# ---------- teknologi
+pengaturan | إعدادات | iʿdādāt
+pesangalat | رسالة خطأ | risālat khaṭaʾ
+jaringannirkabel | شبكة لاسلكية | shabaka lā-silkiyya | santai: واي فاي
+pemeliharaan | صيانة | ṣiyāna
+autentikasi | مصادقة | muṣādaqa | autentikasi dua langkah: المصادقة الثنائية
+akses | وصول | wuṣūl | hak akses: صلاحية الوصول
+pusatdata | مركز بيانات | markaz bayānāt
+fitur | خاصية | khāṣṣiyya | jamak: خصائص; juga: ميزة
+mulaiulang | يعيد التشغيل | yuʿīd at-tashghīl | kata dasar: أعاد التشغيل
+mencadangkan | ينسخ احتياطيا | yansakh iḥtiyāṭiyyan | kata dasar: نسخ; cadangan: نسخة احتياطية
+# ---------- pariwisata
+tarif | تعرفة | taʿrifa | juga: سعر
+cagarbudaya | موقع تراثي | mawqiʿ turāthī | warisan dunia: موقع تراث عالمي
+brosur | كتيب | kutayyib | juga: نشرة سياحية
+tiketmasuk | تذكرة دخول | tadhkirat dukhūl
+ekowisata | السياحة البيئية | as-siyāḥa al-bīʾiyya
+kuliner | المأكولات المحلية | al-maʾkūlāt al-maḥalliyya | wisata kuliner: سياحة الطعام
+resor | منتجع | muntajaʿ
+lapormasuk | تسجيل الوصول | tasjīl al-wuṣūl | lapor keluar: تسجيل المغادرة
+memperpanjang | يمدّد | yumaddid | kata dasar: مدّد; memperpanjang visa: يمدّد التأشيرة
+menjelajahi | يستكشف | yastakshif | kata dasar: استكشف
+# ---------- pemasaran
+ulasan | تقييم | taqyīm | jamak: تقييمات; juga: مراجعة
+loyalitas | الولاء | al-walāʾ | loyalitas pelanggan: ولاء العملاء
+segmenpasar | شريحة سوقية | sharīḥa sūqiyya
+citramerek | صورة العلامة التجارية | ṣūrat al-ʿalāma at-tijāriyya
+distribusi | توزيع | tawzīʿ
+kemasan | تغليف | taghlīf | wadah: عبوة
+pemasok | مورّد | muwarrid | jamak: موردون
+komisi | عمولة | ʿumūla
+mempromosikan | يروّج | yurawwij | kata dasar: روّج; mempromosikan produk: يروّج للمنتج
+menargetkan | يستهدف | yastahdif | kata dasar: استهدف
+# ---------- abstrak
+kejujuran | الصدق | aṣ-ṣidq | juga: الأمانة
+empati | التعاطف | at-taʿāṭuf
+ambisi | طموح | ṭumūḥ
+penderitaan | معاناة | muʿānā
+pengorbanan | تضحية | taḍḥiya | jamak: تضحيات
+kerinduan | الحنين | al-ḥanīn | juga: الشوق
+keyakinan | قناعة | qanāʿa | keyakinan agama: إيمان
+integritas | النزاهة | an-nazāha
+merenungkan | يتأمّل | yataʾammal | kata dasar: تأمّل
+menyadari | يدرك | yudrik | kata dasar: أدرك
+# ---------- formal
+lampiran | مرفق | murfaq | jamak: مرفقات
+tembusan | نسخة إلى | nuskha ilā | juga: صورة إلى
+perihal | الموضوع | al-mawḍūʿ | di kepala surat: الموضوع: ...
+undanganresmi | دعوة رسمية | daʿwa rasmiyya
+notakesepahaman | مذكرة تفاهم | mudhakkirat tafāhum
+laporantahunan | التقرير السنوي | at-taqrīr as-sanawī
+sambutan | كلمة ترحيبية | kalima tarḥībiyya | memberi sambutan: يلقي كلمة
+protokol | المراسم | al-marāsim | bagian protokol: إدارة المراسم
+meresmikan | يفتتح | yaftatiḥ | kata dasar: افتتح; meresmikan gedung: يفتتح المبنى
+menandatangani | يوقّع | yuwaqqiʿ | kata dasar: وقّع
+# ---------- wacana
+nada | نبرة | nabra | juga: لهجة
+bias | تحيز | taḥayyuz
+propaganda | دعاية | diʿāya | juga: بروباغندا
+eufemisme | تلطيف | talṭīf | ungkapan halus: تعبير ملطّف
+generalisasi | تعميم | taʿmīm
+sarkasme | سخرية | sukhriya | juga: تهكّم
+analogi | قياس | qiyās | juga: تمثيل
+penekanan | تأكيد | taʾkīd
+mengutarakan | يعبّر عن | yuʿabbir ʿan | kata dasar: عبّر
+memelintir | يحرّف | yuḥarrif | kata dasar: حرّف; memelintir fakta: يحرّف الحقائق
+# ---------- kiasan
+personifikasi | التشخيص | at-tashkhīṣ | istilah sastra; juga: التجسيد
+alegori | قصة رمزية | qiṣṣa ramziyya
+pantun | بانتون | bāntūn | puisi Melayu empat baris; padanan dekat: رباعية
+ungkapan | تعبير | taʿbīr | jamak: تعابير
+maknaganda | معنى مزدوج | maʿnā muzdawaj | istilah balaghah: تورية
+sajak | قصيدة | qaṣīda | rima: قافية
+mitos | أسطورة | usṭūra | jamak: أساطير
+perbandingan | مقارنة | muqārana | dalam majas: تشبيه
+mengibaratkan | يشبّه | yushabbih | kata dasar: شبّه; pola: يشبّه ... بـ ...
+melambangkan | يرمز إلى | yarmuz ilā | kata dasar: رمز
 `,
   phrases: `
 s1 | كيف حالك؟ | kayfa ḥāluk?

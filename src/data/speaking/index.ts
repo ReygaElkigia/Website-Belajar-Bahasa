@@ -6,8 +6,9 @@
 
 import type { Language, Term } from "../types";
 import { unitPhrases } from "..";
-import type { DialogPack } from "@/lib/lessons";
+import type { DialogPack, FreePack } from "@/lib/lessons";
 import { dialogLineId, dialogScripts, extraPhrases } from "./script";
+import { freeIds, freePrompts } from "./freeScript";
 import { LATIN, parseSpoken, type SpokenLine } from "./parse";
 import inggris from "./inggris";
 import jepang from "./jepang";
@@ -33,21 +34,33 @@ import rusiaL from "./lanjut/rusia";
 import italiaL from "./lanjut/italia";
 import thaiL from "./lanjut/thai";
 import hindiL from "./lanjut/hindi";
+import inggrisB from "./bebas/inggris";
+import jepangB from "./bebas/jepang";
+import koreaB from "./bebas/korea";
+import mandarinB from "./bebas/mandarin";
+import arabB from "./bebas/arab";
+import jermanB from "./bebas/jerman";
+import prancisB from "./bebas/prancis";
+import spanyolB from "./bebas/spanyol";
+import rusiaB from "./bebas/rusia";
+import italiaB from "./bebas/italia";
+import thaiB from "./bebas/thai";
+import hindiB from "./bebas/hindi";
 
-/** Terjemahan A1–B1 dan B2–C2 per bahasa (B2–C2 di ./lanjut). */
+/** Terjemahan per bahasa: A1–B1, B2–C2 (./lanjut), dan Bicara bebas (./bebas). */
 const FILES: Record<string, string[]> = {
-  inggris: [inggris, inggrisL],
-  jepang: [jepang, jepangL],
-  korea: [korea, koreaL],
-  mandarin: [mandarin, mandarinL],
-  arab: [arab, arabL],
-  jerman: [jerman, jermanL],
-  prancis: [prancis, prancisL],
-  spanyol: [spanyol, spanyolL],
-  rusia: [rusia, rusiaL],
-  italia: [italia, italiaL],
-  thai: [thai, thaiL],
-  hindi: [hindi, hindiL],
+  inggris: [inggris, inggrisL, inggrisB],
+  jepang: [jepang, jepangL, jepangB],
+  korea: [korea, koreaL, koreaB],
+  mandarin: [mandarin, mandarinL, mandarinB],
+  arab: [arab, arabL, arabB],
+  jerman: [jerman, jermanL, jermanB],
+  prancis: [prancis, prancisL, prancisB],
+  spanyol: [spanyol, spanyolL, spanyolB],
+  rusia: [rusia, rusiaL, rusiaB],
+  italia: [italia, italiaL, italiaB],
+  thai: [thai, thaiL, thaiB],
+  hindi: [hindi, hindiL, hindiB],
 };
 
 const parsed = new Map<string, Record<string, SpokenLine>>();
@@ -84,4 +97,30 @@ export function dialogFor(lang: Language, unitId: string): DialogPack | undefine
   });
   if (lines.some((l) => !l)) return undefined;
   return { title: s.title, partner: s.partner, ...(s.you ? { you: s.you } : {}), scene: s.scene, lines: lines as DialogPack["lines"] };
+}
+
+/** Pertanyaan Bicara bebas unit ini; undefined bila belum ada atau terjemahannya belum lengkap. */
+export function freeFor(lang: Language, unitId: string): FreePack[] | undefined {
+  const t = rows(lang.slug);
+  const list = freePrompts.filter((p) => p.unit === unitId);
+  if (!list.length) return undefined;
+  const out: FreePack[] = [];
+  for (const p of list) {
+    const ids = freeIds(p.unit, p.n);
+    const q = t[ids.q];
+    const a = t[ids.a];
+    const k = t[ids.k];
+    if (!q || !a || !k) return undefined;
+    const tq = term(lang.slug, q);
+    const ta = term(lang.slug, a);
+    const words = k.text.split("/").map((w) => w.trim());
+    const reads = (k.reading ?? "").split("/").map((w) => w.trim());
+    out.push({
+      id: `${p.unit}-${p.n}`,
+      question: { id: ids.q, word: tq.word, roman: tq.roman, baca: tq.baca, meaning: q.meaning ?? p.question, kind: "phrase" },
+      answer: { id: ids.a, word: ta.word, roman: ta.roman, baca: ta.baca, meaning: a.meaning ?? p.answer, kind: "phrase" },
+      keywords: words.map((word, i) => ({ word, reading: reads[i] || undefined, meaning: p.keywords[i] ?? "" })),
+    });
+  }
+  return out;
 }

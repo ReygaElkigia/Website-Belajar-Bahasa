@@ -832,6 +832,183 @@ konotasi | संकेतार्थ | saṅketārth | juga: निहित �
 dongeng | परीकथा | parīkathā | cerita rakyat: लोककथा
 fabel | नीतिकथा | nītikathā | contoh: पंचतंत्र
 puitis | काव्यात्मक | kāvyātmak
+# Gelombang 3 B2–C2
+# ---------- karier
+magang | इंटर्नशिप | inṭarnship | peserta magang: इंटर्न; baku: प्रशिक्षुता
+riwayathidup | बायोडाटा | bāyoḍāṭā | juga: रिज़्यूमे
+jabatan | पद | pad
+tunjangan | भत्ता | bhattā | tunjangan perjalanan: यात्रा भत्ता
+kinerja | कार्य-निष्पादन | kārya-niṣpādan | santai: परफ़ॉर्मेंस
+pelatihan | प्रशिक्षण | prashikṣaṇ | santai: ट्रेनिंग
+kantorpusat | मुख्यालय | mukhyālay
+pensiun | सेवानिवृत्ति | sevānivṛtti | santai: रिटायरमेंट
+mendelegasikan | सौंपना | sauṃpnā | mendelegasikan tugas: काम सौंपना
+mengelola | प्रबंधन करना | prabandhan karnā | santai: सँभालना
+# ---------- media
+judulberita | सुर्ख़ी | surkhī | juga: शीर्षक
+komentar | टिप्पणी | ṭippaṇī | santai: कमेंट
+tautan | लिंक | liṅk
+siniar | पॉडकास्ट | pŏḍkāsṭ
+majalah | पत्रिका | patrikā | santai: मैगज़ीन
+sensor | सेंसरशिप | sensarship | menyensor: सेंसर करना
+kreatorkonten | कंटेंट क्रिएटर | kanṭenṭ krieṭar
+liputan | कवरेज | kavrej | juga: रिपोर्टिंग
+memverifikasi | पुष्टि करना | puṣṭi karnā | juga: जाँच करना
+membagikan | शेयर करना | sheyar karnā | baku: साझा करना
+# ---------- lingkungan
+limbah | अपशिष्ट | apashiṣṭ | santai: कचरा
+ekosistem | पारिस्थितिकी तंत्र | pāristhitikī tantra
+keanekaragamanhayati | जैव विविधता | jaiv vividhatā
+panelsurya | सोलर पैनल | solar painal | baku: सौर पैनल
+bahanbakarfosil | जीवाश्म ईंधन | jīvāshm īṃdhan
+jejakkarbon | कार्बन फ़ुटप्रिंट | kārban fuṭprinṭ | baku: कार्बन पदचिह्न
+kompos | कम्पोस्ट खाद | kampost khād | singkat: खाद
+banjir | बाढ़ | bāṛh
+melestarikan | संरक्षण करना | saṃrakṣaṇ karnā | juga: बचाना
+menanam | लगाना | lagānā | menanam pohon: पेड़ लगाना; menabur benih: बोना
+# ---------- diskusi
+akibatnya | परिणामस्वरूप | pariṇāmsvarūp | santai: इसलिए
+disisilain | दूसरी ओर | dūsrī or
+padadasarnya | मूल रूप से | mūl rūp se | juga: असल में
+bagaimanapun | फिर भी | phir bhī | juga: जो भी हो
+secaraumum | आम तौर पर | ām taur par | baku: सामान्यतः
+kompromi | समझौता | samjhautā
+keberatan | आपत्ति | āpatti
+topik | विषय | viṣay | santai: टॉपिक
+menanggapi | प्रतिक्रिया देना | pratikriyā denā | santai: जवाब देना
+mempertanyakan | सवाल उठाना | savāl uṭhānā | baku: प्रश्न उठाना
+# ---------- ekonomi
+resesi | मंदी | mandī
+subsidi | सब्सिडी | sabsiḍī | baku: अनुदान
+nilaitukar | विनिमय दर | vinimay dar | santai: एक्सचेंज रेट
+perdagangan | व्यापार | vyāpār
+tabungan | बचत | bachat | rekening tabungan: बचत खाता
+asuransi | बीमा | bīmā
+kebangkrutan | दिवालियापन | divāliyāpan
+monopoli | एकाधिकार | ekādhikār
+berinvestasi | निवेश करना | nivesh karnā
+menabung | बचत करना | bachat karnā | juga: पैसे बचाना
+# ---------- ilmu
+kuesioner | प्रश्नावली | prashnāvalī
+responden | उत्तरदाता | uttardātā
+korelasi | सहसंबंध | sahsambandh
+makalah | शोध पत्र | shodh patra | santai: पेपर
+referensi | संदर्भ | sandarbh | daftar referensi: संदर्भ सूची
+beasiswa | छात्रवृत्ति | chhātravṛtti | santai: स्कॉलरशिप
+gelarakademik | उपाधि | upādhi | santai: डिग्री
+dosen | प्राध्यापक | prādhyāpak | perempuan: प्राध्यापिका; santai: प्रोफ़ेसर
+meneliti | शोध करना | shodh karnā | juga: अनुसंधान करना
+menerbitkan | प्रकाशित करना | prakāshit karnā
+# ---------- hukum
+pemilih | मतदाता | matdātā
+oposisi | विपक्ष | vipakṣ
+kampanyepolitik | चुनाव प्रचार | chunāv prachār
+saksi | गवाह | gavāh | baku: साक्षी
+terdakwa | अभियुक्त | abhiyukt | santai: आरोपी
+putusan | फ़ैसला | faislā | baku: निर्णय
+denda | जुर्माना | jurmānā
+rancanganuu | विधेयक | vidheyak | santai: बिल
+mengesahkan | पारित करना | pārit karnā | mengesahkan undang-undang: क़ानून पारित करना
+memberisuara | मतदान करना | matdān karnā | santai: वोट देना
+# ---------- budaya
+sutradara | निर्देशक | nirdeshak
+galeri | कला दीर्घा | kalā dīrghā | santai: गैलरी
+kerajinantangan | हस्तशिल्प | hastashilp
+pertunjukan | प्रस्तुति | prastuti | santai: शो
+naskah | पटकथा | paṭkathā | naskah film; naskah kuno: पांडुलिपि
+orkestra | वाद्यवृंद | vādyavṛnd | santai: ऑर्केस्ट्रा
+kostum | वेशभूषा | veshbhūṣā | santai: कॉस्ट्यूम
+motif | अलंकरण | alaṅkaraṇ | santai: डिज़ाइन
+menampilkan | प्रस्तुत करना | prastut karnā
+melestarikanbudaya | सहेजना | sahejnā | juga: परंपरा को जीवित रखना
+# ---------- medis
+diabetes | मधुमेह | madhumeh | santai: शुगर, डायबिटीज़
+kolesterol | कोलेस्ट्रॉल | kolesṭrŏl
+rontgen | एक्स-रे | eks-re
+rujukan | रेफ़रल पत्र | refaral patra | dirujuk: रेफ़र किया जाना
+rekammedis | चिकित्सा रिकॉर्ड | chikitsā rikŏrḍ | santai: मेडिकल रिकॉर्ड
+kesehatanmental | मानसिक स्वास्थ्य | mānasik svāsthya
+pencegahan | रोकथाम | roktham | juga: बचाव
+kekebalantubuh | रोग प्रतिरोधक क्षमता | rog pratirodhak kṣamtā | santai: इम्युनिटी
+mendiagnosis | निदान करना | nidān karnā
+merawat | देखभाल करना | dekhbhāl karnā | mengobati: इलाज करना
+# ---------- teknologi
+pengaturan | सेटिंग्स | seṭiṅgs
+pesangalat | त्रुटि संदेश | truṭi sandesh | santai: एरर मैसेज
+jaringannirkabel | वायरलेस नेटवर्क | vāyarles neṭvark | santai: वाई-फ़ाई
+pemeliharaan | रखरखाव | rakhrakhāv | santai: मेंटेनेंस
+autentikasi | प्रमाणीकरण | pramāṇīkaraṇ
+akses | पहुँच | pahuṃch | santai: एक्सेस
+pusatdata | डेटा सेंटर | ḍeṭā senṭar
+fitur | फ़ीचर | fīchar | baku: विशेषता
+mulaiulang | रीस्टार्ट करना | rīsṭārṭ karnā | baku: पुनः आरंभ करना
+mencadangkan | बैकअप लेना | baikap lenā
+# ---------- pariwisata
+tarif | शुल्क | shulk | ongkos naik kendaraan: किराया
+cagarbudaya | धरोहर स्थल | dharohar sthal | juga: विरासत स्थल
+brosur | विवरणिका | vivaraṇikā | santai: ब्रोशर
+tiketmasuk | प्रवेश टिकट | pravesh ṭikaṭ
+ekowisata | पारिस्थितिक पर्यटन | pāristhitik paryaṭan | santai: इको-टूरिज़्म
+kuliner | खान-पान | khān-pān | masakan khas: व्यंजन
+resor | रिज़ॉर्ट | rizŏrṭ
+lapormasuk | चेक-इन | chek-in | lapor keluar: चेक-आउट
+memperpanjang | बढ़ाना | baṛhānā | memperpanjang visa: वीज़ा बढ़वाना
+menjelajahi | घूमना | ghūmnā | baku: अन्वेषण करना
+# ---------- pemasaran
+ulasan | समीक्षा | samīkṣā | santai: रिव्यू
+loyalitas | निष्ठा | niṣṭhā | loyalitas pelanggan: ग्राहक निष्ठा
+segmenpasar | बाज़ार खंड | bāzār khaṇḍ
+citramerek | ब्रांड छवि | brāṇḍ chhavi
+distribusi | वितरण | vitaraṇ
+kemasan | पैकेजिंग | paikejiṅg
+pemasok | आपूर्तिकर्ता | āpūrtikartā | santai: सप्लायर
+komisi | कमीशन | kamīshan
+mempromosikan | प्रचार करना | prachār karnā | santai: प्रमोट करना
+menargetkan | लक्षित करना | lakṣit karnā | santai: टारगेट करना
+# ---------- abstrak
+kejujuran | ईमानदारी | īmāndārī
+empati | सहानुभूति | sahānubhūti | juga: समानुभूति
+ambisi | महत्वाकांक्षा | mahatvākāṅkṣā
+penderitaan | पीड़ा | pīṛā | juga: दुख
+pengorbanan | त्याग | tyāg | juga: बलिदान
+kerinduan | तड़प | taṛap | rindu seseorang: किसी की याद आना
+keyakinan | विश्वास | vishvās | keyakinan agama: आस्था
+integritas | सत्यनिष्ठा | satyaniṣṭhā
+merenungkan | चिंतन करना | chintan karnā | juga: सोच-विचार करना
+menyadari | एहसास होना | ehsās honā | pola: मुझे एहसास हुआ कि ...
+# ---------- formal
+lampiran | संलग्नक | saṃlagnak | santai: अटैचमेंट
+tembusan | प्रतिलिपि | pratilipi | di surat: प्रतिलिपि: ...
+perihal | विषय | viṣay | di kepala surat: विषय: ...
+undanganresmi | औपचारिक निमंत्रण | aupchārik nimantraṇ
+notakesepahaman | समझौता ज्ञापन | samjhautā jñāpan
+laporantahunan | वार्षिक रिपोर्ट | vārṣik riporṭ | baku: वार्षिक प्रतिवेदन
+sambutan | स्वागत भाषण | svāgat bhāṣaṇ
+protokol | शिष्टाचार | shiṣṭāchār | aturan acara resmi: प्रोटोकॉल
+meresmikan | उद्घाटन करना | udghāṭan karnā
+menandatangani | हस्ताक्षर करना | hastākṣar karnā | santai: साइन करना
+# ---------- wacana
+nada | लहजा | lahjā | juga: स्वर
+bias | पूर्वाग्रह | pūrvāgrah | keberpihakan: पक्षपात
+propaganda | दुष्प्रचार | duṣprachār | santai: प्रोपेगैंडा
+eufemisme | शिष्टोक्ति | shiṣṭokti | kata yang diperhalus: नरम शब्द
+generalisasi | सामान्यीकरण | sāmānyīkaraṇ
+sarkasme | व्यंग्य | vyaṅgya | sindiran: ताना
+analogi | सादृश्य | sādṛshya
+penekanan | ज़ोर | zor | memberi penekanan: ज़ोर देना
+mengutarakan | व्यक्त करना | vyakt karnā | mengutarakan pendapat: राय व्यक्त करना
+memelintir | तोड़-मरोड़ करना | toṛ-maroṛ karnā | memelintir fakta: तथ्यों को तोड़-मरोड़कर पेश करना
+# ---------- kiasan
+personifikasi | मानवीकरण | mānavīkaraṇ
+alegori | रूपक कथा | rūpak kathā | juga: अन्योक्ति
+pantun | पंतुन | pantun | puisi tradisional Melayu; tidak ada padanan Hindi
+ungkapan | अभिव्यक्ति | abhivyakti | ungkapan tetap: मुहावरा
+maknaganda | द्विअर्थ | dviarth | kalimat bermakna ganda: द्विअर्थी वाक्य
+sajak | छंद | chhand | rima: तुक
+mitos | मिथक | mithak | juga: पौराणिक कथा
+perbandingan | तुलना | tulnā | dalam majas: उपमा
+mengibaratkan | उपमा देना | upmā denā | pola: ... की तुलना ... से करना
+melambangkan | प्रतीक होना | pratīk honā | pola: ... का प्रतीक है
 `,
   phrases: `
 s1 | आप कैसे हैं? | āp kaise haiṃ?

@@ -816,6 +816,167 @@ konotasi | коннотация | konnotatsiya | juga: оттенок значе
 dongeng | сказка | skazka
 fabel | басня | basnya
 puitis | поэтичный | poetichnyy | juga: поэтический
+# Gelombang 3 B2–C2
+magang | стажировка | stazhirovka | peserta magang: стажёр
+riwayathidup | резюме | rezyume
+jabatan | должность | dolzhnost'
+tunjangan | надбавка | nadbavka | tunjangan sosial: пособие; fasilitas karyawan: льготы
+kinerja | эффективность работы | effektivnost' raboty | juga: результативность
+pelatihan | обучение | obucheniye | kursus pelatihan: тренинг
+kantorpusat | головной офис | golovnoy ofis | juga: штаб-квартира
+pensiun | пенсия | pensiya | pensiun (berhenti kerja) = выйти на пенсию
+mendelegasikan | делегировать | delegirovat' | juga: поручать
+mengelola | управлять | upravlyat' | + bentuk instrumental
+judulberita | заголовок | zagolovok
+komentar | комментарий | kommentariy
+tautan | ссылка | ssylka
+siniar | подкаст | podkast
+majalah | журнал | zhurnal
+sensor | цензура | tsenzura
+kreatorkonten | создатель контента | sozdatel' kontenta | santai: блогер
+liputan | репортаж | reportazh | juga: освещение событий
+memverifikasi | проверять | proveryat' | perfektif: проверить
+membagikan | делиться | delit'sya | perfektif: поделиться; repost: репостить
+limbah | отходы | otkhody | bentuk jamak; limbah industri: промышленные отходы
+ekosistem | экосистема | ekosistema
+keanekaragamanhayati | биоразнообразие | bioraznoobraziye
+panelsurya | солнечная панель | solnechnaya panel' | jamak: солнечные панели
+bahanbakarfosil | ископаемое топливо | iskopayemoye toplivo
+jejakkarbon | углеродный след | uglerodnyy sled
+kompos | компост | kompost
+banjir | наводнение | navodneniye | banjir bandang: паводок
+melestarikan | беречь | berech' | perfektif: сберечь; беречь природу = melestarikan alam
+menanam | сажать | sazhat' | perfektif: посадить
+akibatnya | в результате | v rezul'tate | juga: вследствие этого
+disisilain | с другой стороны | s drugoy storony
+padadasarnya | по сути | po suti | juga: в сущности
+bagaimanapun | всё равно | vsyo ravno | resmi: так или иначе
+secaraumum | в целом | v tselom | juga: в общем
+kompromi | компромисс | kompromiss
+keberatan | возражение | vozrazheniye
+topik | тема | tema
+menanggapi | отвечать | otvechat' | perfektif: ответить; juga: реагировать
+mempertanyakan | ставить под сомнение | stavit' pod somneniye | perfektif: поставить под сомнение
+resesi | рецессия | retsessiya | juga: спад
+subsidi | субсидия | subsidiya
+nilaitukar | валютный курс | valyutnyy kurs | santai: курс
+perdagangan | торговля | torgovlya
+tabungan | сбережения | sberezheniya | bentuk jamak
+asuransi | страхование | strakhovaniye | polis asuransi: страховка
+kebangkrutan | банкротство | bankrotstvo | bangkrut: обанкротиться
+monopoli | монополия | monopoliya
+berinvestasi | инвестировать | investirovat' | juga: вкладывать деньги
+menabung | копить | kopit' | perfektif: накопить; juga: откладывать деньги
+kuesioner | анкета | anketa | juga: опросник
+responden | респондент | respondent
+korelasi | корреляция | korrelyatsiya
+makalah | научная статья | nauchnaya stat'ya | makalah kuliah: реферат; makalah konferensi: доклад
+referensi | ссылка на источник | ssylka na istochnik | daftar pustaka: список литературы
+beasiswa | стипендия | stipendiya
+gelarakademik | учёная степень | uchyonaya stepen'
+dosen | преподаватель | prepodavatel' | perempuan: преподавательница
+meneliti | исследовать | issledovat'
+menerbitkan | публиковать | publikovat' | perfektif: опубликовать
+pemilih | избиратель | izbiratel' | perempuan: избирательница
+oposisi | оппозиция | oppozitsiya
+kampanyepolitik | предвыборная кампания | predvybornaya kampaniya
+saksi | свидетель | svidetel' | perempuan: свидетельница
+terdakwa | подсудимый | podsudimyy | perempuan: подсудимая; juga: обвиняемый
+putusan | приговор | prigovor | perkara perdata: решение суда
+denda | штраф | shtraf
+rancanganuu | законопроект | zakonoproyekt
+mengesahkan | принимать | prinimat' | perfektif: принять; принять закон = mengesahkan undang-undang
+memberisuara | голосовать | golosovat' | perfektif: проголосовать
+sutradara | режиссёр | rezhissyor
+galeri | галерея | galereya
+kerajinantangan | ремесло | remeslo | barang kerajinan: изделия ручной работы
+pertunjukan | спектакль | spektakl' | penampilan di panggung: выступление
+naskah | сценарий | stsenariy | naskah drama: пьеса
+orkestra | оркестр | orkestr
+kostum | костюм | kostyum
+motif | узор | uzor | juga: орнамент
+menampilkan | показывать | pokazyvat' | perfektif: показать; tampil: выступать
+melestarikanbudaya | сохранять | sokhranyat' | perfektif: сохранить; сохранять традиции = melestarikan tradisi
+diabetes | диабет | diabet | lengkap: сахарный диабет
+kolesterol | холестерин | kholesterin
+rontgen | рентгеновский снимок | rentgenovskiy snimok | santai: рентген
+rujukan | направление | napravleniye | направление к врачу = rujukan ke dokter
+rekammedis | медицинская карта | meditsinskaya karta | santai: медкарта
+kesehatanmental | психическое здоровье | psikhicheskoye zdorov'ye | juga: ментальное здоровье
+pencegahan | профилактика | profilaktika | juga: предотвращение
+kekebalantubuh | иммунитет | immunitet
+mendiagnosis | ставить диагноз | stavit' diagnoz | perfektif: поставить диагноз
+merawat | ухаживать | ukhazhivat' | ухаживать за + instrumental; mengobati: лечить
+pengaturan | настройки | nastroyki | bentuk jamak
+pesangalat | сообщение об ошибке | soobshcheniye ob oshibke
+jaringannirkabel | беспроводная сеть | besprovodnaya set' | santai: вайфай
+pemeliharaan | техническое обслуживание | tekhnicheskoye obsluzhivaniye
+autentikasi | аутентификация | autentifikatsiya
+akses | доступ | dostup
+pusatdata | центр обработки данных | tsentr obrabotki dannykh | singkatan: ЦОД; santai: дата-центр
+fitur | функция | funktsiya
+mulaiulang | перезагружать | perezagruzhat' | perfektif: перезагрузить
+mencadangkan | делать резервную копию | delat' rezervnuyu kopiyu | perfektif: сделать; santai: делать бэкап
+tarif | тариф | tarif
+cagarbudaya | объект культурного наследия | obyekt kul'turnogo naslediya
+brosur | брошюра | broshyura | lembar lipat: буклет
+tiketmasuk | входной билет | vkhodnoy bilet
+ekowisata | экотуризм | ekoturizm
+kuliner | кухня | kukhnya | kuliner lokal: местная кухня
+resor | курорт | kurort
+lapormasuk | регистрация | registratsiya | santai: чек-ин
+memperpanjang | продлевать | prodlevat' | perfektif: продлить
+menjelajahi | исследовать | issledovat' | melihat-lihat: осматривать
+ulasan | отзыв | otzyv
+loyalitas | лояльность | loyal'nost'
+segmenpasar | сегмент рынка | segment rynka
+citramerek | имидж бренда | imidzh brenda
+distribusi | дистрибуция | distributsiya | juga: распространение
+kemasan | упаковка | upakovka
+pemasok | поставщик | postavshchik
+komisi | комиссия | komissiya
+mempromosikan | продвигать | prodvigat' | perfektif: продвинуть
+menargetkan | ориентироваться на | oriyentirovat'sya na | + akusatif; juga: нацеливаться на
+kejujuran | честность | chestnost'
+empati | эмпатия | empatiya | juga: сочувствие
+ambisi | амбиции | ambitsii | biasanya jamak; juga: честолюбие
+penderitaan | страдание | stradaniye
+pengorbanan | жертва | zhertva | juga: самопожертвование
+kerinduan | тоска | toska | rindu kampung halaman: тоска по родине
+keyakinan | убеждение | ubezhdeniye | iman: вера
+integritas | порядочность | poryadochnost' | juga: принципиальность
+merenungkan | размышлять | razmyshlyat' | размышлять о + preposisional
+menyadari | осознавать | osoznavat' | perfektif: осознать
+lampiran | приложение | prilozheniye | dalam lampiran: в приложении
+tembusan | копия | kopiya | копия для … = tembusan kepada …
+perihal | тема письма | tema pis'ma
+undanganresmi | официальное приглашение | ofitsial'noye priglasheniye
+notakesepahaman | меморандум о взаимопонимании | memorandum o vzaimoponimanii
+laporantahunan | годовой отчёт | godovoy otchyot
+sambutan | приветственное слово | privetstvennoye slovo | juga: приветственная речь
+protokol | протокол | protokol | juga berarti notulen; etiket resmi: церемониал
+meresmikan | открывать | otkryvat' | perfektif: открыть; resmi: торжественно открыть
+menandatangani | подписывать | podpisyvat' | perfektif: подписать
+nada | тон | ton
+bias | предвзятость | predvzyatost' | bersikap bias: предвзятый
+propaganda | пропаганда | propaganda
+eufemisme | эвфемизм | evfemizm
+generalisasi | обобщение | obobshcheniye
+sarkasme | сарказм | sarkazm
+analogi | аналогия | analogiya
+penekanan | акцент | aktsent | делать акцент на + preposisional = memberi penekanan pada
+mengutarakan | высказывать | vyskazyvat' | perfektif: высказать
+memelintir | искажать | iskazhat' | perfektif: исказить; искажать факты = memelintir fakta
+personifikasi | олицетворение | olitsetvoreniye
+alegori | аллегория | allegoriya
+pantun | пантун | pantun | puisi Melayu empat baris
+ungkapan | выражение | vyrazheniye
+maknaganda | двойной смысл | dvoynoy smysl
+sajak | стих | stikh | jamak: стихи; rima: рифма
+mitos | миф | mif
+perbandingan | сопоставление | sopostavleniye | juga: сравнение
+mengibaratkan | сравнивать | sravnivat' | perfektif: сравнить; сравнивать с + instrumental
+melambangkan | символизировать | simvolizirovat'
 `,
   phrases: `
 s1 | Как дела? | kak dela?

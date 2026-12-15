@@ -816,6 +816,167 @@ konotasi | ความหมายแฝง | khwam mai faeng
 dongeng | นิทาน | nithan
 fabel | นิทานสัตว์ | nithan sat | fabel Aesop: นิทานอีสป (nithan isop)
 puitis | เชิงกวี | choeng kawi | ภาษาเชิงกวี = bahasa puitis
+# Gelombang 3 B2–C2
+magang | การฝึกงาน | kan fuek ngan | pemagang: นักศึกษาฝึกงาน
+riwayathidup | ประวัติย่อ | prawat yo | santai: เรซูเม่ (resume)
+jabatan | ตำแหน่ง | tamnaeng
+tunjangan | สวัสดิการ | sawatdikan | uang tunjangan harian: เบี้ยเลี้ยง (bia liang)
+kinerja | ผลการปฏิบัติงาน | phon kan patibat ngan | santai: ผลงาน (phon ngan)
+pelatihan | การฝึกอบรม | kan fuek op rom
+kantorpusat | สำนักงานใหญ่ | samnakngan yai
+pensiun | การเกษียณอายุ | kan kasian ayu | santai: เกษียณ (kasian)
+mendelegasikan | มอบหมาย | mop mai
+mengelola | บริหาร | borihan | juga: จัดการ (chat kan)
+judulberita | พาดหัวข่าว | phat hua khao
+komentar | ความคิดเห็น | khwam khit hen | di media sosial: คอมเมนต์ (khommen)
+tautan | ลิงก์ | ling
+siniar | พอดแคสต์ | photkhat
+majalah | นิตยสาร | nittayasan
+sensor | การเซ็นเซอร์ | kan sensoe
+kreatorkonten | ครีเอเตอร์ | khrieto | resmi: ผู้สร้างคอนเทนต์ (phu sang khonthen)
+liputan | การรายงานข่าว | kan rai ngan khao
+memverifikasi | ตรวจสอบ | truat sop
+membagikan | แชร์ | chae
+limbah | ของเสีย | khong sia | limbah cair: น้ำเสีย (nam sia)
+ekosistem | ระบบนิเวศ | rabop niwet
+keanekaragamanhayati | ความหลากหลายทางชีวภาพ | khwam lak lai thang chiwaphap
+panelsurya | แผงโซลาร์เซลล์ | phaeng sola sel
+bahanbakarfosil | เชื้อเพลิงฟอสซิล | chuea phloeng fotsin
+jejakkarbon | คาร์บอนฟุตพริ้นท์ | khabon futprin | resmi: รอยเท้าคาร์บอน (roi thao khabon)
+kompos | ปุ๋ยหมัก | pui mak
+banjir | น้ำท่วม | nam thuam | resmi: อุทกภัย (utthokkaphai)
+melestarikan | อนุรักษ์ | anurak
+menanam | ปลูก | pluk | menanam pohon: ปลูกต้นไม้
+akibatnya | ผลก็คือ | phon ko khue
+disisilain | ในอีกด้านหนึ่ง | nai ik dan nueng
+padadasarnya | โดยพื้นฐาน | doi phuen than | juga: โดยหลักแล้ว (doi lak laeo)
+bagaimanapun | ไม่ว่าอย่างไรก็ตาม | mai wa yang rai ko tam
+secaraumum | โดยทั่วไป | doi thua pai
+kompromi | การประนีประนอม | kan pranipranom
+keberatan | ข้อคัดค้าน | kho khat khan
+topik | หัวข้อ | hua kho
+menanggapi | ตอบสนอง | top sanong
+mempertanyakan | ตั้งคำถาม | tang kham tham
+resesi | ภาวะเศรษฐกิจถดถอย | phawa setthakit thot thoi
+subsidi | เงินอุดหนุน | ngoen ut nun
+nilaitukar | อัตราแลกเปลี่ยน | attra laek plian
+perdagangan | การค้า | kan kha
+tabungan | เงินออม | ngoen om
+asuransi | ประกันภัย | prakan phai | asuransi jiwa: ประกันชีวิต (prakan chiwit)
+kebangkrutan | การล้มละลาย | kan lom lalai
+monopoli | การผูกขาด | kan phuk khat
+berinvestasi | ลงทุน | long thun
+menabung | ออมเงิน | om ngoen | santai: เก็บเงิน (kep ngoen)
+kuesioner | แบบสอบถาม | baep sop tham
+responden | ผู้ตอบแบบสอบถาม | phu top baep sop tham
+korelasi | สหสัมพันธ์ | sahasamphan | santai: ความสัมพันธ์
+makalah | บทความวิชาการ | bot khwam wichakan | makalah tugas kuliah: รายงาน (rai ngan)
+referensi | เอกสารอ้างอิง | ekkasan ang ing
+beasiswa | ทุนการศึกษา | thun kan sueksa
+gelarakademik | ปริญญา | parinya
+dosen | อาจารย์ | achan | lengkap: อาจารย์มหาวิทยาลัย
+meneliti | วิจัย | wichai
+menerbitkan | ตีพิมพ์ | ti phim
+pemilih | ผู้มีสิทธิเลือกตั้ง | phu mi sitthi lueak tang
+oposisi | ฝ่ายค้าน | fai khan
+kampanyepolitik | การหาเสียง | kan ha siang
+saksi | พยาน | phayan
+terdakwa | จำเลย | chamloei
+putusan | คำพิพากษา | kham phiphaksa
+denda | ค่าปรับ | kha prap
+rancanganuu | ร่างกฎหมาย | rang kotmai
+mengesahkan | รับรอง | rap rong | mengesahkan RUU: ผ่านร่างกฎหมาย
+memberisuara | ลงคะแนนเสียง | long khanaen siang | santai: โหวต (wot)
+sutradara | ผู้กำกับ | phu kamkap
+galeri | หอศิลป์ | ho sin | juga: แกลเลอรี (kaelloeri)
+kerajinantangan | งานหัตถกรรม | ngan hatthakam
+pertunjukan | การแสดง | kan sadaeng
+naskah | บทละคร | bot lakhon | naskah film: บทภาพยนตร์
+orkestra | วงออร์เคสตรา | wong okhetsatra | juga: วงดุริยางค์ (wong duriyang)
+kostum | เครื่องแต่งกาย | khrueang taeng kai | santai: ชุด (chut)
+motif | ลวดลาย | luat lai
+menampilkan | จัดแสดง | chat sadaeng
+melestarikanbudaya | สืบสาน | suep san | juga: อนุรักษ์ (anurak)
+diabetes | โรคเบาหวาน | rok bao wan
+kolesterol | คอเลสเตอรอล | kholetsatoron
+rontgen | ภาพเอกซเรย์ | phap eksare
+rujukan | ใบส่งตัว | bai song tua
+rekammedis | เวชระเบียน | wetcharabian | santai: ประวัติการรักษา
+kesehatanmental | สุขภาพจิต | sukhaphap chit
+pencegahan | การป้องกัน | kan pong kan
+kekebalantubuh | ภูมิคุ้มกัน | phum khum kan
+mendiagnosis | วินิจฉัย | winitchai
+merawat | ดูแล | du lae | mengobati: รักษา (raksa)
+pengaturan | การตั้งค่า | kan tang kha
+pesangalat | ข้อความแสดงข้อผิดพลาด | kho khwam sadaeng kho phit phlat
+jaringannirkabel | เครือข่ายไร้สาย | khruea khai rai sai | santai: ไวไฟ (wai fai)
+pemeliharaan | การบำรุงรักษา | kan bamrung raksa
+autentikasi | การยืนยันตัวตน | kan yuen yan tua ton
+akses | สิทธิ์การเข้าถึง | sit kan khao thueng | mengakses: เข้าถึง (khao thueng)
+pusatdata | ศูนย์ข้อมูล | sun khomun | juga: ดาต้าเซ็นเตอร์
+fitur | ฟีเจอร์ | fichoe | resmi: คุณสมบัติ (khunnasombat)
+mulaiulang | รีสตาร์ต | ristat | resmi: เริ่มระบบใหม่ (roem rabop mai)
+mencadangkan | สำรองข้อมูล | samrong khomun
+tarif | อัตราค่าบริการ | attra kha borikan | tarif kamar: ค่าห้อง (kha hong)
+cagarbudaya | โบราณสถาน | boran sathan
+brosur | แผ่นพับ | phaen phap | juga: โบรชัวร์ (brochua)
+tiketmasuk | บัตรเข้าชม | bat khao chom | biaya masuk: ค่าเข้าชม
+ekowisata | การท่องเที่ยวเชิงนิเวศ | kan thong thiao choeng niwet
+kuliner | อาหารท้องถิ่น | ahan thong thin | wisata kuliner: การท่องเที่ยวเชิงอาหาร
+resor | รีสอร์ต | risot
+lapormasuk | การเช็กอิน | kan chek in | resmi: การลงทะเบียนเข้าพัก
+memperpanjang | ขยายเวลา | khayai wela | memperpanjang menginap: พักต่อ (phak to)
+menjelajahi | สำรวจ | samruat | berkeliling melihat: เที่ยวชม (thiao chom)
+ulasan | รีวิว | riwio | resmi: บทวิจารณ์ (bot wichan)
+loyalitas | ความภักดี | khwam phakdi | loyalitas merek: ความภักดีต่อแบรนด์
+segmenpasar | กลุ่มตลาด | klum talat | istilah teknis: ส่วนตลาด (suan talat)
+citramerek | ภาพลักษณ์แบรนด์ | phap lak baen
+distribusi | การจัดจำหน่าย | kan chat chamnai
+kemasan | บรรจุภัณฑ์ | banchuphan | santai: แพ็กเกจ (phaekket)
+pemasok | ซัพพลายเออร์ | sapphlaioe | resmi: ผู้จัดหาสินค้า (phu chat ha sinkha)
+komisi | ค่าคอมมิชชัน | kha khommitchan | santai: ค่าคอม (kha khom)
+mempromosikan | โปรโมต | promot | resmi: ส่งเสริมการขาย (song soem kan khai)
+menargetkan | มุ่งเป้า | mung pao | menyasar kelompok: เจาะกลุ่ม (chao klum)
+kejujuran | ความซื่อสัตย์ | khwam sue sat
+empati | ความเห็นอกเห็นใจ | khwam hen ok hen chai
+ambisi | ความทะเยอทะยาน | khwam thayoe thayan
+penderitaan | ความทุกข์ | khwam thuk | juga: ความทุกข์ทรมาน
+pengorbanan | การเสียสละ | kan sia sala
+kerinduan | ความคิดถึง | khwam khit thueng
+keyakinan | ความเชื่อ | khwam chuea | percaya diri: ความมั่นใจ (khwam man chai)
+integritas | ความซื่อตรง | khwam sue trong
+merenungkan | ไตร่ตรอง | trai trong
+menyadari | ตระหนัก | tranak | juga: รู้ตัว (ru tua)
+lampiran | เอกสารแนบ | ekkasan naep
+tembusan | สำเนาเรียน | samnao rian
+perihal | เรื่อง | rueang | baris perihal dalam surat resmi
+undanganresmi | หนังสือเชิญ | nangsue choen | kartu undangan: บัตรเชิญ (bat choen)
+notakesepahaman | บันทึกความเข้าใจ | banthuek khwam khao chai | singkatan: MOU
+laporantahunan | รายงานประจำปี | rai ngan pracham pi
+sambutan | คำกล่าว | kham klao | sambutan pembukaan: คำกล่าวเปิดงาน
+protokol | พิธีการ | phithikan | petugas protokol: เจ้าหน้าที่พิธีการ
+meresmikan | เปิดอย่างเป็นทางการ | poet yang pen thangkan | upacara peresmian: พิธีเปิด (phithi poet)
+menandatangani | ลงนาม | long nam | santai: เซ็น (sen)
+nada | น้ำเสียง | nam siang
+bias | ความลำเอียง | khwam lam iang | juga: อคติ (akhati)
+propaganda | โฆษณาชวนเชื่อ | khotsana chuan chuea
+eufemisme | คำรื่นหู | kham ruen hu
+generalisasi | การเหมารวม | kan mao ruam
+sarkasme | การถากถาง | kan thak thang
+analogi | การเทียบเคียง | kan thiap khiang
+penekanan | การเน้นย้ำ | kan nen yam
+mengutarakan | แสดงความคิดเห็น | sadaeng khwam khit hen
+memelintir | บิดเบือน | bit buean | memelintir fakta: บิดเบือนข้อเท็จจริง
+personifikasi | บุคคลวัต | bukkhalawat
+alegori | อุปมานิทัศน์ | uppamanithat
+pantun | ปันตุน | pantun | puisi Melayu empat baris; padanan Thai terdekat: กลอน
+ungkapan | สำนวนโวหาร | samnuan wohan | singkat: สำนวน (samnuan)
+maknaganda | ความหมายสองนัย | khwam mai song nai
+sajak | กลอน | klon | juga: บทกวี (bot kawi)
+mitos | ตำนาน | tamnan | anggapan keliru: ความเชื่อผิด ๆ
+perbandingan | การเปรียบเทียบ | kan priap thiap
+mengibaratkan | เปรียบเสมือน | priap samuean
+melambangkan | เป็นสัญลักษณ์ของ | pen sanyalak khong
 `,
   phrases: `
 s1 | สบายดีไหม | sabai di mai?
