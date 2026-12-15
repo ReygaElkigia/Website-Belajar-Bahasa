@@ -142,7 +142,7 @@ export interface BookWord {
 /** Satu buku: kelompok huruf, plus kata yang hanya memakai huruf kelompok itu. */
 export type WritingBookSet = PracticeSet & {
   /** Kanji JLPT: data goresan dimuat dari public/kanji per potongan 60 kanji. */
-  kanji?: { level: "n5" | "n4"; pos: number[] };
+  kanji?: { level: "n5" | "n4" | "n3" | "n2" | "n1"; pos: number[] };
   words?: BookWord[];
 };
 
@@ -181,17 +181,30 @@ export function writingBookSets(l: Language, strokeChars: (file: string) => stri
   const base: WritingBookSet[] = writingSets(l);
   if (l.slug === "jepang") {
     const levels = kanjiLevels as unknown as Record<string, [string, string, number][]>;
-    for (const level of ["n5", "n4"] as const) {
-      const rows = levels[level.toUpperCase()];
-      base.push({
-        id: `kanji-${level}`,
-        title: `Kanji ${level.toUpperCase()}`,
-        guides: "cjk",
-        only: rows.map((r) => r[0]),
-        glyphs: rows.map((r) => ({ char: r[0], roman: r[1].split(";")[0] })),
-        kanji: { level, pos: rows.map((_, i) => i) },
-        note: `${rows.length} kanji JLPT ${level.toUpperCase()}, urut dari yang paling sering dipakai.`,
-      });
+    for (const level of ["n5", "n4", "n3", "n2", "n1"] as const) {
+      const L = level.toUpperCase();
+      const rows = levels[L];
+      // Tingkat besar (N3 ke atas) dibagi jilid sekitar 120 kanji (±25 halaman) agar buku tidak terlalu panjang.
+      const parts = rows.length > 200 ? Math.ceil(rows.length / 125) : 1;
+      const size = Math.ceil(rows.length / parts);
+      for (let p = 0; p < parts; p++) {
+        const from = p * size;
+        const part = rows.slice(from, from + size);
+        const range = `${from + 1}–${from + part.length}`;
+        base.push({
+          id: parts > 1 ? `kanji-${level}-${p + 1}` : `kanji-${level}`,
+          title: parts > 1 ? `Kanji ${L} · ${range}` : `Kanji ${L}`,
+          ...(parts > 1 ? { group: `Kanji ${L}`, tab: range } : {}),
+          guides: "cjk",
+          only: part.map((r) => r[0]),
+          glyphs: part.map((r) => ({ char: r[0], roman: r[1].split(";")[0] })),
+          kanji: { level, pos: part.map((_, i) => from + i) },
+          note:
+            parts > 1
+              ? `Kanji JLPT ${L} nomor ${range} dari ${rows.length}, urut dari yang paling sering dipakai.`
+              : `${rows.length} kanji JLPT ${L}, urut dari yang paling sering dipakai.`,
+        });
+      }
     }
   }
   return base.map((set) => {

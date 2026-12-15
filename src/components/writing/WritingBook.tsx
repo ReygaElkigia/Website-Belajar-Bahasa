@@ -21,6 +21,14 @@ type Tool = "pen" | "eraser";
 /** Kolom baris kata: kelipatan panjang kata agar tiap pengulangan sejajar (8 kolom di layar lebar, 4 di HP). */
 const wordCols = (len: number) =>
   ({ "--wb-cols": len * Math.max(1, Math.floor(8 / len)), "--wb-cols-m": len * Math.max(1, Math.floor(4 / len)) }) as React.CSSProperties;
+/** Lima huruf per halaman; sisa satu atau dua huruf di akhir ikut halaman sebelumnya agar tidak ada halaman yang nyaris kosong. */
+function chunkChars(chars: string[]): string[][] {
+  const out: string[][] = [];
+  for (let i = 0; i < chars.length; i += CHARS_PER_PAGE) out.push(chars.slice(i, i + CHARS_PER_PAGE));
+  if (out.length > 1 && out[out.length - 1].length <= 2) out[out.length - 2].push(...out.pop()!);
+  return out;
+}
+
 type Page = { kind: "chars"; items: string[] } | { kind: "words"; items: NonNullable<WritingBookSet["words"]> };
 
 interface Props {
@@ -236,8 +244,8 @@ export function WritingBook({ slug, sets, tts, dir, speakable = true }: Props) {
         if (items.length) out.push({ kind: "chars", items });
       }
       const rest = chars.filter((c) => !used.has(c));
-      for (let i = 0; i < rest.length; i += CHARS_PER_PAGE) out.push({ kind: "chars", items: rest.slice(i, i + CHARS_PER_PAGE) });
-    } else for (let i = 0; i < chars.length; i += CHARS_PER_PAGE) out.push({ kind: "chars", items: chars.slice(i, i + CHARS_PER_PAGE) });
+      for (const items of chunkChars(rest)) out.push({ kind: "chars", items });
+    } else for (const items of chunkChars(chars)) out.push({ kind: "chars", items });
     const words = set?.words ?? [];
     for (let i = 0; i < words.length; i += WORDS_PER_PAGE) out.push({ kind: "words", items: words.slice(i, i + WORDS_PER_PAGE) });
     return out;

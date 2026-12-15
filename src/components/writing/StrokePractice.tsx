@@ -48,6 +48,8 @@ export interface PracticeSet {
   pages?: string[][];
   /** Kelompok tab di atas (mis. "HSK 1"); set dengan group yang sama tampil sebagai sub-tab */
   group?: string;
+  /** Label pendek di sub-tab (mis. "1–123"); default title */
+  tab?: string;
   guides: Guides;
 }
 
