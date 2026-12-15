@@ -7,6 +7,7 @@ import { loadChunk } from "@/lib/kanji";
 import { loadInk, loadPlace, saveInk, savePlace, simplify, touches, type Ink, type Stroke } from "@/lib/writingBook";
 import type { WritingBookSet } from "@/data/writingSets";
 import { Glyph, load, type StrokeData } from "./StrokePractice";
+import { SetTabs } from "./SetTabs";
 
 /** Huruf per halaman buku, kata per halaman latihan kata. */
 const CHARS_PER_PAGE = 5;
@@ -346,22 +347,16 @@ export function WritingBook({ slug, sets, tts, dir, speakable = true }: Props) {
   return (
     <div className="wb" ref={top}>
       <div className="wb-bar panel">
-        <label className="sp-select">
-          <span className="small muted">Buku</span>
-          <select
-            value={set.id}
-            onChange={(e) => {
-              setSetId(e.target.value);
-              setPageNo(0);
-            }}
-          >
-            {sets.map((s) => (
-              <option key={s.id} value={s.id}>
-                {s.title}
-              </option>
-            ))}
-          </select>
-        </label>
+        <SetTabs
+          sets={sets}
+          value={set.id}
+          onChange={(id) => {
+            if (id === set.id) return;
+            setSetId(id);
+            setPageNo(0);
+          }}
+          label="Pilih buku"
+        />
         <ol className="wb-dots" aria-label="Halaman buku">
           {pages.map((p, i) => (
             <li key={i}>

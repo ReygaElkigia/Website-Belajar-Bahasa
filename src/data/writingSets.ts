@@ -3,7 +3,7 @@
  * latihan menulis). Dipakai di server; komponen klien hanya menerima hasilnya.
  */
 import type { Language } from "./types";
-import { concepts } from "./curriculum";
+import { concepts, units } from "./curriculum";
 import mandarinSets from "./strokeSetsMandarin.json";
 import kanjiLevels from "./kanji/levels.json";
 import type { PracticeSet } from "@/components/writing/StrokePractice";
@@ -53,6 +53,9 @@ export const WRITING_RULES: Record<WritingSlug, { title: string; rules: string[]
 };
 
 type Glyph = { char: string; roman: string };
+
+/** Tingkat unit (CEFR) ke tingkat HSK, sama dengan jalur per tingkat Mandarin. */
+const HSK = { A1: "HSK 1", A2: "HSK 2", B1: "HSK 3", B2: "HSK 4", C1: "HSK 5", C2: "HSK 6" } as const;
 
 /**
  * Baris tabel huruf (sepanjang cols), tanpa sel kosong. Baris pendek yang
@@ -109,6 +112,7 @@ export function writingSets(l: Language): PracticeSet[] {
     return (mandarinSets as [string, string, string[]][]).map(([id, title, chars], i) => ({
       id,
       title: `Unit ${i + 1}: ${title}`,
+      group: HSK[units.find((u) => u.id === id)?.level ?? "A1"],
       file: `mandarin-${id}`,
       only: chars,
       note: "Hanzi baru dari kosakata dan frasa unit ini. Hanzi yang sudah muncul di unit sebelumnya tidak diulang.",
