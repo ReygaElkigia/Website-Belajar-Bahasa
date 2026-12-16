@@ -17,7 +17,7 @@
   background: none;
   color: var(--ink-2);
   font: inherit;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   cursor: pointer;
 }
@@ -328,7 +328,7 @@ html[data-sheet] .tuu-dock {
 
   .home-langs .lang-card-foot {
     margin: 0;
-    font-size: 11px;
+    font-size: 12px;
   }
 }
 
@@ -361,7 +361,7 @@ html[data-sheet] .tuu-dock {
 
   .site-footer .footer-grid > div:last-child a {
     display: inline-block;
-    padding: 6px 0;
+    padding: 11px 0;
     font-size: 13px;
   }
 }
@@ -383,7 +383,7 @@ html[data-sheet] .tuu-dock {
   }
 
   .path-hero-kicker {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .path-hero .lang-title {
@@ -456,6 +456,20 @@ html[data-sheet] .tuu-dock {
 /* Layar lebar: peringatan suara selalu lengkap, tombol Detail tidak perlu. */
 @media (min-width: 641px) {
   .voice-notice-toggle {
+    display: none;
+  }
+}
+
+/* Tautan luar di kamus: area ketuk 44px. */
+.dict-out a {
+  min-height: 44px;
+  align-items: center;
+}
+
+/* Arena kartu di HP: baris chip bahasa mengulang pemilih bahasa di kepala situs
+   (keduanya mengganti bahasa yang sedang dipelajari), jadi cukup satu. */
+@media (max-width: 859px) {
+  .cg-langs {
     display: none;
   }
 }

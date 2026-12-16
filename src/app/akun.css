@@ -550,6 +550,12 @@
     width: 30px;
     height: 30px;
   }
+  /* Lingkarannya kecil, area ketuknya tetap 44px. */
+  .acct-btn::before {
+    content: "";
+    position: absolute;
+    inset: -7px;
+  }
   .acct-btn-login {
     padding: 0;
     border-width: 2px;
