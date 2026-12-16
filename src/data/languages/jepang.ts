@@ -1127,6 +1127,13 @@ pm4 | 請求書はメールでお送りします。 | seikyūsho wa mēru de o-o
         items:
           "が=ga;ぎ=gi;ぐ=gu;げ=ge;ご=go;ざ=za;じ=ji;ず=zu;ぜ=ze;ぞ=zo;だ=da;ぢ=ji;づ=zu;で=de;ど=do;ば=ba;び=bi;ぶ=bu;べ=be;ぼ=bo;ぱ=pa;ぴ=pi;ぷ=pu;ぺ=pe;ぽ=po",
       },
+      {
+        title: "Bunyi gabungan dan huruf kecil",
+        note: "ゃ ゅ ょ kecil melebur dengan huruf berakhiran i menjadi satu suku kata. っ kecil menggandakan konsonan sesudahnya: きって (kitte).",
+        cols: 6,
+        items:
+          "きゃ=kya;きゅ=kyu;きょ=kyo;しゃ=sha;しゅ=shu;しょ=sho;ちゃ=cha;ちゅ=chu;ちょ=cho;にゃ=nya;にゅ=nyu;にょ=nyo;ひゃ=hya;ひゅ=hyu;ひょ=hyo;みゃ=mya;みゅ=myu;みょ=myo;りゃ=rya;りゅ=ryu;りょ=ryo;ぎゃ=gya;ぎゅ=gyu;ぎょ=gyo;じゃ=ja;じゅ=ju;じょ=jo;びゃ=bya;びゅ=byu;びょ=byo;ぴゃ=pya;ぴゅ=pyu;ぴょ=pyo",
+      },
     ],
   },
   grammar: [

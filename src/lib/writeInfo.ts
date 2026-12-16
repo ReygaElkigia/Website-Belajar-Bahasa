@@ -9,6 +9,7 @@ import path from "node:path";
 import type { Alphabet } from "@/data/types";
 import type { WriteInfo, WriteGuides } from "@/lib/lessons";
 import { alphabetTrack, type Track } from "@/lib/pathTracks";
+import { letterTeach } from "@/data/letterTeach";
 
 /** Aksara non-Latin: garis bantu kotak tulis dan awalan berkas data goresan di public/strokes. */
 const SCRIPTS: Record<string, { guides: WriteGuides; prefix?: string }> = {
@@ -42,5 +43,5 @@ function writeInfo(slug: string, alphabet: Alphabet): WriteInfo | undefined {
 /** Jalur huruf untuk Jalur dan halaman pelajaran; undefined untuk bahasa beraksara Latin. */
 export function letterTrack(slug: string, alphabet: Alphabet): Track | undefined {
   if (!hasLetterTrack(slug)) return undefined;
-  return alphabetTrack(alphabet, writeInfo(slug, alphabet));
+  return alphabetTrack(alphabet, writeInfo(slug, alphabet), letterTeach(slug));
 }

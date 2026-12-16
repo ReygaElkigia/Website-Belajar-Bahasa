@@ -49,7 +49,7 @@ const KENAL = "kenal";
 function skipAnswer(ex: Exercise) {
   if (ex.type === "gap") {
     const full = fullSentence(ex.drill);
-    return { ok: false, solution: full, solutionRoman: ex.drill.roman, say: full, note: ex.drill.why };
+    return { ok: false, solution: full, solutionRoman: ex.drill.roman, say: ex.drill.native ? undefined : full, note: ex.drill.why };
   }
   if (ex.type === "reply" || ex.type === "roleplay") {
     const l = ex.dialog.lines[ex.at];
@@ -220,16 +220,17 @@ function LessonScreen({ lang, units, grammar, tracks, intro }: Props) {
       ? { n: tLesson.n, key: tLesson.key, title: tLesson.title, about: tLesson.about, icon: "book" }
       : (lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0]);
   const fromPath = params.get("dari") === "jalur";
-  // Penjelasan Ikana sebelum soal: Mengenal bahasa, Pengantar unit, atau topik tata bahasa yang dibuka dari Jalur.
+  // Penjelasan Ikana sebelum soal: Mengenal bahasa, dasar huruf, Pengantar unit, atau topik tata bahasa yang dibuka dari Jalur.
   const teach = useMemo<TeachSlide[] | null>(() => {
     if (kenal) return kenal.slides;
+    if (tLesson?.teach?.length && !practice) return tLesson.teach;
     if (grammar) {
       if (!fromPath || !gTopic?.body) return null;
       return [{ kicker: `Tata bahasa ${gTopic.level}`, title: gTopic.title, say: gTopic.body, examples: gTopic.examples.slice(0, 3), mood: "think" }];
     }
     if (!track && def.n === LESSON_INTRO) return unit.teach?.length ? unit.teach : null;
     return null;
-  }, [kenal, grammar, fromPath, gTopic, track, def.n, unit.teach]);
+  }, [kenal, tLesson, practice, grammar, fromPath, gTopic, track, def.n, unit.teach]);
   // Pelajaran penjelasan (Mengenal bahasa, Pengantar unit): soal ceknya tidak memakai hati, seperti latihan.
   const gentle = practice || !!kenal || (!track && !grammar && def.n === LESSON_INTRO);
   const allItems = useMemo<Item[]>(() => units.flatMap((u) => [...u.words, ...u.phrases]), [units]);
@@ -298,7 +299,8 @@ function LessonScreen({ lang, units, grammar, tracks, intro }: Props) {
     } else ex = buildLesson(unit, def.n, allItems.filter((i) => i.kind === "word"), lang.tts, canSpeak);
     setSlots(ex.map((e) => ({ ex: e, key: ++seq.current })));
     // Latihan tata bahasa sudah punya penjelasan di halaman topiknya; sisanya dikenalkan dulu.
-    const toLearn = grammar || tLesson?.write || teach ? [] : itemsToLearn(ex);
+    // Sesudah dasar huruf, kartu huruf tetap dikenalkan sebelum soal.
+    const toLearn = grammar || tLesson?.write || (teach && !track) ? [] : itemsToLearn(ex);
     setLearn(toLearn);
     setTotal(ex.length);
     setIdx(0);
@@ -519,8 +521,8 @@ function LessonScreen({ lang, units, grammar, tracks, intro }: Props) {
         dir={lang.dir}
         narrow={narrow}
         share={slots.length ? 0.35 : 1}
-        doneLabel={slots.length ? "Mulai latihan" : "Selesai"}
-        onDone={slots.length ? begin : () => finish(0, 0, 0)}
+        doneLabel={learn.length ? "Kenali hurufnya" : slots.length ? "Mulai latihan" : "Selesai"}
+        onDone={learn.length ? () => setPhase("learn") : slots.length ? begin : () => finish(0, 0, 0)}
         onLeave={leave}
       />
     );

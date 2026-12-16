@@ -7,6 +7,9 @@
  * - Pilih kalimat benar: kolom pertama berisi `?`; jawaban dan pilihan salah
  *   berupa kalimat utuh.
  * - Romanisasi pilihan ditulis dalam kurung kurawal: `は {wa}`.
+ * - Cek pemahaman: kolom pertama diawali `! `; kalimatnya bahasa Indonesia
+ *   (tidak dibacakan suara bahasa sasaran), kolom arti menjadi contoh atau
+ *   petunjuk. Untuk pemula yang belum bisa membaca hurufnya.
  * - Kolom romanisasi terakhir (kalimat lengkap yang benar) boleh dikosongkan.
  *
  * Berkas ini sengaja tanpa impor agar bisa diperiksa langsung dengan Node.
@@ -29,6 +32,8 @@ export interface Drill {
   why: string;
   /** Romanisasi kalimat lengkap yang benar, untuk aksara non-Latin. */
   roman?: string;
+  /** Cek pemahaman berbahasa Indonesia (prompt diawali "! "). */
+  native?: boolean;
 }
 
 /** File latihan satu bahasa. */
@@ -50,7 +55,9 @@ function opt(raw: string): DrillOpt {
 export function parseDrill(line: string): Drill {
   const parts = line.split("|").map((s) => s.trim());
   if (parts.length < 5 || parts.length > 6) throw new Error(`harus 5–6 kolom, ada ${parts.length}`);
-  const [prompt, answer, wrong, meaning, why, roman] = parts;
+  const [rawPrompt, answer, wrong, meaning, why, roman] = parts;
+  const native = rawPrompt.startsWith("! ");
+  const prompt = native ? rawPrompt.slice(2).trim() : rawPrompt;
   const kind = prompt === "?" ? "pick" : "gap";
   if (kind === "gap" && prompt.split(GAP).length !== 2) throw new Error("kalimat isian harus berisi tepat satu ___");
   const wrongs = wrong.split(" / ").map(opt).filter((o) => o.text);
@@ -61,7 +68,7 @@ export function parseDrill(line: string): Drill {
   if (new Set(wrongs.map((w) => w.text)).size !== wrongs.length) throw new Error("pilihan salah ganda");
   if (!meaning) throw new Error("arti kosong");
   if (!why) throw new Error("alasan kosong");
-  return { kind, prompt: kind === "pick" ? "" : prompt, answer: a, wrong: wrongs, meaning, why, roman: roman || undefined };
+  return { kind, prompt: kind === "pick" ? "" : prompt, answer: a, wrong: wrongs, meaning, why, roman: roman || undefined, ...(native ? { native: true } : {}) };
 }
 
 export function parseDrills(src: string): Drill[] {
