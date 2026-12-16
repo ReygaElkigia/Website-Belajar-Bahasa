@@ -201,6 +201,217 @@ Marco : S / si alza : P : si untuk dia / alle sei : K => Marco : S / bangun : P 
       parse: `Mi : O : = bagi saya / piace : P / leggere : S : infinitif pakai piace => Membaca : S / menyenangkan : P / saya : O
 Ti : O / piacciono : P : jamak / gli sport? : S => Olahraga : S / menyenangkan : P / kamu? : O`,
     },
+    // A2–B1
+    "Passato prossimo": {
+      analogy:
+        "Passato prossimo itu seperti struk belanja: ada nama tokonya, avere atau essere, lalu barang yang sudah dibeli, participio. Keduanya harus ada, satu tanpa yang lain tidak sah.",
+      formula: "(S) + avere/essere + participio + O",
+      steps: [
+        "Pilih kata bantu: kebanyakan avere, kata kerja gerak dan perubahan pakai essere.",
+        "Ubah ke participio: mangiare jadi mangiato, vedere jadi visto.",
+        "Dengan essere, participio ikut subjek: Maria è andata, siamo andati.",
+        "Jangan tulis hanno partito. Partire memakai essere: sono partiti.",
+      ],
+      parse: `Ho mangiato : P : avere + participio / una pizza : O => (Saya) : S : tidak diucapkan / makan : P / pizza : O
+Siamo andati : P : essere, -i karena kami / a Firenze : K => (Kami) : S : tidak diucapkan / pergi : P / ke Firenze : K`,
+    },
+    "Imperfetto: kebiasaan dan latar cerita": {
+      analogy:
+        "Anggap cerita masa lalu sebagai panggung sandiwara. Imperfetto itu dekorasinya: langit cerah, laut tenang, kebiasaan tokohnya. Passato prossimo itu aktor yang tiba-tiba masuk dan mengubah cerita.",
+      formula: "Mentre + imperfetto, + P + S",
+      steps: [
+        "Hapus -re lalu tambah -vo, -vi, -va: parlare jadi parlavo.",
+        "Pakai untuk kebiasaan, keadaan, dan latar: da bambino giocavo.",
+        "Kejadian yang menyela pakai passato prossimo: è arrivato Marco.",
+        "Hafalkan yang tak beraturan: ero, eri, era, dan facevo.",
+      ],
+      parse: `Da bambino : K / giocavo : P : imperfetto, kebiasaan / a calcio : O / ogni giorno : K => Waktu kecil : K / (saya) : S : tidak diucapkan / bermain : P / sepak bola : O / setiap hari : K
+Mentre guardavo la TV : K : anak kalimat latar, imperfetto / è arrivato : P : passato prossimo, menyela / Marco : S => Saat saya sedang menonton TV : K / Marco : S / datang : P`,
+    },
+    "Futuro semplice": {
+      analogy:
+        "Futuro Italia itu seperti paket yang sudah ditempeli label tanggal kirim. Kata kerjanya sendiri membawa 'akan' di ujungnya, -ò, -ai, -à, jadi tidak perlu kata tambahan.",
+      formula: "akar + -ò / -ai / -à / -emo / -ete / -anno",
+      steps: [
+        "Hapus -e di akhir infinitif: partire jadi partir-.",
+        "Kata kerja -are: ganti -ar- jadi -er-, telefonare jadi telefoner-.",
+        "Tempel akhiran pelaku: partirò, telefonerò. Andare jadi andrò.",
+        "Rencana dekat boleh pakai bentuk sekarang: stasera mangiamo a casa.",
+      ],
+      parse: `Domani : K / partirò : P : -ò = saya akan / per Roma : K => Besok : K / (saya) : S : tidak diucapkan / akan berangkat : P / ke Roma : K
+L'anno prossimo : K / studierò : P : -ar- jadi -er- / l'italiano : O => Tahun depan : K / (saya) : S : tidak diucapkan / akan belajar : P / bahasa Italia : O`,
+    },
+    "Perbandingan: più … di": {
+      analogy:
+        "Memilih 'daripada' dalam bahasa Italia itu seperti memilih colokan: di untuk orang atau benda, che untuk dua kegiatan atau dua sifat. Roma dibandingkan dengan Firenze pakai di, berbicara dengan menulis pakai che.",
+      formula: "S + è + più + sifat + di + K",
+      steps: [
+        "Lebih: più + sifat. Kurang: meno + sifat.",
+        "Sebelum nama, benda, atau kata ganti, pakai di: più alto di me.",
+        "Dua kata kerja atau dua sifat, pakai che: più facile parlare che scrivere.",
+        "Jangan tulis più migliore, cukup migliore.",
+      ],
+      parse: `Roma : S / è più grande : P : più = lebih / di Firenze : K : di sebelum nama => Roma : S / lebih besar : P / daripada Firenze : K
+È più facile : P / parlare : S / che scrivere : K : che karena dua kata kerja => Berbicara : S / lebih mudah : P / daripada menulis : K`,
+    },
+    // B2
+    "Congiuntivo presente dan passato": {
+      analogy:
+        "Congiuntivo itu seperti pesan yang diawali 'menurut saya' di grup WhatsApp: isinya pendapat, harapan, atau perasaan, bukan fakta pasti. Begitu ada penso che, kata kerjanya pindah ke mode itu.",
+      formula: "(S) + penso + che + congiuntivo",
+      steps: [
+        "Cari pemicunya: penso che, spero che, benché, affinché, prima che.",
+        "Bersamaan atau nanti: congiuntivo presente, sia, abbia.",
+        "Sudah terjadi: abbia atau sia + participio, che tu sia venuto.",
+        "Subjeknya sama? Pakai di + infinitif: penso di avere ragione.",
+      ],
+      parse: `Penso : P / che sia una buona idea : O : anak kalimat sebagai objek, congiuntivo => (Saya) : S : tidak diucapkan / kira : P / itu ide yang bagus : O
+Sono contento : P / che tu sia venuto : Pel : congiuntivo passato, sudah terjadi => (Saya) : S : tidak diucapkan / senang : P / kamu datang : Pel`,
+    },
+    "Periodo ipotetico tipe 2 dan 3": {
+      analogy:
+        "Tipe 2 itu seperti melamun di depan etalase: 'kalau saya punya uang, saya beli'. Tipe 3 seperti nonton ulang rekaman pertandingan yang sudah kalah: kamu cuma bisa bilang 'kalau tadi...'.",
+      formula: "Se + congiuntivo imperfetto, + (S) + P + O",
+      steps: [
+        "Tidak nyata sekarang: se + avessi atau fossi, lalu condizionale: imparerei.",
+        "Masa lalu yang tidak terjadi: se + avessi atau fossi + participio, lalu avrei + participio.",
+        "Jangan pakai condizionale setelah se: se avessi, bukan se avrei.",
+      ],
+      parse: `Se avessi più tempo : K : anak kalimat pengandaian, tipe 2 / imparerei : P : condizionale / il giapponese : O => Kalau saya punya lebih banyak waktu : K / (saya) : S : tidak diucapkan / akan belajar : P / bahasa Jepang : O
+Se fossimo partiti prima : K : tipe 3 / non avremmo perso : P / il treno : O => Kalau kita berangkat lebih awal : K / (kita) : S : tidak diucapkan / tidak akan ketinggalan : P / kereta : O`,
+    },
+    "Forma passiva dan si passivante": {
+      analogy:
+        "Kalimat pasif itu seperti kamera yang diputar ke arah barang, bukan ke orang yang bekerja. Il ponte è stato inaugurato menyorot jembatannya, sedangkan wali kotanya cuma muncul di belakang lewat da.",
+      formula: "S + essere/venire + participio + da + K",
+      steps: [
+        "Pasang essere atau venire: è stato inaugurato, viene spedita.",
+        "Samakan participio dengan subjek: la lettera viene spedita.",
+        "Sehari-hari pakai si + kata kerja yang ikut bendanya: si vende una casa, si vendono case.",
+        "Kala majemuk selalu essere: è stato inaugurato, bukan è venuto inaugurato.",
+      ],
+      parse: `Il ponte : S : yang dikenai / è stato inaugurato : P / dal sindaco : K : pelaku, da + il => Jembatan itu : S / diresmikan : P / oleh wali kota : K : pelaku
+La lettera : S / viene spedita : P : venire, proses / domani : K => Surat itu : S / dikirim : P / besok : K`,
+    },
+    "Discorso indiretto": {
+      analogy:
+        "Discorso indiretto itu seperti menceritakan ulang isi telepon ke teman sekamar. Karena teleponnya sudah selesai, kalanya ikut mundur selangkah: 'aku capek' jadi 'dia bilang dia capek'.",
+      formula: "(S) + ha detto + che + anak kalimat",
+      steps: [
+        "Pengantarnya lampau? Mundurkan kala anak kalimat.",
+        "Presente jadi imperfetto: è stanca jadi era stanca.",
+        "Futuro jadi condizionale passato, bukan presente: verremo jadi sarebbero venuti.",
+        "Geser keterangan waktu: domani jadi il giorno dopo.",
+      ],
+      parse: `Ha detto : P / che era stanca : O : anak kalimat sebagai objek, presente jadi imperfetto => (Dia) : S : tidak diucapkan / bilang : P / bahwa dia lelah : O
+Hanno detto : P / che sarebbero venuti : O : futuro jadi condizionale passato => (Mereka) : S : tidak diucapkan / bilang : P / bahwa mereka akan datang : O`,
+    },
+    // C1
+    "Nominalizzazione dan gaya resmi": {
+      analogy:
+        "Seperti papan pengumuman di kantor kelurahan: bukan 'perpustakaan ditutup', tapi 'Penutupan perpustakaan'. Kata kerjanya dibungkus jadi kata benda supaya terdengar resmi dan ringkas.",
+      formula: "benda turunan + di + benda + P + O",
+      steps: [
+        "Cari kata kerjanya: aumentare, attuare, chiudere.",
+        "Ubah jadi kata benda: l'aumento, l'attuazione, la chiusura.",
+        "Sambungkan dengan di yang dilebur artikel: l'aumento dei prezzi.",
+        "Jangan menumpuk kata benda sampai kalimat jadi kabur.",
+      ],
+      parse: `L'aumento dei prezzi : S : aumentare jadi l'aumento / preoccupa : P / i consumatori : O => Kenaikan harga : S / meresahkan : P / konsumen : O
+L'attuazione della riforma : S : attuare jadi l'attuazione / richiederà : P / tempo : O => Penerapan reformasi itu : S / akan memakan : P / waktu : O`,
+    },
+    "Gerundio dan participio passato assoluto": {
+      analogy:
+        "Gerundio itu seperti menyetir sambil mendengar podcast: dua kegiatan oleh orang yang sama. Participio assoluto seperti tanda centang: finito il lavoro, satu urusan beres, baru urusan berikutnya dimulai.",
+      formula: "gerundio + O, + (S) + P + O",
+      steps: [
+        "Cara, sebab, atau waktu bersamaan: gerundio -ando atau -endo, studiando.",
+        "Sudah selesai lebih dulu: participio tanpa kata bantu di awal, finito il lavoro.",
+        "Participio ikut objek kalau transitif (finita la cena), ikut subjek kalau intransitif (arrivati a Roma).",
+        "Subjek gerundio harus sama dengan subjek kalimat utama.",
+      ],
+      parse: `Studiando ogni giorno : K : gerundio, cara / ha superato : P / l'esame : O => Dengan belajar setiap hari : K / (dia) : S : tidak diucapkan / lulus : P / ujian : O
+Finito il lavoro : K : participio assoluto, sudah selesai / siamo usciti : P => Setelah pekerjaan selesai : K / (kami) : S : tidak diucapkan / keluar : P`,
+    },
+    "Connettivi argomentativi": {
+      analogy:
+        "Anggap penghubung seperti sambungan antargerbong kereta: tanpa itu, kalimat-kalimatmu jalan sendiri-sendiri. Ada sambungan yang hanya cocok dengan congiuntivo, seperti sebbene dan purché.",
+      formula: "Sebbene + congiuntivo, + (S) + P",
+      steps: [
+        "Sebbene dan purché: selalu congiuntivo.",
+        "Dal momento che: indikatif, karena sebabnya fakta.",
+        "Ciononostante dan in definitiva biasanya di awal kalimat.",
+        "Jangan tulis sebbene è stanco. Yang benar sebbene sia stanco.",
+      ],
+      parse: `Puoi uscire : P / purché torni entro mezzanotte : K : anak kalimat syarat, congiuntivo => (Kamu) : S : tidak diucapkan / boleh keluar : P / asalkan pulang sebelum tengah malam : K
+Dal momento che manca il budget : K : indikatif, sebabnya fakta / il progetto : S / è rinviato : P => Mengingat anggaran tidak ada : K / proyek itu : S / ditunda : P`,
+    },
+    "Frase scissa: è … che": {
+      analogy:
+        "Frase scissa itu seperti stabilo kuning di buku catatan: satu bagian kalimat ditarik ke depan dan diberi sorotan. Dalam bahasa Indonesia, kita cukup menempelkan -lah: di sinilah.",
+      formula: "è + K + che + (S) + P",
+      steps: [
+        "Pilih unsur yang mau disorot: tempat, sebab, atau orang.",
+        "Taruh di antara è dan che: è qui che ci siamo conosciuti.",
+        "Yang disorot subjek? Boleh pakai a + infinitif: è stato il prezzo a sorprendermi.",
+        "Samakan essere dengan kata gantinya: sono io che pago, bukan è io che pago.",
+      ],
+      parse: `È qui : K : disorot / che ci siamo conosciuti : P => Di sinilah : K / (kita) : S : tidak diucapkan / berkenalan : P
+Sono io : S : disorot, sono ikut io / che pago : P => Sayalah : S / yang membayar : P`,
+    },
+    // C2
+    "Passato remoto dan register sastra": {
+      analogy:
+        "Passato remoto itu seperti foto hitam putih di album kakek: kejadiannya terasa jauh dan sudah jadi sejarah. Passato prossimo seperti foto di galeri HP yang masih terasa dekat.",
+      formula: "S + P + K",
+      steps: [
+        "Pakai untuk sejarah, biografi, dan cerita sastra: Dante nacque.",
+        "Bentuk beraturan: parlò, credé, aprì.",
+        "Hafalkan yang tak beraturan: fu, ebbe, nacque, disse.",
+        "Kejadian yang masih terasa dekat tetap pakai passato prossimo.",
+      ],
+      parse: `Dante : S / nacque : P : passato remoto dari nascere / a Firenze : K / nel 1265 : K => Dante : S / lahir : P / di Firenze : K / pada tahun 1265 : K
+Fu : P : passato remoto dari essere / un periodo difficile : Pel => Itu : S / (adalah) : P / masa yang sulit : Pel`,
+    },
+    "Lettera formale: rumus surat resmi": {
+      analogy:
+        "Surat resmi Italia itu seperti memakai batik ke kondangan: ada pakem yang harus diikuti. Gentile di awal, Distinti saluti di akhir, dan Lei berhuruf kapital di sepanjang surat.",
+      formula: "Gentile Signora + con la presente + isi + Distinti saluti",
+      steps: [
+        "Ke instansi: Spettabile. Ke perorangan: Gentile Signora atau Gentile Signor Rossi.",
+        "Buka isi dengan con la presente.",
+        "Tutup dengan resto in attesa di un Suo cortese riscontro, lalu Distinti saluti.",
+        "Pakai Lei, La, Le, Suo sampai akhir. Jangan dicampur dengan tu.",
+      ],
+      parse: `Con la presente : K : = dengan surat ini / La informiamo : P : La = Anda, sopan / che la riunione è rinviata : O : anak kalimat sebagai objek => Dengan surat ini : K / (kami) : S : tidak diucapkan / memberitahukan : P / bahwa rapat ditunda : O
+Resto in attesa : P : = saya menantikan / di un Suo cortese riscontro : O : Suo kapital, sopan => (Saya) : S : tidak diucapkan / menantikan : P / tanggapan Anda : O`,
+    },
+    "Congiuntivo dalam nuansa tinggi": {
+      analogy:
+        "Qualora itu seperti payung lipat di tas kerja: dibawa untuk jaga-jaga, belum tentu dipakai. Karena kejadiannya belum pasti, kata kerjanya congiuntivo. Magari seperti melempar koin ke kolam sambil berharap.",
+      formula: "Qualora + congiuntivo imperfetto, + P",
+      steps: [
+        "Seandainya, bernada resmi: qualora + congiuntivo imperfetto, qualora ci fossero.",
+        "Sepengetahuan saya: che io sappia.",
+        "Harapan yang sulit terwujud: magari + congiuntivo imperfetto, magari fosse vero.",
+        "Jangan tulis qualora ci saranno. Qualora selalu memakai congiuntivo.",
+      ],
+      parse: `Qualora ci fossero problemi : K : anak kalimat pengandaian, congiuntivo / ci contatti : P : bentuk Lei, ci = kami => Seandainya ada masalah : K / (Anda) : S : tidak diucapkan / hubungi kami : P
+Che io sappia : K : selalu congiuntivo / la riunione : S / è confermata : P => Sepengetahuan saya : K / rapatnya : S / tetap jadi : P`,
+    },
+    "Modi di dire": {
+      analogy:
+        "Modi di dire itu seperti ungkapan 'panjang tangan' dalam bahasa Indonesia: artinya bukan tangan yang panjang. Avere le mani bucate juga bukan tangan bolong sungguhan, tapi orang yang boros.",
+      formula: "(S) + essere/avere + ungkapan tetap",
+      steps: [
+        "Hafalkan ungkapannya utuh: essere al verde, avere le mani bucate.",
+        "Konjugasikan kata kerjanya saja: sono al verde, hai preso.",
+        "In bocca al lupo dijawab crepi, bukan grazie.",
+        "Jangan terjemahkan kata per kata.",
+      ],
+      parse: `Sono al verde : P : harfiah, ada di warna hijau / fino a fine mese : K => (Saya) : S : tidak diucapkan / tidak punya uang : P / sampai akhir bulan : K
+Hai preso : P : harfiah, kamu mengambil / lucciole per lanterne : O : kunang-kunang dikira lentera => (Kamu) : S : tidak diucapkan / mengira : P / kunang-kunang sebagai lentera : O : artinya salah paham besar`,
+    },
   },
 };
 

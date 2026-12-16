@@ -28,9 +28,9 @@ export function CoachBoard({ slide, tts, dir }: { slide: TeachSlide; tts: string
           <span className="coach-formula" lang={tts} dir={dir}>
             {slide.formula.map((p, k) => (
               <Fragment key={k}>
-                {k > 0 && (
+                {p.join && (
                   <i className="coach-plus" aria-hidden>
-                    +
+                    {p.join}
                   </i>
                 )}
                 <b data-role={p.role}>{p.text}</b>

@@ -50,7 +50,7 @@ export interface Coach {
   parse?: string;
 }
 
-/** Trik satu bahasa: `intro` memakai judul slide Mengenal bahasa, `topics` memakai judul topik tata bahasa A1–A2. */
+/** Trik satu bahasa: `intro` memakai judul slide Mengenal bahasa, `topics` memakai judul topik tata bahasa A1 sampai C2. */
 export interface CoachFile {
   intro: Record<string, Coach>;
   topics: Record<string, Coach>;
@@ -80,10 +80,17 @@ export function parseSentences(src: string): Parsed[] {
     });
 }
 
-/** Potongan rumus papan tulis. */
-export function formulaParts(formula: string): { text: string; role?: Role }[] {
-  return formula.split(" + ").map((p) => {
-    const text = p.trim();
-    return { text, role: ROLE_KEYS.includes(text) ? (text as Role) : undefined };
-  });
+/**
+ * Potongan rumus papan tulis. Pemisahnya " + " atau ", " (pemisah anak kalimat,
+ * mis. "If + S + had + V3, S + would have + V3"); `join` adalah tanda yang
+ * ditulis sebelum potongan itu.
+ */
+export function formulaParts(formula: string): { text: string; role?: Role; join?: "+" | "," }[] {
+  // "K, + P" dan "K, P" ditulis sama: koma sebagai pemisah anak kalimat.
+  return formula.replace(/,\s*\+\s*/g, ", ").split(" + ").flatMap((chunk, i) =>
+    chunk.split(", ").map((p, k) => {
+      const text = p.trim();
+      return { text, role: ROLE_KEYS.includes(text) ? (text as Role) : undefined, join: k ? ("," as const) : i ? ("+" as const) : undefined };
+    }),
+  );
 }

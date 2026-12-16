@@ -199,6 +199,213 @@ const data: CoachFile = {
       parse: `저는 ~ jeoneun : S / 축구를 ~ chukgureul : O : 를 berpasangan dengan 좋아해요 / 좋아해요 ~ joahaeyo : P => Saya : S / suka : P / sepak bola : O
 주말에 ~ jumare : K / 등산하고 싶어요 ~ deungsanhago sipeoyo : P : -고 싶어요 = ingin => Akhir pekan : K / (saya) : S : tidak diucapkan / ingin mendaki gunung : P`,
     },
+    // A2–B1
+    "Bentuk lampau -았/었어요": {
+      analogy:
+        "Anggap 았/었 seperti stempel 'LUNAS' di nota. Begitu ditempel di tengah kata kerja, kejadiannya resmi sudah lewat. Pilih stempel 았 atau 었 sesuai vokal terakhirnya.",
+      formula: "akar + 았어요 / 었어요 / 했어요",
+      steps: [
+        "Buang -다: 만나다 jadi 만나.",
+        "Vokal terakhir ㅏ atau ㅗ? Tambah 았어요. Lainnya? 었어요. 하다 jadi 했어요.",
+        "Leburkan vokalnya: 만나 + 았 jadi 만났어요, 마시 + 었 jadi 마셨어요.",
+        "Hati-hati dengan 찍다: vokalnya ㅣ, jadi 찍었어요.",
+      ],
+      parse: `어제 ~ eoje : K / 영화를 ~ yeonghwareul : O / 봤어요 ~ bwasseoyo : P : 보 + 았 jadi 봤 => Kemarin : K / (saya) : S : tidak diucapkan / menonton : P / film : O
+숙제를 ~ sukjereul : O / 했어요 ~ haesseoyo : P : 하다 jadi 했어요 => (Saya) : S : tidak diucapkan / mengerjakan : P / PR : O`,
+    },
+    "Pernah: -(으)ㄴ 적이 있다": {
+      analogy:
+        "적 itu seperti album foto pengalaman. Kalau fotonya ada (있어요), berarti kamu pernah. Kalau albumnya kosong (없어요), berarti belum pernah.",
+      formula: "akar + (으)ㄴ 적이 + 있어요 / 없어요",
+      steps: [
+        "Akar berakhir vokal? Tambah ㄴ: 탄 적. Berakhir konsonan? Tambah 은: 읽은 적.",
+        "Tambah 적이 있어요 untuk 'pernah'.",
+        "Belum pernah? Ganti jadi 적이 없어요, bukan 적이 안 있어요.",
+        "Pernah mencoba? Gabung dengan -아/어 보다: 가 본 적이 있어요.",
+      ],
+      parse: `한국에 ~ hanguge : K / 가 본 적이 있어요 ~ ga bon jeogi isseoyo : P : -ㄴ 적이 있다 = pernah => (Saya) : S : tidak diucapkan / pernah pergi : P / ke Korea : K
+김치를 ~ gimchireul : O / 먹어 본 적이 없어요 ~ meogeo bon jeogi eopseoyo : P : 없어요 = belum pernah => (Saya) : S : tidak diucapkan / belum pernah makan : P / kimchi : O`,
+    },
+    "Masa depan -(으)ㄹ 거예요": {
+      analogy:
+        "Anggap ㄹ 거예요 seperti panah di kalender yang menunjuk ke hari yang belum datang. Bisa untuk rencanamu sendiri, bisa juga untuk menebak cuaca besok.",
+      formula: "K + akar + (으)ㄹ 거예요",
+      steps: [
+        "Akar berakhir vokal? Tambah ㄹ 거예요: 가다 jadi 갈 거예요.",
+        "Akar berakhir konsonan? Tambah 을 거예요: 먹다 jadi 먹을 거예요.",
+        "Berjanji ke lawan bicara? Pakai -(으)ㄹ게요: 도와줄게요.",
+        "Jangan tulis 배우을 거예요. Setelah vokal cukup ㄹ: 배울 거예요.",
+      ],
+      parse: `내일 ~ naeil : K / 부산에 ~ Busane : K / 갈 거예요 ~ gal geoyeyo : P : 가 + ㄹ 거예요 => Besok : K / (saya) : S : tidak diucapkan / akan pergi : P / ke Busan : K
+주말에 ~ jumare : K / 책을 ~ chaegeul : O / 읽을 거예요 ~ ilgeul geoyeyo : P : konsonan, jadi 을 => Akhir pekan : K / (saya) : S : tidak diucapkan / akan membaca : P / buku : O`,
+    },
+    "Perbandingan: 보다 dan 제일": {
+      analogy:
+        "Bayangkan 보다 sebagai tiang pengukur tinggi badan di UKS. Yang ditempeli 보다 adalah tiang patokannya, sedangkan yang dibicarakan diukur terhadap tiang itu.",
+      formula: "S + 이/가 + B + 보다 + (더) + P",
+      steps: [
+        "Tandai yang dibicarakan dengan 이/가.",
+        "Tempel 보다 pada pembandingnya: 버스보다.",
+        "Tambah 더 kalau mau menegaskan, lalu tutup dengan kata sifat.",
+        "Mau bilang 'paling'? Pakai 제일 atau 가장 di depan kata sifat.",
+      ],
+      parse: `기차가 ~ gichaga : S / 버스보다 ~ beoseuboda : K : 보다 = daripada / 빨라요 ~ ppallayo : P => Kereta : S / lebih cepat : P / daripada bus : K
+김치찌개를 ~ gimchi jjigaereul : O / 제일 좋아해요 ~ jeil joahaeyo : P : 제일 = paling => (Saya) : S : tidak diucapkan / paling suka : P / kimchi jjigae : O`,
+    },
+    // B2
+    "Kalimat tidak langsung: -다고 하다, -냐고 하다": {
+      analogy:
+        "Seperti meneruskan pesan di grup WhatsApp keluarga: 'Kata Ibu, tidur lebih awal.' Ujung kalimat aslinya diganti label: 다고 untuk kabar, 냐고 untuk pertanyaan, 라고 untuk perintah.",
+      formula: "S + 이/가 + isi ucapan + 다고/냐고/라고 + P",
+      steps: [
+        "Kabar? Kata sifat + 다고, kata kerja + ㄴ/는다고, kata benda + (이)라고.",
+        "Pertanyaan pakai 냐고, ajakan 자고, perintah (으)라고.",
+        "Tutup dengan 했어요, atau singkat jadi -대요 dalam obrolan.",
+        "Kata kerja masa kini wajib ㄴ/는다고: 먹는다고, bukan 먹다고.",
+      ],
+      parse: `친구가 ~ chinguga : S / 내일 바쁘다고 ~ naeil bappeudago : O : anak kalimat sebagai objek / 했어요 ~ haesseoyo : P => Teman saya : S / bilang : P / besok dia sibuk : O
+엄마가 ~ eommaga : S / 일찍 자라고 ~ iljjik jarago : O : 라고 = perintah / 하셨어요 ~ hasyeosseoyo : P => Ibu : S / menyuruh : P / (saya) tidur lebih awal : O`,
+    },
+    "Pasif: -이/히/리/기- dan -아/어지다": {
+      analogy:
+        "Pasif Korea itu seperti kunci rumah: tiap kata kerja punya kuncinya sendiri, entah 이, 히, 리, atau 기. Kalau kata kerjanya tidak punya kunci khusus, pakai kunci umum 아/어지다.",
+      formula: "S + 이/가 + Pel + 에게/에 + P",
+      steps: [
+        "Yang kena tindakan jadi subjek dengan 이/가.",
+        "Pelaku orang diberi 에게, pelaku benda diberi 에.",
+        "Hafalkan sisipan pasifnya per kata: 잡다 jadi 잡히다, 열다 jadi 열리다.",
+        "Cukup satu penanda pasif. 열려지다 menumpuk dua.",
+      ],
+      parse: `도둑이 ~ dodugi : S / 경찰에게 ~ gyeongchalege : Pel : pelaku orang / 잡혔어요 ~ japyeosseoyo : P : 잡다 jadi 잡히다 => Pencuri itu : S / ditangkap : P / (oleh) polisi : Pel
+창문이 ~ changmuni : S / 바람에 ~ barame : Pel : pelaku benda, pakai 에 / 열렸어요 ~ yeollyeosseoyo : P => Jendela : S / terbuka : P / oleh angin : Pel`,
+    },
+    "Pengandaian masa lalu: -았/었더라면": {
+      analogy:
+        "Bayangkan kamu ketinggalan kereta lalu melihat jam: 'seandainya tadi berangkat lebih awal…'. Waktunya sudah lewat, jadi kedua bagian kalimatnya sama-sama pakai 았/었.",
+      formula: "akar + 았/었더라면 + akar + 았/었을 거예요",
+      steps: [
+        "Membayangkan masa lalu yang tidak terjadi? Pakai 았/었더라면.",
+        "Bagian kedua juga masa lalu: 았/었을 거예요 atau 았/었을 텐데요.",
+        "Mau bilang 'andai saja'? Tutup dengan 좋았을 텐데요.",
+        "Jangan pakai bentuk kini di bagian kedua, seperti 안 놓쳐요.",
+      ],
+      parse: `일찍 출발했더라면 ~ iljjik chulbalhaetdeoramyeon : K : anak kalimat pengandaian / 기차를 ~ gichareul : O / 놓치지 않았을 거예요 ~ nochiji anasseul geoyeyo : P : 았을 = hasil yang tidak terjadi => Kalau berangkat lebih awal : K / (saya) : S : tidak diucapkan / tidak akan ketinggalan : P / kereta : O`,
+    },
+    "Perbandingan: -(으)ㄴ/는 반면(에)": {
+      analogy:
+        "반면 itu seperti dua sisi uang koin: satu sisi kelebihan, sisi lain kekurangan. Pola ini pas untuk menimbang pro dan kontra, misalnya rumah dekat stasiun tapi harganya mahal.",
+      formula: "S + 은/는 + P + (으)ㄴ 반면 + S + 은/는 + P",
+      steps: [
+        "Ada dua sisi yang berlawanan? Sambung dengan 반면(에).",
+        "Kata sifat pakai -(으)ㄴ: 편리한 반면. Kata kerja masa kini pakai -는: 잘하는 반면.",
+        "Jangan tulis 편리하는 반면, karena 편리하다 kata sifat.",
+      ],
+      parse: `형은 ~ hyeongeun : S / 활발한 반면 ~ hwalbalhan banmyeon : P : -ㄴ 반면 = sementara / 동생은 ~ dongsaengeun : S / 조용해요 ~ joyonghaeyo : P => Kakaknya : S / lincah : P / sementara adiknya : S / pendiam : P
+교통이 편리한 반면에 ~ gyotongi pyeollihan banmyeone : K : anak kalimat pertentangan / 집값이 ~ jipgapsi : S / 비싸요 ~ bissayo : P => Meski transportasinya mudah : K / harga rumahnya : S / mahal : P`,
+    },
+    // C1
+    "Gaya tulis -(ㄴ/는)다": {
+      analogy:
+        "Bayangkan beda chat dan berita koran. Di chat kamu pakai -요, tapi koran dan esai memakai seragam -다: kata kerja jadi -ㄴ다 atau -는다, kata benda jadi 이다.",
+      formula: "S + 이/가 + O + 을/를 + akar + ㄴ/는다",
+      steps: [
+        "Untuk esai, koran, atau TOPIK nomor 53 dan 54, buang -요 dan -습니다.",
+        "Kata kerja masa kini: vokal + ㄴ다 (선호한다), konsonan + 는다 (읽는다).",
+        "Kata sifat cukup bentuk kamus (크다), kata benda + 이다.",
+        "Jangan tulis kata kerja dalam bentuk kamus: 선호한다, bukan 선호하다.",
+      ],
+      parse: `많은 사람들이 ~ maneun saramdeuri : S / 재택근무를 ~ jaetaekgeunmureul : O / 선호한다 ~ seonhohanda : P : -ㄴ다 gaya tulis => Banyak orang : S / lebih menyukai : P / kerja dari rumah : O
+저출산 문제는 ~ jeochulsan munjeneun : S / 사회 전체의 과제이다 ~ sahoe jeonchaeui gwajeida : P : 이다 untuk kata benda => Masalah rendahnya angka kelahiran : S / adalah tantangan seluruh masyarakat : P`,
+    },
+    "-(으)ㅁ에도 불구하고 dan -기는 하지만": {
+      analogy:
+        "Seperti bilang 'meskipun hujan deras, konsernya tetap penuh'. 음에도 불구하고 mengakui halangannya dulu, lalu menunjukkan hasil yang tetap terjadi. Bedanya, kata kerjanya dibungkus jadi kata benda dulu dengan -음.",
+      formula: "akar + (으)ㅁ에도 불구하고 + S + 이/가 + P",
+      steps: [
+        "Bungkus kata kerjanya jadi kata benda: 왔다 jadi 왔음.",
+        "Tempel 에도 불구하고: 왔음에도 불구하고. Bentuk 왔에도 tidak ada.",
+        "Kata benda langsung disambung: 노력에도 불구하고.",
+        "Mau bilang 'memang …, tapi'? Pakai -기는 하지만: 비싸기는 하지만.",
+      ],
+      parse: `비가 왔음에도 불구하고 ~ biga wasseumedo bulguhago : K : anak kalimat konsesi / 많은 사람이 ~ maneun sarami : S / 모였다 ~ moyeotda : P => Meskipun hujan : K / banyak orang : S / berkumpul : P
+비싸기는 하지만 ~ bissagineun hajiman : K : -기는 하지만 = memang …, tapi / 품질이 ~ pumjiri : S / 좋다 ~ jota : P => Memang mahal, tetapi : K / kualitasnya : S / bagus : P`,
+    },
+    "Merujuk sumber: -에 따르면, -에 의하면": {
+      analogy:
+        "Seperti bilang 'kata pengumuman sekolah' sebelum menyebar kabar. -에 따르면 menunjukkan sumbernya, dan penutup -다고 한다 jadi tanda bahwa itu kabar dari sumber, bukan pendapatmu.",
+      formula: "K + 에 따르면 + S + 이/가 + P + 다고 한다",
+      steps: [
+        "Sebut sumbernya dulu: 조사에 따르면, 보도에 의하면.",
+        "Tulis isi kabarnya.",
+        "Tutup dengan -다고 한다, atau -는 것으로 나타났다 untuk hasil penelitian.",
+        "Jangan tertukar dengan -에 따라, yang berarti 'sesuai' atau 'tergantung'.",
+      ],
+      parse: `보도에 의하면 ~ bodoe uihamyeon : K : sumber / 회담이 ~ hoedami : S / 연기되었다 ~ yeongidoeeotda : P => Menurut laporan : K / perundingan itu : S / ditunda : P
+조사에 따르면 ~ josae ttareumyeon : K : sumber / 청년층의 독서량이 ~ cheongnyeoncheungui dokseoryangi : S / 줄었다고 한다 ~ jureotdago handa : P : -다고 한다 = katanya => Menurut survei : K / jumlah bacaan anak muda : S / menurun : P`,
+    },
+    "-기 마련이다 dan -(으)ㄹ 수밖에 없다": {
+      analogy:
+        "기 마련이다 itu seperti bilang 'namanya juga es batu, pasti mencair'. Itu hukum alam. Sementara 수밖에 없다 seperti jalan buntu: mau tidak mau, cuma ada satu pilihan.",
+      formula: "akar + 기 마련이다 / (으)ㄹ 수밖에 없다",
+      steps: [
+        "Kebenaran umum yang wajar terjadi? Akar + 기 마련이다.",
+        "Jangan pakai untuk satu kejadian tertentu, seperti hujan besok.",
+        "Tidak ada pilihan lain? Akar + (으)ㄹ 수밖에 없다: 바꿀 수밖에 없었다.",
+      ],
+      parse: `처음에는 ~ cheoeumeneun : K / 누구나 ~ nuguna : S / 실수하기 마련이다 ~ silsuhagi maryeonida : P : wajar terjadi => Di awal : K / siapa pun : S / wajar berbuat salah : P
+계획을 ~ gyehoegeul : O / 바꿀 수밖에 없었다 ~ bakkul subakke eopseotda : P : tidak ada pilihan lain => (Kami) : S : tidak diucapkan / terpaksa mengubah : P / rencananya : O`,
+    },
+    // C2
+    "Bahasa surat resmi: -하오니, -하시기 바랍니다": {
+      analogy:
+        "Bayangkan pengumuman resmi dari kantor kelurahan: bahasanya santun dan baku. -하시기 바랍니다 setara 'dimohon', jauh lebih halus daripada perintah biasa.",
+      formula: "O + 을/를 + akar + (으)시기 바랍니다",
+      steps: [
+        "Beri alasan dulu dengan -(사)오니: 취소되었사오니.",
+        "Sampaikan permohonan dengan -(으)시기 바랍니다.",
+        "Mau terdengar lebih memohon? Pakai -아/어 주시기 바랍니다.",
+        "Jangan campur dengan akhiran -요 dalam satu surat.",
+      ],
+      parse: `자세한 내용은 ~ jasehan naeyongeun : K : 은 penanda topik / 첨부 파일을 ~ cheombu paireul : O / 참고하시기 바랍니다 ~ chamgohasigi baramnida : P : dimohon => Untuk rinciannya : K / mohon lihat : P / berkas terlampir : O
+문의 사항이 있으시면 ~ munui sahangi isseusimyeon : K : anak kalimat syarat / 연락 주시기 바랍니다 ~ yeollak jusigi baramnida : P => Bila ada pertanyaan : K / mohon hubungi kami : P`,
+    },
+    "Ungkapan halus: -(으)ㄹ 듯하다, -지 않을까 싶다": {
+      analogy:
+        "Seperti memberi saran ke teman dengan 'gimana kalau…' daripada 'kamu harus…'. Isinya sama, tapi lawan bicara tidak merasa digurui.",
+      formula: "S + 이/가 + P + 지 않을까 싶다",
+      steps: [
+        "Menebak keadaan? Pakai -(으)ㄹ 듯하다: 올 듯하다.",
+        "Menyampaikan dugaan sendiri? Pakai -지 않을까 싶다.",
+        "Mengusulkan? Pakai -는 게 어떨까 싶다.",
+        "Walau ada 않, -지 않을까 bukan penyangkalan. Maknanya 'mungkin memang begitu'.",
+      ],
+      parse: `곧 ~ got : K / 비가 ~ biga : S / 올 듯하다 ~ ol deutada : P : 듯하다 = sepertinya => Sebentar lagi : K / hujan : S / sepertinya akan turun : P
+제도 자체에 ~ jedo jachee : K / 문제가 ~ munjega : S / 있지 않을까 싶다 ~ itji aneulkka sipda : P : dugaan halus => Jangan-jangan ada : P / masalah : S / pada sistem itu sendiri : K`,
+    },
+    "Kosakata Sino-Korea untuk register tinggi": {
+      analogy:
+        "Seperti beda 'cari tahu' dan 'menyelidiki', atau 'diundur' dan 'ditunda'. Kata asli Korea itu kaus santai, kata Sino-Korea itu jas untuk berita dan laporan.",
+      formula: "O + 을/를 + kata Sino-Korea + 하다",
+      steps: [
+        "Obrolan sehari-hari? Pakai kata asli: 알아보다, 바꾸다.",
+        "Laporan atau berita? Pakai kata Sino-Korea: 조사하다, 변경하다.",
+        "Bentuk pasifnya ganti 하다 dengan 되다: 연기되었습니다.",
+      ],
+      parse: `원인을 ~ woinneul : O / 알아봐야 해요 ~ arabwaya haeyo : P : kata asli, santai => (Kita) : S : tidak diucapkan / harus mencari tahu : P / penyebabnya : O
+회의가 ~ hoeuiga : S / 다음 주로 ~ daeum juro : K / 연기되었습니다 ~ yeongidoeeotseumnida : P : Sino-Korea, resmi => Rapat : S / ditunda : P / ke minggu depan : K`,
+    },
+    "Sajaseong-eo (사자성어) dan peribahasa": {
+      analogy:
+        "사자성어 itu seperti peribahasa 'sekali mendayung, dua tiga pulau terlampaui': empat suku kata yang menyimpan satu cerita utuh. Sekali disebut, pendengar langsung paham maksudnya.",
+      formula: "S + 은/는 + 사자성어 + 이다",
+      steps: [
+        "Hafalkan maknanya, karena tidak bisa ditebak dari bunyinya.",
+        "Pakai dengan 이다 atau -(이)라고: 유비무환이라고.",
+        "Simpan untuk tulisan, pidato, atau berita, bukan obrolan santai.",
+      ],
+      parse: `자전거 출퇴근은 ~ jajeongeo chultoegeuneun : S / 일석이조이다 ~ ilseogijoida : P : harfiah 'satu batu dua burung' => Bersepeda ke kantor : S / (adalah) sekali mendayung, dua tiga pulau terlampaui : P
+유비무환이라고 ~ yubimuhwanirago : K : 이라고 = seperti kata pepatah / 보험에 ~ boheome : K / 가입해 두었다 ~ gaiphae dueotda : P => Sedia payung sebelum hujan : K / (saya) : S : tidak diucapkan / sudah ikut : P / asuransi : K`,
+    },
   },
 };
 
