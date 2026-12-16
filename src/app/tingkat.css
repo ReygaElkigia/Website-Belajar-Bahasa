@@ -157,30 +157,53 @@
   font-size: 1rem;
 }
 
+/* Satu baris per tingkat: lencana tingkat di kiri, catatan kecil isi tingkat di sampingnya. */
 .path-level-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  display: grid;
+  gap: 6px;
 }
 
 .path-level-chip {
   display: grid;
-  justify-items: center;
-  gap: 0;
-  min-width: 64px;
+  grid-template-columns: 82px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
   min-height: 44px;
-  padding: 6px 12px;
+  padding: 6px 10px 6px 6px;
   border: 2px solid var(--rule);
-  border-radius: 999px;
+  border-radius: 14px;
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
-  line-height: 1.15;
+  line-height: 1.2;
+  text-align: left;
   cursor: pointer;
+}
+
+.path-level-chip-badge {
+  display: grid;
+  justify-items: center;
+  align-self: stretch;
+  align-content: center;
+  padding: 4px 6px;
+  border-radius: 10px;
+  background: var(--paper, rgba(0, 0, 0, 0.04));
+  line-height: 1.15;
+  text-align: center;
+}
+
+.path-level-chip-badge strong {
+  font-size: 0.9rem;
 }
 
 .path-level-chip .tiny {
   color: var(--ink-2);
+}
+
+.path-level-chip-note {
+  display: grid;
+  gap: 2px;
+  font-size: 0.82rem;
 }
 
 .path-level-chip:hover {
@@ -189,11 +212,15 @@
 
 .path-level-chip[aria-pressed="true"] {
   border-color: var(--stroke);
+  background: var(--pen-wash);
+}
+
+.path-level-chip[aria-pressed="true"] .path-level-chip-badge {
   background: var(--pen);
   color: #fff;
 }
 
-.path-level-chip[aria-pressed="true"] .tiny {
+.path-level-chip[aria-pressed="true"] .path-level-chip-badge .tiny {
   color: #fff;
 }
 

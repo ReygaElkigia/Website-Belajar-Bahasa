@@ -45,6 +45,24 @@ function listOf(names: string[], max = 4) {
 
 const num = (n: number) => n.toLocaleString("id-ID");
 
+/** Catatan singkat di samping tombol tingkat: tema yang dipelajari, lalu jumlah isinya. */
+function stageNote(cover?: StageCover): { topics: string; meta: string } | null {
+  if (!cover) return null;
+  // Judul unit sering memakai "dan" (mis. "Salam dan sapaan"), jadi dipisah titik tengah, bukan koma dan "dan".
+  const names = [...(cover.letters?.length ? ["Huruf"] : []), ...cover.units];
+  const shown = names.length > 4 ? names.slice(0, 3) : names;
+  const topics = shown.join(" · ") + (names.length > shown.length ? ` · +${names.length - shown.length} tema lain` : "");
+  const meta = [
+    cover.units.length ? `${cover.units.length} unit` : "",
+    cover.words ? `${num(cover.words)} kata` : "",
+    cover.grammar.length ? `${cover.grammar.length} tata bahasa` : "",
+    cover.kanji ? `${num(cover.kanji.count)} kanji` : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  return topics || meta ? { topics, meta } : null;
+}
+
 /** Penjelasan isi satu tingkat: huruf, unit tema, kanji, tata bahasa, bacaan, berbicara, dan ujian. */
 function StageCoverList({ cover }: { cover: StageCover }) {
   // Di HP rinciannya terlipat (ringkasan satu baris tetap tampil); di layar lebar CSS selalu membukanya.
@@ -210,12 +228,23 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
               Tingkat kemampuan
             </h2>
             <div className="path-level-chips" role="group" aria-label="Pilih tingkat kemampuan">
-              {stages.map((s) => (
-                <button key={s.id} type="button" className="path-level-chip" aria-pressed={s.id === stage.id} onClick={() => setStage(s.id)}>
-                  <strong>{s.label}</strong>
-                  <span className="tiny">{s.cefr.join("–")}</span>
-                </button>
-              ))}
+              {stages.map((s) => {
+                const note = stageNote(covers[s.id]);
+                return (
+                  <button key={s.id} type="button" className="path-level-chip" aria-pressed={s.id === stage.id} onClick={() => setStage(s.id)}>
+                    <span className="path-level-chip-badge">
+                      <strong>{s.label}</strong>
+                      <span className="tiny">{s.cefr.join("–")}</span>
+                    </span>
+                    {note ? (
+                      <span className="path-level-chip-note">
+                        {note.topics ? <span>{note.topics}</span> : null}
+                        {note.meta ? <span className="tiny">{note.meta}</span> : null}
+                      </span>
+                    ) : null}
+                  </button>
+                );
+              })}
             </div>
             <p className="small path-level-goal">
               <strong>Target {stage.label}:</strong> {stage.goal}
