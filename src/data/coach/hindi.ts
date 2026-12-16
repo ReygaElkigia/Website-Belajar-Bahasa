@@ -197,6 +197,212 @@ const data: CoachFile = {
       parse: `मुझे ~ mujhe : S : मुझे = kepada saya / संगीत ~ saṅgīt : O : है ikut kata ini / पसंद है ~ pasand hai : P => Saya : S / suka : P / musik : O
 मुझे ~ mujhe : S / एक नई किताब ~ ek naī kitāb : O / चाहिए ~ chāhie : P : चाहिए = dibutuhkan => Saya : S / butuh : P / buku baru : O`,
     },
+    // A2–B1
+    "Bentuk lampau mengikuti gender": {
+      analogy:
+        "Kata kerja lampau Hindi seperti bunglon yang bisa melirik ke dua arah. Tanpa ने, warnanya ikut subjek: वह गया. Begitu subjek dapat ने, ia berpaling ke objek: मैंने चाय पी, karena चाय feminin.",
+      formula: "S + ने + O + P (ikut O)",
+      steps: [
+        "Kata kerjanya intransitif seperti जाना, आना? Akhirannya ikut subjek: -ā, -ī, -e.",
+        "Transitif seperti खाना, पीना, लिखना? Beri ने pada subjeknya.",
+        "Setelah ने, kata kerja ikut gender objek. Bukan लड़की ने पत्र लिखी, tapi लिखा, karena पत्र maskulin.",
+      ],
+      parse: `वह ~ vah : S / कल ~ kal : K / दिल्ली ~ Dillī : K / आई ~ āī : P : -ī karena subjek perempuan => Dia : S / datang : P / ke Delhi : K / kemarin : K
+मैंने ~ maiṃne : S : ने karena kata kerja transitif / चाय ~ chāy : O : feminin / पी ~ pī : P : ikut चाय => Saya : S / minum : P / teh : O`,
+    },
+    "Kebiasaan dan latar masa lalu: करता था, कर रहा था": {
+      analogy:
+        "था itu seperti cap 'dulu' di album foto lama. करता था adalah foto kebiasaan yang sering diulang, sedangkan कर रहा था adalah foto satu momen yang sedang berlangsung waktu itu.",
+      formula: "S + O + batang + -tā / रहा + था",
+      steps: [
+        "Kebiasaan dulu? Batang + -tā/-tī/-te, lalu था: खेलता था.",
+        "Sedang berlangsung waktu itu? Batang + रहा/रही/रहे, lalu था: देख रहा था.",
+        "Sesuaikan semuanya dengan subjek: perempuan थी, jamak थे.",
+        "Jangan pakai ने di sini, walau kata kerjanya transitif.",
+      ],
+      parse: `वह ~ vah : S / पहले ~ pahle : K / दिल्ली में ~ Dillī meṃ : K / रहती थी ~ rahtī thī : P : kebiasaan, subjek perempuan => Dulu : K / dia : S / tinggal : P / di Delhi : K
+मैं ~ maiṃ : S : tanpa ने / टीवी ~ ṭīvī : O / देख रहा था ~ dekh rahā thā : P : sedang, masa lalu => Saya : S / sedang menonton : P / TV : O`,
+    },
+    "Masa depan: -ūṃgā dan -egā": {
+      analogy:
+        "Akhiran masa depan Hindi seperti tiket bioskop yang dicetak dengan nama penontonnya. जाऊँगा cuma berlaku untuk 'saya' laki-laki, जाएगी untuk 'dia' perempuan.",
+      formula: "S + O + batang + -ūṃgā / -egā / -eṃge",
+      steps: [
+        "Ambil batang kata kerjanya: जा, सीख, देख.",
+        "Pasang akhiran sesuai pelaku: मैं -ūṃgā, वह -egā, हम/आप/वे -eṃge.",
+        "Perempuan? Ganti -gā jadi -gī. मैं tetap -ūṃ-: मैं करूँगी, bukan मैं करेगी.",
+      ],
+      parse: `मैं ~ maiṃ : S / कल ~ kal : K / जाऊँगा ~ jāūṃgā : P : -ūṃgā untuk मैं (lk) => Saya : S / akan pergi : P / besok : K
+वह ~ vah : S / हिंदी ~ hindī : O / सीखेगी ~ sīkhegī : P : -egī untuk dia (pr) => Dia : S / akan belajar : P / bahasa Hindi : O`,
+    },
+    "Perbandingan: से ज़्यादा dan सबसे": {
+      analogy:
+        "Bayangkan timbangan di pasar: taruh dulu pembandingnya dengan से, baru sebut hasilnya. बस से तेज़ artinya 'dari bus, lebih cepat'. सबसे artinya 'dari semua', jadi paling.",
+      formula: "S + pembanding + से + P + है",
+      steps: [
+        "Sebut yang dibandingkan, lalu pembandingnya + से: ट्रेन बस से.",
+        "Tambah kata sifat dan है. ज़्यादा boleh ditambah, boleh tidak.",
+        "Paling? सबसे tepat di depan kata sifat: सबसे अच्छा.",
+        "Kata ganti melebur dengan से: मुझसे, bukan मैं से.",
+      ],
+      parse: `ट्रेन ~ ṭren : S / बस से ~ bas se : K : से = daripada / तेज़ है ~ tez hai : P => Kereta : S / lebih cepat : P / daripada bus : K
+यह ~ yah : S / सबसे अच्छा होटल है ~ sabse achchhā hoṭal hai : P : सबसे = paling => Ini : S / hotel terbaik : P`,
+    },
+    // B2
+    "Kalimat pasif: जाना": {
+      analogy:
+        "Pasif Hindi seperti paket yang 'dikirim pergi': kata kerja lampau dipasangi जाना. बनाया गया artinya 'dibuat', mirip awalan di- dalam bahasa Indonesia, dan pelakunya biasanya disembunyikan.",
+      formula: "S + K + kata kerja lampau + जाना + था",
+      steps: [
+        "Pakai pasif kalau pelakunya tidak penting: jembatan dibangun, hasil diumumkan.",
+        "Ambil bentuk lampau kata kerja utama: बनाया, लिया.",
+        "Tambah जाना yang dikonjugasi sesuai kala, gender, dan jumlah S: गया था, किए जाएँगे.",
+        "Pelaku perlu disebut? Pakai द्वारा (resmi) atau से. Jangan pakai ने dalam pasif.",
+      ],
+      parse: `यह पुल ~ yah pul : S / 1990 में ~ 1990 meṃ : K / बनाया गया था ~ banāyā gayā thā : P : lampau + जाना = di- => Jembatan ini : S / dibangun : P / pada tahun 1990 : K
+यह फ़ैसला ~ yah faislā : S / समिति द्वारा ~ samiti dvārā : Pel : pelaku, द्वारा = oleh / लिया गया ~ liyā gayā : P => Keputusan ini : S / diambil : P / oleh komite : Pel`,
+    },
+    "Pengandaian: अगर … तो": {
+      analogy:
+        "अगर … तो seperti dua gerbong yang digandeng: gerbong अगर membawa syaratnya, gerbong तो membawa akibatnya. Untuk penyesalan 'kalau saja tadi…', dua-duanya pakai -tā tanpa था.",
+      formula: "अगर + S + P, + तो + S + P",
+      steps: [
+        "Buka syarat dengan अगर, buka akibat dengan तो.",
+        "Syaratnya masih mungkin? Akibatnya pakai bentuk masa depan: तो हम नहीं जाएँगे.",
+        "Pengandaian tidak nyata? Kedua bagian pakai -tā/-tī/-te tanpa kata bantu: निकलता, छूटती.",
+        "Jangan tambah था, nanti maknanya berubah jadi kebiasaan masa lalu.",
+      ],
+      parse: `अगर बारिश हुई ~ agar bārish huī : K : anak kalimat pengandaian / तो हम ~ to ham : S : तो pembuka akibat / नहीं जाएँगे ~ nahīṃ jāeṃge : P => Kalau hujan : K / kita : S / tidak akan pergi : P
+अगर मैं जल्दी निकलता ~ agar maiṃ jaldī nikaltā : K : pengandaian tidak nyata / तो ट्रेन ~ to ṭren : S / नहीं छूटती ~ nahīṃ chhūṭtī : P : -tī tanpa था => Kalau saya berangkat lebih awal : K / keretanya : S / tidak akan terlewat : P`,
+    },
+    "Kalimat relatif: जो … वह": {
+      analogy:
+        "जो … वह seperti panggilan antrean di bank: 'Yang memegang nomor 12, dia silakan ke loket.' जो memperkenalkan orangnya dulu, lalu वह menunjuk balik ke orang yang sama.",
+      formula: "जो + anak kalimat, + वह + P",
+      steps: [
+        "Taruh anak kalimat dengan जो di depan: जो सहकर्मी मेरी मदद करता है.",
+        "Buka induk kalimat dengan pasangannya: वह, वहाँ, atau तब.",
+        "Sebelum ने atau postposisi, जो berubah jadi जिस-: जिसने, जिसे, जिससे.",
+      ],
+      parse: `जो सहकर्मी मेरी मदद करता है ~ jo sahkarmī merī madad kartā hai : S : anak kalimat dengan जो / वह ~ vah : S : menunjuk balik / दिल्ली से ~ Dillī se : K / है ~ hai : P => Rekan kerja yang membantu saya : S / berasal : P / dari Delhi : K
+जब मैं पहुँचा ~ jab maiṃ pahuṃchā : K : anak kalimat waktu / तब बैठक ~ tab baiṭhak : S : तब = saat itu / शुरू हो चुकी थी ~ shurū ho chukī thī : P => Ketika saya tiba : K / rapat : S / sudah dimulai : P`,
+    },
+    "Kalimat tidak langsung: कहा कि": {
+      analogy:
+        "कि itu seperti tanda kutip yang tidak kelihatan. Setelah कहा कि, ucapan orangnya hampir disalin utuh, dan kalanya tidak digeser seperti dalam bahasa Inggris.",
+      formula: "S + ने + कहा + कि + anak kalimat",
+      steps: [
+        "Mulai dengan pelapor + ने + कहा, बताया, atau पूछा.",
+        "Tambah कि, lalu salin isi ucapannya. Kalanya tidak perlu digeser.",
+        "Pertanyaan ya/tidak? Tambah क्या setelah कि.",
+        "Jangan lupa ने untuk कहना dan पूछना di kala lampau: उसने कहा, bukan वह कहा.",
+      ],
+      parse: `उसने ~ usne : S : ने karena कहना transitif / कहा ~ kahā : P / कि वह थकी हुई है ~ ki vah thakī huī hai : O : anak kalimat sebagai objek => Dia : S / bilang : P / bahwa dia lelah : O
+माँ ने ~ māṃ ne : S / पूछा ~ pūchhā : P / कि क्या मैंने खाना खाया ~ ki kyā maiṃne khānā khāyā : O : क्या = penanda ya/tidak => Ibu : S / bertanya : P / apakah saya sudah makan : O`,
+    },
+    // C1
+    "Kosakata Sanskerta (tatsama) untuk register resmi": {
+      analogy:
+        "Pilih kata Hindi seperti memilih baju: ज़रूरत dan मदद itu kaos santai, आवश्यकता dan सहायता itu kemeja batik untuk acara resmi. Badannya, yaitu tata bahasanya, tetap sama.",
+      formula: "हमें + O + की + P",
+      steps: [
+        "Lihat situasinya: obrolan santai, atau surat, berita, dan pidato?",
+        "Situasi resmi? Tukar kata sehari-hari dengan padanan tatsama: मदद jadi सहायता, ज़रूरत jadi आवश्यकता.",
+        "Susunan kalimatnya tidak usah diubah.",
+        "Hati-hati, kata tatsama terdengar kaku kalau dipakai ngobrol dengan teman.",
+      ],
+      parse: `हमें ~ hameṃ : S : = kepada kami / आपकी सहायता की ~ āpkī sahāyatā kī : O : सहायता = bantuan (resmi) / आवश्यकता है ~ āvashyaktā hai : P : आवश्यकता = keperluan (resmi) => Kami : S / memerlukan : P / bantuan Anda : O
+हमें ~ hameṃ : S / तुम्हारी मदद की ~ tumhārī madad kī : O : मदद = bantuan (santai) / ज़रूरत है ~ zarūrat hai : P => Kami : S / butuh : P / bantuanmu : O`,
+    },
+    "Kata kerja majemuk (संयुक्त क्रिया)": {
+      analogy:
+        "Kata kerja bantu di sini seperti stiker di ujung chat: isinya sama, rasanya beda. खा गया berarti makan sampai habis, दे दी berarti memberikan ke orang lain, सीख लिया berarti belajar sampai bisa.",
+      formula: "S + O + batang + जाना / देना / लेना",
+      steps: [
+        "Ambil batang kata kerja utama: खा, दे, सीख.",
+        "Pilih kata kerja bantu sesuai nuansa: जाना tuntas, देना untuk orang lain, लेना untuk diri sendiri, डालना tiba-tiba.",
+        "Kata kerja bantunya yang dikonjugasi: खा गया, दे दी, सीख लिया.",
+        "Di kalimat negatif dengan नहीं, biasanya cukup kata kerja tunggal: नहीं खाया.",
+      ],
+      parse: `वह ~ vah : S : tanpa ने karena जाना / सारा खाना ~ sārā khānā : O / खा गया ~ khā gayā : P : गया = sampai habis => Dia : S / menghabiskan : P / semua makanan : O
+मैंने ~ maiṃne : S / उसे ~ use : K : = kepadanya / किताब ~ kitāb : O / दे दी ~ de dī : P : दी ikut किताब (pr) => Saya : S / memberikan : P / buku itu : O / kepadanya : K`,
+    },
+    "Penghubung argumen resmi": {
+      analogy:
+        "Penghubung resmi itu seperti lem khusus untuk esai. यद्यपि … तथापि bekerja berpasangan, seperti 'meskipun … namun' di pidato kepala sekolah. Untuk ngobrol, cukup lem biasa: हालाँकि, इसलिए.",
+      formula: "यद्यपि + S + P, + तथापि + P",
+      steps: [
+        "Tentukan hubungannya: pertentangan, akibat, atau penjelasan.",
+        "Pertentangan resmi? Pasangkan यद्यपि di anak kalimat dan तथापि di induk kalimat.",
+        "Akibat pakai अतः, penjelasan pakai अर्थात्, perbandingan pakai जबकि.",
+        "Hati-hati, जबकि berarti 'sedangkan', bukan 'ketika'.",
+      ],
+      parse: `यद्यपि योजना महँगी है ~ yadyapi yojnā mahaṃgī hai : K : anak kalimat pertentangan / तथापि ~ tathāpi : K : = namun / आवश्यक है ~ āvashyak hai : P => Meskipun rencana ini mahal : K / namun : K / (rencana ini) : S : tidak diucapkan / perlu : P
+अतः ~ ataḥ : K : = oleh karena itu / हमें ~ hameṃ : S / और प्रमाण ~ aur pramāṇ : O / चाहिए ~ chāhie : P => Oleh karena itu : K / kita : S / memerlukan : P / lebih banyak bukti : O`,
+    },
+    "Bentuk partisip: करते हुए, किया हुआ": {
+      analogy:
+        "Partisip itu seperti dua jenis rekaman. गाते हुए seperti video yang sedang diputar: 'sambil bernyanyi'. लिखा हुआ seperti foto hasil jadi: 'yang tertulis', dan dipakai sebagai kata sifat.",
+      formula: "S + O + batang + -te हुए + P",
+      steps: [
+        "Sambil melakukan sesuatu? Batang + -te हुए: गाते हुए.",
+        "Keadaan hasil? Bentuk lampau + हुआ: लिखा हुआ, थका हुआ.",
+        "Sebagai kata sifat, sesuaikan dengan bendanya: थकी हुई औरत.",
+        "Sebagai keterangan 'sambil', bentuknya tetap गाते हुए walau subjeknya perempuan.",
+      ],
+      parse: `वह ~ vah : S / गाना गाते हुए ~ gānā gāte hue : K : -te हुए = sambil / काम करती है ~ kām kartī hai : P => Dia : S / bekerja : P / sambil bernyanyi : K
+थका हुआ आदमी ~ thakā huā ādmī : S : थका हुआ = kata sifat / सो गया ~ so gayā : P => Laki-laki yang kelelahan itu : S / tertidur : P`,
+    },
+    // C2
+    "Surat resmi (औपचारिक पत्र)": {
+      analogy:
+        "Surat resmi Hindi itu seperti formulir yang kolomnya sudah tercetak: सेवा में di atas, lalu विषय, महोदय, isi, dan भवदीय di bawah. Tugasmu tinggal mengisi kolomnya dengan sopan.",
+      formula: "सविनय + निवेदन है + कि + O (pasif)",
+      steps: [
+        "Buka dengan सेवा में, lalu jabatan penerima + जी.",
+        "Tulis विषय, sapa dengan महोदय atau महोदया, dan mulai isi dengan सविनय निवेदन है कि.",
+        "Ajukan permohonan dengan pasif sopan: दिया जाए.",
+        "Tutup dengan भवदीय. Penulis perempuan pakai भवदीया.",
+      ],
+      parse: `सविनय ~ savinay : K : = dengan hormat / निवेदन है ~ nivedan hai : P : = saya mohon / कि मुझे दो दिन का अवकाश दिया जाए ~ ki mujhe do din kā avkāsh diyā jāe : O : anak kalimat sebagai objek, pasif sopan => Dengan hormat : K / (saya) : S : tidak diucapkan / mohon : P / diberi cuti dua hari : O`,
+    },
+    "Muhavare (मुहावरे) sehari-hari": {
+      analogy:
+        "Muhavara itu seperti 'banting tulang' dalam bahasa Indonesia: tidak ada tulang yang dibanting, tapi kata kerjanya tetap bisa diubah. ईद का चाँद होना artinya jarang sekali kelihatan.",
+      formula: "S + muhavara + P",
+      steps: [
+        "Hafalkan muhavara sebagai satu paket makna, jangan diterjemahkan per kata.",
+        "Ubah kata kerjanya seperti biasa: ईद का चाँद होना jadi ईद का चाँद हो गए हो.",
+        "Pasang dalam kalimat utuh, karena muhavara tidak berdiri sendiri seperti peribahasa.",
+      ],
+      parse: `आजकल ~ ājkal : K / तुम ~ tum : S / ईद का चाँद हो गए हो ~ īd kā chāṃd ho gae ho : P : harfiah 'jadi bulan Idulfitri' => Akhir-akhir ini : K / kamu : S / jarang sekali kelihatan : P
+बच्चों ने ~ bachchoṃ ne : S / नाक में दम कर दिया है ~ nāk meṃ dam kar diyā hai : P : muhavara = membuat jengkel sekali => Anak-anak : S / membuat saya sangat jengkel : P`,
+    },
+    "Register: Hindi, Urdu, dan Hinglish": {
+      analogy:
+        "Tiga register ini seperti tiga pintu ke rumah yang sama. Tata bahasanya rumahnya, kosakatanya pintunya: शासन pintu depan yang resmi, हुकूमत pintu samping bernuansa Urdu, गवर्नमेंट pintu garasi Hinglish.",
+      formula: "S + ने + O + P",
+      steps: [
+        "Kenali pendengarmu: acara resmi, obrolan santai, atau anak muda kota?",
+        "Pilih satu lapisan kosakata: शासन/नीति, हुकूमत/क़ानून, atau गवर्नमेंट/पॉलिसी.",
+        "Tata bahasanya tidak berubah, cuma kata-katanya yang ditukar.",
+        "Jangan campur ketiganya dalam satu teks resmi.",
+      ],
+      parse: `शासन ने ~ shāsan ne : S : Sanskerta, resmi / नई नीति ~ naī nīti : O / लागू की ~ lāgū kī : P : की ikut नीति (pr) => Pemerintah : S / menerapkan : P / kebijakan baru : O
+गवर्नमेंट ने ~ gavarnmeṃṭ ne : S : Inggris, Hinglish / नई पॉलिसी ~ naī pôlisī : O / लॉन्च की ~ lônch kī : P => Pemerintah : S / meluncurkan : P / kebijakan baru : O`,
+    },
+    "Alaṅkār dalam sastra dan pidato": {
+      analogy:
+        "उपमा itu seperti caption 'cantiknya mirip bulan', masih ada kata 'mirip'. रूपक langsung bilang 'hidup adalah perjuangan', tanpa kata pembanding. अनुप्रास seperti jingle iklan yang bunyinya berulang.",
+      formula: "S + pembanding + सा + P + है",
+      steps: [
+        "Cari kata pembanding: सा, जैसा, समान. Ada? Itu उपमा.",
+        "Tidak ada, tapi langsung disamakan? Itu रूपक.",
+        "Bunyi konsonan yang sama berulang? Itu अनुप्रास.",
+      ],
+      parse: `उसका मुख ~ uskā mukh : S / चाँद-सा ~ chāṃd-sā : K : सा = bagai, tanda उपमा / सुंदर है ~ sundar hai : P => Wajahnya : S / indah : P / bagai bulan : K
+जीवन ~ jīvan : S / एक संघर्ष ~ ek saṅgharsh : Pel : रूपक, tanpa pembanding / है ~ hai : P => Hidup : S / adalah : P / perjuangan : Pel`,
+    },
   },
 };
 

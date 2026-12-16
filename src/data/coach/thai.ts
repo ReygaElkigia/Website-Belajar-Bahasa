@@ -199,6 +199,212 @@ const data: CoachFile = {
       parse: `ผม ~ phom : S / ชอบเล่น ~ chop len : P : ชอบ = suka / ฟุตบอล ~ futbon : O => Saya : S / suka bermain : P / sepak bola : O
 ฉัน ~ chan : S / อยากได้ ~ yak dai : P : อยากได้ = ingin punya / กล้องใหม่ ~ klong mai : O => Saya : S / ingin punya : P / kamera baru : O`,
     },
+    // A2–B1
+    "Sudah dan pernah: แล้ว dan เคย": {
+      analogy:
+        "แล้ว itu seperti centang dua di WhatsApp, ditaruh di ujung sebagai tanda sudah beres. เคย seperti cap di paspor, ditaruh di depan kata kerja sebagai tanda kamu pernah ke sana.",
+      formula: "S + เคย + P + K",
+      steps: [
+        "Sudah? Tambah แล้ว di akhir kalimat: ฉันกินข้าวแล้ว.",
+        "Pernah? Taruh เคย tepat di depan kata kerja: เคยไป.",
+        "Belum pernah pakai ยังไม่เคย. Tanya 'sudah … belum?' tutup dengan หรือยัง.",
+        "Jangan taruh แล้ว di depan kata kerja seperti 'sudah' dalam bahasa Indonesia.",
+      ],
+      parse: `ฉัน ~ chan : S / กินข้าวแล้ว ~ kin khao laeo : P : แล้ว di akhir = sudah => Saya : S / sudah makan : P
+คุณ ~ khun : S / เคยไป ~ khoei pai : P : เคย = pernah / เชียงใหม่ไหม ~ Chiang Mai mai : K : ไหม = penanda tanya => Apakah kamu : S / pernah ke : P / Chiang Mai? : K`,
+    },
+    "Masa depan dengan จะ": {
+      analogy:
+        "จะ seperti lampu sein sebelum belok: dinyalakan tepat sebelum kata kerja, tanda tindakannya baru akan terjadi. Kata kerjanya sendiri tidak berubah sama sekali.",
+      formula: "K + S + จะ + P",
+      steps: [
+        "Taruh keterangan waktu di awal: พรุ่งนี้, ปีหน้า.",
+        "Sebut subjek, lalu จะ tepat sebelum kata kerja.",
+        "Tidak akan: จะไม่, จะ dulu baru ไม่. Bukan ไม่จะ.",
+      ],
+      parse: `พรุ่งนี้ ~ phrung ni : K / ฉัน ~ chan : S / จะไป ~ cha pai : P : จะ = akan / ทะเล ~ thale : K => Besok : K / saya : S / akan pergi : P / ke laut : K
+ฉัน ~ chan : S / จะไม่ไป ~ cha mai pai : P : จะ dulu, baru ไม่ / ทำงาน ~ tham ngan : K => Saya : S / tidak akan pergi : P / bekerja : K`,
+    },
+    "Perbandingan: กว่า dan ที่สุด": {
+      analogy:
+        "Anggap กว่า seperti tanda '>' di soal matematika: kereta cepat > bus. Kata sifatnya ditulis dulu, baru กว่า, dan kata 'daripada' sudah termasuk di dalam tandanya.",
+      formula: "S + P + กว่า + pembanding",
+      steps: [
+        "Sebut yang dibandingkan, lalu kata sifatnya: รถไฟเร็ว.",
+        "Tambah กว่า dan pembandingnya: รถไฟเร็วกว่ารถเมล์.",
+        "Paling? Kata sifat + ที่สุด: อร่อยที่สุด.",
+        "Jangan taruh กว่า di depan kata sifat, dan jangan gabung dengan ที่สุด.",
+      ],
+      parse: `รถไฟ ~ rot fai : S / เร็วกว่า ~ reo kwa : P : กว่า sesudah kata sifat / รถเมล์ ~ rot me : K => Kereta : S / lebih cepat : P / daripada bus : K
+ร้านนี้ ~ ran ni : S / อร่อยที่สุด ~ aroi thi sut : P : ที่สุด = paling => Warung ini : S / paling enak : P`,
+    },
+    "Bisa: ได้, เป็น, dan ไหว": {
+      analogy:
+        "Tiga 'bisa' ini seperti tiga jenis kartu. ได้ kartu izin umum, เป็น seperti SIM karena kamu sudah belajar caranya, ไหว seperti baterai tenaga yang masih tersisa. Ketiganya ditaruh di belakang.",
+      formula: "S + P + O + ได้ / เป็น / ไหว",
+      steps: [
+        "Tentukan jenisnya: bisa umum atau boleh (ได้), keterampilan yang dipelajari (เป็น), atau sanggup secara tenaga (ไหว).",
+        "Taruh di akhir, setelah kata kerja dan objeknya: ว่ายน้ำเป็น.",
+        "Tidak bisa: ไม่ได้, ไม่เป็น, ไม่ไหว. Hati-hati, ได้ di depan kata kerja artinya lain.",
+      ],
+      parse: `ฉัน ~ chan : S / พูด ~ phut : P / ภาษาไทย ~ phasa thai : O / ได้ ~ dai : P : ได้ = bisa, di belakang / นิดหน่อย ~ nit noi : K => Saya : S / bisa berbicara : P / bahasa Thai : O / sedikit : K
+เขา ~ khao : S / ว่ายน้ำ ~ wai nam : P / ไม่เป็น ~ mai pen : P : เป็น = bisa karena belajar => Dia : S / tidak bisa berenang : P`,
+    },
+    // B2
+    "Pasif dengan ถูก dan ได้รับ": {
+      analogy:
+        "Pilih pasif Thai seperti memilih stiker sedih atau senang. ถูก untuk kejadian sial, seperti dompet dicuri. ได้รับ untuk kabar baik atau netral, seperti diundang ke pesta.",
+      formula: "S + ถูก + P",
+      steps: [
+        "Kejadiannya merugikan? Pakai ถูก + kata kerja: ถูกขโมย.",
+        "Mau sebut pelakunya? Sisipkan di antara ถูก dan kata kerja: ถูกแม่ดุ.",
+        "Menguntungkan atau netral? Pakai ได้รับ: ได้รับเชิญ.",
+        "Tidak semua 'di-' perlu ถูก. Obrolan sehari-hari sering tanpa penanda pasif.",
+      ],
+      parse: `กระเป๋าสตางค์ของฉัน ~ krapao satang khong chan : S / ถูกขโมย ~ thuk khamoi : P : ถูก = di- (sial) => Dompet saya : S / dicuri : P
+เขา ~ khao : S / ได้รับเชิญ ~ dai rap choen : P : ได้รับ = di- (baik) / ไปงานแต่งงาน ~ pai ngan taengngan : K => Dia : S / diundang : P / ke pesta pernikahan : K`,
+    },
+    "Kalimat pengandaian: ถ้า…ก็, ถ้า…คง…แล้ว": {
+      analogy:
+        "ถ้า dan ก็ seperti saklar dan lampu: tekan ถ้า (kalau), lalu ก็ menyalakan akibatnya. Untuk 'kalau saja tadi…', pakai คง yang terdengar seperti tebakan, lalu tutup dengan แล้ว.",
+      formula: "ถ้า + S + P, + S + ก็ + จะ + P",
+      steps: [
+        "Buka syarat dengan ถ้า: ถ้าฝนตก.",
+        "Induk kalimat: subjek dulu, lalu ก็ dan kata kerjanya: เราก็จะไม่ไป.",
+        "Pengandaian yang tidak terjadi? Pakai คง di induk kalimat, dan แล้ว di akhir untuk masa lalu.",
+        "Jangan taruh ก็ di depan subjek. Yang benar เราก็, bukan ก็เรา.",
+      ],
+      parse: `ถ้าฝนตก ~ tha fon tok : K : anak kalimat pengandaian / เรา ~ rao : S / ก็จะไม่ไป ~ ko cha mai pai : P : ก็ sesudah subjek => Kalau hujan : K / kita : S / tidak akan pergi : P
+ถ้าออกเร็วกว่านี้ ~ tha ok reo kwa ni : K : pengandaian tidak nyata / คงไม่พลาด ~ khong mai phlat : P : คง = pasti, nada dugaan / รถไฟแล้ว ~ rot fai laeo : O : แล้ว untuk masa lalu => Kalau berangkat lebih awal : K / (saya) : S : tidak diucapkan / pasti tidak ketinggalan : P / kereta : O`,
+    },
+    "Kata penghubung relatif: ที่ dan ซึ่ง": {
+      analogy:
+        "ที่ itu 'yang' versi kaos, cocok dipakai di mana saja. ซึ่ง itu 'yang' versi jas, cocok untuk tulisan dan berita. Keduanya ditaruh langsung setelah kata benda, persis seperti 'yang'.",
+      formula: "S + ที่ + anak kalimat + P",
+      steps: [
+        "Taruh ที่ langsung setelah kata benda: เพื่อนที่ช่วยฉัน.",
+        "Susun anak kalimatnya seperti biasa, lalu lanjutkan induk kalimatnya.",
+        "Tulisan resmi dengan keterangan tambahan? Pakai ซึ่ง dan pisahkan dengan spasi.",
+        "Jangan pakai ซึ่ง waktu ngobrol santai, kedengarannya seperti membaca berita.",
+      ],
+      parse: `เพื่อนที่ช่วยฉัน ~ phuean thi chuai chan : S : ที่ = yang / มา ~ ma : P / จากเชียงใหม่ ~ chak Chiang Mai : K => Teman yang membantu saya : S / berasal : P / dari Chiang Mai : K
+หนังสือที่คุณแนะนำ ~ nangsue thi khun naenam : S : ที่ langsung setelah benda / สนุกมาก ~ sanuk mak : P => Buku yang kamu sarankan : S / seru sekali : P`,
+    },
+    "Kalimat tidak langsung: บอกว่า, ถามว่า": {
+      analogy:
+        "ว่า seperti tombol 'teruskan' di WhatsApp: ucapan orang diteruskan apa adanya, kata kerjanya tidak diubah. Kalau isinya suruhan, tombolnya ganti jadi ให้.",
+      formula: "S + บอก + ว่า + anak kalimat",
+      steps: [
+        "Melaporkan informasi? บอกว่า atau พูดว่า + isi ucapannya.",
+        "Melaporkan pertanyaan? ถามว่า, dan penanda tanya aslinya tetap: หรือยัง, ไหม.",
+        "Melaporkan suruhan? บอกให้ + kata kerja. Jangan tertukar dengan บอกว่า.",
+      ],
+      parse: `เขา ~ khao : S / บอก ~ bok : P / ว่าเหนื่อย ~ wa nueai : O : anak kalimat sebagai objek => Dia : S / bilang : P / (bahwa) dia lelah : O
+แม่ ~ mae : S / ถาม ~ tham : P / ว่ากินข้าวหรือยัง ~ wa kin khao rue yang : O : หรือยัง tetap dipakai => Ibu : S / bertanya : P / apakah saya sudah makan : O`,
+    },
+    // C1
+    "Bahasa tulis: การ dan ความ": {
+      analogy:
+        "การ dan ความ seperti dua cetakan. การ mencetak kegiatan jadi kata benda, mirip pe-an: การพัฒนา, pembangunan. ความ mencetak sifat dan perasaan, mirip ke-an: ความสุข, kebahagiaan.",
+      formula: "การ / ความ + kata dasar + P",
+      steps: [
+        "Kata dasarnya tindakan? Tambah การ: การตัดสินใจ, keputusan.",
+        "Kata dasarnya sifat atau perasaan? Tambah ความ: ความปลอดภัย, keselamatan.",
+        "Pakai hasilnya seperti kata benda biasa, sering sebagai S.",
+        "Jangan pasang การ pada kata sifat. Bukan การสุข, tapi ความสุข.",
+      ],
+      parse: `การพัฒนาเศรษฐกิจ ~ kan phatthana setthakit : S : การ + kata kerja / ต้องใช้ ~ tong chai : P / เวลา ~ wela : O => Pembangunan ekonomi : S / membutuhkan : P / waktu : O
+ความปลอดภัยของประชาชน ~ khwam plot phai khong prachachon : S : ความ + kata sifat / สำคัญที่สุด ~ samkhan thi sut : P => Keselamatan rakyat : S / paling penting : P`,
+    },
+    "Penghubung argumen resmi": {
+      analogy:
+        "Penghubung resmi Thai itu seperti rambu penunjuk arah di esai: เนื่องจาก memberi alasan, อย่างไรก็ตาม belok ke arah sebaliknya. Pasangan เนื่องจาก … จึง mirip 'karena … maka' di surat resmi.",
+      formula: "เนื่องจาก + anak kalimat, + S + จึง + P",
+      steps: [
+        "Tentukan hubungannya: alasan (เนื่องจาก), lawan (อย่างไรก็ตาม, ในขณะที่), atau penjelasan (กล่าวคือ).",
+        "Alasan? Buka dengan เนื่องจาก, lalu pasang จึง di induk kalimat.",
+        "Taruh จึง setelah subjek, tepat sebelum kata kerja. Jangan di awal kalimat seperti 'maka'.",
+      ],
+      parse: `เนื่องจากฝนตกหนัก ~ nueang chak fon tok nak : K : anak kalimat sebab / การแข่งขัน ~ kan khaeng khan : S / จึงถูกยกเลิก ~ chueng thuk yok loek : P : จึง sesudah subjek => Karena hujan lebat : K / pertandingan : S / dibatalkan : P
+ภาคเหนือ ~ phak nuea : S / มีฝนมาก ~ mi fon mak : P / ในขณะที่ภาคอีสานแห้งแล้ง ~ nai khana thi phak isan haeng laeng : K : ในขณะที่ = sementara => Utara : S / banyak hujan : P / sementara timur laut kering : K`,
+    },
+    "Kata kerja seri dan arah": {
+      analogy:
+        "Kata kerja arah seperti tombol lift. ขึ้น naik, untuk yang bertambah atau membaik. ลง turun, untuk yang berkurang atau memburuk. Tombolnya ditempel di belakang kata sifat: ดีขึ้น, membaik.",
+      formula: "S + P + ขึ้น / ลง / ไป",
+      steps: [
+        "Rangkai kata kerja berurutan tanpa kata sambung: เดินไปซื้อ.",
+        "Ada perubahan? Tempel kata arah di belakang: ขึ้น bertambah atau membaik, ลง berkurang atau memburuk.",
+        "Berubah dari keadaan semula? Pakai ไป: เปลี่ยนไป.",
+        "Pikirkan arahnya, bukan kata Indonesianya: 'makin kurus' itu ผอมลง, karena beratnya turun.",
+      ],
+      parse: `สถานการณ์ ~ sathanakan : S / ดีขึ้น ~ di khuen : P : ขึ้น = membaik / มาก ~ mak : K => Keadaan : S / jauh : K / membaik : P
+ราคาสินค้า ~ rakha sinkha : S / แพงขึ้นเรื่อยๆ ~ phaeng khuen rueai rueai : P : ขึ้น = bertambah => Harga barang : S / terus naik : P`,
+    },
+    "Partikel penahan dan penekanan: ก็, เลย, จึง": {
+      analogy:
+        "เลย dan จึง itu kembar beda gaya. เลย si santai yang muncul di obrolan, จึง si rapi yang muncul di surat dan berita. ก็ si serba bisa: bisa berarti juga, maka, atau pelunak jawaban.",
+      formula: "S + เลย / จึง + P",
+      steps: [
+        "Ngobrol? Pakai เลย untuk 'jadi': ไม่มีเวลา เลยไม่ได้ไป.",
+        "Menulis resmi? Pakai จึง: เขาป่วย จึงไม่ได้มาประชุม.",
+        "Taruh keduanya setelah subjek, di depan kata kerja.",
+        "Hati-hati, เลย di akhir kalimat negatif artinya 'sama sekali': ไม่เข้าใจเลย.",
+      ],
+      parse: `ไม่มีเวลา ~ mai mi wela : K : sebab / เลยไม่ได้ไป ~ loei mai dai pai : P : เลย = jadi (lisan) => Tidak ada waktu : K / (saya) : S : tidak diucapkan / jadi tidak pergi : P
+เขา ~ khao : S / ป่วย ~ puai : P / จึงไม่ได้มาประชุม ~ chueng mai dai ma prachum : P : จึง = maka (tulisan) => Dia : S / sakit : P / maka tidak datang ke rapat : P`,
+    },
+    // C2
+    "Bahasa kerajaan dan bahasa resmi (ราชาศัพท์)": {
+      analogy:
+        "ราชาศัพท์ itu seperti krama inggil di keraton: untuk raja, 'pergi' bukan ไป tapi เสด็จ. Kata kerja lain cukup diberi awalan ทรง, seperti memasang mahkota kecil di depannya.",
+      formula: "S + ทรง + P + K",
+      steps: [
+        "Subjeknya raja atau keluarga kerajaan? Ganti kosakatanya.",
+        "Kata kerja yang punya kata khusus, pakai kata itu: เสด็จ (pergi, datang), ตรัส (berbicara).",
+        "Yang tidak punya, beri awalan ทรง: ทรงงาน.",
+        "Jangan tumpuk ทรง di depan kata kerajaan. ทรงเสด็จ itu berlebihan.",
+      ],
+      parse: `พระมหากษัตริย์ ~ phra maha kasat : S / เสด็จไป ~ sadet pai : P : เสด็จ = pergi (kerajaan) / เชียงใหม่ ~ Chiang Mai : K => Raja : S / berkunjung : P / ke Chiang Mai : K
+พระองค์ ~ phra ong : S : = beliau / ทรงงานหนัก ~ song ngan nak : P : ทรง + kata kerja / เพื่อประชาชน ~ phuea prachachon : K => Beliau : S / bekerja keras : P / untuk rakyat : K`,
+    },
+    "Surat resmi: เรียน … ขอแสดงความนับถือ": {
+      analogy:
+        "Surat resmi Thai seperti undangan pernikahan cetakan: pembuka, isi, dan penutupnya hampir selalu sama. เรียน di awal sama dengan 'Kepada Yth.', ขอแสดงความนับถือ di akhir sama dengan 'Hormat kami'.",
+      formula: "จึง + เรียนมา + เพื่อโปรด + P",
+      steps: [
+        "Buka dengan เรียน + jabatan penerima: เรียน ผู้อำนวยการ. Pejabat yang sangat tinggi: กราบเรียน.",
+        "Mulai paragraf pertama dengan ตามที่ (sehubungan dengan).",
+        "Tutup isinya dengan จึงเรียนมาเพื่อโปรดทราบ atau เพื่อโปรดพิจารณา, lalu ขอแสดงความนับถือ.",
+        "Jangan buka surat resmi dengan สวัสดี. Itu cocok untuk email biasa.",
+      ],
+      parse: `จึง ~ chueng : K : = demikian / เรียนมา ~ rian ma : P : เรียน = menyampaikan (sopan) / เพื่อโปรดทราบ ~ phuea prot sap : K : = untuk diketahui => Demikian : K / (kami) : S : tidak diucapkan / sampaikan : P / untuk diketahui : K
+จึง ~ chueng : K / เรียนมา ~ rian ma : P / เพื่อโปรดพิจารณา ~ phuea prot phicharana : K : = untuk dipertimbangkan => Demikian : K / (kami) : S : tidak diucapkan / sampaikan : P / untuk dipertimbangkan : K`,
+    },
+    "Kata majemuk berima dan berpasangan": {
+      analogy:
+        "คำซ้อน seperti pasangan 'hiruk-pikuk' atau 'sanak saudara': dua kata yang mirip digandeng supaya maknanya lebih luas dan bunyinya berirama. Pasangannya sudah paten, jadi jangan dibalik.",
+      formula: "kata + kata bermakna mirip",
+      steps: [
+        "Kenali pasangannya: dua kata yang maknanya mirip atau saling melengkapi, seperti บ้าน dan เรือน.",
+        "Pakai gabungannya sebagai satu kata: บ้านเรือน, rumah-rumah.",
+        "Hafalkan urutannya apa adanya. Jangan dibalik, dan jangan ganti salah satunya dengan sinonim.",
+      ],
+      parse: `หมู่บ้านนี้ ~ mu ban ni : S / เงียบเหงา ~ ngiap ngao : P : เงียบ + เหงา = sepi sunyi / มาก ~ mak : K => Desa ini : S / sangat : K / sepi : P
+บ้านเรือน ~ ban ruean : S : บ้าน + เรือน = rumah-rumah / เสียหาย ~ sia hai : P / จากน้ำท่วม ~ chak nam thuam : K => Rumah-rumah : S / rusak : P / akibat banjir : K`,
+    },
+    "Samnuan (สำนวน) sehari-hari": {
+      analogy:
+        "สำนวน itu seperti 'panjang tangan' atau 'buah bibir': gambarnya sehari-hari, maknanya kiasan. ขี่ช้างจับตั๊กแตน, naik gajah untuk menangkap belalang, artinya usaha besar untuk hasil kecil.",
+      formula: "situasi + เหมือน + สำนวน",
+      steps: [
+        "Hafalkan สำนวน bersama maknanya, jangan diartikan per kata.",
+        "Ceritakan situasinya dulu, lalu tutup dengan สำนวน yang cocok, sering diawali เหมือน.",
+        "Pakai di obrolan atau tulisan santai. Hindari di tulisan yang sangat resmi.",
+      ],
+      parse: `ลงทุนขนาดนี้เพื่อกำไรนิดเดียว ~ long thun khanat ni phuea kamrai nit diao : S : situasinya / ขี่ช้างจับตั๊กแตน ~ khi chang chap takkataen : P : harfiah naik gajah tangkap belalang / ชัดๆ ~ chat chat : K => Modal sebesar ini untuk untung sedikit : S / jelas : K / usaha besar hasil kecil : P
+ได้คอมพิวเตอร์ทั้งที่ใช้ไม่เป็น ~ dai khomphiotoe thang thi chai mai pen : K : situasinya / เหมือน ~ muean : P : = seperti / หัวล้านได้หวี ~ hua lan dai wi : Pel : si botak dapat sisir => Dapat komputer padahal tidak bisa memakainya : K / seperti : P / si botak dapat sisir : Pel`,
+    },
   },
 };
 

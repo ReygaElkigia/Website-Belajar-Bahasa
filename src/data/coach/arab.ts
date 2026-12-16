@@ -197,6 +197,209 @@ const data: CoachFile = {
       parse: `نُرِيدُ أَنْ نُشَاهِدَ ~ nurīdu an nushāhida : P : أَنْ wajib ada / فِيلْمًا ~ fīlman : O => (Kami) : S : tidak diucapkan / ingin menonton : P / film : O
 تُحِبُّ ~ tuḥibbu : P / أُخْتِي ~ ukhtī : S / الطَّبْخَ ~ aṭ-ṭabkh : O : kata benda ber-ال => Saudara perempuan saya : S / suka : P / memasak : O`,
     },
+    // A2–B1
+    "Kata kerja lampau (al-māḍī)": {
+      analogy:
+        "Kata kerja lampau Arab itu seperti struk belanja yang sudah dicetak: bentuk dasarnya كَتَبَ, lalu ujungnya distempel nama pembayarnya. ـتُ untuk saya, ـنَا untuk kami, ـتْ untuk dia perempuan.",
+      formula: "P + akhiran pelaku + K",
+      steps: [
+        "Ambil bentuk dasar 'dia (lk)': ذَهَبَ, pergi.",
+        "Tempel akhiran pelaku di ujungnya: ـتُ saya, ـتَ kamu (lk), ـنَا kami, ـتْ dia (pr).",
+        "Jangan pakai bentuk dasar untuk semua orang. Bukan نَحْنُ شَرِبَ, tapi شَرِبْنَا.",
+      ],
+      parse: `ذَهَبْتُ ~ dhahabtu : P : ـتُ = saya / إِلَى السُّوقِ ~ ilā as-sūq : K => (Saya) : S : tidak diucapkan / pergi : P / ke pasar : K
+زُرْنَا ~ zurnā : P : ـنَا = kami / الْمَتْحَفَ ~ al-matḥaf : O / أَمْسِ ~ ams : K => (Kami) : S : tidak diucapkan / mengunjungi : P / museum : O / kemarin : K`,
+    },
+    "Negasi: لا, لم, dan ليس": {
+      analogy:
+        "Anggap tiga kata ini seperti tiga kunci untuk tiga pintu: لَا untuk kata kerja sekarang, لَمْ untuk kejadian yang sudah lewat, لَيْسَ untuk kalimat tanpa kata kerja. Salah kunci, pintunya tidak terbuka.",
+      formula: "لَمْ + P (bentuk kini) + K",
+      steps: [
+        "Lihat kalimatnya: kata kerja kini, kata kerja lampau, atau tanpa kata kerja?",
+        "Kini: لَا + kata kerja kini, misalnya لَا أَعْرِفُ.",
+        "Lampau: لَمْ + kata kerja bentuk kini yang ujungnya dimatikan: لَمْ أَذْهَبْ. Jangan tulis لَمْ ذَهَبْتُ.",
+        "Tanpa kata kerja: pakai لَيْسَ yang ikut subjeknya, misalnya لَسْتُ untuk saya.",
+      ],
+      parse: `لَمْ أَذْهَبْ ~ lam adhhab : P : لَمْ + bentuk kini = tidak (lampau) / إِلَى الْعَمَلِ ~ ilā al-ʿamal : K / أَمْسِ ~ ams : K => (Saya) : S : tidak diucapkan / tidak pergi : P / ke tempat kerja : K / kemarin : K
+لَسْتُ ~ lastu : P : لَيْسَ untuk saya / طَالِبًا ~ ṭāliban : Pel => (Saya) : S : tidak diucapkan / bukan : P / mahasiswa : Pel`,
+    },
+    "Masa depan dengan سـ dan سوف": {
+      analogy:
+        "سَـ itu seperti tiket keberangkatan yang ditempel di depan kata kerja, tujuannya besok. سَوْفَ adalah tiket yang sama, cuma dipegang terpisah. Isinya tetap kata kerja bentuk kini.",
+      formula: "سَـ / سَوْفَ + P (bentuk kini) + K",
+      steps: [
+        "Buat kata kerja bentuk kini sesuai pelaku: أُسَافِرُ, saya bepergian.",
+        "Tempel سَـ di depannya (سَأُسَافِرُ), atau taruh سَوْفَ sebagai kata terpisah.",
+        "'Tidak akan' pakai لَنْ tanpa سَـ: لَنْ أَذْهَبَ. Jangan gabung jadi لَنْ سَأَذْهَبُ.",
+      ],
+      parse: `سَأُسَافِرُ ~ sa-usāfiru : P : سَـ = akan / غَدًا ~ ghadan : K => (Saya) : S : tidak diucapkan / akan bepergian : P / besok : K
+سَوْفَ نَدْرُسُ ~ sawfa nadrusu : P : سَوْفَ = akan / الْعَرَبِيَّةَ ~ al-ʿarabiyya : O => (Kami) : S : tidak diucapkan / akan belajar : P / bahasa Arab : O`,
+    },
+    "Perbandingan pola أفعل": {
+      analogy:
+        "Pola أَفْعَلُ itu seperti cetakan yang membuat kata sifat naik level. سَرِيعٌ (cepat) masuk cetakan, keluar أَسْرَعُ (lebih cepat). Kata 'daripada' cukup مِنْ.",
+      formula: "S + أَفْعَلُ + مِنْ + pembanding",
+      steps: [
+        "Cari tiga huruf akar kata sifatnya: سَرِيعٌ, akarnya س ر ع.",
+        "Masukkan ke pola أَفْعَلُ: أَسْرَعُ.",
+        "Tambah مِنْ + pembanding. Bentuknya tetap walau bendanya feminin, dan jangan tambah أَكْثَرُ.",
+      ],
+      parse: `الْقِطَارُ ~ al-qiṭār : S / أَسْرَعُ ~ asraʿ : P : pola أَفْعَلُ = lebih / مِنَ الْحَافِلَةِ ~ min al-ḥāfila : K : مِنْ = daripada => Kereta : S / lebih cepat : P / daripada bus : K
+أَخِي ~ akhī : S / أَكْبَرُ ~ akbar : P / مِنِّي ~ minnī : K : مِنْ + saya => Saudara laki-laki saya : S / lebih tua : P / daripada saya : K`,
+    },
+    // B2
+    "Pasif: الفعل المبني للمجهول": {
+      analogy:
+        "Pasif Arab itu seperti ganti seragam, bukan tambah aksesori. كَتَبَ (menulis) cukup diganti vokalnya jadi كُتِبَ (ditulis), dan pelakunya biasanya tidak disebut, seperti berita 'dompet dicuri'.",
+      formula: "P (pola fuʿila / yufʿalu) + S + K",
+      steps: [
+        "Pakai pasif kalau pelakunya tidak penting atau tidak diketahui.",
+        "Lampau: ubah vokalnya ke pola fuʿila, كَتَبَ jadi كُتِبَ.",
+        "Kini: ubah ke pola yufʿalu, يَكْتُبُ jadi يُكْتَبُ.",
+        "Benda yang dikenai jadi S. Pelakunya tidak usah disebut.",
+      ],
+      parse: `كُتِبَ ~ kutiba : P : pola fuʿila = di- / التَّقْرِيرُ ~ at-taqrīr : S / أَمْسِ ~ ams : K => Laporan itu : S / ditulis : P / kemarin : K
+يُعْقَدُ ~ yuʿqadu : P : pola yufʿalu / الِاجْتِمَاعُ ~ al-ijtimāʿ : S / كُلَّ أُسْبُوعٍ ~ kull usbūʿ : K => Rapat : S / diadakan : P / setiap minggu : K`,
+    },
+    "Kalimat pengandaian: إذا, إن, لو": {
+      analogy:
+        "Tiga 'kalau' Arab itu seperti ramalan cuaca. إِذَا untuk 'kalau nanti hujan', yang memang mungkin terjadi. لَوْ untuk 'seandainya kemarin aku bawa payung', yang sudah tidak mungkin.",
+      formula: "إِذَا + P lampau + K, + P",
+      steps: [
+        "Syaratnya masih mungkin terjadi? Pakai إِذَا, biasanya dengan kata kerja lampau walau maknanya nanti.",
+        "Cuma angan-angan yang tidak nyata? Pakai لَوْ, dan awali jawabannya dengan لَـ.",
+        "Jangan pakai لَوْ untuk rencana yang masih mungkin. Itu tugas إِذَا atau إِنْ.",
+      ],
+      parse: `إِذَا دَرَسْتَ جَيِّدًا ~ idhā darasta jayyidan : K : anak kalimat pengandaian / نَجَحْتَ ~ najaḥta : P : lampau, maknanya nanti => Kalau kamu belajar dengan baik : K / (kamu) : S : tidak diucapkan / akan lulus : P
+لَوْ كَانَ عِنْدِي وَقْتٌ ~ law kāna ʿindī waqt : K : pengandaian tidak nyata / لَسَافَرْتُ ~ la-sāfartu : P : لَـ pembuka jawaban / مَعَكَ ~ maʿak : K => Seandainya saya punya waktu : K / (saya) : S : tidak diucapkan / pasti pergi : P / bersamamu : K`,
+    },
+    "Kata sambung relatif: الذي, التي, الذين": {
+      analogy:
+        "الَّذِي dan kawan-kawannya seperti gantungan kunci yang warnanya ikut kuncinya: benda maskulin pakai الَّذِي, feminin pakai الَّتِي. Gantungan ini cuma dipasang pada benda yang sudah ber-ال.",
+      formula: "S (ال + benda) + الَّذِي + anak kalimat + P",
+      steps: [
+        "Lihat kata bendanya: sudah ber-ال? Pakai kata sambung. Tanpa ال? Langsung sambung anak kalimatnya.",
+        "Pilih sesuai gender dan jumlah: الَّذِي (lk), الَّتِي (pr atau jamak benda), الَّذِينَ (jamak lk).",
+        "Jangan tulis رَجُلًا الَّذِي. Benda tanpa ال tidak memakai الَّذِي.",
+      ],
+      parse: `الزَّمِيلُ الَّذِي سَاعَدَنِي ~ az-zamīl alladhī sāʿadanī : S : الَّذِي karena ال + maskulin / مِنَ الْقَاهِرَةِ ~ min al-qāhira : P => Rekan kerja yang membantu saya : S / berasal dari Kairo : P
+رَأَيْتُ ~ raʾaytu : P / رَجُلًا يَقْرَأُ كِتَابًا ~ rajulan yaqraʾu kitāban : O : tanpa ال, jadi tanpa الَّذِي => (Saya) : S : tidak diucapkan / melihat : P / seorang laki-laki yang sedang membaca buku : O`,
+    },
+    "Kalimat tidak langsung: قال إنّ dan سأل عن/إذا": {
+      analogy:
+        "Melaporkan ucapan itu seperti meneruskan pesan di grup: 'Dia bilang bahwa…'. Bahasa Arab punya dua 'bahwa': إِنَّ khusus setelah قَالَ, dan أَنَّ setelah kata kerja lain.",
+      formula: "قَالَ + إِنَّ + S + P",
+      steps: [
+        "Setelah قَالَ pakai إِنَّ (kasra). Setelah أَعْلَنَ, ذَكَرَ, dan lainnya pakai أَنَّ (fatḥa).",
+        "Sesudah إِنَّ atau أَنَّ harus kata benda atau kata ganti melekat: إِنَّهُ, bukan إِنَّ ذَهَبَ.",
+        "Pertanyaan tidak langsung: سَأَلَ + kata tanya, misalnya سَأَلَنِي أَيْنَ أَسْكُنُ.",
+      ],
+      parse: `قَالَ ~ qāla : P / إِنَّهُ مُتْعَبٌ ~ innahu mutʿab : O : anak kalimat sebagai objek => (Dia) : S : tidak diucapkan / bilang : P / bahwa dia lelah : O
+سَأَلَنِي ~ saʾalanī : P : ـنِي = kepada saya / أَيْنَ أَسْكُنُ ~ ayna askun : O : anak kalimat sebagai objek => (Dia) : S : tidak diucapkan / bertanya : P / di mana saya tinggal : O`,
+    },
+    // C1
+    "Masdar dalam gaya resmi": {
+      analogy:
+        "Masdar itu seperti mengubah kegiatan jadi nama program: 'memperbaiki pendidikan' jadi 'Program Perbaikan Pendidikan'. Kalimatnya jadi padat dan terdengar seperti bahasa kantor.",
+      formula: "P + S + O + مِنْ أَجْلِ + masdar + benda",
+      steps: [
+        "Cari kata kerjanya dulu: حَسَّنَ, memperbaiki.",
+        "Ubah jadi masdar: تَحْسِينٌ, perbaikan.",
+        "Gandeng dengan bendanya sebagai iḍāfa, kata pertama tanpa ال: تَحْسِينُ التَّعْلِيمِ. Jangan tulis التَّحْسِينُ التَّعْلِيمِ.",
+      ],
+      parse: `اِتَّخَذَتِ ~ ittakhadhati : P / الْحُكُومَةُ ~ al-ḥukūma : S / إِجْرَاءَاتٍ ~ ijrāʾāt : O / مِنْ أَجْلِ تَحْسِينِ التَّعْلِيمِ ~ min ajl taḥsīn at-taʿlīm : K : تَحْسِين = masdar => Pemerintah : S / mengambil : P / langkah : O / demi perbaikan pendidikan : K
+عُقِدَ ~ ʿuqida : P / الْمُؤْتَمَرُ ~ al-muʾtamar : S / بِهَدَفِ تَعْزِيزِ التَّعَاوُنِ ~ bi-hadaf taʿzīz at-taʿāwun : K : masdar setelah بِهَدَفِ => Konferensi : S / diadakan : P / dengan tujuan memperkuat kerja sama : K`,
+    },
+    "Penghubung argumen: إذ, حيث, بينما, غير أنّ": {
+      analogy:
+        "Penghubung resmi itu seperti rambu di jalan tol: 'sebab', 'namun', 'oleh karena itu'. Pembaca esaimu jadi tahu argumenmu mau belok ke mana.",
+      formula: "kalimat 1 + غَيْرَ أَنَّ + S + P",
+      steps: [
+        "Tentukan hubungannya: alasan (إِذْ, حَيْثُ), lawan (بَيْنَمَا, غَيْرَ أَنَّ), atau akibat (وَمِنْ ثَمَّ).",
+        "Ganti لِأَنَّ dan لٰكِنْ yang biasa dengan versi resminya.",
+        "Setelah غَيْرَ أَنَّ, sebut S dulu baru P: غَيْرَ أَنَّ الْبَطَالَةَ مَا زَالَتْ مُرْتَفِعَةً.",
+      ],
+      parse: `لَمْ يَحْضُرِ ~ lam yaḥḍuri : P / الِاجْتِمَاعَ ~ al-ijtimāʿ : O / إِذْ كَانَ مَرِيضًا ~ idh kāna marīḍan : K : إِذْ = sebab => (Dia) : S : tidak diucapkan / tidak menghadiri : P / rapat : O / sebab sedang sakit : K
+تَحَسَّنَ ~ taḥassana : P / الِاقْتِصَادُ ~ al-iqtiṣād : S / غَيْرَ أَنَّ الْبَطَالَةَ مَا زَالَتْ مُرْتَفِعَةً ~ ghayra anna al-baṭāla mā zālat murtafiʿa : K : anak kalimat pertentangan => Ekonomi : S / membaik : P / namun pengangguran masih tinggi : K`,
+    },
+    "Kata kerja kāna dan saudara-saudaranya": {
+      analogy:
+        "كَانَ dan saudaranya seperti filter foto untuk kalimat nominal. Subjeknya tidak disentuh, tapi ujung predikatnya berubah jadi -an. Filter أَصْبَحَ artinya 'menjadi', مَا زَالَ artinya 'masih'.",
+      formula: "كَانَ + S (-u) + Pel (-an)",
+      steps: [
+        "Mulai dari kalimat nominal: الطَّرِيقُ طَوِيلٌ, jalannya panjang.",
+        "Pasang kata kerjanya di depan: كَانَ (dulu), أَصْبَحَ (menjadi), مَا زَالَ (masih), لَيْسَ (bukan).",
+        "S tetap berakhiran -u, predikatnya ganti jadi -an: مَا زَالَ الطَّرِيقُ طَوِيلًا.",
+        "Jangan biarkan predikatnya tetap -un. Bukan مُعَقَّدٌ, tapi مُعَقَّدًا.",
+      ],
+      parse: `أَصْبَحَ ~ aṣbaḥa : P : = menjadi / الْوَضْعُ ~ al-waḍʿ : S : tetap -u / أَكْثَرَ تَعْقِيدًا ~ akthara taʿqīdan : Pel : jadi -an => Keadaannya : S / menjadi : P / lebih rumit : Pel
+مَا زَالَ ~ mā zāla : P : = masih / الطَّرِيقُ ~ aṭ-ṭarīq : S / طَوِيلًا ~ ṭawīlan : Pel : jadi -an => Jalannya : S / masih : P / panjang : Pel`,
+    },
+    "Inna dan saudara-saudaranya untuk penekanan": {
+      analogy:
+        "إِنَّ itu bayangan cermin dari كَانَ. Kalau كَانَ mengubah ujung predikat, إِنَّ justru mengubah ujung subjek jadi -a, dan predikatnya dibiarkan -u. Maknanya kira-kira 'sesungguhnya'.",
+      formula: "إِنَّ + S (-a) + P (-u)",
+      steps: [
+        "Pilih pembukanya: إِنَّ untuk menegaskan, لَعَلَّ untuk 'semoga' atau 'barangkali', كَأَنَّ untuk 'seakan-akan'.",
+        "Ubah ujung S jadi -a: التَّعْلِيمَ.",
+        "Biarkan P tetap -u atau -un. Jangan ikut pola كَانَ sampai predikatnya jadi -an.",
+      ],
+      parse: `إِنَّ ~ inna : K : penegas = sesungguhnya / التَّعْلِيمَ ~ at-taʿlīma : S : jadi -a / أَسَاسُ التَّقَدُّمِ ~ asās at-taqaddum : P : tetap -u => Sesungguhnya : K / pendidikan : S / adalah dasar kemajuan : P
+لَعَلَّ ~ laʿalla : K : = semoga / الْحَلَّ ~ al-ḥalla : S : jadi -a / قَرِيبٌ ~ qarīb : P => Semoga : K / solusinya : S / dekat : P`,
+    },
+    // C2
+    "Surat resmi dan bahasa diplomasi": {
+      analogy:
+        "Surat resmi Arab itu seperti seragam upacara: pembuka, isi, dan penutupnya sudah ditentukan. Penerimanya disapa dengan ـكُمْ yang jamak, seperti kita memanggil 'Bapak' walau orangnya cuma satu.",
+      formula: "نَوَدُّ + إِحَاطَتَكُمْ عِلْمًا + بِأَنَّ + S + P",
+      steps: [
+        "Setelah sapaan, buka dengan تَحِيَّةً طَيِّبَةً وَبَعْدُ.",
+        "Antar isinya dengan يَسُرُّنَا أَنْ (dengan senang hati kami) atau نَوَدُّ إِحَاطَتَكُمْ عِلْمًا (kami ingin memberitahukan).",
+        "Sapa penerima dengan ـكُمْ, jangan ـكَ, walau penerimanya satu orang.",
+        "Tutup dengan وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَامِ.",
+      ],
+      parse: `نَوَدُّ ~ nawaddu : P : = kami ingin / إِحَاطَتَكُمْ عِلْمًا ~ iḥāṭatakum ʿilman : P : ـكُمْ = Anda, tanda hormat / بِأَنَّ الْمَوْعِدَ قَدْ تَغَيَّرَ ~ bi-anna al-mawʿid qad taghayyar : O : anak kalimat sebagai objek => (Kami) : S : tidak diucapkan / ingin memberitahukan Anda : P / bahwa jadwalnya telah berubah : O
+وَتَفَضَّلُوا ~ wa-tafaḍḍalū : P : perintah jamak = hormat / بِقَبُولِ فَائِقِ الِاحْتِرَامِ ~ bi-qabūl fāʾiq al-iḥtirām : O => (Anda) : S : tidak diucapkan / terimalah : P / hormat kami yang setinggi-tingginya : O`,
+    },
+    "Balāgha: tasybih, istiʿārah, dan kināyah": {
+      analogy:
+        "Anggap ini tiga cara memuji teman yang berani. Tasybih: 'dia seperti singa'. Istiʿārah: 'singa itu datang', kata 'seperti' dibuang. Kināyah: 'abu dapurnya banyak' untuk orang yang dermawan.",
+      formula: "S + كَـ + pembanding",
+      steps: [
+        "Ada alat pembanding seperti كَـ? Itu tasybih: الْعِلْمُ كَالنُّورِ.",
+        "Pembandingnya hilang dan salah satu pihak tidak disebut? Itu istiʿārah: أَسَدًا untuk orang pemberani.",
+        "Yang disebut cuma tandanya, maksudnya sifat di baliknya? Itu kināyah: كَثِيرُ الرَّمَادِ.",
+        "Hati-hati, tidak semua kiasan itu istiʿārah. Cek dulu ada كَـ atau tidak.",
+      ],
+      parse: `الْعِلْمُ ~ al-ʿilmu : S / كَالنُّورِ ~ ka-n-nūr : P : كَـ = alat pembanding, tasybih => Ilmu : S / bagaikan cahaya : P
+رَأَيْتُ ~ raʾaytu : P / أَسَدًا يَخْطُبُ ~ asadan yakhṭubu : O : istiʿārah, singa = orang pemberani / فِي النَّاسِ ~ fī an-nās : K => (Saya) : S : tidak diucapkan / melihat : P / seekor singa berpidato : O / di depan orang banyak : K`,
+    },
+    "Kalimat penekanan: ما … إلا dan إنما": {
+      analogy:
+        "مَا … إِلَّا itu seperti satpam yang menolak semua tamu, lalu bilang 'kecuali kamu'. Kalimatnya kelihatan negatif, padahal justru menegaskan satu hal: tidak lain hanya itu.",
+      formula: "مَا + S + إِلَّا + P",
+      steps: [
+        "Mau bilang 'tidak lain adalah' atau 'hanya'? Pakai مَا … إِلَّا atau إِنَّمَا.",
+        "Taruh مَا di depan, lalu إِلَّا tepat sebelum hal yang ditegaskan.",
+        "Dengan kata kerja kini, pakai لَا: لَا يَفْهَمُ هٰذَا إِلَّا الْمُتَخَصِّصُونَ.",
+        "Jangan terjemahkan sebagai kalimat negatif. Maknanya justru penegasan.",
+      ],
+      parse: `مَا ~ mā : K : menyangkal semua / النَّجَاحُ ~ an-najāḥ : S / إِلَّا ثَمَرَةُ الْجُهْدِ ~ illā thamarat al-juhd : P : إِلَّا = kecuali, yang ditegaskan => Keberhasilan : S / tidak lain : K / adalah buah dari usaha : P
+لَا يَفْهَمُ ~ lā yafhamu : P / هٰذَا ~ hādhā : O / إِلَّا الْمُتَخَصِّصُونَ ~ illā al-mutakhaṣṣiṣūn : S : yang dibatasi => Hanya para spesialis : S / yang memahami : P / ini : O`,
+    },
+    "Fuṣḥā dan ʿāmmiyya: memilih register": {
+      analogy:
+        "Fuṣḥā dan ʿāmmiyya itu seperti batik dan kaos oblong. Batik untuk berita, khutbah, dan surat resmi. Kaos untuk ngobrol di warung, dan modelnya beda di Kairo dan Damaskus.",
+      formula: "أُرِيدُ + أَنْ + P + K",
+      steps: [
+        "Tulisan, berita, atau pidato resmi? Pakai fuṣḥā: أُرِيدُ أَنْ أَذْهَبَ.",
+        "Ngobrol dengan orang Mesir? عَايِزْ أَرُوحْ. Dengan orang Syam? بِدِّي رُوحْ.",
+        "Perhatikan, dialek sering membuang أَنْ dan akhiran kasusnya.",
+        "Jangan campur kosakata dialek ke tulisan resmi.",
+      ],
+      parse: `أُرِيدُ أَنْ أَذْهَبَ ~ urīdu an adhhaba : P : fuṣḥā, pakai أَنْ / إِلَى السُّوقِ ~ ilā as-sūq : K => (Saya) : S : tidak diucapkan / ingin pergi : P / ke pasar : K
+عَايِزْ أَرُوحْ ~ ʿāyiz arūḥ : P : dialek Mesir, tanpa أَنْ / السُّوقْ ~ is-sūʾ : K => (Saya) : S : tidak diucapkan / mau pergi : P / ke pasar : K`,
+    },
   },
 };
 

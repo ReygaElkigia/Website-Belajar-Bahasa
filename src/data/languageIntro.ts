@@ -24,7 +24,7 @@ export interface TeachSlide {
   /** Ekspresi Ikana di slide ini. */
   mood?: "wave" | "happy" | "think" | "wink" | "cheer" | "proud" | "focus";
   /** Slide Trik guru les: rumus papan tulis, langkah menerapkan, dan bedah kalimat S-P-O-K. */
-  formula?: { text: string; role?: Role }[];
+  formula?: { text: string; role?: Role; join?: "+" | "," }[];
   steps?: string[];
   parse?: Parsed[];
 }

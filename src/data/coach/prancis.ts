@@ -204,6 +204,219 @@ Nous : S / nous couchons : P : nous kedua kata ganti refleksif / tard : K => Kam
       parse: `Mon frère : S / aime : P / le football : O : le wajib ada => Kakak laki-laki saya : S / suka : P / sepak bola : O
 Elle : S / adore lire : P : lire tetap infinitif / des romans : O => Dia : S / sangat suka membaca : P / novel : O`,
     },
+
+    // A2–B1
+    "Passé composé": {
+      analogy:
+        "Passé composé itu seperti centang di daftar belanja: barangnya sudah dibeli, urusannya selesai. Centangnya selalu dua bagian: avoir atau être sebagai pena, dan participe passé sebagai tandanya.",
+      formula: "S + avoir/être + participe passé + O",
+      steps: [
+        "Kejadian sudah selesai? Pakai passé composé.",
+        "Kebanyakan kata kerja pakai avoir: j'ai mangé.",
+        "Kata kerja gerak seperti aller, partir, dan arriver pakai être.",
+        "Dengan être, participe ikut subjek: elle est allée. J'ai allé itu salah.",
+      ],
+      parse: `J' : S / ai visité : P : avoir + participe passé / le musée : O => Saya : S / mengunjungi : P / museum : O
+Elle : S / est allée : P : être, -e karena elle / à Lyon : K => Dia : S / pergi : P / ke Lyon : K`,
+    },
+    "Imparfait: kebiasaan dan latar cerita": {
+      analogy:
+        "Bayangkan cerita sebagai film. Imparfait itu latar panggungnya: cuaca dan kebiasaan yang terus berjalan. Passé composé adalah aksi yang tiba-tiba terjadi, seperti telepon yang berbunyi di tengah adegan.",
+      formula: "S + batang nous + -ais/-ait + O",
+      steps: [
+        "Kebiasaan, keadaan, atau latar di masa lalu? Pakai imparfait.",
+        "Ambil batang dari bentuk nous: nous parlons jadi parl-.",
+        "Tambah akhiran -ais, -ais, -ait, -ions, -iez, -aient. être jadi ét-: j'étais.",
+        "Kejadian yang menyela tetap passé composé: quand le téléphone a sonné.",
+      ],
+      parse: `Je : S / regardais : P : imparfait, latar / la télé : O / quand le téléphone a sonné : K : anak kalimat waktu, passé composé => Saya : S / sedang menonton : P / TV : O / ketika telepon berbunyi : K
+Il : S / faisait beau : P : cuaca, imparfait => Cuacanya : S / cerah : P`,
+    },
+    "Masa depan: futur proche dan futur simple": {
+      analogy:
+        "Futur proche itu seperti tas yang sudah disiapkan di depan pintu: je vais partir, rencananya dekat. Futur simple seperti janji yang dicatat di kalender tahun depan, lebih jauh dan lebih resmi: j'étudierai.",
+      formula: "S + aller + infinitif + K",
+      steps: [
+        "Rencana dekat? Konjugasikan aller, lalu infinitif: je vais partir.",
+        "Rencana jauh atau ramalan? Infinitif + -ai, -as, -a, -ons, -ez, -ont: j'étudierai.",
+        "Di futur proche, kata kerja kedua tetap infinitif. Il va pleut itu salah.",
+      ],
+      parse: `Je : S / vais partir : P : vais + infinitif / demain : K => Saya : S / akan berangkat : P / besok : K
+L'année prochaine : K / j' : S / étudierai : P : étudier + -ai / en France : K => Tahun depan : K / saya : S / akan kuliah : P / di Prancis : K`,
+    },
+    "Perbandingan: plus … que": {
+      analogy:
+        "Plus, moins, dan aussi itu seperti tiga tombol di timbangan: lebih berat, lebih ringan, dan seimbang. Que selalu jadi kata 'daripada', apa pun tombol yang kamu tekan.",
+      formula: "S + est + plus/moins + sifat + que + K",
+      steps: [
+        "Lebih? plus + sifat + que. Kurang? moins. Sama? aussi.",
+        "Kata sifat tetap ikut gender: ma sœur est plus grande.",
+        "'Daripada' selalu que, bukan de atau comme.",
+        "Paling? le/la plus + sifat + de. bon jadi meilleur.",
+      ],
+      parse: `Le train : S / est plus rapide : P : plus = lebih / que le bus : K : que = daripada => Kereta : S / lebih cepat : P / daripada bus : K
+Ce livre : S / est moins cher : P : moins = kurang / que l'autre : K => Buku ini : S / lebih murah : P / daripada yang lain : K`,
+    },
+
+    // B2
+    "Subjonctif: setelah ungkapan keinginan, perasaan, dan keharusan": {
+      analogy:
+        "Subjonctif itu seperti daftar harapan di papan tulis kelas: isinya keinginan atau keharusan, belum tentu kenyataan. Begitu muncul il faut que atau je veux que, kata kerja sesudahnya ganti baju jadi subjonctif.",
+      formula: "Il faut que + S + P + O",
+      steps: [
+        "Ada il faut que, vouloir que, content que, bien que, atau pour que? Siapkan subjonctif.",
+        "Ambil batang dari bentuk ils: ils finissent jadi finiss-.",
+        "Tambah -e, -es, -e, -ions, -iez, -ent. être jadi soit, pouvoir jadi puisse.",
+        "Subjeknya sama? Cukup infinitif: je veux partir, bukan je veux que je parte.",
+      ],
+      parse: `Il faut que : P : keharusan, memicu subjonctif / tu : S / finisses : P : subjonctif dari finir / ce rapport : O / aujourd'hui : K => Kamu : S / harus menyelesaikan : P / laporan ini : O / hari ini : K
+Bien qu'il soit fatigué : K : soit dari être / il : S / continue à travailler : P => Meskipun lelah : K / dia : S / terus bekerja : P`,
+    },
+    "Kalimat pengandaian: si + imparfait / plus-que-parfait": {
+      analogy:
+        "Pengandaian Prancis itu seperti pasangan dansa yang tetap: si + imparfait selalu berdansa dengan conditionnel présent. Kalau menoleh ke masa lalu, pasangannya plus-que-parfait dan conditionnel passé, ala 'kalau tadi…'.",
+      formula: "Si + S + imparfait, S + conditionnel + O",
+      steps: [
+        "Tidak nyata sekarang? si + imparfait, lalu conditionnel: j'apprendrais.",
+        "Masa lalu yang tidak terjadi? si + plus-que-parfait, lalu conditionnel passé: nous n'aurions pas raté.",
+        "Urutan dua bagiannya boleh dibalik.",
+        "Jangan pakai conditionnel setelah si: si j'avais, bukan si j'aurais.",
+      ],
+      parse: `Si j'avais plus de temps : K : anak kalimat pengandaian, imparfait / j' : S / apprendrais : P : conditionnel / le japonais : O => Kalau saya punya lebih banyak waktu : K / saya : S / akan belajar : P / bahasa Jepang : O
+Si j'étais toi : K / j' : S / accepterais : P : conditionnel => Kalau saya jadi kamu : K / saya : S / akan menerima : P`,
+    },
+    "Pronoms relatifs composés: dont, lequel, auquel": {
+      analogy:
+        "Memilih kata ganti relatif itu seperti memilih kunci pas untuk baut tertentu: lihat dulu preposisi yang dibawa kata kerjanya. Parler de butuh dont, participer à butuh auquel, pour butuh laquelle.",
+      formula: "Kata benda + dont/lequel + S + P",
+      steps: [
+        "Cek preposisi kata kerjanya: parler de, participer à, pour.",
+        "de + benda? Pakai dont: le livre dont je t'ai parlé.",
+        "Preposisi lain? Pakai lequel, laquelle, lesquels, atau lesquelles sesuai gender dan jumlah.",
+        "à + lequel jadi auquel, de + lequel jadi duquel. Jangan pakai que untuk parler de.",
+      ],
+      parse: `C' : S / est : P / le livre dont je t'ai parlé : Pel : parler de, jadi dont => Itu : S / (adalah) : P / buku yang saya ceritakan kepadamu : Pel
+Le projet auquel je participe : S : participer à, jadi auquel / est passionnant : P => Proyek yang saya ikuti : S / sangat menarik : P`,
+    },
+    "Discours indirect dan concordance des temps": {
+      analogy:
+        "Discours indirect itu seperti meneruskan cerita teman lewat chat: 'Tadi dia bilang dia capek.' Karena pengantarnya sudah lampau, kala di dalamnya ikut mundur satu langkah, seperti antrean yang bergeser.",
+      formula: "S + a dit + que + S + P",
+      steps: [
+        "Pengantarnya lampau seperti il a dit? Mundurkan kalanya.",
+        "Présent jadi imparfait, futur jadi conditionnel, passé composé jadi plus-que-parfait.",
+        "Pertanyaan ya/tidak pakai si, tanpa est-ce que dan tanpa inversi.",
+        "Pengantarnya présent (il dit)? Kalanya tidak berubah.",
+      ],
+      parse: `Elle : S / a dit : P / qu'elle était fatiguée : O : anak kalimat sebagai objek, est jadi était => Dia : S / bilang : P / dia lelah : O
+Il : S / m'a demandé : P : m' = kepada saya / si j'avais fini : O : si untuk ya atau tidak => Dia : S / bertanya : P / apakah saya sudah selesai : O`,
+    },
+
+    // C1
+    "Nominalisation dalam tulisan resmi": {
+      analogy:
+        "Nominalisation itu seperti judul berita di koran: 'Kenaikan harga meresahkan warga', bukan 'Harga naik, jadi warga resah'. Kata kerjanya dibungkus jadi kata benda supaya kalimatnya padat dan resmi.",
+      formula: "kata benda + de + pelaku + P + O",
+      steps: [
+        "Cari kata kerja yang bisa jadi kata benda: augmenter jadi l'augmentation.",
+        "Kenali akhirannya: -tion, -ment, -ure. Tetap hafalkan tiap kata, misalnya décider jadi la décision.",
+        "Sambungkan pelaku atau objeknya dengan de: l'augmentation des prix.",
+        "Lalu pasang kata kerja utamanya: inquiète, prendra.",
+      ],
+      parse: `L'augmentation des prix : S : augmenter jadi augmentation / inquiète : P / les consommateurs : O => Kenaikan harga : S / meresahkan : P / konsumen : O
+La mise en place de cette réforme : S : mettre en place jadi mise en place / prendra : P / du temps : O => Penerapan reformasi ini : S / akan memakan : P / waktu : O`,
+    },
+    "Mise en relief: c'est … qui/que, ce qui … c'est": {
+      analogy:
+        "Mise en relief itu seperti stabilo di catatan: satu bagian kalimat diberi bingkai c'est … qui supaya langsung menonjol. Mirip akhiran -lah: 'harganyalah yang mengejutkan saya'.",
+      formula: "Ce qui + P + c'est + Pel",
+      steps: [
+        "Pilih bagian yang mau disorot.",
+        "Subjek? Pakai c'est … qui: c'est le prix qui m'a surpris.",
+        "Unsur lain? Pakai c'est … que: c'est demain que je pars.",
+        "Kata kerja setelah qui ikut kata gantinya: c'est moi qui ai raison.",
+      ],
+      parse: `Ce qui compte : S : ce qui = yang / c'est : P / la persévérance : Pel => Yang penting : S / adalah : P / ketekunan : Pel
+C'est le prix : S : disorot, qui karena subjek / qui m'a surpris : P => Harganyalah : S : -lah = sorotan / yang mengejutkan saya : P`,
+    },
+    "Participe présent dan gérondif": {
+      analogy:
+        "Gérondif itu seperti makan sambil nonton TV: dua kegiatan dikerjakan orang yang sama pada waktu yang sama. Penanda 'sambil' atau 'dengan cara'-nya adalah en + -ant: en se trompant.",
+      formula: "S + P + en + -ant",
+      steps: [
+        "Buat bentuk -ant dari batang nous: nous faisons jadi faisant.",
+        "Cara atau waktu bersamaan, pelakunya sama dengan subjek? Pakai en + -ant.",
+        "Menerangkan kata benda, pengganti qui? Pakai -ant tanpa en: les candidats souhaitant postuler.",
+        "Participe présent tidak berubah: souhaitant, bukan souhaitantes.",
+      ],
+      parse: `On : S / apprend : P / en se trompant : K : gérondif, cara => Kita : S / belajar : P / dengan berbuat salah : K
+Les candidats souhaitant postuler : S : souhaitant = yang ingin / doivent envoyer : P / un CV : O => Pelamar yang ingin melamar : S / harus mengirim : P / CV : O`,
+    },
+    "Connecteurs logiques untuk argumentasi": {
+      analogy:
+        "Connecteurs itu seperti rambu lalu lintas di esai: certes … mais berarti 'belok sebentar, lalu kembali', en revanche berarti 'jalur sebaliknya', dan ainsi berarti 'sampai di tujuan'. Pembaca jadi tidak tersesat.",
+      formula: "Certes + S + P + mais + S + P",
+      steps: [
+        "Mau mengakui lalu membantah? Certes …, mais ….",
+        "Mau mengontraskan? Pakai en revanche, boleh disisipkan dengan koma: le sud, en revanche, est sec.",
+        "Mau menyimpulkan? Pakai ainsi. Mau membalik argumen dengan fakta? Pakai or.",
+        "Jangan artikan or sebagai 'atau'. 'Atau' itu ou.",
+      ],
+      parse: `Certes : K : mengakui dulu / ce projet : S / est coûteux : P / mais il est nécessaire : K : lalu membantah => Memang : K / proyek ini : S / mahal : P / tetapi perlu : K
+Le sud : S / en revanche : K : sebaliknya / est sec : P => Selatan : S / sebaliknya : K / kering : P`,
+    },
+
+    // C2
+    "Passé simple dan register sastra": {
+      analogy:
+        "Passé simple itu seperti suara narator dongeng: 'Lalu sang raja membuka pintu.' Dalam obrolan kamu pakai passé composé, tapi di novel dan buku sejarah, passé simple yang bercerita.",
+      formula: "S + batang + -a/-it/-ut + O",
+      steps: [
+        "Ketemu di novel atau buku sejarah? Kenali sebagai kejadian lampau yang selesai.",
+        "Kata kerja -er memakai -a dan -èrent (il parla). Lainnya sering -it atau -ut (il sortit, il put).",
+        "Hafalkan yang tak beraturan: il fut, il naquit, ils vinrent.",
+        "Latar cerita tetap imparfait. Passé simple hanya untuk peristiwanya.",
+      ],
+      parse: `Il : S / ouvrit : P : ouvrir, passé simple / la porte : O => Dia : S / membuka : P / pintu : O
+Victor Hugo : S / naquit : P : naître jadi naquit / en 1802 : K => Victor Hugo : S / lahir : P / pada tahun 1802 : K`,
+    },
+    "Lettre administrative: rumus surat resmi": {
+      analogy:
+        "Lettre administrative itu seperti seragam upacara: semua orang memakai potongan yang sama, yang beda cuma orangnya. Pembuka, permintaan, dan penutup surat sudah punya rumus baku yang tinggal kamu isi.",
+      formula: "J'ai l'honneur de + infinitif + O",
+      steps: [
+        "Buka dengan Madame, Monsieur, tanpa cher.",
+        "Isi dibuka dengan J'ai l'honneur de + infinitif.",
+        "Haluskan permintaan: Je vous saurais gré de bien vouloir + infinitif.",
+        "Tutup dengan rumus panjang salutations distinguées. Cordialement terlalu santai di sini.",
+      ],
+      parse: `J' : S / ai l'honneur de solliciter : P : j'ai l'honneur = dengan hormat / un rendez-vous : O => Dengan hormat : K / saya : S / memohon : P / sebuah pertemuan : O`,
+    },
+    "Ne explétif dan nuansa gaya tinggi": {
+      analogy:
+        "Ne explétif itu seperti dasi di acara resmi: tidak mengubah siapa kamu, cuma membuat penampilan lebih rapi. Avant qu'il ne pleuve tetap berarti 'sebelum hujan', bukan 'sebelum tidak hujan'.",
+      formula: "avant que + S + ne + P",
+      steps: [
+        "Ada ne tanpa pas setelah avant que, à moins que, de peur que, atau craindre que? Itu ne explétif.",
+        "Artikan kalimatnya tetap positif. Ne ini boleh dihilangkan tanpa mengubah makna.",
+        "Jangan terjemahkan jadi 'tidak', dan jangan pakai setelah sans que.",
+      ],
+      parse: `Partons : P : nous tidak diucapkan / avant qu'il ne pleuve : K : ne tidak menyangkal => (Kita) : S : tidak diucapkan / ayo berangkat : P / sebelum hujan : K
+Je : S / crains : P / qu'il ne soit trop tard : O : anak kalimat sebagai objek, ne bukan 'tidak' => Saya : S / khawatir : P / sudah terlambat : O`,
+    },
+    "Expressions idiomatiques": {
+      analogy:
+        "Idiom Prancis itu seperti 'buah tangan': tidak ada buah, tidak ada tangan, tapi semua orang paham artinya oleh-oleh. Poser un lapin juga bukan soal kelinci, tapi soal janji yang tidak ditepati.",
+      formula: "S + poser un lapin + à + O",
+      steps: [
+        "Hafalkan idiomnya sebagai satu paket: poser un lapin à quelqu'un.",
+        "Konjugasikan kata kerjanya seperti biasa: il m'a posé un lapin.",
+        "Terjemahkan maknanya, bukan kata per kata.",
+        "Kebanyakan bernada santai, jadi simpan untuk obrolan, bukan surat resmi.",
+      ],
+      parse: `Il : S / m'a posé un lapin : P : idiom, harfiah 'menaruh kelinci' / hier soir : K => Semalam : K / dia : S / tidak datang ke janji kami : P
+Cette voiture : S / coûte les yeux de la tête : P : idiom, mahal sekali => Mobil ini : S / mahal sekali : P`,
+    },
   },
 };
 

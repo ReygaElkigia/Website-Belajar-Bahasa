@@ -28,13 +28,24 @@ function introTitles(slug) {
   return [...block.matchAll(/^        title: "((?:[^"\\]|\\.)*)",$/gm)].map((m) => unq(m[1]));
 }
 
-/** Judul topik A1–A2: tata bahasa dasar di languages/<bahasa>.ts dan topik tambahan grammarDrills. */
+/** Blok satu bahasa (`  <bahasa>: [` atau `  <bahasa>: {`) di berkas data bersama. */
+function langBlock(src, slug) {
+  const start = src.search(new RegExp(`^  ${slug}: [\\[{]$`, "m"));
+  if (start < 0) return "";
+  const rest = src.slice(start + 1);
+  const end = rest.search(/^  [a-z]+: [[{]$|^};$/m);
+  return end < 0 ? rest : rest.slice(0, end);
+}
+
+const TITLE = /^ +title: "((?:[^"\\]|\\.)*)",$/gm;
+
+/** Judul semua topik A1–C2: dasar (languages), tambahan A1–A2 (grammarDrills), A2–B1 (grammarB1), dan B2–C2 (grammarAdvanced). */
 function topicTitles(slug) {
   const lang = read("languages", `${slug}.ts`);
   const g = lang.slice(lang.indexOf("\n  grammar: ["));
-  const base = g.slice(0, g.indexOf("\n  ],")).matchAll(/^      title: "((?:[^"\\]|\\.)*)",$/gm);
-  const drills = read("grammarDrills", `${slug}.ts`).matchAll(/^      title: "((?:[^"\\]|\\.)*)",$/gm);
-  return [...[...base].map((m) => unq(m[1])), ...[...drills].map((m) => unq(m[1]))];
+  const base = g.slice(0, g.indexOf("\n  ],"));
+  const blocks = [base, read("grammarDrills", `${slug}.ts`), langBlock(read("grammarB1.ts"), slug), langBlock(read("grammarAdvanced.ts"), slug)];
+  return blocks.flatMap((b) => [...b.matchAll(TITLE)].map((m) => unq(m[1])));
 }
 
 let failed = 0;
@@ -63,9 +74,11 @@ for (const slug of want) {
     check("intro", t, c);
   }
   for (const [t, c] of Object.entries(file.topics)) {
-    if (!topics.includes(t)) errs.push(`topik "${t}": tidak ada topik A1–A2 dengan judul ini`);
+    if (!topics.includes(t)) errs.push(`topik "${t}": tidak ada topik dengan judul ini`);
     check("topik", t, c);
   }
+  const dup = topics.filter((t, k) => topics.indexOf(t) !== k);
+  if (dup.length) errs.push(`judul topik kembar: ${dup.join(", ")}`);
   const missing = topics.filter((t) => !file.topics[t]);
   const nIntro = Object.keys(file.intro).length;
   const nTopic = Object.keys(file.topics).length;

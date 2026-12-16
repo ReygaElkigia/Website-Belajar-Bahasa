@@ -25,7 +25,7 @@ export interface GrammarTopic {
   body: string;
   examples: Example[];
   drills: Drill[];
-  /** Trik guru les (topik A1–A2): pengandaian, rumus, dan bedah kalimat. */
+  /** Trik guru les: pengandaian, rumus, dan bedah kalimat. */
   coach?: Coach;
 }
 
@@ -101,7 +101,7 @@ export function grammarGroups(slug: string): GrammarGroup[] {
     C2: [],
   };
   for (const lv of advancedGrammarLevels(slug)) byGroup[lv] = grammarAdvancedFor(slug, lv).map((g) => make(g, lv));
-  assertCoachTitles(slug, "topics", [...byGroup.A1, ...byGroup.A2].map((t) => t.title));
+  assertCoachTitles(slug, "topics", Object.values(byGroup).flatMap((ts) => ts.map((t) => t.title)));
 
   const groups = (Object.keys(byGroup) as GrammarGroupKey[])
     .filter((k) => byGroup[k].length > 0)
