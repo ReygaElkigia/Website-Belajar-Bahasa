@@ -40,6 +40,8 @@ interface Props {
   tracks?: Track[];
   /** Pelajaran Mengenal bahasa (?u=kenal): penjelasan Ikana lalu tiga soal. */
   intro?: { slides: TeachSlide[]; drills: Drill[] };
+  /** Pelajaran Cara membaca (?u=kenal&l=2), khusus bahasa beraksara Latin. */
+  pron?: { slides: TeachSlide[]; drills: Drill[] };
 }
 
 /** ?u= untuk pelajaran Mengenal bahasa. */
@@ -190,7 +192,7 @@ function LessonAccess(props: Props) {
   );
 }
 
-function LessonScreen({ lang, units, grammar, tracks, intro }: Props) {
+function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
   const params = useSearchParams();
   const router = useRouter();
   const progress = useProgress();
@@ -213,9 +215,11 @@ function LessonScreen({ lang, units, grammar, tracks, intro }: Props) {
   const track = grammar ? undefined : tracks?.find((t) => t.id === unitId);
   const tLesson = track ? (track.lessons.find((l) => l.n === n) ?? track.lessons[0]) : undefined;
   // Pelajaran pembuka jalur: Mengenal bahasa ini.
-  const kenal = !grammar && !practice && unitId === KENAL && intro ? intro : undefined;
+  // ?u=kenal&l=2: Cara membaca (bahasa beraksara Latin).
+  const kenalN = unitId === KENAL && n === 2 && pron ? 2 : 1;
+  const kenal = !grammar && !practice && unitId === KENAL ? (kenalN === 2 ? pron : intro) : undefined;
   const def: LessonDef = kenal
-    ? { n: 1, key: `${KENAL}:1`, title: `Mengenal bahasa ${lang.name}`, about: "", icon: "teach" }
+    ? { n: kenalN, key: `${KENAL}:${kenalN}`, title: kenalN === 2 ? `Cara membaca bahasa ${lang.name}` : `Mengenal bahasa ${lang.name}`, about: "", icon: "teach" }
     : tLesson
       ? { n: tLesson.n, key: tLesson.key, title: tLesson.title, about: tLesson.about, icon: "book" }
       : (lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0]);
@@ -289,7 +293,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro }: Props) {
       const src = (opened.length ? opened : units.slice(0, 2)).flatMap((u) => [...u.words, ...u.phrases]);
       ex = buildPractice(src, lang.tts, canSpeak);
     } else if (kenal) {
-      ex = gapExercises(kenal.drills.map((drill, i) => ({ id: `${KENAL}:${i}`, drill })));
+      ex = gapExercises(kenal.drills.map((drill, i) => ({ id: kenalN === 2 ? `${KENAL}-baca:${i}` : `${KENAL}:${i}`, drill })));
     } else if (track && tLesson?.write && track.write) {
       // Huruf: semua huruf paket ditulis lagi dari ingatan; kanji (10 per pelajaran) cukup sebagian.
       ex = buildWriteLesson(tLesson.items, track.write, track.listen ? tLesson.items.length : 2);

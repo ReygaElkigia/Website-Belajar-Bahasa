@@ -12,6 +12,7 @@ import { letterTrack } from "@/lib/writeInfo";
 import { grammarByUnit } from "@/data/stagePlan";
 import { stagesFor } from "@/data/levelPaths";
 import { languageIntro } from "@/data/languageIntro";
+import { pronunciationIntro } from "@/data/pronunciationIntro";
 import { unitTeach } from "@/data/unitTeach";
 
 export const dynamicParams = false;
@@ -58,6 +59,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
   };
   });
   const intro = languageIntro(l.slug, l.name) ?? undefined;
+  const pron = pronunciationIntro(l.slug, l.name) ?? undefined;
   // Pelajaran huruf di Jalur; kanji dimuat terpisah oleh LessonRunner saat dibuka.
   const huruf = letterTrack(l.slug, l.alphabet);
   const tracks = huruf ? [huruf] : [];
@@ -65,7 +67,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     <Themed slug={l.slug}>
       <h1 className="sr-only">Pelajaran bahasa {l.name}</h1>
       <Suspense>
-        <LessonRunner lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} units={packs} tracks={tracks} intro={intro} />
+        <LessonRunner lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} units={packs} tracks={tracks} intro={intro} pron={pron} />
       </Suspense>
     </Themed>
   );
