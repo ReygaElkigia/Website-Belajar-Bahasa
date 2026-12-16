@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { Check, Eye, RotateCcw, Shuffle, Volume2, X } from "lucide-react";
 import { loadKalimat, sameTokens, tatoebaUrl, tokenize, type Kalimat, type KalimatData } from "@/lib/kalimat";
 import { speak } from "@/lib/speech";
-import { gainXp } from "@/lib/progress";
+import { gainXp, noteSkill } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { CHEER_RIGHT, CHEER_WRONG, PRAISE, XP } from "@/data/gamify";
 import { MascotSays } from "@/components/mascot/Mascot";
@@ -110,6 +110,7 @@ export function SentencePractice({
   const answer = (ok: boolean) => {
     setChecked(ok);
     tuu({ type: "answer", correct: ok, source: "quiz" });
+    if (q) noteSkill(slug, q.kind === "arti" ? "dengar" : "tulis", ok);
     if (ok) {
       setRight((r) => r + 1);
       gainXp(XP.correct, "Kalimat benar", slug);

@@ -922,3 +922,250 @@
     font-size: 11px;
   }
 }
+
+/* ---------- Dashboard: profil keterampilan ---------- */
+
+.dash-skills {
+  margin-top: 12px;
+}
+
+.dash-skills-head {
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.dash-skill-chips {
+  margin: 0;
+}
+
+.dash-skills-body {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: 16px 24px;
+}
+
+.skill-figure {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.skill-radar {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  overflow: visible;
+}
+
+.skill-ring {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.skill-axis {
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.skill-share {
+  fill: color-mix(in srgb, #f0a81c 14%, transparent);
+  stroke: #e08e00;
+  stroke-width: 2;
+  stroke-dasharray: 5 4;
+  stroke-linejoin: round;
+}
+
+.skill-score {
+  fill: color-mix(in srgb, var(--pen) 24%, transparent);
+  stroke: var(--pen);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.skill-dot {
+  fill: var(--sheet);
+  stroke: var(--pen);
+  stroke-width: 2;
+}
+
+.skill-dot[data-top="true"] {
+  fill: var(--pen);
+}
+
+.skill-label {
+  fill: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.skill-label-val {
+  fill: var(--pen);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.skill-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+
+.skill-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.skill-legend i {
+  display: inline-block;
+  width: 18px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.skill-key-score {
+  border: 2px solid var(--pen);
+  background: color-mix(in srgb, var(--pen) 24%, transparent);
+}
+
+.skill-key-share {
+  border: 2px dashed #e08e00;
+  background: color-mix(in srgb, #f0a81c 14%, transparent);
+}
+
+.skill-side {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.skill-insights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-insights li {
+  display: grid;
+  align-content: start;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--sheet-2);
+}
+
+.skill-tag {
+  justify-self: start;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--pen-wash);
+  color: var(--pen);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.skill-tag[data-tone="ok"] {
+  background: var(--ok-wash);
+  color: var(--ok);
+}
+
+.skill-tag[data-tone="warn"] {
+  background: color-mix(in srgb, #f0a81c 20%, var(--sheet));
+  color: var(--warn);
+}
+
+.skill-tip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skill-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.skill-table th,
+.skill-table td {
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--rule);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.skill-table thead th {
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.skill-table th:first-child {
+  text-align: left;
+}
+
+.skill-table tbody th {
+  font-weight: 700;
+}
+
+.skill-table tr[data-weak="true"] th {
+  color: var(--warn);
+}
+
+.skill-table td:nth-child(2) {
+  width: 46%;
+}
+
+.skill-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skill-meter {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--sheet-2);
+  overflow: hidden;
+}
+
+.skill-meter i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--pen);
+}
+
+.skill-num {
+  min-width: 2.4em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+@container dash (max-width: 760px) {
+  .dash-skills-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container dash (max-width: 520px) {
+  .skill-insights {
+    grid-template-columns: 1fr;
+  }
+  .skill-table {
+    font-size: 13px;
+  }
+}

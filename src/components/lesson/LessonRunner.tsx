@@ -12,7 +12,8 @@ import { kanjiTrack, type Track } from "@/lib/pathTracks";
 import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
 import { fullSentence, type Drill } from "@/data/grammarDrills/parse";
 import type { TeachSlide } from "@/data/languageIntro";
-import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, PASS, setRelaxed, useProgress } from "@/lib/progress";
+import { skillOf } from "@/lib/skills";
+import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, noteSkill, PASS, setRelaxed, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak, stopSpeaking } from "@/lib/speech";
@@ -379,6 +380,11 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
       setResult(a);
       if (a.score !== undefined && !slot.retry) scores.current.push(a.score);
       tuu({ type: "answer", correct: a.ok, source: "quiz" });
+      // Profil keterampilan di dashboard: hanya percobaan pertama tiap soal.
+      if (!slot.retry) {
+        const sk = skillOf(slot.ex, { grammar: !!grammar, track: !!track });
+        if (sk) noteSkill(lang.slug, sk, a.ok);
+      }
       // Catat kata yang salah; di sesi ulangan, jawaban benar menghapusnya dari daftar.
       const it = "item" in slot.ex ? slot.ex.item : null;
       if (it && !grammar && !track && slot.ex.type !== "intro" && slot.ex.type !== "speak") {
