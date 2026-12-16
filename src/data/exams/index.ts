@@ -64,11 +64,22 @@ import { trki34Bank } from "./bank/trki-3-4";
 import { cimaC1Bank } from "./bank/cima-c1";
 import { hindiC1Bank } from "./bank/hindi-c1";
 import { cuTflSuperiorBank } from "./bank/cu-tfl-superior";
+import { a2KeyBank } from "./bank/a2-key";
+import { b1PreliminaryBank } from "./bank/b1-preliminary";
+import { c1AdvancedBank } from "./bank/c1-advanced";
+import { c2ProficiencyBank } from "./bank/c2-proficiency";
+import { cimaA1Bank } from "./bank/cima-a1";
+import { cimaC2Bank } from "./bank/cima-c2";
+import { hindiC2Bank } from "./bank/hindi-c2";
+import { cuTflDistinguishedBank } from "./bank/cu-tfl-distinguished";
+import { topikSpeakingBank } from "./bank/topik-speaking";
+import { a2Key, b1Preliminary } from "./cambridgeLower";
+import { c1Advanced, c2Proficiency } from "./cambridgeUpper";
 import { asiaExams } from "./asia";
 import { eropaExams } from "./eropa";
 import { jlptHigher } from "./jlpt";
 import { hskHigher } from "./hsk";
-import { topik2 } from "./topik";
+import { topik2, topikSpeaking } from "./topik";
 import { goetheHigher } from "./goethe";
 import { delfHigher } from "./delf";
 import { deleHigher } from "./dele";
@@ -89,7 +100,7 @@ import type { PracticePart } from "./types";
 /** Level lanjutan diletakkan tepat setelah level dasarnya. */
 const after: Record<string, Exam[]> = {
   "jlpt-n5": jlptHigher,
-  "topik-1": [topik2],
+  "topik-1": [topik2, topikSpeaking],
   "hsk-1": hskHigher,
   "goethe-a1": goetheHigher,
   "delf-a1": delfHigher,
@@ -105,10 +116,18 @@ const withLevels = (list: Exam[]) => list.flatMap((e) => [e, ...(after[e.id] ?? 
 /** Satu ujian per keluarga (level pertama), untuk daftar ringkas. */
 export const baseExams: Exam[] = [...inggrisExams, ...inggrisExams2, ...asiaExams, ...eropaExams];
 
-export const exams: Exam[] = [...inggrisExams, ...inggrisExams2, ...withLevels(asiaExams), ...withLevels(eropaExams)];
+/** Ujian Cambridge lain mengapit B2 First supaya urut dari A2 Key sampai C2 Proficiency. */
+const withCambridge = (list: Exam[]) =>
+  list.flatMap((e) => (e.id === "b2-first" ? [a2Key, b1Preliminary, e, c1Advanced, c2Proficiency] : [e]));
+
+export const exams: Exam[] = [
+  ...withCambridge([...inggrisExams, ...inggrisExams2]),
+  ...withLevels(asiaExams),
+  ...withLevels(eropaExams),
+];
 
 /** Ujian setingkat A2 yang gratis, di samping ujian level pertama tiap keluarga (baseExams). */
-const FREE_A2 = ["jlpt-n4", "hsk-2", "goethe-a2", "delf-a2", "dele-a2", "trki-tbu", "cils-a2", "cima-a2", "hindi-a2"];
+const FREE_A2 = ["a2-key", "cima-a1", "jlpt-n4", "hsk-2", "goethe-a2", "delf-a2", "dele-a2", "trki-tbu", "cils-a2", "cima-a2", "hindi-a2"];
 const FREE_EXAMS = new Set([...baseExams.map((e) => e.id), ...FREE_A2]);
 
 /** Ujian level pertama dan ujian setingkat A2 terbuka untuk semua; level di atasnya termasuk Premium. */
@@ -178,7 +197,16 @@ const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = {
   "trki-3-4": trki34Bank,
   "cima-c1": cimaC1Bank,
   "hindi-c1": hindiC1Bank,
-  "cu-tfl-superior": cuTflSuperiorBank };
+  "cu-tfl-superior": cuTflSuperiorBank,
+  "a2-key": a2KeyBank,
+  "b1-preliminary": b1PreliminaryBank,
+  "c1-advanced": c1AdvancedBank,
+  "c2-proficiency": c2ProficiencyBank,
+  "cima-a1": cimaA1Bank,
+  "cima-c2": cimaC2Bank,
+  "hindi-c2": hindiC2Bank,
+  "cu-tfl-distinguished": cuTflDistinguishedBank,
+  "topik-speaking": topikSpeakingBank };
 for (const e of exams) if (BANKS[e.id]) Object.assign(e, BANKS[e.id]);
 
 export const examById: Record<string, Exam> = Object.fromEntries(exams.map((e) => [e.id, e]));
