@@ -231,7 +231,8 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
     if (tLesson?.teach?.length && !practice) return tLesson.teach;
     if (grammar) {
       if (!fromPath || !gTopic?.body) return null;
-      return [{ kicker: `Tata bahasa ${gTopic.level}`, title: gTopic.title, say: gTopic.body, examples: gTopic.examples.slice(0, 3), mood: "think" }];
+      const slide: TeachSlide = { kicker: `Tata bahasa ${gTopic.level}`, title: gTopic.title, say: gTopic.body, examples: gTopic.examples.slice(0, 3), mood: "think" };
+      return gTopic.coach ? [slide, gTopic.coach] : [slide];
     }
     if (!track && def.n === LESSON_INTRO) return unit.teach?.length ? unit.teach : null;
     return null;

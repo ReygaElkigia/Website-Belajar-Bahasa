@@ -7,6 +7,7 @@ import { MaoLive2D } from "../mao/MaoLive2D";
 import { maoMouth, maoMouthStop } from "@/lib/maoVoice";
 import { speak, stopSpeaking } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
+import { CoachBoard } from "./CoachBoard";
 
 /** Kecepatan teks penjelasan muncul (huruf per detik). */
 const CPS = 75;
@@ -149,6 +150,7 @@ export function TeachScreen({
                 ))}
               </ol>
             )}
+            {!typing && (slide.formula || slide.steps || slide.parse) && <CoachBoard slide={slide} tts={tts} dir={dir} />}
             {!typing && slide.examples && slide.examples.length > 0 && (
               <ul className="learn-list teach-examples" aria-label="Contoh">
                 {slide.examples.map((e) => (

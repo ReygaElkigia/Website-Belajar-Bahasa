@@ -10461,3 +10461,212 @@ html[data-scene="photo"] .pixel-scene[data-current] {
     grid-template-columns: repeat(var(--wb-cols-m, 4), minmax(0, 1fr));
   }
 }
+
+/* ---------- Trik guru les: rumus, langkah, bedah kalimat S-P-O-K ---------- */
+/* Warna peran sama di rumus, kalimat asli, dan padanan Indonesia; hurufnya selalu tertulis. */
+[data-role="S"] { --role: #1c4fd1; }
+[data-role="P"] { --role: #c2255c; }
+[data-role="O"] { --role: #2b8a3e; }
+[data-role="K"] { --role: #b45309; }
+[data-role="Pel"] { --role: #6741d9; }
+
+.coach {
+  display: grid;
+  gap: 14px;
+  margin-top: 12px;
+  animation: page-in 320ms var(--ease) both;
+}
+
+.coach-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Papan tulis rumus */
+.coach-board {
+  padding: 12px 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: #24413a;
+  color: #f4f1e8;
+  box-shadow: var(--hard-sm);
+}
+
+.coach-board .coach-label {
+  color: #cfe3d9;
+}
+
+.coach-formula {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.coach-formula b {
+  padding: 2px 10px;
+  border: 2px dashed rgba(244, 241, 232, 0.55);
+  border-radius: 10px;
+}
+
+.coach-formula b[data-role] {
+  border: 2px solid transparent;
+  background: var(--role);
+  color: #fff;
+}
+
+.coach-plus {
+  color: #cfe3d9;
+  font-style: normal;
+}
+
+.coach-steps {
+  gap: 6px;
+  margin: 0;
+}
+
+.coach-steps li {
+  padding: 7px 12px 7px 46px;
+  border-width: 1.5px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Bedah kalimat */
+.parse {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 12px;
+  border: 2px solid var(--rule);
+  border-radius: 14px;
+  background: var(--sheet);
+}
+
+.parse-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.parse-native {
+  padding-top: 8px;
+  border-top: 2px dashed var(--rule);
+}
+
+.parse-speak,
+.parse-flag {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.parse-speak {
+  border: 2px solid var(--stroke);
+  background: var(--pen-wash);
+  color: var(--pen-strong, var(--pen));
+  cursor: pointer;
+}
+
+.parse-flag {
+  background: var(--sheet-2);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.parse-segs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.parse-seg {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 1px;
+  min-width: 44px;
+  padding: 5px 9px 6px;
+  border: 2px solid var(--role);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--role) 9%, var(--sheet));
+  text-align: center;
+}
+
+.parse-text {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.parse-roman {
+  color: var(--ink-2);
+  font-size: 12px;
+}
+
+.parse-role {
+  margin-top: 2px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: var(--role);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 18px;
+}
+
+.parse-note {
+  max-width: 130px;
+  color: var(--ink-2);
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.coach-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.coach-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.coach-legend dt {
+  padding: 0 7px;
+  border-radius: 999px;
+  background: var(--role);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 18px;
+}
+
+.coach-legend dd {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coach {
+    animation: none;
+  }
+}

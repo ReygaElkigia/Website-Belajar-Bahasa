@@ -6,6 +6,7 @@ import { ADVANCED_FOCUS, advancedGrammarLevels, grammarAdvancedFor } from "./gra
 import { DRILL_FILES } from "./grammarDrills";
 import { parseDrill, type Drill } from "./grammarDrills/parse";
 import type { Example, Grammar } from "./types";
+import { assertCoachTitles, coachFor, type Coach } from "./coach";
 
 /**
  * Semua topik tata bahasa satu bahasa, dikelompokkan per level, lengkap
@@ -24,6 +25,8 @@ export interface GrammarTopic {
   body: string;
   examples: Example[];
   drills: Drill[];
+  /** Trik guru les (topik A1–A2): pengandaian, rumus, dan bedah kalimat. */
+  coach?: Coach;
 }
 
 export interface GrammarGroup {
@@ -84,7 +87,8 @@ export function grammarGroups(slug: string): GrammarGroup[] {
         }
       });
     const u = unit ? unitOf(unit) : undefined;
-    return { id, group, unit: u ? { id: u.id, title: u.title } : undefined, title: g.title, body: g.body, examples: g.examples, drills };
+    const coach = coachFor(slug, "topics", g.title);
+    return { id, group, unit: u ? { id: u.id, title: u.title } : undefined, title: g.title, body: g.body, examples: g.examples, drills, ...(coach ? { coach } : {}) };
   };
   const fromExtra = (t: (typeof extra)[number]) => make({ title: t.title, body: t.body, examples: examples(t.examples) }, unitOf(t.unit)?.level === "A1" ? "A1" : "A2", t.unit);
 
@@ -97,6 +101,7 @@ export function grammarGroups(slug: string): GrammarGroup[] {
     C2: [],
   };
   for (const lv of advancedGrammarLevels(slug)) byGroup[lv] = grammarAdvancedFor(slug, lv).map((g) => make(g, lv));
+  assertCoachTitles(slug, "topics", [...byGroup.A1, ...byGroup.A2].map((t) => t.title));
 
   const groups = (Object.keys(byGroup) as GrammarGroupKey[])
     .filter((k) => byGroup[k].length > 0)

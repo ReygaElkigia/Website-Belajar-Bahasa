@@ -8,6 +8,7 @@ import { unitVocab } from ".";
 import { unitPhrasesAll } from "./speaking";
 import type { GrammarTopic } from "./grammarPractice";
 import type { TeachSlide } from "./languageIntro";
+import { coachSlide } from "./coach";
 import type { Language, Unit } from "./types";
 import { LESSON_INTRO, lessonDefs } from "@/lib/lessons";
 
@@ -26,13 +27,17 @@ export function unitTeach(l: Language, u: Unit, index: number, topics: GrammarTo
     mood: "wave",
   };
 
-  const grammar: TeachSlide[] = rules.map((t, i) => ({
-    kicker: rules.length > 1 ? `Tata bahasa ${i + 1} dari ${rules.length}` : "Tata bahasa",
-    title: t.title,
-    say: t.body,
-    examples: t.examples.slice(0, 3),
-    mood: i % 2 ? "focus" : "think",
-  }));
+  const grammar: TeachSlide[] = rules.flatMap((t, i) => {
+    const slide: TeachSlide = {
+      kicker: rules.length > 1 ? `Tata bahasa ${i + 1} dari ${rules.length}` : "Tata bahasa",
+      title: t.title,
+      say: t.body,
+      examples: t.examples.slice(0, 3),
+      mood: i % 2 ? "focus" : "think",
+    };
+    // Sesudah penjelasan, Ikana memberi trik guru les: pengandaian, rumus, dan bedah kalimat.
+    return t.coach ? [slide, coachSlide(t.title, t.coach, `${l.slug}/${u.id}`)] : [slide];
+  });
 
   // Tidak ada aturan baru: ulas aturan terakhir dari unit sebelumnya.
   const recap: TeachSlide[] =
@@ -45,6 +50,7 @@ export function unitTeach(l: Language, u: Unit, index: number, topics: GrammarTo
             examples: review.examples.slice(0, 3),
             mood: "wink",
           },
+          ...(review.coach ? [coachSlide(review.title, review.coach, `${l.slug}/${u.id}`)] : []),
         ]
       : [];
 

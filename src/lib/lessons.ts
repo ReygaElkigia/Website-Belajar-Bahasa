@@ -116,6 +116,8 @@ export interface GrammarPack {
   examples: { text: string; roman?: string; meaning: string }[];
   /** Penjelasan topik, ditampilkan Ikana sebelum soal bila dibuka dari Jalur. */
   body?: string;
+  /** Slide Trik guru les sesudah penjelasan (topik A1–A2). */
+  coach?: TeachSlide;
 }
 
 export interface LessonDef {
