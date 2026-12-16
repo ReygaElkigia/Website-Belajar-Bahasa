@@ -45,6 +45,7 @@ export function SceneBackdrop({
       width={192}
       height={80}
       style={{ objectPosition: compact ? "50% 50%" : "50% 100%" }}
+      data-current={theme.id === "default" || undefined}
     />
   );
   if (theme.id === "default") return <CurrentScene sizes={sizes}>{pixel}</CurrentScene>;
