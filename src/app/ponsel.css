@@ -405,12 +405,57 @@ html[data-sheet] .tuu-dock {
     line-height: 1.45;
   }
 
+  /* Kepala halaman ringkas: judul dan deskripsi lebih kecil, jarak ke isi dipangkas,
+     sehingga isi utama (kotak cari, daftar dek, daftar ujian) terlihat di layar pertama. */
+  .page-anime-head {
+    padding-bottom: 16px;
+  }
+
+  .page-anime-head + .section {
+    padding-top: 16px;
+  }
+
+  .page-anime-head .hero-card h1 {
+    font-size: clamp(26px, 7.6vw, 30px);
+  }
+
+  .page-anime-head .hero-card .lead {
+    margin-top: 8px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* Peringatan suara: satu kalimat saja, rinciannya lewat tombol Detail. */
+  .voice-notice:not([data-more]) .voice-notice-more {
+    display: none;
+  }
+
+  .voice-notice-toggle {
+    display: inline-block;
+    margin: -10px 0 -10px 2px;
+    padding: 10px 4px;
+    border: 0;
+    background: none;
+    color: var(--pen-strong, var(--pen));
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
   .path-section.section {
     padding-top: 20px;
   }
 
   /* "Kenali huruf dulu" sudah ada di kartu atas; pita yang sama di jalur tidak diulang. */
   body:has(.path-start a[href$="/huruf/"]) .path-banner-intro {
+    display: none;
+  }
+}
+
+/* Layar lebar: peringatan suara selalu lengkap, tombol Detail tidak perlu. */
+@media (min-width: 641px) {
+  .voice-notice-toggle {
     display: none;
   }
 }

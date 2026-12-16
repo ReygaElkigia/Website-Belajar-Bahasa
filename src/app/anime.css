@@ -8391,9 +8391,9 @@ h3 {
 /* Dok pojok besar agar Ikana jelas terlihat. --mao-peek: seberapa jauh Ikana turun
    saat mengintip di HP (sisanya, bando dan wajah, tetap terlihat). */
 .tuu-dock {
-  --mao-w: 124px;
-  --mao-h: 155px;
-  --mao-peek: 50%;
+  --mao-w: 96px;
+  --mao-h: 120px;
+  --mao-peek: 58%;
 }
 
 @media (min-width: 860px) {

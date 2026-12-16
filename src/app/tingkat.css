@@ -233,6 +233,34 @@
   margin: 0;
 }
 
+/* HP: tingkat jadi kisi lencana (tiga per baris) tanpa catatan, agar lingkaran
+   pelajaran pertama tidak terdorong dua layar ke bawah. Isi tingkat yang dipilih
+   tetap bisa dibuka lewat "Yang dipelajari". */
+@media (max-width: 640px) {
+  .path-level {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .path-level-chips {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .path-level-chip {
+    grid-template-columns: 1fr;
+    min-height: 48px;
+    padding: 3px;
+  }
+
+  .path-level-chip-note {
+    display: none;
+  }
+
+  .path-level-goal {
+    font-size: 14px;
+  }
+}
+
 /* Penjelasan isi tingkat: satu baris per bagian, ikonnya sama dengan lingkaran pelajaran di jalur. */
 .path-level-cover {
   display: grid;
