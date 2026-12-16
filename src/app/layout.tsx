@@ -23,6 +23,7 @@ import { LazyCompanion } from "@/components/companion/LazyCompanion";
 import { FxLayer } from "@/components/fx/FxLayer";
 import { WorldTransition } from "@/components/fx/WorldTransition";
 import { languages } from "@/data";
+import { PHOTO_ART } from "@/components/anime/ScenePhoto";
 import { SITE_URL, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -53,7 +54,9 @@ export const viewport: Viewport = {
 };
 
 // Tema terang adalah bawaan; tema gelap hanya bila pengguna memilihnya lewat tombol.
-const themeScript = `try{if(localStorage.getItem("tutur:theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}`;
+// Pengguna yang sudah memilih bahasa melihat foto bahasanya di halaman umum; tandai sejak awal agar
+// langit pixel art (cadangan sebelum foto dimuat) tampil halus, bukan kotak-kotak, selama menunggu.
+const themeScript = `try{var d=document.documentElement;if(localStorage.getItem("tutur:theme")==="dark")d.dataset.theme="dark";if(${JSON.stringify([...PHOTO_ART])}.indexOf(localStorage.getItem("tutur:lang:v1"))>=0)d.dataset.scene="photo"}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const langMeta = languages.map((l) => ({ slug: l.slug, name: l.name, native: l.native, glyph: l.glyph, tts: l.tts }));

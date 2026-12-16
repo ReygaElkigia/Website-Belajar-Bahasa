@@ -9491,6 +9491,16 @@ h3 {
   transition: opacity 400ms ease;
 }
 
+/* Selama foto bahasa belum tampil, langit pixel art di bawahnya dibuat halus dan kabur.
+   Tanpa ini, piksel 192x80 yang diperbesar terlihat sebagai kotak-kotak gelap sesaat
+   setiap kali pindah halaman. */
+.pixel-scene:has(+ .current-scene),
+html[data-scene="photo"] .pixel-scene[data-current] {
+  image-rendering: auto;
+  filter: blur(14px) saturate(1.1);
+  transform: scale(1.15);
+}
+
 .current-scene[data-on] {
   opacity: 1;
 }
