@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, ChartColumn, Ellipsis, Flame, Gamepad2, GraduationCap, Heart, House, Languages, Layers, Play, Shield, UserRound, Zap } from "lucide-react";
+import { BookOpen, ChartColumn, Ellipsis, Flame, Gamepad2, GraduationCap, Heart, House, Languages, Layers, Play, Route, Shield, UserRound, Zap } from "lucide-react";
 import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 import { heartsNow, MAX_HEARTS, PASS, streak, today, useProgress } from "@/lib/progress";
 import { isPremium, useAccount } from "@/lib/account";
@@ -42,7 +42,8 @@ export function navItems(path: string, slug: string | null) {
   const game = /^\/bahasa\/[^/]+\/game(\/|$)/.test(path);
   const q = slug ? `?bahasa=${slug}` : "";
   return [
-    { href: slug ? `/bahasa/${slug}/jalur/` : "/", label: "Belajar", icon: House, tone: "learn", on: path === "/" || (inLang && !huruf && !ujian && !game) },
+    { href: "/", label: "Beranda", icon: House, tone: "home", on: path === "/" },
+    { href: slug ? `/bahasa/${slug}/jalur/` : "/#bahasa", label: "Belajar", icon: Route, tone: "learn", on: inLang && !huruf && !ujian && !game },
     { href: slug ? `/bahasa/${slug}/huruf/` : "/#bahasa", label: "Huruf", icon: Languages, tone: "script", on: huruf },
     { href: `/latihan/${q}`, label: "Latihan", icon: Layers, tone: "practice", on: path.startsWith("/latihan") },
     { href: slug ? `/bahasa/${slug}/ujian/` : "/ujian/", label: "Ujian", icon: GraduationCap, tone: "exam", on: ujian },

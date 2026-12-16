@@ -681,7 +681,6 @@
 
 .dash-grid {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   gap: 12px;
 }
 
@@ -701,103 +700,6 @@
 .dash-panel-head > span {
   display: grid;
   gap: 2px;
-}
-
-.dash-change {
-  margin-left: 8px;
-  font-weight: 700;
-  color: var(--margin);
-}
-
-.dash-change[data-up="true"] {
-  color: var(--ok);
-}
-
-.dash-chart-wrap {
-  /* Area batang = tinggi total - baris hari (24px) - ruang angka (18px). */
-  position: relative;
-  height: 180px;
-}
-
-.dash-goal-line {
-  position: absolute;
-  right: 0;
-  bottom: calc(24px + (100% - 42px) * var(--goal-ratio, 0));
-  left: 0;
-  border-top: 2px dashed color-mix(in srgb, #c98400 60%, transparent);
-  pointer-events: none;
-}
-
-.dash-goal-line span {
-  position: absolute;
-  top: -18px;
-  left: 0;
-  padding: 0 4px;
-  border-radius: 4px;
-  background: var(--sheet);
-  color: var(--warn);
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.dash-chart {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 8px;
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.dash-chart li {
-  display: grid;
-  grid-template-rows: minmax(0, 1fr) 24px;
-  min-width: 0;
-}
-
-.dash-col {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  min-height: 0;
-  padding-top: 18px;
-}
-
-.dash-col i {
-  display: block;
-  width: min(100%, 34px);
-  border-radius: 8px 8px 3px 3px;
-  background: color-mix(in srgb, var(--pen) 35%, var(--sheet));
-}
-
-.dash-chart li[data-hit="true"] .dash-col i {
-  background: #f0a81c;
-}
-
-.dash-val {
-  margin-bottom: 3px;
-  color: var(--ink-2);
-  font-size: 11px;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-.dash-day {
-  color: var(--ink-2);
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 24px;
-  text-align: center;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.dash-chart li[data-today="true"] .dash-day {
-  color: var(--pen);
-  font-weight: 800;
 }
 
 .dash-lang-list {
@@ -886,9 +788,6 @@
   .dash-tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .dash-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 600px) {
@@ -914,12 +813,6 @@
   .dash-panel {
     padding: 14px;
     border-radius: 16px;
-  }
-  .dash-chart {
-    gap: 5px;
-  }
-  .dash-day {
-    font-size: 11px;
   }
 }
 

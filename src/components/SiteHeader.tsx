@@ -41,11 +41,11 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
   );
 }
 
-/** Tujuan yang di ponsel pindah ke lembar "Lainnya" agar bilah bawah cukup lima tombol. */
+/** Tujuan yang di ponsel pindah ke lembar "Lainnya" agar bilah bawah cukup enam tombol. */
 const IN_MORE = ["Huruf", "Mini game", "Progres"];
 
 /**
- * Bilah bawah ponsel: empat tujuan utama dan "Lainnya". Huruf, Progres, video,
+ * Bilah bawah ponsel: Beranda, empat tujuan utama, dan "Lainnya". Huruf, Progres, video,
  * tema, dan suara ada di lembar "Lainnya" (Progres juga lewat lingkaran level di header).
  */
 export function TabBar({ langs }: { langs: LangMeta[] }) {
