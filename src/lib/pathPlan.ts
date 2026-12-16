@@ -34,7 +34,7 @@ export type PathSection<U extends UnitLike = UnitLike> =
 
 export interface PathExtras {
   /** Pelajaran pembuka "Mengenal bahasa …" di awal tingkat pertama (nama bahasa, huruf khasnya). */
-  intro?: { name: string; glyph: string };
+  intro?: { name: string; glyph: string; /** Ada pelajaran Cara membaca (bahasa beraksara Latin). */ pron?: boolean };
   /** Pelajaran huruf, hanya di tingkat pertama. */
   huruf?: TrackLite;
   /** Pelajaran kanji per tingkat (id tingkat → jalur kanji). */
@@ -101,6 +101,20 @@ export function buildPathSections<U extends UnitLike>(
           owner: title,
           xp: 10,
         },
+        // Bahasa beraksara Latin tidak punya pelajaran huruf; aturan bacanya diajarkan di sini.
+        ...(intro.pron
+          ? [
+              {
+                key: "kenal:2",
+                title: `Cara membaca bahasa ${intro.name}`,
+                about: "Ikana menjelaskan huruf diam, gabungan huruf, dan tekanan kata yang berbeda dari bahasa Indonesia.",
+                icon: "teach" as const,
+                href: `/bahasa/${slug}/pelajaran/?u=kenal&l=2`,
+                owner: title,
+                xp: 10,
+              },
+            ]
+          : []),
       ],
     });
   }
