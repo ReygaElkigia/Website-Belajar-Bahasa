@@ -531,10 +531,42 @@
     color: var(--ink);
   }
 
-  /* Ikana di pojok dan pesannya tidak menutupi kolom kanan atau navigasi kiri.
+  /* Ikana duduk di ruang kosong bagian bawah kolom kanan, tepat di atas tautan
+     kaki, jadi tidak menutupi isi halaman. Ruangnya dipesan dengan ::after agar
+     kartu kolom kanan tidak tertimpa; di layar pendek kolom kanan bisa digulir.
      Ikana yang sudah diseret ke posisi bebas tetap di tempat pilihan pengguna. */
   body:has(.side-rail) .tuu-dock:not([data-side="left"]):not([data-free]) {
-    right: calc(var(--rail-w) + 12px);
+    --mao-w: 152px;
+    --mao-h: 190px;
+    right: 24px;
+    bottom: 58px;
+  }
+
+  /* Ajakan "Pesan dari Ikana" muncul di samping kiri Ikana, bukan di atas
+     kepalanya, supaya tidak menimpa tombol di kartu kolom kanan. */
+  body:has(.side-rail) .tuu-dock:not([data-side="left"]):not([data-free]) > .tuu-nudge {
+    position: absolute;
+    right: calc(100% + 6px);
+    bottom: 38%;
+    white-space: nowrap;
+  }
+
+  .side-rail {
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+
+  body:has(.tuu-dock:not([data-side="left"]):not([data-free])) .side-rail::after {
+    content: "";
+    flex: none;
+    order: 1;
+    height: 190px;
+    margin-top: auto;
+  }
+
+  body:has(.tuu-dock:not([data-side="left"]):not([data-free])) .rail-foot {
+    order: 2;
+    margin-top: 0;
   }
   body:has(.side-rail) .tuu-dock[data-side="left"]:not([data-free]) {
     left: calc(var(--side-w) + 12px);

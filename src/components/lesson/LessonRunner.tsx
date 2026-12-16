@@ -9,6 +9,7 @@ import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Vol
 import { Baca } from "@/components/Term";
 import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, checkBuild, checkTyped, gapExercises, LESSON_INTRO, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
 import { kanjiTrack, type Track } from "@/lib/pathTracks";
+import type { UnitDetail } from "@/lib/unitPacks";
 import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
 import { fullSentence, type Drill } from "@/data/grammarDrills/parse";
 import type { TeachSlide } from "@/data/languageIntro";
@@ -47,6 +48,7 @@ interface Props {
 
 /** ?u= untuk pelajaran Mengenal bahasa. */
 const KENAL = "kenal";
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 /** Jawaban benar untuk tombol Lewati. */
 function skipAnswer(ex: Exercise) {
@@ -179,9 +181,33 @@ function LessonAccess(props: Props) {
   const tracks = useMemo(() => [...(props.tracks ?? []), ...(kanji ?? [])], [props.tracks, kanji]);
   // Huruf dan kanji terbuka untuk semua, seperti halaman Huruf dan Kanji.
   const track = needKanji || tracks.some((t) => t.id === uid);
+  // Isi berat unit (dialog, soal tata bahasa, slide Pengantar) diunduh hanya untuk
+  // unit yang dibuka; halaman pelajaran cukup membawa kosakata semua unit.
+  const mode = params.get("mode");
+  const detailId = !props.grammar && !track && uid !== KENAL && mode !== "latihan" && mode !== "kesalahan" && !unit.teach ? unit.id : null;
+  const [detail, setDetail] = useState<{ id: string; data: UnitDetail } | null>(null);
+  useEffect(() => {
+    if (!detailId) return;
+    let live = true;
+    fetch(`${BASE}/data/pelajaran/${props.lang.slug}/${detailId}.json`)
+      .then((r) => (r.ok ? (r.json() as Promise<UnitDetail>) : {}))
+      // Gagal diunduh (mis. luring tanpa simpanan): pelajaran tetap jalan dengan kosakata unit.
+      .catch(() => ({}))
+      .then((data) => {
+        if (live) setDetail({ id: detailId, data });
+      });
+    return () => {
+      live = false;
+    };
+  }, [props.lang.slug, detailId]);
+  const units = useMemo(
+    () => (detail ? props.units.map((u) => (u.id === detail.id ? { ...u, ...detail.data } : u)) : props.units),
+    [props.units, detail],
+  );
   const locked = usePremiumLocked(unit.level, props.grammar || track ? false : undefined);
   if (needKanji && !kanji) return <div className="lesson" aria-busy="true" />;
-  if (!locked) return <LessonScreen {...props} tracks={tracks} />;
+  if (detailId && detail?.id !== detailId) return <div className="lesson" aria-busy="true" />;
+  if (!locked) return <LessonScreen {...props} units={units} tracks={tracks} />;
   return (
     <div className="lesson lesson-locked">
       <Link href={`/bahasa/${props.lang.slug}/jalur/`} className="lesson-locked-back" aria-label="Kembali ke jalur belajar">

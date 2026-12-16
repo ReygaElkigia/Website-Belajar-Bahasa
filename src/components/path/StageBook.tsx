@@ -121,8 +121,11 @@ export function StageBook({
         </span>
       </div>
 
-      {pages.map((x, i) => (
-        <article key={x.id} id={`bab-${x.id}`} className="book-page" hidden={i !== cur} aria-labelledby={`judul-${x.id}`}>
+      {/* Hanya bab yang dibuka yang dirender: bab lain tak terlihat, dan merender
+          semuanya membuat HTML buku tingkat atas sampai 1–2 MB di HP. */}
+      {pages.map((x, i) =>
+        i !== cur ? null : (
+        <article key={x.id} id={`bab-${x.id}`} className="book-page" aria-labelledby={`judul-${x.id}`}>
           <header className="book-head">
             <span className="book-kicker">{x.kicker}</span>
             <h2 id={`judul-${x.id}`}>
