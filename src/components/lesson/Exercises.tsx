@@ -242,7 +242,7 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
   useEffect(() => {
     setChecker(
       chosen
-        ? () => ({ ok: chosen.text === d.answer.text, solution: full, solutionRoman: d.roman, say: full, note: d.why })
+        ? () => ({ ok: chosen.text === d.answer.text, solution: full, solutionRoman: d.roman, say: d.native ? undefined : full, note: d.why })
         : null,
     );
   }, [chosen, d, full, setChecker]);
@@ -263,11 +263,11 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
 
   return (
     <div className="ex">
-      <span className="ex-badge">{ex.badge ?? "Tata bahasa"}</span>
-      <h2 className="ex-title">{pick ? "Pilih kalimat yang benar" : "Lengkapi kalimatnya"}</h2>
+      <span className="ex-badge">{ex.badge ?? (d.native ? "Cek pemahaman" : "Tata bahasa")}</span>
+      <h2 className="ex-title">{pick ? "Pilih kalimat yang benar" : d.native ? "Lengkapi pernyataannya" : "Lengkapi kalimatnya"}</h2>
       <div className="ex-target ex-gap-target">
         {!pick && (
-          <p className="ex-gap-sentence" lang={tts} dir={dir}>
+          <p className={`ex-gap-sentence${d.native ? " ex-gap-native" : ""}`} lang={d.native ? "id" : tts} dir={d.native ? "ltr" : dir}>
             {before}
             <span className="ex-gap-slot" data-filled={chosen ? true : undefined}>
               {chosen ? chosen.text : " "}
@@ -275,7 +275,7 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
             {after}
           </p>
         )}
-        <span className="ex-gap-meaning">{d.meaning}</span>
+        <span className={`ex-gap-meaning${d.native ? " ex-gap-hint" : ""}`}>{d.meaning}</span>
       </div>
       {hint > 0 && <HintNote>{hint === 1 ? "Satu pilihan yang salah sudah dicoret." : "Dua pilihan yang salah sudah dicoret."}</HintNote>}
       <ul className={`ex-options ex-options-target${pick ? " ex-options-wide" : ""}`}>

@@ -6,6 +6,7 @@
  */
 
 import type { Alphabet } from "@/data/types";
+import type { TeachSlide } from "@/data/languageIntro";
 import { CHUNK, type KanjiRow } from "@/data/kanji/meta";
 import type { Item, WriteInfo } from "@/lib/lessons";
 
@@ -20,6 +21,8 @@ export interface TrackLesson {
   review?: boolean;
   /** Latihan menulis huruf pelajaran sebelumnya (jiplak lalu tulis dari ingatan). */
   write?: boolean;
+  /** Penjelasan Ikana sebelum pelajaran pertama satu kumpulan huruf (asal-usul, cara membaca). */
+  teach?: TeachSlide[];
   items: Item[];
 }
 
@@ -35,7 +38,7 @@ export interface Track {
 }
 
 /** Ringkasan pelajaran untuk peta Jalur; face = huruf pertama untuk lingkaran pelajaran. */
-export type TrackLessonLite = Omit<TrackLesson, "items"> & { face?: string };
+export type TrackLessonLite = Omit<TrackLesson, "items" | "teach"> & { face?: string };
 export type TrackLite = Omit<Track, "lessons" | "write"> & { lessons: TrackLessonLite[] };
 
 /** Satu paket huruf paling banyak 6 huruf, mis. satu baris tabel あいうえお. */
@@ -82,7 +85,7 @@ function packs<T>(rows: T[][]): T[][] {
   return out;
 }
 
-export function alphabetTrack(alphabet: Alphabet, write?: WriteInfo): Track {
+export function alphabetTrack(alphabet: Alphabet, write?: WriteInfo, teach?: Record<string, TeachSlide[]> | null): Track {
   const seen = new Set<string>();
   const lessons: TrackLesson[] = [];
   const add = (l: Omit<TrackLesson, "n" | "key">) => {
@@ -105,12 +108,15 @@ export function alphabetTrack(alphabet: Alphabet, write?: WriteInfo): Track {
       );
     const parts = packs(rows.filter((r) => r.length));
     if (!parts.length) continue;
-    for (const part of parts) {
+    parts.forEach((part, k) => {
       const face = part.map((i) => i.word).join(part.some((i) => [...i.word].length > 1) ? " " : "");
-      add({ title: face, about: `Kenali bunyi ${part.map((i) => i.meaning.split(" / ")[0]).join(", ")}`, part: s.title, items: part });
+      const intro = k === 0 ? teach?.[s.title] : undefined;
+      const sounds = `bunyi ${part.map((i) => i.meaning.split(" / ")[0]).join(", ")}`;
+      if (intro?.length) add({ title: face, about: `Ikana menjelaskan ${s.title.toLowerCase()}, lalu kenali ${sounds}`, part: s.title, items: part, teach: intro });
+      else add({ title: face, about: `Kenali ${sounds}`, part: s.title, items: part });
       if (write && part.every(writable))
         add({ title: `Menulis ${face}`, about: "Jiplak urutan goresannya, lalu tulis dari ingatan.", part: s.title, write: true, items: part });
-    }
+    });
     const all = parts.flat();
     if (parts.length > 1)
       add({ title: `Ulangan ${s.title.toLowerCase()}`, about: `Semua ${all.length} huruf ${s.title.toLowerCase()} diacak.`, part: s.title, review: true, items: all });
@@ -137,4 +143,4 @@ export function kanjiTrack(level: string, label: string, rows: KanjiRow[]): Trac
 /** Bagian pendek tulisan untuk lingkaran pelajaran: "c + a, o, u" menjadi "c". */
 const faceOf = (word = "") => word.split(/[\s/+,]+/)[0] || word;
 
-export const liteTrack = ({ write: _write, ...t }: Track): TrackLite => ({ ...t, lessons: t.lessons.map(({ items, ...rest }) => ({ ...rest, face: faceOf(items[0]?.word) })) });
+export const liteTrack = ({ write: _write, ...t }: Track): TrackLite => ({ ...t, lessons: t.lessons.map(({ items, teach: _teach, ...rest }) => ({ ...rest, face: faceOf(items[0]?.word) })) });

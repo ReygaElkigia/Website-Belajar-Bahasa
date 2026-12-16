@@ -33,6 +33,8 @@ interface Raw {
   glance: { say: string; examples: string };
   slides: { title: string; say: string; examples?: string; mood?: TeachSlide["mood"] }[];
   drills: string;
+  /** Huruf yang dipelajari sesudah pertemuan ini (bahasa beraksara non-Latin); soal ceknya berbahasa Indonesia. */
+  script?: string;
 }
 
 const RAW: Record<string, Raw> = {
@@ -76,10 +78,11 @@ const RAW: Record<string, Raw> = {
         mood: "wink",
       },
     ],
+    script: "hiragana dan katakana",
     drills: `
-? | 私はパンを食べます。 | 私は食べますパンを。 / 食べます私はパンを。 | Saya makan roti. | Kata kerja selalu di akhir kalimat. | watashi wa pan o tabemasu.
-学校___行きます。 | に {ni} | を {o} / で {de} | Saya pergi ke sekolah. | に menandai tujuan. | gakkō ni ikimasu.
-昨日パンを___。 | 食べました {tabemashita} | 食べます {tabemasu} / 食べません {tabemasen} | Kemarin saya makan roti. | Kemarin berarti lampau, jadi akhirannya 〜ました. | kinō pan o tabemashita.`,
+! Dalam bahasa Jepang, kata kerja diletakkan di ___ kalimat. | akhir | awal / tengah | 私はパンを食べます (watashi wa pan o tabemasu), harfiahnya "saya roti makan". | Polanya subjek, objek, lalu kata kerja paling akhir.
+! Kata kecil seperti は, を, dan に yang menandai fungsi kata disebut ___. | partikel | imbuhan / kata sifat | 学校に行きます (gakkō ni ikimasu): に menandai tujuan. | Partikel ditaruh setelah kata untuk menunjukkan fungsinya, misalnya を untuk objek.
+! Akhiran kata kerja Jepang berubah menurut ___. | waktu | pelaku / jumlah orang | 食べます (tabemasu) makan, 食べました (tabemashita) sudah makan. | Kata kerjanya sama untuk saya, kamu, dan dia; yang berubah adalah akhiran waktu dan penyangkalan.`,
   },
   korea: {
     glance: {
@@ -121,10 +124,11 @@ const RAW: Record<string, Raw> = {
         mood: "wink",
       },
     ],
+    script: "Hangeul",
     drills: `
-? | 저는 밥을 먹어요. | 저는 먹어요 밥을. / 먹어요 저는 밥을. | Saya makan nasi. | Kata kerja di akhir kalimat. | jeoneun bab-eul meogeoyo.
-커피___ 마셔요. | 를 {reul} | 을 {eul} / 에 {e} | Saya minum kopi. | 커피 berakhir vokal, jadi penanda objeknya 를. | keopireul masyeoyo.
-어제 밥을 ___. | 먹었어요 {meogeosseoyo} | 먹어요 {meogeoyo} / 안 먹어요 {an meogeoyo} | Kemarin saya makan nasi. | Kemarin berarti lampau: 먹었어요. | eoje bab-eul meogeosseoyo.`,
+! Dalam bahasa Korea, kata kerja diletakkan di ___ kalimat. | akhir | awal / tengah | 저는 밥을 먹어요 (jeoneun babeul meogeoyo), harfiahnya "saya nasi makan". | Polanya subjek, objek, lalu kata kerja.
+! Setelah kata yang berakhiran vokal, partikel objeknya adalah ___. | 를 {reul} | 을 {eul} / 은 {eun} | 커피를 마셔요 (keopireul masyeoyo): saya minum kopi. | 커피 berakhiran vokal, jadi memakai 를. Setelah konsonan dipakai 을.
+! Akhiran sopan sehari-hari yang dipakai di jalur ini adalah ___. | -요 {-yo} | -다 {-da} / -니 {-ni} | 감사해요 (gamsahaeyo): terima kasih. | -요 adalah bentuk sopan sehari-hari; -습니다 lebih resmi.`,
   },
   mandarin: {
     glance: {
@@ -166,10 +170,11 @@ const RAW: Record<string, Raw> = {
         mood: "wink",
       },
     ],
+    script: "pinyin dan nada",
     drills: `
-? | 我在家吃饭。 | 我吃饭在家。 / 吃饭我在家。 | Saya makan di rumah. | Tempat (在家) ditaruh sebelum kata kerja. | wǒ zài jiā chī fàn.
-你是学生___？ | 吗 {ma} | 了 {le} / 不 {bù} | Apakah kamu pelajar? | 吗 di akhir kalimat menjadikannya pertanyaan ya/tidak. | nǐ shì xuésheng ma?
-我___印尼人。 | 是 {shì} | 了 {le} / 吗 {ma} | Saya orang Indonesia. | 是 berarti 'adalah' dan menghubungkan dua kata benda. | wǒ shì Yìnní rén.`,
+! Dalam bahasa Mandarin, suku kata yang sama bisa berbeda arti karena ___. | nadanya | hurufnya / panjangnya | 妈 (mā) ibu, 马 (mǎ) kuda. | Mandarin punya empat nada ditambah nada netral; tanda di atas pinyin menunjukkan nadanya.
+! Ejaan huruf Latin untuk membaca hanzi disebut ___. | pinyin | kanji / hangeul | 你好 ditulis nǐ hǎo dalam pinyin. | Pinyin menunjukkan bunyi dan nada setiap karakter.
+! Untuk membuat pertanyaan ya atau tidak, tambahkan ___ di akhir kalimat. | 吗 {ma} | 不 {bù} / 了 {le} | 你好吗？(nǐ hǎo ma?): apa kabar? | 吗 mengubah pernyataan menjadi pertanyaan ya atau tidak, sedangkan 不 dipakai untuk menyangkal.`,
   },
   arab: {
     glance: {
@@ -212,10 +217,11 @@ const RAW: Record<string, Raw> = {
         mood: "wink",
       },
     ],
+    script: "huruf hijaiyah",
     drills: `
-هي ___. | طالبة {ṭāliba} | طالب {ṭālib} / طلاب {ṭullāb} | Dia (perempuan) pelajar. | Subjeknya perempuan (هي), jadi kata bendanya juga feminin dengan ة. | hiya ṭāliba.
-? | بيت كبير {bayt kabīr} | كبير بيت {kabīr bayt} / كبيرة بيت {kabīra bayt} | rumah besar | Kata sifat ditaruh setelah kata benda, seperti bahasa Indonesia. | bayt kabīr
-أنا ___ رسالة. | أكتب {aktubu} | يكتب {yaktubu} / تكتب {taktubu} | Saya menulis surat. | Untuk 'saya' (أنا), kata kerja diawali أ. | anā aktubu risāla.`,
+! Tulisan Arab dibaca dari ___. | kanan ke kiri | kiri ke kanan / atas ke bawah | كتاب (kitāb): buku, huruf pertamanya ك ada di kanan. | Bahasa Arab ditulis dan dibaca dari kanan ke kiri.
+! Kata benda feminin biasanya berakhiran ___. | ة {ta marbuta} | ال {al} / و {wāw} | طالب (ṭālib) pelajar laki-laki, طالبة (ṭāliba) pelajar perempuan. | Ta marbuta (ة) di akhir kata biasanya menandai kata feminin.
+! Awalan ال (al-) membuat kata benda menjadi ___. | tertentu | jamak / feminin | كتاب (kitāb) sebuah buku, الكتاب (al-kitāb) buku itu. | ال mirip "itu" dalam bahasa Indonesia.`,
   },
   jerman: {
     glance: {
@@ -438,10 +444,11 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
         mood: "wink",
       },
     ],
+    script: "huruf Kiril",
     drills: `
-Это ___ книга. | моя {moya} | мой {moy} / моё {moyo} | Ini buku saya. | Книга feminin (berakhir -а), jadi моя. | eto moya kniga.
-Я читаю ___. | книгу {knigu} | книга {kniga} / книги {knigi} | Saya membaca buku. | Sebagai objek, akhiran -а berubah menjadi -у. | ya chitayu knigu.
-Ты ___ газету. | читаешь {chitayesh} | читаю {chitayu} / читает {chitayet} | Kamu membaca koran. | Untuk ты, akhirannya -ешь. | ty chitayesh gazetu.`,
+! Huruf Kiril Р dibaca ___. | r | p / b | Россия (Rossiya): Rusia. | Р mirip huruf P Latin, tetapi bunyinya r.
+! Huruf О yang tidak ditekan dibaca seperti ___. | a | u / e | молоко dibaca malako: susu. | Hanya О yang ditekan dibaca o; selebihnya terdengar seperti a.
+! Kata benda Rusia yang berakhiran -а biasanya berjenis ___. | feminin | maskulin / netral | мама (mama): ibu, книга (kniga): buku. | Berakhiran konsonan biasanya maskulin, -а atau -я feminin, -о atau -е netral.`,
   },
   thai: {
     glance: {
@@ -483,10 +490,11 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
         mood: "wink",
       },
     ],
+    script: "aksara Thai",
     drills: `
-? | บ้านใหญ่ {ban yai} | ใหญ่บ้าน {yai ban} | rumah besar | Kata sifat ditaruh di belakang kata benda, seperti bahasa Indonesia. | ban yai
-ฉันกินข้าว___ | แล้ว {laeo} | จะ {cha} / ไม่ {mai} | Saya sudah makan. | แล้ว di akhir kalimat berarti sudah. | chan kin khao laeo
-สวัสดี___ | ค่ะ {kha} | ครับ {khrap} / ไหม {mai} | Halo. (penutur perempuan) | Penutur perempuan menutup kalimat dengan ค่ะ. | sawatdi kha`,
+! Bahasa Thai punya ___ nada. | lima | empat / tiga | ไม้ (mái) kayu, ไม่ (mâi) tidak. | Nadanya datar, rendah, turun, tinggi, dan naik.
+! Untuk menunjukkan waktu, kata kerja bahasa Thai ___. | tidak berubah | berubah akhirannya / berubah awalannya | ฉันกินแล้ว (chan kin laeo): saya sudah makan. | Waktu ditunjukkan dengan kata tambahan seperti แล้ว (sudah) dan จะ (akan).
+! Penutur laki-laki menutup kalimat sopan dengan partikel ___. | ครับ {khrap} | ค่ะ {kha} / ไหม {mai} | สวัสดีครับ (sawatdi khrap): halo, diucapkan laki-laki. | Laki-laki memakai ครับ, perempuan memakai ค่ะ.`,
   },
   hindi: {
     glance: {
@@ -526,10 +534,11 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
         mood: "wink",
       },
     ],
+    script: "aksara Dewanagari",
     drills: `
-? | मैं चाय पीता हूँ। | मैं पीता हूँ चाय। / पीता हूँ मैं चाय। | Saya minum teh. | Kata kerja di akhir kalimat. | maiṃ chāy pītā hūṃ.
-किताब मेज़ ___ है। | पर {par} | में {meṃ} / को {ko} | Buku itu ada di atas meja. | पर berarti 'di atas' dan ditaruh setelah kata bendanya. | kitāb mez par hai.
-वह चाय पीती ___। | है {hai} | हूँ {hūṃ} / हो {ho} | Dia (perempuan) minum teh. | Untuk वह (dia), bentuk 'adalah'-nya है. | vah chāy pītī hai.`,
+! Dalam bahasa Hindi, kata kerja diletakkan di ___ kalimat. | akhir | awal / tengah | मैं चाय पीता हूँ (main chāy pītā hūn), harfiahnya "saya teh minum". | Polanya subjek, objek, lalu kata kerja.
+! Kata seperti में (di dalam) diletakkan ___ kata bendanya. | sesudah | sebelum / di tengah | घर में (ghar mein): di rumah, harfiahnya "rumah di". | Bahasa Hindi menaruh kata depan di belakang kata benda.
+! Kepada orang yang dihormati, kata "kamu" yang dipakai adalah ___. | आप {āp} | तू {tū} / तुम {tum} | आप कैसे हैं? (āp kaise hain?): apa kabar Anda? | आप paling sopan, तुम untuk teman, dan तू untuk yang sangat akrab.`,
   },
   inggris: {
     glance: {
@@ -593,6 +602,14 @@ const HOW: TeachSlide = {
   mood: "proud",
 };
 
+/** Bahasa beraksara non-Latin: huruf dipelajari dulu sebelum unit pertama. */
+const howWithScript = (script: string): TeachSlide => ({
+  ...HOW,
+  title: "Urutan belajarmu",
+  say: `Setelah pertemuan ini, kita belajar membaca ${script} dulu sebelum unit pertama, karena soal-soal di unit memakai huruf itu. Setelah itu, setiap unit disusun seperti les privat.\n\nSekarang ada tiga soal singkat berbahasa Indonesia untuk mengecek pemahamanmu. Tidak apa-apa kalau salah, Ikana akan menjelaskan jawabannya.`,
+  points: [`Huruf: Ikana menjelaskan asal-usul dan cara membaca ${script}, lalu kita berlatih sedikit demi sedikit.`, ...(HOW.points ?? [])],
+});
+
 const cache = new Map<string, LanguageIntro | null>();
 
 export function languageIntro(slug: string, name: string): LanguageIntro | null {
@@ -609,7 +626,7 @@ export function languageIntro(slug: string, name: string): LanguageIntro | null 
             mood: "wave",
           },
           ...raw.slides.map((s) => ({ kicker: "Tata bahasa dasar", title: s.title, say: s.say, examples: s.examples ? examples(s.examples) : undefined, mood: s.mood })),
-          HOW,
+          raw.script ? howWithScript(raw.script) : HOW,
         ],
         drills: parseDrills(raw.drills),
       }

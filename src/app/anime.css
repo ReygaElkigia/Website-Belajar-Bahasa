@@ -8756,6 +8756,16 @@ h3 {
   font-weight: 600;
 }
 
+/* Cek pemahaman berbahasa Indonesia (pelajaran Mengenal bahasa) */
+.ex-gap-native {
+  font-size: clamp(19px, 3.4vw, 23px);
+  line-height: 1.7;
+}
+
+.ex-gap-hint::before {
+  content: "Contoh: ";
+}
+
 .ex-options-wide {
   grid-template-columns: 1fr;
 }
