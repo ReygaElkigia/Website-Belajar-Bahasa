@@ -47,8 +47,8 @@ export default async function GrammarPage({ params }: { params: Promise<{ slug: 
           </nav>
           <h1>Tata bahasa {l.name}</h1>
           <p className="lead">
-            {topics} topik dari A1 sampai C2. Baca catatannya, dengarkan contohnya, lalu kerjakan latihannya: isian, pilih kalimat yang benar, dan susun
-            kalimat. Setiap jawaban disertai alasan singkat.
+            {topics} topik dari A1 sampai C2. Baca catatannya dan dengarkan contohnya dulu, baru coba latihannya. Tiap jawaban
+            dilengkapi alasan singkat, jadi kamu tahu kenapa benar atau salah.
           </p>
           <nav className="btn-row" aria-label="Pilih level">
             {groups.map((g) => (
@@ -81,7 +81,7 @@ export default async function GrammarPage({ params }: { params: Promise<{ slug: 
                   </summary>
                   {ids.length > 1 && (
                     <div className="grammar-mix">
-                      <p className="small muted">Sudah membaca semuanya? Uji diri dengan 10 soal acak dari level ini.</p>
+                      <p className="small muted">Sudah baca semuanya? Coba 10 soal acak dari level ini.</p>
                       <Link className="btn btn-sm" href={`${base}latihan/?lv=${g.key}`}>
                         <Shuffle size={16} aria-hidden /> Latihan campuran {g.chip}
                       </Link>

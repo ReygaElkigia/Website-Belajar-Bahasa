@@ -11,8 +11,8 @@ export default function OfflinePage() {
         <Mascot mood="sad" size={150} />
         <h1>Halaman ini belum tersimpan</h1>
         <p className="lead">
-          Anda sedang offline dan halaman ini belum pernah dibuka di perangkat ini. Halaman yang pernah dibuka dan bahasa yang
-          disimpan untuk offline tetap bisa dipakai.
+          Kamu sedang offline, dan halaman ini belum pernah kamu buka di perangkat ini. Halaman yang sudah pernah dibuka dan
+          bahasa yang kamu simpan untuk offline tetap bisa dipakai.
         </p>
         <div className="btn-row" style={{ justifyContent: "center" }}>
           <Link className="btn btn-primary" href="/">

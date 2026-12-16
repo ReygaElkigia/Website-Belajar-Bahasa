@@ -23,7 +23,7 @@ const FEATURES: Feature[] = [
     id: "jalur",
     icon: Map,
     title: "Jalur belajar",
-    text: "Pelajaran 5 menit bergaya permainan: dengar, cocokkan, lalu susun kalimat sendiri.",
+    text: "Pelajaran 5 menit yang rasanya seperti main game. Dengar dan cocokkan dulu, lalu susun kalimatmu sendiri.",
     sample: (
       <span className="feat-path" aria-hidden>
         <i data-s="3" />
@@ -38,7 +38,7 @@ const FEATURES: Feature[] = [
     id: "kalimat",
     icon: MessageSquareQuote,
     title: "Kalimat nyata",
-    text: "Ribuan kalimat asli dari penutur di Tatoeba, dipilih sesuai kosakata tiap unit. Susun kepingannya atau tebak artinya dari suara.",
+    text: "Ribuan kalimat asli dari penutur di Tatoeba, dipilih yang cocok dengan kosakata tiap unit. Kamu bisa menyusun kepingannya atau menebak artinya dari suara.",
     sample: (
       <span className="feat-chips" aria-hidden>
         <b lang="ja">お茶が</b>
@@ -95,7 +95,7 @@ const FEATURES: Feature[] = [
     id: "ulang",
     icon: Repeat,
     title: "Kartu hafalan dan ulangi kesalahan",
-    text: "Kata yang sering salah muncul lagi tepat sebelum terlupa, dengan jadwal ulang otomatis.",
+    text: "Kata yang sering keliru muncul lagi tepat sebelum kamu lupa. Jadwal ulangnya diatur otomatis.",
     sample: (
       <span className="feat-cards" aria-hidden>
         <span />

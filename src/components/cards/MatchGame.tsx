@@ -154,7 +154,7 @@ export function MatchGame({ lang, cards, backLabel, onFinish, onMood }: GameProp
         })}
       </div>
       <p className="tiny muted">
-        Ubin berwarna adalah bahasa {lang.name}, ubin putih adalah {backLabel}nya. Sempurna bila selesai dalam {pairs} langkah.
+        Ubin berwarna berisi bahasa {lang.name}, ubin putih berisi {backLabel}nya. Nilaimu sempurna kalau selesai dalam {pairs} langkah.
       </p>
     </div>
   );

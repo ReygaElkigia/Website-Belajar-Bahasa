@@ -42,8 +42,8 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
           </nav>
           <h1>Bahasa {l.name} untuk kerja</h1>
           <p className="lead">
-            Latihan B2–C1 untuk situasi kantor: menulis email resmi, presentasi satu menit, menanggapi keluhan, wawancara kerja, dan negosiasi harga. Kerjakan
-            dulu, lalu bandingkan dengan contoh jawaban dan nilai sendiri dengan daftar periksa.
+            Latihan B2–C1 untuk urusan kantor, mulai dari email resmi, presentasi satu menit, dan menanggapi keluhan sampai wawancara
+            kerja dan negosiasi harga. Kerjakan sendiri dulu, baru bandingkan dengan contoh jawaban dan nilai hasilmu pakai daftar periksa.
           </p>
           <VoiceNotice tts={l.tts} name={l.name} />
         </div>

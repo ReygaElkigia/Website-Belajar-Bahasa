@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Umur dan rasa dengan tener: tengo 20 años",
-      body: "Umur dinyatakan dengan tener (punya): Tengo veinte años, bukan Soy veinte años. Rasa lapar, haus, dingin, panas, dan takut juga memakai tener + kata benda: tengo hambre, tengo sed, tengo frío. Jebakan umum: pelajar Indonesia memakai ser atau estar karena kalimat Indonesia seperti Saya lapar tidak memakai kata kerja.",
+      body: "Umur dinyatakan dengan tener (punya): Tengo veinte años, bukan Soy veinte años. Rasa lapar, haus, dingin, panas, dan takut juga pakai tener + kata benda: tengo hambre, tengo sed, tengo frío. Karena kalimat Indonesia seperti 'Saya lapar' tidak punya kata kerja, pelajar sering keliru memakai ser atau estar.",
       examples: `
 Mi hijo tiene cinco años. | Anak laki-laki saya berumur lima tahun.
 ¿Cuántos años tienes? | Kamu umur berapa?
@@ -15,7 +15,7 @@ Tenemos mucha hambre. | Kami lapar sekali.`,
     {
       unit: "keluarga",
       title: "Kepemilikan: mi, tu, su dan de",
-      body: "Kata milik diletakkan sebelum kata benda dan ikut jumlahnya: mi hermano, mis hermanos. Nuestro dan vuestro juga ikut gender: nuestra madre. Milik orang lain dinyatakan dengan de: la casa de Ana, bukan Ana casa. Jebakan umum: su bisa berarti miliknya, milik mereka, atau milik Anda, dan menjadi sus bila bendanya jamak.",
+      body: "Kata milik ditaruh sebelum kata benda dan ikut jumlahnya: mi hermano, mis hermanos. Nuestro dan vuestro juga ikut gender: nuestra madre. Milik orang lain dinyatakan dengan de: la casa de Ana, bukan Ana casa. Hati-hati dengan su: artinya bisa miliknya, milik mereka, atau milik Anda, dan jadi sus kalau bendanya jamak.",
       examples: `
 Mis padres viven en Bogotá. | Orang tua saya tinggal di Bogotá.
 Nuestra abuela cocina muy bien. | Nenek kami pandai memasak.
@@ -24,7 +24,7 @@ El coche de mi tío es rojo. | Mobil paman saya berwarna merah.`,
     {
       unit: "makan",
       title: "Kata ganti objek: lo, la, los, las",
-      body: "Untuk menggantikan benda yang sudah disebut, Spanyol memakai lo, la, los, las sesuai gender dan jumlah benda itu, mirip -nya dalam bahasa Indonesia. Kata ganti ini diletakkan sebelum kata kerja yang dikonjugasi (Lo quiero), tetapi ditempel di belakang infinitif (Voy a pedirlo). Jebakan umum: memakai lo untuk semua benda, padahal la sopa diganti dengan la.",
+      body: "Untuk menggantikan benda yang sudah disebut, bahasa Spanyol pakai lo, la, los, las sesuai gender dan jumlah benda itu, mirip -nya dalam bahasa Indonesia. Kata ganti ini ditaruh sebelum kata kerja yang dikonjugasi (Lo quiero), tapi ditempel di belakang infinitif (Voy a pedirlo). Jangan pakai lo untuk semua benda: la sopa diganti dengan la.",
       examples: `
 ¿El café? Lo tomo sin azúcar. | Kopinya? Saya minum tanpa gula.
 Las patatas están muy ricas. ¿Quieres probarlas? | Kentangnya enak sekali. Kamu mau mencobanya?
@@ -33,7 +33,7 @@ Las patatas están muy ricas. ¿Quieres probarlas? | Kentangnya enak sekali. Kam
     {
       unit: "waktu",
       title: "Jam dan hari: es la una, son las tres",
-      body: "Jam disebut dengan ser + artikel feminin: es la una (tunggal), tetapi son las dos, son las tres (jamak). Pada jam tertentu memakai a las: a las cinco. Hari memakai artikel el tanpa preposisi: el lunes berarti pada hari Senin, los lunes berarti setiap Senin. Jebakan umum: menerjemahkan pada menjadi en (en lunes) atau melupakan artikel.",
+      body: "Jam disebut dengan ser + artikel feminin: es la una (tunggal), tapi son las dos, son las tres (jamak). Untuk 'pada jam sekian', pakai a las: a las cinco. Hari pakai artikel el tanpa preposisi: el lunes artinya pada hari Senin, los lunes artinya setiap Senin. Yang sering salah: 'pada' diterjemahkan jadi en (en lunes), atau artikelnya terlupa.",
       examples: `
 Son las ocho y media. | Sekarang jam setengah sembilan.
 La clase empieza a las diez. | Kelasnya mulai jam sepuluh.
@@ -42,7 +42,7 @@ El sábado voy al cine. | Hari Sabtu saya pergi ke bioskop.`,
     {
       unit: "arah",
       title: "Hay dan está: ada dan letak",
-      body: "Hay (ada) menyatakan keberadaan sesuatu yang belum tentu, biasanya dengan un, una, atau angka: Hay un banco aquí. Untuk letak benda tertentu yang sudah diketahui, dengan el, la, atau nama tempat, pakai estar: El banco está aquí. Jebakan umum: hay tidak pernah berubah bentuk, juga untuk benda jamak (hay dos farmacias).",
+      body: "Hay (ada) menyatakan keberadaan sesuatu yang belum tentu, biasanya dengan un, una, atau angka: Hay un banco aquí. Untuk letak benda tertentu yang sudah diketahui, dengan el, la, atau nama tempat, pakai estar: El banco está aquí. Ingat, hay tidak pernah berubah bentuk, termasuk untuk benda jamak (hay dos farmacias).",
       examples: `
 ¿Hay una farmacia cerca? | Apakah ada apotek di dekat sini?
 La estación está a la derecha. | Stasiunnya ada di sebelah kanan.
@@ -51,7 +51,7 @@ En esta calle hay tres restaurantes. | Di jalan ini ada tiga restoran.`,
     {
       unit: "belanja",
       title: "Kata tunjuk: este, ese, aquel dan ¿cuánto cuesta?",
-      body: "Kata tunjuk ikut gender dan jumlah benda: este libro, esta camisa, estos zapatos, estas gafas. Spanyol punya tiga jarak: este (dekat saya), ese (dekat lawan bicara), dan aquel (jauh dari keduanya). Saat menanyakan harga, kata kerjanya ikut jumlah barang: ¿Cuánto cuesta? untuk satu, ¿Cuánto cuestan? untuk banyak. Jebakan umum: lupa mengubah kata tunjuk ke bentuk feminin atau jamak.",
+      body: "Kata tunjuk ikut gender dan jumlah benda: este libro, esta camisa, estos zapatos, estas gafas. Bahasa Spanyol punya tiga jarak: este (dekat saya), ese (dekat lawan bicara), dan aquel (jauh dari keduanya). Saat menanyakan harga, kata kerjanya ikut jumlah barang: ¿Cuánto cuesta? untuk satu, ¿Cuánto cuestan? untuk banyak. Jangan lupa mengubah kata tunjuk ke bentuk feminin atau jamak.",
       examples: `
 ¿Cuánto cuesta esta camiseta? | Berapa harga kaus ini?
 Esos zapatos son muy bonitos. | Sepatu itu bagus sekali.
@@ -60,7 +60,7 @@ Quiero aquel bolso negro. | Saya mau tas hitam yang di sana itu.`,
     {
       unit: "kegiatan",
       title: "Kata kerja refleksif: me levanto, te duchas",
-      body: "Banyak kegiatan harian memakai kata kerja refleksif, ditandai -se pada infinitif: levantarse (bangun), ducharse (mandi), acostarse (tidur). Kata ganti me, te, se, nos, os, se diletakkan sebelum kata kerja dan harus sesuai subjek: me levanto, te duchas, se acuesta. Jebakan umum: kata ganti refleksif dilupakan karena bahasa Indonesia tidak memakainya, atau se dipakai untuk semua orang.",
+      body: "Banyak kegiatan harian pakai kata kerja refleksif, ditandai -se pada infinitif: levantarse (bangun), ducharse (mandi), acostarse (tidur). Kata ganti me, te, se, nos, os, se ditaruh sebelum kata kerja dan harus sesuai subjek: me levanto, te duchas, se acuesta. Karena bahasa Indonesia tidak memakainya, kata ganti ini gampang terlupa, atau se dipakai untuk semua orang.",
       examples: `
 Me levanto a las seis. | Saya bangun jam enam.
 Mi padre se afeita por la mañana. | Ayah saya bercukur pada pagi hari.
@@ -69,7 +69,7 @@ Mi padre se afeita por la mañana. | Ayah saya bercukur pada pagi hari.
     {
       unit: "hobi",
       title: "Gustar: me gusta, me gustan",
-      body: "Gustar bekerja terbalik: hal yang disukai menjadi subjek, dan orang yang menyukai ditandai dengan me, te, le, nos, os, les. Karena itu kata kerjanya ikut hal yang disukai: me gusta el fútbol, me gustan los libros. Untuk kegiatan, pakai gusta + infinitif: me gusta nadar. Jebakan umum: menerjemahkan saya suka menjadi yo gusto.",
+      body: "Gustar bekerja terbalik: hal yang disukai jadi subjek, dan orang yang menyukai ditandai dengan me, te, le, nos, os, les. Makanya kata kerjanya ikut hal yang disukai: me gusta el fútbol, me gustan los libros. Untuk kegiatan, pakai gusta + infinitif: me gusta nadar. Jadi 'saya suka' tidak bisa diterjemahkan menjadi yo gusto.",
       examples: `
 Me gusta mucho bailar. | Saya sangat suka menari.
 ¿Te gustan las películas de terror? | Kamu suka film horor?

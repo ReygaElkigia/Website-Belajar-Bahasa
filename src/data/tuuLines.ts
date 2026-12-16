@@ -24,7 +24,7 @@ export const LANG: Record<string, { name: string; hello: string; tts: string; by
     tts: "ja-JP",
     bye: "またね！",
     facts: [
-      "Bahasa Jepang memakai tiga aksara sekaligus: hiragana, katakana, dan kanji.",
+      "Bahasa Jepang pakai tiga aksara sekaligus: hiragana, katakana, dan kanji.",
       "Kata パン (pan, roti) dalam bahasa Jepang berasal dari bahasa Portugis, pão.",
     ],
   },
@@ -54,7 +54,7 @@ export const LANG: Record<string, { name: string; hello: string; tts: string; by
     tts: "ar-SA",
     bye: "مع السلامة!",
     facts: [
-      "Tulisan Arab dibaca dari kanan ke kiri, tetapi angka ditulis dari kiri ke kanan.",
+      "Tulisan Arab dibaca dari kanan ke kiri, tapi angka ditulis dari kiri ke kanan.",
       "Kitab, waktu, dan kursi adalah sebagian kata Indonesia yang berasal dari bahasa Arab.",
     ],
   },
@@ -95,7 +95,7 @@ export const LANG: Record<string, { name: string; hello: string; tts: string; by
     bye: "Пока!",
     facts: [
       "Aksara Kiril dinamai dari Santo Kirilus, misionaris abad ke-9.",
-      "Bahasa Rusia tidak memakai kata adalah di masa kini: Я студент berarti Saya mahasiswa.",
+      "Bahasa Rusia tidak pakai kata adalah di masa kini: Я студент berarti Saya mahasiswa.",
     ],
   },
   italia: {
@@ -114,7 +114,7 @@ export const LANG: Record<string, { name: string; hello: string; tts: string; by
     tts: "th-TH",
     bye: "แล้วพบกันใหม่!",
     facts: [
-      "Bahasa Thai punya lima nada dan tidak memakai spasi di antara kata.",
+      "Bahasa Thai punya lima nada dan tidak pakai spasi di antara kata.",
       "Aksara Thai berakar dari aksara Pallawa, sama seperti aksara Kawi di Nusantara.",
     ],
   },
@@ -147,9 +147,9 @@ export function timeSlot(h = new Date().getHours()): keyof typeof TIME_GREET {
 }
 
 export const INTRO = [
-  "Halo! Aku Ikana, pelayan kecil dari laut yang akan menemanimu belajar di setiap halaman.",
-  "Aku bereaksi saat kamu menjawab kuis, mendengarkan, membaca, atau menonton. Ketuk aku kapan saja untuk tips.",
-  "Kalau aku terlalu cerewet, buka menu di sampingku untuk mode tenang, pindah sisi, atau menyembunyikanku. Aku tidak akan tersinggung!",
+  "Halo! Aku Ikana, pelayan kecil dari laut. Aku bakal menemanimu belajar di tiap halaman.",
+  "Tiap kali kamu jawab kuis, mendengarkan, membaca, atau menonton, aku ikut bereaksi. Butuh tips? Ketuk aku kapan saja.",
+  "Kalau aku terlalu cerewet, buka menu di sampingku. Aku bisa dibuat diam, dipindah ke sisi lain, atau disembunyikan. Aku tidak akan tersinggung!",
 ];
 
 export const WELCOME_BACK = {
@@ -160,9 +160,9 @@ export const WELCOME_BACK = {
 
 export const ROUTE = {
   home: ["Mau belajar bahasa apa hari ini? Setiap bahasa punya dunianya sendiri."],
-  bahasaIndex: ["Dua belas dunia, dua belas bahasa. Pilih yang paling bikin penasaran!", "Bingung memilih? Mulai dari yang tantangannya ringan dulu juga bagus."],
+  bahasaIndex: ["Dua belas dunia, dua belas bahasa. Pilih yang paling bikin penasaran!", "Bingung pilih yang mana? Mulai dari yang paling ringan dulu juga boleh."],
   lang: ["{hello} Selamat datang di dunia {theme}!", "{hello} Ini dunia {theme}. Siap belajar bahasa {name}?"],
-  unit: ["Unit {unit}. Dengarkan setiap kata, ucapkan keras-keras, lalu tutup dengan kuis.", "Unit {unit}! Coba tebak arti kata sebelum melihat terjemahannya."],
+  unit: ["Unit {unit}. Dengarkan tiap kata dan ucapkan keras-keras. Kuisnya belakangan.", "Unit {unit}! Coba tebak arti kata sebelum melihat terjemahannya."],
   kanji: [
     "Ketuk kanji untuk melihat urutan goresannya. Coba tiru di udara dengan jarimu!",
     "Sepuluh soal sehari sudah cukup. Kanji yang benar dua kali kutandai hafal.",
@@ -178,11 +178,11 @@ export const ROUTE = {
   ujian: ["Fokus, ya. Aku akan menyemangati diam-diam dari sini."],
   kamus: ["Cari kata dalam bahasa apa pun. Aku bantu lihat!", "Kamus multibahasa! Ketik kata Indonesia atau kata asingnya."],
   kamusWord: ["Satu kata, dua belas bahasa. Mana yang paling mirip bahasa Indonesia?"],
-  latihan: ["Kartu hafalan! Jujur saja saat menilai diri sendiri, ya.", "Kartu yang sulit akan muncul lebih sering. Itu cara kerja otak kita."],
+  latihan: ["Kartu hafalan! Jujur saja saat menilai diri sendiri, ya.", "Kartu yang sulit bakal lebih sering muncul. Memang begitu cara otak kita mengingat."],
   video: ["Video pilihan! Berani tonton tanpa subtitle Indonesia?"],
   progres: ["Level {level}, runtunan {streak} hari. Aku bangga padamu!", "Lihat semua yang sudah kamu capai. Keren, kan?"],
-  kredit: ["Terima kasih untuk para perekam suara di Lingua Libre dan Wikimedia Commons. Suara mereka membuat belajar terasa nyata."],
-  offline: ["Internetnya sedang tidak ada. Halaman yang sudah disimpan tetap bisa dibuka, kok."],
+  kredit: ["Terima kasih untuk para perekam suara di Lingua Libre dan Wikimedia Commons. Berkat suara mereka, belajar jadi terasa nyata."],
+  offline: ["Internetnya lagi mati. Halaman yang sudah disimpan tetap bisa dibuka, kok."],
 };
 
 export const COMBO: Record<number, string[]> = {
@@ -208,7 +208,7 @@ export const FINISH = {
 export const CARD_MILESTONE = ["{n} kartu diulang! Ingatanmu makin kuat.", "Sudah {n} kartu. Istirahat sebentar juga boleh."];
 
 export const LISTEN_FIRST = ["Dengarkan, lalu tirukan dengan keras. Telinga dan mulut belajar bersama!"];
-export const SHADOW = ["Aku ikut menirukan juga! Satu, dua...", "Mode bayangan! Tiru nada dan iramanya, bukan hanya katanya."];
+export const SHADOW = ["Aku ikut menirukan juga! Satu, dua...", "Mode bayangan! Tiru nada dan iramanya juga, jangan cuma katanya."];
 
 export const IDLE = {
   bored: ["Hmm... sedang berpikir? Aku tunggu.", "Aku di sini kalau butuh teman."],
@@ -258,18 +258,18 @@ export const PETLOVE = [
 export const DRAG = { start: ["Wuih, aku terbang!"], drop: ["Di sini juga nyaman.", "Pemandangannya bagus dari sini!"] };
 
 export const TIPS = [
-  "Ucapkan setiap kata dengan keras. Membaca dalam hati jauh lebih mudah dilupakan.",
+  "Ucapkan tiap kata dengan keras. Kata yang cuma dibaca dalam hati lebih cepat lupa.",
   "Belajar sepuluh menit setiap hari lebih ampuh daripada dua jam seminggu sekali.",
-  "Ulangi kartu hafalan saat jatuh tempo. Jaraknya sudah diatur agar pas dengan cara otak mengingat.",
+  "Ulangi kartu hafalan saat jatuh tempo. Jaraknya sudah diatur supaya pas dengan cara otak mengingat.",
   "Buat kalimat sendiri dengan kata baru, misalnya tentang hari ini.",
-  "Tonton klip pendek berulang kali. Tontonan ketiga selalu terasa jauh lebih mudah.",
+  "Tonton klip pendek berulang kali. Biasanya di tontonan ketiga semuanya terasa jauh lebih mudah.",
   "Jangan takut salah ucap. Penutur asli lebih menghargai usaha daripada kesempurnaan.",
   "Tempel kata baru di benda sekitarmu: pintu, meja, kulkas.",
   "Belajar sebelum tidur membantu ingatan menempel saat kamu tidur.",
-  "Fokus pada frasa utuh, bukan hanya kata satu per satu.",
+  "Hafalkan frasa utuh, jangan cuma kata satu per satu.",
   "Rekam suaramu sendiri dan bandingkan dengan penutur asli.",
-  "Simpan bahasa favoritmu untuk offline, lalu belajar di perjalanan.",
-  "Target harian kecil yang konsisten mengalahkan target besar yang ditinggalkan.",
+  "Simpan bahasa favoritmu untuk offline, jadi kamu tetap bisa belajar di perjalanan.",
+  "Target harian kecil yang dijalani terus lebih ampuh daripada target besar yang akhirnya ditinggal.",
 ];
 
 export const THEME = {
@@ -290,14 +290,14 @@ export const GAME = {
   goal: ["Target harian tercapai! Hari ini kamu menang."],
   half: ["Setengah target hari ini sudah tercapai. Sedikit lagi!"],
   shield: ["Runtunan {streak} hari! Kamu dapat perisai runtunan. Kalau suatu hari lupa belajar, perisai ini yang menjaga."],
-  shieldUsed: ["Kemarin kamu tidak belajar, tapi tenang: perisai runtunan menyelamatkannya. Runtunanmu masih {streak} hari!"],
+  shieldUsed: ["Kemarin kamu tidak belajar, tapi tenang, perisai runtunan sudah menyelamatkannya. Runtunanmu masih {streak} hari!"],
   cert: ["Semua unit {level} bahasa {lang} selesai! Sertifikatmu sudah siap dicetak."],
 };
 
 export const NUDGE = {
-  due: ["{n} kata menunggu diulang. Lima menit saja cukup untuk menjaga ingatanmu."],
-  streak: ["Runtunanmu {n} hari dan hari ini belum belajar. Satu kuis kecil saja untuk menjaganya?"],
-  long: ["Sudah {m} menit belajar. Istirahatkan mata sebentar, minum air, lalu lanjut lagi."],
+  due: ["{n} kata menunggu diulang. Lima menit saja sudah cukup supaya tidak lupa."],
+  streak: ["Runtunanmu sudah {n} hari, tapi hari ini kamu belum belajar. Satu kuis kecil saja supaya tidak putus?"],
+  long: ["Sudah {m} menit belajar. Istirahatkan mata sebentar dan minum air dulu, baru lanjut."],
 };
 
 export const COPY = ["Mencatat? Kebiasaan yang bagus!"];

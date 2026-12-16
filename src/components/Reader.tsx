@@ -310,7 +310,7 @@ export function Reader({ reading, langSlug, tts, dir }: Props) {
                 ? firstPass
                   ? "Bacaan ini ditandai selesai."
                   : "Pemahamanmu bagus."
-                : "Baca sekali lagi kalimat yang ditunjuk, lalu coba lagi. Bacaan lulus dengan skor 70 ke atas."}
+                : "Baca lagi kalimat yang ditunjuk, lalu coba sekali lagi. Bacaan dianggap lulus kalau skormu 70 ke atas."}
               {firstPass && <span className="xp-chip">+{XP.reading} XP</span>}
             </MascotSays>
             <button type="button" className="btn btn-sm mt-4" onClick={retry}>

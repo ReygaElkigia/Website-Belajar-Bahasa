@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Ungkapan dengan avere: ho … anni",
-      body: "Umur dinyatakan dengan avere (punya), bukan essere: ho vent'anni, harfiahnya 'saya punya dua puluh tahun'. Lapar, haus, dingin, dan takut juga memakai avere + kata benda: ho fame, ho sete, ho freddo, ho paura. Jebakan umum pelajar Indonesia adalah menerjemahkan 'saya lapar' menjadi sono fame.",
+      body: "Umur dinyatakan dengan avere (punya), bukan essere: ho vent'anni, harfiahnya 'saya punya dua puluh tahun'. Lapar, haus, dingin, dan takut juga pakai avere + kata benda: ho fame, ho sete, ho freddo, ho paura. Jadi 'saya lapar' bukan sono fame, walaupun terasa wajar kalau diterjemahkan langsung.",
       examples: `
 Ho ventidue anni. | Umur saya dua puluh dua tahun.
 Quanti anni ha tua sorella? | Berapa umur saudara perempuanmu?
@@ -15,7 +15,7 @@ Abbiamo fame e sete. | Kami lapar dan haus.`,
     {
       unit: "keluarga",
       title: "Kata ganti milik: mio, mia, miei, mie",
-      body: "Kata ganti milik diletakkan sebelum kata benda dan biasanya didahului artikel: il mio libro, la mia casa. Bentuknya mengikuti gender dan jumlah benda yang dimiliki, bukan pemiliknya. Untuk anggota keluarga tunggal tanpa sifat tambahan, artikel dihilangkan (mia madre, tuo fratello), tetapi tetap dipakai untuk jamak (i miei genitori) dan untuk loro (la loro figlia).",
+      body: "Kata ganti milik ditaruh sebelum kata benda dan biasanya didahului artikel: il mio libro, la mia casa. Bentuknya mengikuti gender dan jumlah benda yang dimiliki, bukan pemiliknya. Untuk anggota keluarga tunggal tanpa sifat tambahan, artikelnya hilang (mia madre, tuo fratello), tapi tetap dipakai untuk jamak (i miei genitori) dan untuk loro (la loro figlia).",
       examples: `
 Mia madre è insegnante. | Ibu saya seorang guru.
 I miei fratelli abitano a Milano. | Saudara-saudara laki-laki saya tinggal di Milano.
@@ -24,7 +24,7 @@ Questa è la nostra casa. | Ini rumah kami.`,
     {
       unit: "makan",
       title: "Meminta dengan sopan: vorrei, posso avere",
-      body: "Saat memesan, pakai vorrei (saya ingin), bentuk sopan dari volere; voglio terdengar seperti menuntut. Kepada pelayan juga bisa bertanya Posso avere …? atau Mi porta …? dengan bentuk Lei. Setelah vorrei dan posso langsung kata benda atau infinitif, jadi vorrei di ordinare adalah kesalahan yang umum.",
+      body: "Saat memesan, pakai vorrei (saya ingin), bentuk sopan dari volere; voglio terdengar seperti menuntut. Ke pelayan, kamu juga bisa bertanya Posso avere …? atau Mi porta …? dengan bentuk Lei. Setelah vorrei dan posso langsung kata benda atau infinitif, jadi vorrei di ordinare itu salah.",
       examples: `
 Vorrei un cappuccino, per favore. | Saya mau satu cappuccino.
 Posso avere il menù? | Boleh saya minta menunya?
@@ -33,7 +33,7 @@ Ci porta il conto, per favore? | Tolong bawakan tagihannya untuk kami.`,
     {
       unit: "waktu",
       title: "Menyebut jam: è l'una, sono le tre",
-      body: "Jam disebut dengan artikel feminin jamak karena kata ore dihilangkan: sono le tre (pukul tiga). Pukul satu tunggal sehingga menjadi è l'una, begitu juga è mezzogiorno dan è mezzanotte tanpa artikel. Untuk 'pada pukul' pakai alle (a + le), tetapi all'una. Menit ditambah dengan e dan dikurangi dengan meno: le cinque meno un quarto (pukul lima kurang seperempat).",
+      body: "Jam disebut dengan artikel feminin jamak karena kata ore dihilangkan: sono le tre (pukul tiga). Pukul satu itu tunggal, jadi è l'una. Begitu juga è mezzogiorno dan è mezzanotte, tanpa artikel. Untuk 'pada pukul', pakai alle (a + le), tapi all'una. Menit ditambah dengan e dan dikurangi dengan meno: le cinque meno un quarto (pukul lima kurang seperempat).",
       examples: `
 Che ore sono? Sono le dieci e mezza. | Jam berapa? Pukul setengah sebelas.
 Il treno parte all'una. | Keretanya berangkat pukul satu.
@@ -42,7 +42,7 @@ Ci vediamo alle sette e un quarto. | Kita bertemu pukul tujuh lewat seperempat.`
     {
       unit: "arah",
       title: "Preposisi + artikel: al, nella, sul",
-      body: "Preposisi a, di, da, in, dan su melebur dengan artikel tertentu: a + il = al, in + la = nella, su + il = sul, in + lo = nello. Bahasa Indonesia cukup memakai 'di' atau 'ke', sedangkan bahasa Italia memilih preposisi dan artikel sekaligus. Jebakannya, nama kota dan beberapa tempat umum dipakai tanpa artikel: a Roma, in banca, in centro, a casa.",
+      body: "Preposisi a, di, da, in, dan su melebur dengan artikel tertentu: a + il = al, in + la = nella, su + il = sul, in + lo = nello. Bahasa Indonesia cukup pakai 'di' atau 'ke', sedangkan bahasa Italia memilih preposisi dan artikel sekaligus. Ada pengecualiannya. Nama kota dan beberapa tempat umum dipakai tanpa artikel: a Roma, in banca, in centro, a casa.",
       examples: `
 Le chiavi sono sul tavolo. | Kuncinya ada di atas meja.
 Vado alla stazione. | Saya pergi ke stasiun.
@@ -51,7 +51,7 @@ Il museo è vicino al parco. | Museumnya dekat taman.`,
     {
       unit: "belanja",
       title: "Questo, quello, dan quanto costa",
-      body: "questo (ini) dan quello (itu) berubah mengikuti gender dan jumlah: questa borsa, questi libri, quelle scarpe. Di depan kata benda, quello berubah seperti artikel: quel vestito, quello zaino, quell'orologio, quei pantaloni, quegli occhiali. Untuk harga, pakai Quanto costa? untuk satu barang dan Quanto costano? untuk barang jamak; memakai costa untuk barang jamak adalah kesalahan yang umum.",
+      body: "questo (ini) dan quello (itu) berubah mengikuti gender dan jumlah: questa borsa, questi libri, quelle scarpe. Di depan kata benda, quello berubah seperti artikel: quel vestito, quello zaino, quell'orologio, quei pantaloni, quegli occhiali. Untuk harga, pakai Quanto costa? kalau barangnya satu dan Quanto costano? kalau jamak. Banyak yang tetap pakai costa untuk barang jamak, padahal itu salah.",
       examples: `
 Quanto costa questa maglietta? | Berapa harga kaus ini?
 Quelle scarpe costano cinquanta euro. | Sepatu itu harganya lima puluh euro.
@@ -60,7 +60,7 @@ Prendo quel cappello. | Saya ambil topi itu.`,
     {
       unit: "kegiatan",
       title: "Kata kerja refleksif: mi alzo, ti lavi",
-      body: "Banyak kegiatan harian memakai kata kerja refleksif dengan kata ganti mi, ti, si, ci, vi, si di depan kata kerja: mi alzo (saya bangun), si chiama (namanya). Bahasa Indonesia tidak memakai 'diri' di sini, sehingga pelajar sering lupa kata gantinya. Kata ganti dan akhiran kata kerja harus sama-sama cocok dengan subjek: io mi alzo, noi ci alziamo.",
+      body: "Banyak kegiatan harian pakai kata kerja refleksif dengan kata ganti mi, ti, si, ci, vi, si di depan kata kerja: mi alzo (saya bangun), si chiama (namanya). Bahasa Indonesia tidak pakai 'diri' di sini, jadi kata ganti ini gampang terlupa. Kata ganti dan akhiran kata kerja harus sama-sama cocok dengan subjek: io mi alzo, noi ci alziamo.",
       examples: `
 Mi sveglio alle sette. | Saya bangun pukul tujuh.
 Come ti chiami? | Siapa namamu?
@@ -69,7 +69,7 @@ Ci vestiamo e usciamo. | Kami berpakaian lalu keluar.`,
     {
       unit: "hobi",
       title: "Mi piace dan mi piacciono",
-      body: "Untuk menyatakan suka, bahasa Italia membalik strukturnya: yang disukai menjadi subjek, sedangkan orang yang menyukai memakai mi, ti, gli, le, ci, vi. Pakai mi piace untuk kata benda tunggal atau infinitif dan mi piacciono untuk kata benda jamak. Kesalahan umum adalah io piace atau mi piace i film; yang benar mi piacciono i film.",
+      body: "Untuk menyatakan suka, bahasa Italia membalik strukturnya: yang disukai jadi subjek, sedangkan orang yang menyukai pakai mi, ti, gli, le, ci, vi. Pakai mi piace untuk kata benda tunggal atau infinitif, dan mi piacciono untuk kata benda jamak. Bentuk io piace dan mi piace i film sama-sama salah; yang benar mi piacciono i film.",
       examples: `
 Mi piace leggere. | Saya suka membaca.
 Ti piacciono gli sport? | Kamu suka olahraga?

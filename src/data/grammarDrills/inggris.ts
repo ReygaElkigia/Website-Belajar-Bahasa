@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "kenalan",
       title: "Kalimat tanya dan negatif dengan do/does",
-      body: "Bahasa Indonesia cukup menambah 'apakah' atau 'tidak'. Bahasa Inggris memakai do/does di depan subjek untuk bertanya dan don't/doesn't sebelum kata kerja untuk menyangkal. Setelah does dan doesn't, kata kerja kembali ke bentuk dasar: She doesn't like tea, bukan She doesn't likes tea.",
+      body: "Bahasa Indonesia cukup menambah 'apakah' atau 'tidak'. Bahasa Inggris pakai do/does di depan subjek untuk bertanya, dan don't/doesn't sebelum kata kerja untuk menyangkal. Setelah does dan doesn't, kata kerjanya kembali ke bentuk dasar: She doesn't like tea, bukan She doesn't likes tea.",
       examples: `
 Do you speak English? | Apakah kamu bisa berbahasa Inggris?
 Where do you live? | Kamu tinggal di mana?
@@ -15,7 +15,7 @@ He doesn't eat meat. | Dia tidak makan daging.`,
     {
       unit: "angka",
       title: "Bentuk jamak: -s, -es, dan tak beraturan",
-      body: "Bahasa Indonesia tidak mengubah kata benda setelah angka (dua buku). Bahasa Inggris wajib menambah -s atau -es bila jumlahnya lebih dari satu: two books, three boxes. Beberapa kata tak beraturan perlu dihafal, misalnya child → children, man → men, dan person → people.",
+      body: "Dalam bahasa Indonesia, kata benda setelah angka tidak berubah (dua buku). Bahasa Inggris wajib menambah -s atau -es kalau jumlahnya lebih dari satu: two books, three boxes. Ada juga kata tak beraturan yang perlu dihafal, misalnya child → children, man → men, dan person → people.",
       examples: `
 I have two brothers. | Saya punya dua saudara laki-laki.
 She bought three boxes. | Dia membeli tiga kotak.
@@ -24,7 +24,7 @@ They have four children. | Mereka punya empat anak.`,
     {
       unit: "keluarga",
       title: "Kepemilikan: my, his, her, dan 's",
-      body: "Dalam bahasa Indonesia pemilik ditaruh di belakang (buku saya), sedangkan dalam bahasa Inggris di depan (my book). Untuk nama atau orang, tambahkan 's: Rina's mother berarti ibu Rina. Kata 'nya' tidak membedakan jenis kelamin, tetapi bahasa Inggris membedakan his (laki-laki) dan her (perempuan).",
+      body: "Dalam bahasa Indonesia pemilik ditaruh di belakang (buku saya), dalam bahasa Inggris di depan (my book). Untuk nama atau orang, tambahkan 's: Rina's mother artinya ibu Rina. Satu lagi, 'nya' tidak membedakan jenis kelamin, tapi bahasa Inggris membedakan his (laki-laki) dan her (perempuan).",
       examples: `
 This is my brother. | Ini kakak laki-laki saya.
 Andi's wife is a doctor. | Istri Andi seorang dokter.
@@ -33,7 +33,7 @@ She loves her father. | Dia menyayangi ayahnya.`,
     {
       unit: "makan",
       title: "Benda tak terhitung: some, any, much, many",
-      body: "Bahasa Inggris membedakan benda yang bisa dihitung (apple, egg) dan yang tidak (water, rice, milk). Benda tak terhitung tidak memakai a/an dan tidak diberi -s, jadi a rice dan rices keliru. Pakai many untuk benda terhitung dan much untuk benda tak terhitung; some untuk kalimat positif dan any untuk kalimat negatif atau pertanyaan.",
+      body: "Bahasa Inggris membedakan benda yang bisa dihitung (apple, egg) dan yang tidak (water, rice, milk). Benda tak terhitung tidak pakai a/an dan tidak diberi -s, jadi a rice dan rices itu keliru. Many untuk benda terhitung, much untuk yang tak terhitung. Some untuk kalimat positif, any untuk kalimat negatif atau pertanyaan.",
       examples: `
 I'd like some water, please. | Saya mau air, ya.
 We don't have any milk. | Kami tidak punya susu.
@@ -42,7 +42,7 @@ How many eggs do you need? | Kamu butuh berapa butir telur?`,
     {
       unit: "waktu",
       title: "Preposisi waktu: at, on, in",
-      body: "Bahasa Indonesia memakai 'pada' untuk hampir semua waktu, sedangkan bahasa Inggris membedakan tiga kata. At untuk jam (at 7 o'clock), on untuk hari dan tanggal (on Monday), in untuk bulan, tahun, dan bagian hari (in July, in the morning). Jebakannya: in the evening, tetapi at night.",
+      body: "Bahasa Indonesia pakai 'pada' untuk hampir semua waktu, sedangkan bahasa Inggris punya tiga kata. At untuk jam (at 7 o'clock), on untuk hari dan tanggal (on Monday), in untuk bulan, tahun, dan bagian hari (in July, in the morning). Ada satu pengecualian yang sering terlupa: in the evening, tapi at night.",
       examples: `
 The class starts at nine o'clock. | Kelasnya mulai jam sembilan.
 I don't work on Sunday. | Saya tidak bekerja pada hari Minggu.
@@ -51,7 +51,7 @@ My birthday is in May. | Ulang tahun saya bulan Mei.`,
     {
       unit: "arah",
       title: "There is dan there are",
-      body: "Untuk menyatakan 'ada' suatu benda di suatu tempat, bahasa Inggris memakai there is (tunggal) dan there are (jamak), bukan have. Kalimat seperti In the park have a café adalah terjemahan kata per kata yang keliru. Untuk bertanya, tukar urutannya: Is there …? dan Are there …?",
+      body: "Untuk bilang 'ada' benda di suatu tempat, bahasa Inggris pakai there is (tunggal) dan there are (jamak), bukan have. In the park have a café itu terjemahan kata per kata yang keliru. Untuk bertanya, tukar saja urutannya: Is there …? dan Are there …?",
       examples: `
 There is a bank near the station. | Ada bank di dekat stasiun.
 There are two hotels on this street. | Ada dua hotel di jalan ini.
@@ -60,7 +60,7 @@ Is there a pharmacy around here? | Apakah ada apotek di sekitar sini?`,
     {
       unit: "kegiatan",
       title: "Present continuous: am/is/are + -ing",
-      body: "Untuk kegiatan yang sedang berlangsung, bahasa Indonesia cukup menambah 'sedang', sedangkan bahasa Inggris memakai am/is/are + kata kerja -ing. Untuk kebiasaan, tetap pakai present simple (I work every day). Kesalahan yang umum adalah menghilangkan to be (I working) atau memakai bentuk dasar (I am work).",
+      body: "Untuk kegiatan yang sedang berlangsung, bahasa Indonesia cukup menambah 'sedang', sedangkan bahasa Inggris pakai am/is/are + kata kerja -ing. Untuk kebiasaan, tetap pakai present simple (I work every day). Hati-hati jangan sampai to be-nya hilang (I working) atau kata kerjanya tetap bentuk dasar (I am work).",
       examples: `
 I am cooking dinner now. | Saya sedang memasak makan malam.
 She is talking on the phone. | Dia sedang menelepon.
@@ -69,7 +69,7 @@ They aren't working today. | Mereka tidak bekerja hari ini.`,
     {
       unit: "hobi",
       title: "Suka dan ingin: like -ing, want to, would like",
-      body: "Setelah like, love, dan enjoy, kata kerja kedua biasanya memakai -ing (I like swimming). Setelah want dan would like, kata kerja kedua memakai to + bentuk dasar (I want to swim). Kesalahan yang umum adalah menempelkan dua kata kerja langsung seperti bahasa Indonesia: I like swim, I want go.",
+      body: "Setelah like, love, dan enjoy, kata kerja kedua biasanya pakai -ing (I like swimming). Setelah want dan would like, kata kerja kedua pakai to + bentuk dasar (I want to swim). Banyak pelajar menempelkan dua kata kerja langsung seperti di bahasa Indonesia: I like swim, I want go. Dua-duanya salah.",
       examples: `
 I like cooking. | Saya suka memasak.
 We want to visit Lombok. | Kami ingin berkunjung ke Lombok.

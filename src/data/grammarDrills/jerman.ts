@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "keluarga",
       title: "Kata ganti milik: mein, dein, sein, ihr",
-      body: "Kata ganti milik diletakkan di depan kata benda dan berakhiran seperti ein: mein Vater, meine Mutter, mein Kind. Berbeda dengan -nya dalam bahasa Indonesia, pemiliknya menentukan katanya: sein untuk milik laki-laki, ihr untuk milik perempuan. Jebakan umum: lupa menambah -e untuk kata benda feminin dan jamak, misalnya meine Eltern.",
+      body: "Kata ganti milik ditaruh di depan kata benda dan akhirannya seperti ein: mein Vater, meine Mutter, mein Kind. Beda dengan -nya dalam bahasa Indonesia, pemiliknya menentukan katanya: sein untuk milik laki-laki, ihr untuk milik perempuan. Jangan lupa -e untuk kata benda feminin dan jamak, misalnya meine Eltern.",
       examples: `
 Das ist meine Schwester. | Ini saudara perempuan saya.
 Wie heißt dein Bruder? | Siapa nama saudara laki-lakimu?
@@ -15,7 +15,7 @@ Lisa und ihr Mann wohnen in Köln. | Lisa dan suaminya tinggal di Köln.`,
     {
       unit: "makan",
       title: "Akusatif: einen dan den untuk objek",
-      body: "Kata benda yang menjadi objek langsung memakai kasus akusatif. Hanya artikel maskulin yang berubah: der menjadi den, ein menjadi einen; artikel feminin, netral, dan jamak tetap. Bahasa Indonesia tidak mengubah kata apa pun untuk objek, jadi jebakan umumnya adalah berkata Ich möchte ein Kaffee.",
+      body: "Kata benda yang jadi objek langsung pakai kasus akusatif. Cuma artikel maskulin yang berubah: der menjadi den, ein menjadi einen. Artikel feminin, netral, dan jamak tetap. Karena bahasa Indonesia tidak mengubah apa pun untuk objek, banyak pelajar berkata Ich möchte ein Kaffee.",
       examples: `
 Ich möchte einen Tee, bitte. | Saya mau teh, tolong.
 Wir nehmen den Fisch und die Suppe. | Kami pesan ikan dan supnya.
@@ -24,7 +24,7 @@ Hast du einen Löffel? | Apakah kamu punya sendok?`,
     {
       unit: "waktu",
       title: "Keterangan waktu: um, am, im",
-      body: "Untuk jam dipakai um (um acht Uhr), untuk hari dan bagian hari dipakai am (am Montag, am Abend), untuk bulan dan musim dipakai im (im Mai, im Sommer). Bahasa Indonesia cukup memakai pada, atau bahkan tanpa kata depan. Jebakan umum: menerjemahkan pada hari Senin menjadi in Montag, padahal yang benar am Montag.",
+      body: "Untuk jam dipakai um (um acht Uhr), untuk hari dan bagian hari am (am Montag, am Abend), untuk bulan dan musim im (im Mai, im Sommer). Bahasa Indonesia cukup pakai 'pada', atau malah tanpa kata depan. Hati-hati, 'pada hari Senin' bukan in Montag, tapi am Montag.",
       examples: `
 Der Kurs beginnt um neun Uhr. | Kursusnya mulai pukul sembilan.
 Am Samstag habe ich frei. | Hari Sabtu saya libur.
@@ -33,7 +33,7 @@ Im Juli fahren wir nach Bali. | Pada bulan Juli kami pergi ke Bali.`,
     {
       unit: "arah",
       title: "Imperatif untuk Sie dan du",
-      body: "Perintah sopan memakai infinitif di depan lalu Sie: Gehen Sie geradeaus! Untuk du, pakai batang kata kerja tanpa du dan tanpa akhiran -st: Geh!, Warte!; kata kerja yang berubah e menjadi i juga berubah di sini: nimm, lies. Jebakan umum: menghilangkan Sie seperti dalam bahasa Indonesia, misalnya Gehen geradeaus!",
+      body: "Perintah sopan pakai infinitif di depan lalu Sie: Gehen Sie geradeaus! Untuk du, pakai batang kata kerja tanpa du dan tanpa akhiran -st: Geh!, Warte! Kata kerja yang berubah e menjadi i juga berubah di sini: nimm, lies. Sie tidak boleh dihilangkan seperti dalam bahasa Indonesia, jadi Gehen geradeaus! itu salah.",
       examples: `
 Gehen Sie geradeaus und dann links. | Jalan lurus, lalu belok kiri.
 Nehmen Sie die zweite Straße rechts. | Ambil jalan kedua di sebelah kanan.
@@ -42,7 +42,7 @@ Geh über die Brücke! | Seberangi jembatannya!`,
     {
       unit: "transportasi",
       title: "Datif setelah mit, zu, nach, bei",
-      body: "Preposisi mit, zu, nach, bei, von, dan aus selalu diikuti kasus datif: der dan das menjadi dem, die menjadi der. Bentuk singkat sangat sering dipakai: zu dem menjadi zum, zu der menjadi zur. Jebakan umum: nach hanya untuk kota dan negara tanpa artikel (nach Berlin), sedangkan ke tempat seperti stasiun memakai zu (zum Bahnhof).",
+      body: "Preposisi mit, zu, nach, bei, von, dan aus selalu diikuti kasus datif: der dan das menjadi dem, die menjadi der. Bentuk singkatnya sering sekali dipakai: zu dem menjadi zum, zu der menjadi zur. Bedakan nach dan zu: nach cuma untuk kota dan negara tanpa artikel (nach Berlin), sedangkan ke tempat seperti stasiun pakai zu (zum Bahnhof).",
       examples: `
 Ich fahre mit dem Zug nach Hamburg. | Saya pergi ke Hamburg naik kereta.
 Wie komme ich zum Flughafen? | Bagaimana saya bisa ke bandara?
@@ -51,7 +51,7 @@ Sie fährt mit der U-Bahn zur Arbeit. | Dia (perempuan) naik kereta bawah tanah 
     {
       unit: "belanja",
       title: "Negasi: nicht dan kein",
-      body: "kein menyangkal kata benda tanpa artikel atau dengan ein, dan berakhiran seperti ein: kein Geld, keine Milch, keinen Hund. nicht menyangkal kata kerja, kata sifat, atau kata benda dengan artikel tertentu: Das ist nicht teuer. Pembagiannya berbeda dengan tidak dan bukan dalam bahasa Indonesia; jebakan umum adalah berkata Ich habe nicht Geld.",
+      body: "kein menyangkal kata benda tanpa artikel atau dengan ein, dan akhirannya seperti ein: kein Geld, keine Milch, keinen Hund. nicht menyangkal kata kerja, kata sifat, atau kata benda dengan artikel tertentu: Das ist nicht teuer. Pembagiannya tidak sama dengan 'tidak' dan 'bukan' dalam bahasa Indonesia, makanya sering muncul kalimat keliru seperti Ich habe nicht Geld.",
       examples: `
 Das ist nicht teuer. | Itu tidak mahal.
 Wir haben keine Tomaten mehr. | Kami tidak punya tomat lagi.
@@ -60,7 +60,7 @@ Ich brauche keine Tüte, danke. | Saya tidak perlu kantong, terima kasih.`,
     {
       unit: "kegiatan",
       title: "Kata kerja terpisah: aufstehen, einkaufen",
-      body: "Banyak kata kerja punya awalan yang terpisah: dalam kalimat biasa, awalannya pindah ke akhir kalimat (Ich stehe um sieben Uhr auf). Setelah kata kerja modal, kata kerja itu muncul utuh di akhir (Ich muss früh aufstehen). Jebakan umum: membiarkan awalan menempel seperti kata kerja Indonesia, misalnya Ich aufstehe um sieben.",
+      body: "Banyak kata kerja punya awalan yang terpisah. Dalam kalimat biasa, awalannya pindah ke akhir kalimat (Ich stehe um sieben Uhr auf). Setelah kata kerja modal, kata kerja itu muncul utuh di akhir (Ich muss früh aufstehen). Awalannya tidak menempel seperti kata kerja Indonesia, jadi Ich aufstehe um sieben itu salah.",
       examples: `
 Ich stehe jeden Tag um sechs Uhr auf. | Saya bangun setiap hari pukul enam.
 Nach der Arbeit kaufe ich ein. | Sepulang kerja saya berbelanja.
@@ -69,7 +69,7 @@ Der Unterricht fängt um acht an. | Pelajaran dimulai pukul delapan.`,
     {
       unit: "hobi",
       title: "Kata kerja modal: können, wollen, möchten",
-      body: "Kata kerja modal dikonjugasi di posisi kedua, sedangkan kata kerja utama berbentuk infinitif di akhir kalimat: Ich kann gut schwimmen. Bentuk ich dan er/sie sama dan tanpa akhiran: ich kann, er kann; ich will, sie will. Jebakan umum: ikut mengonjugasi kata kerja kedua, misalnya Ich kann spiele Gitarre.",
+      body: "Kata kerja modal dikonjugasi di posisi kedua, sedangkan kata kerja utama berbentuk infinitif di akhir kalimat: Ich kann gut schwimmen. Bentuk ich dan er/sie sama dan tanpa akhiran: ich kann, er kann; ich will, sie will. Kata kerja kedua tidak ikut dikonjugasi, jadi Ich kann spiele Gitarre itu keliru.",
       examples: `
 Ich kann ein bisschen Gitarre spielen. | Saya bisa sedikit bermain gitar.
 Willst du am Samstag Fußball spielen? | Kamu mau main sepak bola hari Sabtu?

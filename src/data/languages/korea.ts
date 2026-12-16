@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "한",
   speakers: 82,
   challenge: 4,
-  challengeNote: "Hangul bisa dikuasai dalam beberapa hari, tetapi tata bahasa dan tingkat kesopanannya butuh waktu.",
+  challengeNote: "Hangul bisa dikuasai dalam beberapa hari, tapi tata bahasa dan tingkat kesopanannya butuh waktu.",
   regions: "Korea Selatan, Korea Utara",
   about:
-    "Hangul dirancang pada abad ke-15 agar mudah dipelajari siapa saja: bentuk konsonannya meniru posisi mulut saat mengucapkannya. Setelah huruf terbaca, tantangannya ada di akhiran kata kerja yang berubah sesuai tingkat kesopanan.",
+    "Hangul dirancang pada abad ke-15 supaya gampang dipelajari siapa saja. Bentuk konsonannya meniru posisi mulut waktu mengucapkannya. Setelah hurufnya bisa kamu baca, tantangannya pindah ke akhiran kata kerja yang berubah sesuai tingkat kesopanan.",
   vocab: `
 halo | 안녕하세요 | annyeonghaseyo
 pagi | 좋은 아침이에요 | joeun achimieyo | sehari-hari tetap memakai 안녕하세요
@@ -1106,7 +1106,7 @@ pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun ime
   alphabet: {
     title: "Hangul",
     intro:
-      "Hangul terdiri dari 14 konsonan dan 10 vokal dasar yang disusun menjadi blok suku kata. Contohnya ㅎ + ㅏ + ㄴ menjadi 한 (han).",
+      "Hangul terdiri dari 14 konsonan dan 10 vokal dasar yang disusun jadi blok suku kata. Contohnya ㅎ + ㅏ + ㄴ jadi 한 (han).",
     sections: [
       {
         title: "Konsonan dasar",
@@ -1121,7 +1121,7 @@ pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun ime
       },
       {
         title: "Konsonan ganda",
-        note: "Diucapkan tegang, tanpa hembusan napas.",
+        note: "Diucapkan tegang, tanpa embusan napas.",
         cols: 5,
         items: "ㄲ=kk;ㄸ=tt;ㅃ=pp;ㅆ=ss;ㅉ=jj",
       },
@@ -1141,20 +1141,20 @@ pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun ime
   grammar: [
     {
       title: "Kata kerja di akhir kalimat",
-      body: "Bahasa Indonesia berurutan subjek, kata kerja, objek, tetapi bahasa Korea menaruh kata kerja paling akhir: subjek, objek, lalu kata kerja. Bayangkan 'saya nasi makan': 저는 밥을 먹어요. Keterangan tempat, waktu, dan kata tanya juga datang sebelum kata kerja, misalnya 식당에서 점심을 먹어요. Partikel di belakang kata sudah menunjukkan fungsinya. Jebakannya, terbawa urutan bahasa Indonesia lalu menulis 저는 먹어요 밥을.",
+      body: "Bahasa Indonesia berurutan subjek, kata kerja, objek, tapi bahasa Korea menaruh kata kerja paling akhir: subjek, objek, lalu kata kerja. Bayangkan 'saya nasi makan': 저는 밥을 먹어요. Keterangan tempat, waktu, dan kata tanya juga datang sebelum kata kerja, misalnya 식당에서 점심을 먹어요. Partikel di belakang kata sudah menunjukkan fungsinya. Jangan sampai terbawa urutan bahasa Indonesia lalu menulis 저는 먹어요 밥을.",
       examples: `
 저는 밥을 먹어요. | jeoneun bab-eul meogeoyo. | Saya makan nasi.`,
     },
     {
       title: "Partikel subjek, topik, dan objek",
-      body: "Bahasa Indonesia mengandalkan urutan kata, sedangkan bahasa Korea menempelkan partikel di belakang kata. 은/는 menandai topik, 이/가 menandai subjek, dan 을/를 menandai objek. Pilih bentuk pertama jika kata berakhir konsonan (사람은, 빵을) dan bentuk kedua jika berakhir vokal (저는, 커피를). Untuk menjawab 누가 (siapa), pakai 이/가. Jebakannya, memakai 을/를 untuk kata sifat seperti 좋아요, padahal kata sifat tidak punya objek: 날씨가 좋아요.",
+      body: "Bahasa Indonesia mengandalkan urutan kata, sedangkan bahasa Korea menempelkan partikel di belakang kata. 은/는 menandai topik, 이/가 menandai subjek, dan 을/를 menandai objek. Pilih bentuk pertama kalau katanya berakhir konsonan (사람은, 빵을) dan bentuk kedua kalau berakhir vokal (저는, 커피를). Untuk menjawab 누가 (siapa), pakai 이/가. Yang sering keliru: memakai 을/를 untuk kata sifat seperti 좋아요, padahal kata sifat tidak punya objek. Yang benar 날씨가 좋아요.",
       examples: `
 저는 학생이에요. | jeoneun haksaeng-ieyo. | Saya pelajar.
 커피를 마셔요. | keopi-reul masyeoyo. | (Saya) minum kopi.`,
     },
     {
       title: "Akhiran -요 untuk sopan sehari-hari",
-      body: "Bahasa Indonesia membedakan 'makasih' dan 'terima kasih' lewat pilihan kata, sedangkan bahasa Korea mengatur kesopanan lewat akhiran kalimat. Gaya akrab seperti 고마워 hanya untuk teman dekat, gaya -요 seperti 고마워요 aman untuk orang yang baru dikenal, dan gaya -ㅂ니다 seperti 감사합니다 lebih formal, misalnya di berita atau pidato. -요 ditempel pada bentuk -아/어: 맛있어요. Jebakannya, menempelkan -요 pada bentuk kamus, seperti 맛있다요.",
+      body: "Bahasa Indonesia membedakan 'makasih' dan 'terima kasih' lewat pilihan kata, sedangkan bahasa Korea mengatur kesopanan lewat akhiran kalimat. Gaya akrab seperti 고마워 cuma untuk teman dekat, gaya -요 seperti 고마워요 aman untuk orang yang baru dikenal, dan gaya -ㅂ니다 seperti 감사합니다 lebih formal, misalnya di berita atau pidato. -요 ditempel pada bentuk -아/어: 맛있어요. Jangan menempelkan -요 pada bentuk kamus, seperti 맛있다요.",
       examples: `
 고마워. | gomawo. | Makasih. (akrab)
 고마워요. | gomawoyo. | Terima kasih. (sopan)
@@ -1162,7 +1162,7 @@ pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun ime
     },
     {
       title: "Dua sistem angka",
-      body: "Bahasa Indonesia hanya punya satu deret angka, sedangkan bahasa Korea punya dua. Angka Sino-Korea (일, 이, 삼) dipakai untuk tanggal, bulan, uang, dan menit: 삼천 원. Angka asli (하나, 둘, 셋) dipakai untuk menghitung benda, umur, dan jam: 사과 두 개, 아홉 시. Di depan penggolong, 하나, 둘, 셋, 넷 berubah menjadi 한, 두, 세, 네. Jebakannya, mencampur keduanya saat menyebut waktu: pukul 2.30 adalah 두 시 삼십 분, bukan 두 시 서른 분.",
+      body: "Bahasa Indonesia cuma punya satu deret angka, sedangkan bahasa Korea punya dua. Angka Sino-Korea (일, 이, 삼) dipakai untuk tanggal, bulan, uang, dan menit: 삼천 원. Angka asli (하나, 둘, 셋) dipakai untuk menghitung benda, umur, dan jam: 사과 두 개, 아홉 시. Di depan penggolong, 하나, 둘, 셋, 넷 berubah jadi 한, 두, 세, 네. Waktu menyebut jam, keduanya sering tercampur: pukul 2.30 adalah 두 시 삼십 분, bukan 두 시 서른 분.",
       examples: `
 삼천 원 | samcheon won | tiga ribu won
 사과 두 개 | sagwa du gae | dua buah apel`,

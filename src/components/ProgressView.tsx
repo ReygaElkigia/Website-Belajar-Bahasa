@@ -172,7 +172,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
           ))}
         </div>
         <p className="small muted mt-3">
-          Setiap kotak adalah satu hari. Kotak biru berarti Anda menyelesaikan kuis atau kartu hafalan hari itu
+          Satu kotak itu satu hari. Kotak biru artinya hari itu kamu menyelesaikan kuis atau kartu hafalan
           {cells.some((c) => !c.on && c.frozen) ? "; kotak bergaris berarti hari itu diselamatkan perisai runtunan" : ""}.
         </p>
       </section>
@@ -190,12 +190,12 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
             Perisai runtunan: {p.shields} dari {MAX_SHIELDS}
           </h2>
           <p className="small muted">
-            Setiap {SHIELD_EVERY} hari runtunan, Anda mendapat satu perisai. Bila suatu hari Anda tidak sempat belajar, perisai
-            otomatis dipakai sehingga runtunan tidak putus.
+            Tiap {SHIELD_EVERY} hari runtunan, kamu dapat satu perisai. Kalau suatu hari kamu tidak sempat belajar, perisai
+            otomatis terpakai, jadi runtunanmu tidak putus.
           </p>
           <p className="small mt-2" style={{ fontWeight: 600 }}>
             {p.shields >= MAX_SHIELDS
-              ? "Perisai penuh. Pakai atau jaga runtunan Anda untuk mengisinya lagi nanti."
+              ? "Perisai sudah penuh. Kalau nanti ada yang terpakai, jaga runtunanmu untuk mengisinya lagi."
               : run === 0
                 ? `Belajar ${SHIELD_EVERY} hari berturut-turut untuk mendapat perisai pertama.`
                 : `${toShield} hari lagi menuju perisai berikutnya.`}
@@ -206,7 +206,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
       <section id="sertifikat">
         <h2 style={{ fontSize: 22, marginBottom: 6 }}>Sertifikat</h2>
         <p className="small muted" style={{ marginBottom: 18 }}>
-          Selesaikan semua unit dalam satu level (misalnya A1) untuk mendapat sertifikat penyelesaian yang bisa dicetak atau disimpan
+          Selesaikan semua unit di satu level (misalnya A1) dan kamu dapat sertifikat yang bisa dicetak atau disimpan
           sebagai PDF.
         </p>
         {certs.length > 0 && (
@@ -250,7 +250,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
         <h2 style={{ fontSize: 22, marginBottom: 16 }}>Per bahasa</h2>
         {active.length === 0 ? (
           <div className="empty">
-            <p>Belum ada progres. Selesaikan satu pelajaran, bacaan, latihan menulis atau kerja, atau sesi kartu hafalan, dan hasilnya muncul di sini.</p>
+            <p>Belum ada progres. Begitu kamu menyelesaikan satu pelajaran, bacaan, latihan menulis atau kerja, atau sesi kartu hafalan, hasilnya muncul di sini.</p>
             <Link className="btn btn-primary" href="/#bahasa">
               Pilih bahasa
             </Link>
@@ -336,10 +336,10 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
       <TuuSettingsPanel compact />
 
       <section className="panel">
-        <h3>Data Anda</h3>
+        <h3>Datamu</h3>
         <p className="small muted">
-          Progres disimpan di peramban perangkat ini saja, tanpa akun. Unduh cadangan secara berkala, lalu pulihkan file itu
-          bila berganti HP, berganti peramban, atau setelah data situs terhapus.
+          Progresmu cuma tersimpan di peramban perangkat ini, tanpa akun. Sesekali unduh cadangannya, lalu pulihkan file itu
+          kalau kamu ganti HP, ganti peramban, atau data situsnya terhapus.
         </p>
         <div className="mt-4">
           <BackupPanel />

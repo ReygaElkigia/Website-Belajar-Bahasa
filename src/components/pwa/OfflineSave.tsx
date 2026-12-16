@@ -32,7 +32,7 @@ export function OfflineSave({ slug, name }: { slug: string; name: string }) {
       setSaved(true);
       tuu({ type: "saved-offline", name });
     } catch {
-      setError("Gagal mengunduh. Periksa koneksi lalu coba lagi.");
+      setError("Gagal mengunduh. Cek koneksimu, lalu coba lagi.");
     } finally {
       setProgress(null);
     }

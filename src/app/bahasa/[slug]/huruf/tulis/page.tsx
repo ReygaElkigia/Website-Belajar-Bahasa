@@ -46,8 +46,8 @@ export default async function WritingScriptPage({ params }: { params: Promise<{ 
           </nav>
           <h1>Latihan menulis huruf</h1>
           <p className="lead">
-            Seperti buku latihan menulis: lihat urutan goresannya, jiplak huruf samar, lalu tulis sendiri dengan jari atau mouse. Lembar latihannya bisa
-            dicetak untuk ditulis dengan pensil.
+            Lihat dulu urutan goresannya, jiplak huruf yang samar, lalu tulis sendiri pakai jari atau mouse. Lebih suka pensil? Lembar
+            latihannya bisa kamu cetak.
           </p>
           <div className="btn-row">
             <Link className="btn btn-primary" href={`/bahasa/${l.slug}/huruf/buku/`}>

@@ -130,7 +130,7 @@ export function SentencePractice({
     if (finished && round?.length) tuu({ type: "finish", source: "quiz", score: Math.round((right / round.length) * 100) });
   }, [finished, round, right]);
 
-  if (error) return <p className="muted">Kalimat belum bisa dimuat. Periksa koneksi lalu muat ulang halaman.</p>;
+  if (error) return <p className="muted">Kalimat belum bisa dimuat. Cek koneksimu, lalu muat ulang halaman.</p>;
   if (!data) return <p className="muted" aria-live="polite">Memuat kalimat…</p>;
 
   const total = all.length;
@@ -164,7 +164,7 @@ export function SentencePractice({
           <li>
             <Volume2 size={20} aria-hidden />
             <span>
-              <strong>Dengar dan pilih arti.</strong> Kalimat diputar tanpa teks; pilih terjemahan yang tepat.
+              <strong>Dengar dan pilih arti.</strong> Kalimatnya diputar tanpa teks, lalu kamu pilih terjemahan yang tepat.
             </span>
           </li>
         </ul>

@@ -18,7 +18,7 @@ export function VoiceNotice({ tts, name }: { tts: string; name: string }) {
         <span className="voice-notice-more">
           {none
             ? "Coba Chrome, Edge, atau Safari versi terbaru."
-            : "Tombol dengar mungkin memakai suara lain atau diam. Tambahkan suara di pengaturan bahasa dan ucapan perangkat Anda."}
+            : "Tombol dengar bisa jadi pakai suara lain, atau diam saja. Tambahkan suaranya di pengaturan bahasa dan ucapan perangkatmu."}
         </span>
         <button type="button" className="voice-notice-toggle" aria-expanded={more} onClick={() => setMore((m) => !m)}>
           {more ? "Tutup" : "Detail"}

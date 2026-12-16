@@ -253,8 +253,8 @@ export function ClipStudio({ clip, langCode, tts, dir, expressions }: Props) {
           <div className="clip-tools" role="group" aria-label="Alat belajar">
             {failed ? (
               <p className="small muted">
-                Pemutar YouTube tidak dapat dimuat. Buka klip langsung di
-                YouTube.
+                Pemutar YouTube tidak bisa dimuat. Buka saja klipnya langsung
+                di YouTube.
               </p>
             ) : (
               <>
@@ -332,7 +332,7 @@ export function ClipStudio({ clip, langCode, tts, dir, expressions }: Props) {
                 {turn && (
                   <p className="shadow-hint small" aria-live="polite">
                     Giliranmu: tirukan bagian yang baru kamu dengar, lalu tekan
-                    Lanjut. Tekan Ulangi bila belum tertangkap.
+                    Lanjut. Kalau belum tertangkap, tekan Ulangi.
                   </p>
                 )}
               </>
@@ -365,7 +365,7 @@ export function ClipStudio({ clip, langCode, tts, dir, expressions }: Props) {
             ))}
           </ul>
           <p className="tiny muted">
-            Tidak semua ungkapan muncul di setiap klip. Daftar ini hanya untuk
+            Tidak semua ungkapan muncul di setiap klip. Daftar ini cuma untuk
             melatih telinga.
           </p>
         </details>

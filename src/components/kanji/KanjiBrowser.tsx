@@ -175,7 +175,7 @@ function KanjiSheet({ level, rows, pos, onMove, onClose }: { level: KanjiLevel; 
             {d.v && GRADE[d.v.g] ? ` · ${GRADE[d.v.g]}` : ""}
           </p>
           <h2 className="kj-meaning">{meaning.replaceAll(";", ",")}</h2>
-          {d.err && <p className="small muted">Rincian belum bisa dimuat. Periksa koneksi lalu buka lagi.</p>}
+          {d.err && <p className="small muted">Rincian belum bisa dimuat. Cek koneksimu, lalu buka lagi.</p>}
           {d.v && (
             <>
               <dl className="kj-reads">
@@ -407,7 +407,7 @@ function KanjiQuiz({ level, rows, onClose }: { level: KanjiLevel; rows: KanjiRow
             <p className="kj-quiz-score">
               {right}/{qs.length}
             </p>
-            <p>{right === qs.length ? "Sempurna! Kanji yang benar dua kali otomatis ditandai hafal." : "Kanji yang dijawab benar dua kali otomatis ditandai hafal. Yang salah akan muncul lagi."}</p>
+            <p>{right === qs.length ? "Sempurna! Kanji yang benar dua kali otomatis ditandai hafal." : "Kanji yang kamu jawab benar dua kali langsung ditandai hafal. Yang salah nanti muncul lagi."}</p>
             <div className="row">
               <button type="button" className="btn btn-primary" onClick={restart}>
                 Kuis lagi

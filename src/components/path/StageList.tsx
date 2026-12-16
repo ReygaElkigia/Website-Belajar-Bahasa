@@ -39,7 +39,7 @@ export function StageList({ slug, stages }: { slug: string; stages: StageCard[] 
               </span>
               <h2>{s.label}</h2>
               {s.label.includes(s.cefr) ? null : <span className="level-chip">{s.cefr}</span>}
-              {mounted && i === current ? <span className="stage-here small">Posisi Anda</span> : null}
+              {mounted && i === current ? <span className="stage-here small">Posisimu</span> : null}
             </span>
             <span className="small">{s.goal}</span>
             <span className="small muted">

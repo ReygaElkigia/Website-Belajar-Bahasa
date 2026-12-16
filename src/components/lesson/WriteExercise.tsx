@@ -149,7 +149,7 @@ export function WriteExercise({ ex, tts, dir, locked, setChecker }: ExProps<Extr
                   : g.score >= 85
                 ? ""
                 : g.order !== undefined && g.order < 0.6
-                  ? " Perhatikan urutan dan arah goresannya."
+                  ? " Cek lagi urutan dan arah goresannya."
                   : g.shape < 0.6
                     ? " Ikuti bentuk hurufnya lebih dekat."
                     : "";

@@ -178,7 +178,7 @@ export function Dictionary({ langs }: { langs: LangInfo[] }) {
           )}
           {q && loadError && (
             <p className="small muted" style={{ marginBottom: 12 }} aria-live="polite">
-              Sebagian kosakata belum bisa dimuat; hasil di bawah mungkin belum lengkap. Periksa koneksi lalu coba lagi.
+              Sebagian kosakata belum bisa dimuat, jadi hasil di bawah mungkin belum lengkap. Cek koneksimu lalu coba lagi.
             </p>
           )}
           {q && hits.length > 0 && (
@@ -358,13 +358,13 @@ function OnlineLookup({ initial }: { initial: string }) {
             <SpeakButton text={result.text} lang={result.to} />
           </div>
           <p className="tiny muted mt-3">
-            Hasil mesin dari MyMemory, belum diperiksa manusia. Periksa ulang sebelum dipakai untuk hal penting.
+            Ini hasil mesin dari MyMemory, belum dicek manusia. Cek lagi sebelum kamu pakai untuk hal penting.
           </p>
         </div>
       )}
       {state === "error" && (
         <p className="notice mt-4" role="alert">
-          Terjemahan online tidak dapat dihubungi. Periksa koneksi internet Anda, atau buka Google Terjemahan di bawah.
+          Terjemahan online sedang tidak bisa dihubungi. Cek koneksi internetmu, atau buka Google Terjemahan di bawah.
         </p>
       )}
 

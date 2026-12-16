@@ -43,8 +43,8 @@ export default async function LanguageExamsPage({ params }: { params: Promise<{ 
           </nav>
           <h1>Ujian bahasa {l.name}</h1>
           <p className="lead">
-            {list.length} ujian kemahiran dengan jenis soal yang meniru format aslinya. Info format diambil dari situs
-            penyelenggara resmi; soal latihannya ditulis tim Tutur.
+            {list.length} ujian kemahiran dengan jenis soal yang dibuat mirip ujian aslinya. Info formatnya kami ambil dari
+            situs resmi penyelenggara, sedangkan soal latihannya ditulis tim Tutur.
           </p>
         </div>
       </PageHero>

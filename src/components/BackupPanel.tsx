@@ -49,9 +49,9 @@ export function BackupPanel() {
       a.click();
       a.remove();
       window.setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-      setMsg({ ok: true, text: "Cadangan diunduh. Simpan filenya di tempat aman, misalnya Google Drive atau WhatsApp ke diri sendiri." });
+      setMsg({ ok: true, text: "Cadangan sudah diunduh. Simpan filenya di tempat aman, misalnya Google Drive, atau kirim lewat WhatsApp ke dirimu sendiri." });
     } catch {
-      setMsg({ ok: false, text: "Cadangan gagal dibuat di peramban ini." });
+      setMsg({ ok: false, text: "Peramban ini gagal membuat cadangan." });
     }
   };
 
@@ -79,7 +79,7 @@ export function BackupPanel() {
       Object.entries(pending.data).forEach(([k, v]) => localStorage.setItem(k, v));
       window.location.reload();
     } catch {
-      setMsg({ ok: false, text: "Pemulihan gagal: penyimpanan peramban penuh atau diblokir." });
+      setMsg({ ok: false, text: "Gagal memulihkan. Penyimpanan perambanmu penuh atau diblokir." });
     }
   };
 

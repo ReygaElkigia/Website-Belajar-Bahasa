@@ -228,7 +228,7 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
               </div>
             </dl>
             <ul className="cbt-rules">
-              <li>Waktu mulai berjalan saat Anda menekan Mulai ujian.</li>
+              <li>Waktu mulai berjalan begitu kamu menekan Mulai ujian.</li>
               <li>Jawaban tidak langsung dinilai. Hasil dan pembahasan muncul setelah bagian ini selesai.</li>
               <li>Soal yang sudah ditinggalkan tidak bisa dibuka lagi, seperti di ujian sungguhan.</li>
               <li>Saat waktu habis, soal yang belum dijawab dihitung salah.</li>
@@ -259,7 +259,7 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
               <strong>{pending ? "…" : `${pct}%`}</strong>
               <span>
                 {pending
-                  ? `Nilai ${pending} tugas di bawah dengan daftar kriteria untuk melihat skor akhir.`
+                  ? `Nilai sendiri ${pending} tugas di bawah pakai daftar kriteria, lalu skor akhirnya muncul.`
                   : [
                       scored.some((r) => r?.auto) &&
                         `${scored.filter((r) => r && r.auto && r.score >= 0.99).length} benar · ${
@@ -273,7 +273,7 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
               </span>
             </div>
             <p className="small muted">
-              Persentase latihan, bukan skor resmi: setiap penyelenggara memakai skala dan pembobotan sendiri.
+              Ini persentase latihan, bukan skor resmi. Tiap penyelenggara punya skala dan pembobotannya sendiri.
             </p>
 
             {scored.some((r) => r?.pending) && (
@@ -290,7 +290,7 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
                       </p>
                       {r.text && (
                         <p className="exam-answer" lang={tts} dir={dir}>
-                          <span className="tiny muted">Jawaban Anda</span>
+                          <span className="tiny muted">Jawabanmu</span>
                           <span style={{ whiteSpace: "pre-line" }}>{r.text}</span>
                         </p>
                       )}
@@ -398,7 +398,7 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
               {ask === "exit"
                 ? "Jawaban di bagian ini tidak akan disimpan."
                 : ask === "skip"
-                  ? "Bila lanjut, soal ini dihitung salah dan tidak bisa dibuka lagi."
+                  ? "Kalau lanjut, soal ini dihitung salah dan tidak bisa dibuka lagi."
                   : `Masih ada waktu ${clock(left)}. Setelah diakhiri, jawaban tidak bisa diubah.`}
             </p>
             <div className="cbt-ask-actions">

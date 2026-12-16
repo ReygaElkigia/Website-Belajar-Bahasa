@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "अ",
   speakers: 610,
   challenge: 3,
-  challengeNote: "Banyak kata serapan Sanskerta yang sama dengan bahasa Indonesia, tetapi urutan kata dan gender perlu dibiasakan.",
+  challengeNote: "Banyak kata serapan Sanskerta yang sama dengan bahasa Indonesia, tapi urutan kata dan gendernya perlu dibiasakan.",
   regions: "India, Nepal, Fiji, dan diaspora India di seluruh dunia",
   about:
-    "Bahasa ketiga terbesar di dunia. Penutur Indonesia punya keuntungan tersembunyi: kata seperti bhāshā (bahasa), guru, desh (desa, negeri), dan pustak (pustaka) berasal dari akar Sanskerta yang sama.",
+    "Bahasa ketiga terbesar di dunia. Sebagai penutur bahasa Indonesia, kamu punya keuntungan tersembunyi: kata seperti bhāshā (bahasa), guru, desh (desa, negeri), dan pustak (pustaka) berasal dari akar Sanskerta yang sama.",
   vocab: `
 halo | नमस्ते | namaste
 pagi | सुप्रभात | suprabhāt | sehari-hari cukup नमस्ते
@@ -1138,7 +1138,7 @@ pm4 | बिल ईमेल से भेजा जाएगा। | bil īmel 
   alphabet: {
     title: "Aksara Dewanagari",
     intro:
-      "Dewanagari ditulis dari kiri ke kanan dengan garis atas yang menyambung huruf-huruf dalam satu kata. Seperti aksara Jawa, setiap konsonan sudah membawa vokal 'a', dan tanda vokal (matra) mengubahnya.",
+      "Dewanagari ditulis dari kiri ke kanan, dengan garis atas yang menyambung huruf-huruf dalam satu kata. Mirip aksara Jawa, tiap konsonan sudah membawa vokal 'a', dan tanda vokal (matra) mengubahnya.",
     sections: [
       {
         title: "Vokal (swar)",
@@ -1147,7 +1147,7 @@ pm4 | बिल ईमेल से भेजा जाएगा। | bil īmel 
       },
       {
         title: "Konsonan (vyañjan)",
-        note: "Disusun menurut tempat pengucapan, dari tenggorokan ke bibir. Huruf ber-h diucapkan dengan hembusan napas.",
+        note: "Disusun menurut tempat pengucapan, dari tenggorokan ke bibir. Huruf ber-h diucapkan dengan embusan napas.",
         cols: 5,
         items:
           "क=ka;ख=kha;ग=ga;घ=gha;ङ=nga;च=ca|c seperti pada 'cari';छ=chha;ज=ja;झ=jha;ञ=nya;ट=ṭa|lidah melengkung;ठ=ṭha;ड=ḍa|lidah melengkung;ढ=ḍha;ण=ṇa;त=ta|lidah di gigi;थ=tha;द=da;ध=dha;न=na;प=pa;फ=pha;ब=ba;भ=bha;म=ma;य=ya;र=ra;ल=la;व=va;_;श=sha;ष=ṣha;स=sa;ह=ha;_",
@@ -1163,27 +1163,27 @@ pm4 | बिल ईमेल से भेजा जाएगा। | bil īmel 
   grammar: [
     {
       title: "Kata kerja di akhir kalimat",
-      body: "Bahasa Indonesia memakai urutan subjek, kata kerja, objek: saya makan nasi. Bahasa Hindi menaruh kata kerja di akhir, jadi urutannya subjek, objek, kata kerja: मैं चावल खाता हूँ (maiṃ chāval khātā hūṃ), harfiahnya 'saya nasi makan'. Kata kerja bantu yang berarti 'adalah' menutup kalimat dan ikut subjek: मैं हूँ, वह है, हम हैं. Jebakannya, menaruh objek setelah kata kerja seperti bahasa Indonesia, misalnya मैं पीता चाय हूँ.",
+      body: "Bahasa Indonesia pakai urutan subjek, kata kerja, objek: saya makan nasi. Bahasa Hindi menaruh kata kerja di akhir, jadi urutannya subjek, objek, kata kerja: मैं चावल खाता हूँ (maiṃ chāval khātā hūṃ), harfiahnya 'saya nasi makan'. Kata kerja bantu yang berarti 'adalah' menutup kalimat dan ikut subjeknya: मैं हूँ, वह है, हम हैं. Kesalahan yang sering muncul adalah menaruh objek setelah kata kerja seperti bahasa Indonesia, misalnya मैं पीता चाय हूँ.",
       examples: `
 मैं चावल खाता हूँ। | maiṃ chāval khātā hūṃ. | Saya makan nasi.`,
     },
     {
       title: "Postposisi, bukan preposisi",
-      body: "Dalam bahasa Indonesia, kata depan seperti 'di' dan 'dari' diletakkan sebelum kata benda. Bahasa Hindi membaliknya: kata ini diletakkan sesudah kata benda, sehingga disebut postposisi. घर में (ghar meṃ) berarti di rumah, harfiahnya 'rumah di', dan भारत से (Bhārat se) berarti dari India. Yang paling sering: में (di dalam), पर (di atas), से (dari), dan तक (sampai). Jebakannya, menaruh में sebelum kata benda seperti 'di' dalam bahasa Indonesia.",
+      body: "Dalam bahasa Indonesia, kata depan seperti 'di' dan 'dari' diletakkan sebelum kata benda. Bahasa Hindi membaliknya: kata ini diletakkan sesudah kata benda, makanya disebut postposisi. घर में (ghar meṃ) berarti di rumah, harfiahnya 'rumah di', dan भारत से (Bhārat se) berarti dari India. Yang paling sering dipakai: में (di dalam), पर (di atas), से (dari), dan तक (sampai). Jangan sampai terbawa kebiasaan lalu menaruh में di depan kata benda seperti 'di'.",
       examples: `
 घर में | ghar meṃ | di rumah (harfiah: rumah di)
 भारत से | Bhārat se | dari India`,
     },
     {
       title: "Gender memengaruhi kata kerja",
-      body: "Dalam bahasa Indonesia, 'saya makan' sama untuk pria dan wanita. Dalam bahasa Hindi, kata kerja ikut gender subjeknya. Untuk maskulin tunggal akhirannya -ā (राम जाता है), untuk feminin -ī (सीता बोलती है), dan untuk maskulin jamak -e (लड़के खेलते हैं). Dengan मैं, yang menentukan adalah jenis kelamin pembicara sendiri. Jebakannya, pelajar wanita meniru contoh untuk pria dan berkata मैं खाता हूँ, padahal seharusnya मैं खाती हूँ.",
+      body: "Dalam bahasa Indonesia, 'saya makan' sama untuk pria dan wanita. Dalam bahasa Hindi, kata kerja ikut gender subjeknya. Untuk maskulin tunggal akhirannya -ā (राम जाता है), untuk feminin -ī (सीता बोलती है), dan untuk maskulin jamak -e (लड़के खेलते हैं). Dengan मैं, yang menentukan adalah jenis kelamin pembicaranya sendiri. Pelajar wanita sering meniru contoh untuk pria dan berkata मैं खाता हूँ, padahal seharusnya मैं खाती हूँ.",
       examples: `
 मैं खाता हूँ। | maiṃ khātā hūṃ. | Saya makan. (pria)
 मैं खाती हूँ। | maiṃ khātī hūṃ. | Saya makan. (wanita)`,
     },
     {
       title: "Kata serapan yang sama",
-      body: "Bahasa Indonesia dan Hindi sama-sama menyerap banyak kata dari bahasa Sanskerta, jadi Anda sudah mengenal sebagian kosakata Hindi tanpa sadar. भाषा (bhāshā) berarti bahasa, गुरु (guru) berarti guru, पुस्तक (pustak) berarti buku, seperti 'pustaka', dan समुद्र (samudra) berarti laut. Manfaatkan kemiripan ini untuk menghafal lebih cepat. Jebakannya, arti kata serapan bisa bergeser: देश (desh) berarti negara, bukan desa.",
+      body: "Bahasa Indonesia dan Hindi sama-sama menyerap banyak kata dari bahasa Sanskerta, jadi tanpa sadar kamu sudah kenal sebagian kosakata Hindi. भाषा (bhāshā) berarti bahasa, गुरु (guru) berarti guru, पुस्तक (pustak) berarti buku, seperti 'pustaka', dan समुद्र (samudra) berarti laut. Kemiripan ini bisa mempercepat hafalanmu. Tapi hati-hati, arti kata serapan bisa bergeser: देश (desh) berarti negara, bukan desa.",
       examples: `
 भाषा | bhāshā | bahasa
 गुरु | guru | guru

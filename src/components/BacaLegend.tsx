@@ -8,8 +8,8 @@ export function BacaLegend({ slug, open = false, className }: { slug: string; op
     <details className={`baca-legend${className ? ` ${className}` : ""}`} open={open}>
       <summary>Cara membaca panduan ucapan</summary>
       <p className="tiny muted" style={{ margin: 0 }}>
-        Panduan &ldquo;baca&rdquo; ditulis dengan ejaan Indonesia agar mudah diucapkan. {l.accent} Tetap dengarkan suaranya
-        untuk bunyi yang tidak ada dalam bahasa Indonesia.
+        Panduan &ldquo;baca&rdquo; ditulis pakai ejaan Indonesia supaya gampang diucapkan. {l.accent} Untuk bunyi yang tidak ada
+        di bahasa Indonesia, tetap dengarkan suaranya.
       </p>
       <dl>
         {l.rules.map(([k, v]) => (

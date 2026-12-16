@@ -30,9 +30,9 @@ export default function MaoPage() {
           <div className="stack">
             <h1>Kenalan dengan Ikana</h1>
             <p className="lead">
-              Ikana adalah pelayan kecil dari laut, bertelinga sirip dan berekor ikan, yang menemanimu di setiap halaman. Ia memperhatikan apa yang kamu lakukan, ikut senang saat
-              jawabanmu benar, menyemangati saat salah, dan mengingatkan kartu yang perlu diulang. Di pojok layar ia bergerak sungguhan:
-              bernapas, berkedip, rambut dan telinga siripnya bergoyang, dan kepalanya menoleh mengikuti kursormu.
+              Ikana itu pelayan kecil dari laut, bertelinga sirip dan berekor ikan, yang menemanimu di setiap halaman. Ia ikut senang kalau
+              jawabanmu benar, menyemangati kalau salah, dan mengingatkan kartu yang perlu diulang. Di pojok layar ia benar-benar bergerak:
+              bernapas, berkedip, telinga siripnya bergoyang, dan kepalanya menoleh mengikuti kursormu.
             </p>
           </div>
           <MaoPortrait mood="happy" size={150} />
@@ -43,7 +43,7 @@ export default function MaoPage() {
         <div className="wrap">
           <div className="section-head">
             <h2>{FACES.length} ekspresi Ikana</h2>
-            <p className="muted">Ekspresi berganti perlahan sesuai yang sedang terjadi. Ini kapan masing-masing muncul.</p>
+            <p className="muted">Wajahnya berganti pelan-pelan mengikuti apa yang sedang terjadi. Begini kapan masing-masing muncul.</p>
           </div>
           <ul className="mood-grid">
             {FACES.map((m) => (
@@ -89,8 +89,8 @@ export default function MaoPage() {
             <h3 className="mt-6">Cara berinteraksi</h3>
             <ul className="tuu-list">
               <li>
-                <strong>Jangan colek Ikana!</strong> Ia tidak suka disentuh dan akan marah, apalagi kalau diketuk terus. Minta maaf, maka ia
-                memberi tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
+                <strong>Jangan colek Ikana!</strong> Ia tidak suka disentuh dan bisa marah, apalagi kalau diketuk terus. Kalau kamu minta maaf,
+                ia mau berbagi tips belajar atau fakta unik tentang bahasa yang sedang dibuka.
               </li>
               <li>
                 <strong>Elus pelan-pelan.</strong> Gerakkan kursor atau jari maju-mundur dengan pelan di atas kepala Ikana (atau pilih
@@ -103,7 +103,7 @@ export default function MaoPage() {
                 <strong>Tombol ⋯</strong> di samping Ikana membuka menu: tips halaman, mode tenang, pindah sisi, dan sembunyikan.
               </li>
               <li>
-                <strong>Hemat baterai.</strong> Jika perangkatmu memakai &ldquo;kurangi gerakan&rdquo; atau mode hemat data, Ikana tampil sebagai
+                <strong>Hemat baterai.</strong> Kalau perangkatmu memakai &ldquo;kurangi gerakan&rdquo; atau mode hemat data, Ikana tampil sebagai
                 gambar diam.
               </li>
             </ul>

@@ -142,8 +142,8 @@ export default async function LanguagePage({
             <div className="section-head">
               <h2>{units.length} unit</h2>
               <p className="muted">
-                Kerjakan berurutan. Setiap unit berisi sepuluh kata, beberapa
-                frasa, dan kuis penutup.
+                Kerjakan urut dari atas. Tiap unit berisi sepuluh kata, beberapa
+                frasa, dan kuis di akhir.
               </p>
             </div>
             <UnitList slug={l.slug} items={unitItems} />
@@ -241,7 +241,7 @@ export default async function LanguagePage({
           <div className="section-head">
             <h2>Tata bahasa</h2>
             <p className="muted">
-              {grammarTopicCount} topik dari A1 sampai C2, dijelaskan dengan contoh bersuara. Setiap topik punya latihan isian dan susun kalimat.
+              {grammarTopicCount} topik dari A1 sampai C2, dijelaskan dengan contoh bersuara. Tiap topik punya latihan isian dan susun kalimat.
             </p>
           </div>
           <ul className="grammar-overview">
@@ -271,8 +271,8 @@ export default async function LanguagePage({
             <div className="section-head">
               <h2>Video bahasa {l.name}</h2>
               <p className="muted">
-                Tonton setelah unit pertama atau kapan saja sebagai latihan
-                mendengar.
+                Cocok ditonton setelah unit pertama, atau kapan saja untuk
+                melatih pendengaran.
               </p>
             </div>
             <div className="video-grid">

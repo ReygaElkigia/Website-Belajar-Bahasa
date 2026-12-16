@@ -5,7 +5,7 @@ import { Onboarding } from "@/components/account/Onboarding";
 
 export const metadata: Metadata = {
   title: "Kenalan dulu",
-  description: "Beberapa pertanyaan singkat agar Tutur bisa menyesuaikan beranda dengan tujuan belajarmu.",
+  description: "Jawab beberapa pertanyaan singkat, biar beranda Tutur pas dengan tujuan belajarmu.",
   robots: { index: false, follow: false },
 };
 

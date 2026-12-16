@@ -5,7 +5,7 @@ import { PageHero } from "@/components/anime/Themed";
 
 export const metadata: Metadata = {
   title: "Progres saya",
-  description: "Runtunan hari belajar, unit yang selesai, dan kata yang sudah melekat.",
+  description: "Lihat runtunan hari belajarmu, unit yang sudah selesai, dan kata yang sudah kamu hafal.",
 };
 
 export default function ProgressPage() {
@@ -14,7 +14,7 @@ export default function ProgressPage() {
       <PageHero height={300} overlap={90}>
         <div className="stack">
           <h1>Progres saya</h1>
-          <p className="lead">Ringkasan belajar Anda di perangkat ini.</p>
+          <p className="lead">Catatan belajarmu di perangkat ini.</p>
         </div>
       </PageHero>
       <section className="section" style={{ paddingTop: 40 }}>

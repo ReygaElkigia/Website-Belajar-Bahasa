@@ -42,8 +42,8 @@ export default async function SentencePage({ params }: { params: Promise<{ slug:
           </nav>
           <h1>Latihan kalimat nyata</h1>
           <p className="lead">
-            Kalimat bahasa {l.name} yang ditulis penutur sungguhan di Tatoeba, dipilih sesuai kosakata setiap unit. Susun kepingan katanya,
-            atau dengarkan lalu tebak artinya.
+            Kalimat bahasa {l.name} di sini ditulis penutur sungguhan di Tatoeba dan dipilih sesuai kosakata tiap unit. Kamu bisa
+            menyusun kepingan katanya, atau mendengarkan dulu lalu menebak artinya.
           </p>
           <VoiceNotice tts={l.tts} name={l.name} />
         </div>
@@ -61,8 +61,8 @@ export default async function SentencePage({ params }: { params: Promise<{ slug:
             <a href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noreferrer">
               CC BY 2.0 FR
             </a>
-            ). Sebagian terjemahan disambungkan lewat kalimat bahasa Inggris; setiap kalimat bisa dibuka di Tatoeba untuk melihat sumber dan
-            penulisnya.
+            ). Sebagian terjemahan didapat lewat perantara kalimat bahasa Inggris. Mau tahu sumber dan penulisnya? Buka kalimatnya di
+            Tatoeba.
           </p>
         </div>
       </section>

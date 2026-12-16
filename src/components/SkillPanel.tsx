@@ -176,7 +176,7 @@ export function SkillPanel({ p, langs, main }: { p: ProgressState; langs: SkillL
               </li>
             </ul>
           ) : (
-            <p className="small muted">Jawab soal di Jalur, kartu hafalan, atau bacaan. Grafik ini akan menunjukkan keterampilan yang paling sering kamu latih dan yang paling kuat.</p>
+            <p className="small muted">Coba jawab beberapa soal di Jalur, kartu hafalan, atau bacaan dulu. Nanti grafik ini memperlihatkan keterampilan yang paling sering kamu latih dan mana yang paling kuat.</p>
           )}
 
           <table className="skill-table">

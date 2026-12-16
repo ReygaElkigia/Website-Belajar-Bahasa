@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Angka dan kasus: 2 часа, 5 часов",
-      body: "Setelah angka, bentuk kata benda berubah: 1 memakai bentuk dasar, 2–4 memakai genitif tunggal, dan 5 ke atas memakai genitif jamak. Bahasa Indonesia tidak mengubah kata benda setelah angka, jadi pola ini perlu dihafal. Yang menentukan adalah angka terakhir, tetapi 11–14 selalu memakai genitif jamak.",
+      body: "Setelah angka, bentuk kata benda berubah: 1 pakai bentuk dasar, 2–4 pakai genitif tunggal, dan 5 ke atas pakai genitif jamak. Bahasa Indonesia tidak mengubah kata benda setelah angka, jadi pola ini perlu dihafal. Yang menentukan adalah angka terakhir, tapi 11–14 selalu pakai genitif jamak.",
       examples: `
 У меня один брат. | u menya odin brat. | Saya punya satu saudara laki-laki.
 Сейчас три часа. | seychas tri chasa. | Sekarang jam tiga.
@@ -15,7 +15,7 @@ const data: DrillFile = {
     {
       unit: "keluarga",
       title: "Punya: у меня есть",
-      body: "Untuk 'punya', bahasa Rusia biasanya tidak memakai kata kerja, tetapi у + pemilik dalam genitif + есть: у меня есть, у тебя есть, у неё есть. Kalimat Я имею брата memang ada, tetapi terdengar kaku. Untuk 'tidak punya', ganti есть dengan нет dan ubah bendanya ke genitif: у меня нет брата.",
+      body: "Untuk 'punya', bahasa Rusia biasanya tidak pakai kata kerja, tapi у + pemilik dalam genitif + есть: у меня есть, у тебя есть, у неё есть. Kalimat Я имею брата memang ada, tapi terdengar kaku. Untuk 'tidak punya', ganti есть dengan нет dan ubah bendanya ke genitif: у меня нет брата.",
       examples: `
 У меня есть сестра. | u menya yest' sestra. | Saya punya saudara perempuan.
 У него есть дети? | u nego yest' deti? | Apakah dia punya anak?
@@ -24,7 +24,7 @@ const data: DrillFile = {
     {
       unit: "makan",
       title: "Objek langsung: akusatif -у/-ю",
-      body: "Kata benda yang menjadi objek langsung masuk kasus akusatif: feminin -а menjadi -у dan -я menjadi -ю, sedangkan maskulin dan netral benda mati tidak berubah. Bahasa Indonesia tidak mengubah objek, sehingga pelajar sering lupa mengganti akhiran saat memesan makanan. Jebakannya: maskulin yang merujuk orang atau hewan ikut berubah menjadi -а, misalnya Я вижу брата.",
+      body: "Kata benda yang jadi objek langsung masuk kasus akusatif: feminin -а menjadi -у dan -я menjadi -ю, sedangkan maskulin dan netral benda mati tidak berubah. Bahasa Indonesia tidak mengubah objek, jadi pelajar sering lupa mengganti akhiran saat memesan makanan. Maskulin yang merujuk orang atau hewan ikut berubah menjadi -а, misalnya Я вижу брата.",
       examples: `
 Я пью воду. | ya p'yu vodu. | Saya minum air.
 Мы едим рыбу и рис. | my yedim rybu i ris. | Kami makan ikan dan nasi.
@@ -33,7 +33,7 @@ const data: DrillFile = {
     {
       unit: "arah",
       title: "Ke mana dan di mana: в школу, в школе",
-      body: "Bahasa Rusia membedakan где (di mana) dan куда (ke mana). Untuk tempat, в/на diikuti kasus lokatif (в школе), sedangkan untuk tujuan diikuti kasus akusatif (в школу). Dalam bahasa Indonesia cukup mengganti 'di' dengan 'ke', tetapi di sini akhiran kata bendanya yang berubah, dan где tidak boleh dipakai untuk 'ke mana'.",
+      body: "Bahasa Rusia membedakan где (di mana) dan куда (ke mana). Untuk tempat, в/на diikuti kasus lokatif (в школе), sedangkan untuk tujuan diikuti kasus akusatif (в школу). Dalam bahasa Indonesia cukup mengganti 'di' dengan 'ke', tapi di sini akhiran kata bendanya yang berubah. Где juga tidak bisa dipakai untuk 'ke mana'.",
       examples: `
 Где ты? Я на работе. | gde ty? ya na rabote. | Kamu di mana? Saya di tempat kerja.
 Куда ты идёшь? В магазин. | kuda ty idyosh'? v magazin. | Kamu mau ke mana? Ke toko.
@@ -42,7 +42,7 @@ const data: DrillFile = {
     {
       unit: "transportasi",
       title: "Pergi: идти dan ехать",
-      body: "Bahasa Rusia punya dua kata kerja untuk 'pergi': идти untuk berjalan kaki dan ехать untuk naik kendaraan. Kendaraannya disebut dengan на + lokatif: на автобусе, на поезде. Jebakan umum: memakai идти untuk perjalanan ke kota lain, padahal perjalanan dengan kendaraan selalu memakai ехать (я еду, ты едешь).",
+      body: "Bahasa Rusia punya dua kata kerja untuk 'pergi': идти untuk jalan kaki dan ехать untuk naik kendaraan. Kendaraannya disebut dengan на + lokatif: на автобусе, на поезде. Perjalanan ke kota lain dengan kendaraan selalu pakai ехать (я еду, ты едешь), jadi jangan pakai идти di situ.",
       examples: `
 Я иду в парк пешком. | ya idu v park peshkom. | Saya berjalan kaki ke taman.
 Мы едем в Москву на поезде. | my yedem v Moskvu na poyezde. | Kami pergi ke Moskwa naik kereta.
@@ -51,7 +51,7 @@ const data: DrillFile = {
     {
       unit: "kegiatan",
       title: "Kata kerja kala kini: читаю, говорю",
-      body: "Kata kerja kala kini berubah menurut subjek. Kelompok pertama (читать) berakhiran -ю, -ешь, -ет, -ем, -ете, -ют, sedangkan kelompok kedua (говорить) berakhiran -ю, -ишь, -ит, -им, -ите, -ят. Karena bahasa Indonesia tidak mengubah kata kerja, pelajar sering memakai infinitif seperti я читать. Bentuk ini juga dipakai untuk kebiasaan: Я каждый день работаю.",
+      body: "Kata kerja kala kini berubah menurut subjek. Kelompok pertama (читать) berakhiran -ю, -ешь, -ет, -ем, -ете, -ют, sedangkan kelompok kedua (говорить) berakhiran -ю, -ишь, -ит, -им, -ите, -ят. Karena bahasa Indonesia tidak mengubah kata kerja, pelajar sering pakai infinitif seperti я читать. Bentuk ini juga dipakai untuk kebiasaan: Я каждый день работаю.",
       examples: `
 Я читаю книгу. | ya chitayu knigu. | Saya membaca buku.
 Ты говоришь по-русски? | ty govorish' po-russki? | Kamu bisa berbahasa Rusia?
@@ -60,7 +60,7 @@ const data: DrillFile = {
     {
       unit: "hobi",
       title: "Suka: мне нравится dan я люблю",
-      body: "Untuk 'suka', bahasa Rusia sering memakai нравиться dengan susunan terbalik: yang menyukai dalam kasus datif (мне, тебе), dan yang disukai menjadi subjek. Karena itu kata kerjanya mengikuti benda yang disukai: мне нравится фильм, tetapi мне нравятся фильмы. Untuk kegemaran dipakai я люблю + akusatif atau infinitif. Jebakan umum: menulis я нравится karena menerjemahkan 'saya suka' kata per kata.",
+      body: "Untuk 'suka', bahasa Rusia sering pakai нравиться dengan susunan terbalik: yang menyukai dalam kasus datif (мне, тебе), dan yang disukai jadi subjek. Makanya kata kerjanya mengikuti benda yang disukai: мне нравится фильм, tapi мне нравятся фильмы. Untuk kegemaran, pakai я люблю + akusatif atau infinitif. Kalau 'saya suka' diterjemahkan kata per kata, jadinya я нравится, dan itu salah.",
       examples: `
 Мне нравится этот город. | mne nravitsya etot gorod. | Saya suka kota ini.
 Ей нравятся цветы. | yey nravyatsya tsvety. | Dia (pr) suka bunga.
