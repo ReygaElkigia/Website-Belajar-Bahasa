@@ -114,8 +114,8 @@ const data: DrillFile = {
     "Dua: 二 atau 两, dan bertanya dengan 几": `
 我有___个弟弟。 | 两 {liǎng} | 二 {èr} / 双 {shuāng} | Saya punya dua adik laki-laki. | Di depan penggolong, dua memakai 两, bukan 二. | wǒ yǒu liǎng ge dìdi.
 你有___个孩子？ | 几 {jǐ} | 什么 {shénme} / 哪 {nǎ} | Kamu punya berapa anak? | Jumlah kecil ditanyakan dengan 几 + penggolong; 几 sudah membuat kalimat menjadi pertanyaan. | nǐ yǒu jǐ ge háizi?
-我们班有十___个学生。 | 二 {èr} | 两 {liǎng} / 俩 {liǎ} | Kelas kami punya dua belas murid. | Dua di dalam bilangan seperti 十二 tetap 二; 两 hanya untuk 'dua' tunggal di depan penggolong. | wǒmen bān yǒu shí'èr ge xuéshēng.
-你们学校有___学生？ | 多少 {duōshao} | 几 {jǐ} / 两 {liǎng} | Sekolah kalian punya berapa murid? | Untuk jumlah besar dipakai 多少, yang boleh langsung diikuti benda tanpa penggolong. | nǐmen xuéxiào yǒu duōshao xuéshēng?
+我们班有十___个学生。 | 二 {èr} | 两 {liǎng} / 俩 {liǎ} | Kelas kami punya dua belas murid. | Dua di dalam bilangan seperti 十二 tetap 二; 两 hanya untuk 'dua' tunggal di depan penggolong. | wǒmen bān yǒu shí'èr ge xuésheng.
+你们学校有___学生？ | 多少 {duōshao} | 几 {jǐ} / 两 {liǎng} | Sekolah kalian punya berapa murid? | Untuk jumlah besar dipakai 多少, yang boleh langsung diikuti benda tanpa penggolong. | nǐmen xuéxiào yǒu duōshao xuésheng?
 ? | 我在北京住了两年。 {wǒ zài Běijīng zhù le liǎng nián.} | 我在北京住了二年。 {wǒ zài Běijīng zhù le èr nián.} / 我在北京住了两个年。 {wǒ zài Běijīng zhù le liǎng ge nián.} | Saya tinggal di Beijing selama dua tahun. | 年 adalah satuan sehingga tidak butuh penggolong, tetapi dua tetap 两. | wǒ zài Běijīng zhù le liǎng nián.
 ? | 你女儿几岁了？ {nǐ nǚ'ér jǐ suì le?} | 你女儿几个岁了？ {nǐ nǚ'ér jǐ ge suì le?} / 你女儿几岁了吗？ {nǐ nǚ'ér jǐ suì le ma?} | Putrimu umur berapa? | 岁 adalah satuan, jadi tanpa 个; kalimat dengan 几 sudah pertanyaan sehingga tidak perlu 吗. | nǐ nǚ'ér jǐ suì le?`,
 
@@ -206,7 +206,7 @@ ___多少钱？ | 这条裤子 {zhè tiáo kùzi} | 裤子这 {kùzi zhè} / 这
 这家饭馆的菜___好吃。 | 最 {zuì} | 比 {bǐ} / 很多 {hěn duō} | Masakan restoran ini paling enak. | 'Paling' adalah 最 di depan kata sifat; 比 butuh pembanding. | zhè jiā fànguǎn de cài zuì hǎochī.
 火车比飞机慢___。 | 多了 {duō le} | 很 {hěn} / 太 {tài} | Kereta jauh lebih lambat daripada pesawat. | 'Jauh lebih' dinyatakan dengan 多了 di belakang kata sifat, bukan 很 atau 太. | huǒchē bǐ fēijī màn duō le.
 ? | 我妹妹比我小两岁。 {wǒ mèimei bǐ wǒ xiǎo liǎng suì.} | 我妹妹比我两岁小。 {wǒ mèimei bǐ wǒ liǎng suì xiǎo.} / 我妹妹小比我两岁。 {wǒ mèimei xiǎo bǐ wǒ liǎng suì.} | Adik perempuan saya dua tahun lebih muda daripada saya. | Urutannya A 比 B + kata sifat + selisih; selisihnya di paling belakang. | wǒ mèimei bǐ wǒ xiǎo liǎng suì.
-? | 他是我们班最高的学生。 {tā shì wǒmen bān zuì gāo de xuéshēng.} | 他是我们班高最的学生。 {tā shì wǒmen bān gāo zuì de xuéshēng.} / 他是我们班最很高的学生。 {tā shì wǒmen bān zuì hěn gāo de xuéshēng.} | Dia murid paling tinggi di kelas kami. | 最 diletakkan langsung di depan kata sifat dan tidak digabung dengan 很. | tā shì wǒmen bān zuì gāo de xuéshēng.`,
+? | 他是我们班最高的学生。 {tā shì wǒmen bān zuì gāo de xuésheng.} | 他是我们班高最的学生。 {tā shì wǒmen bān gāo zuì de xuésheng.} / 他是我们班最很高的学生。 {tā shì wǒmen bān zuì hěn gāo de xuésheng.} | Dia murid paling tinggi di kelas kami. | 最 diletakkan langsung di depan kata sifat dan tidak digabung dengan 很. | tā shì wǒmen bān zuì gāo de xuésheng.`,
 
     // ── B2 ─────────────────────────────────────────────
     "Kalimat 被 (pasif)": `

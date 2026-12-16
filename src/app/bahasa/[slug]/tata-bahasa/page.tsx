@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
-import { Dumbbell, Shuffle } from "lucide-react";
+import { Dumbbell, Lightbulb, Shuffle } from "lucide-react";
 import { getLanguage, languages } from "@/data";
 import { drillCount, grammarGroups } from "@/data/grammarPractice";
+import { coachSlide } from "@/data/coach";
+import { CoachBoard } from "@/components/lesson/CoachBoard";
 import { SpeakButton } from "@/components/Speak";
 import { OpenDetailsOnHash } from "@/components/OpenDetailsOnHash";
 import { GrammarStatus, GroupProgress } from "@/components/grammar/GrammarProgress";
@@ -88,39 +90,55 @@ export default async function GrammarPage({ params }: { params: Promise<{ slug: 
                     </div>
                   )}
                   <div className="grammar grid-2" style={{ alignItems: "start" }}>
-                    {g.topics.map((t) => (
-                      <article key={t.id} id={t.id} className="grammar-item">
-                        {t.unit && (
-                          <Link className="grammar-unit tiny" href={`/bahasa/${l.slug}/${t.unit.id}/`}>
-                            Unit {t.unit.title}
-                          </Link>
-                        )}
-                        <h3>{t.title}</h3>
-                        <p className="muted">{t.body}</p>
-                        <ul className="example-list">
-                          {t.examples.map((e) => (
-                            <li key={e.text} className="example">
-                              <span className="term">
-                                <span className="term-word" lang={l.tts} dir={l.dir}>
-                                  {e.text}
-                                </span>
-                                {e.roman && <span className="term-roman">{e.roman}</span>}
-                                <span className="small">{e.meaning}</span>
-                              </span>
-                              <SpeakButton text={e.text.split("→").pop()!.split("/")[0].trim()} lang={l.tts} />
-                            </li>
-                          ))}
-                        </ul>
-                        {t.drills.length > 0 && (
-                          <div className="grammar-practice">
-                            <Link className="btn btn-primary btn-sm" href={`${base}latihan/?t=${t.id}`}>
-                              <Dumbbell size={16} aria-hidden /> Latih · {t.drills.length} soal
+                    {g.topics.map((t) => {
+                      const coach = t.coach ? coachSlide(t.title, t.coach, `${l.slug}/tata-bahasa`) : null;
+                      return (
+                        <article key={t.id} id={t.id} className="grammar-item">
+                          {t.unit && (
+                            <Link className="grammar-unit tiny" href={`/bahasa/${l.slug}/${t.unit.id}/`}>
+                              Unit {t.unit.title}
                             </Link>
-                            <GrammarStatus slug={l.slug} id={t.id} />
-                          </div>
-                        )}
-                      </article>
-                    ))}
+                          )}
+                          <h3>{t.title}</h3>
+                          <p className="muted">{t.body}</p>
+                          <ul className="example-list">
+                            {t.examples.map((e) => (
+                              <li key={e.text} className="example">
+                                <span className="term">
+                                  <span className="term-word" lang={l.tts} dir={l.dir}>
+                                    {e.text}
+                                  </span>
+                                  {e.roman && <span className="term-roman">{e.roman}</span>}
+                                  <span className="small">{e.meaning}</span>
+                                </span>
+                                <SpeakButton text={e.text.split("→").pop()!.split("/")[0].trim()} lang={l.tts} />
+                              </li>
+                            ))}
+                          </ul>
+                          {coach && (
+                            <details className="grammar-coach">
+                              <summary>
+                                <Lightbulb size={18} aria-hidden />
+                                <span>
+                                  <strong>Trik guru les</strong>
+                                  <span className="small muted">Pengandaian, rumus, dan bedah kalimat S-P-O-K</span>
+                                </span>
+                              </summary>
+                              <p className="grammar-coach-say">{coach.say}</p>
+                              <CoachBoard slide={coach} tts={l.tts} dir={l.dir} />
+                            </details>
+                          )}
+                          {t.drills.length > 0 && (
+                            <div className="grammar-practice">
+                              <Link className="btn btn-primary btn-sm" href={`${base}latihan/?t=${t.id}`}>
+                                <Dumbbell size={16} aria-hidden /> Latih · {t.drills.length} soal
+                              </Link>
+                              <GrammarStatus slug={l.slug} id={t.id} />
+                            </div>
+                          )}
+                        </article>
+                      );
+                    })}
                   </div>
                 </details>
               );

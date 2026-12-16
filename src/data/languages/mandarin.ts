@@ -31,7 +31,7 @@ kamu | 你 | nǐ | sopan: 您 (nín)
 nama | 名字 | míngzi
 teman | 朋友 | péngyou
 guru | 老师 | lǎoshī
-pelajar | 学生 | xuéshēng
+pelajar | 学生 | xuésheng
 negara | 国家 | guójiā
 bahasa | 语言 | yǔyán | nama bahasa: 〜语 (-yǔ)
 indonesia | 印度尼西亚 | Yìndùníxīyà | singkat: 印尼 (Yìnní)
@@ -1148,8 +1148,8 @@ pm4 | 发票会通过电子邮件发送。 | fāpiào huì tōngguò diànzǐ y�
       title: "Pertanyaan ya/tidak dengan 吗",
       body: "Bahasa Indonesia sering membuka pertanyaan dengan 'apakah'. Bahasa Mandarin cukup menambah 吗 (ma) di akhir kalimat pernyataan, tanpa mengubah urutan kata: 你是学生 jadi 你是学生吗. Jawabannya biasanya mengulang kata kerja: 是 atau 不是, 有 atau 没有. Hati-hati, 吗 tidak ditaruh di depan seperti 'apakah', dan tidak dipakai bersama kata tanya lain seperti 什么 dan 几, karena kalimat itu sudah berupa pertanyaan.",
       examples: `
-你是学生。 | nǐ shì xuéshēng. | Kamu pelajar.
-你是学生吗？ | nǐ shì xuéshēng ma? | Apakah kamu pelajar?`,
+你是学生。 | nǐ shì xuésheng. | Kamu pelajar.
+你是学生吗？ | nǐ shì xuésheng ma? | Apakah kamu pelajar?`,
     },
     {
       title: "Kata penggolong",

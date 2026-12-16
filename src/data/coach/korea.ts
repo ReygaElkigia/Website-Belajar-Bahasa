@@ -13,7 +13,7 @@ const data: CoachFile = {
         "Pindahkan P ke paling belakang: saya nasi makan.",
         "Tempel partikelnya: 저는 밥을 먹어요.",
       ],
-      parse: `저는 ~ jeoneun : S : 는 penanda topik / 밥을 ~ bab-eul : O : 을 penanda objek / 먹어요 ~ meogeoyo : P => Saya : S / makan : P / nasi : O`,
+      parse: `저는 ~ jeoneun : S : 는 penanda topik / 밥을 ~ babeul : O : 을 penanda objek / 먹어요 ~ meogeoyo : P => Saya : S / makan : P / nasi : O`,
     },
     "Partikel ikut bunyi kata sebelumnya": {
       analogy:
@@ -24,7 +24,7 @@ const data: CoachFile = {
         "Berakhir konsonan, seperti 밥? Pakai bentuk pertama: 을, 은, 이.",
         "Berakhir vokal, seperti 커피? Pakai bentuk kedua: 를, 는, 가.",
       ],
-      parse: `밥을 ~ bab-eul : O : 밥 berakhir konsonan, jadi 을 / 먹어요 ~ meogeoyo : P => (Saya) : S : tidak diucapkan / makan : P / nasi : O
+      parse: `밥을 ~ babeul : O : 밥 berakhir konsonan, jadi 을 / 먹어요 ~ meogeoyo : P => (Saya) : S : tidak diucapkan / makan : P / nasi : O
 커피를 ~ keopireul : O : 커피 berakhir vokal, jadi 를 / 마셔요 ~ masyeoyo : P => (Saya) : S : tidak diucapkan / minum : P / kopi : O`,
     },
     "Kata kerja berubah karena waktu dan kesopanan": {
@@ -37,8 +37,8 @@ const data: CoachFile = {
         "Sudah terjadi? Tambah 었어요: 먹었어요.",
         "Tidak? Taruh 안 di depan: 안 먹어요.",
       ],
-      parse: `저는 ~ jeoneun : S / 밥을 ~ bab-eul : O / 먹었어요 ~ meogeosseoyo : P : 었 = sudah => Saya : S / sudah makan : P / nasi : O
-저는 ~ jeoneun : S / 밥을 ~ bab-eul : O / 안 먹어요 ~ an meogeoyo : P : 안 = tidak => Saya : S / tidak makan : P / nasi : O`,
+      parse: `저는 ~ jeoneun : S / 밥을 ~ babeul : O / 먹었어요 ~ meogeosseoyo : P : 었 = sudah => Saya : S / sudah makan : P / nasi : O
+저는 ~ jeoneun : S / 밥을 ~ babeul : O / 안 먹어요 ~ an meogeoyo : P : 안 = tidak => Saya : S / tidak makan : P / nasi : O`,
     },
     "Akhiran sopan -요": {
       analogy:
@@ -50,7 +50,7 @@ const data: CoachFile = {
         "Panggil orang dengan nama + 씨, misalnya 민수 씨.",
         "Untuk acara resmi, pakai bentuk -습니다 seperti 감사합니다.",
       ],
-      parse: `저는 ~ jeoneun : S / 학생이에요 ~ haksaeng-ieyo : P : -요 akhiran sopan => Saya : S / (adalah) pelajar : P
+      parse: `저는 ~ jeoneun : S / 학생이에요 ~ haksaengieyo : P : -요 akhiran sopan => Saya : S / (adalah) pelajar : P
 민수 씨는 ~ Minsu ssineun : S : 씨 sapaan sopan / 커피를 ~ keopireul : O / 마셔요 ~ masyeoyo : P => Minsu : S / minum : P / kopi : O`,
     },
   },

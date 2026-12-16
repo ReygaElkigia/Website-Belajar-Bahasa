@@ -102,14 +102,14 @@ const RAW: Record<string, Raw> = {
         title: "Kata kerja di akhir kalimat",
         say: "Bahasa Korea berpola subjek, objek, lalu kata kerja. \"Saya makan nasi\" jadi \"saya nasi makan\".",
         examples: `
-저는 밥을 먹어요. | jeoneun bab-eul meogeoyo. | Saya makan nasi.
+저는 밥을 먹어요. | jeoneun babeul meogeoyo. | Saya makan nasi.
 저는 학교에 가요. | jeoneun hakgyoe gayo. | Saya pergi ke sekolah.`,
       },
       {
         title: "Partikel ikut bunyi kata sebelumnya",
         say: "Sama seperti bahasa Jepang, bahasa Korea juga punya partikel. 은/는 menandai topik, 이/가 subjek, dan 을/를 objek.\n\nBentuknya tergantung kata sebelumnya. Kalau kata itu berakhir konsonan, pakai 을. Kalau berakhir vokal, pakai 를.",
         examples: `
-밥을 먹어요. | bab-eul meogeoyo. | (Saya) makan nasi.
+밥을 먹어요. | babeul meogeoyo. | (Saya) makan nasi.
 커피를 마셔요. | keopireul masyeoyo. | (Saya) minum kopi.`,
         mood: "think",
       },
