@@ -8,6 +8,8 @@
 import { examples } from "./define";
 import { parseDrills, type Drill } from "./grammarDrills/parse";
 import type { Example } from "./types";
+import type { Parsed, Role } from "./coach/types";
+import { assertCoachTitles, coachFor, coachSlide } from "./coach";
 
 /** Satu slide penjelasan: Ikana mengucapkan `say`, contoh bisa didengar. */
 export interface TeachSlide {
@@ -21,6 +23,10 @@ export interface TeachSlide {
   examples?: Example[];
   /** Ekspresi Ikana di slide ini. */
   mood?: "wave" | "happy" | "think" | "wink" | "cheer" | "proud" | "focus";
+  /** Slide Trik guru les: rumus papan tulis, langkah menerapkan, dan bedah kalimat S-P-O-K. */
+  formula?: { text: string; role?: Role }[];
+  steps?: string[];
+  parse?: Parsed[];
 }
 
 export interface LanguageIntro {
@@ -615,6 +621,7 @@ const cache = new Map<string, LanguageIntro | null>();
 export function languageIntro(slug: string, name: string): LanguageIntro | null {
   if (cache.has(slug)) return cache.get(slug)!;
   const raw = RAW[slug];
+  if (raw) assertCoachTitles(slug, "intro", raw.slides.map((s) => s.title));
   const out: LanguageIntro | null = raw
     ? {
         slides: [
@@ -625,7 +632,11 @@ export function languageIntro(slug: string, name: string): LanguageIntro | null 
             examples: examples(raw.glance.examples),
             mood: "wave",
           },
-          ...raw.slides.map((s) => ({ kicker: "Tata bahasa dasar", title: s.title, say: s.say, examples: s.examples ? examples(s.examples) : undefined, mood: s.mood })),
+          ...raw.slides.flatMap((s) => {
+            const slide: TeachSlide = { kicker: "Tata bahasa dasar", title: s.title, say: s.say, examples: s.examples ? examples(s.examples) : undefined, mood: s.mood };
+            const c = coachFor(slug, "intro", s.title);
+            return c ? [slide, coachSlide(s.title, c, `${slug}/intro`)] : [slide];
+          }),
           raw.script ? howWithScript(raw.script) : HOW,
         ],
         drills: parseDrills(raw.drills),

@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLanguage, languages } from "@/data";
 import { grammarGroups } from "@/data/grammarPractice";
+import { coachSlide } from "@/data/coach";
 import { LessonRunner } from "@/components/lesson/LessonRunner";
 import { Themed } from "@/components/anime/Themed";
 import type { GrammarPack } from "@/lib/lessons";
@@ -25,7 +26,7 @@ export default async function GrammarDrillPage({ params }: { params: Promise<{ s
   if (!l) notFound();
   const groups = grammarGroups(l.slug);
   const topics: GrammarPack[] = groups.flatMap((g) =>
-    g.topics.map((t) => ({ id: t.id, title: t.title, level: g.chip, drills: t.drills, examples: t.examples, body: t.body })),
+    g.topics.map((t) => ({ id: t.id, title: t.title, level: g.chip, drills: t.drills, examples: t.examples, body: t.body, ...(t.coach ? { coach: coachSlide(t.title, t.coach, `${l.slug}/tata-bahasa`) } : {}) })),
   );
   const grammar = { topics, groups: groups.map((g) => ({ key: g.key, chip: g.chip, ids: g.topics.map((t) => t.id) })) };
   // Mode tata bahasa tidak memakai unit; satu unit kosong cukup untuk memenuhi antarmuka pelajaran.
