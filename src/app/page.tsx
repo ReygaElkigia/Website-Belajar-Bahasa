@@ -12,6 +12,7 @@ import { VideoCard } from "@/components/VideoCard";
 import { Flag } from "@/components/Flag";
 import { WelcomeRedirect } from "@/components/account/WelcomeRedirect";
 import { ForYou } from "@/components/ForYou";
+import { HomeDashboard } from "@/components/HomeDashboard";
 import { workPracticeFor } from "@/data/workPractice";
 import { writingPracticeFor } from "@/data/writingPractice";
 import { mediaFor } from "@/data/media";
@@ -78,6 +79,7 @@ export default function Home() {
         }))}
         examNames={Object.fromEntries(exams.map((e) => [e.id, e.name]))}
       />
+      <HomeDashboard languages={languages.map((l) => ({ slug: l.slug, name: l.name }))} />
       <HeroGreeting
         items={greetings}
         totalUnits={totalUnits}
