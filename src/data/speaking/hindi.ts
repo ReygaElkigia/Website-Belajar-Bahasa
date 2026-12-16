@@ -293,4 +293,105 @@ dl-cerita-7 | तो, अगले साल का तुम्हारा क
 dl-cerita-8 | मैं विदेश में पढ़ना चाहती हूँ, इसलिए अभी पैसे बचा रही हूँ। | maiṃ videsh meṃ paṛhnā chāhtī hūṃ, islie abhī paise bachā rahī hūṃ.
 dl-cerita-9 | शुभकामनाएँ! | shubhkāmnāeṃ!
 dl-cerita-10 | धन्यवाद। वहाँ पहुँचकर मैं तुम्हें ख़बर दूँगी। | dhanyavād. vahāṃ pahuṃchkar maiṃ tumheṃ khabar dūṃgī.
+# B1 tambahan
+# unit rumah
+fr-rumah-1 | कमरा बड़ा और रोशनी वाला है। | kamrā baṛā aur roshnī vālā hai.
+fr-rumah-2 | यह फ़्लैट स्टेशन के पास है। | yah flaiṭ sṭeshan ke pās hai.
+fr-rumah-3 | मेरे पड़ोसी बहुत मिलनसार हैं। | mere paṛosī bahut milansār haiṃ.
+fr-rumah-4 | रसोई की बत्ती ख़राब हो गई है। | rasoī kī battī kharāb ho gaī hai.
+fr-rumah-5 | कृपया खिड़की जल्दी से जल्दी ठीक करवा दीजिए। | kṛpayā khiṛkī jaldī se jaldī ṭhīk karvā dījiye.
+fr-rumah-6 | मैं पिछले महीने यहाँ शिफ़्ट हुई। | maiṃ pichhle mahīne yahāṃ shifṭ huī.
+fr-rumah-7 | कूड़ा कहाँ फेंकना है? | kūṛā kahāṃ pheṃknā hai?
+fr-rumah-8 | कृपया रात दस बजे के बाद शोर मत कीजिए। | kṛpayā rāt das baje ke bād shor mat kījiye.
+# unit pendidikan
+fr-pendidikan-1 | मेरा पसंदीदा विषय गणित है। | merā pasandīdā viṣay gaṇit hai.
+fr-pendidikan-2 | मैं होमवर्क करना भूल गई। | maiṃ homvark karnā bhūl gaī.
+fr-pendidikan-3 | इस बार मेरे नंबर पिछले सेमेस्टर से अच्छे आए। | is bār mere nambar pichhle semesṭar se achchhe āe.
+fr-pendidikan-4 | क्या आप एक बार फिर समझा सकते हैं? | kyā āp ek bār phir samjhā sakte haiṃ?
+fr-pendidikan-5 | मैं कॉलेज के हॉस्टल में रहती हूँ। | maiṃ kôlej ke hôsṭal meṃ rahtī hūṃ.
+fr-pendidikan-6 | क्लास सुबह आठ बजे शुरू होती है। | klās subah āṭh baje shurū hotī hai.
+fr-pendidikan-7 | क्या मैं तुम्हारी कॉपी थोड़ी देर के लिए ले सकती हूँ? | kyā maiṃ tumhārī kôpī thoṛī der ke lie le saktī hūṃ?
+fr-pendidikan-8 | अगले साल मैं ग्रेजुएट हो जाऊँगी। | agle sāl maiṃ grejueṭ ho jāūṃgī.
+# unit layanan
+fr-layanan-1 | मुझे पैसे बदलवाने हैं। | mujhe paise badalvāne haiṃ.
+fr-layanan-2 | कृपया टोकन नंबर ले लीजिए। | kṛpayā ṭokan nambar le lījiye.
+fr-layanan-3 | कृपया यहाँ साइन कीजिए। | kṛpayā yahāṃ sāin kījiye.
+fr-layanan-4 | मेरे पहचान पत्र की अवधि ख़त्म हो गई है। | mere pahchān patra kī avadhi khatm ho gaī hai.
+fr-layanan-5 | भेजने का ख़र्च कितना है? | bhejne kā kharch kitnā hai?
+fr-layanan-6 | मुझे इस खाते में पैसे ट्रांसफ़र करने हैं। | mujhe is khāte meṃ paise ṭrānsfar karne haiṃ.
+fr-layanan-7 | पासपोर्ट का काम किस काउंटर पर होता है? | pāsporṭ kā kām kis kāunṭar par hotā hai?
+fr-layanan-8 | मुझे दो फ़ोटोकॉपी चाहिए। | mujhe do foṭokôpī chāhie.
+# unit pergaulan
+fr-pergaulan-1 | हम हाई स्कूल से दोस्त हैं। | ham hāī skūl se dost haiṃ.
+fr-pergaulan-2 | चलो, आज शाम कैफ़े में मिलते हैं। | chalo, āj shām kaife meṃ milte haiṃ.
+fr-pergaulan-3 | मैं तुम्हें सात बजे लेने आऊँगी, ठीक है? | maiṃ tumheṃ sāt baje lene āūṃgī, ṭhīk hai?
+fr-pergaulan-4 | सॉरी, मुझे हमारा प्लान कैंसिल करना पड़ेगा। | sôrī, mujhe hamārā plān kaiṃsil karnā paṛegā.
+fr-pergaulan-5 | वह बहुत मिलनसार इंसान है। | vah bahut milansār insān hai.
+fr-pergaulan-6 | जन्मदिन मुबारक! यह तुम्हारे लिए एक छोटा-सा तोहफ़ा है। | janmadin mubārak! yah tumhāre lie ek chhoṭā-sā tohfā hai.
+fr-pergaulan-7 | पहुँचकर मुझे बता देना। | pahuṃchkar mujhe batā denā.
+fr-pergaulan-8 | हमने साथ मिलकर उसकी ग्रेजुएशन का जश्न मनाया। | hamne sāth milkar uskī grejueshan kā jashn manāyā.
+# unit masalah
+fr-masalah-1 | मेरा फ़ोन टैक्सी में छूट गया। | merā fon ṭaiksī meṃ chhūṭ gayā.
+fr-masalah-2 | बैटरी जल्दी ख़त्म हो जाती है। | baiṭrī jaldī khatm ho jātī hai.
+fr-masalah-3 | मैं यह सामान वापस करना चाहती हूँ। | maiṃ yah sāmān vāpas karnā chāhtī hūṃ.
+fr-masalah-4 | मेरा ऑर्डर अभी तक नहीं आया। | merā ôrḍar abhī tak nahīṃ āyā.
+fr-masalah-5 | मैं रास्ता भटक गई हूँ। यह कौन सी जगह है? | maiṃ rāstā bhaṭak gaī hūṃ. yah kaun sī jagah hai?
+fr-masalah-6 | कोई बात नहीं, मैंने तुम्हें माफ़ किया। | koī bāt nahīṃ, maiṃne tumheṃ māf kiyā.
+fr-masalah-7 | क्या इसे नए से बदला जा सकता है? | kyā ise nae se badlā jā saktā hai?
+fr-masalah-8 | समस्या हल हो गई। आपकी मदद के लिए धन्यवाद। | samasyā hal ho gaī. āpkī madad ke lie dhanyavād.
+# dialog rumah (pemilik apartemen laki-laki)
+dl-rumah-1 | आइए, अंदर आइए। यह बैठक है। | āie, andar āie. yah baiṭhak hai.
+dl-rumah-2 | अरे वाह, काफ़ी बड़ा है। कितने बेडरूम हैं? | are vāh, kāfī baṛā hai. kitne beḍrūm haiṃ?
+dl-rumah-3 | दो बेडरूम और एक बाथरूम है। | do beḍrūm aur ek bāthrūm hai.
+dl-rumah-4 | महीने का किराया कितना है? | mahīne kā kirāyā kitnā hai?
+dl-rumah-5 | बीस हज़ार रुपये महीना, पानी मिलाकर। | bīs hazār rupaye mahīnā, pānī milākar. | Dua puluh ribu rupee sebulan, sudah termasuk air.
+dl-rumah-6 | और बिजली का क्या? | aur bijlī kā kyā?
+dl-rumah-7 | बिजली का बिल आपको अलग से देना होगा। फ़्रिज और वॉशिंग मशीन पहले से हैं। | bijlī kā bil āpko alag se denā hogā. frij aur vôshiṅg mashīn pahle se haiṃ.
+dl-rumah-8 | अगर कुछ ख़राब हो जाए, तो कौन ठीक करवाएगा? | agar kuchh kharāb ho jāe, to kaun ṭhīk karvāegā?
+dl-rumah-9 | मैं। आप कभी भी मुझे फ़ोन कर दीजिए। | maiṃ. āp kabhī bhī mujhe fon kar dījiye.
+dl-rumah-10 | ठीक है, मैं यह फ़्लैट किराए पर लेना चाहती हूँ। | ṭhīk hai, maiṃ yah flaiṭ kirāe par lenā chāhtī hūṃ.
+# dialog pendidikan (petugas pendaftaran perempuan)
+dl-pendidikan-1 | नमस्ते। बताइए, मैं आपकी क्या मदद कर सकती हूँ? | namaste. batāie, maiṃ āpkī kyā madad kar saktī hūṃ? | Halo. Ada yang bisa saya bantu?
+dl-pendidikan-2 | मैं शुरुआती लोगों के लिए भाषा का कोर्स करना चाहती हूँ। | maiṃ shuruātī logoṃ ke lie bhāshā kā kors karnā chāhtī hūṃ.
+dl-pendidikan-3 | ठीक है। आपको सुबह की क्लास चाहिए या शाम की? | ṭhīk hai. āpko subah kī klās chāhie yā shām kī?
+dl-pendidikan-4 | शाम की, क्योंकि दिन में मेरा कॉलेज होता है। | shām kī, kyoṃki din meṃ merā kôlej hotā hai.
+dl-pendidikan-5 | शाम की क्लास सात बजे शुरू होती है, हफ़्ते में दो बार। | shām kī klās sāt baje shurū hotī hai, hafte meṃ do bār.
+dl-pendidikan-6 | एक सेमेस्टर कितने समय का होता है? | ek semesṭar kitne samay kā hotā hai?
+dl-pendidikan-7 | चार महीने का। सेमेस्टर के आख़िर में परीक्षा होती है। | chār mahīne kā. semesṭar ke ākhir meṃ parīkṣā hotī hai.
+dl-pendidikan-8 | अगर मैं परीक्षा में फ़ेल हो गई, तो क्या होगा? | agar maiṃ parīkṣā meṃ fel ho gaī, to kyā hogā?
+dl-pendidikan-9 | आप अगले सेमेस्टर में दोबारा कर सकती हैं। | āp agle semesṭar meṃ dobārā kar saktī haiṃ.
+dl-pendidikan-10 | ठीक है। मैं अभी रजिस्ट्रेशन फ़ॉर्म भर देती हूँ। | ṭhīk hai. maiṃ abhī rajisṭreshan fôrm bhar detī hūṃ.
+# dialog layanan (petugas bank laki-laki)
+dl-layanan-1 | नमस्ते। बैठिए। | namaste. baiṭhie. | Halo. Silakan duduk.
+dl-layanan-2 | नमस्ते। मैं बचत खाता खुलवाना चाहती हूँ। | namaste. maiṃ bachat khātā khulvānā chāhtī hūṃ. | Halo. Saya ingin membuka rekening tabungan.
+dl-layanan-3 | क्या मैं आपका पहचान पत्र देख सकता हूँ? | kyā maiṃ āpkā pahchān patra dekh saktā hūṃ?
+dl-layanan-4 | यह मेरा पासपोर्ट है। मेरा पहचान पत्र अभी बन रहा है। | yah merā pāsporṭ hai. merā pahchān patra abhī ban rahā hai.
+dl-layanan-5 | कोई बात नहीं। पहले यह फ़ॉर्म भर दीजिए। | koī bāt nahīṃ. pahle yah fôrm bhar dījiye.
+dl-layanan-6 | क्या कोई सर्विस चार्ज लगता है? | kyā koī sarvis chārj lagtā hai?
+dl-layanan-7 | हाँ, हर महीने थोड़ा-सा। पहली बार कम से कम एक हज़ार रुपये जमा करने होंगे। | hāṃ, har mahīne thoṛā-sā. pahlī bār kam se kam ek hazār rupaye jamā karne hoṃge. | Ada, sedikit setiap bulan. Setoran pertama minimal seribu rupee.
+dl-layanan-8 | ठीक है। एटीएम कार्ड कब तक मिलेगा? | ṭhīk hai. eṭīem kārḍ kab tak milegā?
+dl-layanan-9 | आज ही। कृपया यहाँ साइन कीजिए। | āj hī. kṛpayā yahāṃ sāin kījiye.
+dl-layanan-10 | आपकी मदद के लिए बहुत-बहुत धन्यवाद। | āpkī madad ke lie bahut-bahut dhanyavād.
+# dialog pergaulan (teman perempuan)
+dl-pergaulan-1 | अरे! बहुत दिनों बाद मिले। कैसी हो? | are! bahut dinoṃ bād mile. kaisī ho?
+dl-pergaulan-2 | मैं ठीक हूँ! अच्छा, इस शनिवार को मेरा जन्मदिन है। | maiṃ ṭhīk hūṃ! achchhā, is shanivār ko merā janmadin hai.
+dl-pergaulan-3 | अरे वाह, बधाई हो! कुछ प्लान है? | are vāh, badhāī ho! kuchh plān hai?
+dl-pergaulan-4 | घर पर एक छोटी-सी पार्टी है। आओगी? | ghar par ek chhoṭī-sī pārṭī hai. āogī?
+dl-pergaulan-5 | ज़रूर आना चाहूँगी, पर शनिवार दोपहर को मेरा काम है। | zarūr ānā chāhūṃgī, par shanivār dopahar ko merā kām hai.
+dl-pergaulan-6 | कोई बात नहीं, पार्टी शाम सात बजे शुरू होगी। | koī bāt nahīṃ, pārṭī shām sāt baje shurū hogī.
+dl-pergaulan-7 | तब तो मैं आ सकती हूँ। कुछ लाना है? | tab to maiṃ ā saktī hūṃ. kuchh lānā hai?
+dl-pergaulan-8 | कुछ नहीं, बस आ जाना। | kuchh nahīṃ, bas ā jānā.
+dl-pergaulan-9 | ठीक है! बाद में पता भेज देना। | ṭhīk hai! bād meṃ patā bhej denā.
+dl-pergaulan-10 | पक्का, मैं मैसेज कर दूँगी। | pakkā, maiṃ maisej kar dūṃgī.
+# dialog masalah (petugas toko laki-laki)
+dl-masalah-1 | नमस्ते। बताइए, क्या मदद करूँ? | namaste. batāie, kyā madad karūṃ? | Halo. Ada yang bisa dibantu?
+dl-masalah-2 | मैंने कल यह पंखा ख़रीदा था, पर यह चल नहीं रहा। | maiṃne kal yah paṅkhā kharīdā thā, par yah chal nahīṃ rahā.
+dl-masalah-3 | असुविधा के लिए माफ़ी चाहते हैं। क्या मैं रसीद देख सकता हूँ? | asuvidhā ke lie māfī chāhte haiṃ. kyā maiṃ rasīd dekh saktā hūṃ?
+dl-masalah-4 | यह रही रसीद। मैंने इसे दो अलग सॉकेट में लगाकर देखा। | yah rahī rasīd. maiṃne ise do alag sôkeṭ meṃ lagākar dekhā.
+dl-masalah-5 | ठीक है, मैं पहले इसे चेक कर लेता हूँ। | ṭhīk hai, maiṃ pahle ise chek kar letā hūṃ.
+dl-masalah-6 | हो सके तो मुझे इसके बदले नया चाहिए। | ho sake to mujhe iske badle nayā chāhie.
+dl-masalah-7 | हाँ, यह सच में ख़राब है। हम इसे नए से बदल देते हैं। | hāṃ, yah sach meṃ kharāb hai. ham ise nae se badal dete haiṃ.
+dl-masalah-8 | धन्यवाद। क्या इस पर अभी भी वारंटी है? | dhanyavād. kyā is par abhī bhī vāranṭī hai?
+dl-masalah-9 | जी हाँ, एक साल की वारंटी है। एक बार फिर माफ़ी चाहते हैं। | jī hāṃ, ek sāl kī vāranṭī hai. ek bār phir māfī chāhte haiṃ.
+dl-masalah-10 | कोई बात नहीं। समस्या हल हो गई। | koī bāt nahīṃ. samasyā hal ho gaī.
 `;

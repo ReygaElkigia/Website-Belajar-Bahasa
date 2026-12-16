@@ -977,6 +977,161 @@ mitos | myth
 perbandingan | comparison | | perumpamaan: simile
 mengibaratkan | to compare | | compare A to B = mengibaratkan A dengan B
 melambangkan | to symbolize | | BrE: symbolise
+# ---------- B1: rumah
+apartemen | apartment | | BrE: flat
+kos | rented room | | kamar sewaan di rumah orang; BrE: bedsit
+uangsewa | rent
+pemilikrumah | landlord | | perempuan: landlady
+tetangga | neighbor | | BrE: neighbour
+ruangtamu | living room | | BrE juga: lounge
+kamarmandi | bathroom
+dapur | kitchen
+kamartidur | bedroom
+jendela | window
+tangga | stairs | | tangga lipat: ladder
+atap | roof
+kunci | key | | kunci pada pintu: lock
+lampu | light | | lampu meja: lamp; bola lampu: light bulb
+kulkas | fridge | | resmi: refrigerator
+mesincuci | washing machine
+lemari | closet | | BrE: wardrobe; lemari dapur: cupboard
+kasur | mattress | | tempat tidur: bed
+meja | table | | meja tulis: desk
+listrik | electricity
+perabot | furniture | | tak terhitung; satu perabot: a piece of furniture
+menyewa | to rent
+memperbaiki | to fix | | juga: to repair
+merapikan | to tidy up | | AmE juga: to clean up
+menyapu | to sweep
+luas | spacious | | juga: big
+sempit | cramped | | jalan atau lorong sempit: narrow
+nyaman | comfortable | | santai: comfy
+berisik | noisy
+rusak | broken | | mesin yang tidak jalan: out of order
+# ---------- B1: pendidikan
+jurusan | major | | BrE: course
+matapelajaran | subject | | juga: school subject
+kelas | class | | ruang kelas: classroom
+tugas | homework | | tak terhitung; tugas kuliah: assignment
+ujian | exam | | resmi: examination; kuis: test
+nilaiujian | grade | | BrE: mark
+kampus | campus
+mahasiswa | college student | | BrE: university student
+kepalasekolah | principal | | BrE: head teacher
+seragam | uniform | | seragam sekolah: school uniform
+kursus | course | | kursus bahasa: language course
+pendaftaran | registration | | di sekolah atau kampus: enrollment (BrE: enrolment)
+ijazah | diploma | | gelar sarjana: degree
+semester | semester | | BrE: term
+kamus | dictionary
+bukucatatan | notebook
+papantulis | whiteboard | | papan kapur: blackboard
+temansekelas | classmate
+asrama | dormitory | | santai: dorm; BrE: hall of residence
+pelajaran | lesson
+mendaftar | to sign up | | resmi: to register, to enroll
+menghafal | to memorize | | BrE: memorise; juga: to learn by heart
+mengulang | to review | | BrE: to revise; mengulang kelas: to repeat a year
+mengerjakan | to do | | do your homework = mengerjakan PR
+menyontek | to cheat | | cheat on a test = menyontek saat ujian
+gagal | to fail | | fail an exam = gagal ujian
+mencatat | to take notes | | mencatat satu hal: to write down
+menjelaskan | to explain
+sulit | difficult | | santai: hard
+mudah | easy
+# ---------- B1: layanan
+rekening | bank account | | open an account = membuka rekening
+kartuidentitas | ID card | | santai: ID
+formulir | form
+tandatangan | signature
+antrean | line | | BrE: queue
+loket | counter | | loket tiket: ticket window
+petugas | clerk | | di bank: teller; petugas pemerintah: official
+dokumen | document | | dokumen pribadi (jamak): papers
+fotokopi | photocopy | | santai: copy
+prangko | stamp | | resmi: postage stamp
+amplop | envelope
+paket | package | | BrE: parcel
+biaya | fee | | biaya secara umum: cost
+atm | ATM | | BrE juga: cash machine
+uangtunai | cash
+kantorimigrasi | immigration office
+kantorpolisi | police station
+janjitemu | appointment | | make an appointment = membuat janji temu
+suratketerangan | certificate | | surat keterangan dari kantor: official letter
+stempel | stamp | | juga: official stamp
+mengisi | to fill out | | BrE: to fill in
+mengantre | to wait in line | | BrE: to queue
+menyetor | to deposit
+menariktunai | to withdraw cash
+mentransfer | to transfer
+mencetak | to print
+melapor | to report | | report to the police = melapor ke polisi
+menunjukkan | to show
+berlaku | valid
+kedaluwarsa | expired
+# ---------- B1: pergaulan
+sahabat | best friend | | juga: close friend
+kenalanw | acquaintance
+pesta | party
+ultah | birthday
+hadiah | gift | | santai: present
+janji | promise | | janji bertemu: plans
+acara | event | | rencana pribadi: plans
+rahasia | secret
+gosip | gossip
+hubungan | relationship
+pacar | boyfriend | | perempuan: girlfriend
+reuni | reunion | | reuni sekolah: class reunion
+obrolan | chat | | juga: conversation
+mengundang | to invite
+menolak | to turn down | | juga: to refuse, to decline
+menerima | to accept
+membatalkan | to cancel | | lampau: canceled (BrE: cancelled)
+menunda | to postpone | | santai: to put off
+menjemput | to pick up | | I'll pick you up. = Saya jemput kamu.
+mentraktir | to treat | | It's my treat. = Saya yang traktir.
+mengobrol | to chat
+berkenalan | to meet | | Nice to meet you. = Senang berkenalan denganmu.
+merayakan | to celebrate
+bertengkar | to argue | | juga: to have a fight
+berbaikan | to make up | | make up with someone = berbaikan dengan seseorang
+menghubungi | to contact | | santai: to get in touch
+menepati | to keep | | keep a promise = menepati janji
+nongkrong | to hang out
+ramah | friendly
+sibuk | busy
+# ---------- B1: masalah
+masalahw | problem | | juga: issue
+kerusakan | damage | | tak terhitung; kerusakan mesin: fault
+kesalahan | mistake | | juga: error
+dompet | wallet | | dompet perempuan: purse
+ponsel | cell phone | | BrE: mobile phone; santai: phone
+baterai | battery
+tagihan | bill | | AmE di restoran: check
+struk | receipt
+manajer | manager
+pesanan | order
+layananpelanggan | customer service
+kecelakaan | accident
+pengganti | replacement
+solusi | solution
+mengeluh | to complain
+mengganti | to replace | | menukar barang: to exchange
+mencari | to look for | | juga: to search for
+menemukan | to find | | lampau: found
+kehilangan | to lose | | lampau: lost
+memeriksa | to check | | teliti: to inspect
+memintamaaf | to apologize | | BrE: apologise
+memaafkan | to forgive
+mengembalikan | to return | | return an item = mengembalikan barang
+menyelesaikan | to solve | | juga: to resolve; menyelesaikan pekerjaan: to finish
+jatuh | to fall | | lampau: fell
+ketinggalan | to leave behind | | I left my phone in the taxi. = Ponsel saya ketinggalan di taksi.
+tersesat | to get lost | | I'm lost. = Saya tersesat.
+kotor | dirty
+salah | wrong
+kesal | annoyed | | juga: upset
 `,
   phrases: `
 s1 | How are you?
@@ -1102,6 +1257,26 @@ pm1 | Our customers are our top priority.
 pm2 | Sales are up ten percent this month.
 pm3 | We will launch a new product next year.
 pm4 | The invoice will be sent by email.
+rm1 | I'm looking for an apartment near my office.
+rm2 | How much is the rent per month?
+rm3 | The faucet in the bathroom is leaking.
+rm4 | Are electricity and water included?
+pd1 | I'm majoring in engineering.
+pd2 | When is the assignment due?
+pd3 | I have to study for next week's exam.
+pd4 | I'd like to sign up for a language course.
+ly1 | I'd like to open a bank account.
+ly2 | Where do I fill out this form?
+ly3 | I'd like to send this package to Jakarta.
+ly4 | What documents do I need to bring?
+pg1 | Would you like to come to my birthday party?
+pg2 | Sorry, I can't make it on Saturday.
+pg3 | How about we meet next week?
+pg4 | It's my treat this time.
+ms1 | I lost my wallet on the train.
+ms2 | The item I bought is broken.
+ms3 | Sorry, I think there's a mistake on this bill.
+ms4 | Could you help me, please?
 `,
   alphabet: {
     title: "Alfabet dan bunyi",

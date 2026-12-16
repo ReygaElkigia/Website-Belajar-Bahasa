@@ -277,4 +277,100 @@ dl-cerita-7 | แล้วปีหน้าเธอมีแผนจะทำ
 dl-cerita-8 | ฉันอยากไปเรียนต่อต่างประเทศ ตอนนี้เลยเก็บเงินอยู่ | chan yak pai rian to tang prathet, ton ni loei kep ngoen yu.
 dl-cerita-9 | ขอให้สำเร็จนะ | kho hai samret na!
 dl-cerita-10 | ขอบคุณ ถ้าไปถึงแล้ว ฉันจะส่งข่าวมาบอกนะ | khop khun. tha pai thueng laeo, chan cha song khao ma bok na.
+# B1 tambahan
+fr-rumah-1 | ห้องกว้างและสว่าง | hong kwang lae sawang.
+fr-rumah-2 | อพาร์ตเมนต์นี้อยู่ใกล้สถานี | aphatmen ni yu klai sathani.
+fr-rumah-3 | เพื่อนบ้านของฉันเป็นมิตรมาก | phuean ban khong chan pen mit mak.
+fr-rumah-4 | ไฟในครัวดับ | fai nai khrua dap.
+fr-rumah-5 | ช่วยซ่อมหน้าต่างให้เร็วที่สุดนะคะ | chuai som na tang hai reo thi sut na kha.
+fr-rumah-6 | ฉันย้ายมาที่นี่เมื่อเดือนที่แล้ว | chan yai ma thi ni muea duean thi laeo.
+fr-rumah-7 | ต้องทิ้งขยะที่ไหนคะ | tong thing khaya thi nai kha?
+fr-rumah-8 | กรุณาอย่าส่งเสียงดังหลังสี่ทุ่ม | karuna ya song siang dang lang si thum.
+fr-pendidikan-1 | วิชาที่ฉันชอบที่สุดคือคณิตศาสตร์ | wicha thi chan chop thi sut khue khanittasat.
+fr-pendidikan-2 | ฉันลืมทำการบ้าน | chan luem tham kan ban.
+fr-pendidikan-3 | คะแนนสอบของฉันดีกว่าเทอมที่แล้ว | khanaen sop khong chan di kwa thoem thi laeo.
+fr-pendidikan-4 | ช่วยอธิบายอีกครั้งได้ไหมคะ | chuai athibai ik khrang dai mai kha?
+fr-pendidikan-5 | ฉันอยู่หอในมหาวิทยาลัย | chan yu ho nai mahawitthayalai.
+fr-pendidikan-6 | คลาสเริ่มแปดโมงเช้า | khlat roem paet mong chao.
+fr-pendidikan-7 | ขอยืมสมุดจดของเธอหน่อยได้ไหม | kho yuem samut chot khong thoe noi dai mai?
+fr-pendidikan-8 | ปีหน้าฉันจะเรียนจบ | pi na chan cha rian chop.
+fr-layanan-1 | ฉันอยากแลกเงินค่ะ | chan yak laek ngoen kha.
+fr-layanan-2 | กรุณารับบัตรคิวค่ะ | karuna rap bat khio kha.
+fr-layanan-3 | กรุณาเซ็นชื่อตรงนี้ค่ะ | karuna sen chue trong ni kha.
+fr-layanan-4 | บัตรประจำตัวของฉันหมดอายุแล้ว | bat pracham tua khong chan mot ayu laeo.
+fr-layanan-5 | ค่าส่งเท่าไหร่คะ | kha song thao rai kha?
+fr-layanan-6 | ฉันอยากโอนเงินเข้าบัญชีนี้ค่ะ | chan yak on ngoen khao banchi ni kha.
+fr-layanan-7 | ช่องไหนรับทำพาสปอร์ตคะ | chong nai rap tham phatsapot kha?
+fr-layanan-8 | ฉันต้องการถ่ายเอกสารสองแผ่นค่ะ | chan tongkan thai ekkasan song phaen kha.
+fr-pergaulan-1 | เราเป็นเพื่อนกันตั้งแต่มัธยมปลาย | rao pen phuean kan tang tae matthayom plai.
+fr-pergaulan-2 | เย็นนี้ไปนั่งชิลที่คาเฟ่กัน | yen ni pai nang chin thi khafe kan.
+fr-pergaulan-3 | เดี๋ยวฉันไปรับตอนหนึ่งทุ่มนะ | diao chan pai rap ton nueng thum na.
+fr-pergaulan-4 | ขอโทษนะ ฉันต้องยกเลิกนัดของเรา | kho thot na, chan tong yok loek nat khong rao.
+fr-pergaulan-5 | เขาเป็นคนเป็นมิตรมาก | khao pen khon pen mit mak.
+fr-pergaulan-6 | สุขสันต์วันเกิด นี่ของขวัญเล็กๆ ให้เธอ | suk san wan koet! ni khong khwan lek lek hai thoe.
+fr-pergaulan-7 | ถึงแล้วบอกฉันด้วยนะ | thueng laeo bok chan duai na.
+fr-pergaulan-8 | เราฉลองที่เขาเรียนจบด้วยกัน | rao chalong thi khao rian chop duai kan.
+fr-masalah-1 | ฉันลืมมือถือไว้ในแท็กซี่ | chan luem mue thue wai nai thaeksi.
+fr-masalah-2 | แบตหมดเร็ว | baet mot reo.
+fr-masalah-3 | ฉันอยากคืนสินค้านี้ค่ะ | chan yak khuen sinkha ni kha.
+fr-masalah-4 | ของที่สั่งไว้ยังไม่มาเลย | khong thi sang wai yang mai ma loei.
+fr-masalah-5 | ฉันหลงทาง ที่นี่ที่ไหนคะ | chan long thang. thi ni thi nai kha?
+fr-masalah-6 | ไม่เป็นไร ฉันให้อภัย | mai pen rai, chan hai aphai.
+fr-masalah-7 | เปลี่ยนเป็นอันใหม่ได้ไหมคะ | plian pen an mai dai mai kha?
+fr-masalah-8 | ปัญหาเรียบร้อยแล้ว ขอบคุณที่ช่วยนะคะ | panha riap roi laeo. khop khun thi chuai na kha.
+# rumah: pemilik apartemen (pria)
+dl-rumah-1 | เชิญเข้ามาเลยครับ นี่ห้องนั่งเล่นครับ | choen khao ma loei khrap. ni hong nang len khrap.
+dl-rumah-2 | ว้าว กว้างดีนะคะ มีห้องนอนกี่ห้องคะ | wao, kwang di na kha. mi hong non ki hong kha?
+dl-rumah-3 | มีห้องนอนสองห้อง ห้องน้ำหนึ่งห้องครับ | mi hong non song hong, hong nam nueng hong khrap.
+dl-rumah-4 | ค่าเช่าเดือนละเท่าไหร่คะ | kha chao duean la thao rai kha?
+dl-rumah-5 | เดือนละหนึ่งหมื่นห้าพันบาท รวมค่าน้ำแล้วครับ | duean la nueng muen ha phan bat, ruam kha nam laeo khrap. | Lima belas ribu baht sebulan, sudah termasuk air.
+dl-rumah-6 | แล้วค่าไฟล่ะคะ | laeo kha fai la kha?
+dl-rumah-7 | ค่าไฟจ่ายเองครับ มีตู้เย็นกับเครื่องซักผ้าให้แล้ว | kha fai chai eng khrap. mi tu yen kap khrueang sak pha hai laeo.
+dl-rumah-8 | ถ้ามีอะไรเสีย ใครเป็นคนซ่อมคะ | tha mi arai sia, khrai pen khon som kha?
+dl-rumah-9 | ผมเองครับ โทรหาผมได้ตลอดเลยครับ | phom eng khrap. tho ha phom dai talot loei khrap.
+dl-rumah-10 | ตกลงค่ะ ฉันจะเช่าห้องนี้ค่ะ | toklong kha, chan cha chao hong ni kha.
+# pendidikan: petugas pendaftaran (wanita)
+dl-pendidikan-1 | สวัสดีค่ะ มีอะไรให้ช่วยไหมคะ | sawatdi kha. mi arai hai chuai mai kha? | Halo. Ada yang bisa saya bantu?
+dl-pendidikan-2 | ฉันอยากสมัครคอร์สภาษาสำหรับผู้เริ่มต้นค่ะ | chan yak samak khot phasa samrap phu roem ton kha.
+dl-pendidikan-3 | ได้ค่ะ จะเรียนรอบเช้าหรือรอบค่ำคะ | dai kha. cha rian rop chao rue rop kham kha?
+dl-pendidikan-4 | รอบค่ำค่ะ เพราะกลางวันฉันเรียนที่มหาวิทยาลัย | rop kham kha, phro klang wan chan rian thi mahawitthayalai.
+dl-pendidikan-5 | รอบค่ำเริ่มหนึ่งทุ่ม สัปดาห์ละสองครั้งค่ะ | rop kham roem nueng thum, sapda la song khrang kha.
+dl-pendidikan-6 | หนึ่งเทอมเรียนนานแค่ไหนคะ | nueng thoem rian nan khae nai kha?
+dl-pendidikan-7 | สี่เดือนค่ะ ปลายเทอมมีสอบ | si duean kha. plai thoem mi sop.
+dl-pendidikan-8 | ถ้าสอบตกจะทำยังไงคะ | tha sop tok cha tham yang ngai kha?
+dl-pendidikan-9 | เรียนซ้ำในเทอมถัดไปได้ค่ะ | rian sam nai thoem that pai dai kha.
+dl-pendidikan-10 | โอเคค่ะ งั้นฉันกรอกใบสมัครเลยนะคะ | oke kha. ngan chan krok bai samak loei na kha.
+# layanan: petugas bank (pria)
+dl-layanan-1 | สวัสดีครับ เชิญนั่งครับ | sawatdi khrap. choen nang khrap. | Halo. Silakan duduk.
+dl-layanan-2 | สวัสดีค่ะ ฉันอยากเปิดบัญชีออมทรัพย์ค่ะ | sawatdi kha. chan yak poet banchi om sap kha. | Halo. Saya ingin membuka rekening tabungan.
+dl-layanan-3 | ขอดูบัตรประจำตัวหน่อยครับ | kho du bat pracham tua noi khrap.
+dl-layanan-4 | นี่พาสปอร์ตค่ะ บัตรประจำตัวของฉันยังทำไม่เสร็จ | ni phatsapot kha. bat pracham tua khong chan yang tham mai set.
+dl-layanan-5 | ไม่เป็นไรครับ กรอกแบบฟอร์มนี้ก่อนนะครับ | mai pen rai khrap. krok baep fom ni kon na khrap.
+dl-layanan-6 | มีค่าธรรมเนียมไหมคะ | mi kha thamniam mai kha?
+dl-layanan-7 | มีครับ นิดหน่อยทุกเดือน ฝากครั้งแรกขั้นต่ำห้าร้อยบาทครับ | mi khrap, nit noi thuk duean. fak khrang raek khan tam ha roi bat khrap. | Ada, sedikit setiap bulan. Setoran pertama minimal lima ratus baht.
+dl-layanan-8 | ค่ะ แล้วบัตรเอทีเอ็มจะได้เมื่อไหร่คะ | kha. laeo bat e thi em cha dai muea rai kha?
+dl-layanan-9 | ได้วันนี้เลยครับ เซ็นชื่อตรงนี้ด้วยครับ | dai wan ni loei khrap. sen chue trong ni duai khrap.
+dl-layanan-10 | ขอบคุณมากนะคะที่ช่วย | khop khun mak na kha thi chuai.
+# pergaulan: teman (santai)
+dl-pergaulan-1 | เฮ้ ไม่เจอกันนานเลย สบายดีไหม | he, mai choe kan nan loei! sabai di mai?
+dl-pergaulan-2 | สบายดี อ้อ เสาร์นี้วันเกิดฉันนะ | sabai di! o, sao ni wan koet chan na.
+dl-pergaulan-3 | ว้าว ยินดีด้วย มีจัดงานอะไรไหม | wao, yindi duai! mi chat ngan arai mai?
+dl-pergaulan-4 | มีปาร์ตี้เล็กๆ ที่บ้าน มาไหม | mi pati lek lek thi ban. ma mai?
+dl-pergaulan-5 | อยากไปมากเลย แต่เสาร์บ่ายฉันต้องทำงาน | yak pai mak loei, tae sao bai chan tong tham ngan.
+dl-pergaulan-6 | ไม่เป็นไร ปาร์ตี้เริ่มหนึ่งทุ่ม | mai pen rai, pati roem nueng thum.
+dl-pergaulan-7 | งั้นไปได้ ต้องเอาอะไรไปไหม | ngan pai dai. tong ao arai pai mai?
+dl-pergaulan-8 | ไม่ต้อง มาตัวเปล่าได้เลย | mai tong, ma tua plao dai loei.
+dl-pergaulan-9 | โอเค แล้วส่งที่อยู่มาด้วยนะ | oke! laeo song thi yu ma duai na.
+dl-pergaulan-10 | ได้เลย เดี๋ยวส่งทางไลน์ไปให้ | dai loei, diao song thang lai pai hai. | Siap, nanti saya kirim lewat LINE.
+# masalah: petugas toko (pria)
+dl-masalah-1 | สวัสดีครับ มีอะไรให้ช่วยไหมครับ | sawatdi khrap. mi arai hai chuai mai khrap? | Halo. Ada yang bisa dibantu?
+dl-masalah-2 | เมื่อวานฉันซื้อพัดลมตัวนี้ แต่เปิดไม่ติดค่ะ | muea wan chan sue phatlom tua ni, tae poet mai tit kha.
+dl-masalah-3 | ขออภัยในความไม่สะดวกครับ ขอดูใบเสร็จหน่อยได้ไหมครับ | kho aphai nai khwam mai saduak khrap. kho du bai set noi dai mai khrap?
+dl-masalah-4 | นี่ใบเสร็จค่ะ ฉันลองเสียบสองปลั๊กแล้ว | ni bai set kha. chan long siap song plak laeo.
+dl-masalah-5 | ครับ ขอผมตรวจดูก่อนนะครับ | khrap, kho phom truat du kon na khrap.
+dl-masalah-6 | ถ้าได้ ฉันขอเปลี่ยนเป็นตัวใหม่ค่ะ | tha dai, chan kho plian pen tua mai kha.
+dl-masalah-7 | เสียจริงๆ ครับ เดี๋ยวเปลี่ยนตัวใหม่ให้นะครับ | sia ching ching khrap. diao plian tua mai hai na khrap.
+dl-masalah-8 | ขอบคุณค่ะ ยังอยู่ในประกันไหมคะ | khop khun kha. yang yu nai prakan mai kha?
+dl-masalah-9 | ครับ รับประกันหนึ่งปีครับ ต้องขออภัยอีกครั้งนะครับ | khrap, rap prakan nueng pi khrap. tong kho aphai ik khrang na khrap.
+dl-masalah-10 | ไม่เป็นไรค่ะ เรื่องเรียบร้อยแล้ว | mai pen rai kha. rueang riap roi laeo.
 `;

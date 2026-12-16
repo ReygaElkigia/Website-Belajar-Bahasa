@@ -261,4 +261,95 @@ dl-cerita-7 | 그럼 내년 계획은 뭐야? | geureom naenyeon gyehoegeun mwoy
 dl-cerita-8 | 유학 가고 싶어서 지금 돈 모으고 있어. | yuhak gago sipeoseo jigeum don moeugo isseo.
 dl-cerita-9 | 꼭 잘되길 바랄게! | kkok jaldoegil baralge!
 dl-cerita-10 | 고마워. 거기 가면 연락할게. | gomawo. geogi gamyeon yeollakhalge.
+# B1 tambahan
+fr-rumah-1 | 방이 넓고 밝아요. | bangi neolgo balgayo.
+fr-rumah-2 | 이 아파트는 역에서 가까워요. | i apateuneun yeogeseo gakkawoyo.
+fr-rumah-3 | 우리 이웃은 정말 친절해요. | uri iuseun jeongmal chinjeolhaeyo.
+fr-rumah-4 | 부엌 불이 안 켜져요. | bueok buri an kyeojyeoyo.
+fr-rumah-5 | 창문 좀 빨리 고쳐 주세요. | changmun jom ppalli gochyeo juseyo.
+fr-rumah-6 | 지난달에 여기로 이사 왔어요. | jinandare yeogiro isa wasseoyo.
+fr-rumah-7 | 쓰레기는 어디에 버려야 해요? | sseuregineun eodie beoryeoya haeyo?
+fr-rumah-8 | 밤 열 시 이후에는 조용히 해 주세요. | bam yeol si ihueneun joyonghi hae juseyo.
+fr-pendidikan-1 | 제가 제일 좋아하는 과목은 수학이에요. | jega jeil joahaneun gwamogeun suhagieyo.
+fr-pendidikan-2 | 숙제하는 걸 깜빡했어요. | sukjehaneun geol kkamppakaesseoyo.
+fr-pendidikan-3 | 지난 학기보다 시험 점수가 더 좋아졌어요. | jinan hakgiboda siheom jeomsuga deo joajyeosseoyo.
+fr-pendidikan-4 | 한 번 더 설명해 주시겠어요? | han beon deo seolmyeonghae jusigesseoyo?
+fr-pendidikan-5 | 학교 기숙사에 살아요. | hakgyo gisuksae sarayo.
+fr-pendidikan-6 | 수업은 아침 여덟 시에 시작해요. | sueobeun achim yeodeol sie sijakaeyo.
+fr-pendidikan-7 | 네 공책 좀 빌려도 돼? | ne gongchaek jom billyeodo dwae?
+fr-pendidikan-8 | 내년에 졸업해요. | naenyeone joreopaeyo.
+fr-layanan-1 | 환전하고 싶어요. | hwanjeonhago sipeoyo.
+fr-layanan-2 | 번호표를 뽑아 주세요. | beonhopyoreul ppoba juseyo.
+fr-layanan-3 | 여기에 서명해 주세요. | yeogie seomyeonghae juseyo.
+fr-layanan-4 | 제 신분증이 만료됐어요. | je sinbunjeungi mallyodwaesseoyo.
+fr-layanan-5 | 배송비가 얼마예요? | baesongbiga eolmayeyo?
+fr-layanan-6 | 이 계좌로 돈을 보내고 싶어요. | i gyejwaro doneul bonaego sipeoyo.
+fr-layanan-7 | 여권은 어느 창구에서 해요? | yeogwoneun eoneu changgueseo haeyo?
+fr-layanan-8 | 두 장 복사해야 해요. | du jang boksahaeya haeyo.
+fr-pergaulan-1 | 우리는 고등학교 때부터 친구야. | urineun godeunghakgyo ttaebuteo chinguya.
+fr-pergaulan-2 | 이따 오후에 카페에서 놀자. | itta ohue kapeeseo nolja.
+fr-pergaulan-3 | 일곱 시에 데리러 갈게. | ilgop sie derireo galge.
+fr-pergaulan-4 | 미안, 우리 약속 취소해야 할 것 같아. | mian, uri yaksok chwisohaeya hal geot gata.
+fr-pergaulan-5 | 그 사람 진짜 친절해. | geu saram jinjja chinjeolhae.
+fr-pergaulan-6 | 생일 축하해! 이거 작은 선물이야. | saengil chukahae! igeo jageun seonmuriya.
+fr-pergaulan-7 | 도착하면 연락해 줘. | dochakamyeon yeollakae jwo.
+fr-pergaulan-8 | 우리는 다 같이 졸업을 축하했어. | urineun da gachi joreobeul chukahaesseo.
+fr-masalah-1 | 택시에 휴대폰을 두고 내렸어요. | taeksie hyudaeponeul dugo naeryeosseoyo.
+fr-masalah-2 | 배터리가 빨리 닳아요. | baeteoriga ppalli darayo.
+fr-masalah-3 | 이 물건을 반품하고 싶어요. | i mulgeoneul banpumhago sipeoyo.
+fr-masalah-4 | 주문한 게 아직 안 왔어요. | jumunhan ge ajik an wasseoyo.
+fr-masalah-5 | 길을 잃었어요. 여기가 어디예요? | gireul ireosseoyo. yeogiga eodiyeyo?
+fr-masalah-6 | 괜찮아요, 용서할게요. | gwaenchanayo, yongseohalgeyo.
+fr-masalah-7 | 새 걸로 바꿔 주실 수 있어요? | sae geollo bakkwo jusil su isseoyo?
+fr-masalah-8 | 문제가 해결됐어요. 도와주셔서 감사합니다. | munjega haegyeoldwaesseoyo. dowajusyeoseo gamsahamnida.
+dl-rumah-1 | 들어오세요. 여기가 거실이에요. | deureooseyo. yeogiga geosirieyo.
+dl-rumah-2 | 와, 꽤 넓네요. 침실이 몇 개예요? | wa, kkwae neolleyo. chimsiri myeot gaeyeyo?
+dl-rumah-3 | 침실 두 개하고 욕실 하나예요. | chimsil du gaehago yoksil hanayeyo.
+dl-rumah-4 | 월세가 한 달에 얼마예요? | wolsega han dare eolmayeyo?
+dl-rumah-5 | 한 달에 칠십만 원이고, 수도세 포함이에요. | han dare chilsimman wonigo, sudose pohamieyo. | Tujuh ratus ribu won sebulan, sudah termasuk air.
+dl-rumah-6 | 전기세는요? | jeongiseneunyo?
+dl-rumah-7 | 전기세는 따로 내셔야 해요. 냉장고랑 세탁기는 있어요. | jeongiseneun ttaro naesyeoya haeyo. naengjanggorang setakgineun isseoyo.
+dl-rumah-8 | 뭐가 고장 나면 누가 고쳐 줘요? | mwoga gojang namyeon nuga gochyeo jwoyo?
+dl-rumah-9 | 제가요. 언제든지 연락 주세요. | jegayo. eonjedeunji yeollak juseyo.
+dl-rumah-10 | 좋아요, 이 집으로 할게요. | joayo, i jibeuro halgeyo.
+dl-pendidikan-1 | 안녕하세요. 무엇을 도와드릴까요? | annyeonghaseyo. mueoseul dowadeurilkkayo?
+dl-pendidikan-2 | 초급 어학 강좌에 등록하고 싶어요. | chogeup eohak gangjwae deungnokago sipeoyo.
+dl-pendidikan-3 | 네. 오전반하고 저녁반 중에 어느 쪽이 좋으세요? | ne. ojeonbanhago jeonyeokban junge eoneu jjogi joeuseyo?
+dl-pendidikan-4 | 저녁반이요. 낮에는 대학교 수업이 있어서요. | jeonyeokbaniyo. najeneun daehakgyo sueobi isseoseoyo.
+dl-pendidikan-5 | 저녁반은 일곱 시에 시작하고, 일주일에 두 번이에요. | jeonyeokbaneun ilgop sie sijakago, iljuire du beonieyo.
+dl-pendidikan-6 | 한 학기는 얼마나 걸려요? | han hakgineun eolmana geollyeoyo?
+dl-pendidikan-7 | 넉 달이에요. 학기 말에 시험이 있어요. | neok darieyo. hakgi mare siheomi isseoyo.
+dl-pendidikan-8 | 시험에 떨어지면 어떻게 돼요? | siheome tteoreojimyeon eotteoke dwaeyo?
+dl-pendidikan-9 | 다음 학기에 다시 들으시면 돼요. | daeum hakgie dasi deureusimyeon dwaeyo.
+dl-pendidikan-10 | 알겠습니다. 지금 신청서를 작성할게요. | algetseumnida. jigeum sincheongseoreul jakseonghalgeyo.
+dl-layanan-1 | 안녕하세요. 앉으세요. | annyeonghaseyo. anjeuseyo.
+dl-layanan-2 | 안녕하세요. 예금 통장을 만들고 싶어요. | annyeonghaseyo. yegeum tongjangeul mandeulgo sipeoyo.
+dl-layanan-3 | 신분증 좀 보여 주시겠어요? | sinbunjeung jom boyeo jusigesseoyo?
+dl-layanan-4 | 여기 여권이요. 외국인등록증은 아직 처리 중이에요. | yeogi yeogwoniyo. oegugindeungnokjeungeun ajik cheori jungieyo. | Ini paspor saya. Kartu registrasi orang asing saya masih diproses.
+dl-layanan-5 | 괜찮습니다. 먼저 이 신청서를 작성해 주세요. | gwaenchanseumnida. meonjeo i sincheongseoreul jakseonghae juseyo.
+dl-layanan-6 | 수수료가 있어요? | susuryoga isseoyo?
+dl-layanan-7 | 네, 매달 조금 있어요. 첫 입금은 최소 만 원이에요. | ne, maedal jogeum isseoyo. cheot ipgeumeun choeso man wonieyo. | Ada, sedikit setiap bulan. Setoran pertama minimal sepuluh ribu won.
+dl-layanan-8 | 알겠어요. 체크카드는 언제 나와요? | algesseoyo. chekeukadeuneun eonje nawayo?
+dl-layanan-9 | 오늘 바로 나와요. 여기에 서명해 주세요. | oneul baro nawayo. yeogie seomyeonghae juseyo.
+dl-layanan-10 | 도와주셔서 정말 감사합니다. | dowajusyeoseo jeongmal gamsahamnida.
+dl-pergaulan-1 | 야, 오랜만이야! 잘 지냈어? | ya, oraenmaniya! jal jinaesseo?
+dl-pergaulan-2 | 응, 잘 지냈어! 아, 맞다. 이번 토요일이 내 생일이야. | eung, jal jinaesseo! a, matda. ibeon toyoiri nae saengiriya.
+dl-pergaulan-3 | 와, 축하해! 뭐 해? | wa, chukahae! mwo hae?
+dl-pergaulan-4 | 집에서 작은 파티 해. 올래? | jibeseo jageun pati hae. ollae?
+dl-pergaulan-5 | 진짜 가고 싶은데, 토요일 낮에는 일해. | jinjja gago sipeunde, toyoil najeneun ilhae.
+dl-pergaulan-6 | 괜찮아, 파티는 저녁 일곱 시부터야. | gwaenchana, patineun jeonyeok ilgop sibuteoya.
+dl-pergaulan-7 | 그럼 갈 수 있어. 뭐 가져갈까? | geureom gal su isseo. mwo gajyeogalkka?
+dl-pergaulan-8 | 아니, 괜찮아. 그냥 와. | ani, gwaenchana. geunyang wa.
+dl-pergaulan-9 | 알았어! 이따 주소 알려 줘. | arasseo! itta juso allyeo jwo.
+dl-pergaulan-10 | 그래, 이따 메시지로 보낼게. | geurae, itta mesijiro bonaelge.
+dl-masalah-1 | 어서 오세요. 무엇을 도와드릴까요? | eoseo oseyo. mueoseul dowadeurilkkayo?
+dl-masalah-2 | 어제 이 선풍기를 샀는데 켜지지가 않아요. | eoje i seonpunggireul sanneunde kyeojijiga anayo.
+dl-masalah-3 | 불편을 드려 죄송합니다. 영수증 좀 보여 주시겠어요? | bulpyeoneul deuryeo joesonghamnida. yeongsujeung jom boyeo jusigesseoyo?
+dl-masalah-4 | 여기 영수증이요. 콘센트 두 군데에 꽂아 봤어요. | yeogi yeongsujeungiyo. konsenteu du gundee kkoja bwasseoyo.
+dl-masalah-5 | 네, 먼저 확인해 볼게요. | ne, meonjeo hwaginhae bolgeyo.
+dl-masalah-6 | 가능하면 새 걸로 바꾸고 싶어요. | ganeunghamyeon sae geollo bakkugo sipeoyo.
+dl-masalah-7 | 고장이 맞네요. 새 제품으로 바꿔 드릴게요. | gojangi manneyo. sae jepumeuro bakkwo deurilgeyo.
+dl-masalah-8 | 감사합니다. 보증 기간이 아직 남아 있어요? | gamsahamnida. bojeung gigani ajik nama isseoyo?
+dl-masalah-9 | 네, 보증 기간은 일 년이에요. 다시 한번 죄송합니다. | ne, bojeung giganeun il lyeonieyo. dasi hanbeon joesonghamnida.
+dl-masalah-10 | 괜찮아요. 문제가 해결됐네요. | gwaenchanayo. munjega haegyeoldwaenneyo.
 `;

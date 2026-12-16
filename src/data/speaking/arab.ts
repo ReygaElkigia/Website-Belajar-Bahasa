@@ -293,4 +293,105 @@ dl-cerita-7 | وما خطتكِ للسنة القادمة؟ | wa-mā khuṭṭat
 dl-cerita-8 | أريد أن أدرس في الخارج، لذلك أدخر المال الآن. | urīdu an adrusa fī al-khārij, li-dhālika addakhiru al-māl al-ān.
 dl-cerita-9 | بالتوفيق! | bit-tawfīq!
 dl-cerita-10 | شكرا. عندما أصل إلى هناك، سأرسل إليكِ أخباري. | shukran. ʿindamā aṣilu ilā hunāka, sa-ursilu ilayki akhbārī.
+# B1 tambahan
+# unit rumah
+fr-rumah-1 | الغرفة واسعة ومشرقة. | al-ghurfa wāsiʿa wa-mushriqa.
+fr-rumah-2 | هذه الشقة قريبة من المحطة. | hādhihi ash-shaqqa qarība min al-maḥaṭṭa.
+fr-rumah-3 | جاري ودود جدا. | jārī wadūd jiddan.
+fr-rumah-4 | المصباح في المطبخ لا يعمل. | al-miṣbāḥ fī al-maṭbakh lā yaʿmal.
+fr-rumah-5 | أصلح النافذة بأسرع ما يمكن من فضلك. | aṣliḥ an-nāfidha bi-asraʿ mā yumkin min faḍlik.
+fr-rumah-6 | انتقلت إلى هنا الشهر الماضي. | intaqaltu ilā hunā ash-shahr al-māḍī.
+fr-rumah-7 | أين أرمي القمامة؟ | ayna armī al-qumāma?
+fr-rumah-8 | من فضلكم، لا تحدثوا ضجيجا بعد الساعة العاشرة ليلا. | min faḍlikum, lā tuḥdithū ḍajījan baʿda as-sāʿa al-ʿāshira laylan.
+# unit pendidikan
+fr-pendidikan-1 | مادتي المفضلة هي الرياضيات. | māddatī al-mufaḍḍala hiya ar-riyāḍiyyāt.
+fr-pendidikan-2 | نسيت أن أحل الواجب. | nasītu an aḥulla al-wājib.
+fr-pendidikan-3 | درجتي في الامتحان أفضل من الفصل الماضي. | darajatī fī al-imtiḥān afḍal min al-faṣl al-māḍī.
+fr-pendidikan-4 | هل يمكنك أن تشرح مرة أخرى من فضلك؟ | hal yumkinuka an tashraḥa marra ukhrā min faḍlik?
+fr-pendidikan-5 | أسكن في السكن الجامعي. | askunu fī as-sakan al-jāmiʿī.
+fr-pendidikan-6 | يبدأ الدرس في الساعة الثامنة صباحا. | yabdaʾu ad-dars fī as-sāʿa ath-thāmina ṣabāḥan.
+fr-pendidikan-7 | هل يمكنني أن أستعير دفترك؟ | hal yumkinunī an astaʿīra daftarak?
+fr-pendidikan-8 | سأتخرج في السنة القادمة. | sa-atakharraju fī as-sana al-qādima.
+# unit layanan
+fr-layanan-1 | أريد أن أصرف بعض النقود. | urīdu an aṣrifa baʿḍ an-nuqūd.
+fr-layanan-2 | خذ رقم الانتظار من فضلك. | khudh raqm al-intiẓār min faḍlik.
+fr-layanan-3 | وقع هنا من فضلك. | waqqiʿ hunā min faḍlik.
+fr-layanan-4 | انتهت صلاحية بطاقة هويتي. | intahat ṣalāḥiyyat biṭāqat huwiyyatī.
+fr-layanan-5 | كم تكلفة الشحن؟ | kam taklifat ash-shaḥn?
+fr-layanan-6 | أريد أن أحول مالا إلى هذا الحساب. | urīdu an uḥawwila mālan ilā hādhā al-ḥisāb.
+fr-layanan-7 | أي شباك مسؤول عن جوازات السفر؟ | ayyu shubbāk masʾūl ʿan jawāzāt as-safar?
+fr-layanan-8 | أحتاج إلى نسختين مصورتين. | aḥtāju ilā nuskhatayn muṣawwaratayn.
+# unit pergaulan
+fr-pergaulan-1 | نحن أصدقاء منذ المدرسة الثانوية. | naḥnu aṣdiqāʾ mundhu al-madrasa ath-thānawiyya.
+fr-pergaulan-2 | هيا نجلس في المقهى بعد العصر. | hayyā najlis fī al-maqhā baʿda al-ʿaṣr.
+fr-pergaulan-3 | سأمر عليك في السابعة، اتفقنا؟ | sa-amurru ʿalayk fī as-sābiʿa, ittafaqnā?
+fr-pergaulan-4 | آسفة، يجب أن ألغي موعدنا. | āsifa, yajibu an ulghiya mawʿidanā.
+fr-pergaulan-5 | إنه شخص ودود جدا. | innahu shakhṣ wadūd jiddan.
+fr-pergaulan-6 | عيد ميلاد سعيد! هذه هدية صغيرة لك. | ʿīd mīlād saʿīd! hādhihi hadiyya ṣaghīra lak.
+fr-pergaulan-7 | أخبرني عندما تصل. | akhbirnī ʿindamā taṣil.
+fr-pergaulan-8 | احتفلنا بتخرجه معا. | iḥtafalnā bi-takharrujihi maʿan.
+# unit masalah
+fr-masalah-1 | نسيت هاتفي في سيارة الأجرة. | nasītu hātifī fī sayyārat al-ujra.
+fr-masalah-2 | البطارية تفرغ بسرعة. | al-baṭṭāriyya tafrughu bi-surʿa.
+fr-masalah-3 | أريد أن أرجع هذه السلعة. | urīdu an urjiʿa hādhihi as-silʿa.
+fr-masalah-4 | لم يصل طلبي بعد. | lam yaṣil ṭalabī baʿd.
+fr-masalah-5 | ضللت الطريق. أين أنا الآن؟ | ḍalaltu aṭ-ṭarīq. ayna anā al-ān?
+fr-masalah-6 | لا بأس، سامحتك. | lā baʾs, sāmaḥtuk.
+fr-masalah-7 | هل يمكن استبدالها بواحدة جديدة؟ | hal yumkinu istibdāluhā bi-wāḥida jadīda?
+fr-masalah-8 | حُلت المشكلة. شكرا على مساعدتك. | ḥullat al-mushkila. shukran ʿalā musāʿadatik.
+# dialog rumah (pemilik apartemen laki-laki)
+dl-rumah-1 | تفضلي بالدخول. هذه غرفة الجلوس. | tafaḍḍalī bid-dukhūl. hādhihi ghurfat al-julūs.
+dl-rumah-2 | ما شاء الله، إنها واسعة. كم غرفة نوم فيها؟ | mā shāʾa allāh, innahā wāsiʿa. kam ghurfat nawm fīhā?
+dl-rumah-3 | فيها غرفتا نوم وحمام واحد. | fīhā ghurfatā nawm wa-ḥammām wāḥid.
+dl-rumah-4 | كم الإيجار في الشهر؟ | kam al-ījār fī ash-shahr?
+dl-rumah-5 | ثلاثة آلاف ريال في الشهر، شاملة الماء. | thalāthat ālāf riyāl fī ash-shahr, shāmila al-māʾ. | Tiga ribu riyal sebulan, sudah termasuk air.
+dl-rumah-6 | وماذا عن الكهرباء؟ | wa-mādhā ʿan al-kahrabāʾ?
+dl-rumah-7 | الكهرباء على حسابكِ. والثلاجة والغسالة موجودتان. | al-kahrabāʾ ʿalā ḥisābiki. wath-thallāja wal-ghassāla mawjūdatān.
+dl-rumah-8 | إذا تعطل شيء، من يصلحه؟ | idhā taʿaṭṭala shayʾ, man yuṣliḥuh?
+dl-rumah-9 | أنا. اتصلي بي في أي وقت. | anā. ittaṣilī bī fī ayy waqt.
+dl-rumah-10 | حسنا، أريد أن أستأجر هذه الشقة. | ḥasanan, urīdu an astaʾjira hādhihi ash-shaqqa.
+# dialog pendidikan (petugas pendaftaran perempuan)
+dl-pendidikan-1 | مرحبا. كيف أستطيع مساعدتكِ؟ | marḥaban. kayfa astaṭīʿu musāʿadataki? | Halo. Ada yang bisa saya bantu?
+dl-pendidikan-2 | أريد أن أسجل في دورة لغة للمبتدئين. | urīdu an usajjila fī dawrat lugha lil-mubtadiʾīn.
+dl-pendidikan-3 | حسنا. هل تريدين الفصل الصباحي أم المسائي؟ | ḥasanan. hal turīdīna al-faṣl aṣ-ṣabāḥī am al-masāʾī?
+dl-pendidikan-4 | المسائي، لأنني أدرس في الجامعة نهارا. | al-masāʾī, li-annanī adrusu fī al-jāmiʿa nahāran.
+dl-pendidikan-5 | يبدأ الفصل المسائي في السابعة، مرتين في الأسبوع. | yabdaʾu al-faṣl al-masāʾī fī as-sābiʿa, marratayn fī al-usbūʿ.
+dl-pendidikan-6 | كم مدة الفصل الدراسي؟ | kam muddat al-faṣl ad-dirāsī?
+dl-pendidikan-7 | أربعة أشهر، وفي نهاية الفصل امتحان. | arbaʿat ashhur, wa-fī nihāyat al-faṣl imtiḥān.
+dl-pendidikan-8 | وإذا رسبت في الامتحان؟ | wa-idhā rasabtu fī al-imtiḥān?
+dl-pendidikan-9 | يمكنكِ أن تعيدي الدورة في الفصل التالي. | yumkinuki an tuʿīdī ad-dawra fī al-faṣl at-tālī.
+dl-pendidikan-10 | حسنا. سأملأ استمارة التسجيل الآن. | ḥasanan. sa-amlaʾu istimārat at-tasjīl al-ān.
+# dialog layanan (petugas bank laki-laki)
+dl-layanan-1 | صباح الخير. تفضلي بالجلوس. | ṣabāḥ al-khayr. tafaḍḍalī bil-julūs.
+dl-layanan-2 | صباح النور. أريد أن أفتح حساب توفير. | ṣabāḥ an-nūr. urīdu an aftaḥa ḥisāb tawfīr.
+dl-layanan-3 | هل يمكنني أن أرى بطاقة هويتكِ؟ | hal yumkinunī an arā biṭāqat huwiyyatiki?
+dl-layanan-4 | هذا جواز سفري. بطاقة هويتي ما زالت قيد الإصدار. | hādhā jawāz safarī. biṭāqat huwiyyatī mā zālat qayd al-iṣdār.
+dl-layanan-5 | لا بأس. املئي هذه الاستمارة أولا من فضلكِ. | lā baʾs. imlaʾī hādhihi al-istimāra awwalan min faḍliki.
+dl-layanan-6 | هل توجد رسوم إدارية؟ | hal tūjadu rusūm idāriyya?
+dl-layanan-7 | نعم، مبلغ بسيط كل شهر. والإيداع الأول مئة ريال على الأقل. | naʿam, mablagh basīṭ kulla shahr. wal-īdāʿ al-awwal miʾat riyāl ʿalā al-aqall. | Ada, sedikit setiap bulan. Setoran pertama minimal seratus riyal.
+dl-layanan-8 | حسنا. متى تصبح بطاقة الصراف جاهزة؟ | ḥasanan. matā tuṣbiḥu biṭāqat aṣ-ṣarrāf jāhiza?
+dl-layanan-9 | اليوم نفسه. وقعي هنا من فضلكِ. | al-yawm nafsuh. waqqiʿī hunā min faḍliki.
+dl-layanan-10 | شكرا جزيلا على مساعدتك. | shukran jazīlan ʿalā musāʿadatik.
+# dialog pergaulan (teman perempuan)
+dl-pergaulan-1 | أهلا! لم نلتق منذ زمن. كيف حالكِ؟ | ahlan! lam naltaqi mundhu zaman. kayfa ḥāluki?
+dl-pergaulan-2 | بخير! بالمناسبة، يوم السبت هذا عيد ميلادي. | bikhayr! bil-munāsaba, yawm as-sabt hādhā ʿīd mīlādī.
+dl-pergaulan-3 | كل عام وأنتِ بخير! هل هناك احتفال؟ | kullu ʿām wa-anti bikhayr! hal hunāka iḥtifāl?
+dl-pergaulan-4 | حفلة صغيرة في البيت. هل تأتين؟ | ḥafla ṣaghīra fī al-bayt. hal taʾtīna?
+dl-pergaulan-5 | أود ذلك كثيرا، لكنني أعمل يوم السبت ظهرا. | awaddu dhālika kathīran, lākinnanī aʿmalu yawm as-sabt ẓuhran.
+dl-pergaulan-6 | لا مشكلة، الحفلة تبدأ في السابعة مساء. | lā mushkila, al-ḥafla tabdaʾu fī as-sābiʿa masāʾan.
+dl-pergaulan-7 | إذن أستطيع. هل أحضر شيئا معي؟ | idhan astaṭīʿ. hal uḥḍiru shayʾan maʿī?
+dl-pergaulan-8 | لا داعي، تعالي فقط. | lā dāʿī, taʿālay faqaṭ.
+dl-pergaulan-9 | حسنا! أرسلي لي العنوان لاحقا. | ḥasanan! arsilī lī al-ʿunwān lāḥiqan.
+dl-pergaulan-10 | أكيد، سأرسله لكِ في رسالة. | akīd, sa-ursiluhu laki fī risāla.
+# dialog masalah (petugas toko laki-laki)
+dl-masalah-1 | مساء الخير. هل من خدمة؟ | masāʾ al-khayr. hal min khidma?
+dl-masalah-2 | اشتريت هذه المروحة أمس، لكنها لا تعمل. | ishtaraytu hādhihi al-mirwaḥa ams, lākinnahā lā taʿmal.
+dl-masalah-3 | نعتذر عن الإزعاج. هل يمكنني أن أرى الإيصال؟ | naʿtadhiru ʿan al-izʿāj. hal yumkinunī an arā al-īṣāl?
+dl-masalah-4 | هذا هو الإيصال. جربتها في مقبسين مختلفين. | hādhā huwa al-īṣāl. jarrabtuhā fī miqbasayn mukhtalifayn.
+dl-masalah-5 | حسنا، دعيني أفحصها أولا. | ḥasanan, daʿīnī afḥaṣuhā awwalan.
+dl-masalah-6 | إن أمكن، أريد استبدالها بواحدة جديدة. | in amkana, urīdu istibdālahā bi-wāḥida jadīda.
+dl-masalah-7 | فعلا هي معطلة. سنستبدلها لكِ بواحدة جديدة. | fiʿlan hiya muʿaṭṭala. sa-nastabdiluhā laki bi-wāḥida jadīda.
+dl-masalah-8 | شكرا. هل ما زال عليها ضمان؟ | shukran. hal mā zāla ʿalayhā ḍamān?
+dl-masalah-9 | نعم، الضمان لمدة سنة. ونعتذر مرة أخرى. | naʿam, aḍ-ḍamān li-muddat sana. wa-naʿtadhiru marra ukhrā.
+dl-masalah-10 | لا بأس. لقد حُلت المشكلة. | lā baʾs. laqad ḥullat al-mushkila.
 `;

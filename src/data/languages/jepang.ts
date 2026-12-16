@@ -977,6 +977,161 @@ mitos | 神話 | shinwa | しんわ; kepercayaan keliru: 迷信 (meishin)
 perbandingan | 比較 | hikaku | ひかく; majas perbandingan (simile): 直喩 (chokuyu)
 mengibaratkan | 例える | tatoeru | たとえる
 melambangkan | 象徴する | shōchō suru | しょうちょうする
+# ---------- B1: rumah
+apartemen | アパート | apāto | gedung bertingkat yang lebih bagus: マンション (manshon)
+kos | 下宿 | geshuku | げしゅく; rumah berbagi: シェアハウス (shea hausu)
+uangsewa | 家賃 | yachin | やちん
+pemilikrumah | 大家さん | ōya-san | おおやさん
+tetangga | 隣の人 | tonari no hito | となりのひと; orang di sekitar rumah: 近所の人 (kinjo no hito)
+ruangtamu | 居間 | ima | いま; juga リビング (ribingu)
+kamarmandi | お風呂 | o-furo | おふろ; toilet biasanya ruangan terpisah: トイレ
+dapur | 台所 | daidokoro | だいどころ; juga キッチン (kitchin)
+kamartidur | 寝室 | shinshitsu | しんしつ
+jendela | 窓 | mado | まど
+tangga | 階段 | kaidan | かいだん
+atap | 屋根 | yane | やね
+kunci | 鍵 | kagi | かぎ
+lampu | ライト | raito | lampu ruangan sehari-hari disebut 電気 (denki), mis. 電気をつける
+kulkas | 冷蔵庫 | reizōko | れいぞうこ
+mesincuci | 洗濯機 | sentakuki | せんたくき
+lemari | クローゼット | kurōzetto | lemari laci: たんす (tansu); lemari dapur: 戸棚 (todana)
+kasur | マットレス | mattoresu | kasur lipat tradisional: 布団 (futon)
+meja | 机 | tsukue | つくえ; meja makan: テーブル (tēburu)
+listrik | 電気 | denki | でんき; tagihan listrik: 電気代 (denkidai)
+perabot | 家具 | kagu | かぐ
+menyewa | 借りる | kariru | かりる; pola: 部屋を借りる = menyewa kamar
+memperbaiki | 直す | naosu | なおす; juga 修理する (shūri suru)
+merapikan | 片付ける | katazukeru | かたづける
+menyapu | 掃く | haku | はく
+luas | 広い | hiroi | ひろい
+sempit | 狭い | semai | せまい
+nyaman | 快適な | kaiteki na | かいてきな; enak ditinggali: 住みやすい (sumiyasui)
+berisik | うるさい | urusai
+rusak | 壊れた | kowareta | こわれた; kata kerjanya: 壊れる (kowareru)
+# ---------- B1: pendidikan
+jurusan | 専攻 | senkō | せんこう; fakultas: 学部 (gakubu)
+matapelajaran | 科目 | kamoku | かもく
+kelas | クラス | kurasu | jam pelajaran: 授業 (jugyō); ruang kelas: 教室 (kyōshitsu)
+tugas | 宿題 | shukudai | しゅくだい; tugas kuliah: 課題 (kadai)
+ujian | 試験 | shiken | しけん; juga テスト (tesuto)
+nilaiujian | 点数 | tensū | てんすう; nilai rapor: 成績 (seiseki)
+kampus | キャンパス | kyanpasu | sehari-hari cukup 大学 (daigaku)
+mahasiswa | 大学生 | daigakusei | だいがくせい
+kepalasekolah | 校長 | kōchō | こうちょう; sapaan: 校長先生 (kōchō-sensei)
+seragam | 制服 | seifuku | せいふく
+kursus | 講座 | kōza | こうざ; tempat kursus: 〜教室 (-kyōshitsu), mis. 料理教室
+pendaftaran | 申し込み | mōshikomi | もうしこみ; pendaftaran resmi: 登録 (tōroku)
+ijazah | 卒業証書 | sotsugyō shōsho | そつぎょうしょうしょ
+semester | 学期 | gakki | がっき
+kamus | 辞書 | jisho | じしょ
+bukucatatan | ノート | nōto
+papantulis | 黒板 | kokuban | こくばん; papan putih: ホワイトボード
+temansekelas | クラスメート | kurasumēto | juga 同級生 (dōkyūsei)
+asrama | 寮 | ryō | りょう
+pelajaran | 授業 | jugyō | じゅぎょう
+mendaftar | 申し込む | mōshikomu | もうしこむ
+menghafal | 覚える | oboeru | おぼえる; juga 暗記する (anki suru)
+mengulang | 復習する | fukushū suru | ふくしゅうする
+mengerjakan | やる | yaru | pola: 宿題をやる = mengerjakan PR; lebih sopan: する
+menyontek | カンニングする | kanningu suru
+gagal | 落ちる | ochiru | おちる; gagal ujian: 試験に落ちる; gagal secara umum: 失敗する (shippai suru)
+mencatat | メモする | memo suru | mencatat pelajaran: ノートを取る (nōto o toru)
+menjelaskan | 説明する | setsumei suru | せつめいする
+sulit | 難しい | muzukashii | むずかしい
+mudah | 簡単な | kantan na | かんたんな; juga 易しい (yasashii)
+# ---------- B1: layanan
+rekening | 口座 | kōza | こうざ
+kartuidentitas | 身分証明書 | mibun shōmeisho | みぶんしょうめいしょ; kartu penduduk asing: 在留カード (zairyū kādo)
+formulir | 用紙 | yōshi | ようし; formulir pendaftaran: 申込書 (mōshikomisho)
+tandatangan | 署名 | shomei | しょめい; juga サイン (sain)
+antrean | 列 | retsu | れつ; kertas nomor antrean: 番号札 (bangōfuda)
+loket | 窓口 | madoguchi | まどぐち
+petugas | 係員 | kakariin | かかりいん; pegawai kantor: 職員 (shokuin)
+dokumen | 書類 | shorui | しょるい
+fotokopi | コピー | kopī
+prangko | 切手 | kitte | きって
+amplop | 封筒 | fūtō | ふうとう
+paket | 小包 | kozutsumi | こづつみ; sehari-hari: 荷物 (nimotsu)
+biaya | 料金 | ryōkin | りょうきん; biaya administrasi: 手数料 (tesūryō)
+atm | ATM | ētīemu | エーティーエム
+uangtunai | 現金 | genkin | げんきん
+kantorimigrasi | 入国管理局 | nyūkoku kanrikyoku | にゅうこくかんりきょく; singkat: 入管 (nyūkan)
+kantorpolisi | 警察署 | keisatsusho | けいさつしょ; pos polisi kecil: 交番 (kōban)
+janjitemu | アポ | apo | singkat dari アポイント; di kantor pelayanan biasa disebut 予約 (yoyaku)
+suratketerangan | 証明書 | shōmeisho | しょうめいしょ
+stempel | はんこ | hanko | resmi: 印鑑 (inkan); di Jepang sering menggantikan tanda tangan
+mengisi | 記入する | kinyū suru | きにゅうする
+mengantre | 並ぶ | narabu | ならぶ
+menyetor | 預ける | azukeru | あずける; istilah bank: 入金する (nyūkin suru)
+menariktunai | 引き出す | hikidasu | ひきだす; sehari-hari: お金を下ろす (okane o orosu)
+mentransfer | 振り込む | furikomu | ふりこむ
+mencetak | 印刷する | insatsu suru | いんさつする
+melapor | 届け出る | todokederu | とどけでる; melapor ke polisi: 警察に届ける
+menunjukkan | 見せる | miseru | みせる
+berlaku | 有効な | yūkō na | ゆうこうな
+kedaluwarsa | 期限切れの | kigengire no | きげんぎれの
+# ---------- B1: pergaulan
+sahabat | 親友 | shin'yū | しんゆう
+kenalanw | 知り合い | shiriai | しりあい
+pesta | パーティー | pātī
+ultah | 誕生日 | tanjōbi | たんじょうび
+hadiah | プレゼント | purezento | lebih resmi: 贈り物 (okurimono)
+janji | 約束 | yakusoku | やくそく
+acara | イベント | ibento | rencana pribadi: 予定 (yotei)
+rahasia | 秘密 | himitsu | ひみつ
+gosip | うわさ | uwasa | kanji: 噂
+hubungan | 関係 | kankei | かんけい; hubungan antarmanusia: 人間関係 (ningen kankei)
+pacar | 恋人 | koibito | こいびと; pacar laki-laki: 彼氏 (kareshi), perempuan: 彼女 (kanojo)
+reuni | 同窓会 | dōsōkai | どうそうかい
+obrolan | おしゃべり | oshaberi | juga 会話 (kaiwa)
+mengundang | 誘う | sasou | さそう; undangan resmi: 招待する (shōtai suru)
+menolak | 断る | kotowaru | ことわる
+menerima | 受ける | ukeru | うける; menerima barang: 受け取る (uketoru)
+membatalkan | キャンセルする | kyanseru suru | juga 取り消す (torikesu)
+menunda | 延期する | enki suru | えんきする
+menjemput | 迎えに行く | mukae ni iku | むかえにいく
+mentraktir | おごる | ogoru | kanji: 奢る; pola: 私がおごる = saya yang traktir
+mengobrol | しゃべる | shaberu | juga 話す (hanasu)
+berkenalan | 知り合う | shiriau | しりあう
+merayakan | 祝う | iwau | いわう
+bertengkar | けんかする | kenka suru | kanji: 喧嘩
+berbaikan | 仲直りする | nakanaori suru | なかなおりする
+menghubungi | 連絡する | renraku suru | れんらくする
+menepati | 守る | mamoru | まもる; menepati janji: 約束を守る
+nongkrong | だべる | daberu | gaul: ngobrol santai lama-lama; netral: 友達と遊ぶ (asobu)
+ramah | 親切な | shinsetsu na | しんせつな; mudah akrab: フレンドリーな
+sibuk | 忙しい | isogashii | いそがしい
+# ---------- B1: masalah
+masalahw | 問題 | mondai | もんだい; masalah tak terduga: トラブル (toraburu)
+kerusakan | 故障 | koshō | こしょう; untuk mesin dan alat
+kesalahan | 間違い | machigai | まちがい; juga ミス (misu)
+dompet | 財布 | saifu | さいふ
+ponsel | 携帯電話 | keitai denwa | けいたいでんわ; sehari-hari: スマホ (sumaho)
+baterai | 電池 | denchi | でんち; baterai ponsel: バッテリー (batterī)
+tagihan | 請求書 | seikyūsho | せいきゅうしょ; di restoran: お会計 (o-kaikei)
+struk | レシート | reshīto | kuitansi resmi: 領収書 (ryōshūsho)
+manajer | 責任者 | sekininsha | せきにんしゃ; manajer toko: 店長 (tenchō)
+pesanan | 注文 | chūmon | ちゅうもん
+layananpelanggan | カスタマーサービス | kasutamā sābisu | juga お客様窓口 (o-kyakusama madoguchi)
+kecelakaan | 事故 | jiko | じこ
+pengganti | 交換品 | kōkanhin | こうかんひん
+solusi | 解決策 | kaiketsusaku | かいけつさく
+mengeluh | 文句を言う | monku o iu | もんくをいう; keluhan resmi: 苦情を言う (kujō o iu)
+mengganti | 交換する | kōkan suru | こうかんする; juga 取り替える (torikaeru)
+mencari | 探す | sagasu | さがす
+menemukan | 見つける | mitsukeru | みつける
+kehilangan | なくす | nakusu | kanji: 無くす; barangnya hilang: なくなる
+memeriksa | 確認する | kakunin suru | かくにんする; memeriksa dengan teliti: 調べる (shiraberu)
+memintamaaf | 謝る | ayamaru | あやまる
+memaafkan | 許す | yurusu | ゆるす
+mengembalikan | 返品する | henpin suru | へんぴんする; mengembalikan pinjaman: 返す (kaesu)
+menyelesaikan | 解決する | kaiketsu suru | かいけつする; menyelesaikan pekerjaan: 終える (oeru)
+jatuh | 転ぶ | korobu | ころぶ; benda jatuh: 落ちる (ochiru)
+ketinggalan | 置き忘れる | okiwasureru | おきわすれる
+tersesat | 道に迷う | michi ni mayou | みちにまよう
+kotor | 汚い | kitanai | きたない
+salah | 間違った | machigatta | まちがった; "salah!": 違います (chigaimasu)
+kesal | いらいらする | iraira suru | sering ditulis イライラする; sangat kesal: 腹が立つ (hara ga tatsu)
 `,
   phrases: `
 s1 | お元気ですか？ | o-genki desu ka?
@@ -1102,6 +1257,26 @@ pm1 | お客様第一をモットーにしております。 | o-kyakusama daiic
 pm2 | 今月の売上は10パーセント増えました。 | kongetsu no uriage wa juppāsento fuemashita.
 pm3 | 来年、新製品を発売する予定です。 | rainen, shinseihin o hatsubai suru yotei desu.
 pm4 | 請求書はメールでお送りします。 | seikyūsho wa mēru de o-okuri shimasu.
+rm1 | 会社の近くでアパートを探しています。 | kaisha no chikaku de apāto o sagashite imasu.
+rm2 | 家賃は月いくらですか？ | yachin wa tsuki ikura desu ka?
+rm3 | お風呂の蛇口から水が漏れています。 | o-furo no jaguchi kara mizu ga morete imasu.
+rm4 | 電気代と水道代は含まれていますか？ | denkidai to suidōdai wa fukumarete imasu ka?
+pd1 | 大学で工学を専攻しています。 | daigaku de kōgaku o senkō shite imasu.
+pd2 | 課題の締め切りはいつですか？ | kadai no shimekiri wa itsu desu ka?
+pd3 | 来週の試験のために勉強しなければなりません。 | raishū no shiken no tame ni benkyō shinakereba narimasen.
+pd4 | 語学講座に申し込みたいです。 | gogaku kōza ni mōshikomitai desu.
+ly1 | 口座を開きたいのですが。 | kōza o hirakitai no desu ga.
+ly2 | この用紙はどこで記入すればいいですか？ | kono yōshi wa doko de kinyū sureba ii desu ka?
+ly3 | この荷物をジャカルタに送りたいです。 | kono nimotsu o Jakaruta ni okuritai desu.
+ly4 | どんな書類を持っていけばいいですか？ | donna shorui o motte ikeba ii desu ka?
+pg1 | 私の誕生日パーティーに来ない？ | watashi no tanjōbi pātī ni konai? | akrab, kepada teman
+pg2 | ごめん、土曜日はだめなんだ。 | gomen, doyōbi wa dame na n da.
+pg3 | 来週会うのはどう？ | raishū au no wa dō?
+pg4 | 今回は私がおごるよ。 | konkai wa watashi ga ogoru yo.
+ms1 | 電車で財布をなくしました。 | densha de saifu o nakushimashita.
+ms2 | 買った物が壊れていました。 | katta mono ga kowarete imashita.
+ms3 | すみません、この請求書に間違いがあるようです。 | sumimasen, kono seikyūsho ni machigai ga aru yō desu.
+ms4 | ちょっと手伝っていただけますか？ | chotto tetsudatte itadakemasu ka?
 `,
   alphabet: {
     title: "Hiragana dan katakana",

@@ -261,4 +261,95 @@ dl-cerita-7 | ¿Y qué planes tienes para el año que viene? | i ké PLA-nés TY
 dl-cerita-8 | Quiero estudiar en el extranjero, así que ahora estoy ahorrando. | KYÉ-ro és-tu-DYAR én él éks-tran-KHÉ-ro, a-SI ké a-O-ra és-TOI a-o-RRAN-do.
 dl-cerita-9 | ¡Mucha suerte! | MU-ca SUÉR-té!
 dl-cerita-10 | Gracias. Cuando esté allí, te mandaré noticias. | GRA-thyas. KUAN-do és-TÉ a-YI, té man-da-RÉ no-TI-thyas.
+# B1 tambahan
+fr-rumah-1 | La habitación es amplia y luminosa. | la a-bi-ta-THYON és AM-plya i lu-mi-NO-sa.
+fr-rumah-2 | Este piso está cerca de la estación. | ÉS-té PI-so és-TA THÉR-ka dé la és-ta-THYON.
+fr-rumah-3 | Mis vecinos son muy amables. | mis bé-THI-nos son mui a-MA-blés.
+fr-rumah-4 | La luz de la cocina no funciona. | la luth dé la ko-THI-na no fun-THYO-na.
+fr-rumah-5 | Por favor, arregle la ventana lo antes posible. | por fa-BOR, a-RRÉ-glé la bén-TA-na lo AN-tés po-SI-blé.
+fr-rumah-6 | Me mudé aquí el mes pasado. | mé mu-DÉ a-KI él més pa-SA-do.
+fr-rumah-7 | ¿Dónde tengo que tirar la basura? | DON-dé TÉN-go ké ti-RAR la ba-SU-ra?
+fr-rumah-8 | Por favor, no hagan ruido después de las diez de la noche. | por fa-BOR, no A-gan RRUI-do dés-PUÉS dé las dyéth dé la NO-cé.
+fr-pendidikan-1 | Mi asignatura favorita son las matemáticas. | mi a-sig-na-TU-ra fa-bo-RI-ta son las ma-té-MA-ti-kas.
+fr-pendidikan-2 | Se me olvidó hacer los deberes. | sé mé ol-bi-DO a-THÉR los dé-BÉ-rés.
+fr-pendidikan-3 | He sacado mejor nota en el examen que el semestre pasado. | é sa-KA-do mé-KHOR NO-ta én él ék-SA-mén ké él sé-MÉS-tré pa-SA-do.
+fr-pendidikan-4 | ¿Me lo puede explicar otra vez? | mé lo PUÉ-dé éks-pli-KAR O-tra béth?
+fr-pendidikan-5 | Vivo en la residencia del campus. | BI-bo én la rré-si-DÉN-thya dél KAM-pus.
+fr-pendidikan-6 | La clase empieza a las ocho de la mañana. | la KLA-sé ém-PYÉ-tha a las O-co dé la ma-NYA-na.
+fr-pendidikan-7 | ¿Me dejas tus apuntes? | mé DÉ-khas tus a-PUN-tés?
+fr-pendidikan-8 | El año que viene me gradúo. | él A-nyo ké BYÉ-né mé gra-DU-o.
+fr-layanan-1 | Quiero cambiar dinero. | KYÉ-ro kam-BYAR di-NÉ-ro.
+fr-layanan-2 | Por favor, saque un número. | por fa-BOR, SA-ké un NU-mé-ro.
+fr-layanan-3 | Firme aquí, por favor. | FIR-mé a-KI, por fa-BOR.
+fr-layanan-4 | Mi documento de identidad está caducado. | mi do-ku-MÉN-to dé i-dén-ti-DAD és-TA ka-du-KA-do.
+fr-layanan-5 | ¿Cuánto cuesta el envío? | KUAN-to KUÉS-ta él ém-BI-o?
+fr-layanan-6 | Quiero hacer una transferencia a esta cuenta. | KYÉ-ro a-THÉR U-na trans-fé-RÉN-thya a ÉS-ta KUÉN-ta.
+fr-layanan-7 | ¿Qué ventanilla es la de pasaportes? | ké bén-ta-NI-ya és la dé pa-sa-POR-tés?
+fr-layanan-8 | Necesito dos fotocopias. | né-thé-SI-to dos fo-to-KO-pyas.
+fr-pergaulan-1 | Somos amigos desde el instituto. | SO-mos a-MI-gos DÉS-dé él ins-ti-TU-to.
+fr-pergaulan-2 | Vamos a tomar algo en una cafetería esta tarde. | BA-mos a to-MAR AL-go én U-na ka-fé-té-RI-a ÉS-ta TAR-dé.
+fr-pergaulan-3 | Te recojo a las siete, ¿vale? | té rré-KO-kho a las SYÉ-té, BA-lé?
+fr-pergaulan-4 | Lo siento, tengo que cancelar nuestro plan. | lo SYÉN-to, TÉN-go ké kan-thé-LAR NUÉS-tro plan.
+fr-pergaulan-5 | Es una persona muy amable. | és U-na pér-SO-na mui a-MA-blé.
+fr-pergaulan-6 | ¡Feliz cumpleaños! Te he traído un regalito. | fé-LITH kum-plé-A-nyos! té é tra-I-do un rré-ga-LI-to.
+fr-pergaulan-7 | Avísame cuando llegues. | a-BI-sa-mé KUAN-do YÉ-gés.
+fr-pergaulan-8 | Celebramos juntos su graduación. | thé-lé-BRA-mos KHUN-tos su gra-dua-THYON.
+fr-masalah-1 | Me dejé el móvil en el taxi. | mé dé-KHÉ él MO-bil én él TAK-si.
+fr-masalah-2 | La batería se gasta enseguida. | la ba-té-RI-a sé GAS-ta én-sé-GI-da.
+fr-masalah-3 | Quiero devolver este artículo. | KYÉ-ro dé-bol-BÉR ÉS-té ar-TI-ku-lo.
+fr-masalah-4 | Mi pedido todavía no ha llegado. | mi pé-DI-do to-da-BI-a no a yé-GA-do.
+fr-masalah-5 | Me he perdido. ¿Dónde estoy? | mé é pér-DI-do. DON-dé és-TOI?
+fr-masalah-6 | No pasa nada, te perdono. | no PA-sa NA-da, té pér-DO-no.
+fr-masalah-7 | ¿Me lo pueden cambiar por uno nuevo? | mé lo PUÉ-dén kam-BYAR por U-no NUÉ-bo?
+fr-masalah-8 | El problema ya está resuelto. Gracias por su ayuda. | él pro-BLÉ-ma ya és-TA rré-SUÉL-to. GRA-thyas por su a-YU-da.
+dl-rumah-1 | Pase, pase. Este es el salón. | PA-sé, PA-sé. ÉS-té és él sa-LON.
+dl-rumah-2 | ¡Qué amplio! ¿Cuántos dormitorios tiene? | ké AM-plyo! KUAN-tos dor-mi-TO-ryos TYÉ-né?
+dl-rumah-3 | Tiene dos dormitorios y un baño. | TYÉ-né dos dor-mi-TO-ryos i un BA-nyo.
+dl-rumah-4 | ¿Cuánto es el alquiler al mes? | KUAN-to és él al-ki-LÉR al més?
+dl-rumah-5 | Ochocientos euros al mes, con el agua incluida. | o-co-THYÉN-tos ÉU-ros al més, kon él A-gua in-klu-I-da. | Delapan ratus euro sebulan, sudah termasuk air.
+dl-rumah-6 | ¿Y la luz? | i la luth?
+dl-rumah-7 | La luz la paga usted. La nevera y la lavadora ya están. | la luth la PA-ga us-TÉD. la né-BÉ-ra i la la-ba-DO-ra ya és-TAN.
+dl-rumah-8 | Si se rompe algo, ¿quién lo arregla? | si sé RROM-pé AL-go, kyén lo a-RRÉ-gla?
+dl-rumah-9 | Yo. Llámeme cuando quiera. | yo. YA-mé-mé KUAN-do KYÉ-ra.
+dl-rumah-10 | Muy bien, me quedo con el piso. | mui byén, mé KÉ-do kon él PI-so.
+dl-pendidikan-1 | Buenas tardes. ¿En qué puedo ayudarle? | BUÉ-nas TAR-dés. én ké PUÉ-do a-yu-DAR-lé?
+dl-pendidikan-2 | Quiero inscribirme en un curso de idiomas para principiantes. | KYÉ-ro ins-kri-BIR-mé én un KUR-so dé i-DYO-mas PA-ra prin-thi-PYAN-tés.
+dl-pendidikan-3 | Muy bien. ¿Prefiere clases por la mañana o por la tarde? | mui byén. pré-FYÉ-ré KLA-sés por la ma-NYA-na o por la TAR-dé?
+dl-pendidikan-4 | Por la tarde, porque por las mañanas voy a la universidad. | por la TAR-dé, POR-ké por las ma-NYA-nas boi a la u-ni-bér-si-DAD.
+dl-pendidikan-5 | Las clases de tarde empiezan a las siete, dos días a la semana. | las KLA-sés dé TAR-dé ém-PYÉ-than a las SYÉ-té, dos DI-as a la sé-MA-na.
+dl-pendidikan-6 | ¿Cuánto dura un semestre? | KUAN-to DU-ra un sé-MÉS-tré?
+dl-pendidikan-7 | Cuatro meses. Al final del semestre hay un examen. | KUA-tro MÉ-sés. al fi-NAL dél sé-MÉS-tré ai un ék-SA-mén.
+dl-pendidikan-8 | ¿Y si suspendo el examen? | i si sus-PÉN-do él ék-SA-mén?
+dl-pendidikan-9 | Puede repetir el curso el semestre siguiente. | PUÉ-dé rré-pé-TIR él KUR-so él sé-MÉS-tré si-GYÉN-té.
+dl-pendidikan-10 | Vale. Relleno ahora el formulario de inscripción. | BA-lé. rré-YÉ-no a-O-ra él for-mu-LA-ryo dé ins-krip-THYON.
+dl-layanan-1 | Buenos días. Siéntese, por favor. | BUÉ-nos DI-as. SYÉN-té-sé, por fa-BOR.
+dl-layanan-2 | Buenos días. Quisiera abrir una cuenta de ahorro. | BUÉ-nos DI-as. ki-SYÉ-ra a-BRIR U-na KUÉN-ta dé a-O-rro.
+dl-layanan-3 | ¿Me permite su documento de identidad? | mé pér-MI-té su do-ku-MÉN-to dé i-dén-ti-DAD?
+dl-layanan-4 | Aquí tiene mi pasaporte. Mi documento de identidad todavía se está tramitando. | a-KI TYÉ-né mi pa-sa-POR-té. mi do-ku-MÉN-to dé i-dén-ti-DAD to-da-BI-a sé és-TA tra-mi-TAN-do.
+dl-layanan-5 | No pasa nada. Rellene primero este formulario, por favor. | no PA-sa NA-da. rré-YÉ-né pri-MÉ-ro ÉS-té for-mu-LA-ryo, por fa-BOR.
+dl-layanan-6 | ¿Hay alguna comisión de mantenimiento? | ai al-GU-na ko-mi-SYON dé man-té-ni-MYÉN-to?
+dl-layanan-7 | Sí, una pequeña cada mes. El primer ingreso es de cien euros como mínimo. | si, U-na pé-KÉ-nya KA-da més. él pri-MÉR in-GRÉ-so és dé thyén ÉU-ros KO-mo MI-ni-mo. | Ada, sedikit setiap bulan. Setoran pertama minimal seratus euro.
+dl-layanan-8 | De acuerdo. ¿Cuándo estará lista la tarjeta? | dé a-KUÉR-do. KUAN-do és-ta-RA LIS-ta la tar-KHÉ-ta?
+dl-layanan-9 | Hoy mismo. Firme aquí, por favor. | oi MIS-mo. FIR-mé a-KI, por fa-BOR.
+dl-layanan-10 | Muchas gracias por su ayuda. | MU-cas GRA-thyas por su a-YU-da.
+dl-pergaulan-1 | ¡Hola! ¡Cuánto tiempo! ¿Qué tal? | O-la! KUAN-to TYÉM-po! ké tal?
+dl-pergaulan-2 | ¡Bien! Oye, este sábado es mi cumpleaños. | byén! O-yé, ÉS-té SA-ba-do és mi kum-plé-A-nyos.
+dl-pergaulan-3 | ¡Anda, felicidades! ¿Vas a hacer algo? | AN-da, fé-li-thi-DA-dés! bas a a-THÉR AL-go?
+dl-pergaulan-4 | Una fiesta pequeña en casa. ¿Te vienes? | U-na FYÉS-ta pé-KÉ-nya én KA-sa. té BYÉ-nés?
+dl-pergaulan-5 | Me encantaría, pero el sábado trabajo de día. | mé én-kan-ta-RI-a, PÉ-ro él SA-ba-do tra-BA-kho dé DI-a.
+dl-pergaulan-6 | No te preocupes, la fiesta empieza a las siete de la tarde. | no té pré-o-KU-pés, la FYÉS-ta ém-PYÉ-tha a las SYÉ-té dé la TAR-dé.
+dl-pergaulan-7 | Entonces sí puedo. ¿Llevo algo? | én-TON-thés si PUÉ-do. YÉ-bo AL-go?
+dl-pergaulan-8 | No hace falta, tú ven y ya está. | no A-thé FAL-ta, tu bén i ya és-TA.
+dl-pergaulan-9 | ¡Genial! Luego me pasas la dirección, ¿vale? | khé-NYAL! LUÉ-go mé PA-sas la di-rék-THYON, BA-lé?
+dl-pergaulan-10 | ¡Hecho! Te la mando por mensaje. | É-co! té la MAN-do por mén-SA-khé.
+dl-masalah-1 | Buenas tardes. ¿En qué le puedo ayudar? | BUÉ-nas TAR-dés. én ké lé PUÉ-do a-yu-DAR?
+dl-masalah-2 | Ayer compré este ventilador, pero no se enciende. | a-YÉR kom-PRÉ ÉS-té bén-ti-la-DOR, PÉ-ro no sé én-THYÉN-dé.
+dl-masalah-3 | Disculpe las molestias. ¿Me enseña el tique? | dis-KUL-pé las mo-LÉS-tyas. mé én-SÉ-nya él TI-ké?
+dl-masalah-4 | Aquí tiene. Lo he probado en dos enchufes. | a-KI TYÉ-né. lo é pro-BA-do én dos én-CU-fés.
+dl-masalah-5 | Muy bien, voy a revisarlo. | mui byén, boi a rré-bi-SAR-lo.
+dl-masalah-6 | Si es posible, preferiría cambiarlo por uno nuevo. | si és po-SI-blé, pré-fé-ri-RI-a kam-BYAR-lo por U-no NUÉ-bo.
+dl-masalah-7 | Sí, está estropeado. Se lo cambiamos por uno nuevo. | si, és-TA és-tro-pé-A-do. sé lo kam-BYA-mos por U-no NUÉ-bo.
+dl-masalah-8 | Gracias. ¿Todavía tiene garantía? | GRA-thyas. to-da-BI-a TYÉ-né ga-ran-TI-a?
+dl-masalah-9 | Sí, la garantía es de un año. Disculpe otra vez. | si, la ga-ran-TI-a és dé un A-nyo. dis-KUL-pé O-tra béth.
+dl-masalah-10 | No pasa nada. Problema resuelto. | no PA-sa NA-da. pro-BLÉ-ma rré-SUÉL-to.
 `;

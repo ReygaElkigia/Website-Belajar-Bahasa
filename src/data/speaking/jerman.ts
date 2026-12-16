@@ -261,4 +261,97 @@ dl-cerita-7 | Und was hast du nächstes Jahr vor? | unt vas hast duu NÉÉKHS-te
 dl-cerita-8 | Ich möchte im Ausland studieren, deshalb spare ich gerade. | ikh MÖKH-te im AUS-lant sytu-DII-ren, DÉS-halp SYPAA-re ikh ge-RAA-de.
 dl-cerita-9 | Viel Erfolg! | fiil er-FOLK!
 dl-cerita-10 | Danke. Wenn ich dort bin, melde ich mich bei dir. | DANG-ke. vén ikh dort bin, MÉL-de ikh mikh bai diir.
+
+# B1 tambahan
+fr-rumah-1 | Das Zimmer ist groß und hell. | das TSI-ma ist groos unt hél.
+fr-rumah-2 | Die Wohnung ist in der Nähe vom Bahnhof. | dii VOO-nung ist in déér NÉÉ-e fom BAAN-hoof.
+fr-rumah-3 | Mein Nachbar ist sehr freundlich. | main NAKH-baar ist zéér FROINT-likh.
+fr-rumah-4 | Das Licht in der Küche geht nicht. | das likht in déér KÜ-khe géét nikht.
+fr-rumah-5 | Bitte reparieren Sie das Fenster so schnell wie möglich. | BI-te ré-pa-RII-ren zii das FÉNS-ta zoo synél vii MÖÖK-likh.
+fr-rumah-6 | Ich bin letzten Monat hier eingezogen. | ikh bin LÉTS-ten MOO-nat hiir AIN-ge-tsoo-gen.
+fr-rumah-7 | Wo kann ich den Müll wegwerfen? | voo kan ikh déén mül VÉK-vér-fen?
+fr-rumah-8 | Bitte nach zehn Uhr abends keinen Lärm machen. | BI-te naakh tséén uur AA-bents KAI-nen lérm MA-khen.
+fr-pendidikan-1 | Mein Lieblingsfach ist Mathe. | main LIIP-lings-fakh ist MA-te.
+fr-pendidikan-2 | Ich habe vergessen, meine Hausaufgaben zu machen. | ikh HAA-be fer-GÉ-sen, MAI-ne HAUS-auf-gaa-ben tsuu MA-khen.
+fr-pendidikan-3 | Meine Prüfungsnoten sind besser als im letzten Semester. | MAI-ne PRÜÜ-fungs-noo-ten zint BÉ-sa als im LÉTS-ten zé-MÉS-ta.
+fr-pendidikan-4 | Können Sie das bitte noch einmal erklären? | KÖ-nen zii das BI-te nokh AIN-maal er-KLÉÉ-ren?
+fr-pendidikan-5 | Ich wohne im Studentenwohnheim. | ikh VOO-ne im sytu-DÉN-ten-voon-haim.
+fr-pendidikan-6 | Der Unterricht beginnt um acht Uhr morgens. | déér UN-ta-rikht be-GINT um akht uur MOR-gens.
+fr-pendidikan-7 | Kann ich mir dein Heft ausleihen? | kan ikh miir dain héft AUS-lai-en?
+fr-pendidikan-8 | Nächstes Jahr mache ich meinen Abschluss. | NÉÉKHS-tes yaar MA-khe ikh MAI-nen AP-sylus.
+fr-layanan-1 | Ich möchte Geld wechseln. | ikh MÖKH-te gélt VÉK-seln.
+fr-layanan-2 | Bitte ziehen Sie eine Nummer. | BI-te TSII-en zii AI-ne NU-ma.
+fr-layanan-3 | Bitte unterschreiben Sie hier. | BI-te un-ta-SYRAI-ben zii hiir.
+fr-layanan-4 | Mein Ausweis ist abgelaufen. | main AUS-vais ist AP-ge-lau-fen.
+fr-layanan-5 | Was kostet der Versand? | vas KOS-tet déér fer-ZANT?
+fr-layanan-6 | Ich möchte Geld auf dieses Konto überweisen. | ikh MÖKH-te gélt auf DII-zes KON-to üü-ba-VAI-zen.
+fr-layanan-7 | Welcher Schalter ist für Reisepässe zuständig? | VÉL-kha SYAL-ta ist füür RAI-ze-pé-se TSUU-sytén-dikh?
+fr-layanan-8 | Ich brauche zwei Kopien. | ikh BRAU-khe tsvai ko-PII-en.
+fr-pergaulan-1 | Wir sind seit der Schulzeit befreundet. | viir zint zait déér SYUUL-tsait be-FROIN-det. | Kami sudah berteman sejak masa sekolah.
+fr-pergaulan-2 | Lass uns heute Nachmittag in einem Café abhängen. | las uns HOI-te NAAKH-mi-taak in AI-nem ka-FÉÉ AP-hé-ngen.
+fr-pergaulan-3 | Ich hole dich um sieben ab, okay? | ikh HOO-le dikh um ZII-ben ap, o-KÉÉ?
+fr-pergaulan-4 | Tut mir leid, ich muss unser Treffen absagen. | tuut miir lait, ikh mus UN-za TRÉ-fen AP-zaa-gen.
+fr-pergaulan-5 | Sie ist ein sehr freundlicher Mensch. | zii ist ain zéér FROINT-li-kha ménsy.
+fr-pergaulan-6 | Alles Gute zum Geburtstag! Hier ist ein kleines Geschenk für dich. | A-les GUU-te tsum ge-BUURTS-taak! hiir ist ain KLAI-nes ge-SYÉNGK füür dikh.
+fr-pergaulan-7 | Sag mir Bescheid, wenn du angekommen bist. | zaak miir be-SYAIT, vén duu AN-ge-ko-men bist.
+fr-pergaulan-8 | Wir haben zusammen ihren Abschluss gefeiert. | viir HAA-ben tsu-ZA-men II-ren AP-sylus ge-FAI-at.
+fr-masalah-1 | Ich habe mein Handy im Taxi liegen lassen. | ikh HAA-be main HÉN-di im TAK-si LII-gen LA-sen.
+fr-masalah-2 | Der Akku ist schnell leer. | déér A-ku ist synél léér.
+fr-masalah-3 | Ich möchte diesen Artikel zurückgeben. | ikh MÖKH-te DII-zen ar-TII-kel tsu-RÜK-géé-ben.
+fr-masalah-4 | Meine Bestellung ist noch nicht angekommen. | MAI-ne be-SYTÉ-lung ist nokh nikht AN-ge-ko-men.
+fr-masalah-5 | Ich habe mich verlaufen. Wo bin ich hier? | ikh HAA-be mikh fer-LAU-fen. voo bin ikh hiir?
+fr-masalah-6 | Schon gut, ich verzeihe dir. | syoon guut, ikh fer-TSAI-e diir.
+fr-masalah-7 | Können Sie es gegen ein neues umtauschen? | KÖ-nen zii és GÉÉ-gen ain NOI-es UM-tau-syen?
+fr-masalah-8 | Das Problem ist gelöst. Danke für Ihre Hilfe. | das pro-BLÉÉM ist ge-LÖÖST. DANG-ke füür II-re HIL-fe.
+
+dl-rumah-1 | Kommen Sie herein. Das ist das Wohnzimmer. | KO-men zii hé-RAIN. das ist das VOON-tsi-ma.
+dl-rumah-2 | Oh, ganz schön groß. Wie viele Schlafzimmer gibt es? | oo, gants syöön groos. vii FII-le SYLAAF-tsi-ma gipt és?
+dl-rumah-3 | Zwei Schlafzimmer und ein Badezimmer. | tsvai SYLAAF-tsi-ma unt ain BAA-de-tsi-ma.
+dl-rumah-4 | Wie hoch ist die Miete im Monat? | vii hookh ist dii MII-te im MOO-nat?
+dl-rumah-5 | Neunhundert Euro im Monat, Wasser inklusive. | NOIN-hun-dat OI-ro im MOO-nat, VA-sa in-klu-ZII-ve. | Sembilan ratus euro sebulan, sudah termasuk air.
+dl-rumah-6 | Und wie ist es mit dem Strom? | unt vii ist és mit déém sytroom?
+dl-rumah-7 | Den Strom zahlen Sie selbst. Kühlschrank und Waschmaschine sind schon da. | déén sytroom TSAA-len zii zélpst. KÜÜL-syrangk unt VASY-ma-sylii-ne zint syoon daa.
+dl-rumah-8 | Und wenn etwas kaputtgeht, wer repariert es? | unt vén ÉT-vas ka-PUT-géét, véér ré-pa-RIIRT és?
+dl-rumah-9 | Ich. Rufen Sie mich einfach jederzeit an. | ikh. RUU-fen zii mikh AIN-fakh YÉÉ-da-tsait an.
+dl-rumah-10 | Gut, ich möchte die Wohnung mieten. | guut, ikh MÖKH-te dii VOO-nung MII-ten.
+dl-pendidikan-1 | Guten Tag. Wie kann ich Ihnen helfen? | GUU-ten taak. vii kan ikh II-nen HÉL-fen?
+dl-pendidikan-2 | Ich möchte mich für einen Sprachkurs für Anfänger anmelden. | ikh MÖKH-te mikh füür AI-nen SYPRAAKH-kurs füür AN-féng-a AN-mél-den.
+dl-pendidikan-3 | Gern. Möchten Sie lieber einen Vormittagskurs oder einen Abendkurs? | gérn. MÖKH-ten zii LII-ba AI-nen FOOR-mi-taaks-kurs OO-da AI-nen AA-bent-kurs?
+dl-pendidikan-4 | Einen Abendkurs, weil ich tagsüber studiere. | AI-nen AA-bent-kurs, vail ikh TAAKS-üü-ba sytu-DII-re.
+dl-pendidikan-5 | Der Abendkurs beginnt um sieben Uhr, zweimal pro Woche. | déér AA-bent-kurs be-GINT um ZII-ben uur, TSVAI-maal proo VO-khe.
+dl-pendidikan-6 | Wie lange dauert ein Semester? | vii LA-nge DAU-at ain zé-MÉS-ta?
+dl-pendidikan-7 | Vier Monate. Am Ende des Semesters gibt es eine Prüfung. | fiir MOO-na-te. am ÉN-de dés zé-MÉS-tas gipt és AI-ne PRÜÜ-fung.
+dl-pendidikan-8 | Und wenn ich durch die Prüfung falle? | unt vén ikh durkh dii PRÜÜ-fung FA-le?
+dl-pendidikan-9 | Dann können Sie den Kurs im nächsten Semester wiederholen. | dan KÖ-nen zii déén kurs im NÉÉKHS-ten zé-MÉS-ta vii-da-HOO-len.
+dl-pendidikan-10 | Okay. Ich fülle jetzt das Anmeldeformular aus. | o-KÉÉ. ikh FÜ-le yétst das AN-mél-de-for-mu-laar aus.
+dl-layanan-1 | Guten Morgen. Bitte nehmen Sie Platz. | GUU-ten MOR-gen. BI-te NÉÉ-men zii plats.
+dl-layanan-2 | Guten Morgen. Ich möchte ein Sparkonto eröffnen. | GUU-ten MOR-gen. ikh MÖKH-te ain SYPAAR-kon-to er-ÖF-nen.
+dl-layanan-3 | Darf ich Ihren Ausweis sehen? | darf ikh II-ren AUS-vais ZÉÉ-en?
+dl-layanan-4 | Hier ist mein Reisepass. Mein Ausweis wird noch bearbeitet. | hiir ist main RAI-ze-pas. main AUS-vais virt nokh be-AR-bai-tet.
+dl-layanan-5 | Kein Problem. Bitte füllen Sie zuerst dieses Formular aus. | kain pro-BLÉÉM. BI-te FÜ-len zii tsu-ÉÉRST DII-zes for-mu-LAAR aus.
+dl-layanan-6 | Gibt es Kontoführungsgebühren? | gipt és KON-to-füü-rungs-ge-büü-ren?
+dl-layanan-7 | Ja, eine kleine Gebühr jeden Monat. Die erste Einzahlung beträgt mindestens fünfzig Euro. | yaa, AI-ne KLAI-ne ge-BÜÜR YÉÉ-den MOO-nat. dii ÉÉRS-te AIN-tsaa-lung be-TRÉÉKT MIN-des-tens FÜNF-tsikh OI-ro. | Ada, sedikit setiap bulan. Setoran pertama minimal lima puluh euro.
+dl-layanan-8 | Gut. Wann ist die Bankkarte fertig? | guut. van ist dii BANGK-kar-te FÉR-tikh?
+dl-layanan-9 | Noch heute. Bitte unterschreiben Sie hier. | nokh HOI-te. BI-te un-ta-SYRAI-ben zii hiir.
+dl-layanan-10 | Vielen Dank für Ihre Hilfe. | FII-len dangk füür II-re HIL-fe.
+dl-pergaulan-1 | Hey! Lange nicht gesehen. Wie geht's dir? | héi! LA-nge nikht ge-ZÉÉ-en. vii gééts diir?
+dl-pergaulan-2 | Gut! Ach ja, am Samstag habe ich Geburtstag. | guut! akh yaa, am ZAMS-taak HAA-be ikh ge-BUURTS-taak.
+dl-pergaulan-3 | Oh, herzlichen Glückwunsch! Machst du was? | oo, HÉRTS-li-khen GLÜK-vunsy! makhst duu vas?
+dl-pergaulan-4 | Ich mache eine kleine Party bei mir zu Hause. Kommst du? | ikh MA-khe AI-ne KLAI-ne PAAR-ti bai miir tsuu HAU-ze. komst duu?
+dl-pergaulan-5 | Gern, aber am Samstag muss ich tagsüber arbeiten. | gérn, AA-ba am ZAMS-taak mus ikh TAAKS-üü-ba AR-bai-ten.
+dl-pergaulan-6 | Kein Problem, die Party fängt erst um sieben Uhr abends an. | kain pro-BLÉÉM, dii PAAR-ti féngt éérst um ZII-ben uur AA-bents an.
+dl-pergaulan-7 | Dann kann ich. Soll ich etwas mitbringen? | dan kan ikh. zol ikh ÉT-vas MIT-bri-ngen?
+dl-pergaulan-8 | Nicht nötig, komm einfach. | nikht NÖÖ-tikh, kom AIN-fakh.
+dl-pergaulan-9 | Okay! Schick mir später die Adresse. | o-KÉÉ! syik miir SYPÉÉ-ta dii a-DRÉ-se.
+dl-pergaulan-10 | Mach ich, ich schreib sie dir per Nachricht. | makh ikh, ikh syraip zii diir pér NAAKH-rikht.
+dl-masalah-1 | Guten Tag. Kann ich Ihnen helfen? | GUU-ten taak. kan ikh II-nen HÉL-fen?
+dl-masalah-2 | Ich habe gestern diesen Ventilator gekauft, aber er geht nicht an. | ikh HAA-be GÉS-tan DII-zen vén-ti-LAA-tor ge-KAUFT, AA-ba éér géét nikht an.
+dl-masalah-3 | Das tut mir leid. Darf ich den Kassenbon sehen? | das tuut miir lait. darf ikh déén KA-sen-bon ZÉÉ-en?
+dl-masalah-4 | Hier ist der Bon. Ich habe ihn schon an zwei Steckdosen ausprobiert. | hiir ist déér bon. ikh HAA-be iin syoon an tsvai SYTÉK-doo-zen AUS-pro-biirt.
+dl-masalah-5 | Gut, ich schaue ihn mir kurz an. | guut, ikh SYAU-e iin miir kurts an.
+dl-masalah-6 | Wenn möglich, möchte ich ihn gegen einen neuen umtauschen. | vén MÖÖK-likh, MÖKH-te ikh iin GÉÉ-gen AI-nen NOI-en UM-tau-syen.
+dl-masalah-7 | Er ist tatsächlich kaputt. Sie bekommen einen neuen. | éér ist TAAT-zékh-likh ka-PUT. zii be-KO-men AI-nen NOI-en.
+dl-masalah-8 | Danke. Ist da noch Garantie drauf? | DANG-ke. ist daa nokh ga-ran-TII drauf?
+dl-masalah-9 | Ja, ein Jahr Garantie. Nochmals Entschuldigung. | yaa, ain yaar ga-ran-TII. NOKH-maals ent-SYUL-di-gung.
+dl-masalah-10 | Kein Problem. Jetzt ist ja alles geklärt. | kain pro-BLÉÉM. yétst ist yaa A-les ge-KLÉÉRT.
 `;

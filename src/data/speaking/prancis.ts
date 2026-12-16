@@ -261,4 +261,97 @@ dl-cerita-7 | Et tes projets pour l'année prochaine ? | é té pro-zyé pur la-
 dl-cerita-8 | J'aimerais étudier à l'étranger, alors en ce moment, je fais des économies. | zyém-ré é-tü-dyé a lé-trang-zyé, a-lor ang se mo-mang, zye fé dé zé-ko-no-mi.
 dl-cerita-9 | Bonne chance ! | bon syangs!
 dl-cerita-10 | Merci. Quand je serai là-bas, je t'enverrai des nouvelles. | mér-si. kang zye se-ré la-ba, zye tang-vé-ré dé nu-vél.
+
+# B1 tambahan
+fr-rumah-1 | La chambre est spacieuse et lumineuse. | la syangbr é spa-syöz é lü-mi-nöz.
+fr-rumah-2 | Cet appartement est près de la gare. | sé ta-par-te-mang é pré de la gar.
+fr-rumah-3 | Mon voisin est très sympathique. | mong vwa-zéng é tré séng-pa-tik.
+fr-rumah-4 | La lumière de la cuisine ne marche plus. | la lü-myér de la küi-zin ne marsy plü.
+fr-rumah-5 | Pourriez-vous réparer la fenêtre au plus vite ? | pu-ryé vu ré-pa-ré la fe-nétr o plü vit?
+fr-rumah-6 | J'ai emménagé ici le mois dernier. | zyé ang-mé-na-zyé i-si le mwa dér-nyé.
+fr-rumah-7 | Où est-ce que je dois jeter les poubelles ? | u és ke zye dwa zye-té lé pu-bél?
+fr-rumah-8 | Merci de ne pas faire de bruit après dix heures du soir. | mér-si de ne pa fér de brüi a-pré di zör dü swar.
+fr-pendidikan-1 | Ma matière préférée, ce sont les maths. | ma ma-tyér pré-fé-ré, se song lé mat.
+fr-pendidikan-2 | J'ai oublié de faire mes devoirs. | zyé u-bli-yé de fér mé de-vwar.
+fr-pendidikan-3 | Mes notes aux examens sont meilleures qu'au semestre dernier. | mé not o zég-za-méng song mé-yör ko se-méstr dér-nyé.
+fr-pendidikan-4 | Vous pourriez expliquer encore une fois ? | vu pu-ryé éks-pli-ké ang-kor ün fwa?
+fr-pendidikan-5 | J'habite à la résidence universitaire. | zya-bit a la ré-zi-dangs ü-ni-vér-si-tér.
+fr-pendidikan-6 | Le cours commence à huit heures du matin. | le kur ko-mangs a üi tör dü ma-téng.
+fr-pendidikan-7 | Je peux t'emprunter ton cahier ? | zye pö tang-prang-té tong ka-yé?
+fr-pendidikan-8 | L'année prochaine, je serai diplômée. | la-né pro-syén, zye se-ré di-plo-mé.
+fr-layanan-1 | Je voudrais changer de l'argent. | zye vu-dré syang-zyé de lar-zyang.
+fr-layanan-2 | Prenez un ticket, s'il vous plaît. | pre-né éng ti-ké, sil vu plé.
+fr-layanan-3 | Signez ici, s'il vous plaît. | si-nyé i-si, sil vu plé.
+fr-layanan-4 | Ma carte d'identité est périmée. | ma kart di-dang-ti-té é pé-ri-mé.
+fr-layanan-5 | Combien coûtent les frais d'envoi ? | kong-byéng kut lé fré dang-vwa?
+fr-layanan-6 | Je voudrais faire un virement sur ce compte. | zye vu-dré fér éng vir-mang sür se kongt.
+fr-layanan-7 | C'est quel guichet pour les passeports ? | sé kél gi-syé pur lé pas-por?
+fr-layanan-8 | J'ai besoin de deux photocopies. | zyé be-zwéng de dö fo-to-ko-pi.
+fr-pergaulan-1 | On est amis depuis le lycée. | ong né ta-mi de-püi le li-sé.
+fr-pergaulan-2 | On se retrouve au café cet après-midi ? | ong se re-truv o ka-fé sé ta-pré-mi-di?
+fr-pergaulan-3 | Je passe te chercher à sept heures, d'accord ? | zye pas te syér-syé a sé tör, da-kor?
+fr-pergaulan-4 | Désolée, je dois annuler notre rendez-vous. | dé-zo-lé, zye dwa a-nü-lé notr rang-dé-vu.
+fr-pergaulan-5 | C'est quelqu'un de très sympathique. | sé kél-kéng de tré séng-pa-tik.
+fr-pergaulan-6 | Joyeux anniversaire ! Voici un petit cadeau pour toi. | zywa-yö za-ni-vér-sér! vwa-si éng pe-ti ka-do pur twa.
+fr-pergaulan-7 | Préviens-moi quand tu arrives. | pré-vyéng mwa kang tü a-riv.
+fr-pergaulan-8 | On a fêté son diplôme tous ensemble. | ong na fé-té song di-plom tu zang-sangbl.
+fr-masalah-1 | J'ai oublié mon portable dans le taxi. | zyé u-bli-yé mong por-tabl dang le tak-si.
+fr-masalah-2 | La batterie se décharge vite. | la bat-ri se dé-syarzy vit.
+fr-masalah-3 | Je voudrais rapporter cet article. | zye vu-dré ra-por-té sé tar-tikl.
+fr-masalah-4 | Ma commande n'est pas encore arrivée. | ma ko-mangd né pa zang-kor a-ri-vé.
+fr-masalah-5 | Je me suis perdue. Où est-ce que je suis ? | zye me süi pér-dü. u és ke zye süi?
+fr-masalah-6 | Ce n'est pas grave, je te pardonne. | se né pa grav, zye te par-don.
+fr-masalah-7 | Vous pouvez me l'échanger contre un neuf ? | vu pu-vé me lé-syang-zyé kongtr éng nöf?
+fr-masalah-8 | Le problème est réglé. Merci pour votre aide. | le pro-blém é ré-glé. mér-si pur votr éd.
+
+dl-rumah-1 | Entrez, je vous en prie. Voici le salon. | ang-tré, zye vu zang pri. vwa-si le sa-long.
+dl-rumah-2 | Oh, c'est spacieux ! Il y a combien de chambres ? | o, sé spa-syö! il ya kong-byéng de syangbr?
+dl-rumah-3 | Il y a deux chambres et une salle de bains. | il ya dö syangbr é ün sal de béng.
+dl-rumah-4 | Combien coûte le loyer par mois ? | kong-byéng kut le lwa-yé par mwa?
+dl-rumah-5 | Huit cents euros par mois, eau comprise. | üi sang zö-ro par mwa, o kong-priz. | Delapan ratus euro sebulan, sudah termasuk air.
+dl-rumah-6 | Et l'électricité ? | é lé-lék-tri-si-té?
+dl-rumah-7 | L'électricité est à votre charge. Le frigo et la machine à laver sont déjà là. | lé-lék-tri-si-té é ta votr syarzy. le fri-go é la ma-syin a la-vé song dé-zya la.
+dl-rumah-8 | Et si quelque chose tombe en panne, qui s'occupe des réparations ? | é si kél-ke syoz tong bang pan, ki so-küp dé ré-pa-ra-syong?
+dl-rumah-9 | Moi. Appelez-moi quand vous voulez. | mwa. a-ple mwa kang vu vu-lé.
+dl-rumah-10 | Très bien, je voudrais louer cet appartement. | tré byéng, zye vu-dré lu-é sé ta-par-te-mang.
+dl-pendidikan-1 | Bonjour. Je peux vous aider ? | bong-zyur. zye pö vu zé-dé?
+dl-pendidikan-2 | Je voudrais m'inscrire à un cours de langue pour débutants. | zye vu-dré méngs-krir a éng kur de langg pur dé-bü-tang.
+dl-pendidikan-3 | Très bien. Vous préférez le cours du matin ou du soir ? | tré byéng. vu pré-fé-ré le kur dü ma-téng u dü swar?
+dl-pendidikan-4 | Le cours du soir, parce que la journée, je suis à la fac. | le kur dü swar, pars ke la zyur-né, zye süi a la fak.
+dl-pendidikan-5 | Le cours du soir commence à dix-neuf heures, deux fois par semaine. | le kur dü swar ko-mangs a diz-nö vör, dö fwa par se-mén.
+dl-pendidikan-6 | Un semestre dure combien de temps ? | éng se-méstr dür kong-byéng de tang?
+dl-pendidikan-7 | Quatre mois. Il y a un examen à la fin du semestre. | katr mwa. il ya éng nég-za-méng a la féng dü se-méstr.
+dl-pendidikan-8 | Et si j'échoue à l'examen ? | é si zyé-syu a lég-za-méng?
+dl-pendidikan-9 | Vous pourrez refaire le cours au semestre suivant. | vu pu-ré re-fér le kur o se-méstr süi-vang.
+dl-pendidikan-10 | D'accord. Je remplis le formulaire d'inscription tout de suite. | da-kor. zye rang-pli le for-mü-lér déngs-krip-syong tut süit.
+dl-layanan-1 | Bonjour. Asseyez-vous, je vous en prie. | bong-zyur. a-sé-yé vu, zye vu zang pri.
+dl-layanan-2 | Bonjour. Je voudrais ouvrir un compte d'épargne. | bong-zyur. zye vu-dré u-vrir éng kongt dé-parny.
+dl-layanan-3 | Je peux voir votre pièce d'identité ? | zye pö vwar votr pyés di-dang-ti-té?
+dl-layanan-4 | Voici mon passeport. Ma carte d'identité est encore en cours de traitement. | vwa-si mong pas-por. ma kart di-dang-ti-té é tang-kor ang kur de trét-mang.
+dl-layanan-5 | Pas de problème. Remplissez d'abord ce formulaire, s'il vous plaît. | pa de pro-blém. rang-pli-sé da-bor se for-mü-lér, sil vu plé.
+dl-layanan-6 | Il y a des frais de tenue de compte ? | il ya dé fré de te-nü de kongt?
+dl-layanan-7 | Oui, un petit montant chaque mois. Le premier dépôt est de trente euros minimum. | wi, éng pe-ti mong-tang syak mwa. le pre-myé dé-po é de trang tö-ro mi-ni-mom. | Ada, sedikit setiap bulan. Setoran pertama minimal tiga puluh euro.
+dl-layanan-8 | D'accord. La carte bancaire sera prête quand ? | da-kor. la kart bang-kér se-ra prét kang?
+dl-layanan-9 | Aujourd'hui même. Signez ici, s'il vous plaît. | o-zyur-düi mém. si-nyé i-si, sil vu plé.
+dl-layanan-10 | Merci beaucoup pour votre aide. | mér-si bo-ku pur votr éd.
+dl-pergaulan-1 | Salut ! Ça fait longtemps ! Comment ça va ? | sa-lü! sa fé long-tang! ko-mang sa va?
+dl-pergaulan-2 | Bien ! Au fait, samedi, c'est mon anniversaire. | byéng! o fét, sam-di, sé mong na-ni-vér-sér.
+dl-pergaulan-3 | Oh, bon anniversaire ! Tu fais quelque chose ? | o, bo na-ni-vér-sér! tü fé kél-ke syoz?
+dl-pergaulan-4 | J'organise une petite fête chez moi. Tu veux venir ? | zyor-ga-niz ün pe-tit fét syé mwa. tü vö ve-nir?
+dl-pergaulan-5 | Avec plaisir, mais samedi en journée, je travaille. | a-vék plé-zir, mé sam-di ang zyur-né, zye tra-vay.
+dl-pergaulan-6 | Pas de souci, la fête commence à sept heures du soir. | pa de su-si, la fét ko-mangs a sé tör dü swar.
+dl-pergaulan-7 | Alors, c'est bon pour moi. J'apporte quelque chose ? | a-lor, sé bong pur mwa. zya-port kél-ke syoz?
+dl-pergaulan-8 | Pas la peine, viens simplement. | pa la pén, vyéng séng-ple-mang.
+dl-pergaulan-9 | OK ! Tu m'enverras l'adresse, hein ? | o-ké! tü mang-vé-ra la-drés, éng?
+dl-pergaulan-10 | Pas de problème, je te l'envoie par message. | pa de pro-blém, zye te lang-vwa par mé-sazy.
+dl-masalah-1 | Bonjour. Je peux vous aider ? | bong-zyur. zye pö vu zé-dé?
+dl-masalah-2 | J'ai acheté ce ventilateur hier, mais il ne s'allume pas. | zyé asy-té se vang-ti-la-tör yér, mé il ne sa-lüm pa.
+dl-masalah-3 | Désolé pour ce désagrément. Vous avez le ticket de caisse ? | dé-zo-lé pur se dé-za-gré-mang. vu za-vé le ti-ké de kés?
+dl-masalah-4 | Le voici. Je l'ai déjà essayé sur deux prises. | le vwa-si. zye lé dé-zya é-sé-yé sür dö priz.
+dl-masalah-5 | Très bien, je vais le vérifier. | tré byéng, zye vé le vé-ri-fyé.
+dl-masalah-6 | Si possible, je voudrais l'échanger contre un neuf. | si po-sibl, zye vu-dré lé-syang-zyé kongtr éng nöf.
+dl-masalah-7 | Effectivement, il ne marche pas. On vous l'échange contre un neuf. | é-fék-tiv-mang, il ne marsy pa. ong vu lé-syangzy kongtr éng nöf.
+dl-masalah-8 | Merci. Il est encore sous garantie ? | mér-si. il é tang-kor su ga-rang-ti?
+dl-masalah-9 | Oui, la garantie est d'un an. Encore toutes nos excuses. | wi, la ga-rang-ti é déng nang. ang-kor tut no zéks-küz.
+dl-masalah-10 | Ce n'est pas grave. Le problème est réglé. | se né pa grav. le pro-blém é ré-glé.
 `;
