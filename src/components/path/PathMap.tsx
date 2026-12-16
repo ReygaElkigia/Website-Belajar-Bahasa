@@ -290,6 +290,11 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
                       >
                         <span className="path-node-face">{icon(d, st)}</span>
                       </button>
+                      {/* Catatan kecil isi pelajaran: di sisi yang lapang (berlawanan arah geseran); pelajaran berikutnya di bawahnya karena sampingnya dipakai Ikana. */}
+                      <span className="path-note" data-side={st === "current" ? "below" : off > 0 ? "left" : "right"} data-state={st} aria-hidden>
+                        <strong>{d.title}</strong>
+                        <span>{d.about}</span>
+                      </span>
                       {st === "done" && r && (
                         <span className="path-stars" aria-hidden>
                           {[1, 2, 3].map((s) => (
