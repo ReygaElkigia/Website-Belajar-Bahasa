@@ -75,6 +75,8 @@ for (const slug of readdirSync(join(out, "bahasa")).filter((d) => !d.startsWith(
     ...core,
     ...pageFiles(join(out, "bahasa", slug)),
     ...(examsByLang[slug] ?? []).flatMap((id) => pageFiles(join(out, "ujian", id))),
+    // Isi berat tiap unit pelajaran (dialog, soal, slide Pengantar), dimuat saat unit dibuka.
+    ...(existsSync(join(out, "data", "pelajaran", slug)) ? walk(join(out, "data", "pelajaran", slug)).filter((f) => f.endsWith(".json")) : []),
     // Data kanji (rincian dan urutan goresan) untuk bahasa Jepang.
     ...(slug === "jepang" ? walk(join(out, "kanji")).filter((f) => f.endsWith(".json")) : []),
     // Kalimat nyata Tatoeba dan indeks rekaman penutur asli bahasa ini.
