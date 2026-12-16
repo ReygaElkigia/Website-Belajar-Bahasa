@@ -5,6 +5,8 @@ import { readingTextsPro2 } from "./readingTextsPro2";
 import { READING_IDS } from "./progressMeta";
 import { BASIC_STORIES } from "./readingsBasic";
 import { READING_TEXTS_BASIC } from "./readingTextsBasic";
+import { C2_STORIES } from "./readingsC2";
+import { READING_TEXTS_C2 } from "./readingTextsC2";
 
 /**
  * Bacaan bertingkat: cerita yang sama untuk semua bahasa, ditulis ulang oleh
@@ -312,12 +314,12 @@ const STORIES_MAIN: Story[] = [
 
 const LEVELS: Reading["level"][] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 /** Semua cerita, urut per level; di dalam satu level cerita lama lebih dulu. */
-const STORIES: Story[] = [...STORIES_MAIN, ...BASIC_STORIES].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level));
+const STORIES: Story[] = [...STORIES_MAIN, ...BASIC_STORIES, ...C2_STORIES].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level));
 
 export function readingsFor(slug: string, languageName: string): Reading[] {
   const base = readingTexts[slug];
   if (!base) return [];
-  const t: Record<string, string | undefined> = { ...base, ...readingTextsPro[slug], ...readingTextsPro2[slug], ...READING_TEXTS_BASIC[slug] };
+  const t: Record<string, string | undefined> = { ...base, ...readingTextsPro[slug], ...readingTextsPro2[slug], ...READING_TEXTS_BASIC[slug], ...READING_TEXTS_C2[slug] };
   return STORIES.filter((s) => t[s.id]).map((s) => {
     const rows = (t[s.id] as string)
       .trim()
