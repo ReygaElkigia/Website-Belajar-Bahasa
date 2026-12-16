@@ -19,17 +19,6 @@ export interface DashLang {
   menulis?: boolean;
 }
 
-const dayKey = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-
-/** XP per hari untuk n hari terakhir, yang terlama lebih dulu. */
-function lastDays(p: ProgressState, n: number, offset = 0) {
-  return Array.from({ length: n }, (_, k) => {
-    const d = new Date();
-    d.setDate(d.getDate() - offset - (n - 1 - k));
-    return { key: dayKey(d), xp: p.xpDays[dayKey(d)] ?? 0, day: d.toLocaleDateString("id-ID", { weekday: "short" }), label: d.toLocaleDateString("id-ID", { weekday: "long", day: "numeric", month: "long" }) };
-  });
-}
-
 /** Kartu hafalan yang sudah jatuh tempo untuk diulang. */
 function dueCount(p: ProgressState, lang: string, now: number) {
   return Object.values(p.cards[lang] ?? {}).filter((c) => c.due <= now).length;
@@ -65,7 +54,7 @@ function langSummary(p: ProgressState, l: DashLang, now: number) {
   };
 }
 
-/** Dashboard progres di beranda: angka hari ini, grafik seminggu, dan kemajuan tiap bahasa. */
+/** Dashboard progres di beranda: angka hari ini, kemajuan tiap bahasa, dan profil keterampilan. */
 export function HomeDashboard({ languages }: { languages: DashLang[] }) {
   const p = useProgress();
   const acct = useAccount();
@@ -89,11 +78,6 @@ export function HomeDashboard({ languages }: { languages: DashLang[] }) {
   const due = langs.reduce((n, l) => n + l.due, 0);
   const dueLang = [...langs].sort((a, b) => b.due - a.due)[0];
 
-  const week = lastDays(p, 7);
-  const weekXp = week.reduce((n, d) => n + d.xp, 0);
-  const prevXp = lastDays(p, 7, 7).reduce((n, d) => n + d.xp, 0);
-  const change = prevXp ? Math.round(((weekXp - prevXp) / prevXp) * 100) : null;
-  const top = Math.max(p.goal, ...week.map((d) => d.xp));
   const fresh = !p.xp && !langs.some((l) => l.lessonsDone);
 
   return (
@@ -170,39 +154,6 @@ export function HomeDashboard({ languages }: { languages: DashLang[] }) {
         </ul>
 
         <div className="dash-grid">
-          <figure className="dash-panel dash-week">
-            <figcaption className="dash-panel-head">
-              <span>
-                <strong>XP 7 hari terakhir</strong>
-                <span className="small muted">
-                  {weekXp} XP
-                  {change !== null && (
-                    <span className="dash-change" data-up={change >= 0}>
-                      {change >= 0 ? "+" : ""}
-                      {change}% dari minggu lalu
-                    </span>
-                  )}
-                </span>
-              </span>
-            </figcaption>
-            <div className="dash-chart-wrap" style={{ "--goal-ratio": p.goal / top } as React.CSSProperties}>
-              <span className="dash-goal-line" aria-hidden>
-                <span>Target {p.goal}</span>
-              </span>
-              <ol className="dash-chart">
-              {week.map((d, k) => (
-                <li key={d.key} data-today={k === week.length - 1} data-hit={d.xp >= p.goal} aria-label={`${d.label}: ${d.xp} XP`}>
-                  <span className="dash-col">
-                    <span className="dash-val">{d.xp || ""}</span>
-                    <i style={{ height: `${Math.max(d.xp ? 4 : 0, (d.xp / top) * 100)}%` }} />
-                  </span>
-                  <span className="dash-day">{k === week.length - 1 ? "Hari ini" : d.day}</span>
-                </li>
-              ))}
-              </ol>
-            </div>
-          </figure>
-
           <div className="dash-panel dash-langs">
             <div className="dash-panel-head">
               <strong>Kemajuan per bahasa</strong>

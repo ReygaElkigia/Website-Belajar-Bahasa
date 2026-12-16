@@ -140,6 +140,9 @@
     color: var(--tone);
   }
 
+  .side-item[data-tone="home"] {
+    --tone: #2443b3;
+  }
   .side-item[data-tone="learn"] {
     --tone: #e8542f;
   }

@@ -3,9 +3,9 @@
    tata letak ponsel < 860px). Dimuat paling akhir agar menang.
    ========================================================= */
 
-/* ---------- Bilah bawah: lima tombol ---------- */
+/* ---------- Bilah bawah: enam tombol (Beranda, Belajar, Latihan, Ujian, Kamus, Lainnya) ---------- */
 .tabbar {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 .tabbar-more {
