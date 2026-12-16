@@ -2,7 +2,7 @@ import type { Exam, ExamSection } from "./types";
 import { gap, mc } from "./build";
 
 /**
- * Latihan kemahiran Hindi A2 sampai C1. Belum ada ujian internasional Hindi
+ * Latihan kemahiran Hindi A2 sampai C2. Belum ada ujian internasional Hindi
  * berstandar; jalur resmi penutur asing adalah program Kendriya Hindi Sansthan
  * (Agra). Level CEFR di sini hanya patokan latihan, bukan pemetaan resmi.
  * Soal ditulis sendiri meniru jenis tugas program itu.
@@ -1124,4 +1124,360 @@ const c1: Exam = {
   ],
 };
 
-export const hindiHigher: Exam[] = [a2, b1, b2, c1];
+//* ---------------------------------- C2 ---------------------------------- */
+
+// Course 400 diambil dari pengumuman beasiswa Kedutaan India di Bern (2022–23).
+// Nama Hindi mata kuliah di `format` adalah terjemahan kami dari nama Inggrisnya.
+const C2_SOURCES = [
+  { label: "Kedutaan India Bern: beasiswa Kendriya Hindi Sansthan 2022–23 (mata kuliah Course 400)", url: "https://www.indembassybern.gov.in/section/news/scholarship-for-the-academic-session-2022-23-under-the-scheme-of-propagation-of-hindi-abroad-at-kendriya-hindi-sansthan-agra/" },
+  { label: "Kedutaan India Praha: kursus Hindi untuk mahasiswa internasional", url: "https://eoiprague.gov.in/section/press-releases/hindi-courses-for-international-students-at-kendriya-hindi-sansthan-agra" },
+];
+
+const C2_NOTE =
+  "Pemetaan ke CEFR tidak resmi: level di sini hanya patokan latihan. Latihan C2 ini disusun dengan melirik jenjang tertinggi program Kendriya Hindi Sansthan, Course 400 Post-Graduate Diploma in Hindi, tetapi institut tidak memakai skala CEFR, jadi jangan anggap latihan ini setara resmi dengan diploma itu. Menurut pengumuman beasiswa 2022–23, mata kuliah Course 400 adalah General Linguistics and Hindi Language; Text (Prose and Poetry); Indian Culture; satu pilihan dari Art of Communication, Translation: Theory and Practice, atau Teaching Material Production: Theory and Practice; serta satu studi khusus, Premchand atau Maithili Sharan Gupta. Daftar ini bisa berubah tiap tahun, jadi cek prospektus terbaru. Bagian menyimak, membaca, menulis, dan berbicara di sini adalah latihan bergaya CEFR, bukan tiruan makalah ujian Course 400.";
+
+const C2_BOLI =
+  "आज की संगोष्ठी में मैं एक पुराने प्रश्न को नए सिरे से उठाना चाहता हूँ: भाषा और बोली में अंतर क्या है? सामान्यतः माना जाता है कि भाषा व्यवस्थित और समृद्ध होती है, जबकि बोली अनगढ़ और सीमित। किंतु इतिहास इस धारणा का समर्थन नहीं करता। मध्यकाल में ब्रज और अवधी उत्तर भारत की प्रमुख साहित्यिक भाषाएँ थीं; सूरदास ने ब्रज में और तुलसीदास ने अवधी में वह साहित्य रचा जिसे आज भी कालजयी माना जाता है। उन्नीसवीं सदी में दिल्ली-मेरठ क्षेत्र की खड़ी बोली छापेखाने, पत्रकारिता और शिक्षा के सहारे मानक हिंदी का आधार बन गई, और वही ब्रज, जिसमें कभी अमर काव्य रचा गया था, बोली कहलाने लगी। स्पष्ट है कि किसी भाषिक रूप को भाषा या बोली कहने का निर्णय उसकी संरचना से कम, और उसके बोलने वालों की सामाजिक और राजनीतिक प्रतिष्ठा से अधिक तय होता है। इसलिए मानक भाषा का सम्मान करते हुए भी हमें बोलियों को उसकी बिगड़ी हुई संतान मानने की भूल नहीं करनी चाहिए; वे उसकी सहोदर हैं।";
+
+const C2_SARAL =
+  "संचालक: इन दिनों कई प्रकाशक प्रेमचंद जैसे लेखकों की कहानियों के सरल संस्करण निकाल रहे हैं, जिनमें कठिन शब्द बदल दिए जाते हैं और लंबे वर्णन काट दिए जाते हैं। क्या यह साहित्य की सेवा है या उसके साथ अन्याय? डॉ. सुधा: मेरी दृष्टि में यह अन्याय है, भले ही इरादा नेक हो। किसी कहानी का अर्थ केवल उसकी घटनाओं में नहीं, उसकी भाषा की बनावट में भी होता है। जब आप हल्कू की ठिठुरती रात के वर्णन को तीन वाक्यों में समेट देते हैं, तो पाठक को कथानक तो मिल जाता है, अनुभव नहीं मिलता। श्री विनोद: मैं डॉ. सुधा की चिंता समझता हूँ, पर व्यावहारिक स्थिति देखिए। जो किशोर मूल पाठ के पहले पन्ने पर ही हार मान लेता है, वह कुछ भी नहीं पढ़ता। सरल संस्करण उसके लिए एक सीढ़ी हो सकता है, बशर्ते उस पर साफ़ लिखा हो कि यह रूपांतर है, और मूल पाठ तक पहुँचने का रास्ता भी सुझाया गया हो। डॉ. सुधा: सीढ़ी वाली बात से मैं इनकार नहीं करती। मेरी आपत्ति तब है जब विद्यालय सीढ़ी को ही छत मान लेते हैं और पाठ्यक्रम में मूल पाठ की जगह रूपांतर ही पढ़ाया जाने लगता है।";
+
+const C2_GIG =
+  "अब समाचार-विश्लेषण। राज्य विधानसभा ने कल ऐप-आधारित मंचों से जुड़े कर्मियों, जैसे डिलीवरी-कर्मियों और कैब-चालकों, के लिए एक कल्याण-विधेयक पारित किया। विधेयक के अनुसार एक कल्याण-कोष बनाया जाएगा, जिसके लिए धन मंच-कंपनियों से प्रत्येक लेन-देन पर लिए जाने वाले एक छोटे उपकर के रूप में जुटाया जाएगा। इस कोष से दुर्घटना-बीमा और स्वास्थ्य-सहायता दी जाएगी। श्रम-अर्थशास्त्री डॉ. मीनाक्षी राव ने इसे सही दिशा में उठाया गया क़दम बताया, किंतु साथ ही दो आशंकाएँ भी जताईं। पहली, कंपनियाँ उपकर का भार चुपचाप ग्राहकों पर या स्वयं कर्मियों पर डाल सकती हैं। दूसरी, जब तक कर्मियों का पंजीकरण सरल और स्वचालित नहीं होगा, तब तक अधिकतर पात्र लोग योजना से बाहर ही रह जाएँगे। उन्होंने कहा कि इस क़ानून की सफलता उसके पाठ से नहीं, उसके क्रियान्वयन से आँकी जाएगी।";
+
+const C2_KOSH =
+  "साक्षात्कारकर्ता: आप तीस वर्षों से हिंदी कोश बना रहे हैं। किसी नए शब्द को कोश में जगह देने का आपका पैमाना क्या है? कोशकार: पैमाना एक ही है: प्रयोग। शब्द कहाँ से आया, यह इतिहास का प्रश्न है; कोश का प्रश्न यह है कि लोग उसे बरत रहे हैं या नहीं, और कितने समय से। मोबाइल शब्द अंग्रेज़ी से आया, पर आज गाँव की चौपाल में भी बोला जाता है, तो उसे बाहर रखना आँखें मूँद लेने जैसा होगा। साक्षात्कारकर्ता: शुद्धतावादी कहते हैं कि इससे हिंदी का स्वरूप बिगड़ रहा है। कोशकार: उनकी चिंता का मैं आदर करता हूँ, क्योंकि बिना सोचे-समझे शब्द उधार लेना आलस्य भी हो सकता है। पर भाषा कोई संग्रहालय नहीं, बहती नदी है। हिंदी ने अरबी, फ़ारसी, तुर्की और पुर्तगाली से शब्द लिए और फिर भी हिंदी ही रही। कमरा शब्द पुर्तगाली से आया है और क़लम अरबी से, पर क्या आज कोई इन्हें पराया मानता है?";
+
+const C2_CHAAK =
+  "कहानी-अंश: चाक\nबुधई कुम्हार का चाक पिछले तीन बरस से चुप था। बेटा शहर के किसी कारख़ाने में प्लास्टिक की बाल्टियाँ बनाता था और हर दीवाली पर आकर समझाता, 'बाबू, अब कौन मिट्टी का घड़ा ख़रीदता है? चाक बेच दो, कुछ पैसे ही मिल जाएँगे।' बुधई हर बार हामी भरता और हर बार चाक को उसी कोने में पड़ा रहने देता, जैसे कोई बूढ़ा अपने पुराने साथी को घर से निकालने की बात सुनकर अनसुनी कर दे।\nइस बार बेटा ख़रीदार भी साथ लाया था। उस आदमी ने चाक को उलट-पलटकर देखा, जैसे कसाई बकरी को देखता है, और दाम बताया। बुधई कुछ नहीं बोला। बस झुककर चाक के किनारे पर जमी धूल अँगूठे से पोंछने लगा। अँगूठा रुका तो उसके नीचे वह पुराना निशान उभर आया, जो उसके बाप ने कभी लोहे की कील से खोदा था।\n'अगले बरस,' उसने धीरे से कहा, 'अगले बरस बेच देंगे।'\nबेटा झुँझलाया, पर ख़रीदार हँस पड़ा। शायद वह जानता था कि कुछ सौदे दाम पर नहीं पटते।\n(कहानी: इस अभ्यास के लिए लिखी गई)";
+
+const C2_BARAMDA =
+  "ललित निबंध-अंश: बरामदे का अवसान\nपुराने घरों में बरामदा केवल एक वास्तु-अंग नहीं था; वह घर और संसार के बीच की देहरी था। यहाँ बैठकर दादी आते-जाते लोगों का हाल पूछ लेती थीं, डाकिया घड़ी भर सुस्ता लेता था, और पड़ोस का बच्चा बिना पूछे आकर बैठ जाता था। बरामदा न पूरी तरह भीतर था, न पूरी तरह बाहर; और शायद इसी अधूरेपन में उसकी सार्थकता थी। वह अतिथि को भीतर बुलाए बिना भी उसका स्वागत कर सकता था।\nआज के बहुमंज़िला आवासों में बरामदे की जगह बालकनी ने ले ली है, जो बाहर की ओर तो खुलती है, पर किसी की ओर नहीं खुलती। सुरक्षा के नाम पर हमने दरवाज़ों पर तीन-तीन ताले लगाए और निजता के नाम पर पड़ोसी का नाम तक जानना छोड़ दिया। हम मानते रहे कि हम एकांत ख़रीद रहे हैं; बिल में जो आया, वह अकेलापन था।";
+
+const C2_GYAPAN =
+  "कार्यालय ज्ञापन (अभ्यास हेतु नमूना)\nविषय: ई-फ़ाइल प्रणाली में टिप्पण हिंदी अथवा द्विभाषी रूप में प्रस्तुत करने के संबंध में।\nअधोहस्ताक्षरी को यह कहने का निदेश हुआ है कि निदेशालय में ई-फ़ाइल प्रणाली लागू होने के उपरांत भी अनेक अनुभाग टिप्पण केवल अंग्रेज़ी में प्रस्तुत कर रहे हैं, जो राजभाषा संबंधी निर्देशों के अनुरूप नहीं है। अतः एतद्द्वारा सभी अनुभागों को निर्देशित किया जाता है कि आगामी माह की पहली तारीख़ से सभी टिप्पण हिंदी अथवा द्विभाषी रूप में ही प्रस्तुत किए जाएँ। तकनीकी शब्दों के लिए आयोग द्वारा प्रकाशित मानक शब्दावली का प्रयोग किया जाए; जहाँ उपयुक्त हिंदी पर्याय उपलब्ध न हो, वहाँ अंग्रेज़ी शब्द कोष्ठक में दिया जा सकता है। जिन कर्मचारियों को हिंदी टंकण में कठिनाई हो, वे अपने अनुभाग-अधिकारी के माध्यम से प्रशिक्षण हेतु नामांकन करा सकते हैं। इस ज्ञापन का अनुपालन सुनिश्चित करने का दायित्व संबंधित अनुभाग-अधिकारियों का होगा।\nयह सक्षम प्राधिकारी के अनुमोदन से जारी किया जाता है।";
+
+const C2_BAOLI =
+  "राजस्थान और गुजरात के अनेक नगरों में सदियों पुरानी बावड़ियाँ आज भी खड़ी हैं। ये सीढ़ीदार कुएँ केवल जल-भंडार नहीं थे; गर्मियों में इनके ठंडे गलियारे लोगों के मिलने-बैठने के स्थान भी थे, और कई बावड़ियों की नक़्क़ाशी स्थापत्य-कला का उत्कृष्ट उदाहरण मानी जाती है। इनकी रचना इस समझ पर आधारित थी कि वर्षा का पानी कम समय में आता है पर साल भर काम आना चाहिए, इसलिए उसे धरती के भीतर सहेजना ही बुद्धिमानी है। नलों और नलकूपों के आने के बाद ये बावड़ियाँ उपेक्षित हो गईं। कई कूड़ाघर बन गईं, तो कई पर अतिक्रमण हो गया। विडंबना यह है कि आज वही नगर भूजल के तेज़ी से गिरते स्तर से जूझ रहे हैं। पिछले कुछ वर्षों में कुछ नगरपालिकाओं और नागरिक समूहों ने बावड़ियों की सफ़ाई और पुनर्जीवन का काम शुरू किया है, जिससे आसपास के कुओं का जल-स्तर सुधरा है। विशेषज्ञ मानते हैं कि इन संरचनाओं को केवल पर्यटन-स्थल के रूप में सजाने के बजाय जल-प्रबंधन की जीवित व्यवस्था के रूप में बहाल किया जाना चाहिए।";
+
+const c2: Exam = {
+  id: "hindi-c2",
+  lang: "hindi",
+  name: "Latihan kemahiran Hindi C2",
+  fullName: "Latihan bergaya CEFR C2, merujuk program Kendriya Hindi Sansthan",
+  org: ORG,
+  level: "C2 (patokan CEFR, tidak resmi)",
+  about: `${ABOUT_BASE} Latihan C2 ini untuk pemelajar yang sudah hampir setara penutur asli terdidik. Bahannya diarahkan ke jenjang tertinggi program itu, Course 400 Post-Graduate Diploma in Hindi (tanpa klaim setara resmi): cerpen dan ललित निबंध, kuliah tentang bahasa dan sastra, analisis berita, ज्ञापन resmi, मुहावरे dan लोकोक्तियाँ, kosakata तत्सम, serta esai, ringkasan (सार-लेखन), dan kuliah singkat secara lisan.`,
+  format: [
+    {
+      name: "General Linguistics and Hindi Language (भाषाविज्ञान और हिंदी भाषा)",
+      time: "ditetapkan institut",
+      items: "makalah ujian",
+      tasks: "Linguistik umum dan struktur bahasa Hindi. Di latihan ini: bagian संरचना और प्रयोग (संधि, समास, तत्सम, ejaan, kalimat baku)",
+    },
+    {
+      name: "Text: Prose and Poetry (गद्य और पद्य)",
+      time: "ditetapkan institut",
+      items: "makalah ujian",
+      tasks: "Kajian teks prosa dan puisi Hindi. Di latihan ini: cerpen dan ललित निबंध di bagian पढ़ना",
+    },
+    {
+      name: "Indian Culture (भारतीय संस्कृति)",
+      time: "ditetapkan institut",
+      items: "makalah ujian",
+      tasks: "Budaya India. Di latihan ini muncul lewat bacaan, peribahasa, dan topik esai",
+    },
+    {
+      name: "Mata kuliah pilihan dan studi khusus",
+      time: "ditetapkan institut",
+      items: "satu pilihan + satu studi khusus",
+      tasks: "Art of Communication, Translation: Theory and Practice, atau Teaching Material Production; studi khusus Premchand atau Maithili Sharan Gupta",
+    },
+    {
+      name: "सुनना, पढ़ना, लिखना, बोलना (latihan bergaya CEFR)",
+      time: "sekitar 2 jam 15 menit di latihan ini",
+      items: "27 soal",
+      tasks: "Kuliah, diskusi, analisis berita, wawancara; cerpen, esai, ज्ञापन; esai dan सार-लेखन; kuliah singkat dan tanggapan lisan",
+    },
+  ],
+  scoring: SCORING,
+  tips: [
+    "Di tingkat C2, soal sering menanyakan nada dan sikap: व्यंग्य (ironi), आत्मालोचना, tidak setuju sebagian. Cari kata yang membawa penilaian (दुर्भाग्य से, भले ही, विडंबना यह है) dan metafora di kalimat penutup.",
+    "Bedakan मुहावरा dan लोकोक्ति: मुहावरा adalah frasa yang berubah bentuk mengikuti kalimat (नाकों चने चबाना → नाकों चने चबाए), sedangkan लोकोक्ति adalah kalimat utuh yang dikutip apa adanya (का बरखा जब कृषि सुखाने).",
+    "Kenali pasangan तत्सम dan तद्भव (अग्नि/आग, क्षेत्र/खेत, कर्म/काम). Teks resmi dan akademik memakai bentuk तत्सम; pilih satu register dan pertahankan sampai akhir.",
+    "Ejaan tatsama sering keliru bahkan di tulisan penutur asli: उज्ज्वल, आशीर्वाद, प्रामाणिक, अत्यधिक, साम्राज्य. Hafalkan bentuk bakunya.",
+    "Untuk सार-लेखन, buang contoh dan pengulangan, pertahankan gagasan pokok beserta hubungan sebab-akibatnya, beri judul, dan tulis dengan kata-katamu sendiri sekitar sepertiga panjang teks asli.",
+  ],
+  official: OFFICIAL,
+  sources: C2_SOURCES,
+  note: C2_NOTE,
+  parts: [
+    {
+      id: "sunna",
+      section: "सुनना Menyimak",
+      title: "Menyimak: seminar, diskusi panel, analisis berita, wawancara",
+      instructions: "Dengarkan audionya, lalu pilih jawaban yang paling tepat. Beberapa soal menanyakan maksud dan sikap pembicara, bukan hanya fakta.",
+      minutes: 15,
+      questions: [
+        mc({
+          task: "सुनना: व्याख्यान",
+          audio: C2_BOLI,
+          prompt: "वक्ता के अनुसार किसी भाषिक रूप को 'भाषा' या 'बोली' कहने का निर्णय मुख्यतः किससे तय होता है?",
+          opts: ["बोलने वालों की सामाजिक और राजनीतिक प्रतिष्ठा से", "उसकी व्याकरणिक संरचना की जटिलता से", "उसके शब्द-भंडार के आकार से", "उसमें रचे गए साहित्य की मात्रा से"],
+          explain: "Pembicara berkata keputusan itu ditentukan संरचना से कम, प्रतिष्ठा से अधिक. Opsi 'jumlah karya sastra' terbantah oleh contoh ब्रज: sastranya agung, tetapi tetap disebut बोली.",
+        }),
+        mc({
+          task: "सुनना: व्याख्यान",
+          audio: C2_BOLI,
+          prompt: "वक्ता ब्रज का उदाहरण किस बात को सिद्ध करने के लिए देता है?",
+          opts: ["जो रूप कभी साहित्यिक भाषा था, वह परिस्थितियाँ बदलने पर बोली कहलाने लगा", "ब्रज खड़ी बोली से अधिक व्यवस्थित भाषा है", "महाकाव्य केवल मानक भाषा में ही रचे जा सकते हैं", "छापेखाने ने ब्रज साहित्य को नष्ट कर दिया"],
+        }),
+        mc({
+          task: "सुनना: परिचर्चा",
+          audio: C2_SARAL,
+          prompt: "डॉ. सुधा के अनुसार सरल संस्करण पढ़ने वाला पाठक क्या खो देता है?",
+          opts: ["भाषा की बनावट से मिलने वाला अनुभव", "कहानी का कथानक", "लेखक का नाम और परिचय", "कहानी के मुख्य पात्र"],
+          explain: "पाठक को कथानक तो मिल जाता है, अनुभव नहीं मिलता: alur tetap didapat, yang hilang adalah pengalaman yang lahir dari tekstur bahasanya.",
+        }),
+        mc({
+          task: "सुनना: परिचर्चा",
+          audio: C2_SARAL,
+          prompt: "चर्चा के अंत तक दोनों वक्ताओं में किस बात पर सहमति दिखती है?",
+          opts: ["सरल संस्करण मूल पाठ तक पहुँचने का साधन बन सकता है, उसका विकल्प नहीं", "विद्यालयों में केवल रूपांतर पढ़ाए जाने चाहिए", "सरल संस्करणों पर तुरंत रोक लगनी चाहिए", "किशोरों के लिए प्रेमचंद बहुत कठिन हैं, इसलिए उन्हें छोड़ देना चाहिए"],
+          explain: "Dr. Sudha menerima gagasan 'tangga' (सीढ़ी वाली बात से मैं इनकार नहीं करती). Keberatannya hanya bila sekolah menganggap tangga itu sebagai atap (सीढ़ी को ही छत मान लेना), yaitu versi sederhana menggantikan teks asli.",
+        }),
+        mc({
+          task: "सुनना: समाचार-विश्लेषण",
+          audio: C2_GIG,
+          prompt: "विधेयक के अनुसार कल्याण-कोष के लिए धन कैसे जुटाया जाएगा?",
+          opts: ["मंच-कंपनियों से हर लेन-देन पर लिए जाने वाले उपकर से", "कर्मियों के वेतन से मासिक कटौती द्वारा", "राज्य के वार्षिक बजट से", "ग्राहकों से सीधे लिए जाने वाले दान से"],
+          explain: "Undang-undangnya memungut उपकर (pungutan) dari perusahaan platform per transaksi. Bahwa bebannya bisa digeser ke pelanggan atau pekerja adalah kekhawatiran analis, bukan isi undang-undang.",
+        }),
+        mc({
+          task: "सुनना: समाचार-विश्लेषण",
+          audio: C2_GIG,
+          prompt: "डॉ. राव की दूसरी आशंका किससे जुड़ी है?",
+          opts: ["जटिल पंजीकरण के कारण पात्र कर्मियों का योजना से बाहर रह जाना", "बीमा कंपनियों द्वारा दावे ठुकराया जाना", "विधेयक का न्यायालय में अटक जाना", "कंपनियों का राज्य छोड़कर चले जाना"],
+        }),
+        mc({
+          task: "सुनना: साक्षात्कार",
+          audio: C2_KOSH,
+          prompt: "कोशकार किसी शब्द को कोश में शामिल करने का मुख्य आधार क्या मानते हैं?",
+          opts: ["लोगों में उसका प्रचलित प्रयोग", "उसका संस्कृत से उद्गम", "उसकी वर्तनी की सरलता", "शुद्धतावादियों की स्वीकृति"],
+        }),
+        mc({
+          task: "सुनना: साक्षात्कार",
+          audio: C2_KOSH,
+          prompt: "शुद्धतावादियों के प्रति कोशकार का रवैया कैसा है?",
+          opts: ["वे उनकी चिंता को आंशिक रूप से उचित मानते हैं, पर उनके निष्कर्ष से असहमत हैं", "वे उनसे पूरी तरह सहमत हैं", "वे उनका उपहास और तिरस्कार करते हैं", "वे इस बहस को निरर्थक मानकर उदासीन रहते हैं"],
+          explain: "उनकी चिंता का मैं आदर करता हूँ ... पर भाषा कोई संग्रहालय नहीं: ia menghargai kekhawatiran itu (meminjam kata tanpa pikir bisa jadi kemalasan), tetapi menolak kesimpulan bahwa kata serapan merusak bahasa Hindi.",
+        }),
+      ],
+    },
+    {
+      id: "padhna",
+      section: "पढ़ना Membaca",
+      title: "Membaca: cerpen, ललित निबंध, ज्ञापन resmi",
+      instructions: "Baca teksnya dengan teliti. Soal menanyakan makna tersirat, majas, nada, dan istilah resmi.",
+      minutes: 25,
+      questions: [
+        mc({
+          task: "पढ़ना: कहानी",
+          passage: C2_CHAAK,
+          prompt: "बुधई हर बार हामी भरकर भी चाक क्यों नहीं बेचता?",
+          opts: ["चाक से उसका भावनात्मक और पारिवारिक लगाव है", "उसे और ऊँचा दाम मिलने की आशा है", "वह फिर से घड़े बनाकर बेचना चाहता है", "बेटा भीतर से चाक बेचना नहीं चाहता"],
+          explain: "Roda itu digambarkan seperti sahabat lama (पुराने साथी), dan di bawah debunya muncul tanda yang dulu diukir ayahnya: ikatan emosional dan warisan keluarga, bukan soal harga.",
+        }),
+        mc({
+          task: "पढ़ना: कहानी",
+          passage: C2_CHAAK,
+          prompt: "'जैसे कसाई बकरी को देखता है' उपमा से ख़रीदार के बारे में क्या संकेत मिलता है?",
+          opts: ["वह चाक को केवल बिकाऊ वस्तु मानकर, बिना किसी भावना के परख रहा है", "वह पशुओं का व्यापारी है", "वह चाक से डरता है", "वह बुधई के प्रति गहरी सहानुभूति रखता है"],
+        }),
+        mc({
+          task: "पढ़ना: कहानी",
+          passage: C2_CHAAK,
+          prompt: "अंतिम वाक्य 'कुछ सौदे दाम पर नहीं पटते' का आशय क्या है?",
+          opts: ["कुछ चीज़ों का मूल्य पैसे से तय नहीं होता, इसलिए उनका सौदा मोल-भाव से पूरा नहीं होता", "ख़रीदार ने और कम दाम देने का निश्चय किया", "बुधई ने चाक बहुत ऊँचे दाम पर बेच दिया", "बेटे और ख़रीदार में झगड़ा हो गया"],
+          explain: "सौदा पटना = kesepakatan jual-beli tercapai. Pembeli tertawa karena paham: 'tahun depan' Budhai berarti tidak akan pernah, dan harga berapa pun tidak akan mengubahnya.",
+        }),
+        mc({
+          task: "पढ़ना: ललित निबंध",
+          passage: C2_BARAMDA,
+          prompt: "लेखक के अनुसार बरामदे की सार्थकता किसमें थी?",
+          opts: ["भीतर और बाहर के बीच की उसकी स्थिति में, जो बिना औपचारिकता के मेल-जोल संभव बनाती थी", "उसकी सुंदर वास्तुकला में", "घर की सुरक्षा बढ़ाने में", "अतिथियों को घर से दूर रखने में"],
+          explain: "न पूरी तरह भीतर था, न पूरी तरह बाहर; और शायद इसी अधूरेपन में उसकी सार्थकता थी: maknanya justru pada posisi 'setengah' itu, ruang tempat tamu disambut tanpa harus diundang masuk.",
+        }),
+        mc({
+          task: "पढ़ना: ललित निबंध",
+          passage: C2_BARAMDA,
+          prompt: "'बालकनी बाहर की ओर तो खुलती है, पर किसी की ओर नहीं खुलती' का आशय क्या है?",
+          opts: ["बालकनी से दृश्य तो मिलता है, पर लोगों से संवाद या संबंध का अवसर नहीं मिलता", "बालकनी के दरवाज़े ठीक से नहीं खुलते", "बालकनी केवल ऊँची मंज़िलों पर बनाई जाती है", "बालकनी से किसी को भी घर में आने की अनुमति नहीं होती"],
+        }),
+        mc({
+          task: "पढ़ना: ललित निबंध",
+          passage: C2_BARAMDA,
+          prompt: "अंतिम वाक्य में लेखक का स्वर कैसा है?",
+          opts: ["व्यंग्यपूर्ण और आत्मालोचनात्मक", "उत्साहपूर्ण और प्रशंसात्मक", "तटस्थ और केवल सूचनात्मक", "क्रोधपूर्ण और दूसरों पर आरोप लगाने वाला"],
+          explain: "Penulis memakai हम (kita, termasuk dirinya) dan metafora belanja: kita kira membeli एकांत (kesendirian yang dipilih), tetapi tagihannya berisi अकेलापन (kesepian). Itu ironi yang mengkritik diri sendiri, bukan menuduh orang lain.",
+        }),
+        mc({
+          task: "पढ़ना: कार्यालयी हिंदी",
+          passage: C2_GYAPAN,
+          prompt: "यह ज्ञापन किस स्थिति को सुधारना चाहता है?",
+          opts: ["ई-फ़ाइल में टिप्पण केवल अंग्रेज़ी में प्रस्तुत किए जाना", "कर्मचारियों का ई-फ़ाइल प्रणाली का प्रयोग न करना", "निदेशालय में तकनीकी शब्दावली का अभाव", "अनुभाग-अधिकारियों का प्रशिक्षण न लेना"],
+        }),
+        mc({
+          task: "पढ़ना: कार्यालयी हिंदी",
+          passage: C2_GYAPAN,
+          prompt: "ज्ञापन में प्रयुक्त 'अधोहस्ताक्षरी' शब्द का अर्थ क्या है?",
+          opts: ["नीचे हस्ताक्षर करने वाला, अर्थात् ज्ञापन जारी करने वाला अधिकारी", "जिसके हस्ताक्षर अभी होने बाक़ी हैं", "ज्ञापन पाने वाला कर्मचारी", "हस्ताक्षर की प्रमाणित प्रति"],
+          explain: "अधः (bawah) + हस्ताक्षरी (penanda tangan) = yang bertanda tangan di bawah ini. Surat dinas Hindi lazim dibuka dengan अधोहस्ताक्षरी को यह कहने का निदेश हुआ है कि ...",
+        }),
+        mc({
+          task: "पढ़ना: कार्यालयी हिंदी",
+          passage: C2_GYAPAN,
+          prompt: "ज्ञापन के अनुसार निम्नलिखित में से कौन-सी बात सही नहीं है?",
+          opts: ["तकनीकी शब्दों के लिए अंग्रेज़ी का प्रयोग पूरी तरह वर्जित है", "हिंदी टंकण के प्रशिक्षण के लिए अनुभाग-अधिकारी के माध्यम से नामांकन कराया जा सकता है", "अनुपालन सुनिश्चित करने का दायित्व अनुभाग-अधिकारियों का है", "टिप्पण द्विभाषी रूप में भी प्रस्तुत किए जा सकते हैं"],
+          explain: "Memo membolehkan kata Inggris dalam kurung (कोष्ठक में) bila padanan Hindi yang tepat belum ada, jadi tidak 'dilarang sama sekali'.",
+        }),
+      ],
+    },
+    {
+      id: "sanrachna",
+      section: "संरचना और प्रयोग",
+      title: "Struktur dan penggunaan: मुहावरे, लोकोक्तियाँ, तत्सम, ejaan",
+      instructions: "Pilih jawaban yang paling tepat dari segi makna, tata bahasa, dan ejaan baku. Baca penjelasannya setelah menjawab.",
+      minutes: 8,
+      questions: [
+        mc({
+          task: "प्रयोग: मुहावरा",
+          prompt: "बिहारी के दोहों के बारे में प्रायः कहा जाता है कि उन्होंने दो पंक्तियों में ___।",
+          opts: ["गागर में सागर भर दिया", "ऊँट के मुँह में जीरा डाल दिया", "तिल का ताड़ बना दिया", "बाल की खाल निकाल दी"],
+          explain: "गागर में सागर भरना = memuat makna luas dalam bentuk yang sangat ringkas, pujian klasik untuk doha Bihari. तिल का ताड़ बनाना = membesar-besarkan, बाल की खाल निकालना = terlalu cerewet pada hal remeh, ऊँट के मुँह में जीरा = jauh terlalu sedikit.",
+        }),
+        mc({
+          task: "प्रयोग: लोकोक्ति",
+          prompt: "बाढ़ का पानी उतर जाने के दो सप्ताह बाद राहत-सामग्री गाँव पहुँची। गाँव वालों के लिए कौन-सी लोकोक्ति सबसे उपयुक्त है?",
+          opts: ["का बरखा जब कृषि सुखाने", "नाच न जाने आँगन टेढ़ा", "आम के आम गुठलियों के दाम", "जिसकी लाठी उसकी भैंस"],
+          explain: "का बरखा जब कृषि सुखाने (dari रामचरितमानस) = apa gunanya hujan setelah tanaman kering: bantuan yang datang terlambat tidak berguna. नाच न जाने आँगन टेढ़ा = menyalahkan keadaan atas ketidakmampuan sendiri; आम के आम गुठलियों के दाम = untung ganda; जिसकी लाठी उसकी भैंस = yang kuat yang berkuasa.",
+        }),
+        mc({
+          task: "प्रयोग: तत्सम शब्दावली",
+          prompt: "'कृतघ्न' का विलोम शब्द कौन-सा है?",
+          opts: ["कृतज्ञ", "कृतार्थ", "कृत्रिम", "कृपण"],
+          explain: "कृतघ्न = tidak tahu berterima kasih; lawannya कृतज्ञ = tahu berterima kasih. कृतार्थ = merasa terpenuhi maksudnya, कृत्रिम = buatan, कृपण = kikir.",
+        }),
+        mc({
+          task: "संरचना: वाक्य-शुद्धि",
+          prompt: "कौन-सा वाक्य शुद्ध है?",
+          opts: ["प्रत्येक विद्यार्थी को अपना परिचय-पत्र साथ लाना है।", "प्रत्येक विद्यार्थियों को अपना परिचय-पत्र साथ लाना है।", "हर एक प्रत्येक विद्यार्थी को अपना परिचय-पत्र साथ लाना है।", "प्रत्येक विद्यार्थी को अपनी परिचय-पत्र साथ लाना है।"],
+          explain: "प्रत्येक sudah bermakna 'setiap', jadi diikuti kata benda tunggal (विद्यार्थी, bukan विद्यार्थियों) dan tidak digandakan dengan हर एक. परिचय-पत्र maskulin (पत्र), maka अपना.",
+        }),
+        mc({
+          task: "संरचना: वर्तनी",
+          prompt: "किस विकल्प में तीनों शब्दों की वर्तनी शुद्ध है?",
+          opts: ["आशीर्वाद, उज्ज्वल, प्रामाणिक", "आर्शीवाद, उज्ज्वल, प्रामाणिक", "आशीर्वाद, उज्वल, प्रामाणिक", "आशीर्वाद, उज्ज्वल, प्रमाणिक"],
+          explain: "आशीः + वाद → आशीर्वाद (र् sebelum व, bukan sesudah ई). उत् + ज्वल → उज्ज्वल (ज dobel). प्रमाण + इक → प्रामाणिक (vokal pertama memanjang, seperti इतिहास → ऐतिहासिक).",
+        }),
+        gap({
+          task: "प्रयोग: तत्सम शब्दावली",
+          prompt: "उपन्यास की इस समीक्षा में रिक्त स्थान भरिए।",
+          text: "इस उपन्यास में लेखक ने ग्रामीण जीवन का [0] चित्रण किया है। कथा का [1] इतना सुगठित है कि पाठक अंत तक बँधा रहता है, यद्यपि कहीं-कहीं वर्णन [2] प्रतीत होता है।",
+          gaps: [
+            ["यथार्थपरक", "अलौकिक", "अप्रासंगिक", "अनुपयुक्त"],
+            ["विन्यास", "विन्यस्त", "विनाश", "विनय"],
+            ["अतिविस्तृत", "सुगठित", "प्रभावशाली", "मर्मस्पर्शी"],
+          ],
+          explain: "[0] Ulasan ini memuji, dan potret kehidupan desa yang dipuji adalah यथार्थपरक (realistis); अप्रासंगिक dan अनुपयुक्त bernada mencela, अलौकिक (gaib) tidak cocok. [1] विन्यास = susunan (kata benda); विन्यस्त adalah kata sifat. [2] यद्यपि menuntut kritik: deskripsi kadang अतिविस्तृत (terlalu panjang); tiga opsi lain justru pujian.",
+        }),
+      ],
+    },
+    {
+      id: "likhit",
+      section: "लिखित अभिव्यक्ति",
+      title: "Ekspresi tulis: esai dan ringkasan (सार-लेखन)",
+      instructions: "Kerjakan dua tugas. Gunakan register formal yang konsisten dan periksa ejaan tatsama.",
+      minutes: 75,
+      questions: [
+        {
+          type: "write",
+          task: "लिखित अभिव्यक्ति: निबंध",
+          prompt: "विषय: 'साहित्य समाज का दर्पण है।' क्या यह कथन डिजिटल युग में भी उतना ही सार्थक है? हिंदी या इंडोनेशियाई साहित्य से कम-से-कम एक उदाहरण लेकर एक विचारोत्तेजक निबंध लिखिए (लगभग 300 शब्द)।",
+          minWords: 260,
+          maxWords: 380,
+          minutes: 60,
+          checklist: [
+            "Judul yang bernas dan pendahuluan yang mempersoalkan pernyataan, bukan sekadar mengulanginya.",
+            "Contoh sastra yang tepat (misalnya Premchand atau novelis Indonesia) dan dijelaskan relevansinya.",
+            "Batas metafora 'cermin' diuji: penulis memilih sudut pandang; sastra juga 'pelita' (दीपक).",
+            "Kaitan dengan media digital dan kesimpulan yang memperhalus posisi awal.",
+            "Kosakata तत्सम dan konjungsi formal (किंतु, अतः, यद्यपि, इसीलिए) dipakai dengan tepat; ejaan diperiksa.",
+          ],
+          model:
+            "साहित्य: दर्पण, दीपक या दोनों?\n\n'साहित्य समाज का दर्पण है' यह उक्ति हिंदी आलोचना में इतनी बार दोहराई गई है कि इस पर प्रश्न उठाना लगभग धृष्टता लगती है। फिर भी डिजिटल युग में, जब हर व्यक्ति के हाथ में अपनी अभिव्यक्ति का मंच है, इस कथन की पुनर्परीक्षा आवश्यक है।\n\nइसमें संदेह नहीं कि श्रेष्ठ साहित्य अपने समय का प्रामाणिक दस्तावेज़ होता है। प्रेमचंद की कहानियों से बीसवीं सदी के आरंभिक दशकों के किसान-जीवन की जो छवि मिलती है, वह किसी सरकारी प्रतिवेदन से अधिक जीवंत और विश्वसनीय है। इंडोनेशिया में प्रमुद्य अनंत तूर के उपन्यास भी औपनिवेशिक समाज के अंतर्विरोधों को इसी प्रकार उजागर करते हैं।\n\nकिंतु दर्पण की उपमा की अपनी सीमाएँ हैं। दर्पण केवल प्रतिबिंबित करता है, चुनाव नहीं करता; जबकि लेखक तय करता है कि क्या दिखाना है और किस कोण से। इसीलिए साहित्य को दर्पण के साथ-साथ दीपक भी कहा गया है, जो केवल यथार्थ नहीं दिखाता, बल्कि संभावित भविष्य की ओर संकेत भी करता है। आज की स्थिति और भी जटिल है। सोशल मीडिया पर प्रतिदिन करोड़ों शब्द लिखे जाते हैं, जो समाज की तात्कालिक प्रतिक्रियाओं को तो दर्ज करते हैं, पर उनमें वह ठहराव और गहराई प्रायः नहीं होती जो साहित्य की पहचान है। यदि दर्पण का अर्थ केवल प्रतिबिंब है, तो यह काम अब डिजिटल मंच साहित्य से कहीं अधिक तेज़ी से कर रहे हैं।\n\nअतः मेरा निष्कर्ष है कि डिजिटल युग में यह कथन अप्रासंगिक नहीं हुआ, बल्कि उसकी ज़िम्मेदारी बढ़ गई है। जब प्रतिबिंबों की बाढ़ हो, तब साहित्य का दायित्व है कि वह शोर में से अर्थ छाँटे, क्षणिक को स्थायी से अलग करे, और पाठक को केवल यह न दिखाए कि समाज कैसा है, बल्कि यह भी सुझाए कि वह कैसा हो सकता है।",
+        },
+        {
+          type: "write",
+          task: "लिखित अभिव्यक्ति: सार-लेखन",
+          prompt: "नीचे दिए गद्यांश का सार लगभग एक-तिहाई शब्दों में (60–90 शब्द) अपने शब्दों में लिखिए और उसे एक उपयुक्त शीर्षक दीजिए।",
+          passage: C2_BAOLI,
+          minWords: 60,
+          maxWords: 90,
+          minutes: 15,
+          checklist: [
+            "Judul yang mencakup inti teks, bukan hanya satu detailnya.",
+            "Empat gagasan pokok tercakup: fungsi बावड़ी dulu, pengabaian, ironi krisis air tanah, dan saran para ahli.",
+            "Contoh rinci (koridor sejuk, ukiran, tempat sampah) diringkas atau dibuang.",
+            "Kalimat sendiri, bukan salinan kalimat teks; tanpa pendapat pribadi.",
+            "Panjang 60–90 kata.",
+          ],
+          model:
+            "बावड़ियाँ: विरासत से जल-समाधान तक\n\nराजस्थान और गुजरात की पुरानी बावड़ियाँ वर्षा-जल को धरती में सहेजने की सूझबूझ पर बनी थीं और सामाजिक मेल-जोल के स्थान भी थीं। आधुनिक जल-आपूर्ति आने पर वे उपेक्षा और अतिक्रमण की शिकार हुईं, जबकि वही नगर आज भूजल-संकट झेल रहे हैं। हाल में कुछ स्थानों पर उनके पुनर्जीवन से जल-स्तर सुधरा है। विशेषज्ञों के अनुसार उन्हें केवल पर्यटन के लिए सजाने के बजाय जल-प्रबंधन के जीवित साधन के रूप में बहाल करना चाहिए।",
+        },
+      ],
+    },
+    {
+      id: "maukhik",
+      section: "मौखिक अभिव्यक्ति",
+      title: "Ekspresi lisan: kuliah singkat dan tanggapan",
+      instructions: "Bicaralah dengan register formal dan runtut, seolah di depan penguji. Rekam jawaban, lalu periksa dengan daftar periksa.",
+      minutes: 12,
+      questions: [
+        {
+          type: "speak",
+          task: "मौखिक अभिव्यक्ति: व्याख्यान",
+          prompt: "विषय: 'प्रेमचंद की कहानियों में ग्रामीण भारत'। कल्पना कीजिए कि आप स्नातकोत्तर कक्षा के सामने लगभग चार मिनट का संक्षिप्त व्याख्यान दे रहे हैं। कम-से-कम दो कहानियों का उल्लेख कीजिए और अंत में उनकी आज की प्रासंगिकता पर अपना मत दीजिए।",
+          prepSeconds: 180,
+          speakSeconds: 240,
+          checklist: [
+            "Pembukaan yang menyebut pokok bahasan dan alasan pentingnya.",
+            "Dua atau tiga poin bernomor (सबसे पहले, दूसरे, तीसरे) dengan contoh cerita yang tepat (पूस की रात, कफ़न, ईदगाह, dan lainnya).",
+            "Analisis, bukan hanya ringkasan alur: apa yang ditunjukkan cerita tentang kemiskinan, utang, atau ketidakadilan.",
+            "Penutup dengan pendapat tentang relevansi masa kini.",
+            "Pelafalan jelas, termasuk bunyi aspirasi dan retrofleks, serta tempo yang tenang.",
+          ],
+          model:
+            "आज मैं प्रेमचंद की कहानियों में ग्रामीण भारत के चित्रण पर कुछ बातें रखना चाहता हूँ। प्रेमचंद को कथा-सम्राट कहा जाता है, और इसका एक बड़ा कारण यह है कि उन्होंने हिंदी कहानी को राजा-रानियों और चमत्कारों की दुनिया से निकालकर खेत-खलिहान तक पहुँचाया। सबसे पहले, उनके पात्र साधारण किसान, मज़दूर और स्त्रियाँ हैं, जिनकी समस्याएँ कर्ज़, ग़रीबी और सामाजिक अन्याय से जुड़ी हैं। पूस की रात का हल्कू कर्ज़ चुकाने के कारण अपने लिए कंबल तक नहीं ख़रीद पाता, और अंत में खेत उजड़ जाने पर भी एक अजीब राहत महसूस करता है, क्योंकि अब उसे ठंड में रात भर पहरा नहीं देना पड़ेगा। यह अंत बताता है कि ग़रीबी मनुष्य की संवेदना को किस तरह बदल देती है। दूसरे, प्रेमचंद गाँव को आदर्श बनाकर नहीं दिखाते। कफ़न जैसी कहानी दिखाती है कि लगातार शोषण ने कुछ पात्रों को कितना संवेदनहीन बना दिया है। तीसरे, उनकी भाषा सहज हिंदुस्तानी है, जिसमें उर्दू और ग्रामीण बोलचाल के शब्द स्वाभाविक रूप से घुले हैं। मेरे विचार में यही कारण है कि लगभग सौ वर्ष बाद भी उनकी कहानियाँ पुरानी नहीं लगतीं। जब तक गाँवों में कर्ज़ और असमानता है, तब तक हल्कू और होरी हमारे समकालीन हैं।",
+        },
+        {
+          type: "speak",
+          task: "मौखिक अभिव्यक्ति: प्रतिक्रिया",
+          prompt: "परीक्षक कहता है: 'अनुवाद में मूल रचना की आत्मा हमेशा खो जाती है, इसलिए साहित्य को केवल मूल भाषा में ही पढ़ना चाहिए।' इस कथन पर सूक्ष्म और संतुलित उत्तर दीजिए।",
+          prepSeconds: 60,
+          speakSeconds: 150,
+          checklist: [
+            "Mengakui bagian yang benar dari pernyataan dengan contoh (permainan kata, irama puisi, idiom).",
+            "Menunjukkan kelemahan logikanya: tanpa terjemahan, kebanyakan pembaca tidak akan mengenal sastra dunia sama sekali.",
+            "Contoh konkret, misalnya terjemahan karya Hindi ke bahasa Indonesia atau sebaliknya.",
+            "Kesimpulan yang bernuansa, bukan sekadar 'setuju' atau 'tidak setuju'.",
+          ],
+          model:
+            "इस कथन में सच्चाई का एक अंश अवश्य है। कविता की लय, शब्दों का खेल और मुहावरों की ध्वनि किसी दूसरी भाषा में पूरी तरह नहीं उतर पाती। 'गागर में सागर' जैसे प्रयोग का अनुवाद करते ही उसका सौंदर्य आधा रह जाता है। परंतु इससे यह निष्कर्ष निकालना कि साहित्य केवल मूल भाषा में पढ़ा जाए, मुझे अव्यावहारिक और कुछ हद तक अभिजात्य लगता है। कोई भी व्यक्ति दस-बीस भाषाएँ नहीं सीख सकता। यदि अनुवाद न होते, तो अधिकांश भारतीय पाठक टॉलस्टॉय को और अधिकांश इंडोनेशियाई पाठक प्रेमचंद को कभी जान ही न पाते। अनुवाद में कुछ खोता है, यह सच है, पर बहुत कुछ मिलता भी है: एक पूरी संस्कृति से परिचय। इसलिए मेरा मत है कि प्रश्न अनुवाद को त्यागने का नहीं, अच्छे अनुवाद की माँग करने का है। और जहाँ संभव हो, अनुवाद को मूल भाषा सीखने की पहली सीढ़ी बनाया जाए।",
+        },
+      ],
+    },
+  ],
+};
+
+export const hindiHigher: Exam[] = [a2, b1, b2, c1, c2];
