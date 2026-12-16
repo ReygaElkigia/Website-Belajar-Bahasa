@@ -977,6 +977,161 @@ mitos | il mito
 perbandingan | il paragone | | juga: il confronto
 mengibaratkan | paragonare | | paragonare A a B = mengibaratkan A dengan B
 melambangkan | simboleggiare | | juga: rappresentare
+# ---------- B1: rumah
+apartemen | l'appartamento
+kos | la stanza in affitto | | juga: la camera in affitto; apartemen yang ditinggali bersama: l'appartamento condiviso
+uangsewa | l'affitto
+pemilikrumah | il padrone di casa | | perempuan: la padrona di casa; resmi: il proprietario
+tetangga | il vicino di casa | | perempuan: la vicina di casa
+ruangtamu | il soggiorno | | juga: il salotto
+kamarmandi | il bagno
+dapur | la cucina
+kamartidur | la camera da letto
+jendela | la finestra
+tangga | la scala | | tangga gedung: le scale
+atap | il tetto
+kunci | la chiave | | lubang kunci, gembok: la serratura
+lampu | la luce | | lampu meja: la lampada; bola lampu: la lampadina
+kulkas | il frigorifero | | santai: il frigo
+mesincuci | la lavatrice
+lemari | l'armadio
+kasur | il materasso
+meja | il tavolo | | meja tulis: la scrivania
+listrik | l'elettricità | | santai: la luce (la bolletta della luce = tagihan listrik)
+perabot | i mobili | | satu perabot: il mobile
+menyewa | prendere in affitto | | menyewakan: affittare (juga dipakai untuk menyewa)
+memperbaiki | riparare | | juga: aggiustare
+merapikan | mettere in ordine | | juga: riordinare
+menyapu | spazzare
+luas | spazioso | | juga: ampio
+sempit | stretto | | ruangan kecil: piccolo
+nyaman | comodo | | suasana nyaman: accogliente
+berisik | rumoroso
+rusak | rotto | | mesin rusak: guasto
+# ---------- B1: pendidikan
+jurusan | il corso di laurea | | juga: la facoltà
+matapelajaran | la materia
+kelas | la classe | | ruang kelas: l'aula; jam pelajaran: la lezione
+tugas | i compiti | | satu tugas: il compito; PR: i compiti per casa
+ujian | l'esame
+nilaiujian | il voto
+kampus | il campus | | juga: l'università
+mahasiswa | lo studente universitario | | perempuan: la studentessa universitaria
+kepalasekolah | il preside | | perempuan: la preside; resmi: il dirigente scolastico
+seragam | la divisa | | juga: l'uniforme
+kursus | il corso
+pendaftaran | l'iscrizione
+ijazah | il diploma | | ijazah sarjana: la laurea
+semester | il semestre
+kamus | il dizionario | | juga: il vocabolario
+bukucatatan | il quaderno | | catatan pelajaran: gli appunti
+papantulis | la lavagna
+temansekelas | il compagno di classe | | perempuan: la compagna di classe
+asrama | lo studentato | | juga: la residenza universitaria
+pelajaran | la lezione
+mendaftar | iscriversi | | Mi sono iscritto. = Saya sudah mendaftar.
+menghafal | imparare a memoria | | juga: memorizzare
+mengulang | ripassare | | mengulang kelas: ripetere l'anno
+mengerjakan | fare | | fare i compiti = mengerjakan PR
+menyontek | copiare | | copiare all'esame = menyontek saat ujian
+gagal | essere bocciato | | gagal ujian; umum: fallire
+mencatat | prendere appunti | | juga: annotare
+menjelaskan | spiegare
+sulit | difficile
+mudah | facile
+# ---------- B1: layanan
+rekening | il conto | | rekening bank: il conto corrente
+kartuidentitas | la carta d'identità
+formulir | il modulo
+tandatangan | la firma
+antrean | la fila | | juga: la coda
+loket | lo sportello
+petugas | l'impiegato | | perempuan: l'impiegata; pegawai negeri: il funzionario
+dokumen | il documento
+fotokopi | la fotocopia
+prangko | il francobollo
+amplop | la busta
+paket | il pacco
+biaya | il costo | | biaya bank: la commissione; ongkos kirim: le spese di spedizione
+atm | il bancomat | | resmi: lo sportello automatico
+uangtunai | i contanti
+kantorimigrasi | l'ufficio immigrazione | | izin tinggal di Italia diurus di Questura
+kantorpolisi | il commissariato | | juga: la questura; pos Carabinieri: la caserma dei carabinieri
+janjitemu | l'appuntamento
+suratketerangan | il certificato
+stempel | il timbro
+mengisi | compilare | | compilare un modulo = mengisi formulir
+mengantre | fare la fila | | juga: fare la coda
+menyetor | versare
+menariktunai | prelevare
+mentransfer | fare un bonifico | | transfer bank: il bonifico
+mencetak | stampare
+melapor | denunciare | | melapor ke polisi; memberi tahu: segnalare
+menunjukkan | mostrare | | juga: far vedere
+berlaku | valido
+kedaluwarsa | scaduto
+# ---------- B1: pergaulan
+sahabat | il migliore amico | | perempuan: la migliore amica; juga: l'amico del cuore
+kenalanw | il conoscente
+pesta | la festa
+ultah | il compleanno
+hadiah | il regalo
+janji | la promessa | | janji bertemu: l'appuntamento
+acara | l'evento
+rahasia | il segreto
+gosip | il pettegolezzo | | biasanya jamak: i pettegolezzi
+hubungan | la relazione | | juga: il rapporto
+pacar | il ragazzo | | perempuan: la ragazza; juga: il fidanzato
+reuni | la rimpatriata | | reuni sekolah: la rimpatriata di classe
+obrolan | la chiacchierata
+mengundang | invitare
+menolak | rifiutare
+menerima | accettare | | menerima barang: ricevere
+membatalkan | annullare | | juga: disdire
+menunda | rimandare | | juga: rinviare
+menjemput | venire a prendere | | Ti vengo a prendere alle sette. = Saya jemput kamu jam tujuh.
+mentraktir | offrire | | Offro io. = Saya yang traktir.
+mengobrol | chiacchierare
+berkenalan | conoscersi | | conoscere qualcuno = berkenalan dengan seseorang
+merayakan | festeggiare
+bertengkar | litigare
+berbaikan | fare pace
+menghubungi | contattare | | santai: sentire (Ci sentiamo! = Nanti kita kabar-kabaran!)
+menepati | mantenere | | mantenere una promessa = menepati janji
+nongkrong | uscire con gli amici | | juga: passare del tempo insieme
+ramah | gentile | | menyenangkan: simpatico
+sibuk | occupato | | juga: impegnato
+# ---------- B1: masalah
+masalahw | il problema | | maskulin walau berakhiran -a
+kerusakan | il guasto | | kerusakan fisik: il danno
+kesalahan | l'errore | | juga: lo sbaglio
+dompet | il portafoglio
+ponsel | il cellulare | | santai: il telefonino
+baterai | la batteria | | baterai kecil (AA): la pila
+tagihan | la bolletta | | tagihan listrik, air; di restoran: il conto; faktur: la fattura
+struk | lo scontrino
+manajer | il responsabile | | manajer perusahaan: il direttore
+pesanan | l'ordine | | di restoran: l'ordinazione
+layananpelanggan | il servizio clienti
+kecelakaan | l'incidente
+pengganti | la sostituzione | | barang pengganti: un prodotto in sostituzione
+solusi | la soluzione
+mengeluh | lamentarsi | | mengajukan keluhan resmi: fare un reclamo
+mengganti | sostituire | | menukar barang: cambiare
+mencari | cercare
+menemukan | trovare
+kehilangan | perdere
+memeriksa | controllare | | juga: verificare
+memintamaaf | chiedere scusa | | juga: scusarsi
+memaafkan | perdonare
+mengembalikan | restituire | | mengembalikan barang ke toko juga: rendere
+menyelesaikan | risolvere | | menyelesaikan pekerjaan: finire
+jatuh | cadere | | Sono caduto. = Saya jatuh.
+ketinggalan | dimenticare | | Ho dimenticato il cellulare in taxi. = Ponsel saya ketinggalan di taksi.
+tersesat | perdersi | | Mi sono perso. = Saya tersesat.
+kotor | sporco
+salah | sbagliato
+kesal | infastidito | | juga: seccato
 `,
   phrases: `
 s1 | Come stai?
@@ -1102,6 +1257,26 @@ pm1 | I clienti sono la nostra priorità assoluta.
 pm2 | Le vendite sono aumentate del dieci per cento questo mese.
 pm3 | Lanceremo un nuovo prodotto l'anno prossimo.
 pm4 | La fattura le sarà inviata per email.
+rm1 | Sto cercando un appartamento vicino all'ufficio.
+rm2 | Quanto costa l'affitto al mese?
+rm3 | Il rubinetto del bagno perde.
+rm4 | Luce e acqua sono incluse?
+pd1 | Studio ingegneria.
+pd2 | Entro quando bisogna consegnare il compito?
+pd3 | Devo studiare per l'esame della settimana prossima.
+pd4 | Vorrei iscrivermi a un corso di lingua.
+ly1 | Vorrei aprire un conto.
+ly2 | Dove si compila questo modulo?
+ly3 | Vorrei spedire questo pacco a Giacarta.
+ly4 | Quali documenti devo portare?
+pg1 | Vuoi venire alla mia festa di compleanno?
+pg2 | Mi dispiace, sabato non posso.
+pg3 | Che ne dici se ci vediamo la settimana prossima?
+pg4 | Questa volta offro io.
+ms1 | Ho perso il portafoglio sul treno.
+ms2 | Quello che ho comprato è rotto.
+ms3 | Scusi, credo che ci sia un errore in questa fattura.
+ms4 | Mi può aiutare, per favore?
 `,
   alphabet: {
     title: "Alfabet dan bunyi",

@@ -977,6 +977,161 @@ mitos | der Mythos | | jamak: die Mythen
 perbandingan | der Vergleich
 mengibaratkan | vergleichen | | vergleichen mit = mengibaratkan dengan
 melambangkan | symbolisieren | | juga: stehen für
+# ---------- B1: rumah
+apartemen | die Wohnung | | apartemen kecil satu ruang: das Apartment
+kos | das WG-Zimmer | | kamar di rumah bersama (Wohngemeinschaft); kamar sewaan berperabot: das möblierte Zimmer
+uangsewa | die Miete | | sewa tanpa biaya listrik, air, dsb.: die Kaltmiete
+pemilikrumah | der Vermieter | | perempuan: die Vermieterin
+tetangga | der Nachbar | | perempuan: die Nachbarin
+ruangtamu | das Wohnzimmer
+kamarmandi | das Badezimmer | | singkat: das Bad
+dapur | die Küche
+kamartidur | das Schlafzimmer
+jendela | das Fenster
+tangga | die Treppe | | tangga lipat: die Leiter
+atap | das Dach
+kunci | der Schlüssel | | kunci pada pintu: das Schloss
+lampu | die Lampe | | cahaya lampu: das Licht
+kulkas | der Kühlschrank
+mesincuci | die Waschmaschine
+lemari | der Schrank | | lemari pakaian: der Kleiderschrank
+kasur | die Matratze | | tempat tidur: das Bett
+meja | der Tisch | | meja tulis: der Schreibtisch
+listrik | der Strom
+perabot | die Möbel | | bentuk jamak; satu perabot: das Möbelstück
+menyewa | mieten
+memperbaiki | reparieren
+merapikan | aufräumen | | lampau: aufgeräumt
+menyapu | fegen | | Jerman selatan: kehren
+luas | geräumig | | juga: groß
+sempit | eng
+nyaman | gemütlich | | nyaman dipakai (kursi, sepatu): bequem
+berisik | laut
+rusak | kaputt | | resmi: defekt
+# ---------- B1: pendidikan
+jurusan | das Studienfach | | juga: der Studiengang
+matapelajaran | das Schulfach | | singkat: das Fach
+kelas | die Klasse | | jam pelajaran: der Unterricht; kelas kursus: der Kurs
+tugas | die Hausaufgabe | | biasanya jamak: die Hausaufgaben
+ujian | die Prüfung | | ulangan di sekolah: die Klassenarbeit
+nilaiujian | die Note | | di Jerman 1 terbaik, 6 terburuk
+kampus | der Campus | | santai: die Uni
+mahasiswa | der Student | | perempuan: die Studentin
+kepalasekolah | der Schulleiter | | perempuan: die Schulleiterin
+seragam | die Uniform | | seragam sekolah: die Schuluniform (jarang di Jerman)
+kursus | der Kurs
+pendaftaran | die Anmeldung | | di universitas: die Einschreibung
+ijazah | das Abschlusszeugnis | | ijazah universitas: die Urkunde; rapor: das Zeugnis
+semester | das Semester
+kamus | das Wörterbuch
+bukucatatan | das Heft | | buku catatan kecil: das Notizbuch
+papantulis | die Tafel
+temansekelas | der Mitschüler | | perempuan: die Mitschülerin; teman kuliah: der Kommilitone
+asrama | das Studentenwohnheim | | singkat: das Wohnheim
+pelajaran | die Lektion | | jam pelajaran: die Stunde
+mendaftar | sich anmelden | | sich für einen Kurs anmelden = mendaftar kursus
+menghafal | auswendig lernen
+mengulang | wiederholen | | den Stoff wiederholen = mengulang pelajaran
+mengerjakan | machen | | Hausaufgaben machen = mengerjakan PR
+menyontek | abschreiben | | santai: spicken
+gagal | durchfallen | | durch eine Prüfung fallen = gagal ujian
+mencatat | mitschreiben | | juga: sich Notizen machen
+menjelaskan | erklären
+sulit | schwierig | | juga: schwer
+mudah | einfach | | juga: leicht
+# ---------- B1: layanan
+rekening | das Konto | | ein Konto eröffnen = membuka rekening
+kartuidentitas | der Personalausweis | | santai: der Ausweis
+formulir | das Formular
+tandatangan | die Unterschrift
+antrean | die Schlange | | Schlange stehen = mengantre
+loket | der Schalter
+petugas | der Mitarbeiter | | perempuan: die Mitarbeiterin; pegawai negeri: der Beamte
+dokumen | das Dokument | | berkas yang diminta (jamak): die Unterlagen
+fotokopi | die Kopie
+prangko | die Briefmarke
+amplop | der Umschlag | | juga: der Briefumschlag
+paket | das Paket
+biaya | die Gebühr | | biaya secara umum: die Kosten (jamak)
+atm | der Geldautomat
+uangtunai | das Bargeld | | bar zahlen = membayar tunai
+kantorimigrasi | die Ausländerbehörde | | kantor urusan izin tinggal orang asing
+kantorpolisi | die Polizeiwache | | juga: das Polizeirevier
+janjitemu | der Termin | | einen Termin vereinbaren = membuat janji temu
+suratketerangan | die Bescheinigung
+stempel | der Stempel
+mengisi | ausfüllen | | ein Formular ausfüllen = mengisi formulir
+mengantre | anstehen | | juga: Schlange stehen
+menyetor | einzahlen
+menariktunai | Geld abheben
+mentransfer | überweisen
+mencetak | drucken | | dari komputer: ausdrucken
+melapor | melden | | melapor ke polisi: Anzeige erstatten
+menunjukkan | zeigen
+berlaku | gültig
+kedaluwarsa | abgelaufen
+# ---------- B1: pergaulan
+sahabat | der beste Freund | | perempuan: die beste Freundin
+kenalanw | der Bekannte | | perempuan: die Bekannte
+pesta | die Party | | resmi: die Feier
+ultah | der Geburtstag
+hadiah | das Geschenk
+janji | das Versprechen | | janji bertemu: die Verabredung
+acara | die Veranstaltung | | Hast du was vor? = Ada acara?
+rahasia | das Geheimnis
+gosip | der Klatsch | | juga: der Tratsch
+hubungan | die Beziehung
+pacar | der Freund | | perempuan: die Freundin; juga berarti teman
+reuni | das Klassentreffen | | reuni sekolah atau kelas
+obrolan | das Gespräch | | obrolan santai: der Plausch
+mengundang | einladen | | lampau: eingeladen
+menolak | ablehnen
+menerima | annehmen | | eine Einladung annehmen = menerima undangan
+membatalkan | absagen | | membatalkan pesanan: stornieren
+menunda | verschieben
+menjemput | abholen | | Ich hole dich ab. = Saya jemput kamu.
+mentraktir | einladen | | Ich lade dich ein. = Saya traktir kamu.
+mengobrol | plaudern | | juga: sich unterhalten; santai: quatschen
+berkenalan | sich kennenlernen
+merayakan | feiern
+bertengkar | sich streiten | | lampau: gestritten
+berbaikan | sich versöhnen | | santai: sich wieder vertragen
+menghubungi | kontaktieren | | santai: sich melden
+menepati | halten | | ein Versprechen halten = menepati janji
+nongkrong | abhängen | | santai: chillen
+ramah | freundlich | | juga: nett
+sibuk | beschäftigt | | lisan: Ich habe viel zu tun.
+# ---------- B1: masalah
+masalahw | das Problem
+kerusakan | der Schaden | | kerusakan teknis: der Defekt
+kesalahan | der Fehler
+dompet | der Geldbeutel | | juga: das Portemonnaie
+ponsel | das Handy
+baterai | der Akku | | baterai sekali pakai: die Batterie
+tagihan | die Rechnung
+struk | der Kassenbon | | juga: die Quittung
+manajer | der Manager | | perempuan: die Managerin; kepala toko: der Filialleiter
+pesanan | die Bestellung
+layananpelanggan | der Kundendienst | | juga: der Kundenservice
+kecelakaan | der Unfall
+pengganti | der Ersatz | | alat pengganti: das Ersatzgerät
+solusi | die Lösung
+mengeluh | sich beschweren | | sich über … beschweren = mengeluhkan …
+mengganti | ersetzen | | menukar barang di toko: umtauschen
+mencari | suchen
+menemukan | finden | | lampau: gefunden
+kehilangan | verlieren | | lampau: verloren
+memeriksa | prüfen | | juga: überprüfen
+memintamaaf | sich entschuldigen
+memaafkan | verzeihen | | Ich verzeihe dir. = Saya memaafkanmu.
+mengembalikan | zurückgeben | | menukar dengan barang lain: umtauschen
+menyelesaikan | lösen | | ein Problem lösen = menyelesaikan masalah
+jatuh | fallen | | jatuh terjerembap: hinfallen
+ketinggalan | liegen lassen | | Ich habe mein Handy liegen lassen. = Ponsel saya ketinggalan.
+tersesat | sich verlaufen | | dengan kendaraan: sich verfahren
+kotor | schmutzig | | santai: dreckig
+salah | falsch
+kesal | genervt | | juga: verärgert
 `,
   phrases: `
 s1 | Wie geht's?
@@ -1102,6 +1257,26 @@ pm1 | Unsere Kunden haben für uns oberste Priorität.
 pm2 | Der Umsatz ist diesen Monat um zehn Prozent gestiegen.
 pm3 | Wir bringen nächstes Jahr ein neues Produkt auf den Markt.
 pm4 | Die Rechnung wird Ihnen per E-Mail zugeschickt.
+rm1 | Ich suche eine Wohnung in der Nähe meiner Arbeit.
+rm2 | Wie hoch ist die Miete im Monat?
+rm3 | Der Wasserhahn im Bad tropft.
+rm4 | Sind Strom und Wasser inklusive?
+pd1 | Ich studiere Ingenieurwesen.
+pd2 | Bis wann müssen wir die Hausaufgabe abgeben?
+pd3 | Ich muss für die Prüfung nächste Woche lernen.
+pd4 | Ich möchte mich für einen Sprachkurs anmelden.
+ly1 | Ich möchte ein Konto eröffnen.
+ly2 | Wo kann ich dieses Formular ausfüllen?
+ly3 | Ich möchte dieses Paket nach Jakarta schicken.
+ly4 | Welche Unterlagen muss ich mitbringen?
+pg1 | Kommst du zu meiner Geburtstagsparty?
+pg2 | Tut mir leid, am Samstag kann ich nicht.
+pg3 | Wie wäre es, wenn wir uns nächste Woche treffen?
+pg4 | Diesmal lade ich dich ein.
+ms1 | Ich habe meinen Geldbeutel im Zug verloren.
+ms2 | Der Artikel, den ich gekauft habe, ist kaputt.
+ms3 | Entschuldigung, ich glaube, auf dieser Rechnung ist ein Fehler.
+ms4 | Können Sie mir bitte helfen?
 `,
   alphabet: {
     title: "Alfabet dan aturan bunyi",

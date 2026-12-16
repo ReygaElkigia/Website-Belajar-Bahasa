@@ -1009,6 +1009,161 @@ mitos | أسطورة | usṭūra | jamak: أساطير
 perbandingan | مقارنة | muqārana | dalam majas: تشبيه
 mengibaratkan | يشبّه | yushabbih | kata dasar: شبّه; pola: يشبّه ... بـ ...
 melambangkan | يرمز إلى | yarmuz ilā | kata dasar: رمز
+# ---------- B1: rumah
+apartemen | شقة | shaqqa
+kos | غرفة مستأجرة | ghurfa mustaʾjara | kamar sewaan; asrama: سكن (sakan)
+uangsewa | إيجار | ījār
+pemilikrumah | صاحب البيت | ṣāḥib al-bayt | pemilik rumah sewaan: المالك (al-mālik)
+tetangga | جار | jār | jamak: جيران (jīrān)
+ruangtamu | غرفة الجلوس | ghurfat al-julūs | juga: صالون (ṣālūn)
+kamarmandi | حمام | ḥammām
+dapur | مطبخ | maṭbakh
+kamartidur | غرفة النوم | ghurfat an-nawm
+jendela | نافذة | nāfidha | juga: شباك (shubbāk)
+tangga | درج | daraj | juga: سلم (sullam)
+atap | سقف | saqf | atap datar yang bisa dinaiki: سطح (saṭḥ)
+kunci | مفتاح | miftāḥ | jamak: مفاتيح (mafātīḥ)
+lampu | مصباح | miṣbāḥ | sehari-hari: ضوء (ḍawʾ)
+kulkas | ثلاجة | thallāja
+mesincuci | غسالة | ghassāla
+lemari | خزانة | khizāna
+kasur | فراش | firāsh | juga: مرتبة (martaba)
+meja | طاولة | ṭāwila | meja tulis: مكتب (maktab)
+listrik | كهرباء | kahrabāʾ
+perabot | أثاث | athāth
+menyewa | يستأجر | yastaʾjiru | kata dasar: استأجر (istaʾjara)
+memperbaiki | يصلح | yuṣliḥu | kata dasar: أصلح (aṣlaḥa)
+merapikan | يرتب | yurattibu | kata dasar: رتب (rattaba)
+menyapu | يكنس | yaknusu | kata dasar: كنس (kanasa)
+luas | واسع | wāsiʿ
+sempit | ضيق | ḍayyiq
+nyaman | مريح | murīḥ
+berisik | مزعج | muzʿij | bising sekali: صاخب (ṣākhib)
+rusak | معطل | muʿaṭṭal | untuk alat atau mesin; pecah: مكسور (maksūr)
+# ---------- B1: pendidikan
+jurusan | تخصص | takhaṣṣuṣ
+matapelajaran | مادة دراسية | mādda dirāsiyya | singkat: مادة (mādda)
+kelas | فصل | faṣl | juga: صف (ṣaff)
+tugas | واجب | wājib | jamak: واجبات (wājibāt)
+ujian | امتحان | imtiḥān
+nilaiujian | درجة | daraja | juga: علامة (ʿalāma)
+kampus | حرم جامعي | ḥaram jāmiʿī
+mahasiswa | طالب جامعي | ṭālib jāmiʿī | perempuan: طالبة جامعية (ṭāliba jāmiʿiyya)
+kepalasekolah | مدير المدرسة | mudīr al-madrasa
+seragam | زي مدرسي | ziyy madrasī | seragam kerja: زي موحد (ziyy muwaḥḥad)
+kursus | دورة | dawra
+pendaftaran | تسجيل | tasjīl
+ijazah | شهادة | shahāda
+semester | فصل دراسي | faṣl dirāsī
+kamus | قاموس | qāmūs
+bukucatatan | دفتر | daftar
+papantulis | سبورة | sabbūra
+temansekelas | زميل الدراسة | zamīl ad-dirāsa | perempuan: زميلة (zamīla)
+asrama | سكن طلابي | sakan ṭullābī
+pelajaran | درس | dars | jamak: دروس (durūs)
+mendaftar | يسجل | yusajjilu | kata dasar: سجل (sajjala); mendaftar ke ...: يسجل في
+menghafal | يحفظ | yaḥfaẓu | kata dasar: حفظ (ḥafiẓa)
+mengulang | يراجع | yurājiʿu | kata dasar: راجع (rājaʿa)
+mengerjakan | ينجز | yunjizu | kata dasar: أنجز (anjaza); mengerjakan PR: يحل الواجب
+menyontek | يغش | yaghushshu | kata dasar: غش (ghashsha)
+gagal | يرسب | yarsubu | gagal ujian; kata dasar: رسب (rasaba); gagal umum: يفشل
+mencatat | يدون | yudawwinu | kata dasar: دون (dawwana)
+menjelaskan | يشرح | yashraḥu | kata dasar: شرح (sharaḥa)
+sulit | صعب | ṣaʿb
+mudah | سهل | sahl
+# ---------- B1: layanan
+rekening | حساب مصرفي | ḥisāb maṣrifī | singkat: حساب (ḥisāb)
+kartuidentitas | بطاقة الهوية | biṭāqat al-huwiyya
+formulir | استمارة | istimāra | juga: نموذج (namūdhaj)
+tandatangan | توقيع | tawqīʿ
+antrean | طابور | ṭābūr | giliran: دور (dawr)
+loket | شباك | shubbāk
+petugas | موظف | muwaẓẓaf | perempuan: موظفة (muwaẓẓafa)
+dokumen | وثيقة | wathīqa | jamak: وثائق (wathāʾiq)
+fotokopi | نسخة مصورة | nuskha muṣawwara | sehari-hari: صورة (ṣūra)
+prangko | طابع بريدي | ṭābiʿ barīdī
+amplop | ظرف | ẓarf
+paket | طرد | ṭard
+biaya | رسوم | rusūm | biaya resmi; ongkos umum: تكلفة (taklifa)
+atm | صراف آلي | ṣarrāf ālī
+uangtunai | نقد | naqd | bayar tunai: نقدا (naqdan)
+kantorimigrasi | إدارة الجوازات | idārat al-jawāzāt | juga: مكتب الهجرة (maktab al-hijra)
+kantorpolisi | مركز الشرطة | markaz ash-shurṭa | juga: قسم الشرطة (qism ash-shurṭa)
+janjitemu | موعد | mawʿid
+suratketerangan | إفادة | ifāda | juga: شهادة (shahāda)
+stempel | ختم | khatm
+mengisi | يملأ | yamlaʾu | kata dasar: ملأ (malaʾa); mengisi formulir: يملأ الاستمارة
+mengantre | يقف في الطابور | yaqifu fī aṭ-ṭābūr | kata dasar: وقف (waqafa)
+menyetor | يودع | yūdiʿu | kata dasar: أودع (awdaʿa)
+menariktunai | يسحب | yasḥabu | kata dasar: سحب (saḥaba); menarik uang: يسحب نقودا
+mentransfer | يحول | yuḥawwilu | kata dasar: حول (ḥawwala)
+mencetak | يطبع | yaṭbaʿu | kata dasar: طبع (ṭabaʿa)
+melapor | يبلغ | yuballighu | kata dasar: بلغ (ballagha); melapor ke polisi: يبلغ الشرطة
+menunjukkan | يظهر | yuẓhiru | kata dasar: أظهر (aẓhara)
+berlaku | ساري المفعول | sārī al-mafʿūl | singkat: صالح (ṣāliḥ)
+kedaluwarsa | منتهي الصلاحية | muntahī aṣ-ṣalāḥiyya
+# ---------- B1: pergaulan
+sahabat | صديق مقرب | ṣadīq muqarrab | perempuan: صديقة مقربة (ṣadīqa muqarraba)
+kenalanw | أحد المعارف | aḥad al-maʿārif | jamak: معارف (maʿārif)
+pesta | حفلة | ḥafla
+ultah | عيد ميلاد | ʿīd mīlād
+hadiah | هدية | hadiyya
+janji | وعد | waʿd | janji bertemu: موعد (mawʿid)
+acara | مناسبة | munāsaba | juga: فعالية (faʿāliyya)
+rahasia | سر | sirr | jamak: أسرار (asrār)
+gosip | نميمة | namīma | kabar burung: إشاعة (ishāʿa)
+hubungan | علاقة | ʿalāqa
+pacar | حبيب | ḥabīb | perempuan: حبيبة (ḥabība)
+reuni | لم الشمل | lamm ash-shaml | reuni sekolah: لقاء الخريجين (liqāʾ al-khirrījīn)
+obrolan | دردشة | dardasha
+mengundang | يدعو | yadʿū | kata dasar: دعا (daʿā)
+menolak | يرفض | yarfuḍu | kata dasar: رفض (rafaḍa)
+menerima | يقبل | yaqbalu | kata dasar: قبل (qabila); menerima barang: يستلم
+membatalkan | يلغي | yulghī | kata dasar: ألغى (alghā)
+menunda | يؤجل | yuʾajjilu | kata dasar: أجل (ajjala)
+menjemput | يمر على | yamurru ʿalā | kata dasar: مر (marra); menjemput tamu: يستقبل
+mentraktir | يدعو على حسابه | yadʿū ʿalā ḥisābihi | pola: الحساب علي = biar saya yang bayar
+mengobrol | يدردش | yudardishu | kata dasar: دردش (dardasha)
+berkenalan | يتعرف على | yataʿarrafu ʿalā | kata dasar: تعرف (taʿarrafa)
+merayakan | يحتفل | yaḥtafilu | kata dasar: احتفل (iḥtafala); pola: يحتفل بـ
+bertengkar | يتشاجر | yatashājaru | kata dasar: تشاجر (tashājara)
+berbaikan | يتصالح | yataṣālaḥu | kata dasar: تصالح (taṣālaḥa)
+menghubungi | يتصل بـ | yattaṣilu bi | kata dasar: اتصل (ittaṣala)
+menepati | يفي | yafī | kata dasar: وفى (wafā); menepati janji: يفي بوعده
+nongkrong | يقضي الوقت | yaqḍī al-waqt | kata dasar: قضى (qaḍā); pola: يقضي الوقت مع الأصدقاء
+ramah | ودود | wadūd | juga: لطيف (laṭīf)
+sibuk | مشغول | mashghūl
+# ---------- B1: masalah
+masalahw | مشكلة | mushkila | jamak: مشاكل (mashākil)
+kerusakan | عطل | ʿuṭl | kerusakan pada alat; kerugian: ضرر (ḍarar)
+kesalahan | خطأ | khaṭaʾ | jamak: أخطاء (akhṭāʾ)
+dompet | محفظة | miḥfaẓa
+ponsel | هاتف محمول | hātif maḥmūl | juga: جوال (jawwāl)
+baterai | بطارية | baṭṭāriyya
+tagihan | فاتورة | fātūra
+struk | إيصال | īṣāl
+manajer | مدير | mudīr
+pesanan | طلب | ṭalab
+layananpelanggan | خدمة العملاء | khidmat al-ʿumalāʾ
+kecelakaan | حادث | ḥādith
+pengganti | بديل | badīl
+solusi | حل | ḥall | jamak: حلول (ḥulūl)
+mengeluh | يشتكي | yashtakī | kata dasar: اشتكى (ishtakā)
+mengganti | يستبدل | yastabdilu | kata dasar: استبدل (istabdala)
+mencari | يبحث عن | yabḥathu ʿan | kata dasar: بحث (baḥatha)
+menemukan | يجد | yajidu | kata dasar: وجد (wajada)
+kehilangan | يفقد | yafqidu | kata dasar: فقد (faqada); pola: ضاعت محفظتي = dompetku hilang
+memeriksa | يفحص | yafḥaṣu | kata dasar: فحص (faḥaṣa)
+memintamaaf | يعتذر | yaʿtadhiru | kata dasar: اعتذر (iʿtadhara)
+memaafkan | يسامح | yusāmiḥu | kata dasar: سامح (sāmaḥa)
+mengembalikan | يرجع | yurjiʿu | kata dasar: أرجع (arjaʿa); juga: يعيد (yuʿīdu)
+menyelesaikan | يحل | yaḥullu | menyelesaikan masalah; kata dasar: حل (ḥalla); menyelesaikan kerja: ينهي
+jatuh | يسقط | yasquṭu | kata dasar: سقط (saqaṭa)
+ketinggalan | ينسى | yansā | kata dasar: نسي (nasiya); pola: نسيت هاتفي = ponselku ketinggalan
+tersesat | يضل الطريق | yaḍillu aṭ-ṭarīq | kata dasar: ضل (ḍalla)
+kotor | متسخ | muttasikh | juga: وسخ (wasikh)
+salah | خاطئ | khāṭiʾ
+kesal | منزعج | munzaʿij
 `,
   phrases: `
 s1 | كيف حالك؟ | kayfa ḥāluk?
@@ -1134,6 +1289,26 @@ pm1 | عملاؤنا هم أولويتنا الأولى. | ʿumalāʾunā hum aw
 pm2 | ارتفعت المبيعات بنسبة عشرة في المئة هذا الشهر. | irtafaʿat al-mabīʿāt bi-nisbat ʿashara fī al-miʾa hādhā ash-shahr.
 pm3 | سنطلق منتجًا جديدًا العام المقبل. | sa-nuṭliqu muntajan jadīdan al-ʿām al-muqbil.
 pm4 | سيتم إرسال الفاتورة عبر البريد الإلكتروني. | sa-yatimmu irsāl al-fātūra ʿabra al-barīd al-iliktrūnī.
+rm1 | أبحث عن شقة قريبة من العمل. | abḥathu ʿan shaqqa qarība min al-ʿamal.
+rm2 | كم الإيجار في الشهر؟ | kam al-ījār fī ash-shahr?
+rm3 | الصنبور في الحمام يسرب الماء. | aṣ-ṣunbūr fī al-ḥammām yusarribu al-māʾ.
+rm4 | هل الكهرباء والماء مشمولان؟ | hal al-kahrabāʾ wal-māʾ mashmūlān?
+pd1 | أدرس الهندسة في الجامعة. | adrusu al-handasa fī al-jāmiʿa.
+pd2 | متى آخر موعد لتسليم الواجب؟ | matā ākhir mawʿid li-taslīm al-wājib?
+pd3 | يجب أن أذاكر لامتحان الأسبوع القادم. | yajibu an udhākira li-mtiḥān al-usbūʿ al-qādim.
+pd4 | أريد أن أسجل في دورة لغة. | urīdu an usajjila fī dawrat lugha.
+ly1 | أريد أن أفتح حسابا. | urīdu an aftaḥa ḥisāban.
+ly2 | أين أملأ هذه الاستمارة؟ | ayna amlaʾu hādhihi al-istimāra?
+ly3 | أريد أن أرسل هذا الطرد إلى جاكرتا. | urīdu an ursila hādhā aṭ-ṭard ilā Jākartā.
+ly4 | ما الوثائق التي يجب أن أحضرها؟ | mā al-wathāʾiq allatī yajibu an uḥḍirahā?
+pg1 | هل تأتي إلى حفلة عيد ميلادي؟ | hal taʾtī ilā ḥaflat ʿīd mīlādī?
+pg2 | آسف، لا أستطيع يوم السبت. | āsif, lā astaṭīʿu yawm as-sabt. | penutur perempuan: آسفة (āsifa)
+pg3 | ما رأيك أن نلتقي الأسبوع القادم؟ | mā raʾyuka an naltaqiya al-usbūʿ al-qādim?
+pg4 | دعني أدفع هذه المرة. | daʿnī adfaʿ hādhihi al-marra.
+ms1 | ضاعت محفظتي في القطار. | ḍāʿat miḥfaẓatī fī al-qiṭār.
+ms2 | السلعة التي اشتريتها معطلة. | as-silʿa allatī ishtaraytuhā muʿaṭṭala.
+ms3 | عفوا، يبدو أن هناك خطأ في هذه الفاتورة. | ʿafwan, yabdū anna hunāka khaṭaʾan fī hādhihi al-fātūra.
+ms4 | هل يمكنك أن تساعدني من فضلك؟ | hal yumkinuka an tusāʿidanī min faḍlik?
 `,
   alphabet: {
     title: "Huruf hijaiyah",

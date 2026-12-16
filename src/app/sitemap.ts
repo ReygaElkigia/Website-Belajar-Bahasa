@@ -4,6 +4,7 @@ import { unitsFor } from "@/data/curriculum";
 import { exams } from "@/data/exams";
 import { mediaFor } from "@/data/media";
 import { KANJI_LEVELS } from "@/data/kanji/meta";
+import { WORDLIST_LEVELS } from "@/data/wordlists/meta";
 import { stagesFor } from "@/data/levelPaths";
 import { siteUrl } from "@/lib/site";
 
@@ -39,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const u of unitsFor(l.slug)) out.push(page(`${b}${u.id}/`, 0.5));
   }
   out.push(page("bahasa/jepang/kanji/", 0.7), ...KANJI_LEVELS.map((lv) => page(`bahasa/jepang/kanji/${lv}/`, 0.6)));
+  for (const [slug, lvs] of Object.entries(WORDLIST_LEVELS)) out.push(page(`bahasa/${slug}/kosakata/`, 0.7), ...lvs.map((lv) => page(`bahasa/${slug}/kosakata/${lv.id}/`, 0.6)));
   for (const e of exams) out.push(page(`ujian/${e.id}/`, 0.7));
   return out;
 }

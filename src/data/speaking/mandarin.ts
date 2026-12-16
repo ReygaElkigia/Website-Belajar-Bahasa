@@ -277,4 +277,100 @@ dl-cerita-7 | 那你明年有什么打算？ | nà nǐ míngnián yǒu shénme d
 dl-cerita-8 | 我想出国留学，所以现在在存钱。 | wǒ xiǎng chūguó liúxué, suǒyǐ xiànzài zài cún qián.
 dl-cerita-9 | 祝你成功！ | zhù nǐ chénggōng!
 dl-cerita-10 | 谢谢。到了那边，我会给你发消息的。 | xièxie. dào le nàbiān, wǒ huì gěi nǐ fā xiāoxi de.
+# B1 tambahan
+fr-rumah-1 | 房间又宽敞又明亮。 | fángjiān yòu kuānchang yòu míngliàng.
+fr-rumah-2 | 这个公寓离车站很近。 | zhège gōngyù lí chēzhàn hěn jìn.
+fr-rumah-3 | 我的邻居很友好。 | wǒ de línjū hěn yǒuhǎo.
+fr-rumah-4 | 厨房的灯不亮了。 | chúfáng de dēng bú liàng le.
+fr-rumah-5 | 请尽快修一下窗户。 | qǐng jǐnkuài xiū yíxià chuānghu.
+fr-rumah-6 | 我是上个月搬来的。 | wǒ shì shàng ge yuè bān lái de.
+fr-rumah-7 | 垃圾应该扔在哪儿？ | lājī yīnggāi rēng zài nǎr?
+fr-rumah-8 | 晚上十点以后请保持安静。 | wǎnshang shí diǎn yǐhòu qǐng bǎochí ānjìng.
+fr-pendidikan-1 | 我最喜欢的科目是数学。 | wǒ zuì xǐhuan de kēmù shì shùxué.
+fr-pendidikan-2 | 我忘了做作业。 | wǒ wàng le zuò zuòyè.
+fr-pendidikan-3 | 我这次考试的成绩比上个学期好。 | wǒ zhè cì kǎoshì de chéngjì bǐ shàng ge xuéqī hǎo.
+fr-pendidikan-4 | 能请您再解释一遍吗？ | néng qǐng nín zài jiěshì yí biàn ma?
+fr-pendidikan-5 | 我住在学校宿舍。 | wǒ zhù zài xuéxiào sùshè.
+fr-pendidikan-6 | 早上八点开始上课。 | zǎoshang bā diǎn kāishǐ shàngkè.
+fr-pendidikan-7 | 你的笔记能借我看看吗？ | nǐ de bǐjì néng jiè wǒ kànkan ma?
+fr-pendidikan-8 | 我明年毕业。 | wǒ míngnián bìyè.
+fr-layanan-1 | 我想换钱。 | wǒ xiǎng huàn qián.
+fr-layanan-2 | 请先取号。 | qǐng xiān qǔ hào.
+fr-layanan-3 | 请在这里签名。 | qǐng zài zhèlǐ qiānmíng.
+fr-layanan-4 | 我的身份证过期了。 | wǒ de shēnfènzhèng guòqī le.
+fr-layanan-5 | 邮费是多少？ | yóufèi shì duōshao?
+fr-layanan-6 | 我想往这个账户转一笔钱。 | wǒ xiǎng wǎng zhège zhànghù zhuǎn yì bǐ qián.
+fr-layanan-7 | 办护照在哪个窗口？ | bàn hùzhào zài nǎge chuāngkǒu?
+fr-layanan-8 | 我需要复印两份。 | wǒ xūyào fùyìn liǎng fèn.
+fr-pergaulan-1 | 我们从高中开始就是朋友了。 | wǒmen cóng gāozhōng kāishǐ jiù shì péngyou le.
+fr-pergaulan-2 | 下午一起去咖啡馆坐坐吧。 | xiàwǔ yìqǐ qù kāfēiguǎn zuòzuo ba.
+fr-pergaulan-3 | 我七点去接你，好吗？ | wǒ qī diǎn qù jiē nǐ, hǎo ma?
+fr-pergaulan-4 | 抱歉，我们约好的事我得取消了。 | bàoqiàn, wǒmen yuē hǎo de shì wǒ děi qǔxiāo le.
+fr-pergaulan-5 | 那个人特别友好。 | nàge rén tèbié yǒuhǎo.
+fr-pergaulan-6 | 生日快乐！这是送你的小礼物。 | shēngrì kuàilè! zhè shì sòng nǐ de xiǎo lǐwù.
+fr-pergaulan-7 | 到了跟我说一声。 | dào le gēn wǒ shuō yì shēng.
+fr-pergaulan-8 | 我们一起庆祝他毕业。 | wǒmen yìqǐ qìngzhù tā bìyè.
+fr-masalah-1 | 我的手机落在出租车上了。 | wǒ de shǒujī là zài chūzūchē shang le.
+fr-masalah-2 | 电池很快就没电了。 | diànchí hěn kuài jiù méi diàn le.
+fr-masalah-3 | 这个东西我想退货。 | zhège dōngxi wǒ xiǎng tuìhuò.
+fr-masalah-4 | 我订的东西还没到。 | wǒ dìng de dōngxi hái méi dào.
+fr-masalah-5 | 我迷路了。这是哪儿？ | wǒ mílù le. zhè shì nǎr?
+fr-masalah-6 | 没关系，我原谅你。 | méi guānxi, wǒ yuánliàng nǐ.
+fr-masalah-7 | 能换一个新的吗？ | néng huàn yí ge xīn de ma?
+fr-masalah-8 | 问题解决了。谢谢您的帮助。 | wèntí jiějué le. xièxie nín de bāngzhù.
+# rumah: pemilik apartemen
+dl-rumah-1 | 请进。这是客厅。 | qǐng jìn. zhè shì kètīng.
+dl-rumah-2 | 哇，挺宽敞的。有几个卧室？ | wa, tǐng kuānchang de. yǒu jǐ ge wòshì?
+dl-rumah-3 | 两个卧室，一个卫生间。 | liǎng ge wòshì, yí ge wèishēngjiān.
+dl-rumah-4 | 房租一个月多少钱？ | fángzū yí ge yuè duōshao qián?
+dl-rumah-5 | 一个月三千块，包水费。 | yí ge yuè sānqiān kuài, bāo shuǐfèi. | Tiga ribu yuan sebulan, sudah termasuk air.
+dl-rumah-6 | 那电费呢？ | nà diànfèi ne?
+dl-rumah-7 | 电费自己付。冰箱和洗衣机都有。 | diànfèi zìjǐ fù. bīngxiāng hé xǐyījī dōu yǒu.
+dl-rumah-8 | 要是东西坏了，谁来修？ | yàoshi dōngxi huài le, shéi lái xiū?
+dl-rumah-9 | 我来修。有事随时联系我。 | wǒ lái xiū. yǒu shì suíshí liánxì wǒ.
+dl-rumah-10 | 好，这套公寓我租了。 | hǎo, zhè tào gōngyù wǒ zū le.
+# pendidikan: petugas pendaftaran
+dl-pendidikan-1 | 您好。有什么可以帮您的吗？ | nín hǎo. yǒu shénme kěyǐ bāng nín de ma?
+dl-pendidikan-2 | 我想报名参加初级语言班。 | wǒ xiǎng bàomíng cānjiā chūjí yǔyánbān.
+dl-pendidikan-3 | 好的。您想上上午班还是晚上班？ | hǎo de. nín xiǎng shàng shàngwǔ bān háishi wǎnshang bān?
+dl-pendidikan-4 | 晚上班，因为我白天要上大学的课。 | wǎnshang bān, yīnwèi wǒ báitiān yào shàng dàxué de kè.
+dl-pendidikan-5 | 晚上班七点开始，一个星期两次。 | wǎnshang bān qī diǎn kāishǐ, yí ge xīngqī liǎng cì.
+dl-pendidikan-6 | 一个学期多长时间？ | yí ge xuéqī duō cháng shíjiān?
+dl-pendidikan-7 | 四个月。学期末有考试。 | sì ge yuè. xuéqī mò yǒu kǎoshì.
+dl-pendidikan-8 | 要是考试不及格怎么办？ | yàoshi kǎoshì bù jígé zěnme bàn?
+dl-pendidikan-9 | 可以下个学期重新上。 | kěyǐ xià ge xuéqī chóngxīn shàng.
+dl-pendidikan-10 | 好的，我现在就填报名表。 | hǎo de, wǒ xiànzài jiù tián bàomíngbiǎo.
+# layanan: petugas bank
+dl-layanan-1 | 早上好，请坐。 | zǎoshang hǎo, qǐng zuò.
+dl-layanan-2 | 早上好。我想开一个储蓄账户。 | zǎoshang hǎo. wǒ xiǎng kāi yí ge chǔxù zhànghù.
+dl-layanan-3 | 可以看一下您的身份证吗？ | kěyǐ kàn yíxià nín de shēnfènzhèng ma?
+dl-layanan-4 | 这是我的护照。我的居留证还在办理中。 | zhè shì wǒ de hùzhào. wǒ de jūliúzhèng hái zài bànlǐ zhōng. | Ini paspor saya. Izin tinggal saya masih diproses.
+dl-layanan-5 | 没关系。请先填一下这张表。 | méi guānxi. qǐng xiān tián yíxià zhè zhāng biǎo.
+dl-layanan-6 | 有管理费吗？ | yǒu guǎnlǐfèi ma?
+dl-layanan-7 | 有，每个月收一点。首次存款最少一百块。 | yǒu, měi ge yuè shōu yìdiǎn. shǒucì cúnkuǎn zuì shǎo yìbǎi kuài. | Ada, sedikit setiap bulan. Setoran pertama minimal seratus yuan.
+dl-layanan-8 | 好的。银行卡什么时候能拿到？ | hǎo de. yínhángkǎ shénme shíhou néng ná dào?
+dl-layanan-9 | 今天就能拿到。请在这里签名。 | jīntiān jiù néng ná dào. qǐng zài zhèlǐ qiānmíng.
+dl-layanan-10 | 非常感谢您的帮助。 | fēicháng gǎnxiè nín de bāngzhù.
+# pergaulan: teman
+dl-pergaulan-1 | 嗨！好久不见，最近怎么样？ | hāi! hǎojiǔ bú jiàn, zuìjìn zěnmeyàng?
+dl-pergaulan-2 | 挺好的！对了，这个星期六是我生日。 | tǐng hǎo de! duì le, zhège xīngqīliù shì wǒ shēngrì.
+dl-pergaulan-3 | 哇，生日快乐！有什么安排吗？ | wa, shēngrì kuàilè! yǒu shénme ānpái ma?
+dl-pergaulan-4 | 在家办个小派对。你要来吗？ | zài jiā bàn ge xiǎo pàiduì. nǐ yào lái ma?
+dl-pergaulan-5 | 很想去，可是星期六白天我要上班。 | hěn xiǎng qù, kěshì xīngqīliù báitiān wǒ yào shàngbān.
+dl-pergaulan-6 | 没关系，派对晚上七点才开始。 | méi guānxi, pàiduì wǎnshang qī diǎn cái kāishǐ.
+dl-pergaulan-7 | 那我能去。要带点什么吗？ | nà wǒ néng qù. yào dài diǎn shénme ma?
+dl-pergaulan-8 | 不用，人来就行。 | búyòng, rén lái jiù xíng.
+dl-pergaulan-9 | 好！到时候把地址发给我啊。 | hǎo! dào shíhou bǎ dìzhǐ fā gěi wǒ a.
+dl-pergaulan-10 | 没问题，我待会儿发消息给你。 | méi wèntí, wǒ dāi huìr fā xiāoxi gěi nǐ.
+# masalah: petugas toko
+dl-masalah-1 | 下午好，有什么可以帮您的？ | xiàwǔ hǎo, yǒu shénme kěyǐ bāng nín de?
+dl-masalah-2 | 我昨天买了这台电风扇，可是打不开。 | wǒ zuótiān mǎi le zhè tái diànfēngshàn, kěshì dǎ bu kāi.
+dl-masalah-3 | 给您带来不便，真抱歉。可以看一下小票吗？ | gěi nín dàilái búbiàn, zhēn bàoqiàn. kěyǐ kàn yíxià xiǎopiào ma?
+dl-masalah-4 | 这是小票。我已经试过两个插座了。 | zhè shì xiǎopiào. wǒ yǐjīng shì guo liǎng ge chāzuò le.
+dl-masalah-5 | 好的，我先检查一下。 | hǎo de, wǒ xiān jiǎnchá yíxià.
+dl-masalah-6 | 可以的话，我想换个新的。 | kěyǐ de huà, wǒ xiǎng huàn ge xīn de.
+dl-masalah-7 | 确实坏了。我们给您换一台新的。 | quèshí huài le. wǒmen gěi nín huàn yì tái xīn de.
+dl-masalah-8 | 谢谢。还在保修期内吗？ | xièxie. hái zài bǎoxiūqī nèi ma?
+dl-masalah-9 | 在，保修期一年。再次向您道歉。 | zài, bǎoxiūqī yì nián. zàicì xiàng nín dàoqiàn.
+dl-masalah-10 | 没关系，问题解决了就好。 | méi guānxi, wèntí jiějué le jiù hǎo.
 `;

@@ -977,6 +977,161 @@ mitos | le mythe
 perbandingan | la comparaison
 mengibaratkan | comparer | | comparer … à … = mengibaratkan … dengan …
 melambangkan | symboliser
+# ---------- B1: rumah
+apartemen | l'appartement | | maskulin; santai: l'appart
+kos | la chambre chez l'habitant | | kamar sewaan di rumah orang; kamar berperabot: la chambre meublée
+uangsewa | le loyer
+pemilikrumah | le propriétaire | | perempuan: la propriétaire
+tetangga | le voisin | | perempuan: la voisine
+ruangtamu | le salon | | juga: le séjour
+kamarmandi | la salle de bains
+dapur | la cuisine
+kamartidur | la chambre
+jendela | la fenêtre
+tangga | l'escalier | | maskulin; tangga lipat: l'échelle
+atap | le toit
+kunci | la clé | | kunci pada pintu: la serrure
+lampu | la lampe | | cahaya lampu: la lumière
+kulkas | le frigo | | resmi: le réfrigérateur
+mesincuci | la machine à laver | | juga: le lave-linge
+lemari | l'armoire | | feminin; lemari dapur: le placard
+kasur | le matelas | | tempat tidur: le lit
+meja | la table | | meja tulis: le bureau
+listrik | l'électricité | | feminin
+perabot | les meubles | | bentuk jamak; satu perabot: le meuble
+menyewa | louer
+memperbaiki | réparer
+merapikan | ranger
+menyapu | balayer
+luas | spacieux | | perempuan: spacieuse
+sempit | étroit | | ruangan kecil: petit
+nyaman | confortable | | suasana nyaman: agréable
+berisik | bruyant
+rusak | cassé | | mesin yang tidak jalan: en panne
+# ---------- B1: pendidikan
+jurusan | la filière | | Je fais des études de … = Saya kuliah jurusan …
+matapelajaran | la matière
+kelas | la classe | | jam pelajaran: le cours
+tugas | les devoirs | | bentuk jamak; satu tugas: le devoir
+ujian | l'examen | | maskulin; santai: l'exam
+nilaiujian | la note
+kampus | le campus | | santai: la fac
+mahasiswa | l'étudiant | | perempuan: l'étudiante
+kepalasekolah | le directeur | | perempuan: la directrice; kepala SMA: le proviseur
+seragam | l'uniforme | | maskulin; sekolah di Prancis umumnya tanpa seragam
+kursus | le cours | | kursus bahasa: le cours de langue
+pendaftaran | l'inscription | | feminin
+ijazah | le diplôme
+semester | le semestre
+kamus | le dictionnaire
+bukucatatan | le cahier | | buku catatan kecil: le carnet
+papantulis | le tableau
+temansekelas | le camarade de classe | | perempuan: la camarade de classe
+asrama | la résidence universitaire | | santai: la résidence
+pelajaran | la leçon | | jam pelajaran: le cours
+mendaftar | s'inscrire | | s'inscrire à un cours = mendaftar kursus
+menghafal | apprendre par cœur
+mengulang | réviser | | mengulang tahun ajaran: redoubler
+mengerjakan | faire | | faire ses devoirs = mengerjakan PR
+menyontek | tricher | | santai: copier
+gagal | échouer | | échouer à un examen = gagal ujian; santai: rater
+mencatat | noter | | mencatat pelajaran: prendre des notes
+menjelaskan | expliquer
+sulit | difficile
+mudah | facile
+# ---------- B1: layanan
+rekening | le compte | | rekening bank: le compte bancaire
+kartuidentitas | la carte d'identité | | dokumen identitas apa pun: la pièce d'identité
+formulir | le formulaire
+tandatangan | la signature
+antrean | la file d'attente | | santai: la queue
+loket | le guichet
+petugas | l'employé | | perempuan: l'employée; pegawai negeri: le fonctionnaire
+dokumen | le document | | dokumen pribadi: les papiers
+fotokopi | la photocopie
+prangko | le timbre
+amplop | l'enveloppe | | feminin
+paket | le colis
+biaya | les frais | | bentuk jamak
+atm | le distributeur | | lengkap: le distributeur automatique de billets
+uangtunai | les espèces | | bentuk jamak; santai: le liquide
+kantorimigrasi | le service de l'immigration | | izin tinggal di Prancis diurus di la préfecture
+kantorpolisi | le commissariat | | di daerah pedesaan: la gendarmerie
+janjitemu | le rendez-vous | | prendre rendez-vous = membuat janji temu
+suratketerangan | l'attestation | | feminin; juga: le certificat
+stempel | le tampon | | juga: le cachet
+mengisi | remplir | | remplir un formulaire = mengisi formulir
+mengantre | faire la queue
+menyetor | déposer | | juga: verser
+menariktunai | retirer de l'argent
+mentransfer | virer | | juga: faire un virement
+mencetak | imprimer
+melapor | signaler | | melapor ke polisi: porter plainte
+menunjukkan | montrer
+berlaku | valide | | juga: en cours de validité
+kedaluwarsa | expiré | | juga: périmé
+# ---------- B1: pergaulan
+sahabat | le meilleur ami | | perempuan: la meilleure amie
+kenalanw | la connaissance | | une connaissance = seorang kenalan
+pesta | la fête | | pesta malam: la soirée
+ultah | l'anniversaire | | maskulin
+hadiah | le cadeau
+janji | la promesse | | janji bertemu: le rendez-vous
+acara | l'événement | | maskulin; Tu as quelque chose de prévu ? = Ada acara?
+rahasia | le secret
+gosip | les potins | | bentuk jamak; juga: les ragots
+hubungan | la relation
+pacar | le copain | | perempuan: la copine; juga: le petit ami
+reuni | les retrouvailles | | bentuk jamak; reuni sekolah: la réunion d'anciens élèves
+obrolan | la conversation | | santai: la discussion
+mengundang | inviter
+menolak | refuser
+menerima | accepter
+membatalkan | annuler
+menunda | reporter
+menjemput | aller chercher | | Je passe te chercher. = Saya jemput kamu.
+mentraktir | inviter | | C'est moi qui invite. = Saya yang traktir.
+mengobrol | discuter | | juga: bavarder
+berkenalan | faire connaissance
+merayakan | fêter | | juga: célébrer
+bertengkar | se disputer
+berbaikan | se réconcilier
+menghubungi | contacter | | juga: joindre
+menepati | tenir | | tenir sa promesse = menepati janji
+nongkrong | traîner | | traîner avec des amis = nongkrong bersama teman
+ramah | sympathique | | santai: sympa
+sibuk | occupé
+# ---------- B1: masalah
+masalahw | le problème
+kerusakan | les dégâts | | bentuk jamak; kerusakan mesin: la panne
+kesalahan | l'erreur | | feminin
+dompet | le portefeuille | | dompet koin: le porte-monnaie
+ponsel | le portable | | lengkap: le téléphone portable
+baterai | la batterie | | baterai sekali pakai: la pile
+tagihan | la facture | | di restoran: l'addition
+struk | le ticket de caisse | | juga: le reçu
+manajer | le responsable | | perempuan: la responsable; juga: le gérant
+pesanan | la commande
+layananpelanggan | le service client
+kecelakaan | l'accident | | maskulin
+pengganti | le produit de remplacement
+solusi | la solution
+mengeluh | se plaindre | | se plaindre de … = mengeluhkan …
+mengganti | remplacer | | menukar barang di toko: échanger
+mencari | chercher
+menemukan | trouver
+kehilangan | perdre
+memeriksa | vérifier
+memintamaaf | s'excuser | | resmi: présenter ses excuses
+memaafkan | pardonner
+mengembalikan | rapporter | | mengembalikan barang ke toko; juga: retourner
+menyelesaikan | résoudre | | résoudre un problème = menyelesaikan masalah
+jatuh | tomber
+ketinggalan | oublier | | J'ai oublié mon portable. = Ponsel saya ketinggalan.
+tersesat | se perdre | | Je me suis perdu. = Saya tersesat.
+kotor | sale
+salah | faux | | perempuan: fausse; Tu as tort. = Kamu salah.
+kesal | énervé | | juga: agacé
 `,
   phrases: `
 s1 | Comment ça va ?
@@ -1102,6 +1257,26 @@ pm1 | La satisfaction de nos clients est notre priorité.
 pm2 | Les ventes ont augmenté de dix pour cent ce mois-ci.
 pm3 | Nous lancerons un nouveau produit l'année prochaine.
 pm4 | La facture vous sera envoyée par e-mail.
+rm1 | Je cherche un appartement près de mon travail.
+rm2 | Combien coûte le loyer par mois ?
+rm3 | Le robinet de la salle de bains fuit.
+rm4 | L'électricité et l'eau sont comprises ?
+pd1 | Je fais des études d'ingénieur.
+pd2 | Le devoir est à rendre pour quand ?
+pd3 | Je dois réviser pour l'examen de la semaine prochaine.
+pd4 | Je voudrais m'inscrire à un cours de langue.
+ly1 | Je voudrais ouvrir un compte.
+ly2 | Où est-ce qu'on remplit ce formulaire ?
+ly3 | Je voudrais envoyer ce colis à Jakarta.
+ly4 | Quels documents dois-je apporter ?
+pg1 | Tu veux venir à ma fête d'anniversaire ?
+pg2 | Désolé, samedi, je ne peux pas.
+pg3 | Et si on se voyait la semaine prochaine ?
+pg4 | Cette fois, c'est moi qui t'invite.
+ms1 | J'ai perdu mon portefeuille dans le train.
+ms2 | L'article que j'ai acheté est cassé.
+ms3 | Excusez-moi, je crois qu'il y a une erreur sur cette facture.
+ms4 | Vous pouvez m'aider, s'il vous plaît ?
 `,
   alphabet: {
     title: "Aksen dan bunyi",

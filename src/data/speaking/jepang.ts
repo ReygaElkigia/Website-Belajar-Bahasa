@@ -261,4 +261,95 @@ dl-cerita-7 | それで、来年の予定は？ | sorede, rainen no yotei wa?
 dl-cerita-8 | 留学したいから、今お金を貯めてるんだ。 | ryūgaku shitai kara, ima okane o tameteru n da.
 dl-cerita-9 | がんばってね！ | ganbatte ne!
 dl-cerita-10 | ありがとう。向こうに着いたら連絡するね。 | arigatō. mukō ni tsuitara renraku suru ne.
+# B1 tambahan
+fr-rumah-1 | 部屋が広くて明るいです。 | heya ga hirokute akarui desu.
+fr-rumah-2 | このアパートは駅から近いです。 | kono apāto wa eki kara chikai desu.
+fr-rumah-3 | お隣さんはとても親切です。 | o-tonari-san wa totemo shinsetsu desu.
+fr-rumah-4 | 台所の電気がつきません。 | daidokoro no denki ga tsukimasen.
+fr-rumah-5 | 窓をできるだけ早く直してください。 | mado o dekiru dake hayaku naoshite kudasai.
+fr-rumah-6 | 先月ここに引っ越してきました。 | sengetsu koko ni hikkoshite kimashita.
+fr-rumah-7 | ごみはどこに出せばいいですか？ | gomi wa doko ni daseba ii desu ka?
+fr-rumah-8 | 夜十時以降は静かにしてください。 | yoru jū-ji ikō wa shizuka ni shite kudasai.
+fr-pendidikan-1 | 好きな科目は数学です。 | suki na kamoku wa sūgaku desu.
+fr-pendidikan-2 | 宿題をするのを忘れました。 | shukudai o suru no o wasuremashita.
+fr-pendidikan-3 | 試験の点数が先学期よりよくなりました。 | shiken no tensū ga sengakki yori yoku narimashita.
+fr-pendidikan-4 | もう一度説明していただけますか？ | mō ichido setsumei shite itadakemasu ka?
+fr-pendidikan-5 | 大学の寮に住んでいます。 | daigaku no ryō ni sunde imasu.
+fr-pendidikan-6 | 授業は朝八時に始まります。 | jugyō wa asa hachi-ji ni hajimarimasu.
+fr-pendidikan-7 | ノートを借りてもいい？ | nōto o karite mo ii?
+fr-pendidikan-8 | 来年卒業します。 | rainen sotsugyō shimasu.
+fr-layanan-1 | 両替をお願いします。 | ryōgae o onegai shimasu.
+fr-layanan-2 | 番号札をお取りください。 | bangōfuda o o-tori kudasai.
+fr-layanan-3 | こちらにサインをお願いします。 | kochira ni sain o onegai shimasu.
+fr-layanan-4 | 身分証明書の期限が切れています。 | mibun shōmeisho no kigen ga kirete imasu.
+fr-layanan-5 | 送料はいくらですか？ | sōryō wa ikura desu ka?
+fr-layanan-6 | この口座にお金を振り込みたいです。 | kono kōza ni okane o furikomitai desu.
+fr-layanan-7 | パスポートの窓口はどこですか？ | pasupōto no madoguchi wa doko desu ka?
+fr-layanan-8 | コピーが二枚必要です。 | kopī ga ni-mai hitsuyō desu.
+fr-pergaulan-1 | 私たちは高校のときからの友達です。 | watashitachi wa kōkō no toki kara no tomodachi desu.
+fr-pergaulan-2 | 夕方、カフェでお茶しようよ。 | yūgata, kafe de ocha shiyō yo.
+fr-pergaulan-3 | 七時に迎えに行くね。 | shichi-ji ni mukae ni iku ne.
+fr-pergaulan-4 | ごめん、約束をキャンセルしなきゃいけなくなった。 | gomen, yakusoku o kyanseru shinakya ikenaku natta.
+fr-pergaulan-5 | すごく親切な人だよ。 | sugoku shinsetsu na hito da yo.
+fr-pergaulan-6 | 誕生日おめでとう！これ、ちょっとしたプレゼント。 | tanjōbi omedetō! kore, chotto shita purezento.
+fr-pergaulan-7 | 着いたら連絡してね。 | tsuitara renraku shite ne.
+fr-pergaulan-8 | みんなで一緒に卒業を祝ったよ。 | minna de issho ni sotsugyō o iwatta yo.
+fr-masalah-1 | タクシーにスマホを忘れてしまいました。 | takushī ni sumaho o wasurete shimaimashita.
+fr-masalah-2 | バッテリーの減りが早いです。 | batterī no heri ga hayai desu.
+fr-masalah-3 | これを返品したいのですが。 | kore o henpin shitai no desu ga.
+fr-masalah-4 | 注文した物がまだ届いていません。 | chūmon shita mono ga mada todoite imasen.
+fr-masalah-5 | 道に迷ってしまいました。ここはどこですか？ | michi ni mayotte shimaimashita. koko wa doko desu ka?
+fr-masalah-6 | 大丈夫ですよ、許します。 | daijōbu desu yo, yurushimasu.
+fr-masalah-7 | 新しいものと交換してもらえますか？ | atarashii mono to kōkan shite moraemasu ka?
+fr-masalah-8 | 問題は解決しました。助けていただいて、ありがとうございました。 | mondai wa kaiketsu shimashita. tasukete itadaite, arigatō gozaimashita.
+dl-rumah-1 | どうぞ、お入りください。こちらがリビングです。 | dōzo, o-hairi kudasai. kochira ga ribingu desu.
+dl-rumah-2 | わあ、けっこう広いですね。寝室はいくつありますか？ | wā, kekkō hiroi desu ne. shinshitsu wa ikutsu arimasu ka?
+dl-rumah-3 | 寝室が二つと、お風呂が一つです。 | shinshitsu ga futatsu to, o-furo ga hitotsu desu.
+dl-rumah-4 | 家賃は月いくらですか？ | yachin wa tsuki ikura desu ka?
+dl-rumah-5 | 月八万円で、水道代込みです。 | tsuki hachiman-en de, suidōdai komi desu. | Delapan puluh ribu yen sebulan, sudah termasuk air.
+dl-rumah-6 | 電気代はどうなりますか？ | denkidai wa dō narimasu ka?
+dl-rumah-7 | 電気代はご自分で払ってください。冷蔵庫と洗濯機は付いています。 | denkidai wa go-jibun de haratte kudasai. reizōko to sentakuki wa tsuite imasu.
+dl-rumah-8 | 何か壊れたら、誰が直してくれますか？ | nanika kowaretara, dare ga naoshite kuremasu ka?
+dl-rumah-9 | 私です。いつでも連絡してください。 | watashi desu. itsu demo renraku shite kudasai.
+dl-rumah-10 | わかりました。この部屋を借りたいです。 | wakarimashita. kono heya o karitai desu.
+dl-pendidikan-1 | こんにちは。何かご用でしょうか？ | konnichiwa. nanika go-yō deshō ka?
+dl-pendidikan-2 | 初心者向けの語学講座に申し込みたいんですが。 | shoshinsha-muke no gogaku kōza ni mōshikomitai n desu ga.
+dl-pendidikan-3 | かしこまりました。午前のクラスと夜のクラス、どちらがいいですか？ | kashikomarimashita. gozen no kurasu to yoru no kurasu, dochira ga ii desu ka?
+dl-pendidikan-4 | 夜のクラスがいいです。昼は大学の授業があるので。 | yoru no kurasu ga ii desu. hiru wa daigaku no jugyō ga aru node.
+dl-pendidikan-5 | 夜のクラスは七時からで、週に二回です。 | yoru no kurasu wa shichi-ji kara de, shū ni nikai desu.
+dl-pendidikan-6 | 一学期はどのくらいですか？ | ichi-gakki wa dono kurai desu ka?
+dl-pendidikan-7 | 四か月です。学期の最後に試験があります。 | yonkagetsu desu. gakki no saigo ni shiken ga arimasu.
+dl-pendidikan-8 | 試験に落ちたら、どうなりますか？ | shiken ni ochitara, dō narimasu ka?
+dl-pendidikan-9 | 次の学期にもう一度受講できますよ。 | tsugi no gakki ni mō ichido jukō dekimasu yo.
+dl-pendidikan-10 | わかりました。今、申込書を書きます。 | wakarimashita. ima, mōshikomisho o kakimasu.
+dl-layanan-1 | おはようございます。どうぞおかけください。 | ohayō gozaimasu. dōzo o-kake kudasai.
+dl-layanan-2 | おはようございます。普通預金の口座を開きたいのですが。 | ohayō gozaimasu. futsū yokin no kōza o hirakitai no desu ga.
+dl-layanan-3 | 身分証明書を拝見してもよろしいですか？ | mibun shōmeisho o haiken shite mo yoroshii desu ka?
+dl-layanan-4 | これがパスポートです。在留カードはまだ手続き中です。 | kore ga pasupōto desu. zairyū kādo wa mada tetsuzuki-chū desu. | Ini paspor saya. Kartu penduduk asing saya masih diproses.
+dl-layanan-5 | 大丈夫ですよ。では、まずこちらの用紙にご記入ください。 | daijōbu desu yo. dewa, mazu kochira no yōshi ni go-kinyū kudasai.
+dl-layanan-6 | 手数料はかかりますか？ | tesūryō wa kakarimasu ka?
+dl-layanan-7 | はい、毎月少しかかります。最初の入金は千円以上です。 | hai, maitsuki sukoshi kakarimasu. saisho no nyūkin wa sen-en ijō desu. | Ada, sedikit setiap bulan. Setoran pertama minimal seribu yen.
+dl-layanan-8 | わかりました。キャッシュカードはいつできますか？ | wakarimashita. kyasshu kādo wa itsu dekimasu ka?
+dl-layanan-9 | 今日お渡しできます。こちらにサインをお願いします。 | kyō o-watashi dekimasu. kochira ni sain o onegai shimasu.
+dl-layanan-10 | いろいろとありがとうございました。 | iroiro to arigatō gozaimashita.
+dl-pergaulan-1 | あ、久しぶり！元気？ | a, hisashiburi! genki?
+dl-pergaulan-2 | 元気だよ！そうそう、今週の土曜日、私の誕生日なんだ。 | genki da yo! sō sō, konshū no doyōbi, watashi no tanjōbi na n da.
+dl-pergaulan-3 | へえ、おめでとう！何かするの？ | hē, omedetō! nanika suru no?
+dl-pergaulan-4 | 家でちょっとしたパーティーをするんだ。来ない？ | ie de chotto shita pātī o suru n da. konai?
+dl-pergaulan-5 | 行きたい！でも、土曜の昼は仕事なんだ。 | ikitai! demo, doyō no hiru wa shigoto na n da.
+dl-pergaulan-6 | 大丈夫、パーティーは夜七時からだよ。 | daijōbu, pātī wa yoru shichi-ji kara da yo.
+dl-pergaulan-7 | それなら行ける。何か持っていこうか？ | sore nara ikeru. nanika motte ikō ka?
+dl-pergaulan-8 | いいよ、何もいらない。来てくれるだけでうれしいから。 | ii yo, nani mo iranai. kite kureru dake de ureshii kara.
+dl-pergaulan-9 | オッケー！じゃあ、あとで住所を教えてね。 | okkē! jā, ato de jūsho o oshiete ne.
+dl-pergaulan-10 | 了解、あとでメッセージで送るね。 | ryōkai, ato de messēji de okuru ne.
+dl-masalah-1 | いらっしゃいませ。どうなさいましたか？ | irasshaimase. dō nasaimashita ka?
+dl-masalah-2 | 昨日この扇風機を買ったんですが、電源が入らないんです。 | kinō kono senpūki o katta n desu ga, dengen ga hairanai n desu.
+dl-masalah-3 | ご迷惑をおかけして申し訳ございません。レシートを拝見できますか？ | go-meiwaku o okake shite mōshiwake gozaimasen. reshīto o haiken dekimasu ka?
+dl-masalah-4 | これがレシートです。コンセントも二か所で試してみました。 | kore ga reshīto desu. konsento mo ni-kasho de tameshite mimashita.
+dl-masalah-5 | かしこまりました。少々確認させていただきますね。 | kashikomarimashita. shōshō kakunin sasete itadakimasu ne.
+dl-masalah-6 | できれば、新しいものと交換してほしいんですが。 | dekireba, atarashii mono to kōkan shite hoshii n desu ga.
+dl-masalah-7 | 確かに故障していますね。新しいものとお取り替えいたします。 | tashika ni koshō shite imasu ne. atarashii mono to o-torikae itashimasu.
+dl-masalah-8 | ありがとうございます。保証はまだ付いていますか？ | arigatō gozaimasu. hoshō wa mada tsuite imasu ka?
+dl-masalah-9 | はい、保証期間は一年です。重ねて申し訳ございませんでした。 | hai, hoshō kikan wa ichinen desu. kasanete mōshiwake gozaimasen deshita.
+dl-masalah-10 | 大丈夫です。これで解決しました。 | daijōbu desu. kore de kaiketsu shimashita.
 `;

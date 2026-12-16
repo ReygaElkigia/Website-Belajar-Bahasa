@@ -260,4 +260,95 @@ dl-cerita-7 | А какие у тебя планы на следующий го�
 dl-cerita-8 | Я хочу учиться за границей, поэтому сейчас коплю деньги. | ya khochu uchit'sya za granitsey, poetomu seychas koplyu den'gi.
 dl-cerita-9 | Удачи! | udachi!
 dl-cerita-10 | Спасибо. Когда буду там, обязательно тебе напишу. | spasibo. kogda budu tam, obyazatel'no tebe napishu.
+# B1 tambahan
+fr-rumah-1 | Комната просторная и светлая. | komnata prostornaya i svetlaya.
+fr-rumah-2 | Эта квартира рядом со станцией. | eta kvartira ryadom so stantsiyey.
+fr-rumah-3 | Мои соседи очень дружелюбные. | moi sosedi ochen' druzhelyubnyye.
+fr-rumah-4 | На кухне не горит свет. | na kukhne ne gorit svet.
+fr-rumah-5 | Пожалуйста, почините окно как можно скорее. | pozhaluysta, pochinite okno kak mozhno skoreye.
+fr-rumah-6 | Я переехала сюда в прошлом месяце. | ya pereyekhala syuda v proshlom mesyatse.
+fr-rumah-7 | Куда выбрасывать мусор? | kuda vybrasyvat' musor?
+fr-rumah-8 | Пожалуйста, не шумите после десяти вечера. | pozhaluysta, ne shumite posle desyati vechera.
+fr-pendidikan-1 | Больше всего я люблю математику. | bol'she vsego ya lyublyu matematiku.
+fr-pendidikan-2 | Я забыла сделать домашнее задание. | ya zabyla sdelat' domashneye zadaniye.
+fr-pendidikan-3 | На этом экзамене у меня оценка лучше, чем в прошлом семестре. | na etom ekzamene u menya otsenka luchshe, chem v proshlom semestre.
+fr-pendidikan-4 | Можете объяснить ещё раз? | mozhete obyasnit' yeshchyo raz?
+fr-pendidikan-5 | Я живу в студенческом общежитии. | ya zhivu v studencheskom obshchezhitii.
+fr-pendidikan-6 | Занятия начинаются в восемь утра. | zanyatiya nachinayutsya v vosem' utra.
+fr-pendidikan-7 | Можно взять твои конспекты? | mozhno vzyat' tvoi konspekty?
+fr-pendidikan-8 | В следующем году я окончу университет. | v sleduyushchem godu ya okonchu universitet.
+fr-layanan-1 | Я хочу обменять деньги. | ya khochu obmenyat' den'gi.
+fr-layanan-2 | Возьмите талон, пожалуйста. | voz'mite talon, pozhaluysta.
+fr-layanan-3 | Распишитесь здесь, пожалуйста. | raspishites' zdes', pozhaluysta.
+fr-layanan-4 | Моё удостоверение личности просрочено. | moyo udostovereniye lichnosti prosrocheno.
+fr-layanan-5 | Сколько стоит отправка? | skol'ko stoit otpravka?
+fr-layanan-6 | Я хочу перевести деньги на этот счёт. | ya khochu perevesti den'gi na etot schyot.
+fr-layanan-7 | В каком окне оформляют паспорта? | v kakom okne oformlyayut pasporta?
+fr-layanan-8 | Мне нужно сделать две копии. | mne nuzhno sdelat' dve kopii.
+fr-pergaulan-1 | Мы дружим со школы. | my druzhim so shkoly.
+fr-pergaulan-2 | Давай посидим в кафе сегодня вечером. | davay posidim v kafe segodnya vecherom.
+fr-pergaulan-3 | Я заеду за тобой в семь, хорошо? | ya zayedu za toboy v sem', khorosho?
+fr-pergaulan-4 | Извини, мне придётся отменить нашу встречу. | izvini, mne pridyotsya otmenit' nashu vstrechu.
+fr-pergaulan-5 | Он очень дружелюбный человек. | on ochen' druzhelyubnyy chelovek.
+fr-pergaulan-6 | С днём рождения! Это тебе небольшой подарок. | s dnyom rozhdeniya! eto tebe nebol'shoy podarok.
+fr-pergaulan-7 | Напиши мне, когда доберёшься. | napishi mne, kogda doberyosh'sya.
+fr-pergaulan-8 | Мы вместе отпраздновали его выпускной. | my vmeste otprazdnovali yego vypusknoy.
+fr-masalah-1 | Я забыла телефон в такси. | ya zabyla telefon v taksi.
+fr-masalah-2 | Батарея быстро садится. | batareya bystro saditsya.
+fr-masalah-3 | Я хочу вернуть этот товар. | ya khochu vernut' etot tovar.
+fr-masalah-4 | Мой заказ ещё не пришёл. | moy zakaz yeshchyo ne prishyol.
+fr-masalah-5 | Я заблудилась. Где я? | ya zabludilas'. gde ya?
+fr-masalah-6 | Ничего страшного, я тебя прощаю. | nichego strashnogo, ya tebya proshchayu.
+fr-masalah-7 | Можно заменить на новый? | mozhno zamenit' na novyy?
+fr-masalah-8 | Проблема решена. Спасибо за помощь. | problema reshena. spasibo za pomoshch'.
+dl-rumah-1 | Проходите, пожалуйста. Это гостиная. | prokhodite, pozhaluysta. eto gostinaya.
+dl-rumah-2 | О, просторно! Сколько здесь спален? | o, prostorno! skol'ko zdes' spalen?
+dl-rumah-3 | Две спальни и одна ванная. | dve spal'ni i odna vannaya.
+dl-rumah-4 | Сколько стоит аренда в месяц? | skol'ko stoit arenda v mesyats?
+dl-rumah-5 | Сорок тысяч рублей в месяц, вода включена. | sorok tysyach rubley v mesyats, voda vklyuchena. | Empat puluh ribu rubel sebulan, sudah termasuk air.
+dl-rumah-6 | А электричество? | a elektrichestvo?
+dl-rumah-7 | За свет платите сами. Холодильник и стиральная машина уже есть. | za svet platite sami. kholodil'nik i stiral'naya mashina uzhe yest'.
+dl-rumah-8 | Если что-то сломается, кто будет чинить? | yesli chto-to slomayetsya, kto budet chinit'?
+dl-rumah-9 | Я. Звоните мне в любое время. | ya. zvonite mne v lyuboye vremya.
+dl-rumah-10 | Хорошо, я беру эту квартиру. | khorosho, ya beru etu kvartiru.
+dl-pendidikan-1 | Добрый день. Чем могу помочь? | dobryy den'. chem mogu pomoch'?
+dl-pendidikan-2 | Я хочу записаться на языковые курсы для начинающих. | ya khochu zapisat'sya na yazykovyye kursy dlya nachinayushchikh.
+dl-pendidikan-3 | Хорошо. Вам удобнее утренняя группа или вечерняя? | khorosho. vam udobneye utrennyaya gruppa ili vechernyaya?
+dl-pendidikan-4 | Вечерняя, потому что днём я учусь в университете. | vechernyaya, potomu chto dnyom ya uchus' v universitete.
+dl-pendidikan-5 | Вечерние занятия начинаются в семь, два раза в неделю. | vecherniye zanyatiya nachinayutsya v sem', dva raza v nedelyu.
+dl-pendidikan-6 | Сколько длится один семестр? | skol'ko dlitsya odin semestr?
+dl-pendidikan-7 | Четыре месяца. В конце семестра будет экзамен. | chetyre mesyatsa. v kontse semestra budet ekzamen.
+dl-pendidikan-8 | А если я не сдам экзамен? | a yesli ya ne sdam ekzamen?
+dl-pendidikan-9 | Тогда сможете пройти курс ещё раз в следующем семестре. | togda smozhete proyti kurs yeshchyo raz v sleduyushchem semestre.
+dl-pendidikan-10 | Хорошо. Сейчас заполню анкету. | khorosho. seychas zapolnyu anketu.
+dl-layanan-1 | Доброе утро. Присаживайтесь, пожалуйста. | dobroye utro. prisazhivaytes', pozhaluysta.
+dl-layanan-2 | Доброе утро. Я хочу открыть сберегательный счёт. | dobroye utro. ya khochu otkryt' sberegatel'nyy schyot.
+dl-layanan-3 | Можно ваше удостоверение личности? | mozhno vashe udostovereniye lichnosti?
+dl-layanan-4 | Вот мой паспорт. Удостоверение личности пока оформляется. | vot moy pasport. udostovereniye lichnosti poka oformlyayetsya.
+dl-layanan-5 | Ничего страшного. Сначала заполните, пожалуйста, эту анкету. | nichego strashnogo. snachala zapolnite, pozhaluysta, etu anketu.
+dl-layanan-6 | А за обслуживание счёта нужно платить? | a za obsluzhivaniye schyota nuzhno platit'?
+dl-layanan-7 | Да, немного каждый месяц. Первый взнос не меньше тысячи рублей. | da, nemnogo kazhdyy mesyats. pervyy vznos ne men'she tysyachi rubley. | Ada, sedikit setiap bulan. Setoran pertama minimal seribu rubel.
+dl-layanan-8 | Хорошо. А когда будет готова карта? | khorosho. a kogda budet gotova karta?
+dl-layanan-9 | Сегодня же. Распишитесь здесь, пожалуйста. | segodnya zhe. raspishites' zdes', pozhaluysta.
+dl-layanan-10 | Большое спасибо за помощь. | bol'shoye spasibo za pomoshch'.
+dl-pergaulan-1 | Привет! Сто лет не виделись! Как дела? | privet! sto let ne videlis'! kak dela?
+dl-pergaulan-2 | Хорошо! Кстати, в эту субботу у меня день рождения. | khorosho! kstati, v etu subbotu u menya den' rozhdeniya.
+dl-pergaulan-3 | Ого, поздравляю! Что-нибудь устраиваешь? | ogo, pozdravlyayu! chto-nibud' ustraivayesh'?
+dl-pergaulan-4 | Небольшую вечеринку дома. Придёшь? | nebol'shuyu vecherinku doma. pridyosh'?
+dl-pergaulan-5 | С удовольствием, но в субботу днём я работаю. | s udovol'stviyem, no v subbotu dnyom ya rabotayu.
+dl-pergaulan-6 | Ничего, вечеринка начинается в семь вечера. | nichego, vecherinka nachinayetsya v sem' vechera.
+dl-pergaulan-7 | Тогда я смогу. Что-нибудь принести? | togda ya smogu. chto-nibud' prinesti?
+dl-pergaulan-8 | Не надо, просто приходи. | ne nado, prosto prikhodi.
+dl-pergaulan-9 | Договорились! Потом скинь адрес, ладно? | dogovorilis'! potom skin' adres, ladno?
+dl-pergaulan-10 | Конечно, пришлю сообщением. | konechno, prishlyu soobshcheniyem.
+dl-masalah-1 | Здравствуйте. Чем могу помочь? | zdravstvuyte. chem mogu pomoch'?
+dl-masalah-2 | Вчера я купила этот вентилятор, но он не включается. | vchera ya kupila etot ventilyator, no on ne vklyuchayetsya.
+dl-masalah-3 | Извините за неудобство. Можно ваш чек? | izvinite za neudobstvo. mozhno vash chek?
+dl-masalah-4 | Вот чек. Я пробовала включать его в две разные розетки. | vot chek. ya probovala vklyuchat' yego v dve raznyye rozetki.
+dl-masalah-5 | Хорошо, сейчас проверю. | khorosho, seychas proveryu.
+dl-masalah-6 | Если можно, я хотела бы обменять его на новый. | yesli mozhno, ya khotela by obmenyat' yego na novyy.
+dl-masalah-7 | Да, он действительно неисправен. Мы заменим его на новый. | da, on deystvitel'no neispraven. my zamenim yego na novyy.
+dl-masalah-8 | Спасибо. А гарантия на него ещё действует? | spasibo. a garantiya na nego yeshchyo deystvuyet?
+dl-masalah-9 | Да, гарантия один год. Ещё раз извините. | da, garantiya odin god. yeshchyo raz izvinite.
+dl-masalah-10 | Ничего страшного. Проблема решена. | nichego strashnogo. problema reshena.
 `;

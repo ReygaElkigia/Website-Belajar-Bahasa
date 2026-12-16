@@ -10737,3 +10737,122 @@ html[data-scene="photo"] .pixel-scene[data-current] {
     animation: none;
   }
 }
+
+/* ---------- Kosakata per tingkat (/bahasa/<bahasa>/kosakata/<tingkat>/) ---------- */
+.wl-sample {
+  max-width: 9em;
+  overflow: hidden;
+  font-size: 22px;
+  letter-spacing: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wl-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wl-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 1fr) minmax(0, 1.4fr) auto;
+  align-items: center;
+  gap: 4px 16px;
+  padding: 10px 12px 10px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--sheet);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 64px;
+}
+
+.wl-row[data-known="true"] {
+  background: color-mix(in srgb, var(--pen) 12%, var(--sheet));
+}
+
+.wl-word {
+  display: grid;
+  min-width: 0;
+}
+
+.wl-w {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.wl-r {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.wl-m {
+  min-width: 0;
+  line-height: 1.4;
+}
+
+.wl-act {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wl-act .speak {
+  width: 44px;
+  height: 44px;
+}
+
+.wl-known {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--sheet);
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.wl-known[aria-pressed="true"] {
+  background: var(--pen);
+  border-color: var(--pen);
+  color: #fff;
+}
+
+.wl-prompt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px 0;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .wl-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .wl-m {
+    grid-column: 1;
+    font-size: 15px;
+  }
+
+  .wl-act {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .wl-prompt {
+    font-size: 32px;
+  }
+}

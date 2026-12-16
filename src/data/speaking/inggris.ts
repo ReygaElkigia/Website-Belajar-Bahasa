@@ -261,4 +261,97 @@ dl-cerita-7 | So, what are your plans for next year? | sou, wat ar yor plénz fo
 dl-cerita-8 | I want to study abroad, so I'm saving money now. | ai want tu STA-di e-BROD, sou aim SÉI-ving MA-ni nau.
 dl-cerita-9 | Good luck! | gud lak!
 dl-cerita-10 | Thanks. I'll message you once I'm there. | théngks. ail MÉ-sij yu wans aim dhér.
+
+# B1 tambahan
+fr-rumah-1 | The room is spacious and bright. | dhe ruum iz SPÉI-syes end brait.
+fr-rumah-2 | This apartment is close to the station. | dhis e-PART-ment iz klous tu dhe STÉI-syen.
+fr-rumah-3 | My neighbor is really friendly. | mai NÉI-ber iz RII-li FRÉND-li.
+fr-rumah-4 | The kitchen light isn't working. | dhe KI-cen lait IZ-ent WER-king.
+fr-rumah-5 | Please fix the window as soon as possible. | pliiz fiks dhe WIN-dou ez suun ez PA-se-bel.
+fr-rumah-6 | I moved here last month. | ai muuvd hir lést manth.
+fr-rumah-7 | Where should I throw out the trash? | wér syud ai throu aut dhe trésy?
+fr-rumah-8 | Please don't make noise after ten at night. | pliiz dount méik noiz ÉF-ter tén et nait.
+fr-pendidikan-1 | My favorite subject is math. | mai FÉI-vrit SAB-jikt iz méth.
+fr-pendidikan-2 | I forgot to do my homework. | ai fer-GAT tu duu mai HOUM-werk.
+fr-pendidikan-3 | My exam grades are better than last semester. | mai ig-ZÉM gréidz ar BÉ-ter dhen lést se-MÉS-ter.
+fr-pendidikan-4 | Could you explain that one more time? | kud yu ik-SPLÉIN dhét wan mor taim?
+fr-pendidikan-5 | I live in a dorm on campus. | ai liv in e dorm an KÉM-pes.
+fr-pendidikan-6 | Class starts at eight in the morning. | klés starts et éit in dhe MOR-ning.
+fr-pendidikan-7 | Can I borrow your notes? | ken ai BA-rou yor nouts?
+fr-pendidikan-8 | I'm graduating next year. | aim GRÉ-ju-éi-ting nékst yir.
+fr-layanan-1 | I'd like to exchange some money. | aid laik tu iks-CÉINJ sam MA-ni.
+fr-layanan-2 | Please take a number. | pliiz téik e NAM-ber.
+fr-layanan-3 | Please sign here. | pliiz sain hir.
+fr-layanan-4 | My ID card has expired. | mai ai-DII kard héz ik-SPAIRD.
+fr-layanan-5 | How much is the shipping? | hau mac iz dhe SYI-ping?
+fr-layanan-6 | I'd like to transfer money to this account. | aid laik tu trens-FER MA-ni tu dhis e-KAUNT.
+fr-layanan-7 | Which counter handles passports? | wic KAUN-ter HÉN-delz PÉS-ports?
+fr-layanan-8 | I need two copies. | ai niid tuu KA-piz.
+fr-pergaulan-1 | We've been friends since high school. | wiiv bin fréndz sins hai skuul.
+fr-pergaulan-2 | Let's hang out at a café this afternoon. | léts héng aut et e ké-FÉI dhis éf-ter-NUUN.
+fr-pergaulan-3 | I'll pick you up at seven, okay? | ail pik yu ap et SÉ-ven, ou-KÉI?
+fr-pergaulan-4 | Sorry, I have to cancel our plans. | SA-ri, ai hév tu KÉN-sel aur plénz.
+fr-pergaulan-5 | She's a really friendly person. | syiiz e RII-li FRÉND-li PER-sen.
+fr-pergaulan-6 | Happy birthday! Here's a little gift for you. | HÉ-pi BERTH-déi! hirz e LI-tel gift for yu.
+fr-pergaulan-7 | Let me know when you get there. | lét mi nou wén yu gét dhér.
+fr-pergaulan-8 | We celebrated her graduation together. | wii SÉ-le-bréi-tid her gré-ju-ÉI-syen te-GÉ-dher.
+fr-masalah-1 | I left my phone in the taxi. | ai léft mai foun in dhe TÉK-si.
+fr-masalah-2 | The battery dies quickly. | dhe BÉ-te-ri daiz KWIK-li.
+fr-masalah-3 | I'd like to return this item. | aid laik tu ri-TERN dhis AI-tem.
+fr-masalah-4 | My order hasn't arrived yet. | mai OR-der HÉ-zent e-RAIVD yét.
+fr-masalah-5 | I'm lost. Where am I? | aim lost. wér ém ai?
+fr-masalah-6 | It's okay, I forgive you. | its ou-KÉI, ai fer-GIV yu.
+fr-masalah-7 | Could you replace it with a new one? | kud yu ri-PLÉIS it widh e nuu wan?
+fr-masalah-8 | The problem is solved. Thank you for your help. | dhe PRA-blem iz salvd. théngk yu for yor hélp.
+
+dl-rumah-1 | Please come in. This is the living room. | pliiz kam in. dhis iz dhe LI-ving ruum.
+dl-rumah-2 | Wow, it's pretty spacious. How many bedrooms are there? | wau, its PRI-ti SPÉI-syes. hau MÉ-ni BÉD-ruumz ar dhér?
+dl-rumah-3 | There are two bedrooms and one bathroom. | dhér ar tuu BÉD-ruumz end wan BÉTH-ruum.
+dl-rumah-4 | How much is the rent per month? | hau mac iz dhe rént per manth?
+dl-rumah-5 | It's twelve hundred dollars a month, water included. | its twélv HAN-dred DA-lerz e manth, WO-ter in-KLUU-did. | Seribu dua ratus dolar sebulan, sudah termasuk air.
+dl-rumah-6 | What about electricity? | wat e-BAUT i-lék-TRI-se-ti?
+dl-rumah-7 | You pay for electricity yourself. The fridge and washing machine are already here. | yu péi for i-lék-TRI-se-ti yor-SÉLF. dhe frij end WA-sying me-SYIIN ar ol-RÉ-di hir.
+dl-rumah-8 | If something breaks, who fixes it? | if SAM-thing bréiks, huu FIK-siz it?
+dl-rumah-9 | I do. Just give me a call anytime. | ai duu. jast giv mi e kol É-ni-taim.
+dl-rumah-10 | Okay, I'd like to rent this apartment. | ou-KÉI, aid laik tu rént dhis e-PART-ment.
+dl-pendidikan-1 | Good afternoon. How can I help you? | gud éf-ter-NUUN. hau ken ai hélp yu?
+dl-pendidikan-2 | I'd like to sign up for a beginner language course. | aid laik tu sain ap for e bi-GI-ner LÉNG-gwij kors.
+dl-pendidikan-3 | Sure. Would you like a morning class or an evening class? | syur. wud yu laik e MOR-ning klés or en IIV-ning klés?
+dl-pendidikan-4 | An evening class, because I'm at college during the day. | en IIV-ning klés, bi-KOZ aim et KA-lij DUR-ing dhe déi.
+dl-pendidikan-5 | Evening classes start at seven, twice a week. | IIV-ning KLÉ-siz start et SÉ-ven, twais e wiik.
+dl-pendidikan-6 | How long is one semester? | hau long iz wan se-MÉS-ter?
+dl-pendidikan-7 | Four months. There's an exam at the end of the semester. | for manths. dhérz en ig-ZÉM et dhi énd ev dhe se-MÉS-ter.
+dl-pendidikan-8 | What happens if I fail the exam? | wat HÉ-penz if ai féil dhi ig-ZÉM?
+dl-pendidikan-9 | You can repeat the course next semester. | yu ken ri-PIIT dhe kors nékst se-MÉS-ter.
+dl-pendidikan-10 | Okay. I'll fill out the registration form now. | ou-KÉI. ail fil aut dhe ré-jis-TRÉI-syen form nau.
+dl-layanan-1 | Good morning. Please have a seat. | gud MOR-ning. pliiz hév e siit.
+dl-layanan-2 | Good morning. I'd like to open a savings account. | gud MOR-ning. aid laik tu OU-pen e SÉI-vingz e-KAUNT.
+dl-layanan-3 | May I see your ID? | méi ai sii yor ai-DII?
+dl-layanan-4 | Here's my passport. My ID card is still being processed. | hirz mai PÉS-port. mai ai-DII kard iz stil BII-ing PRA-sést.
+dl-layanan-5 | That's fine. Please fill out this form first. | dhéts fain. pliiz fil aut dhis form ferst.
+dl-layanan-6 | Are there any account fees? | ar dhér É-ni e-KAUNT fiiz?
+dl-layanan-7 | Yes, a small monthly fee. The minimum opening deposit is twenty-five dollars. | yés, e smol MANTH-li fii. dhe MI-ni-mem OU-pe-ning di-PA-zit iz TWÉN-ti-faiv DA-lerz. | Ada, sedikit setiap bulan. Setoran pertama minimal dua puluh lima dolar.
+dl-layanan-8 | Okay. When will my ATM card be ready? | ou-KÉI. wén wil mai éi-tii-ÉM kard bi RÉ-di?
+dl-layanan-9 | You'll get it today. Please sign here. | yuul gét it te-DÉI. pliiz sain hir.
+dl-layanan-10 | Thank you so much for your help. | théngk yu sou mac for yor hélp.
+dl-pergaulan-1 | Hey! Long time no see. How've you been? | héi! long taim nou sii. hauv yu bin?
+dl-pergaulan-2 | Good! Oh, by the way, this Saturday is my birthday. | gud! ou, bai dhe wéi, dhis SÉ-ter-déi iz mai BERTH-déi.
+dl-pergaulan-3 | Oh, happy birthday! Are you doing anything? | ou, HÉ-pi BERTH-déi! ar yu DUU-ing É-ni-thing?
+dl-pergaulan-4 | I'm having a little party at my place. Want to come? | aim HÉ-ving e LI-tel PAR-ti et mai pléis. want tu kam?
+dl-pergaulan-5 | I'd love to, but I'm working Saturday afternoon. | aid lav tu, bat aim WER-king SÉ-ter-déi éf-ter-NUUN.
+dl-pergaulan-6 | No worries, the party starts at seven in the evening. | nou WER-iz, dhe PAR-ti starts et SÉ-ven in dhi IIV-ning.
+dl-pergaulan-7 | Then I can make it. Should I bring anything? | dhén ai ken méik it. syud ai bring É-ni-thing?
+dl-pergaulan-8 | No need, just come. | nou niid, jast kam.
+dl-pergaulan-9 | Okay! Send me the address later. | ou-KÉI! sénd mi dhi É-drés LÉI-ter.
+dl-pergaulan-10 | Will do, I'll text it to you. | wil duu, ail tékst it tu yu.
+dl-masalah-1 | Good afternoon. How can I help you? | gud éf-ter-NUUN. hau ken ai hélp yu?
+dl-masalah-2 | I bought this fan yesterday, but it won't turn on. | ai bot dhis fén YÉS-ter-déi, bat it wount tern an.
+dl-masalah-3 | Sorry for the inconvenience. May I see your receipt? | SA-ri for dhi in-ken-VII-nyens. méi ai sii yor ri-SIIT?
+dl-masalah-4 | Here's the receipt. I already tried it in two outlets. | hirz dhe ri-SIIT. ai ol-RÉ-di traid it in tuu AUT-léts.
+dl-masalah-5 | All right, let me check it first. | ol rait, lét mi cék it ferst.
+dl-masalah-6 | If possible, I'd like to exchange it for a new one. | if PA-se-bel, aid laik tu iks-CÉINJ it for e nuu wan.
+dl-masalah-7 | It's definitely broken. We'll replace it with a new one. | its DÉ-fe-nit-li BROU-ken. wiil ri-PLÉIS it widh e nuu wan.
+dl-masalah-8 | Thank you. Is it still under warranty? | théngk yu. iz it stil AN-der WO-ren-ti?
+dl-masalah-9 | Yes, it has a one-year warranty. Again, we're very sorry. | yés, it héz e wan-YIR WO-ren-ti. e-GÉN, wir VÉ-ri SA-ri.
+dl-masalah-10 | That's okay. Problem solved. | dhéts ou-KÉI. PRA-blem salvd.
 `;

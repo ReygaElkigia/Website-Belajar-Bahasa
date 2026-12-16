@@ -390,6 +390,47 @@ export const conceptPictures: Record<string, string> = {
   lulus: "🎓",
   sejarah: "🏺",
 
+  // Rumah dan tempat tinggal (B1)
+  apartemen: "🏢",
+  dapur: "🍳",
+  kunci: "🔑",
+  lampu: "💡",
+  kasur: "🛏️",
+  listrik: "⚡",
+  lemari: "🗄️",
+  menyapu: "🧹",
+
+  // Sekolah dan kuliah (B1)
+  kelas: "🏫",
+  ujian: "📝",
+  kampus: "🏛️",
+  mahasiswa: "🧑‍🎓",
+  kamus: "📖",
+  ijazah: "📜",
+  mencatat: "✍️",
+
+  // Layanan umum (B1)
+  rekening: "🏦",
+  kartuidentitas: "🪪",
+  formulir: "📋",
+  paket: "📦",
+  uangtunai: "💵",
+
+  // Teman dan pergaulan (B1)
+  pesta: "🎉",
+  ultah: "🎂",
+  hadiah: "🎁",
+  mengobrol: "💬",
+  bertengkar: "😠",
+  ramah: "😊",
+
+  // Masalah sehari-hari (B1)
+  ponsel: "📱",
+  struk: "🧾",
+  mencari: "🔍",
+  tersesat: "🧭",
+  memintamaaf: "🙇",
+
   // Karier dan dunia kerja (B2)
   wawancara: "🤝",
   gaji: "💰",

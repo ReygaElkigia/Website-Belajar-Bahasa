@@ -1009,6 +1009,161 @@ mitos | मिथक | mithak | juga: पौराणिक कथा
 perbandingan | तुलना | tulnā | dalam majas: उपमा
 mengibaratkan | उपमा देना | upmā denā | pola: ... की तुलना ... से करना
 melambangkan | प्रतीक होना | pratīk honā | pola: ... का प्रतीक है
+# ---------- B1: rumah
+apartemen | फ़्लैट | flaiṭ | juga: अपार्टमेंट (apārṭmeṇṭ)
+kos | पीजी | pījī | paying guest, kamar sewa dengan makan; kamar sewaan: किराए का कमरा
+uangsewa | किराया | kirāyā
+pemilikrumah | मकान मालिक | makān mālik
+tetangga | पड़ोसी | paṛosī | perempuan: पड़ोसन (paṛosan)
+ruangtamu | बैठक | baiṭhak | sehari-hari: ड्रॉइंग रूम (ḍrôiṅg rūm)
+kamarmandi | बाथरूम | bāthrūm | formal: स्नानघर (snānghar)
+dapur | रसोई | rasoī | juga: किचन (kichan)
+kamartidur | बेडरूम | beḍrūm | formal: शयनकक्ष (shayankakṣ)
+jendela | खिड़की | khiṛkī
+tangga | सीढ़ी | sīṛhī | jamak: सीढ़ियाँ (sīṛhiyāṃ)
+atap | छत | chhat
+kunci | चाबी | chābī | gembok: ताला (tālā)
+lampu | बत्ती | battī | juga: लाइट (lāiṭ)
+kulkas | फ़्रिज | frij
+mesincuci | वॉशिंग मशीन | vôshiṅg mashīn
+lemari | अलमारी | almārī
+kasur | गद्दा | gaddā
+meja | मेज़ | mez | juga: टेबल (ṭebal)
+listrik | बिजली | bijlī
+perabot | फ़र्नीचर | farnīchar
+menyewa | किराए पर लेना | kirāe par lenā | menyewakan: किराए पर देना
+memperbaiki | ठीक करना | ṭhīk karnā | formal: मरम्मत करना (marammat karnā)
+merapikan | समेटना | sameṭnā | juga: ठीक से रखना
+menyapu | झाड़ू लगाना | jhāṛū lagānā
+luas | बड़ा | baṛā | lapang: खुला (khulā)
+sempit | तंग | taṅg | juga: छोटा (chhoṭā)
+nyaman | आरामदायक | ārāmdāyak
+berisik | शोर भरा | shor bharā | pola: यहाँ बहुत शोर है = di sini berisik sekali
+rusak | ख़राब | kharāb | pecah: टूटा हुआ (ṭūṭā huā)
+# ---------- B1: pendidikan
+jurusan | मुख्य विषय | mukhya viṣay | departemen: विभाग (vibhāg)
+matapelajaran | विषय | viṣay | juga: सब्जेक्ट (sabjekṭ)
+kelas | कक्षा | kakṣā | sehari-hari: क्लास (klās)
+tugas | होमवर्क | homvark | formal: गृहकार्य (gṛhakārya)
+ujian | परीक्षा | parīkṣā | sehari-hari: एग्ज़ाम (egzām)
+nilaiujian | अंक | aṅk | sehari-hari: नंबर (nambar)
+kampus | कैंपस | kaimpas | formal: परिसर (parisar)
+mahasiswa | कॉलेज छात्र | kôlej chhātra | perempuan: कॉलेज छात्रा (kôlej chhātrā)
+kepalasekolah | प्रधानाचार्य | pradhānāchārya | sehari-hari: प्रिंसिपल (prinsipal)
+seragam | वर्दी | vardī | seragam sekolah: स्कूल ड्रेस (skūl ḍres)
+kursus | कोर्स | kors
+pendaftaran | रजिस्ट्रेशन | rajisṭreshan | formal: पंजीकरण (panjīkaraṇ); masuk sekolah: दाख़िला (dākhilā)
+ijazah | प्रमाणपत्र | pramāṇpatra | gelar sarjana: डिग्री (ḍigrī)
+semester | सेमेस्टर | semesṭar
+kamus | शब्दकोश | shabdkosh | juga: डिक्शनरी (ḍikshanrī)
+bukucatatan | कॉपी | kôpī | juga: नोटबुक (noṭbuk)
+papantulis | ब्लैकबोर्ड | blaikborḍ | singkat: बोर्ड (borḍ)
+temansekelas | सहपाठी | sahpāṭhī | sehari-hari: क्लास का दोस्त
+asrama | छात्रावास | chhātrāvās | sehari-hari: हॉस्टल (hôsṭal)
+pelajaran | पाठ | pāṭh | juga: सबक़ (sabaq)
+mendaftar | दाख़िला लेना | dākhilā lenā | mendaftar lewat formulir: रजिस्टर करना
+menghafal | याद करना | yād karnā | menghafal mati: रटना (raṭnā)
+mengulang | दोहराना | dohrānā
+mengerjakan | करना | karnā | mengerjakan PR: होमवर्क करना
+menyontek | नक़ल करना | naqal karnā | pola: परीक्षा में नक़ल करना
+gagal | फ़ेल होना | fel honā | formal: अनुत्तीर्ण होना; gagal umum: असफल होना
+mencatat | नोट करना | noṭ karnā | juga: लिख लेना
+menjelaskan | समझाना | samjhānā
+sulit | मुश्किल | mushkil | juga: कठिन (kaṭhin)
+mudah | आसान | āsān | juga: सरल (saral)
+# ---------- B1: layanan
+rekening | खाता | khātā | rekening bank: बैंक खाता
+kartuidentitas | पहचान पत्र | pahchān patra | KTP India: आधार कार्ड (ādhār kārḍ)
+formulir | फ़ॉर्म | fôrm | formal: प्रपत्र (prapatra)
+tandatangan | हस्ताक्षर | hastākṣar | sehari-hari: साइन (sāin)
+antrean | लाइन | lāin | formal: क़तार (qatār)
+loket | काउंटर | kāunṭar | juga: खिड़की (khiṛkī)
+petugas | कर्मचारी | karmachārī | pejabat: अधिकारी (adhikārī)
+dokumen | दस्तावेज़ | dastāvez | sehari-hari: काग़ज़ात (kāghazāt)
+fotokopi | फ़ोटोकॉपी | foṭokôpī | juga: ज़ेरॉक्स (zerôks)
+prangko | डाक टिकट | ḍāk ṭikaṭ
+amplop | लिफ़ाफ़ा | lifāfā
+paket | पार्सल | pārsal
+biaya | शुल्क | shulk | sehari-hari: फ़ीस (fīs)
+atm | एटीएम | eṭīem
+uangtunai | नक़द | naqad | sehari-hari: कैश (kaish)
+kantorimigrasi | आप्रवासन कार्यालय | āpravāsan kāryālay | kantor urusan orang asing: विदेशी पंजीकरण कार्यालय
+kantorpolisi | पुलिस स्टेशन | pulis sṭeshan | juga: थाना (thānā)
+janjitemu | अपॉइंटमेंट | apôiṇṭmeṇṭ | formal: मिलने का समय
+suratketerangan | प्रमाणपत्र | pramāṇpatra | juga: सर्टिफ़िकेट (sarṭifikeṭ)
+stempel | मुहर | muhar | juga: स्टैंप (sṭaimp)
+mengisi | भरना | bharnā | mengisi formulir: फ़ॉर्म भरना
+mengantre | लाइन में लगना | lāin meṃ lagnā
+menyetor | जमा करना | jamā karnā
+menariktunai | पैसे निकालना | paise nikālnā
+mentransfer | ट्रांसफ़र करना | ṭrānsfar karnā | kirim uang: पैसे भेजना
+mencetak | प्रिंट करना | prinṭ karnā | formal: छापना (chhāpnā)
+melapor | रिपोर्ट करना | riporṭ karnā | lapor ke polisi: शिकायत दर्ज करना
+menunjukkan | दिखाना | dikhānā
+berlaku | मान्य | mānya | juga: वैध (vaidh)
+kedaluwarsa | समाप्त | samāpt | pola: ... की अवधि समाप्त हो गई; sehari-hari: एक्सपायर
+# ---------- B1: pergaulan
+sahabat | पक्का दोस्त | pakkā dost | juga: जिगरी दोस्त (jigrī dost)
+kenalanw | जान-पहचान वाला | jān-pahchān vālā | perempuan: जान-पहचान वाली
+pesta | पार्टी | pārṭī
+ultah | जन्मदिन | janmadin | sehari-hari: बर्थडे (barthḍe)
+hadiah | तोहफ़ा | tohfā | juga: उपहार (uphār)
+janji | वादा | vādā | janji bertemu: मिलने का प्लान
+acara | कार्यक्रम | kāryakram | sehari-hari: फ़ंक्शन (faṅkshan)
+rahasia | राज़ | rāz | formal: रहस्य (rahasya)
+gosip | गपशप | gapshap | juga: अफ़वाह (afvāh), kabar burung
+hubungan | रिश्ता | rishtā | formal: संबंध (sambandh)
+pacar | बॉयफ़्रेंड | bôyfreṇḍ | perempuan: गर्लफ़्रेंड (garlfreṇḍ)
+reuni | रीयूनियन | rīyūniyan | formal: पुनर्मिलन (punarmilan)
+obrolan | बातचीत | bātchīt | santai: गपशप (gapshap)
+mengundang | बुलाना | bulānā | formal: आमंत्रित करना (āmantrit karnā)
+menolak | मना करना | manā karnā | formal: अस्वीकार करना
+menerima | स्वीकार करना | svīkār karnā | menerima barang: लेना
+membatalkan | रद्द करना | radd karnā | sehari-hari: कैंसिल करना
+menunda | टालना | ṭālnā | formal: स्थगित करना
+menjemput | लेने आना | lene ānā | pola: मैं तुम्हें लेने आऊँगा = saya jemput kamu
+mentraktir | ट्रीट देना | ṭrīṭ denā | pola: इस बार मेरी तरफ़ से = kali ini saya yang traktir
+mengobrol | बातें करना | bāteṃ karnā | santai: गपशप करना
+berkenalan | जान-पहचान करना | jān-pahchān karnā | memperkenalkan: परिचय कराना (parichay karānā)
+merayakan | मनाना | manānā | merayakan ulang tahun: जन्मदिन मनाना
+bertengkar | झगड़ा करना | jhagṛā karnā | juga: लड़ना (laṛnā)
+berbaikan | सुलह करना | sulah karnā
+menghubungi | संपर्क करना | sampark karnā | lewat telepon: फ़ोन करना
+menepati | निभाना | nibhānā | menepati janji: वादा निभाना
+nongkrong | साथ में वक़्त बिताना | sāth meṃ vaqt bitānā | santai: घूमना-फिरना (ghūmnā-phirnā)
+ramah | मिलनसार | milansār | juga: दोस्ताना (dostānā)
+sibuk | व्यस्त | vyast | sehari-hari: बिज़ी (bizī)
+# ---------- B1: masalah
+masalahw | समस्या | samasyā | sehari-hari: दिक़्क़त (diqqat)
+kerusakan | ख़राबी | kharābī | kerugian: नुक़सान (nuqsān)
+kesalahan | ग़लती | ghaltī
+dompet | बटुआ | baṭuā | juga: पर्स (pars)
+ponsel | मोबाइल | mobāil | juga: फ़ोन (fon)
+baterai | बैटरी | baiṭrī
+tagihan | बिल | bil
+struk | रसीद | rasīd
+manajer | मैनेजर | mainejar | formal: प्रबंधक (prabandhak)
+pesanan | ऑर्डर | ôrḍar
+layananpelanggan | ग्राहक सेवा | grāhak sevā | sehari-hari: कस्टमर केयर (kasṭamar keyar)
+kecelakaan | दुर्घटना | durghaṭnā | sehari-hari: एक्सीडेंट (eksīḍeṇṭ)
+pengganti | बदले का सामान | badle kā sāmān | pola: इसके बदले नया दीजिए = tolong ganti dengan yang baru
+solusi | हल | hal | formal: समाधान (samādhān)
+mengeluh | शिकायत करना | shikāyat karnā
+mengganti | बदलना | badalnā
+mencari | ढूँढना | ḍhūṃḍhnā
+menemukan | ढूँढ लेना | ḍhūṃḍh lenā | pola: मुझे चाबी मिल गई = saya menemukan kunci
+kehilangan | खोना | khonā | pola: मेरा बटुआ खो गया = dompetku hilang
+memeriksa | जाँचना | jāṃchnā | juga: चेक करना (chek karnā)
+memintamaaf | माफ़ी माँगना | māfī māṃgnā
+memaafkan | माफ़ करना | māf karnā
+mengembalikan | वापस करना | vāpas karnā | juga: लौटाना (lauṭānā)
+menyelesaikan | सुलझाना | suljhānā | menyelesaikan masalah; menyelesaikan kerja: पूरा करना
+jatuh | गिरना | girnā
+ketinggalan | छूट जाना | chhūṭ jānā | pola: मेरा फ़ोन टैक्सी में छूट गया
+tersesat | रास्ता भटकना | rāstā bhaṭaknā
+kotor | गंदा | gandā
+salah | ग़लत | ghalat
+kesal | परेशान | pareshān | juga: चिढ़ा हुआ (chiṛhā huā)
 `,
   phrases: `
 s1 | आप कैसे हैं? | āp kaise haiṃ?
@@ -1134,6 +1289,26 @@ pm1 | हमारे ग्राहक हमारी सबसे बड़�
 pm2 | इस महीने बिक्री दस प्रतिशत बढ़ी है। | is mahīne bikrī das pratiśat baṛhī hai.
 pm3 | हम अगले साल एक नया उत्पाद लॉन्च करेंगे। | ham agle sāl ek nayā utpād lŏnc kareṃge.
 pm4 | बिल ईमेल से भेजा जाएगा। | bil īmel se bhejā jāegā.
+rm1 | मैं ऑफ़िस के पास एक फ़्लैट ढूँढ रहा हूँ। | maiṃ ôfis ke pās ek flaiṭ ḍhūṃḍh rahā hūṃ. | penutur perempuan: रही (rahī)
+rm2 | महीने का किराया कितना है? | mahīne kā kirāyā kitnā hai?
+rm3 | बाथरूम का नल टपक रहा है। | bāthrūm kā nal ṭapak rahā hai.
+rm4 | क्या बिजली और पानी किराए में शामिल हैं? | kyā bijlī aur pānī kirāe meṃ shāmil haiṃ?
+pd1 | मैं इंजीनियरिंग पढ़ रहा हूँ। | maiṃ injīniyariṅg paṛh rahā hūṃ. | penutur perempuan: रही (rahī)
+pd2 | होमवर्क जमा करने की आख़िरी तारीख़ कब है? | homvark jamā karne kī ākhirī tārīkh kab hai?
+pd3 | मुझे अगले हफ़्ते की परीक्षा के लिए पढ़ना है। | mujhe agle hafte kī parīkṣā ke lie paṛhnā hai.
+pd4 | मैं भाषा के कोर्स में दाख़िला लेना चाहता हूँ। | maiṃ bhāshā ke kors meṃ dākhilā lenā chāhtā hūṃ. | penutur perempuan: चाहती (chāhtī)
+ly1 | मैं खाता खुलवाना चाहता हूँ। | maiṃ khātā khulvānā chāhtā hūṃ. | penutur perempuan: चाहती (chāhtī)
+ly2 | यह फ़ॉर्म कहाँ भरना है? | yah fôrm kahāṃ bharnā hai?
+ly3 | मैं यह पार्सल जकार्ता भेजना चाहता हूँ। | maiṃ yah pārsal Jakārtā bhejnā chāhtā hūṃ. | penutur perempuan: चाहती (chāhtī)
+ly4 | मुझे कौन-कौन से दस्तावेज़ लाने होंगे? | mujhe kaun-kaun se dastāvez lāne hoṃge?
+pg1 | मेरी बर्थडे पार्टी में आओगे? | merī barthḍe pārṭī meṃ āoge? | kepada perempuan: आओगी (āogī)
+pg2 | माफ़ करना, शनिवार को मैं नहीं आ पाऊँगा। | māf karnā, shanivār ko maiṃ nahīṃ ā pāūṃgā. | penutur perempuan: पाऊँगी (pāūṃgī)
+pg3 | अगले हफ़्ते मिलें तो कैसा रहेगा? | agle hafte mileṃ to kaisā rahegā?
+pg4 | इस बार मेरी तरफ़ से। | is bār merī taraf se.
+ms1 | ट्रेन में मेरा बटुआ खो गया। | ṭren meṃ merā baṭuā kho gayā.
+ms2 | मैंने जो सामान ख़रीदा, वह ख़राब निकला। | maiṃne jo sāmān kharīdā, vah kharāb niklā.
+ms3 | माफ़ कीजिए, लगता है इस बिल में कोई ग़लती है। | māf kījiye, lagtā hai is bil meṃ koī ghaltī hai.
+ms4 | क्या आप मेरी मदद कर सकते हैं? | kyā āp merī madad kar sakte haiṃ?
 `,
   alphabet: {
     title: "Aksara Dewanagari",

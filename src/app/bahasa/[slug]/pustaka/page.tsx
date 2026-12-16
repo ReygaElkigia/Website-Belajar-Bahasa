@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
-import { BookOpenText, Briefcase, Brush, Clapperboard, Compass, MessageSquareQuote, PenLine, Puzzle, Target, Type } from "lucide-react";
+import { BookA, BookOpenText, Briefcase, Brush, Clapperboard, Compass, MessageSquareQuote, PenLine, Puzzle, Target, Type } from "lucide-react";
 import { getLanguage, languages } from "@/data";
 import { mediaFor } from "@/data/media";
 import { writingPracticeFor } from "@/data/writingPractice";
 import { workPracticeFor } from "@/data/workPractice";
+import { hasWordlist } from "@/data/wordlists/meta";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
 export const dynamicParams = false;
@@ -49,6 +50,9 @@ export default async function LibraryPage({ params }: { params: Promise<{ slug: 
     {
       title: "Rujukan",
       items: [
+        ...(hasWordlist(l.slug)
+          ? [{ href: `${base}kosakata/`, title: "Kosakata per tingkat", about: "Daftar kata tiap tingkat ujian dengan suara, tanda hafal, dan kuis.", icon: BookA }]
+          : []),
         { href: `${base}tata-bahasa/`, title: "Tata bahasa", about: "Semua topik dari A1 sampai C2 beserta latihannya.", icon: Puzzle },
         { href: `${base}bacaan/`, title: "Bacaan bertingkat", about: "Cerita dan dialog bersuara dengan soal pemahaman.", icon: BookOpenText },
         { href: `${base}kalimat/`, title: "Kalimat nyata", about: "Kalimat asli dengan terjemahan untuk latihan menyusun dan mendengar.", icon: MessageSquareQuote },

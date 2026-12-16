@@ -977,6 +977,161 @@ mitos | el mito
 perbandingan | la comparación
 mengibaratkan | comparar | | comparar … con … = mengibaratkan … dengan …
 melambangkan | simbolizar
+# ---------- B1: rumah
+apartemen | el piso | | Amerika Latin: el departamento, el apartamento
+kos | la habitación de alquiler | | rumah yang ditinggali bersama: el piso compartido
+uangsewa | el alquiler | | Amerika Latin: la renta
+pemilikrumah | el casero | | perempuan: la casera; resmi: el propietario
+tetangga | el vecino | | perempuan: la vecina
+ruangtamu | el salón | | juga: la sala de estar
+kamarmandi | el cuarto de baño | | singkat: el baño
+dapur | la cocina
+kamartidur | el dormitorio | | juga: la habitación
+jendela | la ventana
+tangga | la escalera
+atap | el tejado | | juga: el techo
+kunci | la llave | | lubang kunci, gembok: la cerradura
+lampu | la luz | | lampu meja: la lámpara; bola lampu: la bombilla
+kulkas | la nevera | | juga: el frigorífico; Amerika Latin: el refrigerador
+mesincuci | la lavadora
+lemari | el armario
+kasur | el colchón
+meja | la mesa | | meja tulis: el escritorio
+listrik | la electricidad | | santai: la luz (la factura de la luz = tagihan listrik)
+perabot | los muebles | | satu perabot: el mueble
+menyewa | alquilar | | Amerika Latin juga: rentar
+memperbaiki | arreglar | | juga: reparar
+merapikan | ordenar | | juga: recoger
+menyapu | barrer
+luas | amplio | | juga: espacioso
+sempit | estrecho | | ruangan kecil: pequeño
+nyaman | cómodo | | suasana nyaman: acogedor
+berisik | ruidoso
+rusak | roto | | mesin rusak: estropeado; Está roto. = Rusak.
+# ---------- B1: pendidikan
+jurusan | la carrera | | Estudio Derecho. = Saya kuliah jurusan hukum.
+matapelajaran | la asignatura | | Amerika Latin: la materia
+kelas | la clase | | ruang kelas: el aula
+tugas | los deberes | | Amerika Latin: la tarea; tugas kuliah: el trabajo
+ujian | el examen
+nilaiujian | la nota | | Amerika Latin: la calificación
+kampus | el campus
+mahasiswa | el estudiante universitario | | perempuan: la estudiante universitaria; singkat: el universitario
+kepalasekolah | el director | | perempuan: la directora
+seragam | el uniforme
+kursus | el curso
+pendaftaran | la inscripción | | di universitas: la matrícula
+ijazah | el título | | juga: el diploma
+semester | el semestre | | universitas di Spanyol juga: el cuatrimestre
+kamus | el diccionario
+bukucatatan | el cuaderno | | catatan pelajaran: los apuntes
+papantulis | la pizarra | | Amerika Latin: el pizarrón
+temansekelas | el compañero de clase | | perempuan: la compañera de clase
+asrama | la residencia de estudiantes | | juga: el colegio mayor
+pelajaran | la lección
+mendaftar | inscribirse | | di universitas: matricularse
+menghafal | memorizar | | juga: aprender de memoria
+mengulang | repasar | | mengulang kelas: repetir curso
+mengerjakan | hacer | | hacer los deberes = mengerjakan PR
+menyontek | copiar | | copiar en el examen = menyontek saat ujian
+gagal | suspender | | gagal ujian; umum: fracasar; Amerika Latin: reprobar
+mencatat | tomar apuntes | | juga: apuntar
+menjelaskan | explicar
+sulit | difícil
+mudah | fácil
+# ---------- B1: layanan
+rekening | la cuenta | | rekening bank: la cuenta bancaria
+kartuidentitas | el documento de identidad | | KTP Spanyol: el DNI
+formulir | el formulario | | juga: el impreso
+tandatangan | la firma
+antrean | la cola | | Amerika Latin: la fila
+loket | la ventanilla
+petugas | el empleado | | perempuan: la empleada; pegawai negeri: el funcionario
+dokumen | el documento
+fotokopi | la fotocopia
+prangko | el sello | | Amerika Latin: la estampilla
+amplop | el sobre
+paket | el paquete
+biaya | el coste | | Amerika Latin: el costo; biaya bank: la comisión
+atm | el cajero automático | | singkat: el cajero
+uangtunai | el dinero en efectivo | | singkat: el efectivo
+kantorimigrasi | la oficina de inmigración | | izin tinggal di Spanyol: la oficina de extranjería
+kantorpolisi | la comisaría | | Amerika Latin: la estación de policía
+janjitemu | la cita | | pedir cita = membuat janji temu
+suratketerangan | el certificado
+stempel | el sello | | sello juga berarti prangko
+mengisi | rellenar | | Amerika Latin: llenar
+mengantre | hacer cola | | Amerika Latin: hacer fila
+menyetor | ingresar | | Amerika Latin: depositar
+menariktunai | sacar dinero | | resmi: retirar efectivo
+mentransfer | hacer una transferencia | | juga: transferir
+mencetak | imprimir
+melapor | denunciar | | melapor ke polisi; melapor diri: presentarse
+menunjukkan | mostrar | | juga: enseñar
+berlaku | válido | | juga: vigente
+kedaluwarsa | caducado | | Amerika Latin: vencido
+# ---------- B1: pergaulan
+sahabat | el mejor amigo | | perempuan: la mejor amiga; juga: el amigo íntimo
+kenalanw | el conocido | | perempuan: la conocida
+pesta | la fiesta
+ultah | el cumpleaños
+hadiah | el regalo
+janji | la promesa | | janji bertemu: el plan, la cita
+acara | el evento | | santai: el plan
+rahasia | el secreto
+gosip | el cotilleo | | Amerika Latin: el chisme
+hubungan | la relación
+pacar | el novio | | perempuan: la novia
+reuni | el reencuentro | | reuni alumni: la reunión de antiguos alumnos
+obrolan | la charla | | juga: la conversación
+mengundang | invitar
+menolak | rechazar
+menerima | aceptar | | menerima barang: recibir
+membatalkan | cancelar
+menunda | aplazar | | juga: posponer
+menjemput | recoger | | Te recojo a las siete. = Saya jemput kamu jam tujuh.
+mentraktir | invitar | | Invito yo. = Saya yang traktir.
+mengobrol | charlar | | Amerika Latin: platicar
+berkenalan | conocerse | | conocer a alguien = berkenalan dengan seseorang
+merayakan | celebrar
+bertengkar | discutir | | juga: pelearse
+berbaikan | hacer las paces | | juga: reconciliarse
+menghubungi | contactar | | juga: ponerse en contacto con
+menepati | cumplir | | cumplir una promesa = menepati janji
+nongkrong | pasar el rato | | janjian nongkrong: quedar con amigos
+ramah | amable | | menyenangkan: simpático
+sibuk | ocupado
+# ---------- B1: masalah
+masalahw | el problema | | maskulin walau berakhiran -a
+kerusakan | la avería | | kerusakan fisik: el daño; Amerika Latin: la falla
+kesalahan | el error | | juga: la equivocación
+dompet | la cartera | | Amerika Latin: la billetera
+ponsel | el móvil | | Amerika Latin: el celular
+baterai | la batería | | baterai kecil (AA): la pila
+tagihan | la factura | | di restoran: la cuenta
+struk | el tique | | juga: el ticket, el recibo
+manajer | el encargado | | perempuan: la encargada; manajer perusahaan: el gerente
+pesanan | el pedido
+layananpelanggan | el servicio de atención al cliente | | singkat: atención al cliente
+kecelakaan | el accidente
+pengganti | el reemplazo | | menukar barang: el cambio
+solusi | la solución
+mengeluh | quejarse | | mengajukan keluhan resmi: poner una reclamación
+mengganti | cambiar | | juga: reemplazar
+mencari | buscar
+menemukan | encontrar
+kehilangan | perder
+memeriksa | revisar | | juga: comprobar
+memintamaaf | pedir perdón | | juga: disculparse
+memaafkan | perdonar
+mengembalikan | devolver
+menyelesaikan | resolver | | menyelesaikan pekerjaan: terminar
+jatuh | caerse | | Me he caído. = Saya jatuh.
+ketinggalan | olvidarse | | Me dejé el móvil en el taxi. = Ponsel saya ketinggalan di taksi.
+tersesat | perderse | | Me he perdido. = Saya tersesat.
+kotor | sucio
+salah | equivocado | | jawaban salah: incorrecto; Estás equivocado. = Kamu salah.
+kesal | molesto | | juga: enfadado
 `,
   phrases: `
 s1 | ¿Cómo estás?
@@ -1102,6 +1257,26 @@ pm1 | Nuestros clientes son nuestra máxima prioridad.
 pm2 | Las ventas han subido un diez por ciento este mes.
 pm3 | Lanzaremos un nuevo producto el año que viene.
 pm4 | La factura se enviará por correo electrónico.
+rm1 | Estoy buscando un piso cerca de la oficina.
+rm2 | ¿Cuánto es el alquiler al mes?
+rm3 | El grifo del baño gotea.
+rm4 | ¿Están incluidas la luz y el agua?
+pd1 | Estudio Ingeniería.
+pd2 | ¿Cuándo es la fecha de entrega del trabajo?
+pd3 | Tengo que estudiar para el examen de la semana que viene.
+pd4 | Quiero inscribirme en un curso de idiomas.
+ly1 | Quisiera abrir una cuenta.
+ly2 | ¿Dónde se rellena este formulario?
+ly3 | Quiero enviar este paquete a Yakarta.
+ly4 | ¿Qué documentos tengo que traer?
+pg1 | ¿Quieres venir a mi fiesta de cumpleaños?
+pg2 | Lo siento, el sábado no puedo.
+pg3 | ¿Qué te parece si quedamos la semana que viene?
+pg4 | Esta vez invito yo.
+ms1 | He perdido la cartera en el tren.
+ms2 | Lo que compré está roto.
+ms3 | Perdone, creo que hay un error en esta factura.
+ms4 | ¿Me podría ayudar, por favor?
 `,
   alphabet: {
     title: "Alfabet dan bunyi",

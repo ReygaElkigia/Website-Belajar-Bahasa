@@ -977,6 +977,161 @@ mitos | 神话 | shénhuà | anggapan keliru: 迷思 (mísī)
 perbandingan | 比较 | bǐjiào
 mengibaratkan | 比作 | bǐzuò | 把A比作B = mengibaratkan A dengan B
 melambangkan | 代表 | dàibiǎo | juga: 象征 (sama dengan nominanya)
+# ---------- B1: rumah
+apartemen | 公寓 | gōngyù
+kos | 出租屋 | chūzūwū | berbagi rumah sewa: 合租 (hézū)
+uangsewa | 房租 | fángzū
+pemilikrumah | 房东 | fángdōng
+tetangga | 邻居 | línjū
+ruangtamu | 客厅 | kètīng
+kamarmandi | 浴室 | yùshì | kamar mandi sekaligus toilet: 卫生间 (wèishēngjiān)
+dapur | 厨房 | chúfáng
+kamartidur | 卧室 | wòshì
+jendela | 窗户 | chuānghu
+tangga | 楼梯 | lóutī
+atap | 屋顶 | wūdǐng
+kunci | 钥匙 | yàoshi | gembok, kunci pintu: 锁 (suǒ)
+lampu | 灯 | dēng
+kulkas | 冰箱 | bīngxiāng
+mesincuci | 洗衣机 | xǐyījī
+lemari | 柜子 | guìzi | lemari pakaian: 衣柜 (yīguì)
+kasur | 床垫 | chuángdiàn | tempat tidur: 床 (chuáng)
+meja | 桌子 | zhuōzi
+listrik | 电 | diàn | tagihan listrik: 电费 (diànfèi)
+perabot | 家具 | jiājù
+menyewa | 租 | zū | menyewa rumah: 租房 (zūfáng)
+memperbaiki | 修 | xiū | juga 修理 (xiūlǐ)
+merapikan | 收拾 | shōushi | juga 整理 (zhěnglǐ)
+menyapu | 扫地 | sǎodì
+luas | 宽敞 | kuānchang | untuk ruangan; luas secara umum: 大 (dà)
+sempit | 窄 | zhǎi | ruangan sempit: 小 / 挤 (jǐ)
+nyaman | 舒服 | shūfu
+berisik | 吵 | chǎo
+rusak | 坏 | huài | pola: 坏了 = sudah rusak
+# ---------- B1: pendidikan
+jurusan | 专业 | zhuānyè
+matapelajaran | 科目 | kēmù | juga 课 (kè)
+kelas | 班 | bān | jam pelajaran: 课 (kè); ruang kelas: 教室 (jiàoshì)
+tugas | 作业 | zuòyè
+ujian | 考试 | kǎoshì
+nilaiujian | 成绩 | chéngjì | angkanya: 分数 (fēnshù)
+kampus | 校园 | xiàoyuán
+mahasiswa | 大学生 | dàxuéshēng
+kepalasekolah | 校长 | xiàozhǎng
+seragam | 校服 | xiàofú | seragam sekolah; seragam kerja: 制服 (zhìfú)
+kursus | 培训班 | péixùnbān | kursus bahasa: 语言班 (yǔyánbān)
+pendaftaran | 登记 | dēngjì | pendaftaran kursus atau lomba: 报名 (bàomíng)
+ijazah | 毕业证 | bìyèzhèng
+semester | 学期 | xuéqī
+kamus | 词典 | cídiǎn
+bukucatatan | 笔记本 | bǐjìběn | juga berarti laptop
+papantulis | 黑板 | hēibǎn | papan putih: 白板 (báibǎn)
+temansekelas | 同学 | tóngxué
+asrama | 宿舍 | sùshè
+pelajaran | 课 | kè
+mendaftar | 报名 | bàomíng
+menghafal | 背 | bèi | juga 记住 (jìzhù)
+mengulang | 复习 | fùxí
+mengerjakan | 做 | zuò | pola: 做作业 = mengerjakan PR
+menyontek | 作弊 | zuòbì
+gagal | 不及格 | bù jígé | gagal ujian; gagal secara umum: 失败 (shībài)
+mencatat | 记笔记 | jì bǐjì | mencatat singkat: 记下来 (jì xiàlái)
+menjelaskan | 解释 | jiěshì
+sulit | 难 | nán
+mudah | 容易 | róngyì | juga 简单 (jiǎndān)
+# ---------- B1: layanan
+rekening | 账户 | zhànghù
+kartuidentitas | 身份证 | shēnfènzhèng
+formulir | 表格 | biǎogé
+tandatangan | 签名 | qiānmíng | juga 签字 (qiānzì)
+antrean | 队 | duì | mengantre: 排队; nomor antrean: 号 (hào)
+loket | 窗口 | chuāngkǒu
+petugas | 工作人员 | gōngzuò rényuán
+dokumen | 文件 | wénjiàn | dokumen persyaratan: 材料 (cáiliào)
+fotokopi | 复印件 | fùyìnjiàn | memfotokopi: 复印 (fùyìn)
+prangko | 邮票 | yóupiào
+amplop | 信封 | xìnfēng
+paket | 包裹 | bāoguǒ | paket kurir: 快递 (kuàidì)
+biaya | 费用 | fèiyòng | biaya administrasi: 手续费 (shǒuxùfèi)
+atm | 取款机 | qǔkuǎnjī | juga disebut ATM
+uangtunai | 现金 | xiànjīn
+kantorimigrasi | 出入境管理局 | chūrùjìng guǎnlǐjú
+kantorpolisi | 派出所 | pàichūsuǒ | kantor polisi besar: 公安局 (gōng'ānjú)
+janjitemu | 预约 | yùyuē
+suratketerangan | 证明 | zhèngmíng
+stempel | 印章 | yìnzhāng | sehari-hari: 章 (zhāng)
+mengisi | 填 | tián | mengisi formulir: 填表 (tián biǎo)
+mengantre | 排队 | páiduì
+menyetor | 存钱 | cún qián
+menariktunai | 取钱 | qǔ qián
+mentransfer | 转账 | zhuǎnzhàng
+mencetak | 打印 | dǎyìn
+melapor | 报告 | bàogào | melapor ke polisi: 报警 (bàojǐng)
+menunjukkan | 出示 | chūshì | untuk dokumen; sehari-hari: 给…看 (gěi… kàn)
+berlaku | 有效 | yǒuxiào
+kedaluwarsa | 过期 | guòqī
+# ---------- B1: pergaulan
+sahabat | 好朋友 | hǎo péngyou | juga 闺蜜 (guīmì) untuk sahabat perempuan
+kenalanw | 熟人 | shúrén
+pesta | 派对 | pàiduì | juga 聚会 (jùhuì)
+ultah | 生日 | shēngrì
+hadiah | 礼物 | lǐwù
+janji | 约定 | yuēdìng | janji bertemu: 约 (yuē)
+acara | 活动 | huódòng
+rahasia | 秘密 | mìmì
+gosip | 八卦 | bāguà
+hubungan | 关系 | guānxi
+pacar | 男朋友 / 女朋友 | nánpéngyou / nǚpéngyou | pacar laki-laki / perempuan
+reuni | 同学聚会 | tóngxué jùhuì
+obrolan | 谈话 | tánhuà | ngobrol santai: 聊天 (liáotiān)
+mengundang | 邀请 | yāoqǐng
+menolak | 拒绝 | jùjué
+menerima | 接受 | jiēshòu | menerima barang: 收到 (shōudào)
+membatalkan | 取消 | qǔxiāo
+menunda | 推迟 | tuīchí
+menjemput | 接 | jiē | pola: 我去接你 = saya jemput kamu
+mentraktir | 请客 | qǐngkè | pola: 我请你 = saya traktir kamu
+mengobrol | 聊天 | liáotiān
+berkenalan | 认识 | rènshi
+merayakan | 庆祝 | qìngzhù
+bertengkar | 吵架 | chǎojià
+berbaikan | 和好 | héhǎo
+menghubungi | 联系 | liánxì
+menepati | 遵守 | zūnshǒu | menepati janji: 说话算数 (shuōhuà suànshù)
+nongkrong | 出去玩 | chūqù wán | nongkrong lama di kafe: 泡咖啡馆 (pào kāfēiguǎn)
+ramah | 友好 | yǒuhǎo | juga 热情 (rèqíng)
+sibuk | 忙 | máng
+# ---------- B1: masalah
+masalahw | 问题 | wèntí
+kerusakan | 故障 | gùzhàng | untuk mesin; kerusakan fisik: 损坏 (sǔnhuài)
+kesalahan | 错误 | cuòwù
+dompet | 钱包 | qiánbāo
+ponsel | 手机 | shǒujī
+baterai | 电池 | diànchí
+tagihan | 账单 | zhàngdān
+struk | 小票 | xiǎopiào | kuitansi resmi: 发票 (fāpiào)
+manajer | 经理 | jīnglǐ
+pesanan | 订单 | dìngdān
+layananpelanggan | 客服 | kèfú | lengkap: 客户服务 (kèhù fúwù)
+kecelakaan | 事故 | shìgù | kecelakaan lalu lintas: 车祸 (chēhuò)
+pengganti | 替代品 | tìdàipǐn
+solusi | 解决办法 | jiějué bànfǎ
+mengeluh | 抱怨 | bàoyuàn | komplain resmi: 投诉 (tóusù)
+mengganti | 换 | huàn
+mencari | 找 | zhǎo
+menemukan | 找到 | zhǎodào | menemukan hal baru: 发现 (fāxiàn)
+kehilangan | 丢 | diū | pola: 钱包丢了 = dompetnya hilang
+memeriksa | 检查 | jiǎnchá
+memintamaaf | 道歉 | dàoqiàn
+memaafkan | 原谅 | yuánliàng
+mengembalikan | 退货 | tuìhuò | mengembalikan pinjaman: 还 (huán)
+menyelesaikan | 解决 | jiějué | menyelesaikan pekerjaan: 完成 (wánchéng)
+jatuh | 摔倒 | shuāidǎo | benda jatuh: 掉 (diào)
+ketinggalan | 落 | là | pola: 手机落在车上了 = ponselnya ketinggalan di mobil
+tersesat | 迷路 | mílù
+kotor | 脏 | zāng
+salah | 错 | cuò
+kesal | 烦 | fán | sangat kesal: 生气 (shēngqì)
 `,
   phrases: `
 s1 | 你好吗？ | nǐ hǎo ma?
@@ -1102,6 +1257,26 @@ pm1 | 客户永远是我们的第一位。 | kèhù yǒngyuǎn shì wǒmen de d�
 pm2 | 这个月的销售额增长了百分之十。 | zhège yuè de xiāoshòu'é zēngzhǎng le bǎi fēn zhī shí.
 pm3 | 我们明年将推出新产品。 | wǒmen míngnián jiāng tuīchū xīn chǎnpǐn.
 pm4 | 发票会通过电子邮件发送。 | fāpiào huì tōngguò diànzǐ yóujiàn fāsòng.
+rm1 | 我在找公司附近的公寓。 | wǒ zài zhǎo gōngsī fùjìn de gōngyù.
+rm2 | 房租一个月多少钱？ | fángzū yí ge yuè duōshao qián?
+rm3 | 浴室的水龙头漏水了。 | yùshì de shuǐlóngtóu lòushuǐ le.
+rm4 | 水电费包括在里面吗？ | shuǐdiànfèi bāokuò zài lǐmiàn ma?
+pd1 | 我在大学读工程专业。 | wǒ zài dàxué dú gōngchéng zhuānyè.
+pd2 | 作业什么时候截止？ | zuòyè shénme shíhou jiézhǐ?
+pd3 | 我得准备下个星期的考试。 | wǒ děi zhǔnbèi xià ge xīngqī de kǎoshì.
+pd4 | 我想报名参加语言课程。 | wǒ xiǎng bàomíng cānjiā yǔyán kèchéng.
+ly1 | 我想开一个账户。 | wǒ xiǎng kāi yí ge zhànghù.
+ly2 | 这张表在哪儿填？ | zhè zhāng biǎo zài nǎr tián?
+ly3 | 我想把这个包裹寄到雅加达。 | wǒ xiǎng bǎ zhège bāoguǒ jì dào Yǎjiādá.
+ly4 | 我需要带哪些材料？ | wǒ xūyào dài nǎxiē cáiliào?
+pg1 | 你想来我的生日派对吗？ | nǐ xiǎng lái wǒ de shēngrì pàiduì ma?
+pg2 | 不好意思，星期六我去不了。 | bù hǎoyìsi, xīngqīliù wǒ qù bu liǎo.
+pg3 | 我们下个星期见面怎么样？ | wǒmen xià ge xīngqī jiànmiàn zěnmeyàng?
+pg4 | 这次我请客吧。 | zhè cì wǒ qǐngkè ba.
+ms1 | 我的钱包在地铁上丢了。 | wǒ de qiánbāo zài dìtiě shang diū le.
+ms2 | 我买的东西坏了。 | wǒ mǎi de dōngxi huài le.
+ms3 | 不好意思，这张账单好像有错。 | bù hǎoyìsi, zhè zhāng zhàngdān hǎoxiàng yǒu cuò.
+ms4 | 能请您帮我一下吗？ | néng qǐng nín bāng wǒ yíxià ma?
 `,
   alphabet: {
     title: "Pinyin, nada, dan karakter",

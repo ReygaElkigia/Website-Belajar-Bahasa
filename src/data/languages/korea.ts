@@ -977,6 +977,161 @@ mitos | 신화 | sinhwa | kepercayaan keliru: 미신
 perbandingan | 비교 | bigyo | majas perbandingan (simile): 직유
 mengibaratkan | 비유하다 | biyuhada
 melambangkan | 상징하다 | sangjinghada
+# ---------- B1: rumah
+apartemen | 아파트 | apateu | studio satu ruangan: 원룸 (wollum)
+kos | 하숙 | hasuk | kamar sempit murah: 고시원 (gosiwon)
+uangsewa | 월세 | wolse | sewa dengan deposit besar tanpa bayar bulanan: 전세 (jeonse)
+pemilikrumah | 집주인 | jipjuin
+tetangga | 이웃 | iut | tetangga sebelah: 옆집 사람 (yeopjip saram)
+ruangtamu | 거실 | geosil
+kamarmandi | 욕실 | yoksil | sehari-hari juga 화장실 (hwajangsil)
+dapur | 부엌 | bueok | juga 주방 (jubang)
+kamartidur | 침실 | chimsil | sehari-hari: 방 (bang)
+jendela | 창문 | changmun
+tangga | 계단 | gyedan
+atap | 지붕 | jibung
+kunci | 열쇠 | yeolsoe | kunci pintu digital: 도어록 (doeorok)
+lampu | 전등 | jeondeung | sehari-hari: 불 (bul), mis. 불을 켜다 = menyalakan lampu
+kulkas | 냉장고 | naengjanggo
+mesincuci | 세탁기 | setakgi
+lemari | 옷장 | otjang | lemari pakaian; lemari dapur: 찬장 (chanjang)
+kasur | 매트리스 | maeteuriseu | kasur lantai tradisional: 요 (yo); tempat tidur: 침대 (chimdae)
+meja | 책상 | chaeksang | meja makan: 식탁 (siktak)
+listrik | 전기 | jeongi | tagihan listrik: 전기세 (jeongise)
+perabot | 가구 | gagu
+menyewa | 빌리다 | billida | menyewa rumah: 집을 얻다 (jibeul eotda)
+memperbaiki | 고치다 | gochida | juga 수리하다 (surihada)
+merapikan | 정리하다 | jeongnihada
+menyapu | 쓸다 | sseulda
+luas | 넓다 | neolda
+sempit | 좁다 | jopda
+nyaman | 편하다 | pyeonhada | juga 편안하다 (pyeonanhada)
+berisik | 시끄럽다 | sikkeureopda
+rusak | 망가지다 | manggajida | untuk mesin: 고장 나다 (gojang nada)
+# ---------- B1: pendidikan
+jurusan | 전공 | jeongong
+matapelajaran | 과목 | gwamok
+kelas | 반 | ban | jam pelajaran: 수업 (sueop); ruang kelas: 교실 (gyosil)
+tugas | 숙제 | sukje | tugas kuliah: 과제 (gwaje)
+ujian | 시험 | siheom
+nilaiujian | 점수 | jeomsu | nilai rapor: 성적 (seongjeok)
+kampus | 캠퍼스 | kaempeoseu
+mahasiswa | 대학생 | daehaksaeng
+kepalasekolah | 교장 선생님 | gyojang seonsaengnim
+seragam | 교복 | gyobok | seragam sekolah; seragam kerja: 유니폼 (yunipom)
+kursus | 학원 | hagwon | lembaga kursus; satu program kursus: 강좌 (gangjwa)
+pendaftaran | 등록 | deungnok | juga 신청 (sincheong)
+ijazah | 졸업장 | joreopjang
+semester | 학기 | hakgi
+kamus | 사전 | sajeon
+bukucatatan | 공책 | gongchaek | juga 노트 (noteu)
+papantulis | 칠판 | chilpan | papan putih: 화이트보드
+temansekelas | 반 친구 | ban chingu | resmi: 동급생 (donggeupsaeng)
+asrama | 기숙사 | gisuksa
+pelajaran | 수업 | sueop
+mendaftar | 등록하다 | deungnokhada | juga 신청하다 (sincheonghada)
+menghafal | 외우다 | oeuda | juga 암기하다 (amgihada)
+mengulang | 복습하다 | bokseuphada
+mengerjakan | 하다 | hada | pola: 숙제를 하다 = mengerjakan PR
+menyontek | 커닝하다 | keoninghada
+gagal | 떨어지다 | tteoreojida | gagal ujian: 시험에 떨어지다; gagal secara umum: 실패하다 (silpaehada)
+mencatat | 필기하다 | pilgihada | catatan singkat: 메모하다 (memohada)
+menjelaskan | 설명하다 | seolmyeonghada
+sulit | 어렵다 | eoryeopda
+mudah | 쉽다 | swipda
+# ---------- B1: layanan
+rekening | 계좌 | gyejwa | buku tabungan: 통장 (tongjang)
+kartuidentitas | 신분증 | sinbunjeung | kartu orang asing: 외국인등록증 (oegugin deungnokjeung)
+formulir | 신청서 | sincheongseo | juga 양식 (yangsik)
+tandatangan | 서명 | seomyeong | juga 사인 (sain)
+antrean | 줄 | jul | nomor antrean: 번호표 (beonhopyo)
+loket | 창구 | changgu
+petugas | 직원 | jigwon
+dokumen | 서류 | seoryu
+fotokopi | 복사 | boksa
+prangko | 우표 | upyo
+amplop | 봉투 | bongtu
+paket | 소포 | sopo | paket kurir: 택배 (taekbae)
+biaya | 요금 | yogeum | biaya administrasi: 수수료 (susuryo)
+atm | 현금인출기 | hyeongeum inchulgi | sehari-hari: ATM (에이티엠)
+uangtunai | 현금 | hyeongeum
+kantorimigrasi | 출입국관리사무소 | churipguk gwalli samuso
+kantorpolisi | 경찰서 | gyeongchalseo | pos polisi kecil: 파출소 (pachulso)
+janjitemu | 방문 예약 | bangmun yeyak | janji dengan teman: 약속 (yaksok)
+suratketerangan | 증명서 | jeungmyeongseo
+stempel | 도장 | dojang
+mengisi | 작성하다 | jakseonghada | sehari-hari: 쓰다 (sseuda)
+mengantre | 줄을 서다 | jureul seoda
+menyetor | 입금하다 | ipgeumhada
+menariktunai | 출금하다 | chulgeumhada | dari ATM: 돈을 뽑다 (doneul ppopda)
+mentransfer | 이체하다 | ichehada | juga 송금하다 (songgeumhada)
+mencetak | 인쇄하다 | inswaehada | juga 출력하다 (chullyeokhada)
+melapor | 신고하다 | singohada
+menunjukkan | 보여 주다 | boyeo juda
+berlaku | 유효하다 | yuhyohada
+kedaluwarsa | 만료되다 | mallyodoeda | untuk makanan: 유통기한이 지나다
+# ---------- B1: pergaulan
+sahabat | 친한 친구 | chinhan chingu | gaul: 절친 (jeolchin)
+kenalanw | 아는 사람 | aneun saram | resmi: 지인 (jiin)
+pesta | 파티 | pati
+ultah | 생일 | saengil
+hadiah | 선물 | seonmul
+janji | 약속 | yaksok
+acara | 행사 | haengsa | rencana pribadi: 일정 (iljeong)
+rahasia | 비밀 | bimil
+gosip | 소문 | somun | menggosipkan orang: 뒷담화 (dwitdamhwa)
+hubungan | 관계 | gwangye
+pacar | 애인 | aein | pacar laki-laki: 남자 친구, perempuan: 여자 친구
+reuni | 동창회 | dongchanghoe
+obrolan | 수다 | suda | juga 대화 (daehwa)
+mengundang | 초대하다 | chodaehada
+menolak | 거절하다 | geojeolhada
+menerima | 받다 | batda | menerima undangan: 초대에 응하다 (chodaee eunghada)
+membatalkan | 취소하다 | chwisohada
+menunda | 미루다 | miruda | juga 연기하다 (yeongihada)
+menjemput | 데리러 가다 | derireo gada
+mentraktir | 한턱내다 | hanteongnaeda | gaul: 쏘다 (ssoda), mis. 내가 쏠게
+mengobrol | 수다를 떨다 | sudareul tteolda | juga 이야기하다 (iyagihada)
+berkenalan | 알게 되다 | alge doeda | saling menyapa saat berkenalan: 인사하다 (insahada)
+merayakan | 축하하다 | chukhahada
+bertengkar | 싸우다 | ssauda
+berbaikan | 화해하다 | hwahaehada
+menghubungi | 연락하다 | yeollakhada
+menepati | 지키다 | jikida | menepati janji: 약속을 지키다
+nongkrong | 어울리다 | eoullida | sehari-hari juga 놀다 (nolda)
+ramah | 친절하다 | chinjeolhada
+sibuk | 바쁘다 | bappeuda
+# ---------- B1: masalah
+masalahw | 문제 | munje
+kerusakan | 고장 | gojang | untuk mesin; kerusakan fisik: 손상 (sonsang)
+kesalahan | 실수 | silsu | kesalahan data: 오류 (oryu)
+dompet | 지갑 | jigap
+ponsel | 휴대폰 | hyudaepon | sehari-hari: 핸드폰 (haendeupon)
+baterai | 배터리 | baeteori | baterai kecil: 건전지 (geonjeonji)
+tagihan | 청구서 | cheongguseo | di restoran: 계산서 (gyesanseo)
+struk | 영수증 | yeongsujeung
+manajer | 매니저 | maenijeo | penanggung jawab: 책임자 (chaegimja)
+pesanan | 주문 | jumun
+layananpelanggan | 고객 센터 | gogaek senteo
+kecelakaan | 사고 | sago
+pengganti | 교환품 | gyohwanpum
+solusi | 해결책 | haegyeolchaek
+mengeluh | 불평하다 | bulpyeonghada | keluhan resmi: 항의하다 (hanguihada)
+mengganti | 바꾸다 | bakkuda | menukar barang: 교환하다 (gyohwanhada)
+mencari | 찾다 | chatda
+menemukan | 발견하다 | balgyeonhada | sehari-hari: 찾았다 (chajatda) = sudah ketemu
+kehilangan | 잃어버리다 | ireobeorida
+memeriksa | 확인하다 | hwaginhada | memeriksa teliti: 검사하다 (geomsahada)
+memintamaaf | 사과하다 | sagwahada
+memaafkan | 용서하다 | yongseohada
+mengembalikan | 반품하다 | banpumhada | mengembalikan pinjaman: 돌려주다 (dollyeojuda)
+menyelesaikan | 해결하다 | haegyeolhada | menyelesaikan pekerjaan: 끝내다 (kkeunnaeda)
+jatuh | 넘어지다 | neomeojida | benda jatuh: 떨어지다 (tteoreojida)
+ketinggalan | 두고 오다 | dugo oda
+tersesat | 길을 잃다 | gireul ilta
+kotor | 더럽다 | deoreopda
+salah | 틀리다 | teullida
+kesal | 짜증 나다 | jjajeung nada
 `,
   phrases: `
 s1 | 잘 지내세요? | jal jinaeseyo?
@@ -1102,6 +1257,26 @@ pm1 | 고객은 저희의 최우선입니다. | gogaegeun jeohuiui choeuseonimni
 pm2 | 이번 달 매출이 10퍼센트 올랐습니다. | ibeon dal maechuri sip peosenteu ollatseumnida.
 pm3 | 내년에 신제품을 출시할 예정입니다. | naenyeone sinjepumeul chulsihal yejeongimnida.
 pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun imeillo bonae deurigetseumnida.
+rm1 | 회사 근처에서 아파트를 구하고 있어요. | hoesa geuncheoeseo apateureul guhago isseoyo.
+rm2 | 월세가 한 달에 얼마예요? | wolsega han dare eolmayeyo?
+rm3 | 욕실 수도꼭지가 새요. | yoksil sudokkokjiga saeyo.
+rm4 | 전기 요금하고 수도 요금도 포함돼 있어요? | jeongi yogeumhago sudo yogeumdo pohamdwae isseoyo?
+pd1 | 저는 공학을 전공하고 있어요. | jeoneun gonghageul jeongonghago isseoyo.
+pd2 | 과제 마감이 언제예요? | gwaje magami eonjeyeyo?
+pd3 | 다음 주 시험 때문에 공부해야 해요. | daeum ju siheom ttaemune gongbuhaeya haeyo.
+pd4 | 어학 강좌에 등록하고 싶어요. | eohak gangjwae deungnokago sipeoyo.
+ly1 | 계좌를 만들고 싶어요. | gyejwareul mandeulgo sipeoyo.
+ly2 | 이 신청서는 어디에서 작성해요? | i sincheongseoneun eodieseo jakseonghaeyo?
+ly3 | 이 소포를 자카르타로 보내고 싶어요. | i soporeul Jakareutaro bonaego sipeoyo.
+ly4 | 어떤 서류를 가져가야 해요? | eotteon seoryureul gajyeogaya haeyo?
+pg1 | 내 생일 파티에 올래? | nae saengil patie ollae? | akrab, kepada teman
+pg2 | 미안, 토요일은 안 돼. | mian, toyoireun an dwae.
+pg3 | 다음 주에 만나는 건 어때? | daeum jue mannaneun geon eottae?
+pg4 | 이번엔 내가 쏠게. | ibeonen naega ssolge.
+ms1 | 지하철에서 지갑을 잃어버렸어요. | jihacheoreseo jigabeul ireobeoryeosseoyo.
+ms2 | 제가 산 물건이 망가져 있었어요. | jega san mulgeoni manggajyeo isseosseoyo.
+ms3 | 죄송한데, 이 청구서에 잘못된 게 있는 것 같아요. | joesonghande, i cheongguseoe jalmotdoen ge inneun geot gatayo.
+ms4 | 좀 도와주실 수 있어요? | jom dowajusil su isseoyo?
 `,
   alphabet: {
     title: "Hangul",

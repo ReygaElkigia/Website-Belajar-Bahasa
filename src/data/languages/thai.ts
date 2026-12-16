@@ -977,6 +977,161 @@ mitos | ตำนาน | tamnan | anggapan keliru: ความเชื่อ�
 perbandingan | การเปรียบเทียบ | kan priap thiap
 mengibaratkan | เปรียบเสมือน | priap samuean
 melambangkan | เป็นสัญลักษณ์ของ | pen sanyalak khong
+# ---------- B1: rumah
+apartemen | อพาร์ตเมนต์ | aphatmen | kondominium: คอนโด (khondo)
+kos | ห้องเช่า | hong chao | juga: หอพัก (ho phak)
+uangsewa | ค่าเช่า | kha chao
+pemilikrumah | เจ้าของบ้าน | chao khong ban | pemilik kamar sewaan: เจ้าของห้อง
+tetangga | เพื่อนบ้าน | phuean ban
+ruangtamu | ห้องนั่งเล่น | hong nang len | ruang menerima tamu: ห้องรับแขก (hong rap khaek)
+kamarmandi | ห้องน้ำ | hong nam
+dapur | ห้องครัว | hong khrua | singkat: ครัว (khrua)
+kamartidur | ห้องนอน | hong non
+jendela | หน้าต่าง | na tang
+tangga | บันได | bandai
+atap | หลังคา | lang kha
+kunci | กุญแจ | kunchae
+lampu | ไฟ | fai | bohlam: หลอดไฟ (lot fai)
+kulkas | ตู้เย็น | tu yen
+mesincuci | เครื่องซักผ้า | khrueang sak pha
+lemari | ตู้ | tu | lemari pakaian: ตู้เสื้อผ้า (tu suea pha)
+kasur | ที่นอน | thi non
+meja | โต๊ะ | to
+listrik | ไฟฟ้า | fai fa | tagihan listrik: ค่าไฟ (kha fai)
+perabot | เฟอร์นิเจอร์ | foenichoe
+menyewa | เช่า | chao
+memperbaiki | ซ่อม | som
+merapikan | จัด | chat | merapikan kamar: จัดห้อง; juga: เก็บของ (kep khong)
+menyapu | กวาด | kwat | menyapu lantai: กวาดพื้น (kwat phuen)
+luas | กว้าง | kwang
+sempit | แคบ | khaep
+nyaman | สบาย | sabai | tempat yang nyaman ditinggali: น่าอยู่ (na yu)
+berisik | เสียงดัง | siang dang
+rusak | เสีย | sia | rusak parah, ambruk: พัง (phang)
+# ---------- B1: pendidikan
+jurusan | สาขาวิชา | sakha wicha | singkat: สาขา; fakultas: คณะ (khana)
+matapelajaran | วิชา | wicha
+kelas | ชั้นเรียน | chan rian | sehari-hari: คลาส (khlat); ruang kelas: ห้องเรียน
+tugas | การบ้าน | kan ban | tugas kuliah: งาน (ngan)
+ujian | การสอบ | kan sop | ikut ujian: สอบ (sop)
+nilaiujian | คะแนน | khanaen | nilai huruf: เกรด (kret)
+kampus | วิทยาเขต | witthayakhet | sehari-hari: มหาวิทยาลัย (mahawitthayalai)
+mahasiswa | นักศึกษา | nak sueksa
+kepalasekolah | ผู้อำนวยการโรงเรียน | phu amnuaikan rong rian | sehari-hari: ผอ. (pho o)
+seragam | เครื่องแบบ | khrueang baep | seragam sekolah: ชุดนักเรียน (chut nak rian)
+kursus | คอร์ส | khot | les tambahan: เรียนพิเศษ (rian phiset)
+pendaftaran | การลงทะเบียน | kan long thabian
+ijazah | ประกาศนียบัตร | prakasaniyabat | ijazah sarjana: ปริญญาบัตร (parinya bat)
+semester | ภาคเรียน | phak rian | sehari-hari: เทอม (thoem)
+kamus | พจนานุกรม | photchananukrom | sehari-hari: ดิกชันนารี (dikchannari)
+bukucatatan | สมุดจด | samut chot | singkat: สมุด (samut)
+papantulis | กระดาน | kradan | papan putih: ไวท์บอร์ด (waibot)
+temansekelas | เพื่อนร่วมชั้น | phuean ruam chan | sehari-hari: เพื่อนในห้อง
+asrama | หอพักนักศึกษา | ho phak nak sueksa | asrama di dalam kampus: หอใน (ho nai)
+pelajaran | บทเรียน | bot rian
+mendaftar | สมัคร | samak | juga: ลงทะเบียน (long thabian)
+menghafal | ท่องจำ | thong cham
+mengulang | ทบทวน | thop thuan
+mengerjakan | ทำ | tham | mengerjakan PR: ทำการบ้าน
+menyontek | ลอก | lok | menyontek saat ujian: ลอกข้อสอบ (lok kho sop)
+gagal | สอบตก | sop tok | gagal ujian; gagal umum: ล้มเหลว (lom leo)
+mencatat | จด | chot | mencatat pelajaran: จดโน้ต (chot not)
+menjelaskan | อธิบาย | athibai
+sulit | ยาก | yak
+mudah | ง่าย | ngai
+# ---------- B1: layanan
+rekening | บัญชี | banchi | rekening bank: บัญชีธนาคาร
+kartuidentitas | บัตรประจำตัว | bat pracham tua | KTP warga Thai: บัตรประชาชน (bat prachachon)
+formulir | แบบฟอร์ม | baep fom
+tandatangan | ลายเซ็น | lai sen
+antrean | คิว | khio | nomor antrean: บัตรคิว (bat khio)
+loket | ช่องบริการ | chong borikan | juga: เคาน์เตอร์ (khaotoe)
+petugas | เจ้าหน้าที่ | chao nathi
+dokumen | เอกสาร | ekkasan
+fotokopi | สำเนา | samnao | memfotokopi: ถ่ายเอกสาร (thai ekkasan)
+prangko | แสตมป์ | sataem
+amplop | ซองจดหมาย | song chotmai
+paket | พัสดุ | phatsadu
+biaya | ค่าธรรมเนียม | kha thamniam | ongkos umum: ค่าใช้จ่าย (kha chai chai)
+atm | ตู้เอทีเอ็ม | tu e thi em
+uangtunai | เงินสด | ngoen sot
+kantorimigrasi | สำนักงานตรวจคนเข้าเมือง | samnakngan truat khon khao mueang | sehari-hari: ตม. (to mo)
+kantorpolisi | สถานีตำรวจ | sathani tamruat | sehari-hari: โรงพัก (rong phak)
+janjitemu | นัด | nat
+suratketerangan | หนังสือรับรอง | nangsue rap rong
+stempel | ตราประทับ | tra prathap
+mengisi | กรอก | krok | mengisi formulir: กรอกแบบฟอร์ม
+mengantre | ต่อคิว | to khio
+menyetor | ฝาก | fak | menyetor uang: ฝากเงิน (fak ngoen)
+menariktunai | ถอนเงิน | thon ngoen
+mentransfer | โอน | on | mentransfer uang: โอนเงิน (on ngoen)
+mencetak | พิมพ์ | phim | sehari-hari: ปริ้นต์ (prin)
+melapor | แจ้ง | chaeng | lapor ke polisi: แจ้งความ (chaeng khwam)
+menunjukkan | แสดง | sadaeng | sehari-hari: ให้ดู (hai du)
+berlaku | ใช้ได้ | chai dai | formal: มีผลบังคับใช้
+kedaluwarsa | หมดอายุ | mot ayu
+# ---------- B1: pergaulan
+sahabat | เพื่อนสนิท | phuean sanit
+kenalanw | คนรู้จัก | khon ru chak
+pesta | งานเลี้ยง | ngan liang | sehari-hari: ปาร์ตี้ (pati)
+ultah | วันเกิด | wan koet
+hadiah | ของขวัญ | khong khwan
+janji | สัญญา | sanya | janji bertemu: นัด (nat)
+acara | งาน | ngan | juga: กิจกรรม (kitchakam)
+rahasia | ความลับ | khwam lap
+gosip | ข่าวซุบซิบ | khao supsip | bergosip: นินทา (nintha)
+hubungan | ความสัมพันธ์ | khwam samphan
+pacar | แฟน | faen
+reuni | งานเลี้ยงรุ่น | ngan liang run
+obrolan | การพูดคุย | kan phut khui
+mengundang | ชวน | chuan | formal: เชิญ (choen)
+menolak | ปฏิเสธ | patiset
+menerima | ยอมรับ | yom rap | menerima barang: รับ (rap)
+membatalkan | ยกเลิก | yok loek
+menunda | เลื่อน | luean
+menjemput | ไปรับ | pai rap
+mentraktir | เลี้ยง | liang | pola: มื้อนี้ฉันเลี้ยงเอง = kali ini saya yang traktir
+mengobrol | คุย | khui
+berkenalan | ทำความรู้จัก | tham khwam ru chak
+merayakan | ฉลอง | chalong
+bertengkar | ทะเลาะ | thalo
+berbaikan | คืนดี | khuen di
+menghubungi | ติดต่อ | tit to
+menepati | รักษา | raksa | menepati janji: รักษาสัญญา
+nongkrong | นั่งชิล | nang chin | santai; juga: ไปเที่ยวกัน (pai thiao kan)
+ramah | เป็นมิตร | pen mit | juga: อัธยาศัยดี (atthayasai di)
+sibuk | ยุ่ง | yung
+# ---------- B1: masalah
+masalahw | ปัญหา | panha
+kerusakan | ความเสียหาย | khwam sia hai
+kesalahan | ความผิดพลาด | khwam phit phlat
+dompet | กระเป๋าสตางค์ | krapao satang
+ponsel | มือถือ | mue thue | formal: โทรศัพท์มือถือ
+baterai | แบตเตอรี่ | baettoeri | sehari-hari: แบต (baet)
+tagihan | บิล | bin | formal: ใบแจ้งหนี้ (bai chaeng ni)
+struk | ใบเสร็จ | bai set
+manajer | ผู้จัดการ | phu chatkan
+pesanan | ของที่สั่ง | khong thi sang | formal: คำสั่งซื้อ (kham sang sue)
+layananpelanggan | ฝ่ายบริการลูกค้า | fai borikan luk kha
+kecelakaan | อุบัติเหตุ | ubattihet
+pengganti | ของทดแทน | khong thot thaen | pola: เปลี่ยนอันใหม่ให้ = diganti dengan yang baru
+solusi | ทางแก้ | thang kae | formal: วิธีแก้ปัญหา
+mengeluh | บ่น | bon | mengajukan komplain: ร้องเรียน (rong rian)
+mengganti | เปลี่ยน | plian
+mencari | หา | ha
+menemukan | เจอ | choe | formal: พบ (phop)
+kehilangan | ทำหาย | tham hai | pola: กระเป๋าสตางค์หาย = dompet hilang
+memeriksa | ตรวจ | truat | juga: เช็ก (chek)
+memintamaaf | ขอโทษ | kho thot
+memaafkan | ให้อภัย | hai aphai
+mengembalikan | คืน | khuen | mengembalikan barang ke toko: คืนสินค้า (khuen sinkha)
+menyelesaikan | แก้ | kae | menyelesaikan masalah: แก้ปัญหา; menyelesaikan kerja: ทำเสร็จ
+jatuh | ตก | tok | orang terjatuh: หกล้ม (hok lom)
+ketinggalan | ลืมไว้ | luem wai | pola: ลืมมือถือไว้ในแท็กซี่
+tersesat | หลงทาง | long thang
+kotor | สกปรก | sokkaprok
+salah | ผิด | phit
+kesal | หงุดหงิด | ngut ngit
 `,
   phrases: `
 s1 | สบายดีไหม | sabai di mai?
@@ -1102,6 +1257,26 @@ pm1 | ลูกค้าคือสิ่งสำคัญที่สุด�
 pm2 | ยอดขายเดือนนี้เพิ่มขึ้นสิบเปอร์เซ็นต์ | yot khai duean ni phoem khuen sip poesen.
 pm3 | ปีหน้าเราจะเปิดตัวผลิตภัณฑ์ใหม่ | pi na rao cha poet tua phalittaphan mai.
 pm4 | เราจะส่งใบแจ้งหนี้ทางอีเมล | rao cha song bai chaeng ni thang imel.
+rm1 | ฉันกำลังหาอพาร์ตเมนต์ใกล้ที่ทำงาน | chan kamlang ha aphatmen klai thi tham ngan.
+rm2 | ค่าเช่าเดือนละเท่าไหร่ | kha chao duean la thao rai?
+rm3 | ก๊อกน้ำในห้องน้ำรั่ว | kok nam nai hong nam rua.
+rm4 | รวมค่าน้ำค่าไฟแล้วหรือยัง | ruam kha nam kha fai laeo rue yang?
+pd1 | ฉันเรียนคณะวิศวะ | chan rian khana witsawa.
+pd2 | ต้องส่งการบ้านภายในวันไหน | tong song kan ban phai nai wan nai?
+pd3 | ฉันต้องอ่านหนังสือสอบอาทิตย์หน้า | chan tong an nangsue sop athit na.
+pd4 | ฉันอยากสมัครเรียนคอร์สภาษา | chan yak samak rian khot phasa.
+ly1 | ฉันอยากเปิดบัญชี | chan yak poet banchi.
+ly2 | แบบฟอร์มนี้กรอกที่ไหน | baep fom ni krok thi nai?
+ly3 | ฉันจะส่งพัสดุนี้ไปจาการ์ตา | chan cha song phatsadu ni pai Chakarta.
+ly4 | ต้องเตรียมเอกสารอะไรบ้าง | tong triam ekkasan arai bang?
+pg1 | มางานวันเกิดฉันไหม | ma ngan wan koet chan mai?
+pg2 | ขอโทษนะ วันเสาร์ฉันไม่ว่าง | kho thot na, wan sao chan mai wang.
+pg3 | เจอกันอาทิตย์หน้าดีไหม | choe kan athit na di mai?
+pg4 | มื้อนี้ฉันเลี้ยงเอง | mue ni chan liang eng.
+ms1 | กระเป๋าสตางค์ฉันหายบนรถไฟ | krapao satang chan hai bon rot fai.
+ms2 | ของที่ฉันซื้อมาเสีย | khong thi chan sue ma sia.
+ms3 | ขอโทษค่ะ ดูเหมือนบิลนี้จะคิดเงินผิด | kho thot kha, du muean bin ni cha khit ngoen phit. | penutur pria: ครับ (khrap)
+ms4 | ช่วยหน่อยได้ไหมคะ | chuai noi dai mai kha? | penutur pria: ครับ (khrap)
 `,
   alphabet: {
     title: "Aksara Thai",

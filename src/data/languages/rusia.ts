@@ -977,6 +977,161 @@ mitos | миф | mif
 perbandingan | сопоставление | sopostavleniye | juga: сравнение
 mengibaratkan | сравнивать | sravnivat' | perfektif: сравнить; сравнивать с + instrumental
 melambangkan | символизировать | simvolizirovat'
+# ---------- B1: rumah
+apartemen | квартира | kvartira
+kos | съёмная комната | syomnaya komnata | menyewa kamar: снимать комнату
+uangsewa | арендная плата | arendnaya plata | santai: аренда
+pemilikrumah | хозяин квартиры | khozyain kvartiry | perempuan: хозяйка квартиры
+tetangga | сосед | sosed | perempuan: соседка
+ruangtamu | гостиная | gostinaya
+kamarmandi | ванная | vannaya | WC: туалет
+dapur | кухня | kukhnya
+kamartidur | спальня | spal'nya
+jendela | окно | okno
+tangga | лестница | lestnitsa
+atap | крыша | krysha
+kunci | ключ | klyuch | lubang kunci, gembok: замок
+lampu | лампа | lampa | cahaya lampu: свет; bola lampu: лампочка
+kulkas | холодильник | kholodil'nik
+mesincuci | стиральная машина | stiral'naya mashina | santai: стиралка
+lemari | шкаф | shkaf
+kasur | матрас | matras
+meja | стол | stol | meja tulis: письменный стол
+listrik | электричество | elektrichestvo | santai: свет (платить за свет = membayar listrik)
+perabot | мебель | mebel' | kata tunggal untuk semua perabot
+menyewa | снимать | snimat' | perfektif: снять; menyewakan: сдавать
+memperbaiki | чинить | chinit' | perfektif: починить
+merapikan | убирать | ubirat' | perfektif: убрать
+menyapu | подметать | podmetat' | perfektif: подмести
+luas | просторный | prostornyy
+sempit | тесный | tesnyy | jalan sempit: узкий
+nyaman | уютный | uyutnyy | nyaman dipakai (kursi, sepatu): удобный
+berisik | шумный | shumnyy
+rusak | сломанный | slomannyy | Он сломан. = Itu rusak.
+# ---------- B1: pendidikan
+jurusan | специальность | spetsial'nost' | fakultas: факультет
+matapelajaran | предмет | predmet
+kelas | класс | klass | jam pelajaran: урок; kuliah: пара
+tugas | домашнее задание | domashneye zadaniye | santai: домашка
+ujian | экзамен | ekzamen
+nilaiujian | оценка | otsenka
+kampus | кампус | kampus | juga: университет
+mahasiswa | студент | student | perempuan: студентка
+kepalasekolah | директор школы | direktor shkoly
+seragam | школьная форма | shkol'naya forma | umum: форма
+kursus | курсы | kursy | biasanya jamak
+pendaftaran | запись | zapis' | resmi: регистрация; masuk universitas: поступление
+ijazah | диплом | diplom | ijazah SMA: аттестат
+semester | семестр | semestr
+kamus | словарь | slovar'
+bukucatatan | тетрадь | tetrad' | catatan kuliah: конспект
+papantulis | доска | doska
+temansekelas | одноклассник | odnoklassnik | perempuan: одноклассница; teman seangkatan kuliah: однокурсник
+asrama | общежитие | obshchezhitiye | santai: общага
+pelajaran | урок | urok
+mendaftar | записываться | zapisyvat'sya | perfektif: записаться; записаться на курсы = mendaftar kursus
+menghafal | учить наизусть | uchit' naizust' | perfektif: выучить наизусть
+mengulang | повторять | povtoryat' | perfektif: повторить
+mengerjakan | делать | delat' | делать домашнее задание = mengerjakan PR
+menyontek | списывать | spisyvat' | perfektif: списать
+gagal | проваливать | provalivat' | perfektif: провалить; провалить экзамен = gagal ujian
+mencatat | записывать | zapisyvat' | perfektif: записать
+menjelaskan | объяснять | obyasnyat' | perfektif: объяснить
+sulit | трудный | trudnyy | juga: сложный
+mudah | лёгкий | lyogkiy | juga: простой
+# ---------- B1: layanan
+rekening | счёт | schyot | rekening bank: банковский счёт
+kartuidentitas | удостоверение личности | udostovereniye lichnosti | warga Rusia memakai паспорт
+formulir | бланк | blank | juga: анкета
+tandatangan | подпись | podpis'
+antrean | очередь | ochered'
+loket | окно | okno | loket kasir: касса
+petugas | сотрудник | sotrudnik | perempuan: сотрудница
+dokumen | документ | dokument
+fotokopi | ксерокопия | kserokopiya | santai: копия
+prangko | марка | marka
+amplop | конверт | konvert
+paket | посылка | posylka
+biaya | плата | plata | juga: стоимость; biaya bank: комиссия
+atm | банкомат | bankomat
+uangtunai | наличные | nalichnyye | santai: наличка
+kantorimigrasi | миграционная служба | migratsionnaya sluzhba
+kantorpolisi | отделение полиции | otdeleniye politsii
+janjitemu | приём | priyom | записаться на приём = membuat janji temu
+suratketerangan | справка | spravka
+stempel | печать | pechat' | cap kecil: штамп
+mengisi | заполнять | zapolnyat' | perfektif: заполнить
+mengantre | стоять в очереди | stoyat' v ocheredi
+menyetor | вносить | vnosit' | perfektif: внести; внести деньги на счёт = menyetor uang ke rekening
+menariktunai | снимать деньги | snimat' den'gi | perfektif: снять деньги
+mentransfer | переводить | perevodit' | perfektif: перевести; transfer: перевод
+mencetak | печатать | pechatat' | perfektif: распечатать
+melapor | заявлять | zayavlyat' | perfektif: заявить; заявить в полицию = melapor ke polisi
+menunjukkan | показывать | pokazyvat' | perfektif: показать
+berlaku | действительный | deystvitel'nyy
+kedaluwarsa | просроченный | prosrochennyy | Паспорт просрочен. = Paspornya kedaluwarsa.
+# ---------- B1: pergaulan
+sahabat | лучший друг | luchshiy drug | perempuan: лучшая подруга
+kenalanw | знакомый | znakomyy | perempuan: знакомая
+pesta | вечеринка | vecherinka | santai: тусовка
+ultah | день рождения | den' rozhdeniya
+hadiah | подарок | podarok
+janji | обещание | obeshchaniye | janji bertemu: встреча
+acara | мероприятие | meropriyatiye
+rahasia | секрет | sekret | juga: тайна
+gosip | сплетни | spletni | biasanya jamak
+hubungan | отношения | otnosheniya | biasanya jamak
+pacar | парень | paren' | perempuan: девушка
+reuni | встреча выпускников | vstrecha vypusknikov
+obrolan | разговор | razgovor | santai: болтовня
+mengundang | приглашать | priglashat' | perfektif: пригласить
+menolak | отказываться | otkazyvat'sya | perfektif: отказаться
+menerima | принимать | prinimat' | perfektif: принять; menerima barang: получать
+membatalkan | отменять | otmenyat' | perfektif: отменить
+menunda | откладывать | otkladyvat' | perfektif: отложить; menggeser jadwal: переносить
+menjemput | заезжать за | zayezzhat' za | Я заеду за тобой в семь. = Saya jemput kamu jam tujuh.
+mentraktir | угощать | ugoshchat' | perfektif: угостить; Я угощаю. = Saya yang traktir.
+mengobrol | болтать | boltat' | juga: разговаривать
+berkenalan | знакомиться | znakomit'sya | perfektif: познакомиться
+merayakan | праздновать | prazdnovat' | perfektif: отпраздновать
+bertengkar | ссориться | ssorit'sya | perfektif: поссориться
+berbaikan | мириться | mirit'sya | perfektif: помириться
+menghubungi | связываться | svyazyvat'sya | perfektif: связаться; связаться с + instrumental
+menepati | сдерживать | sderzhivat' | perfektif: сдержать; сдержать обещание = menepati janji
+nongkrong | тусоваться | tusovat'sya | santai; netral: проводить время вместе
+ramah | дружелюбный | druzhelyubnyy | juga: приветливый
+sibuk | занятый | zanyatyy | Я занят. = Saya sibuk.
+# ---------- B1: masalah
+masalahw | проблема | problema
+kerusakan | поломка | polomka | kerusakan fisik: повреждение
+kesalahan | ошибка | oshibka
+dompet | кошелёк | koshelyok | dompet lipat: бумажник
+ponsel | телефон | telefon | resmi: мобильный телефон
+baterai | батарея | batareya | baterai kecil: батарейка; baterai ponsel: аккумулятор
+tagihan | счёт | schyot | tagihan listrik, air: квитанция
+struk | чек | chek
+manajer | администратор | administrator | di toko dan restoran; manajer perusahaan: менеджер
+pesanan | заказ | zakaz
+layananpelanggan | служба поддержки | sluzhba podderzhki | santai: поддержка
+kecelakaan | авария | avariya | kecelakaan lalu lintas: ДТП; kecelakaan umum: несчастный случай
+pengganti | замена | zamena | обменять на новый = menukar dengan yang baru
+solusi | решение | resheniye
+mengeluh | жаловаться | zhalovat'sya | perfektif: пожаловаться
+mengganti | менять | menyat' | perfektif: поменять; juga: заменить
+mencari | искать | iskat'
+menemukan | находить | nakhodit' | perfektif: найти
+kehilangan | терять | teryat' | perfektif: потерять
+memeriksa | проверять | proveryat' | perfektif: проверить
+memintamaaf | извиняться | izvinyat'sya | perfektif: извиниться
+memaafkan | прощать | proshchat' | perfektif: простить
+mengembalikan | возвращать | vozvrashchat' | perfektif: вернуть; mengembalikan barang ke toko: сдавать
+menyelesaikan | решать | reshat' | perfektif: решить; menyelesaikan pekerjaan: заканчивать
+jatuh | падать | padat' | perfektif: упасть
+ketinggalan | забывать | zabyvat' | perfektif: забыть; Я забыл телефон в такси. = Ponsel saya ketinggalan di taksi.
+tersesat | заблудиться | zabludit'sya | Я заблудился. = Saya tersesat.
+kotor | грязный | gryaznyy
+salah | неправильный | nepravil'nyy | Ты неправ. = Kamu salah.
+kesal | раздражённый | razdrazhyonnyy | juga: недовольный
 `,
   phrases: `
 s1 | Как дела? | kak dela?
@@ -1102,6 +1257,26 @@ pm1 | Клиенты — наш главный приоритет. | kliyenty �
 pm2 | В этом месяце продажи выросли на десять процентов. | v etom mesyatse prodazhi vyrosli na desyat' protsentov.
 pm3 | В следующем году мы выпустим новый продукт. | v sleduyushchem godu my vypustim novyy produkt.
 pm4 | Счёт будет отправлен по электронной почте. | schyot budet otpravlen po elektronnoy pochte.
+rm1 | Я ищу квартиру рядом с работой. | ya ishchu kvartiru ryadom s rabotoy.
+rm2 | Сколько стоит аренда в месяц? | skol'ko stoit arenda v mesyats?
+rm3 | В ванной течёт кран. | v vannoy techyot kran.
+rm4 | Электричество и вода включены в стоимость? | elektrichestvo i voda vklyucheny v stoimost'?
+pd1 | Я учусь на инженерном факультете. | ya uchus' na inzhenernom fakul'tete.
+pd2 | Когда нужно сдать задание? | kogda nuzhno sdat' zadaniye?
+pd3 | Мне нужно готовиться к экзамену на следующей неделе. | mne nuzhno gotovit'sya k ekzamenu na sleduyushchey nedele.
+pd4 | Я хочу записаться на языковые курсы. | ya khochu zapisat'sya na yazykovyye kursy.
+ly1 | Я хотел бы открыть счёт. | ya khotel by otkryt' schyot. | penutur perempuan: хотела бы
+ly2 | Где заполнять этот бланк? | gde zapolnyat' etot blank?
+ly3 | Я хочу отправить эту посылку в Джакарту. | ya khochu otpravit' etu posylku v Dzhakartu.
+ly4 | Какие документы мне нужно взять с собой? | kakiye dokumenty mne nuzhno vzyat' s soboy?
+pg1 | Придёшь ко мне на день рождения? | pridyosh' ko mne na den' rozhdeniya?
+pg2 | Извини, в субботу я не могу. | izvini, v subbotu ya ne mogu.
+pg3 | Может, встретимся на следующей неделе? | mozhet, vstretimsya na sleduyushchey nedele?
+pg4 | В этот раз я угощаю. | v etot raz ya ugoshchayu.
+ms1 | Я потерял кошелёк в поезде. | ya poteryal koshelyok v poyezde. | penutur perempuan: потеряла
+ms2 | Вещь, которую я купил, сломана. | veshch', kotoruyu ya kupil, slomana. | penutur perempuan: купила
+ms3 | Извините, кажется, в этом счёте ошибка. | izvinite, kazhetsya, v etom schyote oshibka.
+ms4 | Не могли бы вы мне помочь? | ne mogli by vy mne pomoch'?
 `,
   alphabet: {
     title: "Alfabet Kiril",

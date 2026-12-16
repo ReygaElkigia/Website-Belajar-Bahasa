@@ -6,7 +6,7 @@ import { unitDetail, unitPacks } from "@/lib/unitPacks";
  * Bagian berat satu unit pelajaran (dialog, bicara bebas, soal tata bahasa,
  * slide Pengantar, ulasan) sebagai berkas JSON statis
  * (/data/pelajaran/<bahasa>/<unit>.json). Halaman pelajaran memuatnya hanya
- * untuk unit yang dibuka, jadi tidak perlu mengirim isi 32 unit sekaligus.
+ * untuk unit yang dibuka, jadi tidak perlu mengirim isi semua unit sekaligus.
  */
 export const dynamic = "force-static";
 export const dynamicParams = false;

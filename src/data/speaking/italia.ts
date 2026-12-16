@@ -260,4 +260,95 @@ dl-cerita-7 | E quali sono i tuoi progetti per l'anno prossimo? | é KUA-li SO-n
 dl-cerita-8 | Vorrei studiare all'estero, quindi adesso sto risparmiando. | vor-RÉI stu-DYA-ré al-LÉS-té-ro, KUIN-di a-DÉS-so sto ris-par-MYAN-do.
 dl-cerita-9 | Buona fortuna! | BUO-na for-TU-na!
 dl-cerita-10 | Grazie. Quando sarò lì, ti farò sapere come va. | GRAT-tsyé. KUAN-do sa-RO li, ti fa-RO sa-PÉ-ré KO-mé va.
+# B1 tambahan
+fr-rumah-1 | La camera è spaziosa e luminosa. | la KA-mé-ra é spat-TSYO-za é lu-mi-NO-za.
+fr-rumah-2 | Questo appartamento è vicino alla stazione. | KUÉS-to ap-par-ta-MÉN-to é vi-CI-no AL-la stat-TSYO-né.
+fr-rumah-3 | I miei vicini sono molto gentili. | i myéi vi-CI-ni SO-no MOL-to jén-TI-li.
+fr-rumah-4 | La luce in cucina non funziona. | la LU-cé in ku-CI-na non fun-TSYO-na.
+fr-rumah-5 | Per favore, ripari la finestra il prima possibile. | pér fa-VO-ré, ri-PA-ri la fi-NÉS-tra il PRI-ma pos-SI-bi-lé.
+fr-rumah-6 | Mi sono trasferita qui il mese scorso. | mi SO-no tras-fé-RI-ta kui il MÉ-zé SKOR-so.
+fr-rumah-7 | Dove devo buttare la spazzatura? | DO-vé DÉ-vo but-TA-ré la spat-tsa-TU-ra?
+fr-rumah-8 | Per favore, non fate rumore dopo le dieci di sera. | pér fa-VO-ré, non FA-té ru-MO-ré DO-po lé DYÉ-ci di SÉ-ra.
+fr-pendidikan-1 | La mia materia preferita è la matematica. | la MI-a ma-TÉ-rya pré-fé-RI-ta é la ma-té-MA-ti-ka.
+fr-pendidikan-2 | Ho dimenticato di fare i compiti. | o di-mén-ti-KA-to di FA-ré i KOM-pi-ti.
+fr-pendidikan-3 | All'esame ho preso un voto migliore del semestre scorso. | al-lé-ZA-mé o PRÉ-zo un VO-to mi-LYO-ré dél sé-MÉS-tré SKOR-so.
+fr-pendidikan-4 | Può spiegarlo ancora una volta? | puo spyé-GAR-lo ang-KO-ra U-na VOL-ta?
+fr-pendidikan-5 | Abito nello studentato del campus. | A-bi-to NÉL-lo stu-dén-TA-to dél KAM-pus.
+fr-pendidikan-6 | La lezione comincia alle otto di mattina. | la lét-TSYO-né ko-MIN-ca AL-lé OT-to di mat-TI-na.
+fr-pendidikan-7 | Mi presti i tuoi appunti? | mi PRÉS-ti i tuoi ap-PUN-ti?
+fr-pendidikan-8 | L'anno prossimo mi laureo. | LAN-no PROS-si-mo mi LAU-ré-o.
+fr-layanan-1 | Vorrei cambiare dei soldi. | vor-RÉI kam-BYA-ré déi SOL-di.
+fr-layanan-2 | Prenda il numero, per favore. | PRÉN-da il NU-mé-ro, pér fa-VO-ré.
+fr-layanan-3 | Firmi qui, per favore. | FIR-mi kui, pér fa-VO-ré.
+fr-layanan-4 | La mia carta d'identità è scaduta. | la MI-a KAR-ta di-dén-ti-TA é ska-DU-ta.
+fr-layanan-5 | Quanto costa la spedizione? | KUAN-to KOS-ta la spé-dit-TSYO-né?
+fr-layanan-6 | Vorrei fare un bonifico su questo conto. | vor-RÉI FA-ré un bo-NI-fi-ko su KUÉS-to KON-to.
+fr-layanan-7 | Qual è lo sportello per i passaporti? | kua-LÉ lo spor-TÉL-lo pér i pas-sa-POR-ti?
+fr-layanan-8 | Mi servono due fotocopie. | mi SÉR-vo-no DU-é fo-to-KO-pyé.
+fr-pergaulan-1 | Siamo amici dai tempi del liceo. | SYA-mo a-MI-ci dai TÉM-pi dél li-CÉ-o.
+fr-pergaulan-2 | Dai, oggi pomeriggio andiamo a prendere un caffè al bar. | dai, OD-ji po-mé-RID-jo an-DYA-mo a PRÉN-dé-ré un kaf-FÉ al bar.
+fr-pergaulan-3 | Ti vengo a prendere alle sette, va bene? | ti VÉN-go a PRÉN-dé-ré AL-lé SÉT-té, va BÉ-né?
+fr-pergaulan-4 | Scusa, devo annullare il nostro appuntamento. | SKU-za, DÉ-vo an-nul-LA-ré il NOS-tro ap-pun-ta-MÉN-to.
+fr-pergaulan-5 | È una persona molto gentile. | é U-na pér-SO-na MOL-to jén-TI-lé.
+fr-pergaulan-6 | Buon compleanno! Questo è un pensierino per te. | buon kom-plé-AN-no! KUÉS-to é un pén-syé-RI-no pér té.
+fr-pergaulan-7 | Fammi sapere quando arrivi. | FAM-mi sa-PÉ-ré KUAN-do ar-RI-vi.
+fr-pergaulan-8 | Abbiamo festeggiato insieme la sua laurea. | ab-BYA-mo fés-téd-JA-to in-SYÉ-mé la SU-a LAU-ré-a.
+fr-masalah-1 | Ho dimenticato il cellulare in taxi. | o di-mén-ti-KA-to il cél-lu-LA-ré in TAK-si.
+fr-masalah-2 | La batteria si scarica subito. | la bat-té-RI-a si SKA-ri-ka SU-bi-to.
+fr-masalah-3 | Vorrei restituire questo articolo. | vor-RÉI rés-ti-tu-I-ré KUÉS-to ar-TI-ko-lo.
+fr-masalah-4 | Il mio ordine non è ancora arrivato. | il MI-o OR-di-né non é ang-KO-ra ar-ri-VA-to.
+fr-masalah-5 | Mi sono persa. Dove sono? | mi SO-no PÉR-sa. DO-vé SO-no?
+fr-masalah-6 | Non fa niente, ti perdono. | non fa NYÉN-té, ti pér-DO-no.
+fr-masalah-7 | Me lo potete sostituire con uno nuovo? | mé lo po-TÉ-té sos-ti-tu-I-ré kon U-no NUO-vo?
+fr-masalah-8 | Il problema è risolto. Grazie dell'aiuto. | il pro-BLÉ-ma é ri-SOL-to. GRAT-tsyé dél-la-YU-to.
+dl-rumah-1 | Prego, si accomodi. Questo è il soggiorno. | PRÉ-go, si ak-KO-mo-di. KUÉS-to é il sod-JOR-no.
+dl-rumah-2 | Però, è spazioso! Quante camere da letto ci sono? | pé-RO, é spat-TSYO-zo! KUAN-té KA-mé-ré da LÉT-to ci SO-no?
+dl-rumah-3 | Ci sono due camere da letto e un bagno. | ci SO-no DU-é KA-mé-ré da LÉT-to é un BA-nyo.
+dl-rumah-4 | Quanto costa l'affitto al mese? | KUAN-to KOS-ta laf-FIT-to al MÉ-zé?
+dl-rumah-5 | Settecento euro al mese, acqua compresa. | sét-té-CÉN-to ÉU-ro al MÉ-zé, AK-kua kom-PRÉ-za. | Tujuh ratus euro sebulan, sudah termasuk air.
+dl-rumah-6 | E la luce? | é la LU-cé?
+dl-rumah-7 | La luce è a carico suo. Frigorifero e lavatrice ci sono già. | la LU-cé é a KA-ri-ko SU-o. fri-go-RI-fé-ro é la-va-TRI-cé ci SO-no ja.
+dl-rumah-8 | Se si rompe qualcosa, chi lo ripara? | sé si ROM-pé kual-KO-za, ki lo ri-PA-ra?
+dl-rumah-9 | Io. Mi chiami pure quando vuole. | I-o. mi KYA-mi PU-ré KUAN-do VUO-lé.
+dl-rumah-10 | Va bene, l'appartamento lo prendo. | va BÉ-né, lap-par-ta-MÉN-to lo PRÉN-do.
+dl-pendidikan-1 | Buongiorno. Posso esserle utile? | buon-JOR-no. POS-so ÉS-sér-lé U-ti-lé?
+dl-pendidikan-2 | Vorrei iscrivermi a un corso di lingua per principianti. | vor-RÉI is-kri-VÉR-mi a un KOR-so di LING-gua pér prin-ci-PYAN-ti.
+dl-pendidikan-3 | Certo. Preferisce il corso di mattina o di sera? | CÉR-to. pré-fé-RI-syé il KOR-so di mat-TI-na o di SÉ-ra?
+dl-pendidikan-4 | Di sera, perché di giorno vado all'università. | di SÉ-ra, pér-KÉ di JOR-no VA-do al-lu-ni-vér-si-TA.
+dl-pendidikan-5 | Il corso serale comincia alle sette, due volte alla settimana. | il KOR-so sé-RA-lé ko-MIN-ca AL-lé SÉT-té, DU-é VOL-té AL-la sét-ti-MA-na.
+dl-pendidikan-6 | Quanto dura un semestre? | KUAN-to DU-ra un sé-MÉS-tré?
+dl-pendidikan-7 | Quattro mesi. Alla fine del semestre c'è un esame. | KUAT-tro MÉ-zi. AL-la FI-né dél sé-MÉS-tré cé u-né-ZA-mé.
+dl-pendidikan-8 | E se non passo l'esame? | é sé non PAS-so lé-ZA-mé?
+dl-pendidikan-9 | Può ripeterlo il semestre successivo. | puo ri-PÉ-tér-lo il sé-MÉS-tré sut-cés-SI-vo.
+dl-pendidikan-10 | Perfetto. Compilo subito il modulo d'iscrizione. | pér-FÉT-to. kom-PI-lo SU-bi-to il MO-du-lo dis-krit-TSYO-né.
+dl-layanan-1 | Buongiorno. Si accomodi, prego. | buon-JOR-no. si ak-KO-mo-di, PRÉ-go.
+dl-layanan-2 | Buongiorno. Vorrei aprire un conto di risparmio. | buon-JOR-no. vor-RÉI a-PRI-ré un KON-to di ris-PAR-myo.
+dl-layanan-3 | Posso vedere un documento d'identità? | POS-so vé-DÉ-ré un do-ku-MÉN-to di-dén-ti-TA?
+dl-layanan-4 | Ecco il mio passaporto. La carta d'identità è ancora in lavorazione. | ÉK-ko il MI-o pas-sa-POR-to. la KAR-ta di-dén-ti-TA é ang-KO-ra in la-vo-rat-TSYO-né.
+dl-layanan-5 | Non c'è problema. Intanto compili questo modulo, per favore. | non cé pro-BLÉ-ma. in-TAN-to kom-PI-li KUÉS-to MO-du-lo, pér fa-VO-ré.
+dl-layanan-6 | Ci sono spese di gestione? | ci SO-no SPÉ-zé di jés-TYO-né?
+dl-layanan-7 | Sì, una piccola somma ogni mese. Il primo versamento è di almeno cento euro. | si, U-na PIK-ko-la SOM-ma O-nyi MÉ-zé. il PRI-mo vér-sa-MÉN-to é di al-MÉ-no CÉN-to ÉU-ro. | Ada, sedikit setiap bulan. Setoran pertama minimal seratus euro.
+dl-layanan-8 | Va bene. Quando sarà pronto il bancomat? | va BÉ-né. KUAN-do sa-RA PRON-to il BANG-ko-mat?
+dl-layanan-9 | Oggi stesso. Firmi qui, per favore. | OD-ji STÉS-so. FIR-mi kui, pér fa-VO-ré.
+dl-layanan-10 | Grazie mille per l'aiuto. | GRAT-tsyé MIL-lé pér la-YU-to.
+dl-pergaulan-1 | Ciao! È da tanto che non ci vediamo. Come stai? | cao! é da TAN-to ké non ci vé-DYA-mo. KO-mé stai?
+dl-pergaulan-2 | Bene! Ah, senti, sabato è il mio compleanno. | BÉ-né! a, SÉN-ti, SA-ba-to é il MI-o kom-plé-AN-no.
+dl-pergaulan-3 | Dai, auguri! Fai qualcosa? | dai, au-GU-ri! fai kual-KO-za?
+dl-pergaulan-4 | Una piccola festa a casa. Vieni? | U-na PIK-ko-la FÉS-ta a KA-za. VYÉ-ni?
+dl-pergaulan-5 | Mi piacerebbe tanto, ma sabato pomeriggio lavoro. | mi pya-cé-RÉB-bé TAN-to, ma SA-ba-to po-mé-RID-jo la-VO-ro.
+dl-pergaulan-6 | Non fa niente, la festa comincia alle sette di sera. | non fa NYÉN-té, la FÉS-ta ko-MIN-ca AL-lé SÉT-té di SÉ-ra.
+dl-pergaulan-7 | Allora ci sono. Porto qualcosa? | al-LO-ra ci SO-no. POR-to kual-KO-za?
+dl-pergaulan-8 | Ma no, vieni e basta. | ma no, VYÉ-ni é BAS-ta.
+dl-pergaulan-9 | Perfetto! Poi mi mandi l'indirizzo, eh? | pér-FÉT-to! poi mi MAN-di lin-di-RIT-tso, é?
+dl-pergaulan-10 | Certo, te lo mando per messaggio. | CÉR-to, té lo MAN-do pér més-SAD-jo.
+dl-masalah-1 | Buonasera. Posso aiutarla? | buo-na-SÉ-ra. POS-so a-yu-TAR-la?
+dl-masalah-2 | Ieri ho comprato questo ventilatore, ma non si accende. | YÉ-ri o kom-PRA-to KUÉS-to vén-ti-la-TO-ré, ma non si at-CÉN-dé.
+dl-masalah-3 | Mi scusi per l'inconveniente. Posso vedere lo scontrino? | mi SKU-zi pér ling-kon-vé-NYÉN-té. POS-so vé-DÉ-ré lo skon-TRI-no?
+dl-masalah-4 | Ecco lo scontrino. L'ho provato in due prese diverse. | ÉK-ko lo skon-TRI-no. lo pro-VA-to in DU-é PRÉ-zé di-VÉR-sé.
+dl-masalah-5 | Va bene, adesso lo controllo. | va BÉ-né, a-DÉS-so lo kon-TROL-lo.
+dl-masalah-6 | Se possibile, preferirei cambiarlo con uno nuovo. | sé pos-SI-bi-lé, pré-fé-ri-RÉI kam-BYAR-lo kon U-no NUO-vo.
+dl-masalah-7 | Sì, è guasto. Glielo sostituiamo con uno nuovo. | si, é GUAS-to. LYÉ-lo sos-ti-tu-YA-mo kon U-no NUO-vo.
+dl-masalah-8 | Grazie. È ancora in garanzia? | GRAT-tsyé. é ang-KO-ra in ga-ran-TSI-a?
+dl-masalah-9 | Sì, la garanzia è di un anno. Ci scusi ancora. | si, la ga-ran-TSI-a é di u-NAN-no. ci SKU-zi ang-KO-ra.
+dl-masalah-10 | Non si preoccupi. Il problema è risolto. | non si pré-OK-ku-pi. il pro-BLÉ-ma é ri-SOL-to.
 `;
