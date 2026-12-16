@@ -1,9 +1,9 @@
 // Periksa data ujian: id unik, kunci jawaban valid, opsi tidak kembar,
 // batas kata model jawaban, dan jumlah soal minimal per ujian.
 //
-// Pemakaian (data dikompilasi dulu ke .tmp):
-//   npx tsc src/data/exams/index.ts --outDir .tmp/exams --rootDir src --module commonjs --target es2022 --skipLibCheck --esModuleInterop --ignoreConfig
-//   node scripts/check-exams.mjs [id-awalan ...]
+// Pemakaian: `npm run check:exams` (bagian dari `npm run check`) mengompilasi
+// data ujian ke .tmp/exams lalu menjalankan berkas ini. Untuk sebagian ujian saja:
+//   npm run check:exams -- [id-awalan ...]
 import { createRequire } from "node:module";
 import path from "node:path";
 
