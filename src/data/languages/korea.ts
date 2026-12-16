@@ -1019,7 +1019,7 @@ h3 | 의사를 불러 주세요! | uisareul bulleo juseyo!
 c1 | 오늘 정말 더워요. | oneul jeongmal deowoyo.
 c2 | 내일 비가 올 거예요. | naeil biga ol geoyeyo.
 c3 | 날씨가 좋아요. | nalssiga joayo.
-g1 | 저는 회사에서 일해요. | jeoneun hoesa-eseo ilhaeyo.
+g1 | 저는 회사에서 일해요. | jeoneun hoesaeseo ilhaeyo.
 g2 | 저는 매일 공부해요. | jeoneun maeil gongbuhaeyo.
 g3 | 취미가 뭐예요? | chwimiga mwoyeyo?
 o1 | 음악 듣는 것을 좋아해요. | eumak deunneun geoseul joahaeyo.
@@ -1143,14 +1143,14 @@ pm4 | 청구서는 이메일로 보내 드리겠습니다. | cheongguseoneun ime
       title: "Kata kerja di akhir kalimat",
       body: "Bahasa Indonesia berurutan subjek, kata kerja, objek, tapi bahasa Korea menaruh kata kerja paling akhir: subjek, objek, lalu kata kerja. Bayangkan 'saya nasi makan': 저는 밥을 먹어요. Keterangan tempat, waktu, dan kata tanya juga datang sebelum kata kerja, misalnya 식당에서 점심을 먹어요. Partikel di belakang kata sudah menunjukkan fungsinya. Jangan sampai terbawa urutan bahasa Indonesia lalu menulis 저는 먹어요 밥을.",
       examples: `
-저는 밥을 먹어요. | jeoneun bab-eul meogeoyo. | Saya makan nasi.`,
+저는 밥을 먹어요. | jeoneun babeul meogeoyo. | Saya makan nasi.`,
     },
     {
       title: "Partikel subjek, topik, dan objek",
       body: "Bahasa Indonesia mengandalkan urutan kata, sedangkan bahasa Korea menempelkan partikel di belakang kata. 은/는 menandai topik, 이/가 menandai subjek, dan 을/를 menandai objek. Pilih bentuk pertama kalau katanya berakhir konsonan (사람은, 빵을) dan bentuk kedua kalau berakhir vokal (저는, 커피를). Untuk menjawab 누가 (siapa), pakai 이/가. Yang sering keliru: memakai 을/를 untuk kata sifat seperti 좋아요, padahal kata sifat tidak punya objek. Yang benar 날씨가 좋아요.",
       examples: `
-저는 학생이에요. | jeoneun haksaeng-ieyo. | Saya pelajar.
-커피를 마셔요. | keopi-reul masyeoyo. | (Saya) minum kopi.`,
+저는 학생이에요. | jeoneun haksaengieyo. | Saya pelajar.
+커피를 마셔요. | keopireul masyeoyo. | (Saya) minum kopi.`,
     },
     {
       title: "Akhiran -요 untuk sopan sehari-hari",

@@ -8739,6 +8739,73 @@ h3 {
   color: var(--pen-strong);
 }
 
+/* Trik guru les di kartu topik: tertutup dulu agar kartu tetap ringkas. */
+.grammar-coach {
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--pen-wash);
+}
+
+.grammar-coach > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.grammar-coach > summary::-webkit-details-marker {
+  display: none;
+}
+
+.grammar-coach > summary::after {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 160ms var(--ease);
+}
+
+.grammar-coach[open] > summary::after {
+  transform: rotate(-135deg);
+}
+
+.grammar-coach > summary > svg {
+  flex: none;
+  color: var(--pen-strong, var(--pen));
+}
+
+.grammar-coach > summary > span {
+  display: grid;
+}
+
+.grammar-coach > summary:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+
+.grammar-coach[open] {
+  padding-bottom: 12px;
+}
+
+.grammar-coach-say,
+.grammar-coach .coach {
+  margin: 0 12px;
+}
+
+.grammar-coach-say {
+  padding-top: 10px;
+  border-top: 1.5px dashed var(--rule-strong);
+  line-height: 1.55;
+}
+
 .grammar-practice {
   display: flex;
   flex-wrap: wrap;
