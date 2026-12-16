@@ -368,7 +368,7 @@ function OnlineLookup({ initial }: { initial: string }) {
         </p>
       )}
 
-      <div className="mt-5" style={{ display: "grid", gap: 6 }}>
+      <div className="mt-5 dict-out" style={{ display: "grid" }}>
         <a className="small row" style={{ gap: 6 }} href={gt} target="_blank" rel="noreferrer">
           Buka di Google Terjemahan <ExternalLink size={13} aria-hidden />
         </a>

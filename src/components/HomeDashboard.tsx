@@ -85,8 +85,8 @@ export function HomeDashboard({ languages }: { languages: DashLang[] }) {
       <div className="wrap">
         <div className="dash-head">
           <h2 id="dash-title">Dashboard belajarmu</h2>
-          <Link href="/progres/" className="dash-more small">
-            Progres lengkap <ChevronRight size={16} aria-hidden />
+          <Link href="/progres/" className="dash-more small" aria-label="Progres lengkap">
+            Progres<span className="dash-more-extra">&nbsp;lengkap</span> <ChevronRight size={16} aria-hidden />
           </Link>
         </div>
 
