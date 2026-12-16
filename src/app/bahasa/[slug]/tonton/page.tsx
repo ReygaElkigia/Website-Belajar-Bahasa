@@ -40,7 +40,7 @@ const STEPS = [
   },
   {
     t: "Baca dalam bahasa aslinya",
-    d: "Nyalakan subtitle bahasa yang dipelajari (tombol CC) bila tersedia, bukan subtitle Indonesia.",
+    d: "Kalau ada, nyalakan subtitle dalam bahasa yang kamu pelajari (tombol CC), jangan subtitle Indonesia.",
   },
   {
     t: "Tirukan",
@@ -48,7 +48,7 @@ const STEPS = [
   },
   {
     t: "Ulangi besok",
-    d: "Klip yang sama terasa jauh lebih mudah pada tontonan ketiga. Itu tanda kemajuan.",
+    d: "Klip yang sama terasa jauh lebih mudah di tontonan ketiga. Itu tandanya kamu maju.",
   },
 ];
 
@@ -96,8 +96,8 @@ export default async function WatchPage({
             <h2>Adegan</h2>
             <p className="muted">
               Dialog pendek bergaya {m.media}, ditulis khusus untuk belajar.
-              Putar adegannya, lalu coba mode bayangan: setiap kalimat diputar,
-              kemudian giliranmu menirukan.
+              Putar adegannya, lalu coba mode bayangan: tiap kalimat diputar
+              sekali, lalu giliranmu menirukan.
             </p>
           </div>
           <div className="scene-grid">
@@ -157,9 +157,9 @@ export default async function WatchPage({
           <div className="section-head">
             <h2>Klip resmi</h2>
             <p className="muted">
-              Diputar langsung dari kanal YouTube pemegang hak, dengan alat
-              belajar: kecepatan lambat, mundur 5 detik, ulang bagian, dan jeda
-              otomatis untuk shadowing.
+              Klipnya diputar langsung dari kanal YouTube pemegang hak. Kamu
+              bisa memperlambatnya, mundur 5 detik, mengulang satu bagian, atau
+              memakai jeda otomatis untuk shadowing.
             </p>
           </div>
           <ol className="watch-steps">

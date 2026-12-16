@@ -41,7 +41,7 @@ export default async function MiniGamePage({ params }: { params: Promise<{ slug:
             <span>Mini game</span>
           </nav>
           <h1>Mini game bahasa {l.name}</h1>
-          <p className="lead">Hafalkan kosakata sambil bermain: tangkap kata yang jatuh, susun hurufnya, cari pasangan kartunya, adu cepat menebak artinya, atau tebak dari suaranya saja.</p>
+          <p className="lead">Hafalan kosakata sambil main. Ada lima game pendek, dari menangkap kata yang berjatuhan sampai menebak kata cuma dari suaranya.</p>
           <VoiceNotice tts={l.tts} name={l.name} />
         </div>
       </PageHero>

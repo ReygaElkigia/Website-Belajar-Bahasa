@@ -243,7 +243,7 @@ export function Welcome({ stats }: { stats: SiteStats }) {
                 {DEMO && (
                   <p className="small welcome-demo">
                     <strong>Mode demo.</strong> Login Google belum tersambung ke server, jadi tidak ada data yang dikirim ke Google. Isi
-                    nama panggilan untuk mencoba.
+                    nama panggilan saja untuk mencobanya.
                   </p>
                 )}
                 <label htmlFor="welcome-name">Nama panggilan</label>
@@ -385,7 +385,7 @@ function EmailAuth({
         </div>
         {tab === "daftar" && (
           <p id="auth-password-hint" className="small muted welcome-hint">
-            Minimal {MIN_PASSWORD} karakter. Kata sandi tidak disimpan apa adanya, hanya sidik acaknya (hash).
+            Minimal {MIN_PASSWORD} karakter. Kata sandimu tidak disimpan mentah-mentah, cuma sidik acaknya (hash).
           </p>
         )}
         {error && (
@@ -404,7 +404,7 @@ function EmailAuth({
         </p>
         {DEMO && (
           <p className="small welcome-demo">
-            <strong>Mode demo.</strong> Akun disimpan hanya di browser ini, tidak dikirim ke server mana pun.
+            <strong>Mode demo.</strong> Akunmu cuma disimpan di browser ini dan tidak dikirim ke server mana pun.
           </p>
         )}
       </form>

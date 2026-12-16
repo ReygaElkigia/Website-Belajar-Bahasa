@@ -60,8 +60,8 @@ export function Plans() {
     <>
       {DEMO && (
         <p className="plans-demo" role="note">
-          <strong>Mode demo:</strong> login Google dan pembayaran masih disimulasikan. Tidak ada uang yang ditarik dan tidak ada data
-          yang dikirim ke Google atau Midtrans. Status langganan hanya disimpan di perangkat ini.
+          <strong>Mode demo:</strong> login Google dan pembayaran masih disimulasikan. Tidak ada uang yang ditarik, dan tidak ada data
+          yang dikirim ke Google atau Midtrans. Status langganan cuma disimpan di perangkat ini.
         </p>
       )}
 
@@ -124,8 +124,8 @@ export function Plans() {
       </div>
 
       <p className="small muted plans-terms">
-        Dengan berlangganan, Anda menyetujui <Link href="/syarat/">Syarat dan Ketentuan</Link> dan{" "}
-        <Link href="/pengembalian-dana/">Kebijakan Pengembalian Dana</Link>. Tidak cocok? Pengembalian penuh dalam {LEGAL.refundDays} hari sejak
+        Dengan berlangganan, kamu menyetujui <Link href="/syarat/">Syarat dan Ketentuan</Link> dan{" "}
+        <Link href="/pengembalian-dana/">Kebijakan Pengembalian Dana</Link>. Ternyata tidak cocok? Uangmu bisa kembali penuh dalam {LEGAL.refundDays} hari sejak
         pembayaran pertama. Butuh bantuan? <Link href="/kontak/">Hubungi kami</Link>.
       </p>
 
@@ -133,7 +133,7 @@ export function Plans() {
         <div className="plans-signin">
           {!s.account ? (
             <p>
-              Untuk berlangganan, <Link href="/mulai/">masuk atau daftar</Link> dulu agar langganan terikat ke akunmu.
+              Untuk berlangganan, <Link href="/mulai/">masuk atau daftar</Link> dulu supaya langganannya tercatat di akunmu.
             </p>
           ) : (
             <form
@@ -143,8 +143,8 @@ export function Plans() {
               }}
             >
               <p>
-                Kamu masuk sebagai tamu. Langganan perlu akun Google agar bisa dipakai di perangkat lain. Hubungkan akun (demo), progresmu
-                tetap aman:
+                Kamu masuk sebagai tamu. Supaya langganan bisa dipakai di perangkat lain, kamu perlu akun Google. Hubungkan akunmu (demo),
+                progresmu tidak akan hilang:
               </p>
               <div className="row" style={{ gap: 8, flexWrap: "wrap" }}>
                 <label className="sr-only" htmlFor="plans-name">
@@ -221,7 +221,7 @@ export function Plans() {
                   Lanjut bayar {rupiah(plan.price)}
                 </button>
                 <p className="small muted">
-                  Pembayaran akan diproses oleh Midtrans setelah tersambung. Dengan membayar, Anda menyetujui{" "}
+                  Nanti pembayarannya diproses Midtrans setelah tersambung. Dengan membayar, kamu menyetujui{" "}
                   <Link href="/syarat/">Syarat dan Ketentuan</Link> dan <Link href="/pengembalian-dana/">Kebijakan Pengembalian Dana</Link>.
                 </p>
               </form>
@@ -231,7 +231,7 @@ export function Plans() {
               <div className="pay-wait">
                 <PayInstructions method={method} orderId={orderId} />
                 <p className="pay-demo-note small">
-                  Mode demo: tidak ada tagihan sungguhan. Tekan tombol di bawah untuk mensimulasikan pembayaran yang berhasil.
+                  Mode demo: tidak ada tagihan sungguhan. Tekan tombol di bawah untuk mencoba alur pembayaran yang berhasil.
                 </p>
                 <div className="row" style={{ gap: 8, flexWrap: "wrap" }}>
                   <button type="button" className="btn btn-primary" onClick={pay}>
@@ -277,11 +277,11 @@ function PayInstructions({ method, orderId }: { method: PayMethod; orderId: stri
   if (method.group === "va")
     return (
       <p>
-        Di versi asli, kamu mendapat nomor {method.label} untuk ditransfer lewat m-banking atau ATM. Contoh: <code>8808 0000 0000 0000</code>{" "}
+        Di versi asli, kamu menerima nomor {method.label}, lalu tinggal transfer lewat m-banking atau ATM. Contoh: <code>8808 0000 0000 0000</code>{" "}
         (bukan nomor sungguhan).
       </p>
     );
-  return <p>Di versi asli, data kartu diisi di halaman aman Midtrans, bukan di Tutur. Mode demo tidak meminta nomor kartu.</p>;
+  return <p>Di versi asli, kamu mengisi data kartu di halaman aman Midtrans, bukan di Tutur. Mode demo tidak meminta nomor kartu.</p>;
 }
 
 /** Pola kotak-kotak mirip kode QR, dibangkitkan dari nomor pesanan. Tidak bisa dipindai. */

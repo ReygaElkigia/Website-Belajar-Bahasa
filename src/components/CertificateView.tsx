@@ -104,7 +104,7 @@ export function CertificateView({ languages }: { languages: LangLite[] }) {
       <div className="empty">
         <p>Sertifikat tidak ditemukan.</p>
         <Link className="btn btn-primary" href="/progres/#sertifikat">
-          Lihat sertifikat saya
+          Lihat sertifikatmu
         </Link>
       </div>
     );
@@ -115,8 +115,8 @@ export function CertificateView({ languages }: { languages: LangLite[] }) {
     return (
       <div className="empty">
         <p>
-          Sertifikat bahasa {lang.name} {q.l} belum didapat: {done} dari {inLevel.length} unit selesai. Selesaikan semua unit level ini
-          untuk membukanya.
+          Sertifikat bahasa {lang.name} {q.l} belum terbuka. Baru {done} dari {inLevel.length} unit yang selesai. Tuntaskan semua unit
+          di level ini untuk membukanya.
         </p>
         <Link className="btn btn-primary" href={`/bahasa/${lang.slug}/jalur/`}>
           Lanjut belajar
@@ -143,7 +143,7 @@ export function CertificateView({ languages }: { languages: LangLite[] }) {
         </Link>
         <label className="cert-name-field">
           <span className="small">Nama di sertifikat</span>
-          <input className="cert-input" value={name} maxLength={48} onChange={(e) => saveName(e.target.value)} placeholder="Tulis nama Anda" />
+          <input className="cert-input" value={name} maxLength={48} onChange={(e) => saveName(e.target.value)} placeholder="Tulis namamu" />
         </label>
         <button type="button" className="btn btn-primary" onClick={() => window.print()}>
           <Printer size={18} aria-hidden /> Cetak atau simpan PDF

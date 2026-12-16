@@ -21,7 +21,7 @@ export function unitTeach(l: Language, u: Unit, index: number, topics: GrammarTo
   const goal: TeachSlide = {
     kicker: `Unit ${index + 1} · ${u.level}`,
     title: u.title,
-    say: `${u.summary}\n\nDi unit ini ada ${words} kata baru dan ${phrases.length} frasa${rules.length ? `, ditambah ${rules.length === 1 ? "satu aturan" : `${rules.length} aturan`} tata bahasa` : ""}. Dengarkan beberapa frasa yang akan kamu kuasai di akhir unit.`,
+    say: `${u.summary}\n\nDi unit ini ada ${words} kata baru dan ${phrases.length} frasa${rules.length ? `, ditambah ${rules.length === 1 ? "satu aturan" : `${rules.length} aturan`} tata bahasa` : ""}. Coba dengarkan beberapa frasa yang sudah bisa kamu pakai di akhir unit nanti.`,
     examples: sample.map((p) => ({ text: p.term.word, roman: p.term.roman ?? p.term.baca, meaning: p.meaning })),
     mood: "wave",
   };
@@ -52,9 +52,9 @@ export function unitTeach(l: Language, u: Unit, index: number, topics: GrammarTo
     kicker: "Rencana belajar",
     title: "Urutan pelajaran unit ini",
     say: rules.some((t) => t.drills.length)
-      ? "Sekarang coba tiga soal singkat tentang aturan tadi. Setelah itu, ikuti pelajaran unit ini dari atas ke bawah. Aturan tadi akan muncul lagi di latihan kalimat."
+      ? "Sekarang coba tiga soal singkat tentang aturan tadi. Setelah itu, ikuti pelajaran unit ini dari atas ke bawah. Aturan tadi nanti muncul lagi di latihan kalimat."
       : recap.length
-        ? "Coba tiga soal ulangan singkat dulu. Setelah itu, unit ini fokus pada kata dan ungkapan baru: ikuti pelajarannya dari atas ke bawah."
+        ? "Coba tiga soal ulangan singkat dulu. Sisanya, unit ini fokus pada kata dan ungkapan baru. Ikuti saja pelajarannya dari atas ke bawah."
         : "Unit ini fokus pada kata dan ungkapan. Ikuti pelajarannya dari atas ke bawah, satu per satu.",
     points: planOf(u.id),
     mood: "proud",
@@ -74,9 +74,9 @@ function planOf(unit: string): string[] {
   const use = count("puzzle");
   if (use) out.push(`Latihan kalimat${times(use)}: pakai kata baru dan aturan tadi dalam kalimat.`);
   const phrases = count("chat");
-  if (phrases) out.push(`Frasa${times(phrases)}: ungkapan siap pakai, disusun dan didengarkan.`);
+  if (phrases) out.push(`Frasa${times(phrases)}: ungkapan siap pakai untuk kamu susun dan dengarkan.`);
   if (count("talk")) out.push("Percakapan: dengarkan dialog, lalu bermain peran.");
   if (count("free")) out.push("Bicara bebas: jawab pertanyaan dengan kalimatmu sendiri.");
-  out.push("Tantangan unit: ulangan semua materi, lulus dengan akurasi 70%.");
+  out.push("Tantangan unit: ulangan semua materi. Kamu lulus kalau akurasinya minimal 70%.");
   return out;
 }

@@ -66,10 +66,10 @@ export default function KanjiHome() {
           <div className="panel mt-7 kj-note">
             <h2 style={{ fontSize: 20 }}>Tentang daftar ini</h2>
             <p className="small">
-              Sejak format baru JLPT berlaku pada 2010, Japan Foundation dan JEES tidak lagi menerbitkan daftar kanji resmi per level. Karena itu
-              semua daftar kanji N5 sampai N1 yang beredar adalah rekonstruksi. Tutur memakai daftar Jonathan Waller (tanos.co.uk), yang paling
-              luas dipakai buku dan aplikasi belajar. Level ujian sungguhan bisa memuat kanji di luar daftar ini, jadi anggap daftar ini sebagai
-              peta belajar, bukan bocoran soal.
+              Sejak format baru JLPT berlaku pada 2010, Japan Foundation dan JEES tidak lagi menerbitkan daftar kanji resmi per level. Jadi
+              semua daftar kanji N5 sampai N1 yang beredar itu hasil rekonstruksi. Tutur pakai daftar Jonathan Waller (tanos.co.uk), yang paling
+              banyak dipakai buku dan aplikasi belajar. Ujian sungguhan bisa saja memuat kanji di luar daftar ini. Anggap saja daftar ini peta
+              belajar, bukan bocoran soal.
             </p>
           </div>
           <KanjiCredit />

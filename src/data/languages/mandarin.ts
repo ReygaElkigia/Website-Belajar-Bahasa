@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "字",
   speakers: 1140,
   challenge: 4,
-  challengeNote: "Tata bahasanya sederhana dan mirip bahasa Indonesia, tetapi nada dan karakternya menuntut latihan rutin.",
+  challengeNote: "Tata bahasanya sederhana dan mirip bahasa Indonesia, tapi nada dan karakternya butuh latihan rutin.",
   regions: "Tiongkok, Taiwan, Singapura, dan komunitas Tionghoa di Indonesia",
   about:
-    "Bahasa dengan penutur asli terbanyak di dunia. Tidak ada konjugasi, gender, atau bentuk jamak, sehingga tata bahasanya terasa ringan. Tantangannya ada di empat nada dan ribuan karakter. Pinyin membantu Anda membaca bunyi sejak hari pertama.",
+    "Bahasa dengan penutur asli terbanyak di dunia. Tidak ada konjugasi, gender, atau bentuk jamak, jadi tata bahasanya terasa ringan. Tantangannya ada di empat nada dan ribuan karakter. Dengan pinyin, kamu sudah bisa membaca bunyinya dari hari pertama.",
   vocab: `
 halo | 你好 | nǐ hǎo
 pagi | 早上好 | zǎoshang hǎo
@@ -1106,7 +1106,7 @@ pm4 | 发票会通过电子邮件发送。 | fāpiào huì tōngguò diànzǐ y�
   alphabet: {
     title: "Pinyin, nada, dan karakter",
     intro:
-      "Pinyin adalah ejaan Latin untuk bunyi Mandarin. Setiap suku kata punya nada, dan nada yang berbeda mengubah arti. Pelajari nada dulu, lalu bunyi awal (inisial), lalu karakter dasar.",
+      "Pinyin adalah ejaan Latin untuk bunyi Mandarin. Tiap suku kata punya nada, dan beda nada berarti beda arti. Pelajari nadanya dulu, lalu bunyi awal (inisial), baru karakter dasar.",
     sections: [
       {
         title: "Empat nada dan nada netral",
@@ -1134,26 +1134,26 @@ pm4 | 发票会通过电子邮件发送。 | fāpiào huì tōngguò diànzǐ y�
   grammar: [
     {
       title: "Urutan kata seperti bahasa Indonesia",
-      body: "Kabar baiknya, urutan dasar bahasa Mandarin sama dengan bahasa Indonesia: subjek, kata kerja, lalu objek. 我吃米饭 berarti 'saya makan nasi', kata demi kata. Tempat tujuan langsung mengikuti kata kerja tanpa kata 'ke': 去学校. Dengan 教, orangnya disebut dulu, baru pelajarannya: 老师教我们中文. Jebakannya, terbawa pola bahasa lain lalu menaruh objek sebelum kata kerja, seperti 我米饭吃, padahal yang benar tetap 我吃米饭.",
+      body: "Urutan dasar bahasa Mandarin sama dengan bahasa Indonesia: subjek, kata kerja, lalu objek. 我吃米饭 berarti 'saya makan nasi', kata demi kata. Tempat tujuan langsung mengikuti kata kerja tanpa kata 'ke': 去学校. Dengan 教, orangnya disebut dulu, baru pelajarannya: 老师教我们中文. Kalau kamu sudah belajar bahasa lain, jangan terbawa polanya lalu menaruh objek sebelum kata kerja, seperti 我米饭吃. Yang benar tetap 我吃米饭.",
       examples: `
 我吃米饭。 | wǒ chī mǐfàn. | Saya makan nasi.`,
     },
     {
       title: "Kata kerja tidak berubah",
-      body: "Seperti bahasa Indonesia, kata kerja Mandarin tidak pernah berubah bentuk, siapa pun pelakunya dan kapan pun kejadiannya. Waktu ditunjukkan dengan keterangan seperti 昨天 (kemarin), 明天 (besok), atau 每天 (setiap hari), yang diletakkan sebelum kata kerja. Partikel 了 (le) menandai tindakan yang sudah selesai: 我昨天吃了米饭. Jebakannya, memakai 了 untuk kebiasaan atau rencana, seperti 我明天买了, padahal 了 hanya untuk yang sudah terjadi.",
+      body: "Sama seperti bahasa Indonesia, kata kerja Mandarin tidak pernah berubah bentuk, siapa pun pelakunya dan kapan pun kejadiannya. Waktu ditunjukkan dengan keterangan seperti 昨天 (kemarin), 明天 (besok), atau 每天 (setiap hari), yang diletakkan sebelum kata kerja. Partikel 了 (le) menandai tindakan yang sudah selesai: 我昨天吃了米饭. Banyak pelajar memakai 了 untuk kebiasaan atau rencana, seperti 我明天买了, padahal 了 cuma untuk yang sudah terjadi.",
       examples: `
 我昨天吃了米饭。 | wǒ zuótiān chī le mǐfàn. | Kemarin saya makan nasi.`,
     },
     {
       title: "Pertanyaan ya/tidak dengan 吗",
-      body: "Bahasa Indonesia sering membuka pertanyaan dengan 'apakah'. Bahasa Mandarin cukup menambah 吗 (ma) di akhir kalimat pernyataan, tanpa mengubah urutan kata: 你是学生 menjadi 你是学生吗. Jawabannya biasanya mengulang kata kerja: 是 atau 不是, 有 atau 没有. Jebakannya, menaruh 吗 di depan seperti 'apakah', atau memakainya bersama kata tanya lain seperti 什么 dan 几, padahal kalimat itu sudah berupa pertanyaan.",
+      body: "Bahasa Indonesia sering membuka pertanyaan dengan 'apakah'. Bahasa Mandarin cukup menambah 吗 (ma) di akhir kalimat pernyataan, tanpa mengubah urutan kata: 你是学生 jadi 你是学生吗. Jawabannya biasanya mengulang kata kerja: 是 atau 不是, 有 atau 没有. Hati-hati, 吗 tidak ditaruh di depan seperti 'apakah', dan tidak dipakai bersama kata tanya lain seperti 什么 dan 几, karena kalimat itu sudah berupa pertanyaan.",
       examples: `
 你是学生。 | nǐ shì xuéshēng. | Kamu pelajar.
 你是学生吗？ | nǐ shì xuéshēng ma? | Apakah kamu pelajar?`,
     },
     {
       title: "Kata penggolong",
-      body: "Seperti 'seorang', 'sebuah', atau 'segelas' dalam bahasa Indonesia, bahasa Mandarin memakai penggolong di antara angka dan benda. Polanya angka + penggolong + benda: 一本书, 一杯水. 个 (ge) adalah penggolong umum, 本 untuk buku, 张 untuk benda tipis seperti tiket, 只 untuk hewan kecil, dan 杯 untuk minuman segelas. Jebakannya, penggolong di sini wajib: 我有一哥哥 salah, yang benar 我有一个哥哥.",
+      body: "Mirip 'seorang', 'sebuah', atau 'segelas' dalam bahasa Indonesia, bahasa Mandarin pakai penggolong di antara angka dan benda. Polanya angka + penggolong + benda: 一本书, 一杯水. 个 (ge) adalah penggolong umum, 本 untuk buku, 张 untuk benda tipis seperti tiket, 只 untuk hewan kecil, dan 杯 untuk minuman segelas. Bedanya, di Mandarin penggolong itu wajib: 我有一哥哥 salah, yang benar 我有一个哥哥.",
       examples: `
 一个人 | yí ge rén | seorang
 一本书 | yì běn shū | sebuah buku

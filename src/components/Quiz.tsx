@@ -135,8 +135,8 @@ export function Quiz({ items, pool, langSlug, langName, tts, dir, unitId, nextHr
         <NativePrefetch tts={tts} items={items.map((it) => ({ word: it.word }))} />
         <h3>Uji diri: {Math.min(count, items.length)} soal</h3>
         <p className="muted small">
-          Pilih arti kata, pilih kata yang tepat, {canListen ? "dan tebak kata dari suaranya" : "dalam tiga sampai empat pilihan"}.
-          Gunakan tombol angka 1 sampai 4 di papan ketik.
+          Kamu akan memilih arti kata dan kata yang tepat{canListen ? ", juga menebak kata dari suaranya" : " dari tiga sampai empat pilihan"}.
+          Kalau pakai papan ketik, tekan angka 1 sampai 4.
         </p>
         <div className="btn-row mt-4">
           <button type="button" className="btn btn-primary" onClick={start}>
@@ -163,8 +163,8 @@ export function Quiz({ items, pool, langSlug, langName, tts, dir, unitId, nextHr
           {passed
             ? unitId
               ? "Unit ini ditandai selesai."
-              : "Hasil yang bagus."
-            : "Ulangi kosakata di atas, lalu coba sekali lagi. Unit ditandai selesai dengan skor 70 ke atas."}
+              : "Hasilnya bagus."
+            : "Ulang lagi kosakata di atas, lalu coba sekali lagi. Unit dianggap selesai kalau skormu 70 ke atas."}
         </p>
         <div className="btn-row mt-5">
           {passed && nextHref && (

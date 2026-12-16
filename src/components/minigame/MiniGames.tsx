@@ -35,9 +35,9 @@ export interface MiniResult {
 const GAMES: { id: MiniGameId; title: string; blurb: string; icon: typeof CloudRain }[] = [
   { id: "hujan", title: "Hujan Kata", blurb: "Kata berjatuhan dari langit. Ketuk yang artinya cocok sebelum menyentuh tanah.", icon: CloudRain },
   { id: "susun", title: "Susun Kata", blurb: "Dengarkan, lalu susun keping huruf menjadi kata yang benar.", icon: Puzzle },
-  { id: "memori", title: "Kartu Memori", blurb: "Buka dua kartu sekaligus dan temukan pasangan kata dengan artinya.", icon: LayoutGrid },
+  { id: "memori", title: "Kartu Memori", blurb: "Buka dua kartu sekaligus, lalu cari pasangan kata dan artinya.", icon: LayoutGrid },
   { id: "cocok", title: "Cocok atau Tidak", blurb: "Kata dan arti muncul bergantian. Putuskan secepatnya: cocok atau tidak? Waktumu 45 detik.", icon: Timer },
-  { id: "dengar", title: "Dengar & Tebak", blurb: "Dengarkan kata tanpa melihat tulisannya, lalu pilih artinya. Latihan telinga untuk 10 soal.", icon: Headphones },
+  { id: "dengar", title: "Dengar & Tebak", blurb: "Dengarkan kata tanpa melihat tulisannya, lalu pilih artinya. Sepuluh soal untuk melatih telinga.", icon: Headphones },
 ];
 const gameById = Object.fromEntries(GAMES.map((g) => [g.id, g]));
 
@@ -99,7 +99,7 @@ export function MiniGames({ lang, levels }: { lang: GameLang; levels: string[] }
     [lang.slug],
   );
 
-  if (failed) return <p className="notice">Kosakata belum bisa dimuat. Periksa sambungan internet lalu muat ulang halaman.</p>;
+  if (failed) return <p className="notice">Kosakata belum bisa dimuat. Cek sambungan internetmu, lalu muat ulang halaman.</p>;
 
   if (screen.kind === "play") {
     const props = { lang, pool, onFinish: finish };
@@ -222,7 +222,7 @@ export function MiniGames({ lang, levels }: { lang: GameLang; levels: string[] }
           </li>
         ))}
       </ul>
-      <p className="tiny muted mt-4">Setiap jawaban benar memberi 2 XP (paling banyak 30 XP per permainan). Rekor tersimpan di perangkat ini.</p>
+      <p className="tiny muted mt-4">Tiap jawaban benar dapat 2 XP (paling banyak 30 XP per permainan). Rekormu tersimpan di perangkat ini.</p>
     </div>
   );
 }

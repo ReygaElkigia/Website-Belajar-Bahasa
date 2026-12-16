@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "Ññ",
   speakers: 560,
   challenge: 1,
-  challengeNote: "Dibaca seperti ditulis dan vokalnya sama dengan bahasa Indonesia. Salah satu bahasa termudah untuk dimulai.",
+  challengeNote: "Dibaca seperti tulisannya dan vokalnya sama dengan bahasa Indonesia. Salah satu bahasa yang paling gampang untuk memulai.",
   regions: "Spanyol, Meksiko, dan hampir seluruh Amerika Latin",
   about:
-    "Bahasa kedua terbesar di dunia menurut jumlah penutur asli. Bagi penutur Indonesia, pelafalannya terasa sangat alami: a, i, u, e, o dibaca jelas dan ejaannya hampir selalu konsisten.",
+    "Bahasa kedua terbesar di dunia menurut jumlah penutur asli. Bagi penutur Indonesia, pelafalannya terasa alami sekali: a, i, u, e, o dibaca jelas dan ejaannya hampir selalu konsisten.",
   vocab: `
 halo | Hola
 pagi | Buenos días
@@ -1106,7 +1106,7 @@ pm4 | La factura se enviará por correo electrónico.
   alphabet: {
     title: "Alfabet dan bunyi",
     intro:
-      "Bahasa Spanyol dibaca hampir persis seperti ditulis. Cukup kenali beberapa huruf dan pasangan huruf yang bunyinya berbeda dari bahasa Indonesia.",
+      "Bahasa Spanyol dibaca hampir persis seperti tulisannya. Kamu cukup mengenali beberapa huruf dan pasangan huruf yang bunyinya beda dari bahasa Indonesia.",
     sections: [
       {
         title: "Huruf dan pola bunyi",
@@ -1119,21 +1119,21 @@ pm4 | La factura se enviará por correo electrónico.
   grammar: [
     {
       title: "Dua gender: el dan la",
-      body: "Bahasa Indonesia tidak mengenal gender kata benda, tetapi bahasa Spanyol punya dua: maskulin dan feminin. Maskulin memakai el, feminin memakai la, dan jamaknya los dan las. Umumnya kata berakhiran -o maskulin (el libro) dan berakhiran -a feminin (la casa), sedangkan akhiran -dad dan -ción selalu feminin. Jebakannya, ada pengecualian yang sering dipakai, seperti el mapa, el día, dan la mano, jadi hafalkan kata benda bersama artikelnya.",
+      body: "Bahasa Indonesia tidak mengenal gender kata benda, tapi bahasa Spanyol punya dua: maskulin dan feminin. Maskulin pakai el, feminin pakai la, dan jamaknya los dan las. Umumnya kata berakhiran -o maskulin (el libro) dan berakhiran -a feminin (la casa), sedangkan akhiran -dad dan -ción selalu feminin. Tapi ada pengecualian yang sering dipakai, seperti el mapa, el día, dan la mano, jadi hafalkan kata benda sekalian dengan artikelnya.",
       examples: `
 el libro | buku
 la casa | rumah`,
     },
     {
       title: "Subjek boleh dihilangkan",
-      body: "Dalam bahasa Indonesia, 'saya' atau 'kamu' harus disebut agar jelas siapa pelakunya. Dalam bahasa Spanyol, akhiran kata kerja sudah memberi tahu pelakunya: hablo pasti saya, hablas pasti kamu, hablamos pasti kami. Karena itu yo, tú, dan nosotros biasanya dihilangkan, dan hanya dipakai untuk menegaskan atau membedakan. Jebakannya, kata gantinya boleh hilang tetapi akhirannya tidak: dengan atau tanpa yo, bentuknya tetap vivo, bukan vive.",
+      body: "Dalam bahasa Indonesia, 'saya' atau 'kamu' harus disebut supaya jelas siapa pelakunya. Dalam bahasa Spanyol, akhiran kata kerja sudah memberi tahu pelakunya: hablo pasti saya, hablas pasti kamu, hablamos pasti kami. Makanya yo, tú, dan nosotros biasanya dibuang, dan cuma dipakai untuk menegaskan atau membedakan. Ingat, kata gantinya boleh hilang, akhirannya tidak: dengan atau tanpa yo, bentuknya tetap vivo, bukan vive.",
       examples: `
 (Yo) hablo español. | Saya berbicara bahasa Spanyol.
 ¿Hablas inglés? | Kamu bisa bahasa Inggris?`,
     },
     {
       title: "Dua kata 'adalah': ser dan estar",
-      body: "Bahasa Indonesia sering tanpa 'adalah' (saya pelajar, saya lelah), tetapi bahasa Spanyol wajib memilih salah satu dari dua kata kerja. Ser dipakai untuk identitas: pekerjaan, kebangsaan, asal, dan sifat dasar, seperti soy estudiante atau es de Chile. Estar dipakai untuk keadaan saat ini dan letak: estoy cansado, estoy en Madrid. Jebakannya, letak tempat selalu memakai estar meskipun tidak pernah berubah, jadi Barcelona está en Cataluña, bukan es.",
+      body: "Bahasa Indonesia sering tanpa 'adalah' (saya pelajar, saya lelah), tapi bahasa Spanyol wajib memilih salah satu dari dua kata kerja. Ser dipakai untuk identitas: pekerjaan, kebangsaan, asal, dan sifat dasar, seperti soy estudiante atau es de Chile. Estar dipakai untuk keadaan saat ini dan letak: estoy cansado, estoy en Madrid. Yang sering bikin bingung: letak tempat selalu pakai estar walaupun tidak pernah berubah, jadi Barcelona está en Cataluña, bukan es.",
       examples: `
 Soy estudiante. | Saya pelajar.
 Estoy cansado. | Saya (sedang) lelah.
@@ -1141,7 +1141,7 @@ Estoy en Madrid. | Saya (sedang) di Madrid.`,
     },
     {
       title: "Konjugasi kata kerja",
-      body: "Dalam bahasa Indonesia, 'bicara' sama untuk semua pelaku; dalam bahasa Spanyol akhirannya berubah. Kata kerja dibagi tiga kelompok menurut akhirannya: -ar, -er, dan -ir. Untuk hablar polanya hablo, hablas, habla, hablamos, hablan. Kelompok -er memakai vokal e: como, comes, come, comemos, comen, dan kelompok -ir hampir sama, kecuali vivimos. Jebakannya, memakai infinitif sebagai kata kerja utama, seperti yo comer, padahal yang benar yo como.",
+      body: "Dalam bahasa Indonesia, 'bicara' sama untuk semua pelaku, sedangkan dalam bahasa Spanyol akhirannya berubah. Kata kerja dibagi tiga kelompok menurut akhirannya: -ar, -er, dan -ir. Untuk hablar polanya hablo, hablas, habla, hablamos, hablan. Kelompok -er pakai vokal e: como, comes, come, comemos, comen, dan kelompok -ir hampir sama, kecuali vivimos. Banyak pemula memakai infinitif sebagai kata kerja utama, seperti yo comer, padahal yang benar yo como.",
       examples: `
 hablo, hablas, habla | saya, kamu, dia berbicara
 hablamos, hablan | kami, mereka berbicara`,

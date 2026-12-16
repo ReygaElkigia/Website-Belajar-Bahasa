@@ -97,7 +97,7 @@ export function ExamRunner({ examId, langSlug, part, tts, dir, onExit, timeLimit
       <div className="panel" aria-live="polite">
         <div className="row" style={{ gap: 14, flexWrap: "nowrap" }}>
           <Mascot mood={(autoPct ?? selfPct ?? 0) >= 70 ? "cheer" : "think"} size={110} live />
-          <p className="muted small">Selesai: {part.title}. Bonus +{XP.examPart} XP untuk bagian yang pertama kali selesai.</p>
+          <p className="muted small">Selesai: {part.title}. Kalau ini pertama kalinya kamu menuntaskan bagian ini, ada bonus +{XP.examPart} XP.</p>
         </div>
         <dl className="stats mt-4" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
           <div>
@@ -115,8 +115,8 @@ export function ExamRunner({ examId, langSlug, part, tts, dir, onExit, timeLimit
           </p>
         )}
         <p className="small muted mt-5">
-          Persentase ini hanya gambaran latihan dan tidak dikonversi ke skor resmi ujian, karena setiap penyelenggara
-          memakai skala dan pembobotan sendiri.
+          Persentase ini cuma gambaran latihan dan tidak dikonversi ke skor resmi, karena tiap penyelenggara
+          punya skala dan pembobotan sendiri.
         </p>
         <div className="btn-row mt-5">
           <button type="button" className="btn btn-primary" onClick={restart}>
@@ -287,7 +287,7 @@ export function AudioPlayer({ text, tts, cbt }: { text: string; tts: string; cbt
         Pelan
       </button>
       <span className="tiny muted">
-        {cbt ? "Dengarkan dengan saksama sebelum menjawab." : plays > 1 ? `Diputar ${plays} kali. Di ujian asli, audio biasanya hanya sekali atau dua kali.` : "Audio dibacakan oleh suara perangkat."}
+        {cbt ? "Dengarkan baik-baik sebelum menjawab." : plays > 1 ? `Sudah diputar ${plays} kali. Di ujian asli, audio biasanya cuma diputar sekali atau dua kali.` : "Audionya dibacakan suara bawaan perangkatmu."}
       </span>
     </div>
   );
@@ -627,9 +627,9 @@ export function Checklist({ items, onDone }: { items: string[]; onDone: (score: 
   const [on, setOn] = useState<boolean[]>(() => items.map(() => false));
   return (
     <div className="panel mt-5">
-      <h3>Nilai diri Anda</h3>
+      <h3>Nilai jawabanmu sendiri</h3>
       <p className="small muted" style={{ marginBottom: 12 }}>
-        Centang kriteria yang sudah Anda penuhi. Kriteria disusun dari aspek yang dinilai di ujian aslinya.
+        Centang kriteria yang sudah kamu penuhi. Daftarnya disusun dari aspek yang dinilai di ujian aslinya.
       </p>
       <ul className="checklist">
         {items.map((t, n) => (
@@ -729,7 +729,7 @@ function Speak({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<
         )}
       </div>
       {!supported && phase === "idle" && (
-        <p className="tiny muted mt-3">Peramban ini tidak bisa menuliskan ucapan. Bicaralah dengan keras, lalu nilai sendiri.</p>
+        <p className="tiny muted mt-3">Peramban ini tidak bisa menuliskan ucapanmu. Bicara saja dengan suara keras, lalu nilai sendiri.</p>
       )}
       {(phase === "talk" || phase === "after") && supported && (
         <div className="exam-answer mt-4">
@@ -820,7 +820,7 @@ function Write({ q, tts, dir, checked, onResult, cbt, bind }: TypeProps<Extract<
         disabled={submitted}
         onFocus={() => setStarted(true)}
         onChange={(e) => setText(e.target.value)}
-        placeholder={cbt ? "Ketik jawaban Anda di sini." : "Mulai menulis di sini. Waktu berjalan sejak Anda mengetik."}
+        placeholder={cbt ? "Ketik jawabanmu di sini." : "Mulai menulis di sini. Waktunya berjalan begitu kamu mengetik."}
       />
       <p className="small mt-2" style={{ color: under || over ? "var(--margin)" : "var(--ink-2)" }}>
         {words} {unit}{under ? `, kurang ${q.minWords! - words}` : ""}

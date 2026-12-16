@@ -18,8 +18,8 @@ export default function ExamsPage() {
         <div className="stack">
           <h1>Latihan ujian</h1>
           <p className="lead">
-            {exams.length} ujian kemahiran bahasa dengan jenis soal yang meniru format aslinya, dari IELTS dan PTE sampai JLPT
-            dan HSK. Info format diambil dari situs penyelenggara resmi; soal latihannya ditulis tim Tutur.
+            {exams.length} ujian kemahiran bahasa, dari IELTS dan PTE sampai JLPT dan HSK. Jenis soalnya dibuat mirip ujian
+            aslinya. Info formatnya kami ambil dari situs resmi penyelenggara, sedangkan soal latihannya ditulis tim Tutur.
           </p>
         </div>
       </PageHero>

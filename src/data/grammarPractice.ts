@@ -35,9 +35,9 @@ export interface GrammarGroup {
 }
 
 const GROUP_INFO: Record<GrammarGroupKey, { chip: string; title: string; about: string }> = {
-  A1: { chip: "A1", title: "Dasar", about: "Susunan kalimat, kata ganti, dan pola yang pertama kali ditemui." },
-  A2: { chip: "A2", title: "Kehidupan sehari-hari", about: "Pola untuk memesan, berbelanja, menanyakan arah, dan bercerita tentang kegiatan." },
-  B1: { chip: "A2–B1", title: "Bercerita dan membandingkan", about: "Masa lalu, rencana, dan perbandingan. Dipakai di unit Hobi sampai Cerita dan di bacaan bertingkat." },
+  A1: { chip: "A1", title: "Dasar", about: "Susunan kalimat, kata ganti, dan pola pertama yang akan kamu temui." },
+  A2: { chip: "A2", title: "Kehidupan sehari-hari", about: "Pola untuk memesan, belanja, menanyakan arah, dan menceritakan kegiatanmu." },
+  B1: { chip: "A2–B1", title: "Bercerita dan membandingkan", about: "Masa lalu, rencana, dan perbandingan. Kamu akan memakainya di unit Hobi sampai Cerita dan di bacaan bertingkat." },
   B2: { chip: "B2", title: "Tata bahasa B2", about: ADVANCED_FOCUS.B2 },
   C1: { chip: "C1", title: "Tata bahasa C1", about: ADVANCED_FOCUS.C1 },
   C2: { chip: "C2", title: "Tata bahasa C2", about: ADVANCED_FOCUS.C2 },

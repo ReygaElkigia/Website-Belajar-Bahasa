@@ -65,7 +65,7 @@ export function PathStart({
       )}
       {fresh && !placed && firstStage ? (
         <p className="small path-start-place">
-          Sudah bisa sedikit? <Link href={`/bahasa/${slug}/penempatan/`}>Ikuti tes penempatan</Link> agar tidak mulai dari nol.
+          Sudah bisa sedikit? <Link href={`/bahasa/${slug}/penempatan/`}>Ikuti tes penempatan</Link> supaya tidak mulai dari nol.
         </p>
       ) : fresh && (placed || !firstStage) ? (
         <p className="small path-start-place">

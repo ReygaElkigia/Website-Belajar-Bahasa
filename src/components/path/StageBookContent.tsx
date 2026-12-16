@@ -127,12 +127,13 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
             </p>
           </>
         ) : null}
-        <h3>Setelah tingkat ini Anda bisa</h3>
+        <h3>Setelah tingkat ini kamu bisa</h3>
         <p>{stage.goal}</p>
         <h3>Cara memakai buku ini</h3>
         <p>
-          Baca bab demi bab dari atas ke bawah, lalu tekan <strong>Halaman berikutnya</strong>. Setiap bab unit berisi kosakata, frasa, catatan tata
-          bahasa, dan bacaan yang bisa langsung dikerjakan di sini. Tombol latihan di akhir bab bersifat pilihan untuk mengunci hafalan.
+          Baca bab demi bab dari atas ke bawah, lalu tekan <strong>Halaman berikutnya</strong>. Tiap bab unit berisi kosakata, frasa, catatan tata
+          bahasa, dan bacaan yang bisa langsung kamu kerjakan di sini. Tombol latihan di akhir bab tidak wajib. Pakai kalau kamu ingin hafalannya
+          lebih melekat.
         </p>
       </>
     ),
@@ -296,7 +297,7 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
             <NotebookPen size={20} aria-hidden />
             <div>
               <strong>Latihan bab ini</strong>
-              <p className="small muted">Pelajaran interaktif lima menit: dengar, susun kalimat, dan ucapkan. Unit lulus bila skornya minimal 70%.</p>
+              <p className="small muted">Pelajaran interaktif lima menit: dengar, susun kalimat, dan ucapkan. Unit dianggap lulus kalau skornya minimal 70%.</p>
               <div className="btn-row">
                 <Link className="btn btn-primary btn-sm" href={`${base}pelajaran/?u=${u.id}&l=1`}>
                   <Play size={16} aria-hidden /> Mulai latihan

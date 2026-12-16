@@ -218,7 +218,7 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
           {!data ? (
             lexError ? (
               <p className="small" aria-live="polite">
-                Kartu bahasa {lang.name} belum bisa dimuat. Periksa koneksi lalu muat ulang halaman.
+                Kartu bahasa {lang.name} belum bisa dimuat. Cek koneksimu, lalu muat ulang halaman.
               </p>
             ) : (
               <div className="cg-loading" aria-busy>
@@ -272,7 +272,7 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
         </div>
       </div>
       <p className="tiny muted cg-foot">
-        Skor dan bintang disimpan di perangkat ini. Kartu kosakata mode Klasik ikut jadwal ulang di halaman{" "}
+        Skor dan bintangmu tersimpan di perangkat ini. Kartu kosakata yang kamu mainkan di mode Klasik ikut masuk jadwal ulang di halaman{" "}
         <Link href="/progres/">Progres</Link>.
       </p>
     </div>

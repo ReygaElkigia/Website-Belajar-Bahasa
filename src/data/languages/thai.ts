@@ -11,7 +11,7 @@ export default defineLanguage({
   glyph: "ก",
   speakers: 61,
   challenge: 3,
-  challengeNote: "Tata bahasanya sederhana seperti bahasa Indonesia, tetapi ada lima nada dan 44 konsonan.",
+  challengeNote: "Tata bahasanya sederhana seperti bahasa Indonesia, tapi ada lima nada dan 44 konsonan.",
   regions: "Thailand",
   about:
     "Bahasa tetangga ASEAN dengan tata bahasa yang ramah: tidak ada konjugasi, gender, atau jamak, dan urutan katanya sama dengan bahasa Indonesia. Tantangannya ada di nada dan aksara yang ditulis tanpa spasi antarkata.",
@@ -1106,7 +1106,7 @@ pm4 | เราจะส่งใบแจ้งหนี้ทางอีเ�
   alphabet: {
     title: "Aksara Thai",
     intro:
-      "Aksara Thai berkerabat dengan aksara Jawa dan Bali karena sama-sama berakar dari aksara Brahmi. Setiap konsonan punya nama yang terdiri dari bunyinya dan sebuah kata contoh, misalnya ก ไก่ (ko kai, 'k seperti pada ayam'). Kelas konsonan ikut menentukan nada.",
+      "Aksara Thai berkerabat dengan aksara Jawa dan Bali, karena sama-sama berakar dari aksara Brahmi. Tiap konsonan punya nama yang terdiri dari bunyinya dan sebuah kata contoh, misalnya ก ไก่ (ko kai, 'k seperti pada ayam'). Kelas konsonan ikut menentukan nada.",
     sections: [
       {
         title: "44 konsonan",
@@ -1117,7 +1117,7 @@ pm4 | เราจะส่งใบแจ้งหนี้ทางอีเ�
       },
       {
         title: "Vokal dasar",
-        note: "Ditulis bersama อ sebagai pembawa. Vokal bisa berada di depan, belakang, atas, atau bawah konsonan.",
+        note: "Ditulis bersama อ sebagai pembawa. Vokal bisa ada di depan, belakang, atas, atau bawah konsonan.",
         cols: 6,
         items: "อะ=a pendek;อา=a panjang;อิ=i pendek;อี=i panjang;อุ=u pendek;อู=u panjang;เอ=e;แอ=ae;โอ=o;ไอ=ai;เอา=ao;อำ=am",
       },
@@ -1132,27 +1132,27 @@ pm4 | เราจะส่งใบแจ้งหนี้ทางอีเ�
   grammar: [
     {
       title: "Urutan kata seperti bahasa Indonesia",
-      body: "Kabar baik: urutan kata bahasa Thai sangat mirip bahasa Indonesia. Polanya subjek, kata kerja, lalu objek, seperti ฉันกินข้าว (chan kin khao, saya makan nasi). Kata sifat diletakkan setelah kata bendanya tanpa kata penghubung: บ้านใหญ่ (ban yai, rumah besar). Pemilik datang paling akhir: เพื่อนใหม่ของฉัน, teman baru saya. Jebakannya, terbawa urutan bahasa Inggris dan menaruh kata sifat di depan, seperti ใหญ่บ้าน.",
+      body: "Urutan kata bahasa Thai mirip sekali dengan bahasa Indonesia. Polanya subjek, kata kerja, lalu objek, seperti ฉันกินข้าว (chan kin khao, saya makan nasi). Kata sifat ditaruh setelah kata bendanya tanpa kata penghubung: บ้านใหญ่ (ban yai, rumah besar). Pemilik datang paling akhir: เพื่อนใหม่ของฉัน, teman baru saya. Kalau terbiasa dengan bahasa Inggris, hati-hati jangan menaruh kata sifat di depan, seperti ใหญ่บ้าน.",
       examples: `
 ฉันกินข้าว | chan kin khao | Saya makan nasi.
 บ้านใหญ่ | ban yai | rumah besar`,
     },
     {
       title: "Partikel sopan ครับ dan ค่ะ",
-      body: "Bahasa Indonesia bersopan santun lewat kata seperti 'Anda' atau 'Bapak'. Bahasa Thai menambahkan partikel di akhir kalimat, dan pilihannya bergantung pada jenis kelamin pembicara, bukan lawan bicara. Pria memakai ครับ (khrap) untuk pernyataan dan pertanyaan. Wanita memakai ค่ะ (kha, nada turun) untuk pernyataan dan คะ (kha, nada tinggi) untuk pertanyaan. Jebakannya, pria ikut memakai ค่ะ karena sering mendengarnya dari penutur wanita.",
+      body: "Dalam bahasa Indonesia, sopan santun muncul lewat kata seperti 'Anda' atau 'Bapak'. Bahasa Thai menambahkan partikel di akhir kalimat, dan pilihannya bergantung pada jenis kelamin pembicara, bukan lawan bicara. Pria memakai ครับ (khrap) untuk pernyataan dan pertanyaan. Wanita memakai ค่ะ (kha, nada turun) untuk pernyataan dan คะ (kha, nada tinggi) untuk pertanyaan. Pria kadang ikut memakai ค่ะ karena terbiasa mendengarnya dari penutur wanita.",
       examples: `
 สวัสดีครับ | sawatdi khrap | Halo (penutur pria)
 ขอบคุณค่ะ | khop khun kha | Terima kasih (penutur wanita)`,
     },
     {
       title: "Pertanyaan dengan ไหม",
-      body: "Bahasa Indonesia bisa bertanya cukup dengan nada naik atau kata 'apakah'. Bahasa Thai menambahkan ไหม (mai) di akhir kalimat untuk pertanyaan ya atau tidak: คุณหิวไหม (khun hiu mai), kamu lapar? Kata ini selalu paling akhir, juga setelah ได้: คุณพูดภาษาไทยได้ไหม. Untuk menjawab, ulangi kata kerjanya: หิว (ya, lapar) atau ไม่หิว (tidak lapar). Jebakannya, tertukar dengan ไม่ yang berarti tidak: ไหม bernada naik, ไม่ bernada turun.",
+      body: "Bahasa Indonesia bisa bertanya cukup dengan nada naik atau kata 'apakah'. Bahasa Thai menambahkan ไหม (mai) di akhir kalimat untuk pertanyaan ya atau tidak: คุณหิวไหม (khun hiu mai), kamu lapar? Kata ini selalu paling akhir, juga setelah ได้: คุณพูดภาษาไทยได้ไหม. Untuk menjawab, ulangi kata kerjanya: หิว (ya, lapar) atau ไม่หิว (tidak lapar). Jangan sampai tertukar dengan ไม่ yang berarti tidak: ไหม bernada naik, ไม่ bernada turun.",
       examples: `
 คุณหิวไหม | khun hiu mai? | Kamu lapar?`,
     },
     {
       title: "Nada mengubah arti",
-      body: "Dalam bahasa Indonesia, nada suara hanya menambah emosi. Dalam bahasa Thai, nada adalah bagian dari kata itu sendiri, dan ada lima nada: tengah, rendah, turun, tinggi, dan naik. Kata yang romanisasinya sama bisa berbeda arti: ใกล้ (klai, nada turun) berarti dekat, sedangkan ไกล (klai, nada tengah) berarti jauh. Jebakannya, membaca semua kata dengan nada datar seperti bahasa Indonesia, sehingga 'dekat' terdengar seperti 'jauh'.",
+      body: "Dalam bahasa Indonesia, nada suara cuma menambah emosi. Dalam bahasa Thai, nada adalah bagian dari kata itu sendiri, dan ada lima nada: tengah, rendah, turun, tinggi, dan naik. Kata yang romanisasinya sama bisa berbeda arti: ใกล้ (klai, nada turun) berarti dekat, sedangkan ไกล (klai, nada tengah) berarti jauh. Kalau semua kata dibaca datar seperti bahasa Indonesia, 'dekat' bisa terdengar seperti 'jauh'.",
       examples: `
 ใกล้ | klai (turun) | dekat
 ไกล | klai (tengah) | jauh`,

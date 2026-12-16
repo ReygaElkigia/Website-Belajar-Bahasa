@@ -51,7 +51,7 @@ export default async function StagePage({ params }: { params: Promise<{ slug: st
             {s.label.includes(s.cefr.join("–")) ? null : <span className="level-chip">{s.cefr.join("–")}</span>}
           </h1>
           <p className="lead">
-            Tingkat {i + 1} dari {all.length} · {pages.length} halaman. Baca dari awal sampai akhir tanpa berpindah halaman.
+            Tingkat {i + 1} dari {all.length} · {pages.length} halaman. Semua bab ada di sini, tinggal gulir dari awal sampai akhir.
           </p>
         </div>
       </PageHero>

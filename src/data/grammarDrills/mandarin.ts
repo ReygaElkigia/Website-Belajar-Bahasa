@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Dua: 二 atau 两, dan bertanya dengan 几",
-      body: "Saat berhitung, menyebut nomor, atau tanggal, dua adalah 二 (èr). Di depan kata penggolong, dua berubah menjadi 两 (liǎng): 两个人, bukan 二个人, tetapi dua belas tetap 十二个. Untuk menanyakan jumlah kecil, pakai 几 + penggolong; untuk jumlah besar, pakai 多少. Jebakan umum: 几 tetap butuh penggolong (几个), kecuali untuk umur dan satuan seperti 几岁, 几年.",
+      body: "Saat berhitung, menyebut nomor, atau tanggal, dua adalah 二 (èr). Di depan penggolong, dua berubah jadi 两 (liǎng): 两个人, bukan 二个人, tapi dua belas tetap 十二个. Untuk menanyakan jumlah kecil, pakai 几 + penggolong; untuk jumlah besar, pakai 多少. Ingat, 几 tetap butuh penggolong (几个), kecuali untuk umur dan satuan seperti 几岁, 几年.",
       examples: `
 我有两个姐姐。 | wǒ yǒu liǎng ge jiějie. | Saya punya dua kakak perempuan.
 你家有几口人？ | nǐ jiā yǒu jǐ kǒu rén? | Ada berapa orang di keluargamu?
@@ -15,7 +15,7 @@ const data: DrillFile = {
     {
       unit: "keluarga",
       title: "Kepemilikan dengan 的",
-      body: "Urutan kepemilikan terbalik dari bahasa Indonesia: pemilik di depan, benda di belakang, dihubungkan 的 (de). 'Buku saya' menjadi 我的书. Untuk keluarga dan kelompok yang dekat, 的 boleh dihilangkan: 我妈妈, 我们学校. Jebakan umum: menaruh pemilik di belakang seperti bahasa Indonesia (书我).",
+      body: "Urutan kepemilikan terbalik dari bahasa Indonesia: pemilik di depan, benda di belakang, dihubungkan 的 (de). 'Buku saya' jadi 我的书. Untuk keluarga dan kelompok yang dekat, 的 boleh dihilangkan: 我妈妈, 我们学校. Jangan taruh pemilik di belakang seperti kebiasaan bahasa Indonesia (书我).",
       examples: `
 这是我的手机。 | zhè shì wǒ de shǒujī. | Ini ponsel saya.
 我妈妈是医生。 | wǒ māma shì yīshēng. | Ibu saya dokter.
@@ -24,7 +24,7 @@ const data: DrillFile = {
     {
       unit: "waktu",
       title: "Jam dan letak keterangan waktu",
-      body: "Jam disebut dengan 点 (diǎn), menit dengan 分 (fēn), dan setengah dengan 半: 三点半 adalah pukul 3.30, bukan 'setengah tiga'. Keterangan waktu diletakkan sebelum kata kerja, di awal kalimat atau setelah subjek, tidak di akhir seperti 'saya makan jam tujuh'. Urutannya dari besar ke kecil: 明天上午九点.",
+      body: "Jam disebut dengan 点 (diǎn), menit dengan 分 (fēn), dan setengah dengan 半: 三点半 artinya pukul 3.30, bukan 'setengah tiga'. Keterangan waktu ditaruh sebelum kata kerja, di awal kalimat atau setelah subjek, tidak di akhir seperti 'saya makan jam tujuh'. Urutannya dari besar ke kecil: 明天上午九点.",
       examples: `
 现在几点？ | xiànzài jǐ diǎn? | Sekarang jam berapa?
 我每天早上七点起床。 | wǒ měitiān zǎoshang qī diǎn qǐ chuáng. | Setiap pagi saya bangun jam tujuh.
@@ -33,7 +33,7 @@ const data: DrillFile = {
     {
       unit: "arah",
       title: "Letak benda: 在 + tempat + 上, 里, 旁边",
-      body: "Untuk menyatakan letak, pakai benda + 在 + tempat + kata letak: 书在桌子上 (buku di atas meja). Kata letak diletakkan setelah tempatnya, kebalikan dari bahasa Indonesia yang menaruh 'atas' atau 'dalam' di depan. Bila 在 + tempat menerangkan kegiatan, ia diletakkan sebelum kata kerja: 我在家吃饭, bukan 我吃饭在家. Untuk 'di … ada …', pakai tempat + 有: 桌子上有一本书.",
+      body: "Untuk menyatakan letak, pakai benda + 在 + tempat + kata letak: 书在桌子上 (buku di atas meja). Kata letaknya ditaruh setelah tempat, kebalikan dari bahasa Indonesia yang menaruh 'atas' atau 'dalam' di depan. Kalau 在 + tempat menerangkan kegiatan, ia ditaruh sebelum kata kerja: 我在家吃饭, bukan 我吃饭在家. Untuk 'di … ada …', pakai tempat + 有: 桌子上有一本书.",
       examples: `
 手机在包里。 | shǒujī zài bāo li. | Ponselnya ada di dalam tas.
 银行在超市旁边。 | yínháng zài chāoshì pángbiān. | Bank ada di sebelah supermarket.
@@ -42,7 +42,7 @@ const data: DrillFile = {
     {
       unit: "belanja",
       title: "Kata tunjuk 这, 那 dan 多少钱",
-      body: "这 (ini), 那 (itu), dan 哪 (mana) diletakkan di depan benda dan biasanya diikuti penggolong: 这个苹果, 那件衣服. Untuk menanyakan harga, cukup tambahkan 多少钱 di akhir kalimat, tanpa 吗. Jebakan umum: menaruh 这 setelah benda seperti 'apel ini' (苹果这), padahal kata tunjuk selalu di depan.",
+      body: "这 (ini), 那 (itu), dan 哪 (mana) ditaruh di depan benda dan biasanya diikuti penggolong: 这个苹果, 那件衣服. Untuk menanyakan harga, cukup tambahkan 多少钱 di akhir kalimat, tanpa 吗. Kata tunjuk selalu di depan, jadi meniru urutan 'apel ini' menjadi 苹果这 itu keliru.",
       examples: `
 这个苹果多少钱？ | zhège píngguǒ duōshao qián? | Apel ini berapa harganya?
 那件衣服很贵。 | nà jiàn yīfu hěn guì. | Baju itu mahal.
@@ -51,7 +51,7 @@ const data: DrillFile = {
     {
       unit: "kegiatan",
       title: "Sedang berlangsung: 在 dan 正在",
-      body: "Untuk kegiatan yang sedang berlangsung, letakkan 在 atau 正在 (sedang) sebelum kata kerja, dan boleh tambahkan 呢 di akhir: 他在看书呢. Kata kerjanya tetap tidak berubah. Bentuk negatifnya 没在 + kata kerja. Jebakan umum: menambahkan 了, padahal 了 menandai tindakan yang sudah selesai.",
+      body: "Untuk kegiatan yang sedang berlangsung, taruh 在 atau 正在 (sedang) sebelum kata kerja, dan boleh tambahkan 呢 di akhir: 他在看书呢. Kata kerjanya tidak berubah. Negatifnya 没在 + kata kerja. Jangan tambahkan 了 di sini, karena 了 menandai tindakan yang sudah selesai.",
       examples: `
 妈妈在做饭。 | māma zài zuò fàn. | Ibu sedang memasak.
 你在做什么呢？ | nǐ zài zuò shénme ne? | Kamu sedang apa?
@@ -60,7 +60,7 @@ const data: DrillFile = {
     {
       unit: "cuaca",
       title: "Kata sifat dengan 很, tanpa 是",
-      body: "Kata sifat langsung menjadi predikat tanpa 是: 今天很热 (hari ini panas), bukan 今天是热. Dalam pernyataan sederhana, kata sifat biasanya diberi 很 walaupun artinya tidak selalu 'sangat'; tanpa 很 kalimatnya terdengar seperti perbandingan. Negasinya cukup 不 (不冷), bukan 没 atau 不是.",
+      body: "Kata sifat langsung jadi predikat tanpa 是: 今天很热 (hari ini panas), bukan 今天是热. Dalam pernyataan sederhana, kata sifat biasanya diberi 很 walaupun artinya tidak selalu 'sangat'. Tanpa 很, kalimatnya terdengar seperti perbandingan. Negasinya cukup 不 (不冷), bukan 没 atau 不是.",
       examples: `
 今天很冷。 | jīntiān hěn lěng. | Hari ini dingin.
 北京的夏天很热。 | Běijīng de xiàtiān hěn rè. | Musim panas di Beijing panas.
@@ -69,7 +69,7 @@ const data: DrillFile = {
     {
       unit: "hobi",
       title: "Suka dan ingin: 喜欢 dan 想",
-      body: "喜欢 (xǐhuan, suka) dan 想 (xiǎng, ingin) langsung diikuti kata kerja atau benda: 我喜欢游泳, 我想喝水. Untuk 'sangat suka' atau 'sangat ingin', 很 diletakkan di depannya (很喜欢), bukan di belakang seperti 'suka sekali'. Bentuk negatifnya 不喜欢 dan 不想; jangan pakai 没 untuk perasaan atau keinginan saat ini.",
+      body: "喜欢 (xǐhuan, suka) dan 想 (xiǎng, ingin) langsung diikuti kata kerja atau benda: 我喜欢游泳, 我想喝水. Untuk 'sangat suka' atau 'sangat ingin', 很 ditaruh di depan (很喜欢), bukan di belakang seperti 'suka sekali'. Negatifnya 不喜欢 dan 不想. Untuk perasaan atau keinginan saat ini, jangan pakai 没.",
       examples: `
 我喜欢看书。 | wǒ xǐhuan kàn shū. | Saya suka membaca buku.
 周末我想去游泳。 | zhōumò wǒ xiǎng qù yóuyǒng. | Akhir pekan ini saya ingin pergi berenang.

@@ -26,20 +26,20 @@ export function TuuSettingsPanel({ compact }: { compact?: boolean }) {
 
   return (
     <div className="panel tuu-settings">
-      <h3>Pengaturan Tuu</h3>
+      <h3>Pengaturan Ikana</h3>
       {!compact && <p className="small muted">Tersimpan di perangkat ini.</p>}
       <label className="tuu-switch">
         <input type="checkbox" checked={ready && !s.hidden} onChange={(e) => setTuuSettings({ hidden: !e.target.checked })} />
         <span>
-          <strong>Tampilkan Tuu</strong>
-          <span className="tiny muted">Bila disembunyikan, panggil lagi lewat tab kecil di tepi layar.</span>
+          <strong>Tampilkan Ikana</strong>
+          <span className="tiny muted">Kalau disembunyikan, panggil lagi lewat tab kecil di tepi layar.</span>
         </span>
       </label>
       <label className="tuu-switch">
         <input type="checkbox" checked={ready && s.quiet} onChange={(e) => setTuuSettings({ quiet: e.target.checked })} />
         <span>
           <strong>Mode tenang</strong>
-          <span className="tiny muted">Tetap berekspresi, tetapi hanya bicara untuk hal penting.</span>
+          <span className="tiny muted">Tetap berekspresi, tapi cuma bicara kalau ada hal penting.</span>
         </span>
       </label>
       <div className="tuu-switch" role="radiogroup" aria-label="Sisi layar">
@@ -60,7 +60,7 @@ export function TuuSettingsPanel({ compact }: { compact?: boolean }) {
         </button>
         {compact && (
           <Link className="btn btn-sm btn-quiet" href="/tuu/">
-            Kenalan dengan Tuu
+            Kenalan dengan Ikana
           </Link>
         )}
       </div>

@@ -42,7 +42,7 @@ export default async function LibraryPage({ params }: { params: Promise<{ slug: 
         ...(l.slug === "jepang"
           ? [{ href: `${base}kanji/`, title: "Kanji JLPT", about: "Kanji N5 sampai N1 dengan bacaan, contoh kata, dan urutan goresan.", icon: Brush }]
           : []),
-        { href: `${base}penempatan/`, title: "Tes penempatan", about: "Cari tahu tingkat Anda agar Jalur dimulai dari tempat yang pas.", icon: Target },
+        { href: `${base}penempatan/`, title: "Tes penempatan", about: "Cari tahu levelmu, biar Jalur dimulai dari tempat yang pas.", icon: Target },
         { href: base, title: `Tentang bahasa ${l.name}`, about: "Gambaran bahasa, penuturnya, dan apa saja yang bisa dipelajari di sini.", icon: Compass },
       ],
     },
@@ -74,7 +74,7 @@ export default async function LibraryPage({ params }: { params: Promise<{ slug: 
             <span aria-current="page">Pustaka</span>
           </nav>
           <h1>Pustaka bahasa {l.name}</h1>
-          <p className="lead">Semua materi rujukan di satu tempat. Untuk belajar berurutan, pakai Jalur atau Buku pelajaran.</p>
+          <p className="lead">Semua materi rujukan ada di sini. Kalau mau belajar urut dari awal, pakai Jalur atau Buku pelajaran.</p>
         </div>
       </PageHero>
       <section className="section" style={{ paddingTop: 32 }}>

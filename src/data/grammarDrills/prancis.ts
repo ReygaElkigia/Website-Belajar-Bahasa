@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Umur dengan avoir: j'ai vingt ans",
-      body: "Bahasa Prancis menyebut umur dengan avoir (punya), bukan être: j'ai vingt ans, harfiahnya saya punya dua puluh tahun. Kata ans wajib disebut setelah angka. Jebakan yang umum adalah je suis vingt ans, yang terbawa dari bahasa Inggris.",
+      body: "Bahasa Prancis menyebut umur dengan avoir (punya), bukan être: j'ai vingt ans, harfiahnya 'saya punya dua puluh tahun'. Kata ans wajib disebut setelah angka. Je suis vingt ans itu salah, dan biasanya terbawa dari bahasa Inggris.",
       examples: `
 J'ai dix-huit ans. | Saya berumur delapan belas tahun.
 Ma petite sœur a sept ans. | Adik perempuan saya berumur tujuh tahun.
@@ -15,7 +15,7 @@ Tu as quel âge ? | Kamu umur berapa?`,
     {
       unit: "keluarga",
       title: "Kata milik: mon, ma, mes",
-      body: "Kata milik diletakkan sebelum kata benda dan mengikuti gender serta jumlah benda yang dimiliki, bukan pemiliknya: mon père, ma mère, mes parents. Pola yang sama berlaku untuk ton/ta/tes dan son/sa/ses, jadi sa mère bisa berarti ibu dia (laki-laki atau perempuan). Sebelum kata feminin yang diawali vokal dipakai mon, bukan ma: mon amie.",
+      body: "Kata milik ditaruh sebelum kata benda dan mengikuti gender serta jumlah benda yang dimiliki, bukan pemiliknya: mon père, ma mère, mes parents. Pola yang sama berlaku untuk ton/ta/tes dan son/sa/ses, jadi sa mère bisa berarti ibu dia (laki-laki atau perempuan). Sebelum kata feminin yang diawali vokal, pakai mon, bukan ma: mon amie.",
       examples: `
 Mon père est médecin. | Ayah saya dokter.
 Ma sœur habite à Lyon. | Kakak perempuan saya tinggal di Lyon.
@@ -24,7 +24,7 @@ Il aime beaucoup ses enfants. | Dia sangat menyayangi anak-anaknya.`,
     {
       unit: "makan",
       title: "Article partitif: du, de la, des",
-      body: "Makanan dan minuman yang tidak dihitung memakai du (maskulin), de la (feminin), atau de l' (sebelum vokal): je bois du café. Bahasa Indonesia cukup berkata minum kopi, tetapi bahasa Prancis tidak boleh tanpa kata sandang. Jebakannya: setelah negasi dan takaran, semuanya menjadi de: je ne bois pas de café, un verre d'eau.",
+      body: "Makanan dan minuman yang tidak dihitung pakai du (maskulin), de la (feminin), atau de l' (sebelum vokal): je bois du café. Bahasa Indonesia cukup bilang 'minum kopi', tapi bahasa Prancis tidak boleh tanpa kata sandang. Setelah negasi dan takaran, semuanya berubah jadi de: je ne bois pas de café, un verre d'eau.",
       examples: `
 Je voudrais du pain, s'il vous plaît. | Saya mau roti.
 Elle boit de l'eau. | Dia minum air.
@@ -33,7 +33,7 @@ Nous mangeons de la soupe. | Kami makan sup.`,
     {
       unit: "waktu",
       title: "Jam dan hari: il est … heures, le lundi",
-      body: "Jam ditanyakan dengan quelle heure est-il ? dan dijawab il est … heure(s): il est trois heures. Untuk pukul terjadinya sesuatu dipakai à: à huit heures. Nama hari tanpa kata sandang berarti hari itu saja, sedangkan le lundi berarti setiap Senin. Kata heures wajib disebut; il est trois saja tidak cukup.",
+      body: "Jam ditanyakan dengan quelle heure est-il ? dan dijawab il est … heure(s): il est trois heures. Untuk pukul terjadinya sesuatu, pakai à: à huit heures. Nama hari tanpa kata sandang berarti hari itu saja, sedangkan le lundi berarti setiap Senin. Kata heures wajib disebut; il est trois saja tidak cukup.",
       examples: `
 Il est sept heures et demie. | Sekarang jam setengah delapan.
 Le film commence à vingt heures. | Filmnya mulai jam delapan malam.
@@ -51,7 +51,7 @@ Tournez à gauche au feu. | Belok kiri di lampu lalu lintas.`,
     {
       unit: "belanja",
       title: "Kata tunjuk: ce, cet, cette, ces",
-      body: "Ini dan itu di depan kata benda memakai ce (maskulin), cet (maskulin sebelum vokal atau h bisu), cette (feminin), dan ces (jamak). Bahasa Prancis tidak membedakan ini dan itu; bila perlu ditambah -ci atau -là: ce pull-ci, ce pull-là. Jebakannya: cet dan cette diucapkan sama, tetapi cet hanya untuk kata maskulin.",
+      body: "Ini dan itu di depan kata benda pakai ce (maskulin), cet (maskulin sebelum vokal atau h bisu), cette (feminin), dan ces (jamak). Bahasa Prancis tidak membedakan ini dan itu; kalau perlu, tambahkan -ci atau -là: ce pull-ci, ce pull-là. Cet dan cette diucapkan sama, tapi cet cuma untuk kata maskulin.",
       examples: `
 Combien coûte ce pantalon ? | Berapa harga celana ini?
 Je prends cette robe. | Saya ambil gaun ini.
@@ -60,7 +60,7 @@ Ces chaussures sont trop petites. | Sepatu ini terlalu kecil.`,
     {
       unit: "kegiatan",
       title: "Kata kerja refleksif: je me lève",
-      body: "Banyak kegiatan sehari-hari memakai kata kerja refleksif, yaitu kata kerja dengan kata ganti me, te, se, nous, vous: je me lève (saya bangun), il se douche (dia mandi). Kata ganti itu harus sesuai subjek dan diletakkan sebelum kata kerja. Pelajar sering lupa kata gantinya atau selalu memakai se untuk semua subjek.",
+      body: "Banyak kegiatan sehari-hari pakai kata kerja refleksif, yaitu kata kerja dengan kata ganti me, te, se, nous, vous: je me lève (saya bangun), il se douche (dia mandi). Kata ganti itu harus sesuai subjek dan ditaruh sebelum kata kerja. Pelajar sering lupa kata gantinya, atau memakai se untuk semua subjek.",
       examples: `
 Je me réveille à six heures. | Saya bangun tidur jam enam.
 Elle s'habille vite. | Dia berpakaian dengan cepat.
@@ -69,7 +69,7 @@ Nous nous couchons tard. | Kami tidur larut malam.`,
     {
       unit: "hobi",
       title: "Suka dan ingin: aimer le …, vouloir + infinitif",
-      body: "Untuk kesukaan umum, aimer, adorer, dan détester diikuti le/la/les, bukan du atau de la: j'aime le chocolat. Bila yang disukai atau diinginkan adalah kegiatan, kata kerja kedua tetap infinitif: j'aime nager, je veux jouer. Pelajar Indonesia sering menghilangkan kata sandang (j'aime football) atau ikut mengonjugasi kata kerja kedua (je veux joue).",
+      body: "Untuk kesukaan umum, aimer, adorer, dan détester diikuti le/la/les, bukan du atau de la: j'aime le chocolat. Kalau yang disukai atau diinginkan berupa kegiatan, kata kerja kedua tetap infinitif: j'aime nager, je veux jouer. Dua kesalahan yang sering muncul: kata sandangnya hilang (j'aime football), atau kata kerja kedua ikut dikonjugasi (je veux joue).",
       examples: `
 J'aime le football. | Saya suka sepak bola.
 Elle adore lire des romans. | Dia sangat suka membaca novel.

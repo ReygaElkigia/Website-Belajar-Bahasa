@@ -40,7 +40,7 @@ export default async function AlphabetPage({ params }: { params: Promise<{ slug:
           </nav>
           <h1>{l.alphabet.title}</h1>
           <p className="lead">{l.alphabet.intro}</p>
-          <p className="small muted">Ketuk setiap huruf untuk mendengar bunyinya.</p>
+          <p className="small muted">Ketuk hurufnya untuk mendengar bunyinya.</p>
           {WRITE.has(l.slug) && (
             <div className="btn-row">
               <Link className="btn btn-primary" href={`/bahasa/${l.slug}/huruf/buku/`}>
@@ -67,8 +67,8 @@ export default async function AlphabetPage({ params }: { params: Promise<{ slug:
 
           <div className="panel mt-7 row between">
             <div>
-              <h3 style={{ marginBottom: 4 }}>Sudah mengenal hurufnya?</h3>
-              <p className="small muted">Lanjutkan ke unit pertama: {units[0].title.toLowerCase()}.</p>
+              <h3 style={{ marginBottom: 4 }}>Sudah kenal hurufnya?</h3>
+              <p className="small muted">Lanjut ke unit pertama: {units[0].title.toLowerCase()}.</p>
             </div>
             <Link className="btn btn-primary" href={`/bahasa/${l.slug}/${units[0].id}/`}>
               Mulai unit 1

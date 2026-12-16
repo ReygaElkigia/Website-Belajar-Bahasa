@@ -95,7 +95,7 @@ const RAW: Record<string, RawPack> = {
     label: "Belajar dari Anime",
     media: "anime",
     intro:
-      "Anime memakai bahasa lisan yang santai, bahkan kasar, dan sangat berbeda dari bentuk sopan です/ます di unit pelajaran. Pelajari ungkapannya agar bisa menikmati anime tanpa terjemahan, tetapi tetap tahu kapan ungkapan itu tidak pantas dipakai.",
+      "Anime memakai bahasa lisan yang santai, bahkan kasar, dan jauh berbeda dari bentuk sopan です/ます di unit pelajaran. Pelajari ungkapannya supaya kamu bisa menikmati anime tanpa terjemahan, tapi tetap tahu kapan ungkapan itu tidak pantas dipakai.",
     scenes: [
       {
         id: "sekolah",
@@ -173,7 +173,7 @@ B|行くぞ！|iku zo!|Ayo maju!|ぞ: penegas yang tegas dan santai`,
     label: "Belajar dari Drakor",
     media: "drama Korea dan animasi",
     intro:
-      "Drama Korea berpindah-pindah antara bahasa akrab (반말) dan bahasa sopan (존댓말) tergantung siapa yang bicara. Perhatikan akhiran 요 dan 습니다: dari situ terlihat hubungan antartokoh.",
+      "Tokoh drama Korea berpindah-pindah antara bahasa akrab (반말) dan bahasa sopan (존댓말), tergantung siapa yang bicara. Perhatikan akhiran 요 dan 습니다, karena dari situ kelihatan hubungan antartokoh.",
     scenes: [
       {
         id: "kafe",
@@ -241,7 +241,7 @@ B|감사합니다, 팀장님.|gamsahamnida, timjangnim.|Terima kasih, Pak Ketua 
     label: "Belajar dari Donghua",
     media: "donghua (animasi Tiongkok) dan kartun",
     intro:
-      "Donghua silat dan fantasi (xianxia) penuh sapaan guru-murid dan ungkapan semangat. Video resmi Tiongkok hampir selalu memakai subtitle aksara Han, jadi sekalian latihan membaca.",
+      "Donghua silat dan fantasi (xianxia) penuh sapaan guru-murid dan ungkapan semangat. Video resmi Tiongkok hampir selalu pakai subtitle aksara Han, jadi kamu sekalian latihan membaca.",
     scenes: [
       {
         id: "perguruan",
@@ -309,7 +309,7 @@ B|真的吗？我太粗心了。|zhēn de ma? wǒ tài cūxīn le.|Beneran? Aku 
     label: "Belajar dari Anime dubbing Arab",
     media: "anime dubbing Spacetoon",
     intro:
-      "Anime yang didubbing Spacetoon memakai bahasa Arab fusha, ragam baku yang sama dengan yang dipelajari di situs ini. Karena itu kartun Spacetoon menjadi bahan dengar favorit pelajar bahasa Arab di seluruh dunia.",
+      "Anime yang didubbing Spacetoon memakai bahasa Arab fusha, ragam baku yang sama dengan yang kamu pelajari di situs ini. Makanya kartun Spacetoon jadi bahan dengar favorit pelajar bahasa Arab di seluruh dunia.",
     scenes: [
       {
         id: "bola",
@@ -445,7 +445,7 @@ Genau!||Betul! Tepat!|`,
     label: "Belajar dari Animasi",
     media: "animasi Prancis",
     intro:
-      "Prancis adalah salah satu produsen animasi terbesar di dunia, termasuk Miraculous yang bergaya anime. Bahasa lisannya sering menghilangkan ne dalam kalimat negatif dan penuh seruan seperti Oh là là! dan Trop bien!",
+      "Prancis termasuk produsen animasi terbesar di dunia, dan Miraculous yang bergaya anime juga buatan sana. Dalam bahasa lisannya, ne sering hilang dari kalimat negatif, dan seruan seperti Oh là là! dan Trop bien! muncul di mana-mana.",
     scenes: [
       {
         id: "terlambat",
@@ -639,7 +639,7 @@ B|Спасибо, бабушка!|spasibo, babushka!|Terima kasih, Nek!|`,
     label: "Belajar dari Kartun",
     media: "kartun dan animasi",
     intro:
-      "Bahasa Italia lisan penuh seruan dan gerak tangan. Kartun membantu mendengar intonasi naik turun yang khas, serta ungkapan seperti Dai! dan Mamma mia! yang dipakai setiap hari.",
+      "Bahasa Italia lisan penuh seruan dan gerak tangan. Lewat kartun, kamu bisa mendengar intonasi naik turun yang khas, juga ungkapan sehari-hari seperti Dai! dan Mamma mia!",
     scenes: [
       {
         id: "dapur",
@@ -833,7 +833,7 @@ B|बस, ज़्यादा मत खाना।|bas, zyādā mat khānā.
     label: "Belajar dari Kartun dan Serial",
     media: "kartun dan serial animasi",
     intro:
-      "Serial animasi berbahasa Inggris memakai bahasa lisan dengan banyak bentuk singkat (I've, let's, gonna) dan ungkapan yang jarang diajarkan di kelas. Avatar: The Last Airbender, yang bergaya anime, dan Peppa Pig berbahasa Inggris Britania adalah titik awal yang bagus.",
+      "Serial animasi berbahasa Inggris memakai bahasa lisan dengan banyak bentuk singkat (I've, let's, gonna) dan ungkapan yang jarang diajarkan di kelas. Untuk mulai, coba Avatar: The Last Airbender yang bergaya anime, atau Peppa Pig yang berbahasa Inggris Britania.",
     scenes: [
       {
         id: "petualangan",

@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "Èè",
   speakers: 68,
   challenge: 1,
-  challengeNote: "Vokal jelas seperti bahasa Indonesia dan ejaannya teratur. Cocok sebagai bahasa Eropa pertama.",
+  challengeNote: "Vokalnya jelas seperti bahasa Indonesia dan ejaannya teratur. Cocok jadi bahasa Eropa pertamamu.",
   regions: "Italia, Swiss, San Marino, Vatikan",
   about:
-    "Bahasa musik, seni, dan kuliner. Bunyinya terdengar akrab bagi telinga Indonesia karena hampir setiap kata berakhir dengan vokal dan setiap huruf diucapkan.",
+    "Bahasa musik, seni, dan kuliner. Bunyinya terdengar akrab di telinga orang Indonesia, karena hampir semua kata berakhir dengan vokal dan setiap huruf diucapkan.",
   vocab: `
 halo | Ciao | sopan: Salve
 pagi | Buongiorno
@@ -1106,7 +1106,7 @@ pm4 | La fattura le sarà inviata per email.
   alphabet: {
     title: "Alfabet dan bunyi",
     intro:
-      "Bahasa Italia dibaca seperti ditulis. Yang perlu diperhatikan hanya huruf c dan g, yang bunyinya berubah di depan e dan i, serta konsonan ganda yang diucapkan lebih panjang.",
+      "Bahasa Italia dibaca seperti tulisannya. Yang perlu diingat cuma huruf c dan g, yang bunyinya berubah di depan e dan i, dan konsonan ganda yang diucapkan lebih panjang.",
     sections: [
       {
         title: "Pola bunyi penting",
@@ -1119,28 +1119,28 @@ pm4 | La fattura le sarà inviata per email.
   grammar: [
     {
       title: "Dua gender dari akhiran",
-      body: "Bahasa Indonesia tidak punya gender kata benda, tetapi bahasa Italia membaginya menjadi maskulin dan feminin. Untungnya, akhiran kata sering memberi petunjuk: berakhiran -o umumnya maskulin dengan artikel il (il libro), berakhiran -a umumnya feminin dengan artikel la (la casa). Artikel tak tentunya un dan una. Kata berakhiran -e bisa keduanya, jadi perlu dihafal. Jebakannya, lupa bahwa kata sifat juga ikut gender: la pizza è buona, bukan buono.",
+      body: "Bahasa Indonesia tidak punya gender kata benda, tapi bahasa Italia membaginya jadi maskulin dan feminin. Untungnya, akhiran kata sering memberi petunjuk: yang berakhiran -o umumnya maskulin dengan artikel il (il libro), yang berakhiran -a umumnya feminin dengan artikel la (la casa). Artikel tak tentunya un dan una. Kata berakhiran -e bisa dua-duanya, jadi perlu dihafal. Ingat juga, kata sifat ikut gender: la pizza è buona, bukan buono.",
       examples: `
 il libro | buku
 la casa | rumah`,
     },
     {
       title: "Jamak dengan mengganti vokal akhir",
-      body: "Bahasa Indonesia membuat jamak dengan mengulang kata (buku-buku) atau cukup dengan angka (dua buku). Bahasa Italia mengganti vokal terakhirnya: maskulin -o menjadi -i (libro, libri) dan feminin -a menjadi -e (casa, case). Kata sifat ikut berubah dengan pola yang sama: le ragazze italiane. Setelah angka pun bentuk jamak tetap wajib: tre banane. Jebakannya, menambah -s seperti bahasa Inggris atau Spanyol, padahal yang benar piatti, bukan piattos.",
+      body: "Bahasa Indonesia membuat jamak dengan mengulang kata (buku-buku) atau cukup dengan angka (dua buku). Bahasa Italia mengganti vokal terakhirnya: maskulin -o jadi -i (libro, libri) dan feminin -a jadi -e (casa, case). Kata sifat ikut berubah dengan pola yang sama: le ragazze italiane. Setelah angka pun bentuk jamak tetap wajib: tre banane. Jangan menambah -s seperti bahasa Inggris atau Spanyol. Yang benar piatti, bukan piattos.",
       examples: `
 libro → libri | buku → buku-buku
 casa → case | rumah → rumah-rumah`,
     },
     {
       title: "Konjugasi dan subjek yang dihilangkan",
-      body: "Dalam bahasa Indonesia, pelaku harus disebut karena kata kerjanya tidak berubah. Dalam bahasa Italia, akhiran kata kerja sudah menunjukkan pelakunya, jadi io, tu, dan noi biasanya dihilangkan. Untuk kata kerja -are polanya parlo (saya), parli (kamu), parla (dia), parliamo (kami), parlate (kalian), parlano (mereka). Jebakannya, memakai bentuk dasar atau bentuk dia untuk diri sendiri, seperti io leggere atau io legge, padahal yang benar leggo.",
+      body: "Dalam bahasa Indonesia, pelaku harus disebut karena kata kerjanya tidak berubah. Dalam bahasa Italia, akhiran kata kerja sudah menunjukkan pelakunya, jadi io, tu, dan noi biasanya dibuang. Untuk kata kerja -are polanya parlo (saya), parli (kamu), parla (dia), parliamo (kami), parlate (kalian), parlano (mereka). Banyak pelajar memakai bentuk dasar atau bentuk dia untuk diri sendiri, seperti io leggere atau io legge, padahal yang benar leggo.",
       examples: `
 parlo, parli, parla | saya, kamu, dia berbicara
 Parlo italiano. | Saya berbicara bahasa Italia.`,
     },
     {
       title: "Tu dan Lei",
-      body: "Seperti bahasa Indonesia yang membedakan 'kamu' dan 'Anda', bahasa Italia memakai tu untuk teman, keluarga, dan anak-anak, serta Lei untuk orang asing, orang yang lebih tua, dan situasi resmi. Uniknya, Lei memakai bentuk kata kerja orang ketiga, sama dengan 'dia': come stai? kepada teman, come sta? kepada orang yang dihormati. Jebakannya, sudah memilih Lei tetapi kata kerjanya masih bentuk tu, misalnya Signora, come stai?",
+      body: "Sama seperti bahasa Indonesia yang membedakan 'kamu' dan 'Anda', bahasa Italia pakai tu untuk teman, keluarga, dan anak-anak, dan Lei untuk orang asing, orang yang lebih tua, dan situasi resmi. Uniknya, Lei memakai bentuk kata kerja orang ketiga, sama dengan 'dia': come stai? ke teman, come sta? ke orang yang dihormati. Yang sering terjadi: sudah memilih Lei, tapi kata kerjanya masih bentuk tu, misalnya Signora, come stai?",
       examples: `
 Come stai? | Apa kabarmu? (akrab)
 Come sta? | Apa kabar Anda? (formal)`,

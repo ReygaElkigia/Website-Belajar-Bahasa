@@ -84,7 +84,7 @@ export default function Home() {
         items={greetings}
         totalUnits={totalUnits}
         title="Belajar bahasa dunia, langsung dari bahasa Indonesia."
-        lead="Pelajaran pendek bersuara, latihan menulis huruf, bacaan, dan latihan ujian resmi dalam satu tempat. Gratis, tanpa daftar, dan progresmu tersimpan di perangkat ini."
+        lead="Dari pelajaran pendek bersuara dan latihan menulis huruf sampai bacaan dan latihan ujian resmi, semuanya ada di sini. Gratis, tanpa daftar, dan progresmu tersimpan di perangkat ini."
         stats={[
           { value: String(languages.length), label: "bahasa" },
           { value: "A1–C2", label: "level" },
@@ -99,14 +99,14 @@ export default function Home() {
           <div className="section-head">
             <h2>Mau belajar bahasa apa?</h2>
             <p className="muted">
-              Tingkat tantangan diukur dari sudut pandang penutur bahasa Indonesia: huruf, bunyi, dan seberapa jauh tata bahasanya dari bahasa
-              kita.
+              Tingkat kesulitannya kami ukur dari kacamata penutur bahasa Indonesia: hurufnya, bunyinya, dan seberapa jauh tata bahasanya
+              dari bahasa kita.
             </p>
           </div>
           <LanguageIndex items={languageSummaries()} totalUnits={totalUnits} withFilter />
           <p className="small muted mt-6">
-            Mencari bahasa lain, seperti Belanda, Turki, atau Vietnam? Kamus Tutur bisa menerjemahkan online ke {onlineLanguages.length} bahasa
-            sambil kurikulumnya kami tambah.
+            Cari bahasa lain, misalnya Belanda, Turki, atau Vietnam? Sambil kurikulumnya kami tambah, kamus Tutur sudah bisa
+            menerjemahkan online ke {onlineLanguages.length} bahasa.
           </p>
         </div>
       </section>
@@ -115,7 +115,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <h2>Lebih dari hafalan kata</h2>
-            <p className="muted">Setiap bahasa punya {totalUnits} unit dengan urutan yang sama, ditambah latihan berikut.</p>
+            <p className="muted">Tiap bahasa punya {totalUnits} unit dengan urutan yang sama. Selain itu, ada latihan-latihan ini.</p>
           </div>
           <FeatureShowcase names={langName} />
         </div>
@@ -127,8 +127,8 @@ export default function Home() {
             <div className="stack">
               <h2>Siap untuk ujian resmi</h2>
               <p className="muted">
-                Latihan dengan jenis soal seperti ujian aslinya: True/False/Not Given di IELTS, soal ★ di JLPT, sampai i&apos;rab di TOAFL.
-                Format diambil dari situs penyelenggara resmi.
+                Jenis soalnya dibuat seperti ujian aslinya, dari True/False/Not Given di IELTS, soal ★ di JLPT, sampai i&apos;rab di
+                TOAFL. Formatnya kami ambil dari situs resmi penyelenggara.
               </p>
             </div>
             <Link className="btn" href="/ujian/">
@@ -157,8 +157,8 @@ export default function Home() {
           <div className="stack">
             <h2>Kamus yang menjawab dalam dua belas bahasa sekaligus</h2>
             <p className="muted">
-              Cari dalam bahasa Indonesia atau bahasa apa pun yang kamu kenal. Setiap entri menampilkan padanan, cara baca, dan suara untuk
-              semua bahasa di Tutur. Kata di luar kamus bisa diterjemahkan online ke {onlineLanguages.length} bahasa.
+              Ketik dalam bahasa Indonesia atau bahasa apa pun yang kamu kenal. Tiap entri menunjukkan padanan, cara baca, dan suaranya
+              di semua bahasa Tutur. Kata yang belum ada di kamus bisa diterjemahkan online ke {onlineLanguages.length} bahasa.
             </p>
             <div className="btn-row">
               <Link className="btn btn-primary" href="/kamus/">

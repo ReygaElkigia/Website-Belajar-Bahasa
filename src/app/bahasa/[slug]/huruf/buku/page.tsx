@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Buku latihan menulis ${l.alphabet.title.toLowerCase()} bahasa ${l.name}`,
-    description: `Buku latihan menulis ${l.alphabet.title.toLowerCase()} seperti buku tulis sekolah: contoh dengan urutan goresan, kotak jiplak yang makin samar, kotak kosong untuk menulis berulang, dan latihan kata. Tulisan bisa dihapus dan tersimpan di perangkat.`,
+    description: `Buku latihan menulis ${l.alphabet.title.toLowerCase()} mirip buku tulis sekolah: contoh dengan urutan goresan, kotak jiplak yang makin samar, kotak kosong untuk menulis berulang, dan latihan kata. Tulisanmu tersimpan di perangkat dan bisa dihapus kapan saja.`,
   };
 }
 
@@ -50,8 +50,8 @@ export default async function WritingBookPage({ params }: { params: Promise<{ sl
           </nav>
           <h1>Buku latihan menulis</h1>
           <p className="lead">
-            Seperti buku tulis sekolah: satu baris untuk tiap huruf, dijiplak lalu ditulis berulang-ulang dengan jari, stylus, atau mouse. Tulisan bisa
-            dihapus, dan tersimpan di perangkat ini sehingga bisa dilanjutkan kapan saja.
+            Mirip buku tulis waktu SD: tiap huruf dapat satu baris. Jiplak dulu, lalu tulis sendiri berulang kali pakai jari, stylus, atau
+            mouse. Tulisanmu tersimpan di perangkat ini, jadi bisa kamu lanjutkan kapan saja.
           </p>
         </div>
       </PageHero>
@@ -67,7 +67,7 @@ export default async function WritingBookPage({ params }: { params: Promise<{ sl
             </ol>
             <p className="tiny muted mt-3">{r.source}</p>
             <p className="small mt-3">
-              Ingin melihat satu huruf lebih rinci atau mencetak lembar latihan? Buka{" "}
+              Mau lihat satu huruf lebih rinci atau mencetak lembar latihan? Buka{" "}
               <Link href={`/bahasa/${l.slug}/huruf/tulis/`}>latihan menulis huruf</Link>.
             </p>
           </details>

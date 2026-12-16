@@ -105,7 +105,7 @@ export function HomeDashboard({ languages }: { languages: DashLang[] }) {
                   <Shield size={13} aria-hidden /> Perisai {p.shields}/{MAX_SHIELDS}
                 </>
               ) : run > 0 ? (
-                "Belajar hari ini agar tidak putus"
+                "Belajar hari ini biar tidak putus"
               ) : (
                 "Mulai hari ini"
               )}

@@ -17,8 +17,8 @@ export default function PracticePage() {
         <div className="stack">
           <h1>Arena kartu hafalan</h1>
           <p className="lead">
-            Dek huruf, kosakata tiap unit, frasa, dan kanji untuk 12 bahasa. Mainkan dengan lima mode: Klasik, Kilat 60 detik,
-            Pasangkan, Dengar dan pilih, serta Bertahan. Kumpulkan bintang dan pecahkan rekormu.
+            Hafalkan huruf, kosakata, frasa, dan kanji dari 12 bahasa sambil main. Ada lima mode, dari yang santai sampai adu
+            cepat 60 detik. Cari yang paling cocok, lalu coba kalahkan rekormu sendiri.
           </p>
         </div>
       </PageHero>

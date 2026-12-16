@@ -44,9 +44,9 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
           </nav>
           <h1>Bacaan bertingkat</h1>
           <p className="lead">
-            {readings.length} bacaan bahasa {l.name} dari {readings[0]?.level} sampai {readings[readings.length - 1]?.level}: perkenalan dan
-            percakapan di kafe, surat dan cerita keluarga, debat dan berita, sampai dialog di klinik, ruang rapat, dan esai reflektif. Dengarkan,
-            tebak artinya dulu, baru buka terjemahannya.
+            {readings.length} bacaan bahasa {l.name} dari {readings[0]?.level} sampai {readings[readings.length - 1]?.level}. Mulai dari
+            perkenalan dan obrolan di kafe, naik pelan-pelan sampai berita, rapat kantor, dan esai reflektif. Coba dengarkan dan tebak
+            sendiri artinya dulu, baru buka terjemahannya.
           </p>
           <nav className="reading-index" aria-label="Pilih cerita">
             {levels.map((lv) => (
@@ -92,7 +92,7 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
         <div className="wrap">
           <div className="panel row between">
             <div>
-              <h3 style={{ marginBottom: 4 }}>Ingin tahu pola kalimatnya?</h3>
+              <h3 style={{ marginBottom: 4 }}>Penasaran dengan pola kalimatnya?</h3>
               <p className="small muted">Pola kalimat tiap level, dari A1 sampai C2, dijelaskan di catatan tata bahasa.</p>
             </div>
             <Link className="btn btn-primary" href={`/bahasa/${l.slug}/tata-bahasa/#b1`}>

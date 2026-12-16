@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "Ee",
   speakers: 1500,
   challenge: 2,
-  challengeNote: "Huruf Latin dan urutan kata mirip, tetapi ejaan sering tidak sesuai bunyinya.",
+  challengeNote: "Huruf Latin dan urutan katanya mirip, tapi ejaannya sering tidak sesuai bunyi.",
   regions: "Amerika Serikat, Inggris Raya, Australia, India, Singapura, dan bahasa internasional",
   about:
-    "Bahasa paling banyak dipelajari di dunia dan bahasa kerja di sains, teknologi, dan penerbangan. Struktur kalimatnya dekat dengan bahasa Indonesia, jadi tantangan utamanya ada di pelafalan dan perubahan kata kerja menurut waktu.",
+    "Bahasa yang paling banyak dipelajari di dunia, sekaligus bahasa kerja di sains, teknologi, dan penerbangan. Struktur kalimatnya dekat dengan bahasa Indonesia, jadi tantangan utamanya ada di pelafalan dan perubahan kata kerja menurut waktu.",
   vocab: `
 halo | hello
 pagi | good morning
@@ -1106,11 +1106,11 @@ pm4 | The invoice will be sent by email.
   alphabet: {
     title: "Alfabet dan bunyi",
     intro:
-      "Hurufnya sama dengan bahasa Indonesia, tetapi nama hurufnya berbeda dan satu huruf bisa punya beberapa bunyi. Hafalkan nama huruf untuk mengeja nama dan alamat.",
+      "Hurufnya sama dengan bahasa Indonesia, tapi nama hurufnya beda dan satu huruf bisa punya beberapa bunyi. Hafalkan nama hurufnya, karena kamu akan butuh itu untuk mengeja nama dan alamat.",
     sections: [
       {
         title: "Nama huruf",
-        note: "Ditulis dengan ejaan Indonesia agar mudah dibaca.",
+        note: "Ditulis dengan ejaan Indonesia supaya gampang dibaca.",
         cols: 6,
         items:
           "A=ei;B=bi;C=si;D=di;E=i;F=ef;G=ji;H=eic;I=ai;J=jei;K=kei;L=el;M=em;N=en;O=ou;P=pi;Q=kyu;R=ar;S=es;T=ti;U=yu;V=vi;W=dabel-yu;X=eks;Y=wai;Z=zi|zed di Inggris Raya",
@@ -1126,14 +1126,14 @@ pm4 | The invoice will be sent by email.
   grammar: [
     {
       title: "Urutan kata sama: subjek, predikat, objek",
-      body: "Kabar baiknya, kalimat dasar bahasa Inggris tersusun seperti bahasa Indonesia: subjek, kata kerja, lalu objek. I eat rice sama urutannya dengan 'Saya makan nasi', dan keterangan waktu biasanya di akhir: We watch TV in the evening. Bedanya ada pada kata sifat, yang justru diletakkan sebelum kata benda: a new phone, bukan a phone new. Jebakannya, pemula sering menambah is di depan kata kerja biasa, seperti She is cook rice.",
+      body: "Kalimat dasar bahasa Inggris tersusun seperti bahasa Indonesia: subjek, kata kerja, lalu objek. I eat rice urutannya sama dengan 'Saya makan nasi', dan keterangan waktu biasanya di akhir: We watch TV in the evening. Bedanya ada di kata sifat, yang justru ditaruh sebelum kata benda: a new phone, bukan a phone new. Pemula juga sering menambah is di depan kata kerja biasa, seperti She is cook rice.",
       examples: `
 I eat rice. | Saya makan nasi.
 She reads a book. | Dia membaca buku.`,
     },
     {
       title: "Kata kerja berubah menurut waktu",
-      body: "Bahasa Indonesia menunjukkan waktu dengan kata seperti 'sudah', 'kemarin', atau 'akan', sementara kata kerjanya tetap. Bahasa Inggris mengubah kata kerjanya sendiri (tense): eat untuk kebiasaan dan masa kini, ate untuk masa lalu, will eat untuk masa depan. Kata kerja beraturan cukup ditambah -ed (watched, lived), tetapi yang tak beraturan seperti ate perlu dihafal. Jebakannya, menulis I eat rice yesterday karena merasa kata yesterday sudah cukup.",
+      body: "Bahasa Indonesia menunjukkan waktu dengan kata seperti 'sudah', 'kemarin', atau 'akan', sementara kata kerjanya tetap. Bahasa Inggris mengubah kata kerjanya sendiri (tense): eat untuk kebiasaan dan masa kini, ate untuk masa lalu, will eat untuk masa depan. Kata kerja beraturan cukup ditambah -ed (watched, lived), tapi yang tak beraturan seperti ate perlu dihafal. Banyak pelajar menulis I eat rice yesterday karena merasa kata yesterday sudah cukup, padahal kata kerjanya tetap harus diubah.",
       examples: `
 I eat. | Saya makan.
 I ate. | Saya (sudah) makan.
@@ -1141,7 +1141,7 @@ I will eat. | Saya akan makan.`,
     },
     {
       title: "'To be' wajib ada",
-      body: "Dalam bahasa Indonesia, 'Saya pelajar' atau 'Makanannya enak' sudah lengkap tanpa kata kerja. Bahasa Inggris tidak mengizinkan itu: kalimat tanpa kata kerja biasa harus diisi to be. Pakai am untuk I, is untuk he, she, it, dan satu orang atau benda, serta are untuk you, we, dan they. Untuk bertanya, cukup pindahkan to be ke depan: Is your father a doctor? Jebakannya, menghilangkan to be seperti The food delicious atau They at home.",
+      body: "Dalam bahasa Indonesia, 'Saya pelajar' atau 'Makanannya enak' sudah lengkap tanpa kata kerja. Bahasa Inggris tidak mengizinkan itu: kalimat tanpa kata kerja biasa harus diisi to be. Pakai am untuk I, is untuk he, she, it, dan satu orang atau benda, lalu are untuk you, we, dan they. Untuk bertanya, cukup pindahkan to be ke depan: Is your father a doctor? Jangan sampai to be-nya hilang, seperti The food delicious atau They at home.",
       examples: `
 I am a student. | Saya pelajar.
 She is a teacher. | Dia guru.
@@ -1149,20 +1149,20 @@ They are my friends. | Mereka teman saya.`,
     },
     {
       title: "Artikel a, an, dan the",
-      body: "Bahasa Indonesia sering tidak memakai kata sandang, tetapi bahasa Inggris hampir selalu butuh artikel di depan kata benda tunggal yang bisa dihitung. A atau an berarti 'sebuah' atau 'seorang' untuk hal yang baru disebut, sedangkan the untuk hal yang sudah jelas. Pilihan a atau an ditentukan bunyi, bukan huruf: an apple, an hour, tetapi a university. Jebakannya, melupakan artikel untuk profesi: She is teacher, seharusnya She is a teacher.",
+      body: "Bahasa Indonesia sering tidak pakai kata sandang, tapi bahasa Inggris hampir selalu butuh artikel di depan kata benda tunggal yang bisa dihitung. A atau an berarti 'sebuah' atau 'seorang' untuk hal yang baru disebut, sedangkan the untuk hal yang sudah jelas. Pilihan a atau an ditentukan bunyi, bukan huruf: an apple, an hour, tapi a university. Untuk profesi pun artikelnya sering terlupa: She is teacher, seharusnya She is a teacher.",
       examples: `
 a book, an apple | sebuah buku, sebuah apel
 the book on the table | buku (itu) di atas meja`,
     },
     {
       title: "Akhiran -s untuk dia",
-      body: "Bahasa Indonesia memakai 'bekerja' untuk siapa saja. Dalam bahasa Inggris masa kini (present simple), kata kerja untuk he, she, it, atau satu orang atau benda seperti my father mendapat akhiran -s: I work, she works. Kata berakhiran -ch, -sh, -s, -x, atau -o mendapat -es (watches), konsonan + y menjadi -ies (studies), dan have menjadi has. Jebakannya, lupa -s karena bahasa Indonesia tidak membedakannya: My brother study English.",
+      body: "Bahasa Indonesia pakai 'bekerja' untuk siapa saja. Dalam bahasa Inggris masa kini (present simple), kata kerja untuk he, she, it, atau satu orang atau benda seperti my father dapat akhiran -s: I work, she works. Kata berakhiran -ch, -sh, -s, -x, atau -o dapat -es (watches), konsonan + y jadi -ies (studies), dan have jadi has. Karena bahasa Indonesia tidak membedakannya, -s ini gampang terlupa: My brother study English.",
       examples: `
 I work. She works. | Saya bekerja. Dia bekerja.`,
     },
   ],
   videos: [
     { id: "P5TaP4PHt-s", title: "Everyday English Conversation Practice for Beginners", kind: "Percakapan", about: "Percakapan sehari-hari dengan tempo pelan untuk pemula." },
-    { id: "k1eMvACmSnw", title: "10 Real-Life English Conversations for Beginners", kind: "Percakapan", about: "Sepuluh situasi nyata, cocok setelah menyelesaikan unit pertama." },
+    { id: "k1eMvACmSnw", title: "10 Real-Life English Conversations for Beginners", kind: "Percakapan", about: "Sepuluh situasi nyata, cocok setelah kamu menyelesaikan unit pertama." },
   ],
 });

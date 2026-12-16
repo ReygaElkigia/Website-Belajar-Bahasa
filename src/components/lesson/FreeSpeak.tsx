@@ -164,7 +164,7 @@ export function FreeSpeak({ ex, tts, dir, locked, autoDone }: ExProps<Extract<Ex
             {listening ? <Square size={26} strokeWidth={2} aria-hidden /> : <Mic size={28} strokeWidth={2} aria-hidden />}
             {listening ? "Selesai bicara" : "Ketuk lalu jawab"}
           </button>
-          {listening && <p className="small muted">Bicaralah dengan tenang. Ketuk lagi kalau sudah selesai.</p>}
+          {listening && <p className="small muted">Bicara dengan tenang saja. Ketuk lagi kalau sudah selesai.</p>}
           {text && !listening && <p className="small muted">Terdengar: “{text}”</p>}
         </>
       )}

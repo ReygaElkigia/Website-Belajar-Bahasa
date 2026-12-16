@@ -1124,7 +1124,7 @@ export function Companion() {
               setTuuSettings({ quiet: !settings.quiet });
               window.setTimeout(
                 () =>
-                  say(settings.quiet ? "Oke, aku boleh mengobrol lagi!" : "Siap, aku diam. Aku tetap berekspresi dan hanya bicara untuk hal penting.", {
+                  say(settings.quiet ? "Oke, aku boleh mengobrol lagi!" : "Siap, aku diam. Ekspresiku tetap jalan, tapi aku cuma bicara kalau ada hal penting.", {
                     mood: settings.quiet ? "cheer" : "shy",
                     priority: 2,
                   }),
@@ -1174,7 +1174,7 @@ export function Companion() {
               ? msg
                 ? "Ikana punya pesan. Ketuk untuk memanggil Ikana."
                 : "Ikana sedang mengintip. Ketuk untuk memanggil Ikana."
-              : "Ikana, maskot pendamping. Ia tidak suka dicolek, tetapi senang dielus pelan; seret untuk memindahkan."
+              : "Ikana, maskot pendamping. Ia tidak suka dicolek, tapi senang dielus pelan. Seret untuk memindahkannya."
           }
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}

@@ -191,7 +191,7 @@ export function ListenGame({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
         </button>
       ) : (
         <p className="tiny muted ls-hint">
-          Ketuk speaker untuk mendengar lagi. Tebak tanpa melihat tulisan untuk poin {EAR}. Di papan ketik: 1–4 memilih, spasi memutar ulang.
+          Ketuk speaker untuk mendengar lagi. Kalau bisa menebak tanpa melihat tulisan, kamu dapat poin {EAR}. Di papan ketik: 1–4 untuk memilih, spasi untuk memutar ulang.
         </p>
       )}
     </div>

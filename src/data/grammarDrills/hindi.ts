@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "kenalan",
       title: "Kata ganti आप, तुम, तू",
-      body: "Bahasa Hindi punya tiga kata untuk 'kamu': आप (hormat), तुम (akrab), dan तू (sangat akrab atau kasar). Masing-masing punya kata kerja bantu sendiri: आप हैं, तुम हो, तू है. Jebakannya, आप selalu memakai bentuk jamak हैं walaupun lawan bicaranya hanya satu orang. Kepada orang asing dan orang yang lebih tua, pakailah आप.",
+      body: "Bahasa Hindi punya tiga kata untuk 'kamu': आप (hormat), तुम (akrab), dan तू (akrab sekali atau kasar). Masing-masing punya kata kerja bantu sendiri: आप हैं, तुम हो, तू है. Yang sering bikin bingung: आप selalu pakai bentuk jamak हैं walaupun lawan bicaranya cuma satu orang. Kepada orang asing dan orang yang lebih tua, pakailah आप.",
       examples: `
 आप कैसे हैं? | āp kaise haiṃ? | Apa kabar? (hormat, kepada pria)
 तुम कहाँ से हो? | tum kahāṃ se ho? | Kamu dari mana? (akrab)
@@ -15,7 +15,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Bentuk jamak: लड़के, किताबें",
-      body: "Bahasa Hindi tidak mengulang kata untuk jamak, tetapi mengubah akhirannya. Maskulin berakhiran -ā menjadi -e (लड़का → लड़के), feminin berakhiran -ī menjadi -iyāṃ (लड़की → लड़कियाँ), dan feminin lainnya mendapat -eṃ (किताब → किताबें). Jebakannya, maskulin yang tidak berakhiran -ā tidak berubah: एक घर, दो घर.",
+      body: "Bahasa Hindi tidak mengulang kata untuk jamak, tapi mengubah akhirannya. Maskulin berakhiran -ā jadi -e (लड़का → लड़के), feminin berakhiran -ī jadi -iyāṃ (लड़की → लड़कियाँ), dan feminin lainnya mendapat -eṃ (किताब → किताबें). Maskulin yang tidak berakhiran -ā justru tidak berubah: एक घर, दो घर.",
       examples: `
 मेरे दो बेटे हैं। | mere do beṭe haiṃ. | Saya punya dua anak laki-laki.
 उसकी तीन बेटियाँ हैं। | uskī tīn beṭiyāṃ haiṃ. | Dia punya tiga anak perempuan.
@@ -24,7 +24,7 @@ const data: DrillFile = {
     {
       unit: "keluarga",
       title: "Kepemilikan: का, की, के",
-      body: "Milik dinyatakan dengan का, की, atau के setelah pemiliknya: राम का घर (rumah Ram). Bentuknya mengikuti benda yang dimiliki, bukan pemiliknya: का untuk maskulin tunggal, की untuk feminin, के untuk maskulin jamak. Aturan yang sama berlaku untuk मेरा, मेरी, मेरे. Jebakannya, urutannya terbalik dari bahasa Indonesia: pemilik dulu, baru bendanya.",
+      body: "Milik dinyatakan dengan का, की, atau के setelah pemiliknya: राम का घर (rumah Ram). Bentuknya mengikuti benda yang dimiliki, bukan pemiliknya: का untuk maskulin tunggal, की untuk feminin, के untuk maskulin jamak. Aturan yang sama berlaku untuk मेरा, मेरी, मेरे. Ingat juga urutannya, terbalik dari bahasa Indonesia: pemilik dulu, baru bendanya.",
       examples: `
 यह राम का घर है। | yah Rām kā ghar hai. | Ini rumah Ram.
 सीता की माँ डॉक्टर है। | Sītā kī māṃ ḍôkṭar hai. | Ibu Sita seorang dokter.
@@ -33,7 +33,7 @@ const data: DrillFile = {
     {
       unit: "makan",
       title: "Meminta dengan sopan: दीजिए",
-      body: "Perintah sopan dibentuk dengan akhiran -iye: लाइए (tolong bawakan), बताइए (tolong beri tahu). Beberapa kata kerja tidak beraturan: देना → दीजिए, लेना → लीजिए, करना → कीजिए, पीना → पीजिए. Bentuk -o (लाओ, दो) hanya untuk teman, jadi terdengar kurang sopan kepada pelayan atau orang asing. Tambahkan कृपया di depan agar lebih halus.",
+      body: "Perintah sopan dibentuk dengan akhiran -iye: लाइए (tolong bawakan), बताइए (tolong beri tahu). Beberapa kata kerja tidak beraturan: देना → दीजिए, लेना → लीजिए, करना → कीजिए, पीना → पीजिए. Bentuk -o (लाओ, दो) cuma untuk teman, jadi kurang sopan kalau dipakai ke pelayan atau orang asing. Tambahkan कृपया di depan supaya lebih halus.",
       examples: `
 मुझे एक चाय दीजिए। | mujhe ek chāy dījiye. | Tolong beri saya satu teh.
 मेनू दिखाइए। | menū dikhāiye. | Tolong perlihatkan menunya.
@@ -42,7 +42,7 @@ const data: DrillFile = {
     {
       unit: "waktu",
       title: "Jam dan hari: बजे dan को",
-      body: "Jam disebut dengan angka + बजे: पाँच बजे (pukul lima), dan ditanyakan dengan कितने बजे हैं? (jam berapa?). Nama hari diberi को: सोमवार को (pada hari Senin). Jebakannya, setengah dihitung dari jam sebelumnya: साढ़े चार berarti 4.30, yang dalam bahasa Indonesia disebut setengah lima. Untuk 1.30 dan 2.30 ada kata khusus: डेढ़ dan ढाई.",
+      body: "Jam disebut dengan angka + बजे: पाँच बजे (pukul lima), dan ditanyakan dengan कितने बजे हैं? (jam berapa?). Nama hari diberi को: सोमवार को (pada hari Senin). Setengah dihitung dari jam sebelumnya, jadi साढ़े चार berarti 4.30, yang dalam bahasa Indonesia disebut setengah lima. Untuk 1.30 dan 2.30 ada kata khusus: डेढ़ dan ढाई.",
       examples: `
 अभी तीन बजे हैं। | abhī tīn baje haiṃ. | Sekarang pukul tiga.
 मैं सात बजे उठता हूँ। | maiṃ sāt baje uṭhtā hūṃ. | Saya (lk) bangun pukul tujuh.
@@ -51,7 +51,7 @@ const data: DrillFile = {
     {
       unit: "arah",
       title: "Letak: के पास, के सामने, के पीछे",
-      body: "Kata letak bahasa Hindi berupa postposisi majemuk dengan के: घर के पास (dekat rumah), बैंक के सामने (di depan bank), स्कूल के पीछे (di belakang sekolah). Semuanya ditaruh setelah kata bendanya, kebalikan dari bahasa Indonesia. Jebakannya, के tidak boleh dihilangkan, dan kata ganti berubah bentuk: मेरे पास, आपके सामने.",
+      body: "Kata letak bahasa Hindi berupa postposisi majemuk dengan के: घर के पास (dekat rumah), बैंक के सामने (di depan bank), स्कूल के पीछे (di belakang sekolah). Semuanya ditaruh setelah kata bendanya, kebalikan dari bahasa Indonesia. के tidak boleh dihilangkan, dan kata ganti ikut berubah bentuk: मेरे पास, आपके सामने.",
       examples: `
 स्टेशन के पास एक होटल है। | sṭeshan ke pās ek hoṭal hai. | Ada sebuah hotel di dekat stasiun.
 बैंक डाकघर के सामने है। | baiṃk ḍākghar ke sāmne hai. | Bank ada di depan kantor pos.
@@ -60,7 +60,7 @@ const data: DrillFile = {
     {
       unit: "kegiatan",
       title: "Sedang berlangsung: रहा है",
-      body: "Untuk tindakan yang sedang terjadi, pakai batang kata kerja + रहा, रही, atau रहे + है: मैं खा रहा हूँ (saya sedang makan). रहा mengikuti gender dan jumlah subjek. Jebakannya, bentuk -tā hai berarti kebiasaan, bukan 'sedang': वह चाय पीता है (dia biasa minum teh), sedangkan वह चाय पी रहा है (dia sedang minum teh).",
+      body: "Untuk tindakan yang sedang terjadi, pakai batang kata kerja + रहा, रही, atau रहे + है: मैं खा रहा हूँ (saya sedang makan). रहा mengikuti gender dan jumlah subjek. Jangan tertukar dengan bentuk -tā hai, yang berarti kebiasaan: वह चाय पीता है (dia biasa minum teh), sedangkan वह चाय पी रहा है (dia sedang minum teh).",
       examples: `
 मैं हिंदी सीख रहा हूँ। | maiṃ hindī sīkh rahā hūṃ. | Saya (lk) sedang belajar bahasa Hindi.
 माँ खाना बना रही है। | māṃ khānā banā rahī hai. | Ibu sedang memasak.
@@ -69,7 +69,7 @@ const data: DrillFile = {
     {
       unit: "hobi",
       title: "Suka dan butuh: मुझे पसंद है",
-      body: "Untuk 'suka' dan 'butuh', bahasa Hindi tidak memakai मैं, tetapi मुझे (kepada saya): मुझे संगीत पसंद है, harfiahnya 'kepada saya musik disukai'. Benda yang disukai atau dibutuhkan menjadi subjek, jadi है atau हैं mengikuti benda itu. Jebakan umum pelajar Indonesia adalah menerjemahkan langsung menjadi मैं पसंद है. Pola yang sama berlaku untuk तुम्हें, उसे, हमें, dan आपको.",
+      body: "Untuk 'suka' dan 'butuh', bahasa Hindi tidak pakai मैं, tapi मुझे (kepada saya): मुझे संगीत पसंद है, harfiahnya 'kepada saya musik disukai'. Benda yang disukai atau dibutuhkan jadi subjek, jadi है atau हैं mengikuti benda itu. Pelajar Indonesia sering menerjemahkan langsung jadi मैं पसंद है. Pola yang sama berlaku untuk तुम्हें, उसे, हमें, dan आपको.",
       examples: `
 मुझे संगीत पसंद है। | mujhe saṅgīt pasand hai. | Saya suka musik.
 क्या आपको क्रिकेट पसंद है? | kyā āpko krikeṭ pasand hai? | Apakah Anda suka kriket?

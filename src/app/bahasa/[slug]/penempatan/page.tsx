@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Tes penempatan bahasa ${l.name}`,
-    description: `Tes singkat untuk mengetahui level bahasa ${l.name} Anda, dari A1 sampai C2, lalu mulai jalur belajar dari unit yang sesuai.`,
+    description: `Tes singkat untuk tahu level bahasa ${l.name} kamu, dari A1 sampai C2, lalu mulai belajar dari unit yang pas.`,
   };
 }
 
@@ -56,8 +56,8 @@ export default async function PlacementPage({ params }: { params: Promise<{ slug
           </nav>
           <h1>Tes penempatan</h1>
           <p className="lead">
-            Sudah bisa sedikit bahasa {l.name}? Jawab beberapa soal dari level A1 sampai C2. Tes berhenti saat soalnya mulai terlalu sulit,
-            lalu jalur belajar dimulai dari unit yang sesuai. Unit sebelumnya tetap terbuka untuk diulang.
+            Sudah bisa sedikit bahasa {l.name}? Jawab beberapa soal yang naik dari A1 sampai C2. Tesnya berhenti begitu soal mulai
+            terlalu sulit, lalu Jalur-mu dimulai dari unit yang pas. Unit sebelumnya tetap terbuka kalau mau diulang.
           </p>
         </div>
       </PageHero>

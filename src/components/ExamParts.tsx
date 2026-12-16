@@ -92,9 +92,9 @@ export function ExamParts({ exam, tts, dir, simulate, cbt }: Props) {
                   Simulasi penuh
                 </h3>
                 <p className="small muted">
-                  {sim.questions.length} soal dari semua bagian, berurutan,
-                  dengan satu batas waktu ±{sim.minutes} menit. Soal yang belum
-                  dijawab saat waktu habis dihitung salah.
+                  {sim.questions.length} soal dari semua bagian secara berurutan,
+                  dengan satu batas waktu ±{sim.minutes} menit. Kalau waktunya
+                  habis, soal yang belum dijawab dihitung salah.
                 </p>
                 {best[SIM_ID] !== undefined && (
                   <p

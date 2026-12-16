@@ -554,7 +554,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
               : practice
               ? "Satu hati terisi kembali. Terus latih kata-kata yang sudah kamu pelajari."
               : !summary.passed
-                ? "Tantangan unit lulus dengan akurasi 70%. Ulangi sekali lagi, kamu pasti bisa."
+                ? "Tantangan unit baru lulus kalau akurasimu minimal 70%. Coba sekali lagi, ya."
                 : track || kenal ? `${def.title}.` : `${def.title}, ${unit.title.toLowerCase()}.`}
           </p>
           {(!practice || grammar) && summary.stars > 0 && (
@@ -632,8 +632,8 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
           <MaoLive2D mood="sad" className="lesson-done-mao" />
           <h1>Hatimu habis</h1>
           <p className="muted">
-            Hati terisi satu setiap 30 menit{hearts.next ? `, berikutnya dalam ${fmtTime(hearts.next - Date.now())}` : ""}. Sambil menunggu, kerjakan
-            latihan untuk mengisi satu hati, atau pakai mode santai tanpa batas hati.
+            Satu hati terisi lagi tiap 30 menit{hearts.next ? `, berikutnya dalam ${fmtTime(hearts.next - Date.now())}` : ""}. Sambil menunggu, kamu
+            bisa mengerjakan latihan untuk mengisi satu hati, atau pakai mode santai yang hatinya tidak terbatas.
           </p>
           <div className="lesson-done-actions">
             <Link className="btn btn-primary btn-lg" href={`/bahasa/${lang.slug}/pelajaran/?mode=latihan`}>

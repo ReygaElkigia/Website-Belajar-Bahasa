@@ -90,8 +90,8 @@ export default async function UnitPage({ params }: { params: Params }) {
           <div>
             <h2 style={{ marginBottom: 8 }}>Kosakata</h2>
             <p className="small muted" style={{ marginBottom: 24 }}>
-              Ucapkan setiap kata dengan keras setelah mendengarnya. Mengulang dengan suara membantu ingatan lebih dari
-              membaca dalam hati.
+              Ucapkan tiap kata keras-keras setelah mendengarnya. Kata yang diucapkan lebih gampang diingat daripada yang
+              cuma dibaca dalam hati.
             </p>
             <BacaLegend slug={l.slug} className="mb-legend" />
             <NativePrefetch
@@ -173,7 +173,7 @@ export default async function UnitPage({ params }: { params: Params }) {
             </div>
             <div className="panel">
               <h3>Ulangi nanti</h3>
-              <p className="small muted">Kata-kata di unit ini masuk ke kartu hafalan yang dijadwalkan ulang otomatis.</p>
+              <p className="small muted">Kata di unit ini masuk ke kartu hafalan, dan jadwal ulangnya diatur otomatis.</p>
               <Link className="btn btn-sm mt-4" href={`/latihan/?bahasa=${l.slug}&unit=${u.id}`}>
                 Buka kartu hafalan
               </Link>

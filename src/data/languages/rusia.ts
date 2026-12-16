@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "Ж",
   speakers: 255,
   challenge: 3,
-  challengeNote: "Huruf Kiril bisa dibaca dalam seminggu. Tantangan sebenarnya adalah enam kasus tata bahasa.",
+  challengeNote: "Huruf Kiril bisa kamu baca dalam seminggu. Tantangan sebenarnya ada di enam kasus tata bahasa.",
   regions: "Rusia, Belarus, Kazakhstan, Kirgizstan, dan Asia Tengah",
   about:
-    "Bahasa Slavia terbesar dan bahasa resmi PBB. Seperti bahasa Indonesia, bahasa Rusia tidak punya artikel dan tidak memakai 'adalah' di masa kini, sehingga kalimat dasarnya terasa akrab.",
+    "Bahasa Slavia terbesar dan bahasa resmi PBB. Sama seperti bahasa Indonesia, bahasa Rusia tidak punya artikel dan tidak pakai 'adalah' di masa kini, jadi kalimat dasarnya terasa akrab.",
   vocab: `
 halo | Здравствуйте | zdravstvuyte | akrab: Привет (privet)
 pagi | Доброе утро | dobroye utro
@@ -1106,7 +1106,7 @@ pm4 | Счёт будет отправлен по электронной поч�
   alphabet: {
     title: "Alfabet Kiril",
     intro:
-      "Alfabet Rusia punya 33 huruf. Sebagian terlihat seperti huruf Latin dengan bunyi yang sama, sebagian terlihat sama tetapi bunyinya berbeda, dan sisanya benar-benar baru.",
+      "Alfabet Rusia punya 33 huruf. Sebagian mirip huruf Latin dan bunyinya pun sama, sebagian kelihatan sama tapi bunyinya beda, dan sisanya benar-benar baru.",
     sections: [
       {
         title: "33 huruf",
@@ -1116,7 +1116,7 @@ pm4 | Счёт будет отправлен по электронной поч�
       },
       {
         title: "Huruf yang menipu",
-        note: "Terlihat seperti huruf Latin, tetapi bunyinya berbeda.",
+        note: "Kelihatan seperti huruf Latin, tapi bunyinya beda.",
         cols: 6,
         items: "В=v;Н=n;Р=r;С=s;У=u;Х=kh",
       },
@@ -1125,14 +1125,14 @@ pm4 | Счёт будет отправлен по электронной поч�
   grammar: [
     {
       title: "Tanpa 'adalah' dan tanpa artikel",
-      body: "Seperti 'saya pelajar' dalam bahasa Indonesia, bahasa Rusia tidak memakai 'adalah' di masa kini. Я студент berarti saya pelajar, dan Это дом berarti ini rumah. Bahasa Rusia juga tidak punya artikel seperti 'the' atau 'a'. Untuk 'bukan' cukup pakai не: Он не студент. Kata 'adalah' baru muncul di masa lampau (был, была) dan masa depan (буду). Jebakannya, menyisipkan есть atau один karena terbawa bahasa Inggris, seperti Мой папа есть врач.",
+      body: "Sama seperti 'saya pelajar' dalam bahasa Indonesia, bahasa Rusia tidak pakai 'adalah' di masa kini. Я студент berarti saya pelajar, dan Это дом berarti ini rumah. Bahasa Rusia juga tidak punya artikel seperti 'the' atau 'a'. Untuk 'bukan' cukup pakai не: Он не студент. Kata 'adalah' baru muncul di masa lampau (был, была) dan masa depan (буду). Pelajar yang terbiasa dengan bahasa Inggris sering menyisipkan есть atau один, seperti Мой папа есть врач.",
       examples: `
 Я студент. | ya student. | Saya pelajar.
 Это дом. | eto dom. | Ini rumah.`,
     },
     {
       title: "Tiga gender dari akhiran kata",
-      body: "Bahasa Indonesia tidak punya gender kata benda, tetapi bahasa Rusia punya tiga, dan biasanya gender terlihat dari huruf terakhir. Berakhiran konsonan berarti maskulin (дом), berakhiran -а atau -я feminin (мама), dan berakhiran -о atau -е netral (окно). Gender ini menentukan bentuk kata lain: мой дом, моя мама, моё окно. Jebakannya, kata untuk laki-laki seperti папа tetap maskulin walau berakhiran -а, jadi мой папа, bukan моя папа.",
+      body: "Bahasa Indonesia tidak punya gender kata benda, tapi bahasa Rusia punya tiga, dan biasanya gendernya kelihatan dari huruf terakhir. Berakhiran konsonan berarti maskulin (дом), berakhiran -а atau -я feminin (мама), dan berakhiran -о atau -е netral (окно). Gender ini menentukan bentuk kata lain: мой дом, моя мама, моё окно. Ada pengecualian: kata untuk laki-laki seperti папа tetap maskulin walaupun berakhiran -а, jadi мой папа, bukan моя папа.",
       examples: `
 дом | dom | rumah (maskulin)
 мама | mama | ibu (feminin)
@@ -1140,14 +1140,14 @@ pm4 | Счёт будет отправлен по электронной поч�
     },
     {
       title: "Kasus: akhiran berubah menurut fungsi",
-      body: "Dalam bahasa Indonesia, kata 'Jakarta' tetap sama, entah menjadi subjek, objek, atau tempat. Dalam bahasa Rusia, akhiran kata benda berubah menurut fungsinya dalam kalimat, dan sistem ini disebut kasus. Ada enam kasus, tetapi mulailah dari lokatif untuk 'di': setelah в atau на, akhirannya biasanya menjadi -е, seperti Москва menjadi в Москве dan стол menjadi на столе. Jebakannya, kata berakhiran -ия menjadi -ии, bukan -ие: в Индонезии.",
+      body: "Dalam bahasa Indonesia, kata 'Jakarta' tetap sama, entah jadi subjek, objek, atau tempat. Dalam bahasa Rusia, akhiran kata benda berubah menurut fungsinya dalam kalimat, dan sistem ini disebut kasus. Ada enam kasus, tapi mulailah dari lokatif untuk 'di': setelah в atau на, akhirannya biasanya jadi -е, seperti Москва jadi в Москве dan стол jadi на столе. Awas, kata berakhiran -ия berubah jadi -ии, bukan -ие: в Индонезии.",
       examples: `
 Москва → в Москве | Moskva → v Moskve | Moskwa → di Moskwa
 Джакарта → в Джакарте | Dzhakarta → v Dzhakarte | Jakarta → di Jakarta`,
     },
     {
       title: "Tekanan suku kata mengubah bunyi",
-      body: "Dalam bahasa Indonesia, tekanan kata tidak banyak mengubah bunyi. Dalam bahasa Rusia, setiap kata punya satu suku kata bertekanan yang diucapkan lebih kuat, tetapi letaknya tidak ditulis dalam teks biasa. Tekanan ini mengubah bunyi vokal: о tanpa tekanan dibaca seperti 'a', jadi молоко dibaca malakó dan хорошо dibaca kharashó. Jebakannya, kebiasaan menekan suku kedua dari belakang, padahal бабушка dibaca bábushka dan комната dibaca kómnata.",
+      body: "Dalam bahasa Indonesia, tekanan kata tidak banyak mengubah bunyi. Dalam bahasa Rusia, setiap kata punya satu suku kata bertekanan yang diucapkan lebih kuat, tapi letaknya tidak ditulis di teks biasa. Tekanan ini mengubah bunyi vokal: о tanpa tekanan dibaca seperti 'a', jadi молоко dibaca malakó dan хорошо dibaca kharashó. Jangan terbiasa menekan suku kedua dari belakang, karena бабушка dibaca bábushka dan комната dibaca kómnata.",
       examples: `
 хорошо | kharashó | baik
 молоко | malakó | susu`,

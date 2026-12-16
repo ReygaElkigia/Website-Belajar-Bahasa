@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "あ",
   speakers: 125,
   challenge: 4,
-  challengeNote: "Pelafalannya mudah bagi penutur Indonesia, tetapi ada tiga sistem tulisan dan urutan kata yang terbalik.",
+  challengeNote: "Pelafalannya mudah bagi penutur Indonesia, tapi ada tiga sistem tulisan dan urutan kata yang terbalik.",
   regions: "Jepang",
   about:
-    "Bunyi bahasa Jepang sangat dekat dengan bahasa Indonesia: vokalnya a, i, u, e, o dan hampir setiap suku kata berakhir dengan vokal. Tantangannya ada di tulisan: hiragana, katakana, dan kanji dipakai bersamaan dalam satu kalimat.",
+    "Bunyi bahasa Jepang dekat sekali dengan bahasa Indonesia: vokalnya a, i, u, e, o, dan hampir setiap suku kata berakhir dengan vokal. Tantangannya ada di tulisan, karena hiragana, katakana, dan kanji dipakai bersamaan dalam satu kalimat.",
   vocab: `
 halo | こんにちは | konnichiwa
 pagi | おはようございます | ohayō gozaimasu | akrab: おはよう
@@ -1106,7 +1106,7 @@ pm4 | 請求書はメールでお送りします。 | seikyūsho wa mēru de o-o
   alphabet: {
     title: "Hiragana dan katakana",
     intro:
-      "Mulailah dari hiragana: 46 huruf yang mewakili suku kata. Katakana punya bunyi yang sama dan dipakai untuk kata serapan seperti コーヒー (kopi). Kanji dipelajari bertahap setelah keduanya lancar.",
+      "Mulailah dari hiragana, 46 huruf yang mewakili suku kata. Katakana punya bunyi yang sama dan dipakai untuk kata serapan seperti コーヒー (kopi). Kanji dipelajari bertahap setelah keduanya lancar.",
     sections: [
       {
         title: "Hiragana",
@@ -1122,14 +1122,14 @@ pm4 | 請求書はメールでお送りします。 | seikyūsho wa mēru de o-o
       },
       {
         title: "Tanda dakuten dan handakuten",
-        note: "Dua garis kecil (゛) membuat bunyi bersuara, lingkaran kecil (゜) mengubah h menjadi p.",
+        note: "Dua garis kecil (゛) membuat bunyi bersuara, lingkaran kecil (゜) mengubah h jadi p.",
         cols: 5,
         items:
           "が=ga;ぎ=gi;ぐ=gu;げ=ge;ご=go;ざ=za;じ=ji;ず=zu;ぜ=ze;ぞ=zo;だ=da;ぢ=ji;づ=zu;で=de;ど=do;ば=ba;び=bi;ぶ=bu;べ=be;ぼ=bo;ぱ=pa;ぴ=pi;ぷ=pu;ぺ=pe;ぽ=po",
       },
       {
         title: "Bunyi gabungan dan huruf kecil",
-        note: "ゃ ゅ ょ kecil melebur dengan huruf berakhiran i menjadi satu suku kata. っ kecil menggandakan konsonan sesudahnya: きって (kitte).",
+        note: "ゃ ゅ ょ kecil melebur dengan huruf berakhiran i jadi satu suku kata. っ kecil menggandakan konsonan sesudahnya: きって (kitte).",
         cols: 6,
         items:
           "きゃ=kya;きゅ=kyu;きょ=kyo;しゃ=sha;しゅ=shu;しょ=sho;ちゃ=cha;ちゅ=chu;ちょ=cho;にゃ=nya;にゅ=nyu;にょ=nyo;ひゃ=hya;ひゅ=hyu;ひょ=hyo;みゃ=mya;みゅ=myu;みょ=myo;りゃ=rya;りゅ=ryu;りょ=ryo;ぎゃ=gya;ぎゅ=gyu;ぎょ=gyo;じゃ=ja;じゅ=ju;じょ=jo;びゃ=bya;びゅ=byu;びょ=byo;ぴゃ=pya;ぴゅ=pyu;ぴょ=pyo",
@@ -1139,34 +1139,34 @@ pm4 | 請求書はメールでお送りします。 | seikyūsho wa mēru de o-o
   grammar: [
     {
       title: "Kata kerja selalu di akhir",
-      body: "Bahasa Indonesia berurutan subjek, kata kerja, objek, tetapi bahasa Jepang menaruh kata kerja paling akhir. Bayangkan 'saya nasi makan': 私はご飯を食べます. Semua objek dan keterangan, seperti tempat dengan で atau tujuan dengan に, datang lebih dulu, dan partikel selalu menempel di belakang katanya. Jebakannya, terbawa urutan bahasa Indonesia lalu menaruh objek setelah kata kerja, seperti 私は食べますパンを.",
+      body: "Bahasa Indonesia berurutan subjek, kata kerja, objek, tapi bahasa Jepang menaruh kata kerja paling akhir. Bayangkan 'saya nasi makan': 私はご飯を食べます. Semua objek dan keterangan, seperti tempat dengan で atau tujuan dengan に, datang lebih dulu, dan partikel selalu menempel di belakang katanya. Kesalahan yang paling sering: terbawa urutan bahasa Indonesia lalu menaruh objek setelah kata kerja, seperti 私は食べますパンを.",
       examples: `
 私はご飯を食べます。 | watashi wa gohan o tabemasu. | Saya makan nasi.
 駅に行きます。 | eki ni ikimasu. | (Saya) pergi ke stasiun.`,
     },
     {
       title: "Partikel menandai fungsi kata",
-      body: "Bahasa Indonesia menunjukkan fungsi kata lewat urutan dan kata depan, sedangkan bahasa Jepang memakai partikel yang diletakkan setelah katanya. は (dibaca wa) menandai topik, を (o) menandai objek, に (ni) menandai tujuan, waktu, atau penerima, dan と (to) berarti 'dan' atau 'bersama'. Jadi 'ke Osaka' menjadi 大阪に, bukan に大阪. Jebakannya, memakai に atau が untuk benda yang dikenai perbuatan, misalnya 本に読みます, padahal yang benar 本を読みます.",
+      body: "Bahasa Indonesia menunjukkan fungsi kata lewat urutan dan kata depan, sedangkan bahasa Jepang pakai partikel yang ditaruh setelah katanya. は (dibaca wa) menandai topik, を (o) menandai objek, に (ni) menandai tujuan, waktu, atau penerima, dan と (to) berarti 'dan' atau 'bersama'. Jadi 'ke Osaka' ditulis 大阪に, bukan に大阪. Untuk benda yang dikenai perbuatan, pakai を, jangan に atau が: yang benar 本を読みます, bukan 本に読みます.",
       examples: `
 これは本です。 | kore wa hon desu. | Ini buku.
 友達と話します。 | tomodachi to hanashimasu. | Berbicara dengan teman.`,
     },
     {
       title: "Bentuk sopan です dan ます",
-      body: "Bahasa Jepang membedakan gaya akrab dan gaya sopan, dan pemula sebaiknya mulai dari gaya sopan yang aman kepada siapa saja, termasuk orang yang baru dikenal. Kalimat berpredikat kata benda diakhiri です (desu): 学生です. Kata kerja memakai batang kata kerja + ます (masu): 行きます, dan bentuk negatifnya ません: 食べません. Jebakannya, menggabungkan keduanya seperti しますです atau 見るです, padahal ます sudah sopan tanpa です.",
+      body: "Bahasa Jepang membedakan gaya akrab dan gaya sopan. Sebagai pemula, mulailah dari gaya sopan, yang aman dipakai ke siapa saja, termasuk orang yang baru kamu kenal. Kalimat berpredikat kata benda diakhiri です (desu): 学生です. Kata kerja memakai batang kata kerja + ます (masu): 行きます, dan bentuk negatifnya ません: 食べません. Jangan gabungkan keduanya seperti しますです atau 見るです, karena ます sudah sopan tanpa です.",
       examples: `
 学生です。 | gakusei desu. | Saya pelajar.
 日本語を勉強します。 | nihongo o benkyō shimasu. | Saya belajar bahasa Jepang.`,
     },
     {
       title: "Pertanyaan cukup ditambah か",
-      body: "Bahasa Indonesia sering membuka pertanyaan dengan 'apakah', tetapi bahasa Jepang cukup menambah か (ka) di akhir kalimat, mirip partikel '-kah'. Urutan kata tidak berubah: 学生です menjadi 学生ですか, dan setelah ます langsung tambahkan か tanpa です. Kata tanya seperti 何 atau どこ tetap di posisi jawabannya: 駅はどこですか. Jebakannya, menaruh か di awal seperti 'apakah', atau menempelkannya pada kata tanya sehingga 何か berubah arti menjadi 'sesuatu'.",
+      body: "Bahasa Indonesia sering membuka pertanyaan dengan 'apakah', tapi bahasa Jepang cukup menambah か (ka) di akhir kalimat, mirip partikel '-kah'. Urutan kata tidak berubah: 学生です jadi 学生ですか, dan setelah ます langsung tambahkan か tanpa です. Kata tanya seperti 何 atau どこ tetap di posisi jawabannya: 駅はどこですか. Hati-hati, か jangan ditaruh di awal seperti 'apakah', dan jangan ditempelkan ke kata tanya, karena 何か artinya berubah jadi 'sesuatu'.",
       examples: `
 日本人ですか？ | nihonjin desu ka? | Apakah Anda orang Jepang?`,
     },
     {
       title: "Subjek sering dihilangkan",
-      body: "Bahasa Jepang sangat hemat kata: jika konteksnya jelas, 'saya', 'kamu', bahkan objeknya tidak diucapkan. Jawaban untuk コーヒーを飲みますか cukup はい、飲みます. Kata benda juga tidak punya kata sandang dan tidak diulang untuk jamak, jadi 本 bisa berarti 'buku', 'sebuah buku', atau 'buku-buku'. Jebakannya, terlalu sering memakai あなた untuk 'kamu', padahal lawan bicara lebih sopan dipanggil dengan nama atau jabatan, seperti 先生.",
+      body: "Bahasa Jepang hemat kata sekali: kalau konteksnya jelas, 'saya', 'kamu', bahkan objeknya tidak diucapkan. Jawaban untuk コーヒーを飲みますか cukup はい、飲みます. Kata benda juga tidak punya kata sandang dan tidak diulang untuk jamak, jadi 本 bisa berarti 'buku', 'sebuah buku', atau 'buku-buku'. Pelajar sering kebanyakan memakai あなた untuk 'kamu', padahal lawan bicara lebih sopan dipanggil dengan nama atau jabatan, seperti 先生.",
       examples: `
 行きます。 | ikimasu. | (Saya) pergi.`,
     },

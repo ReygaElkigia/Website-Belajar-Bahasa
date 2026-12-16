@@ -40,7 +40,7 @@ interface Raw {
 const RAW: Record<string, Raw> = {
   jepang: {
     glance: {
-      say: "Bahasa Jepang dipakai sekitar 125 juta orang. Tulisannya memakai tiga jenis huruf: hiragana untuk bunyi dan akhiran tata bahasa, katakana untuk kata serapan, dan kanji untuk makna.\n\nKabar baiknya, bunyinya mirip bahasa Indonesia: vokalnya a, i, u, e, o, dan hampir semua suku katanya berakhir dengan vokal.",
+      say: "Bahasa Jepang dipakai sekitar 125 juta orang. Tulisannya pakai tiga jenis huruf: hiragana untuk bunyi dan akhiran tata bahasa, katakana untuk kata serapan, dan kanji untuk makna.\n\nUntungnya, bunyinya mirip bahasa Indonesia. Vokalnya a, i, u, e, o, dan hampir semua suku katanya berakhir dengan vokal.",
       examples: `
 コーヒー | kōhī | kopi (katakana)
 日本 | nihon | Jepang (kanji)
@@ -49,14 +49,14 @@ const RAW: Record<string, Raw> = {
     slides: [
       {
         title: "Kata kerja selalu di akhir",
-        say: "Bahasa Indonesia berpola subjek, kata kerja, objek. Bahasa Jepang berpola subjek, objek, lalu kata kerja paling akhir.\n\nJadi \"saya makan roti\" menjadi \"saya roti makan\".",
+        say: "Bahasa Indonesia berpola subjek, kata kerja, objek. Bahasa Jepang berpola subjek, objek, lalu kata kerja paling akhir.\n\nJadi \"saya makan roti\" berubah jadi \"saya roti makan\".",
         examples: `
 私はパンを食べます。 | watashi wa pan o tabemasu. | Saya makan roti.
 毎日コーヒーを飲みます。 | mainichi kōhī o nomimasu. | Setiap hari saya minum kopi.`,
       },
       {
         title: "Partikel: penanda fungsi kata",
-        say: "Bahasa Jepang memakai partikel, kata kecil yang ditaruh setelah kata untuk menunjukkan fungsinya.\n\nは menandai topik, を menandai objek, に menandai tujuan atau waktu, dan で menandai tempat kegiatan. Partikel inilah yang paling sering dilatih di jalur.",
+        say: "Bahasa Jepang punya partikel, yaitu kata kecil yang ditaruh setelah kata untuk menunjukkan fungsinya.\n\nは menandai topik, を objek, に tujuan atau waktu, dan で tempat kegiatan. Partikel inilah yang paling sering kamu latih di jalur.",
         examples: `
 学校に行きます。 | gakkō ni ikimasu. | Saya pergi ke sekolah.
 家で勉強します。 | ie de benkyō shimasu. | Saya belajar di rumah.`,
@@ -64,7 +64,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Kata kerja berubah karena waktu, bukan orang",
-        say: "Kata kerja bahasa Jepang sama untuk saya, kamu, dan dia. Yang berubah adalah akhirannya: sekarang, lampau, atau menyangkal.\n\nSubjek juga sering dihilangkan kalau sudah jelas dari konteks.",
+        say: "Kata kerja bahasa Jepang sama untuk saya, kamu, dan dia. Yang berubah cuma akhirannya, tergantung sekarang, lampau, atau menyangkal.\n\nSubjeknya juga sering dibuang kalau sudah jelas dari konteks.",
         examples: `
 食べます | tabemasu | makan
 食べました | tabemashita | sudah makan
@@ -72,7 +72,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Bentuk sopan です dan ます",
-        say: "Kepada orang yang belum akrab, orang Jepang memakai bentuk sopan dengan akhiran です dan ます. Jalur ini mengajarkan bentuk sopan dulu karena paling aman dipakai.\n\nTambahkan さん setelah nama orang lain, tetapi jangan setelah nama sendiri.",
+        say: "Ke orang yang belum akrab, orang Jepang pakai bentuk sopan berakhiran です dan ます. Jalur ini mengajarkan bentuk sopan dulu karena paling aman dipakai.\n\nTambahkan さん setelah nama orang lain, tapi jangan setelah namamu sendiri.",
         examples: `
 田中さんは先生です。 | Tanaka-san wa sensei desu. | Pak/Bu Tanaka adalah guru.`,
         mood: "wink",
@@ -86,7 +86,7 @@ const RAW: Record<string, Raw> = {
   },
   korea: {
     glance: {
-      say: "Bahasa Korea dipakai sekitar 80 juta orang. Hurufnya, Hangeul, dibuat pada abad ke-15 supaya mudah dipelajari rakyat.\n\nSetiap huruf adalah satu bunyi, lalu disusun menjadi blok suku kata. Misalnya ㅎ + ㅏ + ㄴ menjadi 한.",
+      say: "Bahasa Korea dipakai sekitar 80 juta orang. Hurufnya, Hangeul, dibuat pada abad ke-15 supaya gampang dipelajari rakyat.\n\nTiap huruf mewakili satu bunyi, lalu disusun jadi blok suku kata. Misalnya ㅎ + ㅏ + ㄴ jadi 한.",
       examples: `
 한국 | hanguk | Korea
 안녕하세요 | annyeonghaseyo | halo`,
@@ -94,14 +94,14 @@ const RAW: Record<string, Raw> = {
     slides: [
       {
         title: "Kata kerja di akhir kalimat",
-        say: "Bahasa Korea berpola subjek, objek, lalu kata kerja. \"Saya makan nasi\" menjadi \"saya nasi makan\".",
+        say: "Bahasa Korea berpola subjek, objek, lalu kata kerja. \"Saya makan nasi\" jadi \"saya nasi makan\".",
         examples: `
 저는 밥을 먹어요. | jeoneun bab-eul meogeoyo. | Saya makan nasi.
 저는 학교에 가요. | jeoneun hakgyoe gayo. | Saya pergi ke sekolah.`,
       },
       {
         title: "Partikel ikut bunyi kata sebelumnya",
-        say: "Seperti bahasa Jepang, bahasa Korea memakai partikel. 은/는 menandai topik, 이/가 subjek, dan 을/를 objek.\n\nBentuknya tergantung kata sebelumnya: kalau berakhir konsonan pakai 을, kalau berakhir vokal pakai 를.",
+        say: "Sama seperti bahasa Jepang, bahasa Korea juga punya partikel. 은/는 menandai topik, 이/가 subjek, dan 을/를 objek.\n\nBentuknya tergantung kata sebelumnya. Kalau kata itu berakhir konsonan, pakai 을. Kalau berakhir vokal, pakai 를.",
         examples: `
 밥을 먹어요. | bab-eul meogeoyo. | (Saya) makan nasi.
 커피를 마셔요. | keopireul masyeoyo. | (Saya) minum kopi.`,
@@ -109,7 +109,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Kata kerja berubah karena waktu dan kesopanan",
-        say: "Kata kerja Korea tidak berubah karena pelaku. Yang berubah adalah waktunya dan tingkat kesopanannya.\n\nUntuk menyangkal, cukup taruh 안 di depan kata kerja.",
+        say: "Kata kerja Korea tidak berubah karena pelaku. Yang mengubahnya adalah waktu dan tingkat kesopanan.\n\nMau menyangkal? Cukup taruh 안 di depan kata kerja.",
         examples: `
 먹어요 | meogeoyo | makan
 먹었어요 | meogeosseoyo | sudah makan
@@ -117,7 +117,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Akhiran sopan -요",
-        say: "Akhiran -요 adalah bentuk sopan sehari-hari, dan inilah yang dipakai di jalur ini. Bentuk -습니다 lebih resmi, misalnya untuk berita dan pidato.\n\nUntuk memanggil orang dengan sopan, tambahkan 씨 setelah namanya.",
+        say: "Akhiran -요 adalah bentuk sopan sehari-hari, dan bentuk inilah yang dipakai di jalur ini. Bentuk -습니다 lebih resmi, biasa dipakai di berita dan pidato.\n\nKalau mau memanggil orang dengan sopan, tambahkan 씨 setelah namanya.",
         examples: `
 감사합니다. | gamsahamnida. | Terima kasih. (resmi)
 고마워요. | gomawoyo. | Terima kasih. (sopan sehari-hari)`,
@@ -132,7 +132,7 @@ const RAW: Record<string, Raw> = {
   },
   mandarin: {
     glance: {
-      say: "Bahasa Mandarin punya penutur asli terbanyak di dunia, lebih dari 900 juta orang. Tulisannya memakai hanzi, karakter yang mewakili makna, dan di jalur ini selalu disertai pinyin, yaitu cara baca dengan huruf Latin.\n\nKita memakai hanzi sederhana, seperti di Tiongkok dan Singapura.",
+      say: "Bahasa Mandarin punya penutur asli terbanyak di dunia, lebih dari 900 juta orang. Tulisannya pakai hanzi, karakter yang mewakili makna. Di jalur ini hanzi selalu ditemani pinyin, yaitu cara baca dengan huruf Latin.\n\nKita pakai hanzi sederhana, seperti di Tiongkok dan Singapura.",
       examples: `
 中国 | Zhōngguó | Tiongkok
 你好 | nǐ hǎo | halo`,
@@ -140,7 +140,7 @@ const RAW: Record<string, Raw> = {
     slides: [
       {
         title: "Nada mengubah arti",
-        say: "Mandarin punya empat nada ditambah nada netral. Suku kata yang sama dengan nada berbeda bisa berarti hal yang sama sekali lain.\n\nTanda di atas pinyin menunjukkan nadanya. Dengarkan contoh ini dan tiru naik-turunnya.",
+        say: "Mandarin punya empat nada ditambah nada netral. Suku kata yang sama bisa punya arti yang jauh berbeda kalau nadanya lain.\n\nTanda di atas pinyin menunjukkan nadanya. Coba dengarkan contoh ini, lalu tiru naik-turunnya.",
         examples: `
 妈 | mā | ibu (nada datar tinggi)
 马 | mǎ | kuda (nada turun lalu naik)`,
@@ -148,14 +148,14 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Susunan kalimat mirip bahasa Indonesia",
-        say: "Polanya subjek, kata kerja, objek, sama seperti bahasa Indonesia. Bedanya, keterangan tempat dan waktu ditaruh sebelum kata kerja.\n\nJadi \"saya makan di rumah\" menjadi \"saya di rumah makan\".",
+        say: "Polanya subjek, kata kerja, objek, sama seperti bahasa Indonesia. Bedanya, keterangan tempat dan waktu ditaruh sebelum kata kerja.\n\nJadi \"saya makan di rumah\" berubah jadi \"saya di rumah makan\".",
         examples: `
 我吃饭。 | wǒ chī fàn. | Saya makan.
 我在家吃饭。 | wǒ zài jiā chī fàn. | Saya makan di rumah.`,
       },
       {
         title: "Kata kerja tidak pernah berubah",
-        say: "Kata kerja Mandarin tidak berubah karena pelaku maupun waktu. Waktu cukup ditunjukkan dengan kata seperti 昨天 (kemarin) atau partikel 了.\n\nUntuk menyangkal, taruh 不 di depan kata kerja.",
+        say: "Kata kerja Mandarin tidak berubah karena pelaku maupun waktu. Waktunya cukup ditunjukkan lewat kata seperti 昨天 (kemarin) atau partikel 了.\n\nKalimat negatifnya juga gampang: taruh 不 di depan kata kerja.",
         examples: `
 我昨天吃饭了。 | wǒ zuótiān chī fàn le. | Kemarin saya sudah makan.
 我不喝咖啡。 | wǒ bù hē kāfēi. | Saya tidak minum kopi.`,
@@ -163,7 +163,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Bertanya cukup dengan 吗",
-        say: "Untuk pertanyaan ya atau tidak, kalimatnya tidak perlu dibalik. Cukup tambahkan 吗 di akhir.\n\nMandarin juga memakai kata penggolong di antara angka dan benda, mirip \"seorang\" atau \"sebuah\".",
+        say: "Untuk pertanyaan ya atau tidak, kalimatnya tidak perlu dibalik. Cukup tambahkan 吗 di akhir.\n\nMandarin juga punya kata penggolong di antara angka dan benda, mirip \"seorang\" atau \"sebuah\".",
         examples: `
 你是学生吗？ | nǐ shì xuésheng ma? | Apakah kamu pelajar?
 一个人 | yí ge rén | seorang`,
@@ -178,7 +178,7 @@ const RAW: Record<string, Raw> = {
   },
   arab: {
     glance: {
-      say: "Bahasa Arab dipakai lebih dari 20 negara dan dipakai luas di dunia Islam. Tulisannya dari kanan ke kiri, hurufnya bersambung, dan vokal pendek biasanya tidak ditulis.\n\nJalur ini memakai bahasa Arab Standar (fusha). Anda sudah mengenal banyak katanya, misalnya kitab, waktu, dan ilmu.",
+      say: "Bahasa Arab dipakai lebih dari 20 negara dan dipakai luas di dunia Islam. Tulisannya dari kanan ke kiri dengan huruf yang bersambung, dan vokal pendeknya biasanya tidak ditulis.\n\nJalur ini pakai bahasa Arab Standar (fusha). Sebenarnya kamu sudah kenal banyak katanya, misalnya kitab, waktu, dan ilmu.",
       examples: `
 كِتَاب | kitāb | buku
 مَرْحَبًا | marḥaban | halo`,
@@ -186,7 +186,7 @@ const RAW: Record<string, Raw> = {
     slides: [
       {
         title: "Kalimat tanpa \"adalah\"",
-        say: "Untuk kalimat sekarang, bahasa Arab tidak memakai kata \"adalah\", sama seperti bahasa Indonesia sehari-hari.\n\nKata sifat juga ditaruh setelah kata benda, persis seperti bahasa Indonesia.",
+        say: "Untuk kalimat masa sekarang, bahasa Arab tidak pakai kata \"adalah\", sama seperti bahasa Indonesia sehari-hari.\n\nKata sifatnya juga ditaruh setelah kata benda, persis bahasa kita.",
         examples: `
 أنا طالب. | anā ṭālib. | Saya pelajar.
 بيت كبير | bayt kabīr | rumah besar`,
@@ -194,7 +194,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Setiap kata benda punya jenis kelamin",
-        say: "Kata benda bahasa Arab maskulin atau feminin. Yang feminin biasanya berakhiran ة (ta marbuta).\n\nKata sifat dan kata kerja ikut menyesuaikan, jadi pelajar laki-laki dan perempuan ditulis berbeda.",
+        say: "Kata benda bahasa Arab itu maskulin atau feminin. Yang feminin biasanya berakhiran ة (ta marbuta).\n\nKata sifat dan kata kerja ikut menyesuaikan. Makanya \"pelajar\" untuk laki-laki dan perempuan ditulis berbeda.",
         examples: `
 هو طالب. | huwa ṭālib. | Dia (laki-laki) pelajar.
 هي طالبة. | hiya ṭāliba. | Dia (perempuan) pelajar.`,
@@ -202,7 +202,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "Kata kerja berubah menurut pelaku",
-        say: "Awalan dan akhiran kata kerja menunjukkan siapa pelakunya. أ untuk saya, ت untuk kamu, dan ي untuk dia laki-laki.\n\nBanyak kata dibangun dari akar tiga huruf. Akar ك-ت-ب berhubungan dengan menulis: كتاب (buku) dan مكتب (kantor).",
+        say: "Siapa pelakunya kelihatan dari awalan dan akhiran kata kerja. أ untuk saya, ت untuk kamu, dan ي untuk dia laki-laki.\n\nBanyak kata dibangun dari akar tiga huruf. Akar ك-ت-ب, misalnya, berhubungan dengan menulis: كتاب (buku) dan مكتب (kantor).",
         examples: `
 أكتب | aktubu | saya menulis
 تكتب | taktubu | kamu (lk) menulis
@@ -210,7 +210,7 @@ const RAW: Record<string, Raw> = {
       },
       {
         title: "ال berarti \"itu\" atau \"tersebut\"",
-        say: "Awalan ال (al-) menjadikan kata benda tertentu, mirip \"itu\" dalam bahasa Indonesia. Tanpa ال, artinya \"sebuah\".",
+        say: "Awalan ال (al-) membuat kata benda jadi tertentu, mirip \"itu\" dalam bahasa Indonesia. Tanpa ال, artinya \"sebuah\".",
         examples: `
 الكتاب | al-kitāb | buku itu
 البيت كبير. | al-baytu kabīr. | Rumah itu besar.`,
@@ -225,7 +225,7 @@ const RAW: Record<string, Raw> = {
   },
   jerman: {
     glance: {
-      say: "Bahasa Jerman dipakai sekitar 130 juta orang di Jerman, Austria, dan Swiss. Hurufnya Latin dengan tambahan ä, ö, ü, dan ß.\n\nSatu ciri yang langsung terlihat: semua kata benda ditulis dengan huruf kapital.",
+      say: "Bahasa Jerman dipakai sekitar 130 juta orang di Jerman, Austria, dan Swiss. Hurufnya Latin dengan tambahan ä, ö, ü, dan ß.\n\nAda satu ciri yang langsung kelihatan: semua kata benda ditulis dengan huruf kapital.",
       examples: `
 Guten Tag! | | Selamat siang!
 Danke. | | Terima kasih.`,
@@ -233,7 +233,7 @@ Danke. | | Terima kasih.`,
     slides: [
       {
         title: "Tiga jenis kelamin: der, die, das",
-        say: "Setiap kata benda bahasa Jerman punya jenis kelamin: maskulin (der), feminin (die), atau netral (das). Jenisnya sering tidak bisa ditebak dari artinya.\n\nKarena itu, hafalkan kata benda bersama artikelnya, misalnya \"der Tisch\", bukan hanya \"Tisch\".",
+        say: "Setiap kata benda bahasa Jerman punya jenis kelamin: maskulin (der), feminin (die), atau netral (das). Jenisnya sering tidak bisa ditebak dari artinya.\n\nMakanya, hafalkan kata benda sekalian dengan artikelnya. Ingat \"der Tisch\", jangan cuma \"Tisch\".",
         examples: `
 der Tisch | | meja
 die Lampe | | lampu
@@ -257,7 +257,7 @@ er trinkt | | dia minum`,
       },
       {
         title: "Sie dan du",
-        say: "Kepada orang yang belum akrab, pakai Sie (Anda), selalu dengan huruf kapital. Du (kamu) untuk teman, keluarga, dan anak-anak.",
+        say: "Ke orang yang belum akrab, pakai Sie (Anda), dan tulis selalu dengan huruf kapital. Du (kamu) untuk teman, keluarga, dan anak-anak.",
         examples: `
 Wie heißen Sie? | | Siapa nama Anda?
 Wie heißt du? | | Siapa namamu?`,
@@ -271,7 +271,7 @@ Du ___ Wasser. | trinkst | trinke / trinkt | Kamu minum air. | Untuk du, akhiran
   },
   prancis: {
     glance: {
-      say: "Bahasa Prancis dipakai sekitar 300 juta orang di lima benua. Hurufnya Latin dengan tanda seperti é, è, dan ç.\n\nSiap-siap: banyak huruf di akhir kata tidak dibaca. Paris dibaca \"pa-ri\".",
+      say: "Bahasa Prancis dipakai sekitar 300 juta orang di lima benua. Hurufnya Latin dengan tanda seperti é, è, dan ç.\n\nSiap-siap, banyak huruf di akhir kata tidak dibaca. Paris dibaca \"pa-ri\".",
       examples: `
 Bonjour ! | | Halo! / Selamat pagi!
 Merci. | | Terima kasih.`,
@@ -279,7 +279,7 @@ Merci. | | Terima kasih.`,
     slides: [
       {
         title: "Kata benda maskulin dan feminin",
-        say: "Setiap kata benda bahasa Prancis maskulin (le, un) atau feminin (la, une). Sebelum vokal, le dan la menjadi l'. Bentuk jamaknya les.\n\nHafalkan kata benda bersama artikelnya.",
+        say: "Setiap kata benda bahasa Prancis maskulin (le, un) atau feminin (la, une). Sebelum vokal, le dan la jadi l'. Bentuk jamaknya les.\n\nJadi, hafalkan kata benda sekalian dengan artikelnya.",
         examples: `
 le livre | | buku itu
 la table | | meja itu
@@ -288,14 +288,14 @@ l'école | | sekolah itu`,
       },
       {
         title: "Susunan kalimat mirip bahasa Indonesia",
-        say: "Polanya subjek, kata kerja, objek. Kata sifat umumnya juga di belakang kata benda, seperti bahasa Indonesia.\n\nYang berbeda adalah kalimat negatif: ne dan pas mengapit kata kerja.",
+        say: "Polanya subjek, kata kerja, objek. Kata sifat umumnya juga di belakang kata benda, seperti bahasa Indonesia.\n\nBedanya ada di kalimat negatif: kata kerjanya diapit ne dan pas.",
         examples: `
 une voiture rouge | | mobil merah
 Je ne parle pas anglais. | | Saya tidak berbicara bahasa Inggris.`,
       },
       {
         title: "Kata kerja berubah menurut pelaku",
-        say: "Akhiran kata kerja berubah sesuai pelakunya. Untungnya, bentuk untuk je, tu, dan il sering dibaca sama walau tulisannya berbeda.",
+        say: "Akhiran kata kerja berubah sesuai pelakunya. Untungnya, bentuk untuk je, tu, dan il sering dibaca sama walaupun tulisannya beda.",
         examples: `
 je parle | | saya berbicara
 nous parlons | | kami berbicara
@@ -303,7 +303,7 @@ vous parlez | | Anda/kalian berbicara`,
       },
       {
         title: "Vous dan tu",
-        say: "Pakai vous kepada orang yang belum akrab atau lebih tua. Tu untuk teman dan keluarga.",
+        say: "Pakai vous ke orang yang belum akrab atau lebih tua. Tu untuk teman dan keluarga.",
         examples: `
 Comment allez-vous ? | | Apa kabar Anda?
 Ça va ? | | Apa kabar? (santai)`,
@@ -317,7 +317,7 @@ Nous ___ français. | parlons | parle / parlez | Kami berbicara bahasa Prancis. 
   },
   spanyol: {
     glance: {
-      say: "Bahasa Spanyol dipakai lebih dari 500 juta orang di lebih dari 20 negara. Kabar baiknya, cara bacanya hampir sama dengan tulisannya, seperti bahasa Indonesia.\n\nPerhatikan ñ yang dibaca \"ny\", j yang dibaca seperti \"h\" kuat, dan tanda tanya pembuka ¿.",
+      say: "Bahasa Spanyol dipakai lebih dari 500 juta orang di lebih dari 20 negara. Cara bacanya hampir sama dengan tulisannya, persis bahasa Indonesia.\n\nYang perlu diingat cuma beberapa: ñ dibaca \"ny\", j dibaca seperti \"h\" yang kuat, dan ada tanda tanya pembuka ¿.",
       examples: `
 ¡Hola! | | Halo!
 ¿Cómo estás? | | Apa kabar?`,
@@ -325,7 +325,7 @@ Nous ___ français. | parlons | parle / parlez | Kami berbicara bahasa Prancis. 
     slides: [
       {
         title: "Kata benda maskulin dan feminin",
-        say: "Kata benda Spanyol maskulin (el, un) atau feminin (la, una). Biasanya kata berakhiran -o maskulin dan -a feminin.\n\nKata sifat ikut menyesuaikan dan umumnya ditaruh di belakang kata benda.",
+        say: "Kata benda Spanyol maskulin (el, un) atau feminin (la, una). Biasanya kata berakhiran -o itu maskulin, dan yang berakhiran -a feminin.\n\nKata sifat ikut menyesuaikan, dan umumnya ditaruh di belakang kata benda.",
         examples: `
 el libro | | buku itu
 la casa blanca | | rumah putih itu`,
@@ -340,14 +340,14 @@ Hablo español. | | Saya berbicara bahasa Spanyol.
       },
       {
         title: "Dua kata \"adalah\": ser dan estar",
-        say: "Ser untuk identitas dan sifat tetap, misalnya pekerjaan atau asal. Estar untuk keadaan sementara dan lokasi.",
+        say: "Ser dipakai untuk identitas dan sifat yang tetap, misalnya pekerjaan atau asal. Estar untuk keadaan sementara dan lokasi.",
         examples: `
 Soy estudiante. | | Saya pelajar.
 Estoy cansado. | | Saya lelah.`,
       },
       {
         title: "Usted dan tú",
-        say: "Pakai usted kepada orang yang belum akrab atau lebih tua, dan tú kepada teman.",
+        say: "Pakai usted ke orang yang belum akrab atau lebih tua, dan tú ke teman.",
         examples: `
 ¿Cómo está usted? | | Apa kabar Anda?`,
         mood: "wink",
@@ -368,7 +368,7 @@ Grazie. | | Terima kasih.`,
     slides: [
       {
         title: "Kata benda maskulin dan feminin",
-        say: "Kata benda berakhiran -o biasanya maskulin (il), dan yang berakhiran -a feminin (la). Jamaknya berubah: -o menjadi -i, -a menjadi -e.",
+        say: "Kata benda berakhiran -o biasanya maskulin (il), dan yang berakhiran -a feminin (la). Saat jamak, akhirannya ikut berubah: -o jadi -i, -a jadi -e.",
         examples: `
 il libro, i libri | | buku, buku-buku
 la casa, le case | | rumah, rumah-rumah`,
@@ -376,21 +376,21 @@ la casa, le case | | rumah, rumah-rumah`,
       },
       {
         title: "Subjek sering dihilangkan",
-        say: "Seperti bahasa Spanyol, akhiran kata kerja sudah menunjukkan pelakunya, jadi io (saya) dan tu (kamu) sering tidak diucapkan.",
+        say: "Mirip bahasa Spanyol, akhiran kata kerja sudah memberi tahu siapa pelakunya. Makanya io (saya) dan tu (kamu) sering tidak diucapkan.",
         examples: `
 Parlo italiano. | | Saya berbicara bahasa Italia.
 Parli inglese? | | Kamu berbicara bahasa Inggris?`,
       },
       {
         title: "Kata sifat ikut kata bendanya",
-        say: "Kata sifat biasanya di belakang kata benda, seperti bahasa Indonesia, dan akhirannya ikut jenis kelamin dan jumlah kata bendanya.",
+        say: "Kata sifat biasanya di belakang kata benda, sama seperti bahasa Indonesia. Akhirannya ikut jenis kelamin dan jumlah kata bendanya.",
         examples: `
 una casa bianca | | rumah putih
 un libro nuovo | | buku baru`,
       },
       {
         title: "Lei dan tu",
-        say: "Kepada orang yang belum akrab, pakai Lei (Anda). Tu untuk teman dan keluarga.",
+        say: "Ke orang yang belum akrab, pakai Lei (Anda). Tu untuk teman dan keluarga.",
         examples: `
 Come sta? | | Apa kabar Anda?
 Come stai? | | Apa kabarmu?`,
@@ -404,7 +404,7 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
   },
   rusia: {
     glance: {
-      say: "Bahasa Rusia dipakai sekitar 250 juta orang. Hurufnya Kiril, 33 huruf. Beberapa mirip huruf Latin tetapi bunyinya lain: Р dibaca r, Н dibaca n, С dibaca s, dan В dibaca v.\n\nTekanan kata juga penting: o yang tidak ditekan terdengar seperti a.",
+      say: "Bahasa Rusia dipakai sekitar 250 juta orang. Hurufnya Kiril, ada 33. Beberapa mirip huruf Latin, tapi bunyinya lain: Р dibaca r, Н dibaca n, С dibaca s, dan В dibaca v.\n\nTekanan kata juga penting. O yang tidak ditekan terdengar seperti a.",
       examples: `
 Привет! | privet! | Halo!
 молоко | moloko | susu (dibaca malakó)`,
@@ -412,7 +412,7 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
     slides: [
       {
         title: "Tanpa \"adalah\" dan tanpa artikel",
-        say: "Kalimat masa kini dalam bahasa Rusia tidak memakai \"adalah\", sama seperti bahasa Indonesia. Bahasa Rusia juga tidak punya artikel seperti the atau a.",
+        say: "Kalimat masa kini dalam bahasa Rusia tidak pakai \"adalah\", sama seperti bahasa Indonesia. Artikel seperti the atau a juga tidak ada.",
         examples: `
 Я студент. | ya student. | Saya pelajar.
 Это дом. | eto dom. | Ini rumah.`,
@@ -429,14 +429,14 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
       },
       {
         title: "Akhiran berubah menurut fungsi (kasus)",
-        say: "Akhiran kata benda berubah sesuai fungsinya dalam kalimat. Misalnya, книга (buku) menjadi книгу saat menjadi objek. Karena akhiran yang menunjukkan fungsi, urutan kata Rusia cukup bebas.",
+        say: "Akhiran kata benda berubah sesuai fungsinya dalam kalimat. Misalnya, книга (buku) berubah jadi книгу kalau dipakai sebagai objek. Karena fungsinya sudah ketahuan dari akhiran, urutan kata Rusia cukup bebas.",
         examples: `
 Это книга. | eto kniga. | Ini buku.
 Я читаю книгу. | ya chitayu knigu. | Saya membaca buku.`,
       },
       {
         title: "Kata kerja berubah menurut pelaku",
-        say: "Akhiran kata kerja berubah sesuai pelakunya. Untuk orang yang belum akrab, pakai Вы (Anda), bukan ты (kamu).",
+        say: "Akhiran kata kerja berubah sesuai pelakunya. Ke orang yang belum akrab, pakai Вы (Anda), jangan ты (kamu).",
         examples: `
 я читаю | ya chitayu | saya membaca
 ты читаешь | ty chitayesh | kamu membaca
@@ -452,7 +452,7 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
   },
   thai: {
     glance: {
-      say: "Bahasa Thai dipakai sekitar 60 juta orang. Aksaranya punya 44 konsonan, dan vokalnya bisa ditulis di depan, di atas, di bawah, atau di belakang konsonan.\n\nTidak ada spasi di antara kata. Spasi dipakai untuk memisahkan kalimat atau bagian kalimat.",
+      say: "Bahasa Thai dipakai sekitar 60 juta orang. Aksaranya punya 44 konsonan, dan vokalnya bisa muncul di depan, atas, bawah, atau belakang konsonan.\n\nAntarkata tidak diberi spasi. Spasi baru dipakai untuk memisahkan kalimat atau bagian kalimat.",
       examples: `
 สวัสดี | sawatdi | halo
 ขอบคุณ | khop khun | terima kasih`,
@@ -460,7 +460,7 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
     slides: [
       {
         title: "Nada mengubah arti",
-        say: "Bahasa Thai punya lima nada: datar, rendah, turun, tinggi, dan naik. Kata dengan bunyi mirip bisa berbeda arti karena nadanya.\n\nDengarkan contohnya dan tiru nadanya, bukan hanya hurufnya.",
+        say: "Bahasa Thai punya lima nada: datar, rendah, turun, tinggi, dan naik. Dua kata yang bunyinya mirip bisa beda arti gara-gara nada.\n\nDengarkan contohnya, lalu tiru nadanya juga, jangan cuma hurufnya.",
         examples: `
 ไม้ | mái | kayu (nada tinggi)
 ไม่ | mâi | tidak (nada turun)`,
@@ -468,7 +468,7 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
       },
       {
         title: "Susunan kalimat mirip bahasa Indonesia",
-        say: "Polanya subjek, kata kerja, objek, dan kata sifat ada di belakang kata benda. Persis seperti bahasa Indonesia.",
+        say: "Polanya subjek, kata kerja, objek, dan kata sifatnya ada di belakang kata benda. Persis bahasa Indonesia.",
         examples: `
 ฉันกินข้าว | chan kin khao | Saya makan nasi.
 บ้านใหญ่ | ban yai | rumah besar`,
@@ -476,14 +476,14 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
       },
       {
         title: "Kata kerja tidak berubah",
-        say: "Kata kerja Thai tidak berubah bentuk. Waktu ditunjukkan dengan kata tambahan: แล้ว di akhir berarti sudah, dan จะ sebelum kata kerja berarti akan.",
+        say: "Kata kerja Thai tidak pernah berubah bentuk. Waktunya ditunjukkan lewat kata tambahan: แล้ว di akhir berarti sudah, dan จะ sebelum kata kerja berarti akan.",
         examples: `
 ฉันกินข้าวแล้ว | chan kin khao laeo | Saya sudah makan.
 ฉันจะไปตลาด | chan cha pai talat | Saya akan pergi ke pasar.`,
       },
       {
         title: "Partikel sopan ครับ dan ค่ะ",
-        say: "Di akhir kalimat, orang Thai menambahkan partikel sopan: ครับ kalau penuturnya laki-laki, dan ค่ะ kalau perempuan. Kata \"saya\" juga berbeda: ผม untuk laki-laki, ฉัน untuk perempuan.",
+        say: "Orang Thai menutup kalimat dengan partikel sopan: ครับ kalau penuturnya laki-laki, ค่ะ kalau perempuan. Kata \"saya\" pun beda, ผม untuk laki-laki dan ฉัน untuk perempuan.",
         examples: `
 สวัสดีครับ | sawatdi khrap | Halo. (penutur laki-laki)
 สวัสดีค่ะ | sawatdi kha | Halo. (penutur perempuan)`,
@@ -498,7 +498,7 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
   },
   hindi: {
     glance: {
-      say: "Bahasa Hindi dipakai ratusan juta orang di India. Aksaranya Dewanagari: ditulis dari kiri ke kanan, dengan garis di atas huruf yang menyambungkan satu kata.\n\nBanyak kata Hindi terasa akrab karena sama-sama dari bahasa Sanskerta, misalnya bhasha (bahasa) dan raja.",
+      say: "Bahasa Hindi dipakai ratusan juta orang di India. Aksaranya Dewanagari, ditulis dari kiri ke kanan. Garis di atas hurufnya menyambungkan satu kata.\n\nBanyak kata Hindi bakal terasa akrab karena sama-sama berasal dari bahasa Sanskerta, misalnya bhasha (bahasa) dan raja.",
       examples: `
 नमस्ते | namaste | halo
 भाषा | bhāṣā | bahasa`,
@@ -506,14 +506,14 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
     slides: [
       {
         title: "Kata kerja di akhir kalimat",
-        say: "Bahasa Hindi berpola subjek, objek, lalu kata kerja. \"Saya minum teh\" menjadi \"saya teh minum\".\n\nKalimat biasanya ditutup bentuk \"adalah\" seperti हूँ atau है.",
+        say: "Bahasa Hindi berpola subjek, objek, lalu kata kerja. \"Saya minum teh\" jadi \"saya teh minum\".\n\nKalimatnya biasanya ditutup bentuk \"adalah\" seperti हूँ atau है.",
         examples: `
 मैं चाय पीता हूँ। | maiṃ chāy pītā hūṃ. | Saya (lk) minum teh.
 यह किताब है। | yah kitāb hai. | Ini buku.`,
       },
       {
         title: "Kata depan ditaruh di belakang",
-        say: "Bahasa Indonesia berkata \"di rumah\", tetapi bahasa Hindi berkata \"rumah di\". Kata seperti में (di dalam) dan पर (di atas) ditaruh setelah kata bendanya.",
+        say: "Kita bilang \"di rumah\", tapi dalam bahasa Hindi urutannya \"rumah di\". Kata seperti में (di dalam) dan पर (di atas) ditaruh setelah kata bendanya.",
         examples: `
 घर में | ghar meṃ | di rumah
 मेज़ पर | mez par | di atas meja`,
@@ -521,14 +521,14 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
       },
       {
         title: "Kata kerja ikut jenis kelamin pelaku",
-        say: "Kata benda Hindi maskulin atau feminin, dan kata kerja ikut jenis kelamin pelakunya. Laki-laki berkata पीता हूँ, perempuan berkata पीती हूँ.",
+        say: "Kata benda Hindi itu maskulin atau feminin, dan kata kerjanya ikut jenis kelamin pelaku. Laki-laki bilang पीता हूँ, perempuan bilang पीती हूँ.",
         examples: `
 मैं पीता हूँ। | maiṃ pītā hūṃ. | Saya minum. (laki-laki)
 मैं पीती हूँ। | maiṃ pītī hūṃ. | Saya minum. (perempuan)`,
       },
       {
         title: "Tiga tingkat \"kamu\"",
-        say: "आप (Anda) untuk orang yang dihormati, तुम (kamu) untuk teman, dan तू untuk yang sangat akrab. Tambahkan जी setelah nama untuk menghormati.",
+        say: "आप (Anda) untuk orang yang dihormati, तुम (kamu) untuk teman, dan तू untuk yang akrab sekali. Untuk menghormati seseorang, tambahkan जी setelah namanya.",
         examples: `
 आप कैसे हैं? | āp kaise haiṃ? | Apa kabar Anda?`,
         mood: "wink",
@@ -542,7 +542,7 @@ Ho due ___. | libri | libro / libre | Saya punya dua buku. | Libro maskulin, jam
   },
   inggris: {
     glance: {
-      say: "Bahasa Inggris dipakai sekitar satu setengah miliar orang dan menjadi bahasa pergaulan internasional. Hurufnya sama dengan bahasa Indonesia.\n\nYang perlu diingat, ejaannya tidak selalu sesuai bunyi. Misalnya k di knife tidak dibaca.",
+      say: "Bahasa Inggris dipakai sekitar satu setengah miliar orang dan jadi bahasa pergaulan internasional. Hurufnya sama dengan bahasa Indonesia.\n\nTapi ingat, ejaannya tidak selalu sesuai bunyi. Contohnya, k di knife tidak dibaca.",
       examples: `
 Hello! | | Halo!
 Thank you. | | Terima kasih.`,
@@ -550,14 +550,14 @@ Thank you. | | Terima kasih.`,
     slides: [
       {
         title: "Kata sifat di depan kata benda",
-        say: "Polanya subjek, kata kerja, objek, seperti bahasa Indonesia. Bedanya, kata sifat ditaruh di depan kata benda: \"rumah besar\" menjadi \"big house\".",
+        say: "Polanya subjek, kata kerja, objek, seperti bahasa Indonesia. Bedanya, kata sifat ditaruh di depan kata benda: \"rumah besar\" jadi \"big house\".",
         examples: `
 a big house | | rumah besar
 I have a red car. | | Saya punya mobil merah.`,
       },
       {
         title: "Kalimat wajib punya kata kerja",
-        say: "Bahasa Indonesia boleh berkata \"saya pelajar\". Bahasa Inggris wajib memakai to be: am, is, atau are.",
+        say: "Dalam bahasa Indonesia, \"saya pelajar\" sudah cukup. Bahasa Inggris wajib pakai to be: am, is, atau are.",
         examples: `
 I am a student. | | Saya (seorang) pelajar.
 She is happy. | | Dia senang.`,
@@ -565,7 +565,7 @@ She is happy. | | Dia senang.`,
       },
       {
         title: "Kata kerja berubah karena waktu",
-        say: "Kata kerja Inggris berubah menurut waktu: sekarang, lampau, atau akan datang. Untuk he, she, dan it di masa kini, kata kerja mendapat akhiran -s.",
+        say: "Kata kerja Inggris berubah menurut waktu: sekarang, lampau, atau akan datang. Untuk he, she, dan it di masa kini, kata kerjanya dapat tambahan -s.",
         examples: `
 I eat rice. | | Saya makan nasi.
 She eats rice. | | Dia makan nasi.
@@ -573,7 +573,7 @@ I ate rice yesterday. | | Kemarin saya makan nasi.`,
       },
       {
         title: "Artikel a, an, dan the",
-        say: "Benda tunggal yang bisa dihitung perlu artikel. A atau an berarti \"sebuah\", dan the berarti \"itu\" untuk benda yang sudah jelas.",
+        say: "Benda tunggal yang bisa dihitung butuh artikel. A atau an berarti \"sebuah\", sedangkan the berarti \"itu\" untuk benda yang sudah jelas.",
         examples: `
 an apple | | sebuah apel
 the book on the table | | buku di atas meja itu`,
@@ -591,7 +591,7 @@ She ___ rice every day. | eats | eat / eating | Dia makan nasi setiap hari. | He
 const HOW: TeachSlide = {
   kicker: "Cara belajar",
   title: "Urutan belajar di setiap unit",
-  say: "Setiap unit di jalur disusun seperti les privat. Ikuti lingkarannya dari atas ke bawah, satu per satu.\n\nSetelah ini ada tiga soal singkat untuk mengecek pemahamanmu. Tidak apa-apa kalau salah, Ikana akan menjelaskan jawabannya.",
+  say: "Tiap unit di jalur disusun seperti les privat. Ikuti lingkarannya dari atas ke bawah, satu per satu.\n\nSetelah ini ada tiga soal singkat untuk mengecek pemahamanmu. Salah juga tidak apa-apa, nanti Ikana jelaskan jawabannya.",
   points: [
     "Pengantar: Ikana menjelaskan tujuan unit dan aturan tata bahasanya.",
     "Kata baru: kenali kata dan pelafalannya.",
@@ -606,8 +606,8 @@ const HOW: TeachSlide = {
 const howWithScript = (script: string): TeachSlide => ({
   ...HOW,
   title: "Urutan belajarmu",
-  say: `Setelah pertemuan ini, kita belajar membaca ${script} dulu sebelum unit pertama, karena soal-soal di unit memakai huruf itu. Setelah itu, setiap unit disusun seperti les privat.\n\nSekarang ada tiga soal singkat berbahasa Indonesia untuk mengecek pemahamanmu. Tidak apa-apa kalau salah, Ikana akan menjelaskan jawabannya.`,
-  points: [`Huruf: Ikana menjelaskan asal-usul dan cara membaca ${script}, lalu kita berlatih sedikit demi sedikit.`, ...(HOW.points ?? [])],
+  say: `Habis pertemuan ini, kita belajar membaca ${script} dulu sebelum masuk unit pertama, karena soal-soal di unit pakai huruf itu. Sesudahnya, tiap unit disusun seperti les privat.\n\nSekarang ada tiga soal singkat berbahasa Indonesia untuk mengecek pemahamanmu. Salah juga tidak apa-apa, nanti Ikana jelaskan jawabannya.`,
+  points: [`Huruf: Ikana cerita asal-usul dan cara membaca ${script}, lalu kita latihan sedikit demi sedikit.`, ...(HOW.points ?? [])],
 });
 
 const cache = new Map<string, LanguageIntro | null>();

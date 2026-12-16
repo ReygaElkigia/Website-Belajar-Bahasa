@@ -121,7 +121,7 @@ export function DialogView({ ex, tts, dir, locked, autoDone }: ExProps<Extract<E
         }}
         disabled={locked}
       >
-        Saya siap berlatih
+        Aku siap berlatih
       </button>
     </div>
   );

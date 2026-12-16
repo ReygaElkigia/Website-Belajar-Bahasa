@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "kenalan",
       title: "Adalah dan bukan: 이에요/예요, 아니에요",
-      body: "Bahasa Indonesia sering tidak memakai kata adalah, tetapi kalimat kata benda dalam bahasa Korea harus ditutup dengan 이에요 (setelah konsonan) atau 예요 (setelah vokal). Bentuk negatifnya 아니에요, dan kata benda di depannya diberi 이/가: 학생이 아니에요. Jebakan umum: memilih bentuk tanpa melihat huruf terakhir, misalnya 학생예요.",
+      body: "Bahasa Indonesia sering tidak pakai kata 'adalah', tapi kalimat kata benda dalam bahasa Korea harus ditutup dengan 이에요 (setelah konsonan) atau 예요 (setelah vokal). Negatifnya 아니에요, dan kata benda di depannya diberi 이/가: 학생이 아니에요. Lihat dulu huruf terakhirnya sebelum memilih. 학생예요 itu salah karena 학생 berakhiran konsonan.",
       examples: `
 저는 인도네시아 사람이에요. | jeoneun Indonesia saramieyo. | Saya orang Indonesia.
 제 언니는 의사예요. | je eonnineun uisayeyo. | Kakak perempuan saya dokter.
@@ -15,7 +15,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Penggolong: 개, 명, 마리, 잔",
-      body: "Saat menghitung, urutannya kata benda, angka, lalu penggolong: 사과 두 개 (dua buah apel), terbalik dari bahasa Indonesia. Penggolong umum: 개 untuk benda, 명 untuk orang, 마리 untuk hewan, 잔 untuk gelas atau cangkir, dan 권 untuk buku. Jebakan umum: lupa bahwa 하나, 둘, 셋, 넷, 스물 berubah menjadi 한, 두, 세, 네, 스무 di depan penggolong.",
+      body: "Saat menghitung, urutannya kata benda, angka, lalu penggolong: 사과 두 개 (dua buah apel), terbalik dari bahasa Indonesia. Penggolong yang umum: 개 untuk benda, 명 untuk orang, 마리 untuk hewan, 잔 untuk gelas atau cangkir, dan 권 untuk buku. Yang sering terlupa: 하나, 둘, 셋, 넷, 스물 berubah jadi 한, 두, 세, 네, 스무 di depan penggolong.",
       examples: `
 고양이 두 마리가 있어요. | goyangi du mariga isseoyo. | Ada dua ekor kucing.
 학생이 다섯 명 왔어요. | haksaengi daseot myeong wasseoyo. | Lima orang pelajar datang.
@@ -24,7 +24,7 @@ const data: DrillFile = {
     {
       unit: "makan",
       title: "Meminta: 주세요 dan -아/어 주세요",
-      body: "Untuk meminta barang, cukup kata benda + 주세요: 물 주세요 (tolong minta air). Untuk meminta orang melakukan sesuatu, kata kerja diubah ke bentuk -아/어 lalu ditambah 주세요: 기다려 주세요 (tolong tunggu). Jebakan umum: menempelkan 주세요 langsung ke batang kata kerja, seperti 기다리 주세요.",
+      body: "Untuk meminta barang, cukup kata benda + 주세요: 물 주세요 (tolong minta air). Untuk meminta orang melakukan sesuatu, ubah kata kerjanya ke bentuk -아/어 dulu, baru tambahkan 주세요: 기다려 주세요 (tolong tunggu). 주세요 tidak bisa langsung ditempel ke batang kata kerja, jadi 기다리 주세요 itu keliru.",
       examples: `
 김치찌개 하나 주세요. | gimchi jjigae hana juseyo. | Tolong satu kimchi jjigae.
 물 좀 주세요. | mul jom juseyo. | Tolong minta air.
@@ -33,7 +33,7 @@ const data: DrillFile = {
     {
       unit: "arah",
       title: "Partikel 에 dan 에서",
-      body: "에 menandai tempat tujuan (가다, 오다), tempat keberadaan (있다, 없다), dan waktu (세 시에, 월요일에). 에서 menandai tempat berlangsungnya kegiatan (공부하다, 먹다) atau titik asal (dari). Bahasa Indonesia memakai di untuk keduanya, jadi jebakan umum adalah 학교에 공부해요; yang benar 학교에서 공부해요.",
+      body: "에 menandai tempat tujuan (가다, 오다), tempat keberadaan (있다, 없다), dan waktu (세 시에, 월요일에). 에서 menandai tempat berlangsungnya kegiatan (공부하다, 먹다) atau titik asal (dari). Karena bahasa Indonesia pakai 'di' untuk keduanya, banyak yang menulis 학교에 공부해요, padahal yang benar 학교에서 공부해요.",
       examples: `
 은행이 어디에 있어요? | eunhaengi eodie isseoyo? | Bank ada di mana?
 저는 주말에 공원에 가요. | jeoneun jumare gongwone gayo. | Akhir pekan saya pergi ke taman.
@@ -42,7 +42,7 @@ const data: DrillFile = {
     {
       unit: "belanja",
       title: "Kata tunjuk: 이, 그, 저",
-      body: "이 berarti ini (dekat pembicara), 그 berarti itu (dekat lawan bicara atau sudah disebut), dan 저 berarti itu di sana (jauh dari keduanya). Kata tunjuk diletakkan di depan kata benda, kebalikan dari bahasa Indonesia: 이 옷 (baju ini). Tanpa kata benda, pakai 이거, 그거, 저거; jebakan umum adalah menulis 이거 옷 atau 옷 이.",
+      body: "이 berarti ini (dekat pembicara), 그 berarti itu (dekat lawan bicara atau sudah disebut), dan 저 berarti itu di sana (jauh dari keduanya). Kata tunjuk ditaruh di depan kata benda, kebalikan dari bahasa Indonesia: 이 옷 (baju ini). Kalau tanpa kata benda, pakai 이거, 그거, 저거. Jangan tulis 이거 옷 atau 옷 이.",
       examples: `
 이거 얼마예요? | igeo eolmayeyo? | Ini berapa harganya?
 저 가방 좀 보여 주세요. | jeo gabang jom boyeo juseyo. | Tolong perlihatkan tas yang di sana itu.
@@ -51,7 +51,7 @@ const data: DrillFile = {
     {
       unit: "kegiatan",
       title: "Bentuk sekarang: -아요, -어요, -해요",
-      body: "Buang -다 dari bentuk kamus, lalu tambahkan -아요 jika vokal terakhir ㅏ atau ㅗ, -어요 untuk vokal lain, dan ubah semua kata kerja 하다 menjadi 해요. Vokal sering melebur: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. Bentuk ini juga dipakai untuk kebiasaan; jebakan umum adalah menulis 하요 atau 가아요.",
+      body: "Buang -다 dari bentuk kamus, lalu tambahkan -아요 kalau vokal terakhirnya ㅏ atau ㅗ, dan -어요 untuk vokal lain. Semua kata kerja 하다 menjadi 해요. Vokalnya sering melebur: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. Bentuk ini juga dipakai untuk kebiasaan. Hindari bentuk keliru seperti 하요 atau 가아요.",
       examples: `
 저는 매일 아침 운동해요. | jeoneun maeil achim undonghaeyo. | Saya berolahraga setiap pagi.
 형은 은행에서 일해요. | hyeongeun eunhaengeseo ilhaeyo. | Kakak laki-laki saya bekerja di bank.
@@ -60,7 +60,7 @@ const data: DrillFile = {
     {
       unit: "kesehatan",
       title: "Kalimat negatif: 안, -지 않아요, dan 못",
-      body: "Untuk tidak, letakkan 안 tepat sebelum kata kerja (안 가요) atau tambahkan -지 않아요 ke batang kata (가지 않아요). Untuk tidak bisa karena keadaan, pakai 못 (못 자요). Pada kata kerja kata benda + 하다, 안 dan 못 diletakkan sebelum 하다: 운동 안 해요, bukan 안 운동해요.",
+      body: "Untuk 'tidak', taruh 안 tepat sebelum kata kerja (안 가요) atau tambahkan -지 않아요 ke batang kata (가지 않아요). Kalau tidak bisa karena keadaan, pakai 못 (못 자요). Pada kata kerja kata benda + 하다, 안 dan 못 diletakkan sebelum 하다: 운동 안 해요, bukan 안 운동해요.",
       examples: `
 오늘은 머리가 안 아파요. | oneureun meoriga an apayo. | Hari ini kepala saya tidak sakit.
 감기 때문에 운동을 못 해요. | gamgi ttaemune undongeul mot haeyo. | Karena flu, saya tidak bisa berolahraga.
@@ -69,7 +69,7 @@ const data: DrillFile = {
     {
       unit: "hobi",
       title: "Ingin dan suka: -고 싶어요, 좋아해요",
-      body: "Untuk ingin melakukan sesuatu, tempelkan -고 싶어요 ke batang kata kerja: 가다 → 가고 싶어요. Suka bisa memakai 좋아해요 (kata kerja, yang disukai diberi 을/를) atau 좋아요 (kata sifat, yang disukai diberi 이/가). Jebakan umum: mencampur keduanya menjadi 축구가 좋아해요 atau 축구를 좋아요.",
+      body: "Untuk 'ingin melakukan sesuatu', tempelkan -고 싶어요 ke batang kata kerja: 가다 → 가고 싶어요. 'Suka' bisa pakai 좋아해요 (kata kerja, yang disukai diberi 을/를) atau 좋아요 (kata sifat, yang disukai diberi 이/가). Keduanya sering tercampur jadi 축구가 좋아해요 atau 축구를 좋아요, jadi pasangkan partikelnya dengan benar.",
       examples: `
 저는 축구를 좋아해요. | jeoneun chukgureul joahaeyo. | Saya suka sepak bola.
 이 노래가 좋아요. | i noraega joayo. | Saya suka lagu ini.

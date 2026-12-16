@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "kenalan",
       title: "Adalah: เป็น dan คือ",
-      body: "Bahasa Indonesia boleh tanpa 'adalah' (saya guru), tetapi bahasa Thai wajib memakai เป็น sebelum pekerjaan, kebangsaan, atau peran: ผมเป็นครู. คือ dipakai untuk menyamakan atau menjelaskan, seperti 'yaitu', dan untuk menyangkal kata benda dipakai ไม่ใช่. Jebakannya: kata sifat tidak memakai เป็น, jadi 'saya lapar' adalah ฉันหิว, bukan ฉันเป็นหิว.",
+      body: "Bahasa Indonesia boleh tanpa 'adalah' (saya guru), tapi bahasa Thai wajib pakai เป็น sebelum pekerjaan, kebangsaan, atau peran: ผมเป็นครู. คือ dipakai untuk menyamakan atau menjelaskan, seperti 'yaitu', dan untuk menyangkal kata benda dipakai ไม่ใช่. Kata sifat tidak pakai เป็น, jadi 'saya lapar' adalah ฉันหิว, bukan ฉันเป็นหิว.",
       examples: `
 ฉันเป็นคนอินโดนีเซีย | chan pen khon Indonisia. | Saya orang Indonesia.
 นี่คือบ้านของผม | ni khue ban khong phom. | Ini rumah saya.
@@ -15,7 +15,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Penggolong: คน, ตัว, ใบ, เล่ม",
-      body: "Saat menghitung, urutannya benda + angka + penggolong: แมวสองตัว (dua ekor kucing). Penggolong mirip 'ekor' atau 'buah', tetapi wajib dan lebih beragam: คน untuk orang, ตัว untuk hewan dan baju, ใบ untuk tas dan tiket, เล่ม untuk buku. Jebakannya: angka tidak boleh di depan benda seperti 'dua kucing'.",
+      body: "Saat menghitung, urutannya benda + angka + penggolong: แมวสองตัว (dua ekor kucing). Penggolong mirip 'ekor' atau 'buah', tapi wajib dan lebih beragam: คน untuk orang, ตัว untuk hewan dan baju, ใบ untuk tas dan tiket, เล่ม untuk buku. Angkanya tidak boleh ditaruh di depan benda seperti 'dua kucing'.",
       examples: `
 นักเรียนสามคน | nak rian sam khon. | tiga orang siswa
 ฉันมีแมวสองตัว | chan mi maeo song tua. | Saya punya dua ekor kucing.
@@ -24,7 +24,7 @@ const data: DrillFile = {
     {
       unit: "makan",
       title: "Meminta dengan sopan: ขอ dan ช่วย … หน่อย",
-      body: "Untuk meminta barang, pakai ขอ + benda: ขอน้ำเปล่า. Untuk meminta orang lain melakukan sesuatu, pakai ช่วย + kata kerja, dan tambahkan หน่อย di akhir agar terdengar lembut. Jebakannya: ขอ + kata kerja berarti meminta izin untuk diri sendiri (ขอดูหน่อย, boleh saya lihat), bukan 'tolong' untuk orang lain.",
+      body: "Untuk meminta barang, pakai ขอ + benda: ขอน้ำเปล่า. Untuk meminta orang lain melakukan sesuatu, pakai ช่วย + kata kerja, lalu tambahkan หน่อย di akhir supaya terdengar lembut. Hati-hati, ขอ + kata kerja berarti minta izin untuk diri sendiri (ขอดูหน่อย, boleh saya lihat), bukan 'tolong' untuk orang lain.",
       examples: `
 ขอเมนูหน่อยครับ | kho menu noi khrap. | Minta menunya, ya. (penutur pria)
 ช่วยเก็บเงินด้วยค่ะ | chuai kep ngoen duai kha. | Tolong, saya mau bayar. (penutur wanita)
@@ -33,7 +33,7 @@ const data: DrillFile = {
     {
       unit: "waktu",
       title: "Jam sehari-hari: โมง, บ่าย, ทุ่ม, ตี",
-      body: "Percakapan sehari-hari memakai sistem enam jam: pagi … โมงเช้า, siang บ่าย … โมง, sore … โมงเย็น, malam … ทุ่ม, dan dini hari ตี …. Jam 12 siang adalah เที่ยง dan tengah malam เที่ยงคืน. Jebakannya: jam 1 siang adalah บ่ายโมง, dan jam 8 malam adalah สองทุ่ม (jam kedua malam), bukan แปดทุ่ม.",
+      body: "Percakapan sehari-hari pakai sistem enam jam: pagi … โมงเช้า, siang บ่าย … โมง, sore … โมงเย็น, malam … ทุ่ม, dan dini hari ตี …. Jam 12 siang adalah เที่ยง dan tengah malam เที่ยงคืน. Yang sering keliru: jam 1 siang itu บ่ายโมง, dan jam 8 malam itu สองทุ่ม (jam kedua malam), bukan แปดทุ่ม.",
       examples: `
 ตอนนี้เก้าโมงเช้า | ton ni kao mong chao. | Sekarang jam sembilan pagi.
 เจอกันบ่ายสามโมง | choe kan bai sam mong. | Sampai jumpa jam tiga sore.
@@ -42,7 +42,7 @@ const data: DrillFile = {
     {
       unit: "arah",
       title: "Letak: อยู่ dan kata tempat",
-      body: "Letak dinyatakan dengan benda + อยู่ + kata tempat + acuan: ธนาคารอยู่ใกล้โรงแรม. Kata tempat yang sering dipakai: ข้างหน้า (depan), ข้างหลัง (belakang), บน (atas), ใต้ (bawah), ใกล้ (dekat), ตรงข้าม (seberang). Jebakannya: 'ada di' adalah อยู่, bukan มี; มี dipakai bila tempatnya disebut dulu, misalnya ในห้องมีแมว (di kamar ada kucing).",
+      body: "Letak dinyatakan dengan benda + อยู่ + kata tempat + acuan: ธนาคารอยู่ใกล้โรงแรม. Kata tempat yang sering dipakai: ข้างหน้า (depan), ข้างหลัง (belakang), บน (atas), ใต้ (bawah), ใกล้ (dekat), ตรงข้าม (seberang). 'Ada di' itu อยู่, bukan มี. มี baru dipakai kalau tempatnya disebut dulu, misalnya ในห้องมีแมว (di kamar ada kucing).",
       examples: `
 ห้องน้ำอยู่ข้างหลังร้าน | hong nam yu khang lang ran. | Toilet ada di belakang toko.
 ร้านยาอยู่ตรงข้ามธนาคาร | ran ya yu trong kham thanakhan. | Apotek ada di seberang bank.
@@ -51,7 +51,7 @@ const data: DrillFile = {
     {
       unit: "belanja",
       title: "Kata tunjuk: นี่, นี้, นั่น, นั้น",
-      body: "นี่ (ini) dan นั่น (itu), bernada turun, berdiri sendiri sebagai kata benda: นี่อะไร (ini apa). นี้ dan นั้น, bernada tinggi, selalu menyusul kata benda atau penggolong: เสื้อตัวนี้ (baju ini). Harga ditanyakan dengan เท่าไร di akhir kalimat. Jebakannya: jangan meniru urutan bahasa Inggris 'this shirt', karena นี้ dan นั้น selalu di belakang.",
+      body: "นี่ (ini) dan นั่น (itu), bernada turun, berdiri sendiri sebagai kata benda: นี่อะไร (ini apa). นี้ dan นั้น, bernada tinggi, selalu menyusul kata benda atau penggolong: เสื้อตัวนี้ (baju ini). Harga ditanyakan dengan เท่าไร di akhir kalimat. Jangan meniru urutan bahasa Inggris 'this shirt', karena นี้ dan นั้น selalu di belakang.",
       examples: `
 นี่ราคาเท่าไร | ni rakha thao rai? | Ini harganya berapa?
 เสื้อตัวนี้สวย | suea tua ni suai. | Baju ini bagus.
@@ -60,7 +60,7 @@ const data: DrillFile = {
     {
       unit: "kegiatan",
       title: "Sedang: กำลัง … อยู่",
-      body: "Kegiatan yang sedang berlangsung ditandai กำลัง di depan kata kerja, dan sering ditambah อยู่ di akhir kalimat: ฉันกำลังทำงานอยู่. Kebiasaan tidak memakai penanda apa pun; cukup kata kerja dan keterangan seperti ทุกวัน (setiap hari). Jebakannya: อยู่ di akhir kalimat di sini berarti 'sedang', bukan 'berada'.",
+      body: "Kegiatan yang sedang berlangsung ditandai กำลัง di depan kata kerja, dan sering ditambah อยู่ di akhir kalimat: ฉันกำลังทำงานอยู่. Kebiasaan tidak pakai penanda apa pun, cukup kata kerja dan keterangan seperti ทุกวัน (setiap hari). Di sini, อยู่ di akhir kalimat berarti 'sedang', bukan 'berada'.",
       examples: `
 แม่กำลังทำอาหาร | mae kamlang tham ahan. | Ibu sedang memasak.
 เขากำลังอาบน้ำอยู่ | khao kamlang ap nam yu. | Dia sedang mandi.
@@ -69,7 +69,7 @@ const data: DrillFile = {
     {
       unit: "hobi",
       title: "Suka dan ingin: ชอบ dan อยาก",
-      body: "ชอบ (suka) diikuti kata kerja atau benda, sedangkan อยาก (ingin) selalu diikuti kata kerja: ฉันอยากไปญี่ปุ่น. Untuk menginginkan benda, pakai อยากได้ (ingin punya), dan untuk cita-cita อยากเป็น. Jebakannya: 'sangat suka' adalah ชอบ … มาก dengan มาก di akhir, bukan di depan seperti 'sangat'.",
+      body: "ชอบ (suka) diikuti kata kerja atau benda, sedangkan อยาก (ingin) selalu diikuti kata kerja: ฉันอยากไปญี่ปุ่น. Untuk menginginkan benda, pakai อยากได้ (ingin punya), dan untuk cita-cita อยากเป็น. 'Sangat suka' adalah ชอบ … มาก, dengan มาก di akhir. Jangan taruh di depan seperti kata 'sangat'.",
       examples: `
 ผมชอบเล่นฟุตบอล | phom chop len futbon. | Saya suka bermain sepak bola.
 ฉันอยากได้กล้องใหม่ | chan yak dai klong mai. | Saya ingin punya kamera baru.

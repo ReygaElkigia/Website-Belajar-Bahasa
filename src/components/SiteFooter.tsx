@@ -12,11 +12,11 @@ export function SiteFooter() {
             <span className="brand-dot" aria-hidden />
           </Link>
           <p>
-            Tempat belajar bahasa dunia dari bahasa Indonesia. Progres Anda disimpan di perangkat ini. A1 dan A2 gratis.
+            Tempat belajar bahasa dunia dari bahasa Indonesia. Progresmu tersimpan di perangkat ini. A1 dan A2 gratis.
           </p>
           <p className="tiny">
-            Suara memakai rekaman penutur asli dari Wikimedia Commons (Lingua Libre) dan Tatoeba bila tersedia, selain itu suara bawaan perangkat. Video
-            milik kreatornya masing-masing dan diputar dari YouTube. Tutur bisa dipasang sebagai aplikasi dan dipakai offline.
+            Kalau ada, suaranya diambil dari rekaman penutur asli di Wikimedia Commons (Lingua Libre) dan Tatoeba. Kalau tidak, dipakai suara bawaan
+            perangkat. Video milik kreatornya masing-masing dan diputar dari YouTube. Tutur bisa dipasang sebagai aplikasi dan dipakai offline.
           </p>
           <p className="tiny">Pemandu Ikana: model Live2D &ldquo;CuteMaidFishGirl&rdquo; oleh animouto studio.</p>
         </div>

@@ -42,11 +42,11 @@ export function RealSentences({ slug, unit, tts, dir, langName }: { slug: string
         Kalimat nyata
       </h2>
       <p className="small muted" style={{ marginBottom: 20 }}>
-        Contoh pemakaian kata di unit ini, sebagian besar ditulis dan diterjemahkan oleh penutur di Tatoeba. Dengarkan, lalu tutup
-        terjemahannya dan coba pahami sendiri.
+        Contoh pemakaian kata di unit ini. Kebanyakan ditulis dan diterjemahkan para penutur di Tatoeba. Dengarkan dulu, lalu
+        tutup terjemahannya dan coba pahami sendiri.
       </p>
 
-      {error && <p className="small muted">Kalimat belum bisa dimuat. Periksa koneksi lalu muat ulang halaman.</p>}
+      {error && <p className="small muted">Kalimat belum bisa dimuat. Cek koneksimu, lalu muat ulang halaman.</p>}
       {!data && !error && <p className="small muted" aria-live="polite">Memuat kalimat…</p>}
       {data && list.length === 0 && (
         <p className="small muted">Belum ada kalimat Tatoeba yang cocok untuk unit ini dalam bahasa {langName}.</p>

@@ -63,8 +63,8 @@ export function ExpressionQuiz({
       <div className="panel">
         <h3>Kuis ungkapan</h3>
         <p className="small muted">
-          Enam soal: dengarkan ungkapan, lalu pilih artinya. Setiap jawaban
-          benar memberi XP.
+          Enam soal: dengarkan ungkapannya, lalu pilih artinya. Tiap jawaban
+          benar dapat XP.
         </p>
         <button
           type="button"

@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Penggolong: 〜つ, 〜人, 〜枚, 〜本",
-      body: "Bahasa Jepang memakai penggolong setelah angka, mirip 'buah', 'orang', 'lembar', dan 'batang' dalam bahasa Indonesia. 〜つ untuk benda umum, 〜人 untuk orang, 〜枚 untuk benda tipis, dan 〜本 untuk benda panjang. Jumlah biasanya ditaruh setelah benda dan partikelnya: りんごを二つ, bukan 二つりんご. Jebakannya, satu dan dua orang dibaca khusus: 一人 (hitori) dan 二人 (futari).",
+      body: "Bahasa Jepang pakai penggolong setelah angka, mirip 'buah', 'orang', 'lembar', dan 'batang' dalam bahasa Indonesia. 〜つ untuk benda umum, 〜人 untuk orang, 〜枚 untuk benda tipis, dan 〜本 untuk benda panjang. Jumlah biasanya ditaruh setelah benda dan partikelnya: りんごを二つ, bukan 二つりんご. Satu dan dua orang punya bacaan khusus yang perlu dihafal: 一人 (hitori) dan 二人 (futari).",
       examples: `
 みかんを三つください。 | mikan o mittsu kudasai. | Tolong jeruknya tiga buah.
 兄弟は二人います。 | kyōdai wa futari imasu. | Saya punya dua saudara.
@@ -15,7 +15,7 @@ const data: DrillFile = {
     {
       unit: "keluarga",
       title: "Kepemilikan: 〜の",
-      body: "Partikel の menghubungkan dua kata benda: pemilik di depan, yang dimiliki di belakang. Urutannya kebalikan dari bahasa Indonesia: 私の母 berarti 'ibu saya'. の juga dipakai untuk keterangan, misalnya 日本語の先生 (guru bahasa Jepang). Jebakannya, の tidak boleh dihilangkan seperti 私母, dan urutannya tidak boleh dibalik.",
+      body: "Partikel の menghubungkan dua kata benda: pemilik di depan, yang dimiliki di belakang. Urutannya kebalikan dari bahasa Indonesia: 私の母 artinya 'ibu saya'. の juga dipakai untuk keterangan, misalnya 日本語の先生 (guru bahasa Jepang). Ingat, の tidak boleh dihilangkan seperti 私母, dan urutannya tidak boleh dibalik.",
       examples: `
 これは姉のかばんです。 | kore wa ane no kaban desu. | Ini tas kakak perempuan saya.
 私の父は医者です。 | watashi no chichi wa isha desu. | Ayah saya dokter.
@@ -24,7 +24,7 @@ const data: DrillFile = {
     {
       unit: "makan",
       title: "Tempat kegiatan dan alat: で",
-      body: "Bahasa Indonesia memakai 'di' untuk semua tempat, tetapi bahasa Jepang membedakannya. Tempat terjadinya kegiatan seperti makan dan belajar ditandai で, sedangkan に dipakai untuk tujuan dan tempat benda berada. で juga berarti 'dengan' untuk alat: 箸で食べます. Jebakan yang umum adalah menulis レストランに食べます karena terpengaruh kata 'di'.",
+      body: "Bahasa Indonesia pakai 'di' untuk semua tempat, tapi bahasa Jepang membedakannya. Tempat kegiatan seperti makan dan belajar ditandai で, sedangkan に dipakai untuk tujuan dan tempat benda berada. で juga berarti 'dengan' untuk alat: 箸で食べます. Karena terbawa kata 'di', banyak pelajar keliru menulis レストランに食べます.",
       examples: `
 食堂で昼ご飯を食べます。 | shokudō de hirugohan o tabemasu. | Saya makan siang di kantin.
 箸でラーメンを食べます。 | hashi de rāmen o tabemasu. | Saya makan ramen dengan sumpit.
@@ -33,7 +33,7 @@ const data: DrillFile = {
     {
       unit: "waktu",
       title: "Jam dan hari: 〜時, 〜曜日, dan に",
-      body: "Jam disebut dengan angka + 時 (ji), setengah dengan 半 (han), dan hari dengan 〜曜日 (yōbi). 半 ditaruh setelah jam yang sudah lewat, jadi 'setengah empat' adalah 三時半, bukan 四時半. Waktu yang jelas seperti jam dan hari diberi に, tetapi kata relatif seperti 今日, 明日, dan 毎日 tidak. Perhatikan juga bacaan khusus 四時 (yo-ji), 七時 (shichi-ji), dan 九時 (ku-ji).",
+      body: "Jam disebut dengan angka + 時 (ji), setengah dengan 半 (han), dan hari dengan 〜曜日 (yōbi). 半 ditaruh setelah jam yang sudah lewat, jadi 'setengah empat' adalah 三時半, bukan 四時半. Waktu yang jelas seperti jam dan hari diberi に, tapi kata relatif seperti 今日, 明日, dan 毎日 tidak. Beberapa jam juga punya bacaan khusus: 四時 (yo-ji), 七時 (shichi-ji), dan 九時 (ku-ji).",
       examples: `
 今、九時半です。 | ima, ku-ji han desu. | Sekarang jam setengah sepuluh.
 土曜日に友達に会います。 | doyōbi ni tomodachi ni aimasu. | Hari Sabtu saya bertemu teman.
@@ -42,7 +42,7 @@ const data: DrillFile = {
     {
       unit: "arah",
       title: "Keberadaan: あります dan います",
-      body: "'Ada' punya dua kata kerja: あります untuk benda dan tumbuhan, います untuk manusia dan hewan. Tempatnya ditandai に, dengan pola tempat に benda が あります. Letak yang lebih rinci memakai kata benda + の + 上, 下, 前, 後ろ, atau 中, misalnya 机の上 (di atas meja). Jebakannya, pelajar sering memakai あります untuk orang, atau で untuk tempat karena terpengaruh kata 'di'.",
+      body: "'Ada' punya dua kata kerja: あります untuk benda dan tumbuhan, います untuk manusia dan hewan. Tempatnya ditandai に, dengan pola tempat に benda が あります. Untuk letak yang lebih rinci, pakai kata benda + の + 上, 下, 前, 後ろ, atau 中, misalnya 机の上 (di atas meja). Yang sering keliru: あります dipakai untuk orang, atau で dipakai untuk tempat karena terbawa kata 'di'.",
       examples: `
 駅の前に銀行があります。 | eki no mae ni ginkō ga arimasu. | Di depan stasiun ada bank.
 公園に子供がいます。 | kōen ni kodomo ga imasu. | Ada anak-anak di taman.
@@ -51,7 +51,7 @@ const data: DrillFile = {
     {
       unit: "belanja",
       title: "Kata tunjuk: これ, この, ここ",
-      body: "Kata tunjuk punya tiga jarak: こ- dekat pembicara, そ- dekat lawan bicara, あ- jauh dari keduanya, dan ど- untuk bertanya. これ/それ/あれ berdiri sendiri, この/その/あの harus diikuti kata benda, dan ここ/そこ/あそこ menunjuk tempat. Jebakannya, bahasa Indonesia memakai 'ini' untuk semuanya, sehingga pelajar sering menulis これ本 atau このをください.",
+      body: "Kata tunjuk punya tiga jarak: こ- dekat pembicara, そ- dekat lawan bicara, あ- jauh dari keduanya, ditambah ど- untuk bertanya. これ/それ/あれ berdiri sendiri, この/その/あの harus diikuti kata benda, dan ここ/そこ/あそこ menunjuk tempat. Bahasa Indonesia pakai 'ini' untuk semuanya, makanya pelajar sering menulis これ本 atau このをください.",
       examples: `
 これはいくらですか？ | kore wa ikura desu ka? | Yang ini berapa harganya?
 そのシャツを見せてください。 | sono shatsu o misete kudasai. | Tolong perlihatkan kemeja itu.
@@ -60,7 +60,7 @@ const data: DrillFile = {
     {
       unit: "cuaca",
       title: "Kata sifat-い dan kata sifat-な",
-      body: "Ada dua jenis kata sifat. Kata sifat-い (暑い, 寒い) langsung menempel pada kata benda, dan negatifnya mengganti い dengan くない: 暑くないです. Kata sifat-な (静か, 元気) memakai な sebelum kata benda, dan negatifnya じゃないです. Jebakannya, きれい adalah kata sifat-な walaupun berakhiran い, dan いい punya negatif tidak beraturan よくない.",
+      body: "Ada dua jenis kata sifat. Kata sifat-い (暑い, 寒い) langsung menempel pada kata benda, dan negatifnya mengganti い dengan くない: 暑くないです. Kata sifat-な (静か, 元気) pakai な sebelum kata benda, dan negatifnya じゃないです. Awas dua pengecualian: きれい itu kata sifat-な walaupun berakhiran い, dan いい punya negatif tidak beraturan, yaitu よくない.",
       examples: `
 今日はとても暑いです。 | kyō wa totemo atsui desu. | Hari ini sangat panas.
 ここは静かな町です。 | koko wa shizuka na machi desu. | Ini kota yang tenang.
@@ -69,7 +69,7 @@ const data: DrillFile = {
     {
       unit: "hobi",
       title: "Suka dan ingin: 好き dan 〜たい",
-      body: "好き (suka) adalah kata sifat-な, bukan kata kerja, jadi yang disukai ditandai が dan kalimatnya ditutup です: 音楽が好きです. Untuk kegiatan, kata kerjanya dijadikan benda dulu dengan bentuk kamus + の: 泳ぐのが好きです. 'Ingin melakukan' dibuat dengan mengganti ます menjadi たい (行きたいです), dan bentuk ini berubah seperti kata sifat-い: 行きたくないです. Jebakan yang umum adalah 好きます karena 'suka' terasa seperti kata kerja.",
+      body: "好き (suka) itu kata sifat-な, bukan kata kerja. Jadi yang disukai ditandai が dan kalimatnya ditutup です: 音楽が好きです. Untuk kegiatan, kata kerjanya dijadikan benda dulu dengan bentuk kamus + の: 泳ぐのが好きです. 'Ingin melakukan' dibuat dengan mengganti ます menjadi たい (行きたいです), dan bentuk ini berubah seperti kata sifat-い: 行きたくないです. Karena 'suka' terasa seperti kata kerja, banyak yang keliru menulis 好きます.",
       examples: `
 私はサッカーが好きです。 | watashi wa sakkā ga suki desu. | Saya suka sepak bola.
 週末は海に行きたいです。 | shūmatsu wa umi ni ikitai desu. | Akhir pekan ini saya ingin pergi ke laut.

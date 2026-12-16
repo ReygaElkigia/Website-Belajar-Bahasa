@@ -11,10 +11,10 @@ export default defineLanguage({
   glyph: "ع",
   speakers: 380,
   challenge: 4,
-  challengeNote: "Banyak orang Indonesia sudah mengenal huruf hijaiyah, tetapi bunyi tenggorokan dan pola akar kata butuh latihan.",
+  challengeNote: "Banyak orang Indonesia sudah kenal huruf hijaiyah, tapi bunyi tenggorokan dan pola akar kata tetap butuh latihan.",
   regions: "Timur Tengah dan Afrika Utara, bahasa resmi di 22 negara",
   about:
-    "Materi di sini memakai bahasa Arab standar modern (fusha), bahasa berita, buku, dan pidato yang dipahami di seluruh dunia Arab. Ratusan kata Indonesia berasal dari bahasa Arab, seperti kitab, waktu, dan ilmu, sehingga banyak kosakata terasa akrab.",
+    "Materi di sini pakai bahasa Arab standar modern (fusha), yaitu bahasa berita, buku, dan pidato yang dipahami di seluruh dunia Arab. Ratusan kata Indonesia berasal dari bahasa Arab, seperti kitab, waktu, dan ilmu, jadi banyak kosakatanya bakal terasa akrab.",
   vocab: `
 halo | مرحبا | marḥaban | salam umum: السلام عليكم (as-salāmu ʿalaykum)
 pagi | صباح الخير | ṣabāḥ al-khayr
@@ -1138,7 +1138,7 @@ pm4 | سيتم إرسال الفاتورة عبر البريد الإلكترو�
   alphabet: {
     title: "Huruf hijaiyah",
     intro:
-      "Bahasa Arab ditulis dari kanan ke kiri dengan 28 huruf. Sebagian besar huruf bersambung dan bentuknya sedikit berubah di awal, tengah, atau akhir kata. Jika Anda pernah belajar mengaji, separuh jalan sudah Anda tempuh.",
+      "Bahasa Arab ditulis dari kanan ke kiri dengan 28 huruf. Kebanyakan hurufnya bersambung, dan bentuknya sedikit berubah di awal, tengah, atau akhir kata. Kalau kamu pernah belajar mengaji, kamu sudah separuh jalan.",
     sections: [
       {
         title: "28 huruf",
@@ -1148,7 +1148,7 @@ pm4 | سيتم إرسال الفاتورة عبر البريد الإلكترو�
       },
       {
         title: "Harakat (tanda vokal)",
-        note: "Di teks sehari-hari harakat jarang ditulis; pembaca menebak dari konteks.",
+        note: "Di teks sehari-hari harakat jarang ditulis, jadi pembaca menebaknya dari konteks.",
         cols: 5,
         items: "بَ=ba|fatḥah;بِ=bi|kasrah;بُ=bu|ḍammah;بْ=b|sukūn, tanpa vokal;بّ=bb|syaddah, huruf ganda",
       },
@@ -1163,28 +1163,28 @@ pm4 | سيتم إرسال الفاتورة عبر البريد الإلكترو�
   grammar: [
     {
       title: "Kalimat tanpa 'adalah'",
-      body: "Kabar baiknya, seperti bahasa Indonesia, kalimat nominal bahasa Arab di masa kini tidak memakai kata 'adalah'. Cukup susun subjek lalu predikat: أنا طالب (saya pelajar). Biasanya subjeknya tentu dengan ال, sedangkan predikatnya tak tentu tanpa ال: البيت كبير berarti 'rumah itu besar'. Jebakannya, memberi ال pada predikat, sebab البيت الكبير hanya frasa 'rumah besar itu', bukan kalimat. Jangan pula menambah يكون sebagai 'adalah'.",
+      body: "Sama seperti bahasa Indonesia, kalimat nominal bahasa Arab di masa kini tidak pakai kata 'adalah'. Cukup susun subjek lalu predikat: أنا طالب (saya pelajar). Biasanya subjeknya tentu dengan ال, sedangkan predikatnya tak tentu tanpa ال: البيت كبير berarti 'rumah itu besar'. Hati-hati jangan memberi ال pada predikat, karena البيت الكبير cuma frasa 'rumah besar itu', belum kalimat. Jangan juga menambah يكون sebagai 'adalah'.",
       examples: `
 أنا طالب. | anā ṭālib. | Saya pelajar.
 البيت كبير. | al-baytu kabīr. | Rumah itu besar.`,
     },
     {
       title: "Maskulin dan feminin",
-      body: "Bahasa Indonesia tidak membedakan gender kata, tetapi dalam bahasa Arab setiap kata benda dan kata sifat bergender maskulin atau feminin. Bentuk feminin umumnya ditandai akhiran ة (tāʾ marbūṭa): طالب menjadi طالبة, معلم menjadi معلمة. Kata sifat harus mengikuti gender kata benda yang diterangkannya: السيارة صغيرة. Jebakannya, ada kata feminin tanpa ة, seperti شمس (matahari), sehingga kata sifatnya tetap feminin: الشمس حارة.",
+      body: "Bahasa Indonesia tidak membedakan gender kata, tapi dalam bahasa Arab setiap kata benda dan kata sifat bergender maskulin atau feminin. Bentuk feminin umumnya ditandai akhiran ة (tāʾ marbūṭa): طالب jadi طالبة, معلم jadi معلمة. Kata sifat harus mengikuti gender kata benda yang diterangkannya: السيارة صغيرة. Awas, ada kata feminin tanpa ة, seperti شمس (matahari), dan kata sifatnya tetap feminin: الشمس حارة.",
       examples: `
 طالب / طالبة | ṭālib / ṭāliba | pelajar laki-laki / perempuan
 معلم / معلمة | muʿallim / muʿallima | guru laki-laki / perempuan`,
     },
     {
       title: "Kata sandang ال",
-      body: "Awalan ال (al-) menjadikan kata benda tentu, mirip 'itu' dalam bahasa Indonesia atau the dalam bahasa Inggris: بيت adalah 'sebuah rumah', البيت adalah 'rumah itu'. Benda yang baru disebut pertama kali tanpa ال, lalu memakainya saat disebut lagi. Kata sifat untuk kata benda ber-ال juga memakai ال: البيت الكبير. Jebakannya, benda yang dibicarakan secara umum justru memakai ال, berbeda dengan bahasa Indonesia: أحب الشاي berarti 'saya suka teh'.",
+      body: "Awalan ال (al-) membuat kata benda jadi tentu, mirip 'itu' dalam bahasa Indonesia atau the dalam bahasa Inggris: بيت adalah 'sebuah rumah', البيت adalah 'rumah itu'. Benda yang baru disebut pertama kali tidak pakai ال, lalu memakainya saat disebut lagi. Kata sifat untuk kata benda ber-ال juga pakai ال: البيت الكبير. Yang sering bikin kaget, benda yang dibicarakan secara umum justru pakai ال, beda dengan bahasa Indonesia. أحب الشاي berarti 'saya suka teh'.",
       examples: `
 بيت | bayt | sebuah rumah
 البيت | al-bayt | rumah itu`,
     },
     {
       title: "Akar tiga huruf",
-      body: "Sebagian besar kata Arab dibangun dari akar tiga konsonan yang membawa makna dasar, lalu dituang ke dalam pola. Akar ك ت ب berkaitan dengan menulis: كتب (ia menulis), كاتب (penulis), مكتب (kantor). Pola فاعل menunjukkan pelaku, sedangkan pola مفعل sering menunjukkan tempat, seperti مسجد dari akar س ج د (sujud). Jebakannya, salah memilih pola: لاعب berarti pemain, sedangkan tempat bermain adalah ملعب.",
+      body: "Kebanyakan kata Arab dibangun dari akar tiga konsonan yang membawa makna dasar, lalu dituang ke dalam pola. Akar ك ت ب berkaitan dengan menulis: كتب (ia menulis), كاتب (penulis), مكتب (kantor). Pola فاعل menunjukkan pelaku, sedangkan pola مفعل sering menunjukkan tempat, seperti مسجد dari akar س ج د (sujud). Salah pilih pola bisa mengubah arti: لاعب berarti pemain, sedangkan tempat bermain adalah ملعب.",
       examples: `
 كتب | kataba | ia menulis
 كتاب | kitāb | buku (kitab)

@@ -41,8 +41,8 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
           </nav>
           <h1>Menulis bertahap</h1>
           <p className="lead">
-            Enam tugas menulis bahasa {l.name}, satu untuk tiap level: dari memperkenalkan diri di A1 sampai esai reflektif di C2. Tulis
-            jawaban Anda dulu, lalu bandingkan dengan contoh dan nilai sendiri dengan daftar periksa.
+            Enam tugas menulis bahasa {l.name}, satu untuk tiap level, dari memperkenalkan diri di A1 sampai esai reflektif di C2. Tulis
+            jawabanmu dulu, baru bandingkan dengan contoh dan nilai sendiri pakai daftar periksa.
           </p>
           {["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"].includes(l.slug) && (
             <p className="small">

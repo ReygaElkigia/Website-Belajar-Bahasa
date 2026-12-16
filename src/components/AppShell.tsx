@@ -225,7 +225,7 @@ export function SideRail({ langs }: { langs: LangMeta[] }) {
       ) : lang ? null : (
         <section className="rail-card">
           <h2>Mau belajar bahasa apa?</h2>
-          <p className="small muted">Pilih satu dari 12 bahasa. Pelajaran pertama hanya lima menit.</p>
+          <p className="small muted">Pilih satu dari 12 bahasa. Pelajaran pertamanya cuma lima menit.</p>
           <Link className="btn btn-primary rail-cta" href="/#bahasa">
             Pilih bahasa
           </Link>
@@ -255,7 +255,7 @@ export function SideRail({ langs }: { langs: LangMeta[] }) {
 
       {acct.ready && (!acct.account || acct.account.kind === "guest") ? (
         <section className="rail-card">
-          <h2>Buat profil agar progresmu tersimpan</h2>
+          <h2>Buat profil biar progresmu tersimpan</h2>
           <div className="rail-actions">
             <Link className="btn btn-primary" href="/mulai/">
               Buat profil

@@ -6,7 +6,7 @@ const data: DrillFile = {
     {
       unit: "angka",
       title: "Bilangan 3–10: gender terbalik",
-      body: "Angka 3 sampai 10 memakai gender kebalikan dari kata bendanya: kata benda maskulin memakai angka berakhiran ة (ثلاثة كتب), kata benda feminin memakai angka tanpa ة (ثلاث سيارات). Gender dilihat dari bentuk tunggalnya, dan kata bendanya diletakkan sesudah angka dalam bentuk jamak. Jebakannya, pelajar sering memakai bentuk tunggal seperti 'tiga buku', padahal yang benar ثلاثة كتب, bukan ثلاثة كتاب.",
+      body: "Angka 3 sampai 10 memakai gender kebalikan dari kata bendanya. Kata benda maskulin pakai angka berakhiran ة (ثلاثة كتب), kata benda feminin pakai angka tanpa ة (ثلاث سيارات). Gender dilihat dari bentuk tunggalnya, dan kata bendanya ditaruh sesudah angka dalam bentuk jamak. Pelajar sering terbawa pola 'tiga buku' lalu memakai bentuk tunggal, padahal yang benar ثلاثة كتب, bukan ثلاثة كتاب.",
       examples: `
 عندي ثلاثة إخوة. | ʿindī thalāthat ikhwa. | Saya punya tiga saudara laki-laki.
 اشتريت خمس تفاحات. | ishtaraytu khams tuffāḥāt. | Saya membeli lima buah apel.
@@ -15,7 +15,7 @@ const data: DrillFile = {
     {
       unit: "keluarga",
       title: "Akhiran kepemilikan: ـي, ـك, ـه, ـها",
-      body: "Kepemilikan ditempelkan sebagai akhiran pada kata benda: بيتي (rumahku), بيتكَ atau بيتكِ (rumahmu, lk atau pr), بيته (rumahnya, lk), بيتها (rumahnya, pr), بيتنا (rumah kami). Berbeda dengan 'nya' dalam bahasa Indonesia, akhiran ini membedakan gender pemiliknya. Kata berakhiran ة berubah menjadi ت sebelum akhiran (زوجة menjadi زوجتي), dan kata yang sudah berakhiran kepemilikan tidak boleh diberi ال.",
+      body: "Kepemilikan ditempelkan sebagai akhiran pada kata benda: بيتي (rumahku), بيتكَ atau بيتكِ (rumahmu, lk atau pr), بيته (rumahnya, lk), بيتها (rumahnya, pr), بيتنا (rumah kami). Beda dengan 'nya' dalam bahasa Indonesia, akhiran ini membedakan gender pemiliknya. Kata berakhiran ة berubah jadi ت sebelum akhiran (زوجة menjadi زوجتي), dan kata yang sudah berakhiran kepemilikan tidak boleh diberi ال.",
       examples: `
 هذه أمي. | hādhihi ummī. | Ini ibu saya.
 ما اسم أختكَ؟ | mā ism ukhtika? | Siapa nama saudara perempuanmu? (kepada laki-laki)
@@ -24,7 +24,7 @@ const data: DrillFile = {
     {
       unit: "makan",
       title: "Iḍāfa: كوب شاي dan قائمة الطعام",
-      body: "Dua kata benda digabung tanpa kata penghubung untuk makna 'segelas teh' atau 'restoran hotel': كوب شاي, مطعم الفندق. Kata pertama tidak pernah memakai ال dan tidak bertanwin; hanya kata terakhir yang menentukan apakah gabungan itu tentu atau tidak. Jika kata pertama berakhiran ة, bacaannya menjadi -at: قائمة الطعام (qāʾimat aṭ-ṭaʿām). Jebakan umum adalah memberi ال pada kata pertama, misalnya الكوب الشاي.",
+      body: "Dua kata benda digabung tanpa kata penghubung untuk makna seperti 'segelas teh' atau 'restoran hotel': كوب شاي, مطعم الفندق. Kata pertama tidak pernah pakai ال dan tidak bertanwin; cuma kata terakhir yang menentukan apakah gabungan itu tentu atau tidak. Kalau kata pertama berakhiran ة, bacaannya jadi -at: قائمة الطعام (qāʾimat aṭ-ṭaʿām). Yang sering salah: kata pertama ikut diberi ال, misalnya الكوب الشاي.",
       examples: `
 أريد كوب شاي. | urīdu kūb shāy. | Saya mau segelas teh.
 قائمة الطعام من فضلك. | qāʾimat aṭ-ṭaʿām min faḍlik. | Tolong daftar menunya.
@@ -33,7 +33,7 @@ const data: DrillFile = {
     {
       unit: "waktu",
       title: "Menyebut jam: الساعة الثالثة",
-      body: "Jam disebut dengan bilangan urutan feminin yang memakai ال, karena ساعة feminin: الساعة الثالثة (jam tiga), kecuali jam satu: الساعة الواحدة. Menit ditambahkan dengan و (lewat) atau dikurangi dengan إلا (kurang): الخامسة والنصف, الرابعة إلا ربعا. Jebakannya, 'setengah enam' dalam bahasa Indonesia adalah الخامسة والنصف, bukan السادسة والنصف.",
+      body: "Jam disebut dengan bilangan urutan feminin yang pakai ال, karena ساعة feminin: الساعة الثالثة (jam tiga). Pengecualiannya jam satu: الساعة الواحدة. Menit ditambahkan dengan و (lewat) atau dikurangi dengan إلا (kurang): الخامسة والنصف, الرابعة إلا ربعا. Awas, 'setengah enam' dalam bahasa Indonesia adalah الخامسة والنصف, bukan السادسة والنصف.",
       examples: `
 كم الساعة الآن؟ | kam as-sāʿa al-ān? | Jam berapa sekarang?
 الساعة الخامسة والنصف. | as-sāʿa al-khāmisa wa-n-niṣf. | Sekarang jam setengah enam (5.30).
@@ -42,7 +42,7 @@ const data: DrillFile = {
     {
       unit: "arah",
       title: "Kalimat perintah dan larangan: اذهب, لا تذهب",
-      body: "Perintah dibentuk dari kata kerja kini tanpa awalan ت: تذهب menjadi اذهب (pergilah). Bentuknya berubah menurut lawan bicara: اذهب untuk laki-laki, اذهبي untuk perempuan, اذهبوا untuk banyak orang. Larangan tidak memakai bentuk perintah, melainkan لا + kata kerja kini: لا تذهب, لا تذهبي, لا تذهبوا.",
+      body: "Perintah dibentuk dari kata kerja kini tanpa awalan ت: تذهب menjadi اذهب (pergilah). Bentuknya berubah menurut lawan bicara: اذهب untuk laki-laki, اذهبي untuk perempuan, اذهبوا untuk banyak orang. Larangan tidak memakai bentuk perintah. Pakai لا + kata kerja kini: لا تذهب, لا تذهبي, لا تذهبوا.",
       examples: `
 انعطف يمينا عند الإشارة. | inʿaṭif yamīnan ʿinda al-ishāra. | Belok kanan di lampu lalu lintas.
 امشي مستقيما يا سارة. | imshī mustaqīman yā sāra. | Sarah, jalan lurus saja.
@@ -51,7 +51,7 @@ const data: DrillFile = {
     {
       unit: "belanja",
       title: "Kata tunjuk: هذا, هذه, ذلك, تلك",
-      body: "هذا (ini) dan ذلك (itu) dipakai untuk kata benda maskulin, هذه dan تلك untuk feminin; jamak benda tak bernyawa dihitung feminin tunggal, jadi هذه الكتب. Perhatikan bedanya: هذا كتاب berarti 'ini sebuah buku', sedangkan هذا الكتاب berarti 'buku ini'. Untuk menanyakan harga, pakai بكم: بكم هذا؟",
+      body: "هذا (ini) dan ذلك (itu) dipakai untuk kata benda maskulin, هذه dan تلك untuk feminin. Jamak benda tak bernyawa dihitung feminin tunggal, jadi هذه الكتب. Bedakan juga: هذا كتاب berarti 'ini sebuah buku', sedangkan هذا الكتاب berarti 'buku ini'. Untuk menanyakan harga, pakai بكم: بكم هذا؟",
       examples: `
 بكم هذه الحقيبة؟ | bikam hādhihi al-ḥaqība? | Berapa harga tas ini?
 هذا القميص جميل. | hādhā al-qamīṣ jamīl. | Kemeja ini bagus.
@@ -60,7 +60,7 @@ const data: DrillFile = {
     {
       unit: "kegiatan",
       title: "Kata kerja kini: أدرس, تدرس, يدرس",
-      body: "Kata kerja masa kini dan kebiasaan memakai awalan penanda pelaku: أدرس (saya), تدرس (kamu lk, atau dia pr), يدرس (dia lk), ندرس (kami), sedangkan kamu perempuan memakai تدرسين. Karena bentuknya sudah menunjukkan pelaku, kata ganti boleh dihilangkan. Jebakan umum adalah memakai bentuk kamus (lampau) seperti درس untuk kegiatan sehari-hari; untuk menyangkal, cukup tambahkan لا: لا أعمل.",
+      body: "Kata kerja masa kini dan kebiasaan pakai awalan penanda pelaku: أدرس (saya), تدرس (kamu lk, atau dia pr), يدرس (dia lk), ندرس (kami), sedangkan kamu perempuan pakai تدرسين. Karena bentuknya sudah menunjukkan pelaku, kata ganti boleh dihilangkan. Hati-hati, bentuk kamus seperti درس itu bentuk lampau, jadi jangan dipakai untuk kegiatan sehari-hari. Untuk menyangkal, cukup tambahkan لا: لا أعمل.",
       examples: `
 أعمل في مكتب كل يوم. | aʿmalu fī maktab kull yawm. | Saya bekerja di kantor setiap hari.
 أين تدرسين؟ | ayna tadrusīn? | Kamu (pr) belajar di mana?
@@ -69,7 +69,7 @@ const data: DrillFile = {
     {
       unit: "hobi",
       title: "Suka dan ingin: أحب, أريد أن",
-      body: "Kesukaan dinyatakan dengan أحب + masdar yang memakai ال (أحب السباحة) atau أحب أن + kata kerja kini. Keinginan memakai أريد أن + kata kerja kini yang juga disesuaikan dengan pelaku: أريد أن أسبح (saya ingin berenang), تريد أن تسبح (dia pr ingin berenang). Berbeda dengan bahasa Indonesia, dua kata kerja tidak boleh berderet langsung: أريد أسبح tanpa أن adalah bahasa lisan, bukan fuṣḥā.",
+      body: "Kesukaan dinyatakan dengan أحب + masdar yang pakai ال (أحب السباحة) atau أحب أن + kata kerja kini. Keinginan pakai أريد أن + kata kerja kini yang juga disesuaikan dengan pelaku: أريد أن أسبح (saya ingin berenang), تريد أن تسبح (dia pr ingin berenang). Dua kata kerja tidak boleh berderet langsung seperti dalam bahasa Indonesia. أريد أسبح tanpa أن itu bahasa lisan, bukan fuṣḥā.",
       examples: `
 أحب كرة القدم. | uḥibbu kurat al-qadam. | Saya suka sepak bola.
 تحب أختي الطبخ. | tuḥibbu ukhtī aṭ-ṭabkh. | Saudara perempuan saya suka memasak.

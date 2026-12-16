@@ -117,14 +117,14 @@ export function PlacementTest({ lang, levels }: { lang: { slug: string; name: st
           <div>
             <h2 style={{ marginBottom: 6 }}>Sekitar 3 sampai 5 menit</h2>
             <p className="small muted">
-              Tiga soal untuk tiap level ({levels.map((l) => l.level).join(", ")}). Pilih arti yang paling tepat. Kalau belum tahu, pilih
-              saja tebakan terbaik: hasilnya hanya menentukan titik mulai jalur.
+              Tiga soal untuk tiap level ({levels.map((l) => l.level).join(", ")}). Pilih arti yang paling tepat. Kalau belum tahu, tebak
+              saja. Hasilnya cuma dipakai untuk menentukan titik mulai jalurmu.
             </p>
           </div>
         </div>
         {prevPlaced && (
           <p className="small mt-4">
-            Anda pernah mengikuti tes ini. Jalur saat ini dimulai dari unit{" "}
+            Kamu pernah ikut tes ini. Jalurmu sekarang dimulai dari unit{" "}
             <strong>{levels.find((l) => l.unit.id === prevPlaced)?.unit.title ?? prevPlaced}</strong>.
           </p>
         )}
@@ -133,7 +133,7 @@ export function PlacementTest({ lang, levels }: { lang: { slug: string; name: st
             Mulai tes
           </button>
           <button type="button" className="btn btn-quiet" onClick={() => apply(null)}>
-            Saya pemula, mulai dari awal
+            Aku pemula, mulai dari awal
           </button>
         </div>
       </div>
@@ -147,16 +147,16 @@ export function PlacementTest({ lang, levels }: { lang: { slug: string; name: st
         <div className="row" style={{ gap: 16, flexWrap: "nowrap", alignItems: "center" }}>
           <Mascot mood={reached ? "cheer" : "think"} size={110} live />
           <div>
-            <h2 style={{ marginBottom: 6 }}>{reached ? `Perkiraan level Anda: ${reached}` : "Mulai dari dasar saja"}</h2>
+            <h2 style={{ marginBottom: 6 }}>{reached ? `Perkiraan levelmu: ${reached}` : "Mulai dari dasar saja"}</h2>
             <p className="small muted">
               {target
-                ? `Jalur akan dimulai dari Unit ${target.unit.index + 1}: ${target.unit.title} (${target.level}). Unit sebelumnya tetap terbuka bila ingin mengulang.`
+                ? `Jalurmu dimulai dari Unit ${target.unit.index + 1}: ${target.unit.title} (${target.level}). Unit sebelumnya tetap terbuka kalau kamu mau mengulang.`
                 : "Soal A1 masih terasa sulit, jadi jalur paling pas dimulai dari unit pertama. Tidak apa-apa, semua orang mulai dari sini."}
             </p>
           </div>
         </div>
         <p className="tiny muted mt-4">
-          Tes ini hanya memeriksa kosakata dan frasa, jadi hasilnya perkiraan, bukan sertifikat. Untuk latihan format resmi, buka bagian Ujian.
+          Tes ini cuma mengecek kosakata dan frasa, jadi hasilnya sekadar perkiraan, bukan sertifikat. Mau latihan dengan format resmi? Buka bagian Ujian.
         </p>
         <div className="btn-row mt-5">
           {target ? (

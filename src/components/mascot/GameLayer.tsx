@@ -75,8 +75,8 @@ export function GameLayer() {
           title = e.type === "shield" ? "Perisai runtunan didapat!" : "Runtunan diselamatkan perisai";
           body =
             e.type === "shield"
-              ? `Runtunan ${e.streak} hari. Bila suatu hari terlewat, perisai menjaga runtunan Anda. Kini ${e.n} perisai.`
-              : `${e.used} hari terlewat ditutup perisai. Runtunan tetap ${e.streak} hari, sisa ${e.left} perisai.`;
+              ? `Runtunan ${e.streak} hari. Kalau suatu hari kamu lupa belajar, perisai ini yang menjaga runtunanmu. Sekarang kamu punya ${e.n} perisai.`
+              : `Perisai menutup ${e.used} hari yang terlewat. Runtunanmu tetap ${e.streak} hari, sisa ${e.left} perisai.`;
           icon = (
             <span className="toast-badge toast-shield">
               <Shield size={44} strokeWidth={2.25} />
