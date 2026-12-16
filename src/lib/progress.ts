@@ -36,6 +36,7 @@ export interface ProgressState {
   shields: number; // perisai runtunan yang siap dipakai (0..MAX_SHIELDS)
   frozen: string[]; // hari yang diselamatkan perisai, YYYY-MM-DD (bukan hari aktif)
   certs: Record<string, Record<string, string>>; // lang -> level (A1..C2) -> tanggal sertifikat YYYY-MM-DD
+  skills: Record<string, Record<string, [number, number]>>; // lang -> keterampilan -> [jawaban benar, semua jawaban]
 }
 
 export interface PathNode {
@@ -84,6 +85,7 @@ const EMPTY: ProgressState = {
   shields: 0,
   frozen: [],
   certs: {},
+  skills: {},
 };
 
 /* ---------- Peristiwa permainan (untuk maskot dan notifikasi) ---------- */
@@ -515,6 +517,14 @@ export function fmtDuration(ms: number) {
 const MAX_MISTAKES = 60;
 
 /** Mencatat kata atau frasa yang dijawab salah, untuk diulang di sesi "Ulangi kesalahan". */
+/** Catat satu jawaban untuk profil keterampilan di dashboard (lihat lib/skills.ts). */
+export function noteSkill(lang: string, skill: string, ok: boolean) {
+  ensureLoaded();
+  const [right, n] = state.skills?.[lang]?.[skill] ?? [0, 0];
+  const cur: [number, number] = [right + (ok ? 1 : 0), n + 1];
+  commit({ ...state, skills: { ...state.skills, [lang]: { ...state.skills?.[lang], [skill]: cur } } });
+}
+
 export function noteMistake(lang: string, id: string) {
   ensureLoaded();
   const cur = { ...(state.mistakes[lang] ?? {}) };

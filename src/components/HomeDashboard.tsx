@@ -10,10 +10,13 @@ import { MAX_SHIELDS, PASS, learnedCount, streak, today, useProgress, type Progr
 import { levelInfo } from "@/data/gamify";
 import { unitsFor } from "@/data/curriculum";
 import { lessonDefs } from "@/lib/lessons";
+import { SkillPanel } from "@/components/SkillPanel";
 
 export interface DashLang {
   slug: string;
   name: string;
+  /** Ada latihan menulis karangan (untuk saran latihan menulis). */
+  menulis?: boolean;
 }
 
 const dayKey = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -245,6 +248,8 @@ export function HomeDashboard({ languages }: { languages: DashLang[] }) {
             )}
           </div>
         </div>
+
+        <SkillPanel p={p} langs={langs} main={main} />
       </div>
     </section>
   );

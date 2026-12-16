@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Check, RotateCcw, Volume2, X } from "lucide-react";
 import { speak } from "@/lib/speech";
-import { gainXp } from "@/lib/progress";
+import { gainXp, noteSkill } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { CHEER_RIGHT, CHEER_WRONG, XP } from "@/data/gamify";
 import type { MediaExpression } from "@/data/media";
@@ -105,6 +105,7 @@ export function ExpressionQuiz({
     if (picked) return;
     setPicked(o);
     tuu({ type: "answer", correct: o === q.answer, source: "expr" });
+    noteSkill(langSlug, "dengar", o === q.answer);
     if (o === q.answer) {
       setRight((r) => r + 1);
       gainXp(XP.correct, "Kuis ungkapan", langSlug);
