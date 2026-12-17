@@ -20,13 +20,29 @@ export interface ListWord {
   w: string;
   /** Kana (Jepang) bila kata memuat kanji. */
   k?: string;
-  /** Romanisasi (Jepang, Mandarin). */
+  /** Romanisasi (bahasa beraksara non-Latin). */
   r?: string;
-  /** Jenis kata (Inggris), mis. "n", "v", "adj". */
+  /** Jenis kata (bahasa beraksara Latin), mis. "n", "v", "adj". */
   p?: string;
   /** Arti dalam bahasa Indonesia; beberapa arti dipisah "; ". */
   m: string;
 }
+
+/** Blurb CEFR A1–C1 dengan nama ujian yang setara di tiap tingkat. */
+const CEFR_BLURB = [
+  "Kata sehari-hari paling dasar: diri sendiri, rumah, makanan, dan angka.",
+  "Kata untuk urusan rutin: belanja, perjalanan, pekerjaan, dan kegiatan harian.",
+  "Kata untuk bercerita, berpendapat, dan menangani situasi tak terduga.",
+  "Kata untuk berdiskusi, membaca berita, dan menulis teks yang runtut.",
+  "Kata akademik dan profesional untuk tulisan ilmiah, rapat, dan argumen yang bernuansa.",
+];
+const cefrLevels = (exams?: string[]): WordLevel[] =>
+  ["A1", "A2", "B1", "B2", "C1"].map((lv, i) => ({
+    id: lv.toLowerCase(),
+    label: lv,
+    cefr: lv,
+    blurb: exams ? `${CEFR_BLURB[i]} Kira-kira setingkat ${exams[i]}.` : CEFR_BLURB[i],
+  }));
 
 export const WORDLIST_LEVELS: Record<string, WordLevel[]> = {
   inggris: [
@@ -51,7 +67,26 @@ export const WORDLIST_LEVELS: Record<string, WordLevel[]> = {
     { id: "hsk5", label: "HSK 5", cefr: "B2", blurb: "Kata untuk koran, film, dan pidato pendek." },
     { id: "hsk6", label: "HSK 6", cefr: "C1", blurb: "Kata untuk memahami dan menulis teks yang panjang dan formal." },
   ],
+  korea: [
+    { id: "topik1", label: "TOPIK 1", cefr: "A1", blurb: "Kata paling dasar untuk menyapa, angka, waktu, dan benda di sekitar." },
+    { id: "topik2", label: "TOPIK 2", cefr: "A2", blurb: "Kata untuk urusan sehari-hari: belanja, transportasi, dan layanan umum." },
+    { id: "topik3", label: "TOPIK 3", cefr: "B1", blurb: "Kata untuk kehidupan sosial, perasaan, dan topik yang akrab." },
+    { id: "topik4", label: "TOPIK 4", cefr: "B2", blurb: "Kata untuk berita, pekerjaan, dan isu sosial yang umum." },
+    { id: "topik5", label: "TOPIK 5", cefr: "C1", blurb: "Kata untuk kuliah, kantor, dan teks formal tentang banyak bidang." },
+    { id: "topik6", label: "TOPIK 6", cefr: "C2", blurb: "Kata untuk tulisan akademik, editorial, dan topik abstrak." },
+  ],
+  jerman: cefrLevels(["Goethe-Zertifikat A1", "Goethe-Zertifikat A2", "Goethe-Zertifikat B1", "Goethe-Zertifikat B2", "Goethe-Zertifikat C1"]),
+  prancis: cefrLevels(["DELF A1", "DELF A2", "DELF B1", "DELF B2", "DALF C1"]),
+  spanyol: cefrLevels(["DELE A1", "DELE A2", "DELE B1", "DELE B2", "DELE C1"]),
+  italia: cefrLevels(["CILS A1", "CILS A2", "CILS UNO B1", "CILS DUE B2", "CILS TRE C1"]),
+  rusia: cefrLevels(["ТРКИ ТЭУ", "ТРКИ ТБУ", "ТРКИ-1", "ТРКИ-2", "ТРКИ-3"]),
+  arab: cefrLevels(["CIMA A1", "CIMA A2", "CIMA B1", "CIMA B2", "CIMA C1"]),
+  thai: cefrLevels(["CU-TFL Novice", "CU-TFL Novice atas", "CU-TFL Intermediate", "CU-TFL Advanced", "CU-TFL Superior"]),
+  hindi: cefrLevels(),
 };
+
+/** Bahasa beraksara Latin: baris berisi kata, jenis kata, dan arti (tanpa romanisasi). */
+export const LATIN_WORDLISTS = new Set(["inggris", "jerman", "prancis", "spanyol", "italia"]);
 
 export const hasWordlist = (slug: string) => !!WORDLIST_LEVELS[slug];
 
