@@ -7,9 +7,9 @@ bb-karier-1-k | कंपनी / ज़िम्मेदारी / कौश�
 bb-karier-2-t | जब डेडलाइन बहुत क़रीब होती है, तब तुम आमतौर पर क्या करती हो? | jab ḍeḍlāin bahut qarīb hotī hai, tab tum āmtaur par kyā kartī ho?
 bb-karier-2-c | मैं प्राथमिकताओं की सूची बनाती हूँ और कुछ काम अपने सहकर्मी को सौंप देती हूँ। ज़रूरत हो तो ओवरटाइम करती हूँ ताकि प्रोजेक्ट समय पर पूरा हो जाए। | maiṃ prāthamiktāoṃ kī sūchī banātī hūṃ aur kuchh kām apne sahkarmī ko sauṃp detī hūṃ. zarūrat ho to ovarṭāim kartī hūṃ tāki projekṭ samay par pūrā ho jāe.
 bb-karier-2-k | डेडलाइन / प्राथमिकता / सहकर्मी / ओवरटाइम / काम | ḍeḍlāin / prāthamiktā / sahkarmī / ovarṭāim / kām
-bb-karier-3-t | तुम्हारे हिसाब से कर्मचारी किस तरह के बॉस को पसंद करते हैं? | tumhāre hisāb se karmachārī kis tarah ke bŏs ko pasand karte haiṃ?
-bb-karier-3-c | अच्छा बॉस अपने कर्मचारियों की बात सुनता है और साफ़-साफ़ सुझाव देता है। वह अपनी टीम के प्रदर्शन की क़द्र भी करता है। | achchhā bŏs apne karmachāriyoṃ kī bāt suntā hai aur sāf-sāf sujhāv detā hai. vah apnī ṭīm ke pradarshan kī qadr bhī kartā hai.
-bb-karier-3-k | बॉस / कर्मचारी / सुन / प्रदर्शन / टीम | bŏs / karmachārī / sun / pradarshan / ṭīm
+bb-karier-3-t | तुम्हारे हिसाब से कर्मचारी किस तरह के बॉस को पसंद करते हैं? | tumhāre hisāb se karmachārī kis tarah ke bôs ko pasand karte haiṃ?
+bb-karier-3-c | अच्छा बॉस अपने कर्मचारियों की बात सुनता है और साफ़-साफ़ सुझाव देता है। वह अपनी टीम के प्रदर्शन की क़द्र भी करता है। | achchhā bôs apne karmachāriyoṃ kī bāt suntā hai aur sāf-sāf sujhāv detā hai. vah apnī ṭīm ke pradarshan kī qadr bhī kartā hai.
+bb-karier-3-k | बॉस / कर्मचारी / सुन / प्रदर्शन / टीम | bôs / karmachārī / sun / pradarshan / ṭīm
 # unit media
 bb-media-1-t | तुम आमतौर पर ख़बरें कहाँ से पाती हो? क्यों? | tum āmtaur par khabreṃ kahāṃ se pātī ho? kyoṃ?
 bb-media-1-c | मैं आमतौर पर अख़बारों की वेबसाइट पर ख़बरें पढ़ती हूँ क्योंकि उनका स्रोत ज़्यादा साफ़ होता है। मैं सोशल मीडिया की ख़बरों पर कम ही भरोसा करती हूँ। | maiṃ āmtaur par akhbāroṃ kī vebsāiṭ par khabreṃ paṛhtī hūṃ kyoṃki unkā srot zyādā sāf hotā hai. maiṃ soshal mīḍiyā kī khabroṃ par kam hī bharosā kartī hūṃ.
@@ -52,7 +52,7 @@ bb-ekonomi-3-c | मेरे हिसाब से दोनों ज़र�
 bb-ekonomi-3-k | बचा / निवेश / बचत / लंबे समय / जोखिम | bachā / nivesh / bachat / lambe samay / jokhim
 # unit ilmu
 bb-ilmu-1-t | कोई शोध या प्रयोग बताओ जो तुमने कभी किया हो। | koī shodh yā prayog batāo jo tumne kabhī kiyā ho.
-bb-ilmu-1-c | कॉलेज के दिनों में मैंने छात्रों की पढ़ने की आदतों पर शोध किया था। मैंने सौ उत्तरदाताओं को प्रश्नावली बाँटी थी। | kŏlej ke dinoṃ meṃ maiṃne chhātroṃ kī paṛhne kī ādatoṃ par shodh kiyā thā. maiṃne sau uttardātāoṃ ko prashnāvalī bāṃṭī thī.
+bb-ilmu-1-c | कॉलेज के दिनों में मैंने छात्रों की पढ़ने की आदतों पर शोध किया था। मैंने सौ उत्तरदाताओं को प्रश्नावली बाँटी थी। | kôlej ke dinoṃ meṃ maiṃne chhātroṃ kī paṛhne kī ādatoṃ par shodh kiyā thā. maiṃne sau uttardātāoṃ ko prashnāvalī bāṃṭī thī.
 bb-ilmu-1-k | शोध / प्रश्नावली / उत्तरदाता / नतीजे / डेटा | shodh / prashnāvalī / uttardātā / natīje / ḍeṭā
 bb-ilmu-2-t | किसी दावे पर भरोसा करने से पहले हमें स्रोत और सबूत क्यों जाँचने चाहिए? | kisī dāve par bharosā karne se pahle hameṃ srot aur sabūt kyoṃ jāṃchne chāhie?
 bb-ilmu-2-c | क्योंकि बहुत-से दावों के पीछे कोई सबूत नहीं होता। हमें शोध का तरीक़ा देखना चाहिए और यह भी कि उसके लिए पैसा किसने दिया। | kyoṃki bahut-se dāvoṃ ke pīchhe koī sabūt nahīṃ hotā. hameṃ shodh kā tarīqā dekhnā chāhie aur yah bhī ki uske lie paisā kisne diyā.
@@ -81,7 +81,7 @@ bb-budaya-3-t | युवा लोग पारंपरिक संस्क�
 bb-budaya-3-c | युवा लोग लोकनृत्य या हस्तशिल्प सीखकर उसे सोशल मीडिया पर शेयर कर सकते हैं। इस तरह परंपराएँ ज़िंदा रहती हैं। | yuvā log loknṛtya yā hastashilp sīkhkar use soshal mīḍiyā par sheyar kar sakte haiṃ. is tarah paramparāeṃ zindā rahtī haiṃ.
 bb-budaya-3-k | बचा / परंपरा / युवा / हस्तशिल्प / सोशल मीडिया | bachā / paramparā / yuvā / hastashilp / soshal mīḍiyā
 # unit medis
-bb-medis-1-t | फ़्लू होने पर तुम्हें जो लक्षण महसूस होते हैं, उन्हें डॉक्टर को समझाओ। | flū hone par tumheṃ jo lakṣaṇ mahsūs hote haiṃ, unheṃ ḍŏkṭar ko samjhāo.
+bb-medis-1-t | फ़्लू होने पर तुम्हें जो लक्षण महसूस होते हैं, उन्हें डॉक्टर को समझाओ। | flū hone par tumheṃ jo lakṣaṇ mahsūs hote haiṃ, unheṃ ḍôkṭar ko samjhāo.
 bb-medis-1-c | दो दिन से मुझे बुख़ार और खाँसी है। मेरा सिर भी चकरा रहा है, और मैं जल्दी थक जाती हूँ। | do din se mujhe bukhār aur khāṃsī hai. merā sir bhī chakrā rahā hai, aur maiṃ jaldī thak jātī hūṃ.
 bb-medis-1-k | लक्षण / बुख़ार / खाँसी / सिर / दिन से | lakṣaṇ / bukhār / khāṃsī / sir / din se
 bb-medis-2-t | अपने मानसिक स्वास्थ्य का ध्यान रखने के लिए तुम क्या करती हो? | apne mānasik svāsthya kā dhyān rakhne ke lie tum kyā kartī ho?
@@ -95,8 +95,8 @@ bb-teknologi-1-t | इंटरनेट पर तुम अपने अका
 bb-teknologi-1-c | मैं हर अकाउंट के लिए अलग और मज़बूत पासवर्ड इस्तेमाल करती हूँ। मैंने टू-स्टेप वेरिफ़िकेशन भी चालू किया है। | maiṃ har akāunṭ ke lie alag aur mazbūt pāsvarḍ istemāl kartī hūṃ. maiṃne ṭū-sṭep verifikeshan bhī chālū kiyā hai.
 bb-teknologi-1-k | पासवर्ड / अकाउंट / सुरक्षा / वेरिफ़िकेशन / मज़बूत | pāsvarḍ / akāunṭ / surakṣā / verifikeshan / mazbūt
 bb-teknologi-2-t | कोई तकनीकी समस्या बताओ जो तुम्हें हुई थी, और तुमने उसे कैसे सुलझाया। | koī taknīkī samasyā batāo jo tumheṃ huī thī, aur tumne use kaise suljhāyā.
-bb-teknologi-2-c | एक बार मेरा लैपटॉप इंटरनेट से कनेक्ट नहीं हो रहा था। मैंने लैपटॉप रीस्टार्ट किया और नेटवर्क की सेटिंग्स अपडेट कीं। | ek bār merā laipṭŏp inṭarneṭ se kanekṭ nahīṃ ho rahā thā. maiṃne laipṭŏp rīsṭārṭ kiyā aur neṭvark kī seṭiṅgs apḍeṭ kīṃ.
-bb-teknologi-2-k | समस्या / लैपटॉप / इंटरनेट / रीस्टार्ट / सेटिंग | samasyā / laipṭŏp / inṭarneṭ / rīsṭārṭ / seṭiṅg
+bb-teknologi-2-c | एक बार मेरा लैपटॉप इंटरनेट से कनेक्ट नहीं हो रहा था। मैंने लैपटॉप रीस्टार्ट किया और नेटवर्क की सेटिंग्स अपडेट कीं। | ek bār merā laipṭôp inṭarneṭ se kanekṭ nahīṃ ho rahā thā. maiṃne laipṭôp rīsṭārṭ kiyā aur neṭvark kī seṭiṅgs apḍeṭ kīṃ.
+bb-teknologi-2-k | समस्या / लैपटॉप / इंटरनेट / रीस्टार्ट / सेटिंग | samasyā / laipṭôp / inṭarneṭ / rīsṭārṭ / seṭiṅg
 bb-teknologi-3-t | तुम कौन-सा ऐप सबसे ज़्यादा इस्तेमाल करती हो, और उसका कौन-सा फ़ीचर सबसे काम का है? | tum kaun-sā aip sabse zyādā istemāl kartī ho, aur uskā kaun-sā fīchar sabse kām kā hai?
 bb-teknologi-3-c | मैं सबसे ज़्यादा मैप्स ऐप इस्तेमाल करती हूँ। उसका सबसे काम का फ़ीचर ट्रैफ़िक जाम के समय रास्ता बताना है। | maiṃ sabse zyādā maips aip istemāl kartī hūṃ. uskā sabse kām kā fīchar ṭraifik jām ke samay rāstā batānā hai.
 bb-teknologi-3-k | ऐप / फ़ीचर / काम का / ज़्यादा / इस्तेमाल | aip / fīchar / kām kā / zyādā / istemāl

@@ -10863,3 +10863,93 @@ html[data-scene="photo"] .pixel-scene[data-current] {
     font-size: 32px;
   }
 }
+
+/* ---------------------------------------------------------------- Laporan kesalahan */
+
+.report-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.report-btn[data-sent="true"] {
+  color: var(--ink-2);
+}
+
+.report-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.report-icon:hover {
+  background: var(--tone);
+}
+
+.report-icon[data-sent="true"] {
+  color: var(--pen);
+}
+
+.report-sheet {
+  width: min(560px, 100%);
+}
+
+.report-item {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--tone);
+}
+
+.report-text {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.report-reasons {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.report-reasons .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.report-note {
+  display: grid;
+  gap: 6px;
+}
+
+.report-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.report-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+  align-items: start;
+}
+
+.report-card .report-meta {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}

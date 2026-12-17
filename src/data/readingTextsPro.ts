@@ -333,25 +333,25 @@ Bene. Ricorda: il nostro obiettivo quest'anno è diventare il marchio numero uno
 जहाँ तक मुझे पता है, नहीं; पर एक बार एंटीबायोटिक लेने के बाद मुझे दाने निकल आए थे। | jahāṃ tak mujhe patā hai, nahīṃ; par ek bār ainṭībāyoṭik lene ke bād mujhe dāne nikal āe the.
 तो मैं आपको कोई दूसरी, ज़्यादा सुरक्षित दवा लिख देता हूँ। | to maiṃ āpko koī dūsrī, zyādā surakṣit davā likh detā hūṃ.
 इसे दिन में दो बार खाने के बाद लीजिए, और ख़ूब आराम कीजिए। | ise din meṃ do bār khāne ke bād lījie, aur khūb ārām kījie.
-क्या मुझे ख़ून की जाँच भी करानी होगी? | kyā mujhe khūn kī jāṃc bhī karānī hogī?
+क्या मुझे ख़ून की जाँच भी करानी होगी? | kyā mujhe khūn kī jāṃch bhī karānī hogī?
 हाँ। रिपोर्ट कल आएगी, और अगर बुख़ार न उतरे तो फिर से आइए। | hāṃ. riporṭ kal āegī, aur agar bukhār na utre to phir se āie.`,
     hotel: `
 माफ़ कीजिए, मैंने दो लोगों के लिए समुद्र के नज़ारे वाला कमरा बुक किया था। | māf kījie, maiṃne do logoṃ ke lie samudra ke nazāre vālā kamrā buk kiyā thā.
-शुभ संध्या। क्या मैं आपकी बुकिंग का कन्फ़र्मेशन देख सकता हूँ? | śubh sandhyā. kyā maiṃ āpkī bukiṅg kā kanfarmeśan dekh saktā hūṃ?
+शुभ संध्या। क्या मैं आपकी बुकिंग का कन्फ़र्मेशन देख सकता हूँ? | shubh sandhyā. kyā maiṃ āpkī bukiṅg kā kanfarmeshan dekh saktā hūṃ?
 यह लीजिए। लेकिन मुझे जो कमरा मिला है, वह पार्किंग की तरफ़ है, और एसी भी काम नहीं कर रहा। | yah lījie. lekin mujhe jo kamrā milā hai, vah pārkiṅg kī taraf hai, aur esī bhī kām nahīṃ kar rahā.
 असुविधा के लिए हमें खेद है। मैं अभी देखता हूँ। | asuvidhā ke lie hameṃ khed hai. maiṃ abhī dekhtā hūṃ.
-आज रात सारे कमरे भरे हुए हैं, पर कल सुबह हम आपको आपके बुक किए हुए कमरे में शिफ़्ट कर देंगे। | āj rāt sāre kamre bhare hue haiṃ, par kal subah ham āpko āpke buk kie hue kamre meṃ śifṭ kar deṃge.
-माफ़ी के तौर पर, आपके ठहरने तक नाश्ता मुफ़्त रहेगा। | māfī ke taur par, āpke ṭhaharne tak nāśtā muft rahegā.
+आज रात सारे कमरे भरे हुए हैं, पर कल सुबह हम आपको आपके बुक किए हुए कमरे में शिफ़्ट कर देंगे। | āj rāt sāre kamre bhare hue haiṃ, par kal subah ham āpko āpke buk kie hue kamre meṃ shifṭ kar deṃge.
+माफ़ी के तौर पर, आपके ठहरने तक नाश्ता मुफ़्त रहेगा। | māfī ke taur par, āpke ṭhaharne tak nāshtā muft rahegā.
 ठीक है, लेकिन एसी आज रात ही ठीक करवा दीजिए। | ṭhīk hai, lekin esī āj rāt hī ṭhīk karvā dījie.
-ज़रूर। हमारा टेक्नीशियन दस मिनट में पहुँच जाएगा। | zarūr. hamārā ṭeknīśiyan das minaṭ meṃ pahuṃc jāegā.`,
+ज़रूर। हमारा टेक्नीशियन दस मिनट में पहुँच जाएगा। | zarūr. hamārā ṭeknīshiyan das minaṭ meṃ pahuṃch jāegā.`,
     rapat: `
-चलिए, शुरू करते हैं। इस तिमाही में बिक्री कैसी रही? | calie, śurū karte haiṃ. is timāhī meṃ bikrī kaisī rahī?
-बिक्री दस प्रतिशत बढ़ी है, ख़ासकर ऑनलाइन प्रचार की वजह से। | bikrī das pratiśat baṛhī hai, khāskar ŏnlāin pracār kī vajah se.
-लेकिन शहर के बाहर हमारी बाज़ार हिस्सेदारी उल्टे थोड़ी घटी है। | lekin śahar ke bāhar hamārī bāzār hissedārī ulṭe thoṛī ghaṭī hai.
+चलिए, शुरू करते हैं। इस तिमाही में बिक्री कैसी रही? | chalie, shurū karte haiṃ. is timāhī meṃ bikrī kaisī rahī?
+बिक्री दस प्रतिशत बढ़ी है, ख़ासकर ऑनलाइन प्रचार की वजह से। | bikrī das pratishat baṛhī hai, khāskar ônlāin prachār kī vajah se.
+लेकिन शहर के बाहर हमारी बाज़ार हिस्सेदारी उल्टे थोड़ी घटी है। | lekin shahar ke bāhar hamārī bāzār hissedārī ulṭe thoṛī ghaṭī hai.
 तुम्हारे हिसाब से इसकी वजह क्या है? | tumhāre hisāb se iskī vajah kyā hai?
 प्रतिस्पर्धी मुफ़्त डिलीवरी दे रहे हैं, और हम अभी नहीं देते। | pratispardhī muft ḍilīvarī de rahe haiṃ, aur ham abhī nahīṃ dete.
 तो हमें हिसाब लगाना होगा कि मुफ़्त डिलीवरी हमारे लिए फ़ायदेमंद रहेगी या नहीं। | to hameṃ hisāb lagānā hogā ki muft ḍilīvarī hamāre lie fāydemand rahegī yā nahīṃ.
-मैं शुक्रवार की प्रस्तुति से पहले विश्लेषण तैयार कर दूँगी। | maiṃ śukravār kī prastuti se pahle viśleṣaṇ taiyār kar dūṃgī.
+मैं शुक्रवार की प्रस्तुति से पहले विश्लेषण तैयार कर दूँगी। | maiṃ shukravār kī prastuti se pahle vishleṣaṇ taiyār kar dūṃgī.
 बढ़िया। याद रखना, इस साल हमारा लक्ष्य इस क्षेत्र का नंबर एक ब्रांड बनना है। | baṛhiyā. yād rakhnā, is sāl hamārā lakṣya is kṣetra kā nambar ek brāṇḍ bannā hai.`,
   },
 };

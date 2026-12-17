@@ -50,6 +50,7 @@ export default `
 晚饭 | wǎnfàn | makan malam
 
 # Tempat dan arah
+外 | wài | luar; di luar
 公司 | gōngsī | perusahaan; kantor
 宾馆 | bīnguǎn | hotel
 路 | lù | jalan
@@ -159,6 +160,7 @@ export default `
 黄 | huáng | kuning
 
 # Kegiatan
+词 | cí | kata
 旅游 | lǚyóu | berwisata
 游泳 | yóuyǒng | berenang
 唱歌 | chànggē | bernyanyi

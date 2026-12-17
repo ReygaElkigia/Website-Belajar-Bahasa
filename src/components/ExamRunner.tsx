@@ -1,6 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ReportButton } from "./ReportButton";
+import type { ReportTarget } from "@/lib/reports";
 import { ArrowDown, ArrowUp, Check, Mic, RotateCcw, Square, Timer, Turtle, Volume2, X } from "lucide-react";
 import type { PracticePart, Question } from "@/data/exams/types";
 import { speak } from "@/lib/speech";
@@ -10,9 +12,13 @@ import { CHEER_WRONG, PRAISE, XP } from "@/data/gamify";
 import { Mascot, MascotSays } from "./mascot/Mascot";
 import BidiText from "./BidiText";
 import { countWords, scoreMulti, scoreOrder, scoreTyped, scoreWords } from "@/lib/examScore";
+import { preview } from "@/lib/examBank";
+import { usePathname } from "next/navigation";
 
 interface Props {
   examId: string;
+  /** Nama ujian untuk laporan kesalahan. */
+  examName?: string;
   langSlug: string;
   part: PracticePart;
   tts: string;
@@ -46,7 +52,8 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-export function ExamRunner({ examId, langSlug, part, tts, dir, onExit, timeLimit }: Props) {
+export function ExamRunner({ examId, examName, langSlug, part, tts, dir, onExit, timeLimit }: Props) {
+  const path = usePathname();
   const [i, setI] = useState(0);
   const [answered, setResults] = useState<Result[]>([]);
   const [timedOut, setTimedOut] = useState(false);
@@ -158,6 +165,15 @@ export function ExamRunner({ examId, langSlug, part, tts, dir, onExit, timeLimit
         onResult={record}
         onNext={() => setI((x) => x + 1)}
         last={i + 1 === part.questions.length}
+        report={{
+          kind: "soal",
+          lang: langSlug,
+          ref: `ujian/${examId}/${part.id}/${i + 1}`,
+          where: `${examName ?? "Latihan"} · ${part.title} · Soal ${i + 1}`,
+          href: path,
+          text: preview(q),
+          answer: answerText(q),
+        }}
       />
     </div>
   );
@@ -174,9 +190,20 @@ interface QProps {
   last: boolean;
   /** Teks tombol lanjut, bila berbeda dari bawaan. */
   nextLabel?: string;
+  /** Data untuk tombol "Laporkan kesalahan" setelah soal dijawab. */
+  report?: ReportTarget;
 }
 
-export function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug, nextLabel }: QProps) {
+/** Jawaban kunci dalam bentuk teks, untuk laporan kesalahan. */
+export function answerText(q: Question): string | undefined {
+  if (q.type === "mc") return q.options[q.answer];
+  if (q.type === "multi") return q.answers.map((i) => q.options[i]).join(", ");
+  if (q.type === "gap") return q.gaps.map((g) => g.options[g.answer]).join(" / ");
+  if (q.type === "type") return q.answer;
+  return undefined;
+}
+
+export function QuestionView({ q, tts, dir, result, onResult, onNext, last, langSlug, nextLabel, report }: QProps) {
   const checked = !!result;
   return (
     <div className="exam-q">
@@ -218,6 +245,11 @@ export function QuestionView({ q, tts, dir, result, onResult, onNext, last, lang
           <button type="button" className="btn btn-primary btn-sm" onClick={onNext} autoFocus>
             {nextLabel ?? (last ? "Lihat hasil" : "Soal berikutnya")}
           </button>
+        </div>
+      )}
+      {checked && report && (
+        <div className="report-row">
+          <ReportButton target={report} />
         </div>
       )}
     </div>
