@@ -58,6 +58,10 @@ const listenMatch: Question[] = [
   hear(3, "“塞翁失马”的故事说的是，一位老人丢了一匹马，邻居们都来安慰他，他却说这未必是坏事。没过多久，那匹马竟然带着另一匹好马回来了。这个故事告诉我们，好事和坏事在一定条件下是可以互相转化的。", ["好事和坏事可能互相转化", "老人丢了两匹马", "邻居们都很羡慕老人", "丢了东西一定是好事"], "互相转化 (hùxiāng zhuǎnhuà) = saling berubah menjadi satu sama lain, 在一定条件下 = dalam kondisi tertentu. Pilihan 一定是好事 terlalu mutlak; sang kakek hanya berkata 未必是坏事 (wèibì, belum tentu buruk)."),
   hear(3, "有人说，旅行的意义在于看风景。但我觉得，风景只是旅行的一部分。在陌生的地方，你会遇到不同的人，体验不同的生活方式，也会重新认识自己。旅行真正的收获，往往是路上那些意想不到的经历。", ["说话人认为旅行的收获不只是看风景", "说话人不喜欢看风景", "旅行一定要去陌生的地方", "说话人认为旅行没有意义"], "风景只是旅行的一部分 (yí bùfen) = pemandangan hanya sebagian dari perjalanan; 真正的收获 (shōuhuò) ada pada 意想不到的经历 (pengalaman tak terduga). Ia tidak menolak pemandangan."),
   hear(3, "做事情半途而废的人，往往不是因为能力不够，而是因为一开始就把目标定得太高。目标太遥远，人就容易看不到进步，慢慢失去动力。如果把大目标分成几个小目标，每完成一个都给自己一点儿鼓励，坚持下去就容易多了。", ["把大目标分解更容易坚持", "半途而废是因为能力不够", "目标定得越高越好", "完成目标以后不需要鼓励"], "半途而废 (bàntú ér fèi) = berhenti di tengah jalan. Pola 不是…而是… menolak alasan 能力不够; sarannya 把大目标分成几个小目标 = memecah target besar, sehingga lebih mudah bertahan."),
+  // Tambahan: satu soal per tingkat
+  hear(1, "海豚睡觉的方式很特别。它们不会像人一样完全睡着，而是让大脑的一半休息，另一半保持清醒。过一段时间，两边再交换。这样，海豚在睡觉的时候也能浮到水面上呼吸，还能注意周围有没有危险。", ["海豚睡觉时只有一半大脑在休息", "海豚从来不睡觉", "海豚睡觉时会沉到海底", "海豚只在白天睡觉"], "让大脑的一半休息，另一半保持清醒 (bǎochí qīngxǐng) = separuh otak beristirahat, separuh lagi tetap terjaga. Jadi lumba-lumba tetap tidur, dan justru bisa 浮到水面上呼吸 (naik ke permukaan untuk bernapas)."),
+  hear(2, "我们公司从去年开始，把每周三定为“无会议日”。这一天，除非有特别紧急的情况，任何部门都不安排会议。一开始，有的经理担心沟通会受影响。可是半年下来，大家发现，有了一整天不被打断的时间，很多需要集中精力的工作反而完成得更快了。", ["无会议日让员工能更专心地工作", "公司每天都不开会", "经理们一直反对这个规定", "无会议日以后沟通变得更困难了"], "不被打断的时间 (bú bèi dǎduàn) = waktu tanpa gangguan, sehingga pekerjaan yang butuh 集中精力 (jízhōng jīnglì, konsentrasi) 反而完成得更快. Rapat hanya ditiadakan setiap 周三 (Rabu), dan kekhawatiran manajer hanya 一开始 (di awal)."),
+  hear(3, "很多人以为自己很会倾听。其实，别人说话的时候，我们常常在心里准备自己要说的话，只等对方停下来就马上接过话题。这样的“听”，只是表面上的安静。真正的倾听，是先放下急于表达的冲动，努力弄明白对方想说什么，甚至听出话里没有说出来的感受。", ["真正的倾听首先要理解对方", "大多数人都很会倾听", "倾听时应该马上接过话题", "倾听就是保持安静"], "真正的倾听 (qīngtīng) adalah 放下急于表达的冲动 (menahan dorongan ingin segera bicara) lalu 弄明白对方想说什么 (memahami maksud lawan bicara). Sekadar diam disebut 只是表面上的安静 (hanya tenang di permukaan)."),
 ];
 
 // ---------- 听力 第二部分: 访谈 ----------
@@ -82,6 +86,12 @@ const listenTalk: Question[] = [
     { q: "根据访谈，截止日期前人们为什么效率高？", opts: ["压力暂时压过了焦虑", "那时候人最有创造力", "别人会来帮忙", "任务变简单了"], explain: "截止日期 (jiézhǐ rìqī) = tenggat. 压力暂时压过了焦虑 (yālì zànshí yāguòle jiāolǜ) = tekanan untuk sementara mengalahkan kecemasan." },
     { q: "男的提到“我只写五分钟”，是为了说明什么？", opts: ["降低开始的难度", "写作时间不宜太长", "五分钟足够完成任务", "要严格控制时间"], explain: "降低开始的门槛 (jiàngdī kāishǐ de ménkǎn) = menurunkan ambang untuk mulai; setelah mulai, 往往会继续做下去 (biasanya akan lanjut)." },
     { q: "男的对待拖延是什么态度？", opts: ["应该宽容，逐步改变", "必须严厉地批评自己", "拖延根本无法改变", "拖延对人有好处"], explain: "过度自责反而会加重拖延 = terlalu menyalahkan diri justru memperparah. 循序渐进 (xún xù jiàn jìn) = bertahap; 一蹴而就 (yí cù ér jiù) = selesai sekali jadi, yang menurutnya tidak mungkin." },
+  ]),
+  // Tambahan Dasar: wawancara relawan museum sains
+  ...listen(L_TALK, 1, "男：今天我们的嘉宾是科技馆的志愿讲解员李阿姨。李阿姨，听说您退休以前是一名工程师？女：对，我在电力公司做了三十多年工程师。退休以后，在家待了几个月，总觉得闲得慌。正好科技馆招志愿者，我就报了名。男：您主要给什么人讲解呢？女：来参观的大多是中小学生。孩子们的问题特别多，比如“电是从哪儿来的”“为什么不能用湿手摸插座”。我觉得能用自己的专业知识回答他们的问题，特别有意义。男：做讲解员，您觉得最难的是什么？女：最难的是把复杂的道理讲得简单。我刚开始讲的时候，用了很多专业词语，孩子们听得一头雾水。后来我就多用生活中的例子，还自己做了一些小道具，孩子们一下子就听懂了。", [
+    { q: "女的退休以前做什么工作？", opts: ["工程师", "中学老师", "科技馆馆长", "医生"], explain: "在电力公司做了三十多年工程师 (gōngchéngshī) = lebih dari tiga puluh tahun menjadi insinyur di perusahaan listrik." },
+    { q: "女的为什么去科技馆当志愿者？", opts: ["退休后在家觉得太闲", "想多赚一些钱", "孩子在科技馆工作", "科技馆离家很近"], explain: "闲得慌 (xián de huāng) = merasa terlalu menganggur; 正好科技馆招志愿者 = kebetulan museum sains mencari relawan, jadi ia mendaftar." },
+    { q: "女的觉得讲解时最难的是什么？", opts: ["把复杂的道理讲得简单", "回答不了孩子的问题", "每天要站很长时间", "做道具花钱太多"], explain: "最难的是把复杂的道理讲得简单 = paling sulit menjelaskan hal rumit dengan sederhana. 一头雾水 (yì tóu wùshuǐ) = bingung sama sekali; solusinya 生活中的例子 (contoh sehari-hari) dan 小道具 (alat peraga kecil)." },
   ]),
 ];
 
@@ -112,6 +122,16 @@ const listenText: Question[] = [
     { q: "写报告的例子说明了什么？", opts: ["过分关注细节可能忽视重点", "格式比内容更重要", "写报告要花很长时间", "分析部分最容易写"], explain: "Waktu habis untuk huruf dan format, sedangkan analisis yang penting 草草了事 (cǎocǎo liǎoshì, dikerjakan asal selesai). Ini contoh 因小失大 (yīn xiǎo shī dà) = rugi besar karena hal kecil." },
     { q: "说话人认为高明的做法是什么？", opts: ["先分清主次", "每件事都追求完美", "完全不管细节", "请别人帮忙检查"], explain: "先分清主次 (xiān fēnqīng zhǔcì) = bedakan dulu yang utama dan sampingan; 精益求精 (jīng yì qiú jīng) di bagian penting, 适可而止 (shì kě ér zhǐ) = secukupnya di bagian lain." },
   ]),
+  // Tambahan Dasar: informasi ilmiah populer
+  ...listen(L_TEXT, 1, "每年秋天，很多候鸟都要飞到几千公里以外的南方过冬。它们是怎么找到方向的呢？科学家发现，候鸟会利用太阳和星星的位置来判断方向，有的还能感觉到地球的磁场。不过，第一次迁徙的小鸟经验不足，它们往往会跟着成年的鸟一起飞，在路上慢慢记住沿途的山川、河流。", [
+    { q: "关于候鸟辨别方向，下面哪一项正确？", opts: ["可以利用太阳和星星的位置", "只能靠记住河流", "完全靠运气", "必须由人来带路"], explain: "利用太阳和星星的位置来判断方向 = memakai posisi matahari dan bintang untuk menentukan arah; sebagian juga merasakan 地球的磁场 (dìqiú de cíchǎng, medan magnet bumi)." },
+    { q: "第一次迁徙的小鸟通常怎么做？", opts: ["跟着成年的鸟一起飞", "留在北方过冬", "自己选一条新路线", "等到第二年再飞"], explain: "经验不足 (jīngyàn bùzú) = kurang pengalaman, maka 跟着成年的鸟一起飞 (terbang bersama burung dewasa) sambil mengingat 山川、河流 (gunung dan sungai) di sepanjang jalan." },
+  ]),
+  // Tambahan Mahir: argumen dengan pola 与其…不如…
+  ...listen(L_TEXT, 3, "如今，“走出舒适区”几乎成了一句口号，似乎只有不断挑战自己，人生才有意义。可是，一味地逼自己去做力不能及的事，结果往往是焦虑和挫败。心理学家把人的状态分为三个区域：舒适区、学习区和恐慌区。舒适区让人放松，也让人恢复精力；恐慌区里的任务远远超出能力，人只会手足无措；而真正促使人成长的，是介于两者之间的学习区，也就是那些需要“跳一跳才够得着”的任务。所以，与其盲目地冲出舒适区，不如有意识地一点点扩大它。", [
+    { q: "说话人对“走出舒适区”这个口号是什么看法？", opts: ["不应盲目跟从，而要逐步扩大舒适区", "完全赞同，越早走出越好", "人应该永远留在舒适区", "这个口号和成长无关"], explain: "与其盲目地冲出舒适区，不如有意识地一点点扩大它 = daripada asal keluar dari zona nyaman, lebih baik memperluasnya sedikit demi sedikit. Memaksa diri secara 一味 (yíwèi, melulu) justru membawa 焦虑和挫败 (cemas dan frustrasi)." },
+    { q: "根据录音，“学习区”指的是什么？", opts: ["稍微超出现有能力的任务", "让人完全放松的状态", "远远超出能力的任务", "已经非常熟悉的工作"], explain: "学习区 berada 介于两者之间 (di antara keduanya), yaitu tugas yang 跳一跳才够得着 (harus melompat sedikit baru tergapai), artinya sedikit di atas kemampuan sekarang. Tugas yang 远远超出能力 termasuk 恐慌区 (zona panik)." },
+  ]),
 ];
 
 // ---------- 阅读 第一部分: 找出病句 ----------
@@ -137,6 +157,10 @@ const readSick: Question[] = [
   sick(3, ["他工作认真负责，对学生关怀备至，谁也不能否认他不是一位好老师。", "这次展览展出了上百件珍贵文物，令人大开眼界。", "她提出的方案既节约成本，又切实可行。", "一个人能否成功，在很大程度上取决于他是否肯努力。"], "Negasi berlebihan (否定不当): 不能否认 (tidak bisa menyangkal) + 不是 berarti \"memang bukan guru yang baik\", berlawanan dengan konteks pujian. Benar: 谁也不能否认他是一位好老师。 Kalimat 能否…取决于是否… benar karena kedua sisinya sama-sama dua kemungkinan."),
   sick(3, ["我的同屋来自南方，他的家乡是浙江杭州人。", "这位作家的作品题材广泛，深受读者喜爱。", "面对激烈的市场竞争，公司及时调整了经营策略。", "经过几代人的努力，这片荒山终于变成了茂密的森林。"], "Subjek dan objek tidak cocok (主宾搭配不当): 家乡 (kampung halaman) tidak bisa 是…人 (adalah orang …). Benar: 他的家乡是浙江杭州 atau 他是浙江杭州人。"),
   sick(3, ["不但他会说英语，而且会说法语和德语。", "这家博物馆不但收藏丰富，而且讲解十分专业。", "他说的话虽然不多，却句句切中要害。", "在这次比赛中，主队以三比一战胜了客队。"], "Letak kata hubung: bila kedua klausa bersubjek sama (他), 不但 (búdàn) umumnya diletakkan setelah subjek: 他不但会说英语，而且会说法语和德语。 Bila subjeknya berbeda, 不但 ditaruh sebelum subjek. Bandingkan kalimat museum yang benar."),
+  // Tambahan: satu soal per tingkat
+  sick(1, ["经过一年的努力，他的汉语水平有了很大的改进。", "这条小河清澈见底，连水里游动的小鱼都看得清清楚楚。", "她一边听音乐，一边把房间收拾得整整齐齐。", "这家工厂今年的产量比去年增加了两成。"], "Kolokasi salah: 水平 (shuǐpíng, kemampuan) berpasangan dengan 提高 (tígāo); 改进 (gǎijìn) dipakai untuk 方法、工作、技术. Benar: 他的汉语水平有了很大的提高。 两成 (liǎng chéng) = dua puluh persen."),
+  sick(2, ["通过这次社会实践活动，使我们认识到了团队合作的重要性。", "他虽然年纪不大，却已经是公司的技术骨干了。", "这场雨来得正是时候，大大缓解了当地的旱情。", "对于他的提议，大家都表示赞成。"], "Subjek hilang (成分残缺): adanya 通过… dan 使… sekaligus membuat kalimat tak bersubjek. Hapus salah satu: 这次社会实践活动使我们认识到… atau 通过这次社会实践活动，我们认识到…. 骨干 (gǔgàn) = tenaga inti."),
+  sick(3, ["能否保持良好的心态，是在考试中取得好成绩的重要保证。", "这部小说情节曲折，人物形象鲜明，一出版就成了畅销书。", "尽管困难重重，研究团队仍然如期完成了任务。", "他提出的改革方案，得到了大多数员工的支持。"], "Dua sisi lawan satu sisi (两面对一面): 能否 (bisa atau tidak) memuat dua kemungkinan, sedangkan 重要保证 hanya cocok untuk satu sisi. Benar: 保持良好的心态，是在考试中取得好成绩的重要保证。 Bandingkan 能否…取决于是否… yang benar karena kedua sisinya sama-sama dua kemungkinan."),
 ];
 
 // ---------- 阅读 第二部分: 选词填空 ----------
@@ -264,6 +288,87 @@ const readWord: Question[] = [
     ],
     explain: "即 (jí) = yaitu, menjelaskan istilah 治未病. 所倡导的思想 (suǒ chàngdǎo) = gagasan yang dianjurkan. 然而 (rán'ér) = namun, kontras antara gagasan dan kenyataan. 以致 (yǐzhì) = sehingga (akibat buruk); 以便/以免 menyatakan tujuan. 看似微不足道 (wēi bù zú dào) = tampak sepele, dikontraskan dengan 却是有效方法.",
   }),
+  // Tambahan Dasar
+  gap({
+    task: R_WORD,
+    level: 1,
+    prompt: GAP,
+    text: "近年来，夜跑在年轻人中越来越[0]。下班以后，约上几个朋友沿着河边跑上几公里，既能锻炼身体，又能[1]一天积累的压力。不过，专家提醒，夜跑时最好穿颜色[2]的衣服，并选择灯光充足的路线，[3]发生意外。",
+    gaps: [
+      ["流行", "流传", "流动", "流利"],
+      ["释放", "解放", "开放", "播放"],
+      ["鲜艳", "新鲜", "鲜美", "灿烂"],
+      ["以免", "以便", "以致", "以为"],
+    ],
+    explain: "越来越流行 (liúxíng) = makin populer; 流传 = tersebar turun-temurun (cerita, lagu). 释放压力 (shìfàng yālì) = melepaskan stres; 解放 = membebaskan (bangsa, tenaga kerja). 颜色鲜艳 (xiānyàn) = warna mencolok sehingga mudah terlihat; 新鲜/鲜美 untuk makanan, 灿烂 untuk sinar atau senyum. 以免 (yǐmiǎn) = agar tidak; 以便 = agar (tujuan yang diinginkan), 以致 = sehingga (akibat).",
+  }),
+  gap({
+    task: R_WORD,
+    level: 1,
+    prompt: GAP,
+    text: "在餐厅吃饭时，不少人习惯点一大桌菜，结果常常吃不完，造成了很大的[0]。为此，许多餐厅[1]推出了“小份菜”，顾客花同样的钱，可以多尝几种口味。服务员也会[2]顾客适量点餐，吃不完的还可以打包带走。这种做法既[3]了顾客，又节约了粮食。",
+    gaps: [
+      ["浪费", "消费", "费用", "经费"],
+      ["纷纷", "偏偏", "白白", "时时"],
+      ["提醒", "提高", "提前", "提供"],
+      ["方便", "方法", "顺便", "随便"],
+    ],
+    explain: "造成浪费 (zàochéng làngfèi) = menimbulkan pemborosan; 消费 = konsumsi, 经费 = dana. 纷纷 (fēnfēn) = beramai-ramai, cocok untuk banyak pihak (许多餐厅); 偏偏 = justru (berlawanan harapan), 白白 = sia-sia. 提醒顾客 (tíxǐng) = mengingatkan tamu; 提供 butuh objek barang atau layanan. 方便了顾客 = memudahkan tamu; 顺便/随便 adalah keterangan, bukan kata kerja.",
+  }),
+  // Tambahan Menengah
+  gap({
+    task: R_WORD,
+    level: 2,
+    prompt: GAP,
+    text: "随着网络技术的发展，网上问诊已经成为不少人看病的新[0]。患者足不出户，就能向医生[1]病情，得到用药建议。对于住在偏远地区的人来说，这无疑[2]了看病难的问题。不过，医生也提醒，网上问诊无法完全[3]面对面的检查，病情严重时仍应及时到医院就诊。",
+    gaps: [
+      ["选择", "挑选", "选举", "选拔"],
+      ["描述", "描写", "评价", "报道"],
+      ["缓解", "缓和", "解散", "调解"],
+      ["代替", "交替", "接替", "更换"],
+    ],
+    explain: "新选择 (xuǎnzé) = pilihan baru; 挑选 adalah kata kerja memilih-milih, 选举 = pemilihan umum. 描述病情 (miáoshù bìngqíng) = menggambarkan keluhan; 描写 untuk karya sastra, 报道 untuk berita. 缓解问题 (huǎnjiě) = meringankan masalah; 缓和 dipakai untuk suasana atau hubungan. 代替 (dàitì) = menggantikan; 交替 = bergantian, 接替 = mengambil alih tugas orang lain.",
+  }),
+  gap({
+    task: R_WORD,
+    level: 2,
+    prompt: GAP,
+    text: "一些社区推出了“时间银行”：志愿者为老人提供陪伴、买菜等服务，服务时间会被[0]下来，等到自己将来需要帮助时，就可以用这些时间换取别人的服务。这种做法大大[1]了志愿者的积极性，也让邻里之间的关系更加[2]。[3]，这一模式要想长期运行，还需要可靠的管理制度，确保存进去的时间将来真的能“取”出来。",
+    gaps: [
+      ["记录", "纪律", "纪念", "记忆"],
+      ["调动", "调整", "移动", "变动"],
+      ["融洽", "恰当", "合适", "适当"],
+      ["不过", "况且", "何况", "甚至"],
+    ],
+    explain: "记录下来 (jìlù xiàlai) = dicatat; 纪律 = disiplin, 纪念 = memperingati. 调动积极性 (diàodòng jījíxìng) = membangkitkan semangat; 调整 = menyesuaikan. 关系融洽 (róngqià) = hubungan harmonis; 恰当/合适 = tepat atau cocok, bukan untuk hubungan. 不过 (búguò) = namun, mengantar catatan atau syarat; 况且/何况 menambah alasan yang searah.",
+  }),
+  // Tambahan Mahir
+  gap({
+    task: R_WORD,
+    level: 3,
+    prompt: GAP,
+    text: "有些企业一看到某种产品热销，就[0]地跟风生产，结果市场很快饱和，大量产品积压。相反，那些真正有远见的企业往往[1]，在别人还没注意到的领域提前布局。可见，在激烈的竞争中，[2]只能获得一时的利益，唯有持续创新，才能立于[3]之地。",
+    gaps: [
+      ["盲目", "醒目", "瞩目", "注目"],
+      ["独具慧眼", "视而不见", "熟视无睹", "目瞪口呆"],
+      ["随波逐流", "精益求精", "别出心裁", "独树一帜"],
+      ["不败", "不朽", "不安", "不凡"],
+    ],
+    explain: "盲目 (mángmù) = membabi buta, cocok dengan 跟风 (ikut-ikutan); 醒目/瞩目 = mencolok atau menarik perhatian. 独具慧眼 (dú jù huì yǎn) = punya pandangan tajam, sejalan dengan 有远见 (berwawasan jauh). 随波逐流 (suí bō zhú liú) = ikut arus, merangkum perilaku 跟风; tiga pilihan lain justru bermakna inovatif. 立于不败之地 (lì yú bú bài zhī dì) = berdiri tak terkalahkan, ungkapan tetap.",
+  }),
+  gap({
+    task: R_WORD,
+    level: 3,
+    prompt: GAP,
+    text: "老城区改造[0]涉及居民的切身利益，又关系到城市历史风貌的保护，[1]须慎之又慎。过去，一些地方大拆大建，[2]不少有价值的老建筑毁于一旦。如今，越来越多的城市开始采取“微改造”的方式，在保留原有街巷格局的[3]，逐步改善居民的居住条件。",
+    gaps: [
+      ["既", "即", "则", "乃"],
+      ["故", "然", "却", "虽"],
+      ["致使", "促使", "迫使", "驱使"],
+      ["同时", "时刻", "时代", "期限"],
+    ],
+    explain: "既…又… (jì… yòu…) = baik … maupun …; 即 = yaitu. 故 (gù) = karena itu, gaya tulis; 然/却 menyatakan pertentangan, 虽 = meskipun. 致使 (zhìshǐ) = mengakibatkan (hasil buruk); 促使 untuk dorongan positif, 迫使/驱使 butuh pelaku yang dipaksa bertindak. 在…的同时 (tóngshí) = sambil sekaligus. 毁于一旦 (huǐ yú yídàn) = hancur dalam sekejap.",
+  }),
 ];
 
 // ---------- 阅读 第三部分: 选句填空 (lima rumpang, lima kalimat A–E) ----------
@@ -317,6 +422,9 @@ const SUNK =
 const BORED =
   "在随时随地都能拿起手机的生活里，“无聊”似乎正在消失。排队时刷几条短视频，等车时看几篇新闻，哪怕只有一两分钟的空闲，我们也会本能地把它填满。表面上看，这让生活变得更加充实；可是一些心理学家担心，当我们彻底告别无聊，或许也失去了某些宝贵的东西。\n\n有研究认为，适度的无聊能够激发创造力。当外界没有新鲜的刺激时，大脑并不会真正“停工”，而是转向内部，开始自由地联想、回顾和规划。不少灵感正是在这种看似无所事事的状态中悄然产生的。有人在洗澡时想出了解决难题的办法，有人在散步时突然理清了文章的思路，这些恐怕都并非偶然。\n\n此外，无聊还是一种信号。它提醒我们，眼下的生活可能缺少意义或挑战，从而促使我们去寻找真正感兴趣的事情。如果每次感到无聊都立刻用手机把它打发掉，这个信号就被屏蔽了，我们也就失去了一次反思和改变的机会。\n\n当然，这并不是说无聊越多越好。长期处于无所事事的状态，同样会让人陷入消沉。问题的关键在于，我们是否还愿意给自己留出一点儿空白，让思绪自由地漫游。下一次排队的时候，不妨把手机放进口袋，看看自己的大脑会把你带到哪里。";
 
+const NOISE =
+  "很多人在咖啡馆里，反而比在安静的图书馆里更容易集中注意力。这听起来有些奇怪，但心理学家认为，适度的背景声音确实能帮助人专心。\n\n这类声音被称为“白噪音”，比如雨声、风声、海浪声，或者咖啡馆里模糊的说话声。它们的特点是持续、平稳，没有明显的起伏。在绝对安静的环境里，一声咳嗽、一次关门都会显得格外刺耳，让人一下子分了心；而有了白噪音作为“背景”，这些突然出现的声音就不那么明显了。\n\n不过，白噪音并不是对每个人都有效。有些人一听到声音就无法思考，必须在安静的环境中才能工作。此外，专家提醒，使用白噪音时音量不宜过大，以刚好能听见为宜，而且最好不要整夜开着入睡，以免影响听力和睡眠质量。\n\n可见，白噪音只是一种辅助工具。找到适合自己的环境，比盲目跟风更重要。";
+
 const readText: Question[] = [
   // Dasar: cerita, informasi langsung
   ...read(1, WATCH, [
@@ -338,6 +446,12 @@ const readText: Question[] = [
     { q: "第二段中洗澡和散步的例子是为了说明什么？", opts: ["灵感常在看似无所事事时产生", "洗澡和散步有益健康", "大脑需要完全停止工作", "解决难题主要靠运气"], explain: "Contoh itu mendukung kalimat 灵感正是在这种看似无所事事的状态中悄然产生的 = ilham muncul saat tampak tidak melakukan apa-apa (无所事事 wú suǒ shì shì). Teks justru menyebut otak 并不会真正“停工”." },
     { q: "作者认为无聊作为一种“信号”有什么作用？", opts: ["促使人去寻找真正感兴趣的事", "提醒人该看手机了", "让人陷入消沉", "让生活变得更加充实"], explain: "从而促使我们去寻找真正感兴趣的事情 (cùshǐ… xúnzhǎo) = sehingga mendorong kita mencari hal yang benar-benar menarik. Kalau segera 用手机打发掉, sinyal itu 被屏蔽了 (tertutup)." },
     { q: "作者对无聊的态度是：", opts: ["适度的无聊有益，但并非越多越好", "无聊应该被彻底消除", "无聊越多越好", "无聊和创造力没有关系"], explain: "Paragraf dua: 适度的无聊 (shìdù, secukupnya) bisa memicu kreativitas; paragraf terakhir: 这并不是说无聊越多越好 = bukan berarti makin bosan makin baik." },
+  ]),
+  // Tambahan Menengah: artikel ilmiah populer, alasan dan saran
+  ...read(2, NOISE, [
+    { q: "根据第二段，白噪音为什么能帮助人集中注意力？", opts: ["让突然出现的声音不那么明显", "声音越大越能让人兴奋", "能让人很快睡着", "能完全消除周围的声音"], explain: "有了白噪音作为“背景”，这些突然出现的声音就不那么明显了 = dengan latar white noise, suara mendadak (batuk, pintu ditutup) tidak lagi terlalu terasa. White noise tidak 完全消除 (menghapus sama sekali) suara lain." },
+    { q: "关于使用白噪音，专家提醒什么？", opts: ["音量以刚好能听见为宜", "最好整夜开着睡觉", "音量越大效果越好", "只能在咖啡馆里使用"], explain: "音量不宜过大，以刚好能听见为宜 (yǐ… wéi yí) = volume jangan terlalu besar, cukup asal terdengar; juga 最好不要整夜开着入睡 (sebaiknya tidak dinyalakan semalaman saat tidur)." },
+    { q: "作者对白噪音的看法是：", opts: ["是一种辅助工具，不一定适合每个人", "人人都应该使用白噪音", "白噪音对健康十分有害", "安静的环境对学习没有好处"], explain: "白噪音只是一种辅助工具 (fǔzhù gōngjù) = hanya alat bantu; paragraf ketiga menyebut 并不是对每个人都有效 (tidak efektif untuk semua orang)." },
   ]),
 ];
 
@@ -379,6 +493,9 @@ const BOWL =
 const LIBRARY =
   "在一座小城的图书馆里，有一位姓何的管理员。按照规定，借书逾期要交罚款。何阿姨发现，有个叫阿明的男孩几乎每次还书都要晚好几天，罚款攒下来已经不少了。\n\n一天，阿明又来还书。何阿姨正要开口，却发现这本书被保护得格外好，书页里还夹着一张张写满字的小纸片。她好奇地看了看，原来是阿明抄下来的句子和自己的感想，有的地方还画着图。阿明涨红了脸，低声解释说，家里没有电脑，也买不起书，他每读一本，都要把喜欢的内容抄下来，所以总是来不及按时还。罚款的钱，他一直在用捡废品攒的钱慢慢交。\n\n何阿姨听了，半天没有说话。第二天，她向馆长提了一个建议：为家庭困难的孩子设立“慢读卡”，借书期限延长一倍，并在阅览室里放上免费的笔记本。馆长起初有些犹豫，担心规定一改就乱了套。何阿姨说：“规定是为了让更多的人读书，而不是把想读书的人挡在门外。”馆长被说服了。\n\n“慢读卡”推出以后，来图书馆的孩子明显多了起来。许多年后，一位年轻的作家回到这座小城，把自己的第一本书送给了图书馆。扉页上写着：“送给何阿姨，是您让我相信，读书这条路永远向我敞开。”这位作家，正是当年的阿明。";
 
+const BUS =
+  "老马是一名公交车司机，每天早上开第一班车。车开到学校附近的一个站时，他总会多等半分钟，因为有一个背着书包的女孩常常一路小跑着赶过来。\n\n时间长了，车上有乘客不高兴了：“师傅，你这样等来等去，我们上班迟到了怎么办？”老马笑笑说：“就半分钟，孩子上学不容易。”有一次，女孩上车时气喘吁吁，手里还拿着一个没吃完的馒头。老马忍不住问她为什么总是这么晚。女孩低着头说，妈妈生病在家，她每天早上要先给妈妈做好饭，看着她吃完药，才能出门。\n\n这件事很快在常坐这班车的乘客中传开了。从那以后，再也没有人抱怨。到了那个车站，如果女孩还没来，大家甚至会主动提醒老马：“再等等，那个小姑娘还没到。”有位阿姨每天还会多带一个鸡蛋，悄悄塞给女孩。\n\n三年过去了，女孩考上了外地的大学。最后一次坐这班车时，她上车后没有马上坐下，而是向车上的人深深地鞠了一躬，然后把一张贺卡交给老马。贺卡上写着：“谢谢您每天多等的半分钟，也谢谢车上每一位叔叔阿姨。是你们让我知道，这个世界上有很多温暖。”老马把贺卡放在驾驶座旁边，一直舍不得拿下来。";
+
 const writeSum: Question[] = [
   // Dasar: cerita pendek dengan alur sederhana
   summary(1, UMBRELLA, 160, 130, 210, 15, "Kejadian utama tercakup: payung gratis, ditertawakan teman, payung justru bertambah, usaha makin laris.",
@@ -394,6 +511,9 @@ const writeSum: Question[] = [
   summary(2, PHONE, 200, 160, 250, 18, "Kejadian utama tercakup: ponsel pintar untuk nenek, kesulitan dan ketidaksabaran, teringat kesabaran nenek dulu, cara baru, nenek berhasil.",
     "教奶奶用手机\n小张是程序员，工作很忙，很少回老家。春节时，他给七十多岁的奶奶买了一部智能手机，想教她视频聊天。可是奶奶眼睛不好，学了就忘，小张着急得说话声音也大了，奶奶很失落。小张想起小时候奶奶耐心地教他用筷子、系鞋带，从来没发过脾气，心里很难过。于是他换了方法：把字调大，把步骤画在纸上，每天陪奶奶练习，还经常表扬她。假期结束时，奶奶学会了打视频电话。小张回城后接到奶奶的视频电话，感动得红了眼眶。",
     "Bagian kilas balik (想起小时候) wajib masuk karena menjadi alasan perubahan sikap. 失落 (shīluò) = kecewa/kehilangan semangat; 于是 (yúshì) = maka; 红了眼眶 (hóngle yǎnkuàng) = matanya memerah karena haru."),
+  summary(2, BUS, 200, 160, 250, 18, "Kejadian utama tercakup: sopir menunggu setengah menit, penumpang mengeluh, alasan si gadis terlambat, penumpang berbalik mendukung, kartu ucapan terima kasih.",
+    "多等半分钟\n公交车司机老马每天开早班车，到学校附近的车站时，总会多等半分钟，因为有个女孩常常跑着赶车。有乘客抱怨，担心自己上班迟到。后来老马才知道，女孩的妈妈生病了，她每天早上要先照顾好妈妈才能出门。这件事传开以后，乘客们不再抱怨，反而主动提醒老马等她，还有一位阿姨天天给她带鸡蛋。三年后，女孩考上了大学，最后一次坐车时向大家鞠躬，并送给老马一张贺卡，感谢大家给她的温暖。",
+    "Alasan si gadis terlambat adalah titik balik cerita, jadi wajib masuk. 抱怨 (bàoyuàn) = mengeluh; 主动 (zhǔdòng) = atas kemauan sendiri; 鞠躬 (jūgōng) = membungkuk memberi hormat. Dialog penumpang cukup diringkas menjadi kalimat tidak langsung."),
   // Mahir: tokoh, pesan tersirat, kalimat kunci
   summary(3, BOWL, 240, 200, 300, 20, "Kejadian utama tercakup: kebingungan murid, mangkuk retak yang dihias garis emas, nasihat tentang 意外, perubahan murid dan penghargaannya.",
     "有裂纹的碗\n陈师傅是镇上有名的陶艺师，他做的茶碗很朴素，却非常受欢迎。徒弟小吴学了三年，做的碗比师傅的更规整光滑，可客人还是更喜欢师傅的作品，他很不明白。一次，窑里烧出了一只有裂纹的碗，小吴想扔掉，师傅却用金色的漆把裂纹描成了一条金线，后来这只碗被客人高价买走了。师傅告诉小吴，他的碗挑不出毛病，但也让人记不住；做陶总会有意外，好的手艺人要学会和意外相处。从此，小吴不再一味追求完美，而是注意泥的特点，保留自然的痕迹。一年后，他的作品在展览上获奖，评委说它不完美却很有生命力。",

@@ -62,6 +62,14 @@ const listenTf: Question[] = [
   tf(L_TF, 3, { audio: "火车八点开，现在已经七点五十了，我们快走吧。", prompt: "Pernyataan: ★ 火车已经开了。", ok: false, explain: "已经七点五十 (yǐjīng qī diǎn wǔshí) = sudah pukul 7.50; kereta baru berangkat pukul 8, jadi belum berangkat." }),
   tf(L_TF, 3, { audio: "我姐姐比我大三岁，她今年二十岁。", prompt: "Pernyataan: ★ 他今年十七岁。", ok: true, explain: "比我大三岁 (bǐ wǒ dà sān suì) = tiga tahun lebih tua dari saya. 20 − 3 = 17." }),
   tf(L_TF, 3, { audio: "医生说我没什么问题，吃点儿药，休息两天就好了。", prompt: "Pernyataan: ★ 他要在医院住很长时间。", ok: false, explain: "没什么问题 (méi shénme wèntí) = tidak ada masalah berarti; cukup minum obat (药 yào) dan istirahat dua hari." }),
+  // Tambahan
+  tf(L_TF, 1, { audio: "我的手机是黑色的。", prompt: `Gambar: sebuah ponsel berwarna putih di atas meja. ${SEE}`, ok: false, explain: "黑色 (hēisè) = hitam, sedangkan ponsel di gambar putih (白色 báisè)." }),
+  tf(L_TF, 1, { audio: "小狗在门旁边睡觉。", prompt: `Gambar: seekor anjing kecil tidur di samping pintu. ${SEE}`, ok: true, explain: "门旁边 (mén pángbiān) = di samping pintu; 睡觉 (shuìjiào) = tidur." }),
+  tf(L_TF, 2, { audio: "他们正在机场等飞机。", prompt: `Gambar: beberapa orang menunggu di halte bus. ${SEE}`, ok: false, explain: "机场 (jīchǎng) = bandara. Di gambar mereka menunggu bus (公共汽车 gōnggòng qìchē)." }),
+  tf(L_TF, 2, { audio: "我们坐船去旅游吧。", prompt: `Gambar: sebuah kapal penuh wisatawan berlayar di sungai. ${SEE}`, ok: true, explain: "坐船 (zuò chuán) = naik kapal; 旅游 (lǚyóu) = berwisata." }),
+  tf(L_TF, 2, { audio: "医生让我多喝水，多休息。", prompt: `Gambar: seorang dokter berbicara dengan pasien sambil menunjuk segelas air. ${SEE}`, ok: true, explain: "让 (ràng) = menyuruh; 多喝水 = banyak minum air; 多休息 (duō xiūxi) = banyak istirahat." }),
+  tf(L_TF, 3, { audio: "我已经在这家公司工作五年了，明年想去北京学习。", prompt: "Pernyataan: ★ 他现在在北京学习。", ok: false, explain: "Sekarang ia masih bekerja di perusahaan itu; 明年想去 (míngnián xiǎng qù) = tahun depan baru ingin pergi belajar ke Beijing." }),
+  tf(L_TF, 3, { audio: "这件衣服两百块，那件比这件便宜五十块。", prompt: "Pernyataan: ★ 那件衣服一百五十块。", ok: true, explain: "便宜五十块 (piányi wǔshí kuài) = 50 yuan lebih murah. 200 − 50 = 150." }),
 ];
 
 // ---------- 听力 第二部分: 看图选择 ----------
@@ -79,6 +87,14 @@ const listenPic: Question[] = [
   mc({ task: L_PIC, level: 3, audio: "女：你哥哥是哪个？男：穿白衣服、正在打篮球的那个。", prompt: PICK, opts: ["Laki-laki berbaju putih sedang main basket", "Laki-laki berbaju hitam sedang main basket", "Laki-laki berbaju putih sedang main sepak bola"], explain: "穿白衣服 (chuān bái yīfu) = berbaju putih; 打篮球 (dǎ lánqiú) = main basket." }),
   mc({ task: L_PIC, level: 3, audio: "男：请问，火车站怎么走？女：往前走，火车站就在医院右边。", prompt: PICK, opts: ["Stasiun kereta di sebelah kanan rumah sakit", "Stasiun kereta di sebelah kiri rumah sakit", "Bandara di sebelah kanan rumah sakit"], explain: "火车站 (huǒchēzhàn) = stasiun kereta; 右边 (yòubian) = sebelah kanan, kiri adalah 左边 (zuǒbian)." }),
   mc({ task: L_PIC, level: 3, audio: "女：现在几点了？男：六点十分。电影七点开始，还有时间。", prompt: PICK, opts: ["Jam menunjukkan pukul 6.10", "Jam menunjukkan pukul 7.00", "Jam menunjukkan pukul 10.06"], explain: "六点十分 (liù diǎn shí fēn) = 6.10, waktu sekarang. Pukul 7 adalah jam film dimulai." }),
+  // Tambahan
+  mc({ task: L_PIC, level: 1, audio: "男：你在做什么呢？女：我在准备晚饭。", prompt: PICK, opts: ["Perempuan memasak di dapur", "Perempuan makan di restoran", "Perempuan berbelanja di pasar"], explain: "准备晚饭 (zhǔnbèi wǎnfàn) = menyiapkan makan malam." }),
+  mc({ task: L_PIC, level: 1, audio: "女：你的眼睛怎么红了？男：我昨天晚上没睡觉。", prompt: PICK, opts: ["Laki-laki bermata merah dan tampak lelah", "Laki-laki tertawa sambil makan", "Laki-laki sedang berenang"], explain: "眼睛红了 (yǎnjing hóng le) = matanya merah, karena 没睡觉 (méi shuìjiào) = tidak tidur." }),
+  mc({ task: L_PIC, level: 2, audio: "男：这是你的猫吗？女：是，它最喜欢吃鱼。", prompt: PICK, opts: ["Seekor kucing sedang makan ikan", "Seekor kucing sedang minum susu", "Seekor anjing sedang makan ikan"], explain: "猫 (māo) = kucing; 吃鱼 (chī yú) = makan ikan." }),
+  mc({ task: L_PIC, level: 2, audio: "女：你们想喝点儿什么？男：两杯咖啡，谢谢。", prompt: PICK, opts: ["Pelayan mencatat pesanan dua kopi", "Dua orang minum teh di rumah", "Seorang laki-laki membeli dua tiket"], explain: "两杯咖啡 (liǎng bēi kāfēi) = dua cangkir kopi, dipesan kepada pelayan." }),
+  mc({ task: L_PIC, level: 2, audio: "男：你明天怎么去公司？女：我家离公司很近，走路去。", prompt: PICK, opts: ["Perempuan berjalan kaki ke kantor", "Perempuan naik bus ke kantor", "Perempuan naik taksi ke kantor"], explain: "离公司很近 (lí gōngsī hěn jìn) = dekat dari kantor; 走路 (zǒulù) = berjalan kaki." }),
+  mc({ task: L_PIC, level: 3, audio: "女：我们的票是几号的？男：十月二号，下午三点的火车。", prompt: PICK, opts: ["Tiket kereta 2 Oktober pukul 15.00", "Tiket kereta 10 Februari pukul 15.00", "Tiket pesawat 2 Oktober pukul 15.00"], explain: "十月二号 (shí yuè èr hào) = 2 Oktober; 下午三点 = pukul 15.00; 火车 (huǒchē) = kereta, bukan pesawat." }),
+  mc({ task: L_PIC, level: 3, audio: "男：外面天气怎么样？女：雪已经不下了，可是还是很冷。", prompt: PICK, opts: ["Salju sudah berhenti, orang berjalan dengan jaket tebal", "Salju turun lebat, orang berlindung di bawah atap", "Matahari terik, orang memakai kaus"], explain: "雪已经不下了 (xuě yǐjīng bú xià le) = salju sudah berhenti; 还是很冷 = tetap sangat dingin." }),
 ];
 
 // ---------- 听力 第三、四部分: 对话理解 ----------
@@ -103,6 +119,13 @@ const listenDlg: Question[] = [
     { q: "女的在中国旅游了多长时间？", opts: ["两个星期", "两个月", "两天"], explain: "两个星期 (liǎng ge xīngqī) = dua minggu." },
     { q: "女的觉得北京怎么样？", opts: ["人很多，但是她很喜欢", "人不多，非常好玩", "太远了，她不想去"], explain: "虽然人很多，但是我非常喜欢 = walaupun ramai (人很多), ia sangat suka. Pola 虽然…但是 (suīrán… dànshì) = walaupun … tetapi." },
   ]),
+  // Tambahan
+  mc({ task: L_DLG, level: 1, audio: "男：您姓什么？女：我姓王，叫王小雪。", prompt: "女的姓什么？", opts: ["王", "李", "张"], explain: "我姓王 (wǒ xìng Wáng) = marga saya Wang." }),
+  mc({ task: L_DLG, level: 2, audio: "女：你为什么每天都坐公共汽车？男：因为公司离我家太远了，坐出租车太贵。", prompt: "男的为什么不坐出租车？", opts: ["太贵了", "太慢了", "公司很近"], explain: "坐出租车太贵 (tài guì) = naik taksi terlalu mahal. Kantornya justru 太远了 (terlalu jauh)." }),
+  ...dlg(3, "女：喂，你们到机场了吗？男：还没有，路上车太多了。女：飞机四点半到，现在已经三点五十了。男：没问题，还有四十分钟，我们就快到了。", [
+    { q: "飞机几点到？", opts: ["四点半", "三点五十", "四点十分"], explain: "飞机四点半到 (fēijī sì diǎn bàn dào) = pesawat tiba pukul 4.30. Pukul 3.50 adalah waktu sekarang." },
+    { q: "男的现在最可能在哪儿？", opts: ["去机场的路上", "飞机上", "火车站"], explain: "还没有 (hái méiyǒu) = belum sampai, dan 路上车太多了 = di jalan banyak mobil. Jadi ia sedang dalam perjalanan ke bandara." },
+  ]),
 ];
 
 // ---------- 阅读 第一部分: 看图选择 ----------
@@ -122,6 +145,14 @@ const readPic: Question[] = [
   mc({ task: R_PIC, level: 3, prompt: `Gambar: seorang anak laki-laki berdiri di samping ayahnya; anak itu lebih tinggi daripada ayahnya. ${SENT}`, opts: ["儿子比爸爸高。", "爸爸比儿子高。", "儿子没有爸爸高。"], explain: "A 比 B 高 (bǐ… gāo) = A lebih tinggi dari B. 儿子没有爸爸高 = anak tidak setinggi ayah." }),
   mc({ task: R_PIC, level: 3, prompt: `Gambar: salju turun; seorang perempuan berjalan dengan baju tebal berwarna merah. ${SENT}`, opts: ["下雪了，她穿着红色的衣服。", "下雨了，她穿着红色的衣服。", "下雪了，她穿着白色的衣服。"], explain: "下雪 (xià xuě) = turun salju, bukan hujan (下雨); 穿着 (chuānzhe) = sedang memakai." }),
   mc({ task: R_PIC, level: 3, prompt: `Gambar: di toko tertulis "西瓜 ¥3 / 个"; seorang laki-laki membayar dan membawa pulang dua semangka. ${SENT}`, opts: ["西瓜三块钱一个，他买了两个。", "西瓜两块钱一个，他买了三个。", "西瓜三块钱一个，他卖了两个。"], explain: "买 (mǎi, nada 3) = membeli; 卖 (mài, nada 4) = menjual. Harga 3 yuan per buah, ia membeli dua." }),
+  // Tambahan
+  mc({ task: R_PIC, level: 1, prompt: `Gambar: seorang perempuan bernyanyi di atas panggung. ${SENT}`, opts: ["她在唱歌。", "她在跳舞。", "她在跑步。"], explain: "唱歌 (chàng gē) = bernyanyi. 跳舞 = menari; 跑步 = berlari." }),
+  mc({ task: R_PIC, level: 1, prompt: `Gambar: seorang anak minum segelas susu. ${SENT}`, opts: ["孩子在喝牛奶。", "孩子在喝咖啡。", "孩子在吃鸡蛋。"], explain: "喝牛奶 (hē niúnǎi) = minum susu." }),
+  mc({ task: R_PIC, level: 2, prompt: `Gambar: guru berdiri di depan kelas, seorang murid berdiri dan menjawab pertanyaannya. ${SENT}`, opts: ["学生在回答老师的问题。", "老师在送学生回家。", "学生们在外面玩。"], explain: "回答问题 (huídá wèntí) = menjawab pertanyaan." }),
+  mc({ task: R_PIC, level: 2, prompt: `Gambar: kue bertuliskan "生日快乐", seorang anak meniup lilin. ${SENT}`, opts: ["今天是孩子的生日。", "今天孩子要考试。", "今天孩子生病了。"], explain: "生日快乐 = selamat ulang tahun, jadi hari ini 生日 (shēngrì) si anak." }),
+  mc({ task: R_PIC, level: 2, prompt: `Gambar: seorang perempuan berdiri di halte bus sambil melihat jam tangannya. ${SENT}`, opts: ["她在等公共汽车。", "她在开出租车。", "她在卖手表。"], explain: "等 (děng) = menunggu; 公共汽车 (gōnggòng qìchē) = bus." }),
+  mc({ task: R_PIC, level: 3, prompt: `Gambar: papan di stasiun menulis kereta ke Beijing berangkat 9.15; jam stasiun menunjukkan 9.05. ${SENT}`, opts: ["火车还有十分钟就要开了。", "火车已经开了十分钟了。", "火车还有十五分钟就要开了。"], explain: "Dari 9.05 ke 9.15 masih 10 menit: 还有十分钟 (hái yǒu shí fēnzhōng). 就要…了 = akan segera." }),
+  mc({ task: R_PIC, level: 3, prompt: `Gambar: daftar menu "面条 ¥15, 羊肉 ¥40"; seorang laki-laki sedang makan semangkuk mi. ${SENT}`, opts: ["他吃的是十五块钱的面条。", "他吃的是四十块钱的羊肉。", "他吃的是五十块钱的面条。"], explain: "面条 (miàntiáo) = mi, harganya 十五块 (15 yuan). 羊肉 40 yuan tidak dimakannya." }),
 ];
 
 // ---------- 阅读 第二部分: 选词填空 ----------
@@ -139,6 +170,14 @@ const readGap: Question[] = [
   mc({ task: R_GAP, level: 3, prompt: "她唱歌唱（　）非常好。", opts: ["得", "的", "着", "过"], explain: "得 (de) menghubungkan kata kerja dengan penilaian: 唱得非常好 = bernyanyi dengan sangat bagus." }),
   mc({ task: R_GAP, level: 3, prompt: "门开（　）呢，请进吧。", opts: ["着", "得", "过", "完"], explain: "着 (zhe) = keadaan yang sedang bertahan: 门开着 = pintunya (sedang) terbuka." }),
   mc({ task: R_GAP, level: 3, prompt: "我家（　）公司很远，每天要坐一个小时公共汽车。", opts: ["离", "从", "往", "对"], explain: "A 离 (lí) B 很远 = A jauh dari B. 从 (dari) dan 往 (ke arah) menunjukkan arah gerak, 对 (terhadap) tidak dipakai untuk jarak." }),
+  // Tambahan
+  mc({ task: R_GAP, level: 1, prompt: "我住在宾馆三零五（　）。", opts: ["房间", "时间", "公司", "教室"], explain: "宾馆 (bīnguǎn) = hotel, jadi 305 adalah nomor 房间 (fángjiān) = kamar." }),
+  mc({ task: R_GAP, level: 1, prompt: "请等（　），他正在打电话。", opts: ["一下", "一起", "已经", "非常"], explain: "等一下 (děng yíxià) = tunggu sebentar." }),
+  mc({ task: R_GAP, level: 2, prompt: "这个（　）太难了，我不会回答。", opts: ["问题", "意思", "颜色", "房间"], explain: "回答 (huídá) = menjawab, yang dijawab adalah 问题 (wèntí) = pertanyaan." }),
+  mc({ task: R_GAP, level: 2, prompt: "外面太冷了，你（　）出去了。", opts: ["别", "再", "就", "也"], explain: "别…了 (bié… le) = jangan …; karena di luar terlalu dingin." }),
+  mc({ task: R_GAP, level: 2, prompt: "他每天早上都要（　）一个小时。", opts: ["跑步", "手表", "鸡蛋", "报纸"], explain: "Setelah 要 perlu kata kerja: 跑步 (pǎobù) = lari. Pilihan lain kata benda." }),
+  mc({ task: R_GAP, level: 3, prompt: "虽然汉语很难，（　）我非常喜欢学。", opts: ["但是", "因为", "所以", "可以"], explain: "Pasangan 虽然…但是 (suīrán… dànshì) = walaupun … tetapi." }),
+  mc({ task: R_GAP, level: 3, prompt: "姐姐已经工作了，她（　）我大五岁。", opts: ["比", "离", "给", "从"], explain: "A 比 B 大五岁 (bǐ… dà wǔ suì) = A lima tahun lebih tua dari B." }),
 ];
 
 // ---------- 阅读 第三部分: 判断对错 ----------
@@ -158,6 +197,14 @@ const readTf: Question[] = [
   tf(R_TF, 3, { passage: "小王，你的电脑我已经帮你看了，没什么大问题，明天上午就好了。\n★ 小王的电脑现在还没好。", prompt: STMT, ok: true, explain: "明天上午就好了 (míngtiān shàngwǔ jiù hǎo le) = besok pagi baru beres, berarti sekarang belum selesai diperbaiki." }),
   tf(R_TF, 3, { passage: "虽然这家饭店的菜有点儿贵，但是非常好吃，所以每天来吃饭的人都很多。\n★ 这家饭店的菜很便宜。", prompt: STMT, ok: false, explain: "有点儿贵 (yǒudiǎnr guì) = agak mahal, lawan dari 便宜 (piányi) murah." }),
   tf(R_TF, 3, { passage: "教室里有二十个学生，男学生比女学生多四个。\n★ 教室里有八个女学生。", prompt: STMT, ok: true, explain: "多四个 (duō sì ge) = lebih banyak empat. 12 laki-laki + 8 perempuan = 20, selisihnya 4." }),
+  // Tambahan
+  tf(R_TF, 1, { passage: "我妹妹很喜欢唱歌，她唱得很好。\n★ 妹妹唱歌唱得不好。", prompt: STMT, ok: false, explain: "唱得很好 (chàng de hěn hǎo) = bernyanyi dengan bagus." }),
+  tf(R_TF, 1, { passage: "今天是我的生日，妈妈给我买了一个新手机。\n★ 他的新手机是妈妈买的。", prompt: STMT, ok: true, explain: "妈妈给我买了 (gěi wǒ mǎi le) = ibu membelikan saya." }),
+  tf(R_TF, 2, { passage: "我每天坐公共汽车上班，路上要四十分钟。\n★ 他每天走路上班。", prompt: STMT, ok: false, explain: "坐公共汽车 (zuò gōnggòng qìchē) = naik bus, bukan berjalan kaki (走路)." }),
+  tf(R_TF, 2, { passage: "我丈夫是服务员，他每天晚上十一点回家。\n★ 她丈夫回家很晚。", prompt: STMT, ok: true, explain: "晚上十一点 (wǎnshang shíyī diǎn) = pukul 11 malam, berarti pulangnya larut." }),
+  tf(R_TF, 2, { passage: "鱼已经卖完了，你明天再来吧。\n★ 今天还可以买到鱼。", prompt: STMT, ok: false, explain: "卖完了 (màiwán le) = sudah habis terjual; harus datang lagi besok (明天再来)." }),
+  tf(R_TF, 3, { passage: "我们班有三十个学生，今天有五个没来，他们去旅游了。\n★ 今天有二十五个学生来上课。", prompt: STMT, ok: true, explain: "30 − 5 = 25. 五个没来 (wǔ ge méi lái) = lima orang tidak datang." }),
+  tf(R_TF, 3, { passage: "哥哥游泳游得很快，可是他跑步没有我快。\n★ 哥哥跑步比他快。", prompt: STMT, ok: false, explain: "A 没有 B 快 (méiyǒu… kuài) = A tidak secepat B. Jadi dalam berlari, kakaknya lebih lambat." }),
 ];
 
 // ---------- 阅读 第四部分: 句子匹配 ----------
@@ -177,6 +224,14 @@ const readMatch: Question[] = [
   mc({ task: R_MATCH, level: 3, passage: "你知道这个字是什么意思吗？", prompt: REPLY, opts: ["对不起，我也不懂。", "这个字很好看。", "我知道他的名字。", "这是我写的。"], explain: "什么意思 (shénme yìsi) = apa artinya; 不懂 (bù dǒng) = tidak paham, jawaban yang nyambung." }),
   mc({ task: R_MATCH, level: 3, passage: "外面下雪了，别出去了。", prompt: REPLY, opts: ["没关系，我穿了很多衣服。", "雪是白色的。", "我昨天去旅游了。", "我也希望明天下雨。"], explain: "别出去 (bié chūqu) = jangan keluar; jawaban 没关系 + alasan (sudah berpakaian tebal) menanggapi larangan itu." }),
   mc({ task: R_MATCH, level: 3, passage: "小李怎么还没来？", prompt: REPLY, opts: ["他生病了，今天不来了。", "他是我同学。", "他二十五岁。", "他比我高。"], explain: "怎么还没来 (zěnme hái méi lái) = kenapa belum datang; dijawab alasan: 生病了 (sakit)." }),
+  // Tambahan
+  mc({ task: R_MATCH, level: 1, passage: "你好，我叫张欢，很高兴认识你！", prompt: REPLY, opts: ["我也很高兴认识你。", "不客气。", "对不起，我不知道。", "我们走吧。"], explain: "很高兴认识你 (hěn gāoxìng rènshi nǐ) dijawab 我也很高兴认识你 = saya juga senang berkenalan." }),
+  mc({ task: R_MATCH, level: 1, passage: "您要喝咖啡吗？", prompt: REPLY, opts: ["不了，谢谢，我喝茶。", "我不会游泳。", "他在公司。", "是黑色的。"], explain: "Tawaran 要…吗 dijawab menerima atau menolak: 不了，谢谢 = tidak, terima kasih." }),
+  mc({ task: R_MATCH, level: 2, passage: "你今天为什么这么累？", prompt: REPLY, opts: ["我昨天晚上工作到两点。", "我很喜欢这件衣服。", "这是我的妻子。", "火车站在前面。"], explain: "为什么这么累 (wèi shénme zhème lèi) = kenapa lelah sekali; alasannya bekerja sampai pukul dua malam." }),
+  mc({ task: R_MATCH, level: 2, passage: "这件衣服我穿怎么样？", prompt: REPLY, opts: ["很漂亮，颜色也很好。", "我不想去商店。", "衣服在门旁边。", "我是昨天来的。"], explain: "…怎么样 (zěnmeyàng) = bagaimana; minta pendapat, dijawab 很漂亮 (sangat cantik)." }),
+  mc({ task: R_MATCH, level: 2, passage: "请问，三零一教室在哪儿？", prompt: REPLY, opts: ["往前走，左边第一个就是。", "我是三年级的学生。", "上午有课。", "教室很大。"], explain: "在哪儿 (zài nǎr) = di mana, dijawab arah: 往前走 (jalan terus), 左边第一个 (pertama di kiri)." }),
+  mc({ task: R_MATCH, level: 3, passage: "明天要考试了，你准备得怎么样了？", prompt: REPLY, opts: ["还可以，书我已经看完了。", "考试的题都很长。", "我明天不上班。", "他准备去旅游。"], explain: "准备得怎么样 (zhǔnbèi de zěnmeyàng) = persiapannya bagaimana; dijawab 还可以 (lumayan) dengan alasan. Pilihan lain menyebut 考试/准备 tetapi tidak menjawab." }),
+  mc({ task: R_MATCH, level: 3, passage: "我们等你一个小时了，你去哪儿了？", prompt: REPLY, opts: ["对不起，路上车太多了。", "我希望你们一起去。", "没关系，不客气。", "我一个小时以后去。"], explain: "Orang yang membuat menunggu sebaiknya minta maaf dan memberi alasan: 对不起，路上车太多了 = maaf, jalanan macet." }),
 ];
 
 export const hsk2Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {

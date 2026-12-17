@@ -54,6 +54,10 @@ const listenShort: Question[] = [
   mc({ task: L_SHORT, level: 3, audio: "男：这家餐厅网上评价这么高，菜一定很好吃吧？女：那可未必，网上的评价有不少是商家花钱请人写的。", prompt: "女的是什么意思？", opts: ["评价高不一定好吃", "这家的菜很好吃", "她经常在网上写评价", "这家餐厅很便宜"], explain: "未必 (wèibì) = belum tentu; banyak ulasan ditulis orang bayaran (花钱请人写的), jadi nilai tinggi belum tentu berarti enak." }),
   mc({ task: L_SHORT, level: 3, audio: "女：你一个人带两个孩子，还要上班，太辛苦了吧？男：辛苦是辛苦，可是看着他们一天天长大，再累也值得。", prompt: "男的是什么态度？", opts: ["觉得很值得", "想辞职", "非常后悔", "希望有人帮忙"], explain: "Pola A是A，可是… = memang A, tetapi …; 再累也值得 (zài lèi yě zhíde) = selelah apa pun tetap sepadan." }),
   mc({ task: L_SHORT, level: 3, audio: "男：这么简单的问题你都答不上来，何况更难的呢？女：我不是不会，是太紧张了，一下子想不起来。", prompt: "女的为什么没回答出来？", opts: ["太紧张了", "问题太难", "没听清问题", "她没复习"], explain: "何况 (hékuàng) = apalagi (dipakai si laki-laki). Si perempuan menjawab 不是不会，是太紧张了 = bukan tidak bisa, melainkan terlalu gugup, sehingga 一下子想不起来 = seketika tidak ingat." }),
+  // Tambahan
+  mc({ task: L_SHORT, level: 1, audio: "女：你的护照办好了吗？男：还没有，工作人员说我的材料不全，让我下周再补一张照片。", prompt: "男的护照为什么还没办好？", opts: ["材料不全", "工作人员不在", "他没时间去", "照片拍得不好"], explain: "材料不全 (cáiliào bù quán) = dokumennya belum lengkap, sehingga ia harus 补一张照片 (bǔ yì zhāng zhàopiàn) = melengkapi satu foto minggu depan." }),
+  mc({ task: L_SHORT, level: 2, audio: "男：这次体检结果怎么样？女：别的都正常，就是血压有点儿高，医生让我少吃盐，多锻炼。", prompt: "医生建议女的怎么做？", opts: ["少吃盐", "多休息", "马上住院", "按时吃药"], explain: "血压有点儿高 (xuèyā yǒudiǎnr gāo) = tekanan darah agak tinggi, maka dokter menyuruh 少吃盐 (shǎo chī yán) = kurangi garam dan 多锻炼 (duō duànliàn) = banyak berolahraga." }),
+  mc({ task: L_SHORT, level: 3, audio: "女：听说你们小组的项目得了一等奖，真了不起！男：哪里哪里，这主要是大家的功劳，我不过是做了一些协调工作。", prompt: "男的是什么意思？", opts: ["成绩属于整个小组", "项目是他一个人完成的", "他对结果不满意", "项目还没有完成"], explain: "哪里哪里 (nǎli nǎli) = ungkapan rendah hati; 大家的功劳 (dàjiā de gōngláo) = jasa semua orang; 不过是 (búguò shì) = hanya, ia cuma mengoordinasi (协调 xiétiáo)." }),
 ];
 
 // ---------- 听力 第二部分: 对话理解 (长) ----------
@@ -92,6 +96,16 @@ const listenLong: Question[] = [
   ...listen(L_LONG, 3, "男：这次去上海出差，我们坐高铁还是坐飞机？女：坐高铁吧，虽然时间长一点儿，可是飞机经常晚点。男：何况高铁站离公司近，算下来也差不了多少。女：那就这么定了，我去订票。", [
     { q: "他们最后决定怎么去上海？", opts: ["坐高铁", "坐飞机", "开车", "坐长途汽车"], explain: "Si perempuan mengusulkan 坐高铁 (zuò gāotiě, naik kereta cepat) karena pesawat sering 晚点 (wǎndiǎn, terlambat); si laki-laki menambah alasan dengan 何况 (hékuàng, apalagi) stasiunnya dekat kantor. 就这么定了 = sudah diputuskan." },
   ]),
+  // Tambahan
+  ...listen(L_LONG, 1, "男：您好，我想办一张银行卡。女：好的，请出示您的身份证。男：给您。办好以后今天就能拿到吗？女：可以，大概需要二十分钟，您先坐在那边等一下，到时候我会叫您。", [
+    { q: "男的什么时候能拿到银行卡？", opts: ["今天", "明天", "下个星期", "一个月以后"], explain: "今天就能拿到吗 → 可以 (kěyǐ) = bisa, sekitar 二十分钟 (dua puluh menit). 身份证 (shēnfènzhèng) = kartu identitas." },
+  ]),
+  ...listen(L_LONG, 2, "男：你们学校下个月的运动会准备得怎么样了？女：基本差不多了，就是志愿者还不够。男：还需要多少人？女：至少还要二十个，主要负责给运动员送水和维持秩序。男：我去问问我们班的同学，应该有人愿意参加。", [
+    { q: "运动会现在还缺什么？", opts: ["志愿者", "运动员", "比赛场地", "奖品"], explain: "就是志愿者还不够 (jiùshì zhìyuànzhě hái bú gòu) = hanya relawannya yang belum cukup, masih perlu paling sedikit (至少 zhìshǎo) dua puluh orang." },
+  ]),
+  ...listen(L_LONG, 3, "女：你上周推荐的那本小说我看完了，说实话，有点儿失望。男：是吗？我还以为你会喜欢呢。女：故事本身挺吸引人的，可是结尾太突然了，好像作者急着把它写完似的。男：这么说倒也是，不少读者都有同感。", [
+    { q: "男的最后是什么态度？", opts: ["同意女的的看法", "坚持自己的看法", "觉得女的没看懂", "对女的很不满"], explain: "这么说倒也是 (zhème shuō dào yě shì) = kalau dipikir begitu, memang benar; 有同感 (yǒu tónggǎn) = merasakan hal yang sama. Jadi ia setuju bahwa akhir ceritanya terlalu mendadak." },
+  ]),
 ];
 
 // ---------- 听力 第二部分: 短文理解 (dua atau tiga pertanyaan per naskah) ----------
@@ -120,6 +134,15 @@ const listenText: Question[] = [
     { q: "根据这段话，下列哪项会影响记忆力？", opts: ["睡眠不足", "经常运动", "多吃水果", "早睡早起"], explain: "影响记忆力的因素 (yīnsù) disebut: 睡眠不足 (shuìmián bùzú, kurang tidur), 压力过大, dan terlalu lama menatap ponsel. Olahraga justru membantu." },
     { q: "关于坚持运动的人，可以知道什么？", opts: ["记忆力普遍较好", "年纪都比较大", "压力都很大", "很少看手机"], explain: "那些坚持运动的人 (nàxiē jiānchí yùndòng de rén) = orang-orang yang rutin berolahraga, 记忆力普遍比不运动的人好 = daya ingatnya umumnya lebih baik." },
     { q: "说话人建议怎么做？", opts: ["每天运动半个小时", "少看书", "多睡午觉", "去医院检查记忆力"], explain: "与其担心…不如…每天抽出半个小时去运动 (yǔqí… bùrú…) = daripada khawatir, lebih baik setiap hari meluangkan setengah jam untuk berolahraga." },
+  ]),
+  // Tambahan
+  ...listen(L_TEXT, 2, "从下个月一号起，本市将正式实行垃圾分类。居民需要把生活垃圾分成四类：可回收物、厨余垃圾、有害垃圾和其他垃圾。每个小区都会设置分类垃圾桶，并安排志愿者在早上七点到九点、晚上六点到八点进行指导。对于不按规定分类的居民，第一次以提醒为主，多次不改的，将被罚款。", [
+    { q: "这段话主要介绍的是什么？", opts: ["垃圾分类的规定", "小区的新设施", "志愿者的招聘", "环境污染的原因"], explain: "Teks dibuka dengan 本市将正式实行垃圾分类 (lājī fēnlèi) = kota akan resmi menerapkan pemilahan sampah, lalu menjelaskan aturannya." },
+    { q: "第一次不按规定分类的居民会怎么样？", opts: ["被提醒", "被罚款", "被批评", "不能再扔垃圾"], explain: "第一次以提醒为主 (yǐ tíxǐng wéi zhǔ) = pertama kali terutama diingatkan. Denda (罚款 fákuǎn) baru untuk yang berkali-kali tidak berubah." },
+  ]),
+  ...listen(L_TEXT, 3, "有些人总是把事情拖到最后一刻才做。很多人以为这是因为懒，其实不完全是这样。心理学家发现，拖延的人往往追求完美，他们担心自己做得不够好，干脆迟迟不开始。要改变这种习惯，可以试着把一个大任务分成几个小步骤，每完成一步，就给自己一点儿奖励。哪怕每天只前进一小步，也比原地不动强得多。", [
+    { q: "根据这段话，拖延的人往往有什么特点？", opts: ["追求完美", "非常懒", "时间太多", "不爱学习"], explain: "拖延的人往往追求完美 (tuōyán de rén wǎngwǎng zhuīqiú wánměi) = orang yang suka menunda sering perfeksionis. Anggapan 懒 (malas) justru dibantah: 不完全是这样." },
+    { q: "说话人建议怎么做？", opts: ["把大任务分成小步骤", "等有了灵感再开始", "一次做完所有事情", "请别人帮忙完成"], explain: "把一个大任务分成几个小步骤 (fēnchéng jǐ ge xiǎo bùzhòu) = memecah tugas besar menjadi langkah kecil. 哪怕…也 (nǎpà… yě) = sekalipun … tetap lebih baik." },
   ]),
 ];
 
@@ -245,6 +268,71 @@ const readGap: Question[] = [
     ],
     explain: "无论…还是…都 (wúlùn… háishi… dōu) = entah … atau …, tetap. 哪怕…也 (nǎpà… yě) = sekalipun … tetap. 以免 (yǐmiǎn) = supaya tidak; 以便 = supaya (positif), tidak cocok dengan 跟不上. 很受启发 (hěn shòu qǐfā) = sangat terinspirasi.",
   }),
+  // Tambahan
+  gap({
+    task: R_GAP,
+    level: 1,
+    prompt: GAP,
+    text: "去年暑假，我和几个同学去云南[0]。那里的风景非常美，空气也很[1]。我们每天都很早起床，去村子里[2]当地人的生活。这次旅行给我们留下了很多美好的[3]。",
+    gaps: [
+      ["旅行", "出差", "值班", "训练"],
+      ["新鲜", "鲜艳", "清楚", "熟练"],
+      ["体验", "实验", "经验", "考验"],
+      ["回忆", "会议", "意义", "记忆力"],
+    ],
+    explain: "旅行 (lǚxíng) = berwisata, cocok dengan 暑假 (libur musim panas). 空气新鲜 (kōngqì xīnxiān) = udaranya segar; 鲜艳 dipakai untuk warna. 体验生活 (tǐyàn shēnghuó) = merasakan langsung kehidupan; 经验 adalah kata benda. 留下美好的回忆 (huíyì) = meninggalkan kenangan indah.",
+  }),
+  gap({
+    task: R_GAP,
+    level: 2,
+    prompt: GAP,
+    text: "现在很多公司允许员工在家办公。对员工来说，这样[0]了上下班路上的时间；对公司来说，也可以减少办公室的[1]。不过，在家工作也有缺点，[2]有的人很难把工作和生活分开，结果工作时间反而更长了。因此，在家办公的人要学会[3]自己的时间。",
+    gaps: [
+      ["节省", "保存", "省略", "存在"],
+      ["费用", "作用", "用途", "效果"],
+      ["比如", "例外", "假如", "比较"],
+      ["管理", "处分", "代理", "整理"],
+    ],
+    explain: "节省时间 (jiéshěng shíjiān) = menghemat waktu; 省略 = menghilangkan bagian. 减少费用 (fèiyong) = mengurangi biaya. 比如 (bǐrú) = misalnya, memberi contoh kekurangan. 管理时间 (guǎnlǐ shíjiān) = mengelola waktu; 整理 dipakai untuk merapikan barang atau dokumen.",
+  }),
+  gap({
+    task: R_GAP,
+    level: 2,
+    prompt: GAP,
+    text: "很多人习惯一边吃饭一边看手机，他们[0]这样可以节省时间。可是专家指出，吃饭时注意力不集中，不但会影响[1]，而且容易让人不知不觉吃得过多。所以，吃饭的时候最好放下手机，[2]地享受食物的味道。",
+    gaps: [
+      ["认为", "认识", "承认", "确认"],
+      ["消化", "消费", "消失", "消灭"],
+      ["专心", "专门", "专业", "专家"],
+    ],
+    explain: "认为 (rènwéi) = berpendapat; 承认 = mengakui kesalahan atau fakta. 影响消化 (yǐngxiǎng xiāohuà) = mengganggu pencernaan; 消费 = konsumsi belanja. 专心地 (zhuānxīn de) = dengan fokus; 专门 = khusus.",
+  }),
+  gap({
+    task: R_GAP,
+    level: 3,
+    prompt: GAP,
+    text: "说到熊猫，几乎没有人不喜欢它们可爱的样子。然而，几十年前，野生熊猫的数量[0]非常少。为了保护它们，人们建立了多个自然保护区，[1]使熊猫的生存环境得到了明显改善。如今，野生熊猫的数量已经增加了不少。不过专家提醒，保护工作仍然不能放松，[2]熊猫生活的森林遭到破坏，它们的数量[3]会再次减少。",
+    gaps: [
+      ["曾经", "正在", "终于", "将要"],
+      ["从而", "否则", "何况", "难怪"],
+      ["一旦", "既然", "尽管", "不管"],
+      ["难免", "未必", "何必", "简直"],
+    ],
+    explain: "曾经 (céngjīng) = dulu pernah, cocok dengan 几十年前. 从而 (cóng'ér) = sehingga, menyambung tindakan dengan hasilnya. 一旦 (yídàn) = begitu/sekali saja terjadi, untuk keadaan yang dikhawatirkan; 既然 dipakai untuk fakta yang sudah terjadi. 难免会 (nánmiǎn huì) = mau tak mau akan; 未必 (belum tentu) berlawanan dengan peringatan ahli.",
+  }),
+  gap({
+    task: R_GAP,
+    level: 3,
+    prompt: GAP,
+    text: "有位作家说过，读书[0]一场旅行，是让心灵去远方。现在很多年轻人抱怨工作太忙，没有时间读书。其实，时间就像海绵里的水，只要愿意挤，[1]还是有的。[2]每天只读二十分钟，一年下来也能读完十几本书。[3]躺在床上刷一个小时手机，不如拿起一本好书，安安静静地读一会儿。",
+    gaps: [
+      ["好比", "比如", "相比", "对比"],
+      ["总", "刚", "却", "竟"],
+      ["哪怕", "既然", "除非", "与其"],
+      ["与其", "宁可", "不但", "无论"],
+    ],
+    explain: "好比 (hǎobǐ) = ibarat; 比如 = misalnya, untuk memberi contoh. 总还是有的 (zǒng háishi yǒu de) = pasti tetap ada. 哪怕…也 (nǎpà… yě) = sekalipun … tetap. 与其…不如 (yǔqí… bùrú) = daripada … lebih baik.",
+  }),
 ];
 
 // ---------- 阅读 第二部分: 选择与文段一致的一项 ----------
@@ -269,6 +357,10 @@ const readMatch: Question[] = [
   match(3, "凡是去过敦煌的人，没有不被莫高窟的壁画吸引的。这些壁画已经有一千多年的历史，内容非常丰富，记录了古代人们生活的各个方面。为了保护壁画，景区规定每天的参观人数不能超过六千人，而且参观时不能拍照。", ["这些壁画的历史很悠久", "参观时可以拍照", "每天参观人数没有限制", "很多人对壁画不感兴趣"], "已经有一千多年的历史 = sudah berumur lebih dari seribu tahun, artinya 历史很悠久 (lìshǐ hěn yōujiǔ). 凡是…没有不… (fánshì… méiyǒu bù…) = semua yang … pasti …, jadi semua pengunjung tertarik. Memotret dilarang dan pengunjung dibatasi 6.000."),
   match(3, "第一次来到这座城市的人，看到街上有那么多人骑自行车上班，不免感到吃惊。在这里，自行车道又宽又平，几乎每条街上都有。市民们认为，骑车既能锻炼身体，又不用担心堵车，比开车方便得多。", ["这座城市骑车的人很多", "这里的自行车道很窄", "市民们更喜欢开车", "第一次来的人觉得这很正常"], "那么多人骑自行车上班 = begitu banyak orang bersepeda ke kantor. 不免感到吃惊 (bùmiǎn gǎndào chījīng) = mau tak mau terkejut, jadi tidak dianggap biasa. Jalurnya 又宽又平 = lebar dan rata."),
   match(3, "有些家长认为，孩子还小，做家务会耽误学习。其实，做家务不但能培养孩子的责任感，而且能让他们学会照顾自己。毕竟孩子总有一天要离开父母，独立生活。从小学会做家务，对他们的将来很有好处。", ["做家务对孩子成长有好处", "孩子做家务会影响学习", "孩子应该一直和父母住在一起", "家长应该替孩子做家务"], "Penulis menyanggah anggapan 做家务会耽误学习 (dānwu xuéxí) dan menyimpulkan 对他们的将来很有好处 = sangat bermanfaat bagi masa depan mereka. 毕竟 (bìjìng) = bagaimanapun juga, anak suatu hari akan hidup mandiri (独立 dúlì)."),
+  // Tambahan
+  match(1, "这趟高铁从北京开往广州，全程大约八个小时，中途停靠十二个车站。车上提供免费无线网络，乘客还可以通过手机订餐，饭菜会直接送到座位上。", ["乘客可以用手机订餐", "全程需要十二个小时", "车上的网络要收费", "高铁中途不停车"], "可以通过手机订餐 (tōngguò shǒujī dìng cān) = bisa memesan makanan lewat ponsel. Perjalanannya 八个小时 (8 jam), 十二个车站 adalah jumlah stasiun persinggahan, dan internetnya 免费 (gratis)."),
+  match(2, "有些人习惯把重要的事情都记在手机里，结果一旦手机丢了或者坏了，就什么都想不起来了。因此，有专家建议，重要的信息最好同时写在纸上，以免手机出问题时找不到。", ["重要信息最好也写在纸上", "手机比纸更可靠", "专家反对使用手机", "写在纸上的东西容易丢"], "重要的信息最好同时写在纸上 (tóngshí xiě zài zhǐ shang) = informasi penting sebaiknya juga ditulis di kertas, 以免 (yǐmiǎn) = agar tidak hilang saat ponsel bermasalah. Ahli tidak melarang ponsel."),
+  match(3, "很多家长觉得孩子学得越早越好，于是让孩子从三四岁起就参加各种培训班。然而，教育专家认为，过早、过多的学习未必能让孩子更聪明，反而可能让他们失去对学习的兴趣。毕竟，对这个年纪的孩子来说，玩儿本身就是一种学习。", ["过早学习可能让孩子失去兴趣", "孩子学得越早越好", "三四岁的孩子不应该玩儿", "培训班能让孩子更聪明"], "反而可能让他们失去对学习的兴趣 (fǎn'ér… shīqù… xìngqù) = justru bisa membuat anak kehilangan minat belajar. 学得越早越好 hanya anggapan orang tua, dan 未必 (wèibì) = belum tentu membuat lebih pintar."),
 ];
 
 // ---------- 阅读 第三部分: 阅读理解 (satu teks panjang, empat pertanyaan) ----------
@@ -281,6 +373,9 @@ const QUEUE =
 
 const FAILURE =
   "“失败是成功之母”这句话大家都很熟悉。可是在现实生活中，真正能从失败中学到东西的人并不多。很多人失败以后，要么怪运气不好，要么怪别人，却很少认真想一想自己的问题。\n\n心理学研究发现，人们之所以不愿意面对失败，是因为失败会让人怀疑自己的能力，这种感觉非常不舒服。为了保护自己，人们常常会找各种理由。可是，如果总是把原因推给别人，下一次就难免犯同样的错误。\n\n那么，怎样才能真正从失败中学习呢？专家建议，与其花时间后悔或者抱怨，不如把注意力放在“下次可以怎么做”上。比如，考试没考好，不要只想着“我太笨了”，而应该分析一下，是复习方法不对，还是时间安排得不合理。另外，失败以后适当地给自己一点儿时间放松也很重要。毕竟，人在情绪不好的时候，未必能冷静地思考问题。\n\n凡是取得成功的人，几乎都经历过失败。区别在于，他们把每一次失败都当成了一次学习的机会。";
+
+const VILLAGE =
+  "小刘大学毕业以后，没有像大多数同学那样留在大城市，而是回到了家乡，一个以种苹果出名的小山村。村里的苹果又大又甜，可是因为交通不方便，以前只能低价卖给来收购的商人。农民们辛苦一年，收入却不高。\n\n小刘决定在网上开一家店，帮村民卖苹果。刚开始，几乎没有人买。他每天对着手机直播，介绍苹果是怎么种出来的，有时候一个晚上只有十几个人观看。可是他没有放弃，一边学习拍摄和宣传的技巧，一边想办法改进包装，以免苹果在运输途中被碰坏。\n\n半年以后，网店的订单越来越多，最多的时候一天能卖出两千多箱。现在，村里有三十多户人家跟着他一起在网上卖水果，大家的收入比以前提高了一倍。\n\n有人问小刘后不后悔当初的选择，他笑着说：“在大城市，我只是千万人中的一个；在这里，我能为家乡做点儿实实在在的事。”";
 
 const readText: Question[] = [
   // Dasar: cerita, informasi langsung
@@ -303,6 +398,15 @@ const readText: Question[] = [
     { q: "人们为什么不愿意面对失败？", opts: ["失败让人怀疑自己的能力", "失败会浪费很多钱", "别人会批评自己", "失败的次数太多了"], explain: "之所以…是因为… (zhīsuǒyǐ… shì yīnwèi…) = alasan … adalah …: 失败会让人怀疑自己的能力 = kegagalan membuat orang meragukan kemampuannya." },
     { q: "专家建议失败以后应该怎么做？", opts: ["想想下次可以怎么做", "花时间后悔", "马上开始新的工作", "不要再想这件事"], explain: "与其花时间后悔或者抱怨，不如把注意力放在“下次可以怎么做”上 = daripada menyesal atau mengeluh, lebih baik fokus pada apa yang bisa dilakukan lain kali." },
     { q: "最适合做这篇文章标题的是：", opts: ["怎样从失败中学习", "成功的人从不失败", "考试的复习方法", "运气比能力更重要"], explain: "Seluruh teks membahas cara belajar dari kegagalan (怎样才能真正从失败中学习). Paragraf terakhir justru menyebut 凡是取得成功的人，几乎都经历过失败 = orang sukses hampir semuanya pernah gagal." },
+  ]),
+  // Tambahan: satu teks, dua pertanyaan detail dan dua pertanyaan simpulan
+  ...read(2, VILLAGE, [
+    { q: "以前村里的苹果为什么卖不出好价钱？", opts: ["交通不方便", "苹果不好吃", "种苹果的人太少", "农民不愿意卖"], explain: "因为交通不方便 (jiāotōng bù fāngbiàn) = karena transportasi sulit, apel hanya bisa dijual murah (低价 dījià) kepada tengkulak. Apelnya justru 又大又甜 = besar dan manis." },
+    { q: "小刘为什么要改进包装？", opts: ["防止苹果在运输途中被碰坏", "让包装更漂亮", "降低成本", "顾客提出了要求"], explain: "以免苹果在运输途中被碰坏 (yǐmiǎn… bèi pènghuài) = supaya apel tidak rusak terbentur selama pengiriman." },
+  ]),
+  ...read(3, VILLAGE, [
+    { q: "第三段主要讲的是什么？", opts: ["网店取得的成果", "小刘遇到的困难", "直播的技巧", "村民对网店的意见"], explain: "Paragraf ketiga menyebut pesanan makin banyak, 两千多箱 (lebih dari 2.000 kardus) sehari, dan penghasilan warga 提高了一倍 (naik dua kali lipat). Itu hasil yang dicapai toko daring." },
+    { q: "小刘的话说明了什么？", opts: ["他不后悔回到家乡", "他想回大城市工作", "他觉得大城市机会更多", "他对现在的收入不满意"], explain: "在这里，我能为家乡做点儿实实在在的事 (shíshí-zàizài de shì) = di sini aku bisa berbuat sesuatu yang nyata untuk kampung halaman. Jawaban sambil tersenyum ini menunjukkan ia tidak menyesal (后悔 hòuhuǐ)." },
   ]),
 ];
 
@@ -328,6 +432,10 @@ const writeOrder: Question[] = [
   order(3, ["他毕竟", "是第一次", "参加这么重要的", "比赛"], "他毕竟是第一次参加这么重要的比赛。 (Tā bìjìng shì dì-yī cì cānjiā zhème zhòngyào de bǐsài.) = Bagaimanapun, ini pertama kalinya ia ikut lomba sepenting ini. 毕竟 (bìjìng) + 是第一次 + kata kerja."),
   order(3, ["网上的", "这些消息", "未必", "都是真的"], "网上的这些消息未必都是真的。 (Wǎngshang de zhèxiē xiāoxi wèibì dōu shì zhēn de.) = Kabar-kabar di internet ini belum tentu semuanya benar. 未必 (wèibì) sebelum 都是."),
   order(3, ["凡是", "参加过", "这次活动的人", "都说收获很大"], "凡是参加过这次活动的人都说收获很大。 (Fánshì cānjiāguo zhè cì huódòng de rén dōu shuō shōuhuò hěn dà.) = Semua yang pernah ikut kegiatan ini bilang manfaatnya besar. 凡是 (fánshì) + kelompok + 都."),
+  // Tambahan
+  order(1, ["我们已经", "把", "会议时间", "通知给大家了"], "我们已经把会议时间通知给大家了。 (Wǒmen yǐjīng bǎ huìyì shíjiān tōngzhī gěi dàjiā le.) = Kami sudah memberitahukan waktu rapat kepada semua orang. 已经 sebelum 把 + objek + kata kerja."),
+  order(2, ["他", "连一句", "感谢的话", "都没说"], "他连一句感谢的话都没说。 (Tā lián yí jù gǎnxiè de huà dōu méi shuō.) = Ia bahkan tidak mengucapkan sepatah kata terima kasih pun. Pola 连…都 (lián… dōu) = bahkan …."),
+  order(3, ["这个问题", "并不像", "大家想象的", "那么复杂"], "这个问题并不像大家想象的那么复杂。 (Zhège wèntí bìng bú xiàng dàjiā xiǎngxiàng de nàme fùzá.) = Masalah ini sama sekali tidak serumit yang dibayangkan orang. Pola 并不像…那么 + sifat."),
 ];
 
 // ---------- 书写 第二部分: 写短文 ----------
