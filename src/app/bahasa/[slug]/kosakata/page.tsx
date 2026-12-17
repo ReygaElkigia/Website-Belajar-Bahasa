@@ -9,7 +9,20 @@ import { PageHero, Themed } from "@/components/anime/Themed";
 export const dynamicParams = false;
 export const generateStaticParams = () => Object.keys(WORDLIST_LEVELS).map((slug) => ({ slug }));
 
-const EXAM: Record<string, string> = { inggris: "CEFR A1 sampai C1", jepang: "JLPT N5 sampai N1", mandarin: "HSK 1 sampai 6" };
+const EXAM: Record<string, string> = {
+  inggris: "CEFR A1 sampai C1",
+  jepang: "JLPT N5 sampai N1",
+  mandarin: "HSK 1 sampai 6",
+  korea: "TOPIK 1 sampai 6",
+  jerman: "Goethe A1 sampai C1",
+  prancis: "DELF A1 sampai DALF C1",
+  spanyol: "DELE A1 sampai C1",
+  italia: "CILS A1 sampai C1",
+  rusia: "TORFL A1 sampai C1",
+  arab: "CIMA A1 sampai C1",
+  thai: "CEFR A1 sampai C1",
+  hindi: "CEFR A1 sampai C1",
+};
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -56,7 +69,9 @@ export default async function WordlistHome({ params }: { params: Promise<{ slug:
               return (
                 <li key={lv.id}>
                   <Link className="kj-level-card" href={`${base}kosakata/${lv.id}/`}>
-                    <span className="kj-level-badge">{lv.label}</span>
+                    <span className="kj-level-badge" data-long={lv.label.length > 3 || undefined}>
+                      {lv.label}
+                    </span>
                     <span className="kj-level-text">
                       <strong>{lv.count.toLocaleString("id-ID")} kata</strong>
                       <span className="small muted">{lv.blurb}</span>

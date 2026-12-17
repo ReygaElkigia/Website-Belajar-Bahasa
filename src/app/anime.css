@@ -6361,6 +6361,13 @@ button.world-flag[aria-current="true"] {
   font-size: 20px;
   font-weight: 600;
 }
+/* Label panjang (HSK 1, TOPIK 1): huruf lebih kecil, boleh dua baris. */
+.kj-level-badge[data-long] {
+  padding: 2px;
+  font-size: 14px;
+  line-height: 1.15;
+  text-align: center;
+}
 
 .kj-level-text {
   display: grid;
