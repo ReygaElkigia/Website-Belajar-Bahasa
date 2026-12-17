@@ -2,9 +2,9 @@ import type { Exam, Question } from "../types";
 import { mc } from "../build";
 
 /**
- * Bank soal ТРКИ-3 / ТРКИ-4 (C1–C2): banyak soal per jenis tugas di lima
- * subtes, bertahap dari Dasar (ТРКИ-3 bawah) ke Menengah (C1 penuh) dan Mahir
- * (ТРКИ-4, C2). Cakupan: rekcija kata kerja buku (поступиться чем, граничить
+ * Bank soal ТРКИ-3 (C1): banyak soal per jenis tugas di lima subtes,
+ * bertahap dari Dasar (ТРКИ-3 bawah) ke Menengah (C1 penuh) dan Mahir
+ * (C1 atas, mendekati ТРКИ-4). Cakupan: rekcija kata kerja buku (поступиться чем, граничить
  * с чем, умалить что), aspek dalam peringatan dan pengulangan, partisip dan
  * gerund (будучи, partisip yang tidak ada dari kata kerja perfektif, kesalahan
  * frasa partisip), frasa idiomatis, paronim (эффектный/эффективный,
@@ -533,7 +533,7 @@ const govorenieMonolog: Question[] = [
   ),
 ];
 
-export const trki34Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
+export const trki3Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {
   bank: [
     ...upravlenie,
     ...vidyPrichastiya,

@@ -363,7 +363,7 @@ export const EXTRA_5: Record<string, PracticePart[]> = {
     ]),
   ],
 
-  "cils-tre-quattro": [
+  "cils-tre-c1": [
     part("lanjut-a", "Analisi delle strutture · Comprensione della lettura", "Latihan lanjutan: struktur, ungkapan, membaca", 25, "Scegli la risposta corretta.", [
       mc({ task: "Strutture", prompt: "Qualora ___ problemi, contattateci subito.", opts: ["sorgessero", "sorgono", "sorgeranno", "sorsero"], explain: "qualora + congiuntivo." }),
       mc({ task: "Strutture", prompt: "Se l'avessi saputo prima, ___ diversamente.", opts: ["avrei agito", "agirei", "avevo agito", "agissi"] }),
@@ -419,7 +419,7 @@ export const EXTRA_5: Record<string, PracticePart[]> = {
     ]),
   ],
 
-  "trki-3-4": [
+  "trki-3": [
     part("lanjut-a", "Лексика. Грамматика · Чтение", "Latihan lanjutan: struktur, ungkapan, membaca", 25, "Выберите правильный вариант.", [
       mc({ task: "Грамматика", prompt: "Несмотря на ___, мы продолжили работу.", opts: ["трудности", "трудностей", "трудностям", "трудностями"], explain: "несмотря на + винительный падеж." }),
       mc({ task: "Грамматика", prompt: "Если бы я знал об этом раньше, я ___ иначе.", opts: ["поступил бы", "поступлю", "поступаю", "поступил"] }),

@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { renameExamKeys } from "@/data/exams/renamed";
 import { BADGES, XP, levelInfo, type BadgeFacts } from "@/data/gamify";
 import { unitsFor } from "@/data/curriculum";
 
@@ -127,7 +128,7 @@ function read(): ProgressState {
     const raw = window.localStorage.getItem(KEY);
     if (!raw) return EMPTY;
     const parsed = JSON.parse(raw) as Partial<ProgressState>;
-    return { ...EMPTY, ...parsed };
+    return { ...EMPTY, ...parsed, exams: renameExamKeys(parsed.exams) ?? EMPTY.exams };
   } catch {
     return EMPTY;
   }

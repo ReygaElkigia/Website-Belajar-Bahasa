@@ -242,7 +242,7 @@ export const EXTRA_4: Record<string, PracticePart[]> = {
       ],
     },
   ],
-  "trki-3-4": [
+  "trki-3": [
     {
       id: "eshche2",
       section: "Лексика · Чтение · Письмо",
@@ -385,7 +385,7 @@ export const EXTRA_4: Record<string, PracticePart[]> = {
       ],
     },
   ],
-  "cils-tre-quattro": [
+  "cils-tre-c1": [
     {
       id: "ancora2",
       section: "Lettura · Strutture · Produzione",

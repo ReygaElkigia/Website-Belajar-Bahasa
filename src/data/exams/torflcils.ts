@@ -2,20 +2,21 @@ import type { Exam } from "./types";
 import { mc } from "./build";
 
 /**
- * ТРКИ/TORFL ТБУ sampai ТРКИ-4 dan CILS A2 sampai QUATTRO-C2.
+ * ТРКИ/TORFL ТБУ sampai ТРКИ-3 dan CILS A2 sampai TRE-C1. ТРКИ-4 ada di
+ * trki4.ts dan QUATTRO-C2 di cilsQuattro.ts.
  * Struktur umum dari spesifikasi resmi; waktu yang tidak kami pastikan
  * ditulis "lihat spesifikasi". Soal latihan ditulis sendiri.
  */
 
 /* ---------------------------------------------------------------- TORFL */
 
-const T_ORG = "Sistem Ujian Negara Federasi Rusia (pusat uji di universitas Rusia)";
-const T_SCORE = ["Ada lima subtes: Лексика/Грамматика, Чтение, Аудирование, Письмо, Говорение.", "Untuk lulus, peserta perlu minimal 66% di setiap subtes.", "Subtes yang gagal bisa diulang tanpa mengulang seluruh ujian (sesuai aturan pusat uji)."];
-const T_SRC = [
+export const T_ORG = "Sistem Ujian Negara Federasi Rusia (pusat uji di universitas Rusia)";
+export const T_SCORE = ["Ada lima subtes: Лексика/Грамматика, Чтение, Аудирование, Письмо, Говорение.", "Untuk lulus, peserta perlu minimal 66% di setiap subtes.", "Subtes yang gagal bisa diulang tanpa mengulang seluruh ujian (sesuai aturan pusat uji)."];
+export const T_SRC = [
   { label: "Universitas Herzen: struktur ТРКИ", url: "https://www.herzen.spb.ru/upload/medialibrary/329/blyd1fxnx36jrw0jm20a2bymyd5bc7rs/TRKI2.pdf" },
   { label: "Universitas Negeri Sankt Peterburg: pusat uji ТРКИ", url: "https://testing.spbu.ru/" },
 ];
-const tFormat = (lex: string, read: string, write: string, speak: string) => [
+export const tFormat = (lex: string, read: string, write: string, speak: string) => [
   { name: "Лексика. Грамматика", time: "lihat spesifikasi", items: "soal pilihan ganda", tasks: lex },
   { name: "Чтение Membaca", time: "lihat spesifikasi", items: "beberapa teks", tasks: read },
   { name: "Аудирование Menyimak", time: "lihat spesifikasi", items: "beberapa audio", tasks: "Dialog, berita, wawancara sesuai level" },
@@ -142,13 +143,13 @@ export const torflB2: Exam = {
 };
 
 export const torflC: Exam = {
-  id: "trki-3-4",
+  id: "trki-3",
   lang: "rusia",
-  name: "ТРКИ-3 dan ТРКИ-4",
-  fullName: "Тест по русскому языку как иностранному, третий и четвёртый сертификационные уровни (ТРКИ-3, ТРКИ-4)",
+  name: "ТРКИ-3",
+  fullName: "Тест по русскому языку как иностранному, третий сертификационный уровень (ТРКИ-3)",
   org: T_ORG,
-  level: "ТРКИ-3 (C1), ТРКИ-4 (C2)",
-  about: "Level lanjut untuk filolog, penerjemah, dosen bahasa Rusia, dan profesional yang bekerja penuh dalam bahasa Rusia. ТРКИ-4 setara penutur asli berpendidikan tinggi.",
+  level: "ТРКИ-3 (C1)",
+  about: "Level lanjut untuk profesional yang bekerja penuh dalam bahasa Rusia, serta lulusan yang ingin mengajar atau menerjemah di bidang humaniora, teknik, atau ekonomi.",
   format: tFormat("Gaya bahasa, sinonim, frasa idiomatis", "Teks ilmiah, sastra, dan publisistik yang kompleks", "Teks argumentatif dan pengolahan beberapa sumber", "Debat, presentasi, analisis teks"),
   scoring: T_SCORE,
   tips: ["Pada level ini, kemampuan memilih gaya (научный, официально-деловой, публицистический) dinilai khusus."],
@@ -171,16 +172,16 @@ export const torflC: Exam = {
 
 /* ---------------------------------------------------------------- CILS */
 
-const C_ORG = "Università per Stranieri di Siena";
-const C_SCORE = ["Lima kemampuan masing-masing 20 poin, total 100.", "Setiap kemampuan harus mencapai minimal 11 poin.", "Kemampuan yang lulus bisa disimpan (capitalizzabile) dan hanya yang gagal diulang dalam jangka waktu tertentu."];
-const cFormat = (listen: string, read: string, struct: string, write: string, speak: string) => [
+export const C_ORG = "Università per Stranieri di Siena";
+export const C_SCORE = ["Lima kemampuan masing-masing 20 poin, total 100.", "Setiap kemampuan harus mencapai minimal 11 poin.", "Kemampuan yang lulus bisa disimpan (capitalizzabile) dan hanya yang gagal diulang dalam jangka waktu tertentu."];
+export const cFormat = (listen: string, read: string, struct: string, write: string, speak: string) => [
   { name: "Ascolto Menyimak", time: "lihat petunjuk resmi", items: "beberapa tugas", tasks: listen },
   { name: "Comprensione della lettura", time: "lihat petunjuk resmi", items: "beberapa tugas", tasks: read },
   { name: "Analisi delle strutture di comunicazione", time: "lihat petunjuk resmi", items: "beberapa tugas", tasks: struct },
   { name: "Produzione scritta", time: "lihat petunjuk resmi", items: "2 tugas", tasks: write },
   { name: "Produzione orale", time: "lihat petunjuk resmi", items: "2 tugas", tasks: speak },
 ];
-const C_SRC = [
+export const C_SRC = [
   { label: "CILS: Certificazione di Italiano come Lingua Straniera", url: "https://cils.unistrasi.it" },
   { label: "Unistrasi: Istruzioni svolgimento prove", url: "https://cils.unistrasi.it/public/articoli/28/Istruzioni%20svolgimento%20prove.pdf" },
 ];
@@ -275,13 +276,13 @@ export const cilsB2: Exam = {
 };
 
 export const cilsC: Exam = {
-  id: "cils-tre-quattro",
+  id: "cils-tre-c1",
   lang: "italia",
-  name: "CILS TRE-C1 dan QUATTRO-C2",
-  fullName: "Certificazione di Italiano come Lingua Straniera, livelli TRE-C1 e QUATTRO-C2",
+  name: "CILS TRE-C1",
+  fullName: "Certificazione di Italiano come Lingua Straniera, livello TRE-C1",
   org: C_ORG,
-  level: "C1 (TRE) dan C2 (QUATTRO)",
-  about: "Level lanjut untuk pekerjaan dengan tuntutan bahasa tinggi, penerjemahan, dan mengajar bahasa Italia. QUATTRO-C2 menunjukkan penguasaan setara penutur asli berpendidikan.",
+  level: "C1 (CEFR)",
+  about: "Level lanjut untuk bekerja dan kuliah di lingkungan berbahasa Italia dengan tuntutan bahasa tinggi: memahami teks panjang dan kompleks serta menulis dan berbicara dengan register yang tepat.",
   format: cFormat("Kuliah, debat, siaran", "Teks sastra, ilmiah populer, dan opini", "Struktur kompleks, gaya, dan kosakata khusus", "Teks argumentatif dan menulis ulang teks dengan register lain", "Presentasi dan diskusi dengan penguji"),
   scoring: C_SCORE,
   tips: ["Latih menulis ulang teks informal menjadi formal; tugas mengubah register khas level lanjut."],

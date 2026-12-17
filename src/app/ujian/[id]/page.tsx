@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { ExternalLink, Info } from "lucide-react";
 import { getLanguage } from "@/data";
 import { examById, exams, isFreeExam, questionCount } from "@/data/exams";
+import { RENAMED_EXAMS } from "@/data/exams/renamed";
+import { siteUrl } from "@/lib/site";
 import { PremiumGate } from "@/components/account/PremiumGate";
 import { ExamParts } from "@/components/ExamParts";
 import { ExamBank } from "@/components/ExamBank";
@@ -13,11 +15,19 @@ import { PageHero, Themed } from "@/components/anime/Themed";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return exams.map((e) => ({ id: e.id }));
+  return [...exams.map((e) => ({ id: e.id })), ...Object.keys(RENAMED_EXAMS).map((id) => ({ id }))];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
+  const moved = RENAMED_EXAMS[id];
+  if (moved) {
+    return {
+      title: `Pindah ke ${examById[moved].name}`,
+      robots: { index: false, follow: true },
+      alternates: { canonical: siteUrl(`ujian/${moved}/`) },
+    };
+  }
   const e = examById[id];
   if (!e) return {};
   return {
@@ -28,6 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
 export default async function ExamPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
+  const moved = RENAMED_EXAMS[id];
+  if (moved) return <MovedExam to={moved} />;
   const e = examById[id];
   if (!e) notFound();
   const l = getLanguage(e.lang);
@@ -158,5 +170,21 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
         </div>
       </section>
     </Themed>
+  );
+}
+
+/** Halaman id lama: langsung dialihkan ke ujian barunya. */
+function MovedExam({ to }: { to: string }) {
+  const href = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/ujian/${to}/`;
+  return (
+    <section className="section">
+      <meta httpEquiv="refresh" content={`0; url=${href}`} />
+      <div className="wrap stack">
+        <h1>Ujian ini sudah dipisah per level</h1>
+        <p className="lead">
+          Halaman ini sekarang ada di <Link href={`/ujian/${to}/`}>{examById[to].name}</Link>.
+        </p>
+      </div>
+    </section>
   );
 }

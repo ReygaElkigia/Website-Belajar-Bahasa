@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { renameExamKeys } from "@/data/exams/renamed";
 import type { Exam, Question } from "@/data/exams/types";
 
 /**
@@ -109,7 +110,7 @@ const listeners = new Set<() => void>();
 function read(): Scores {
   if (cache) return cache;
   try {
-    cache = JSON.parse(localStorage.getItem(KEY) ?? "{}") as Scores;
+    cache = renameExamKeys(JSON.parse(localStorage.getItem(KEY) ?? "{}") as Scores) ?? {};
   } catch {
     cache = {};
   }
