@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { getLanguage } from "@/data";
 import { WORDLIST_LEVELS, wordCounts, wordsFor } from "@/data/wordlists";
 import { PageHero, Themed } from "@/components/anime/Themed";
+import { WordReviewSummary } from "@/components/wordlist/WordReviewSummary";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => Object.keys(WORDLIST_LEVELS).map((slug) => ({ slug }));
@@ -56,13 +57,14 @@ export default async function WordlistHome({ params }: { params: Promise<{ slug:
           <h1>Kosakata {EXAM[slug]}</h1>
           <p className="lead">
             {total.toLocaleString("id-ID")} kata untuk persiapan ujian, di luar kosakata unit Jalur. Dengarkan, tandai yang sudah hafal, lalu uji
-            dirimu dengan kuis.
+            dirimu dengan kuis. Kata hafal muncul lagi untuk diulang beberapa hari kemudian supaya tidak lupa.
           </p>
         </div>
       </PageHero>
 
       <section className="section">
         <div className="wrap">
+          <WordReviewSummary slug={slug} />
           <ol className="kj-levels">
             {levels.map((lv) => {
               before += lv.count;

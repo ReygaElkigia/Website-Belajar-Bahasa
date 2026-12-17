@@ -1,14 +1,15 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { Check, Play, Search, X } from "lucide-react";
+import { Check, Play, RotateCcw, Search, X } from "lucide-react";
 import { themeFor, themeVars } from "@/data/themes";
 import { POS_LABEL, type ListWord } from "@/data/wordlists/meta";
 import { SpeakButton } from "@/components/Speak";
 import { sfx } from "@/lib/sfx";
 import { tuu } from "@/lib/companion";
-import { isWordKnown, recordWord, setWordKnown, useWordScores, wordKey } from "@/lib/wordScores";
+import { answerWord, isWordKnown, markWord, reviewId, reviewWord, scheduleWords, useWordScores, wordKey, type WordCard } from "@/lib/wordScores";
+import { useProgress } from "@/lib/progress";
 import { usePathname } from "next/navigation";
 import { ReportButton } from "@/components/ReportButton";
 
@@ -18,8 +19,24 @@ interface Props {
   slug: string;
   /** Kode bahasa untuk suara dan atribut lang, mis. "ja-JP". */
   tts: string;
+  /** Id tingkat, mis. "a1" atau "hsk2". */
+  level: string;
   label: string;
   words: ListWord[];
+}
+
+const DAY = 86_400_000;
+/** Paling banyak kata dalam satu sesi ulangan. */
+const REVIEW_MAX = 20;
+
+/** "besok", "lusa", "dalam 5 hari": selisih hari kalender. */
+function whenText(due: number, now: number) {
+  const day = (t: number) => Math.floor((t - new Date(t).getTimezoneOffset() * 60_000) / DAY);
+  const d = day(due) - day(now);
+  if (d <= 0) return "hari ini";
+  if (d === 1) return "besok";
+  if (d === 2) return "lusa";
+  return `dalam ${d} hari`;
 }
 
 /** Bacaan di bawah kata: kana dan romaji (Jepang), pinyin (Mandarin), atau jenis kata (Inggris). */
@@ -32,15 +49,55 @@ function readingOf(w: ListWord) {
 const spoken = (w: ListWord) => w.k ?? w.w;
 const first = (m: string) => m.split(";")[0].trim();
 
-export function WordBrowser({ slug, tts, label, words }: Props) {
+export function WordBrowser({ slug, tts, level, label, words }: Props) {
   const scores = useWordScores();
+  const progress = useProgress();
   const path = usePathname();
   const [filter, setFilter] = useState<Filter>("semua");
   const [query, setQuery] = useState("");
-  const [quiz, setQuiz] = useState(false);
+  const [quiz, setQuiz] = useState<false | "kuis" | "ulang">(false);
+  const [now, setNow] = useState(() => Date.now());
 
   const key = (w: ListWord) => wordKey(slug, w.w);
   const known = words.filter((w) => isWordKnown(scores, key(w))).length;
+  const toCard = (w: ListWord): WordCard => ({ w: w.w, r: readingOf(w) || undefined, s: w.k && w.k !== w.w ? w.k : undefined, m: w.m, lv: level, label });
+
+  // Jadwal ulang kata di tingkat ini.
+  const boxes = progress.cards[slug];
+  const { due, next } = useMemo(() => {
+    const b = boxes ?? {};
+    const due: ListWord[] = [];
+    let next: { at: number; n: number } | null = null;
+    for (const w of words) {
+      const c = b[reviewId(w.w)];
+      if (!c) continue;
+      if (c.due <= now) due.push(w);
+      else if (!next || c.due < next.at - DAY / 2) next = { at: c.due, n: 1 };
+      else if (Math.abs(c.due - next.at) < DAY / 2) next.n++;
+    }
+    return { due, next };
+  }, [boxes, words, now]);
+
+  // Kata yang sudah hafal sebelum ada jadwal ulang ikut dijadwalkan.
+  useEffect(() => {
+    const b = boxes ?? {};
+    const missing = words.filter((w) => isWordKnown(scores, wordKey(slug, w.w)) && !b[reviewId(w.w)]);
+    if (missing.length) scheduleWords(slug, missing.map(toCard));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scores, boxes, words, slug]);
+
+  // ?ulang dari halaman Kosakata langsung membuka sesi ulangan.
+  const opened = useRef(false);
+  useEffect(() => {
+    if (opened.current || !due.length) return;
+    opened.current = true;
+    if (new URLSearchParams(window.location.search).has("ulang")) setQuiz("ulang");
+  }, [due.length]);
+
+  const closeQuiz = () => {
+    setQuiz(false);
+    setNow(Date.now());
+  };
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
     return words
@@ -59,10 +116,28 @@ export function WordBrowser({ slug, tts, label, words }: Props) {
             <i style={{ width: `${(known / Math.max(1, words.length)) * 100}%` }} />
           </span>
         </div>
-        <button type="button" className="btn btn-primary" onClick={() => setQuiz(true)} disabled={words.length < 4}>
+        <button type="button" className="btn btn-primary" onClick={() => setQuiz("kuis")} disabled={words.length < 4}>
           <Play size={16} aria-hidden /> Kuis 10 soal
         </button>
       </div>
+
+      {due.length > 0 ? (
+        <div className="wl-due" role="status">
+          <RotateCcw size={20} aria-hidden />
+          <p>
+            <strong>{due.length} kata hafal</strong> waktunya diulang. Ulangi sekarang supaya tidak lupa.
+          </p>
+          <button type="button" className="btn btn-primary btn-sm" onClick={() => setQuiz("ulang")} disabled={words.length < 4}>
+            Ulangi {Math.min(due.length, REVIEW_MAX)} kata
+          </button>
+        </div>
+      ) : (
+        next && (
+          <p className="wl-next small muted">
+            Ulangan berikutnya {whenText(next.at, now)}: {next.n} kata. Kata hafal muncul lagi untuk diulang 1, 3, 7, lalu 16 hari kemudian.
+          </p>
+        )
+      )}
 
       <div className="kj-tools">
         <div className="seg" role="radiogroup" aria-label="Saring kata">
@@ -101,7 +176,7 @@ export function WordBrowser({ slug, tts, label, words }: Props) {
                     aria-pressed={ok}
                     aria-label={ok ? `Batalkan tanda hafal: ${w.w}` : `Tandai hafal: ${w.w}`}
                     title={ok ? "Sudah hafal" : "Tandai hafal"}
-                    onClick={() => setWordKnown(k, !ok)}
+                    onClick={() => markWord(slug, toCard(w), !ok)}
                   >
                     <Check size={18} aria-hidden />
                   </button>
@@ -127,7 +202,7 @@ export function WordBrowser({ slug, tts, label, words }: Props) {
         </p>
       )}
 
-      {quiz && <WordQuiz slug={slug} tts={tts} label={label} words={words} onClose={() => setQuiz(false)} />}
+      {quiz && <WordQuiz slug={slug} tts={tts} label={label} words={words} review={quiz === "ulang" ? due : undefined} toCard={toCard} onClose={closeQuiz} />}
     </div>
   );
 }
@@ -150,9 +225,9 @@ function shuffle<T>(a: T[]) {
   return b;
 }
 
-function buildQuiz(slug: string, words: ListWord[], scores: Record<string, number>): Q[] {
+function buildQuiz(slug: string, words: ListWord[], scores: Record<string, number>, review?: ListWord[]): Q[] {
   const fresh = shuffle(words.filter((w) => !isWordKnown(scores, wordKey(slug, w.w))));
-  const picked = [...fresh, ...shuffle(words.filter((w) => isWordKnown(scores, wordKey(slug, w.w))))].slice(0, 10);
+  const picked = review ? shuffle(review).slice(0, REVIEW_MAX) : [...fresh, ...shuffle(words.filter((w) => isWordKnown(scores, wordKey(slug, w.w))))].slice(0, 10);
   return picked.map((word, n) => {
     const kind: Q["kind"] = n % 2 ? "kata" : "arti";
     const others = shuffle(words.filter((x) => x.w !== word.w && first(x.m) !== first(word.m))).slice(0, 3);
@@ -162,12 +237,23 @@ function buildQuiz(slug: string, words: ListWord[], scores: Record<string, numbe
   });
 }
 
-function WordQuiz({ slug, tts, label, words, onClose }: Props & { onClose: () => void }) {
+interface QuizProps {
+  slug: string;
+  tts: string;
+  label: string;
+  words: ListWord[];
+  /** Mode ulangan: kata hafal yang jatuh tempo. */
+  review?: ListWord[];
+  toCard: (w: ListWord) => WordCard;
+  onClose: () => void;
+}
+
+function WordQuiz({ slug, tts, label, words, review, toCard, onClose }: QuizProps) {
   const scores = useWordScores();
   const [round, setRound] = useState(0);
-  // Soal disusun sekali per putaran; skor terbaru dibaca saat itu saja.
+  // Soal disusun sekali per putaran; skor dan daftar ulangan dibaca saat itu saja.
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const qs = useMemo(() => buildQuiz(slug, words, scores), [slug, words, round]);
+  const qs = useMemo(() => buildQuiz(slug, words, scores, review), [slug, words, round]);
   const [n, setN] = useState(0);
   const [pick, setPick] = useState<number | null>(null);
   const [right, setRight] = useState(0);
@@ -191,7 +277,8 @@ function WordQuiz({ slug, tts, label, words, onClose }: Props & { onClose: () =>
     setPick(i);
     const ok = i === q.answer;
     if (ok) setRight((x) => x + 1);
-    recordWord(wordKey(slug, q.word.w), ok);
+    if (review) reviewWord(slug, toCard(q.word), ok);
+    else answerWord(slug, toCard(q.word), ok);
     (ok ? sfx.right : sfx.wrong)();
     tuu({ type: "answer", correct: ok, source: "quiz" });
   };
@@ -211,7 +298,7 @@ function WordQuiz({ slug, tts, label, words, onClose }: Props & { onClose: () =>
 
   return createPortal(
     <div className="themed kj-overlay" style={themeVars(themeFor(slug))} onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="kj-sheet" role="dialog" aria-modal="true" aria-label={`Kuis kosakata ${label}`}>
+      <div className="kj-sheet" role="dialog" aria-modal="true" aria-label={review ? `Ulangan kosakata ${label}` : `Kuis kosakata ${label}`}>
         <button type="button" className="kj-close" onClick={onClose} aria-label="Tutup">
           <X size={20} aria-hidden />
         </button>
@@ -269,12 +356,22 @@ function WordQuiz({ slug, tts, label, words, onClose }: Props & { onClose: () =>
               <p className="kj-quiz-score">
                 {right}/{qs.length}
               </p>
-              <p>{right === qs.length ? "Sempurna! Kata yang benar dua kali otomatis ditandai hafal." : "Kata yang kamu jawab benar dua kali langsung ditandai hafal. Yang salah nanti muncul lagi."}</p>
+              {review ? (
+                <p>
+                  {right === qs.length
+                    ? "Semua masih ingat! Kata-kata ini baru muncul lagi beberapa hari ke depan."
+                    : "Kata yang masih kamu ingat dijadwalkan lebih lama. Yang lupa kembali ke daftar belum hafal dan muncul lagi untuk diulang."}
+                </p>
+              ) : (
+                <p>{right === qs.length ? "Sempurna! Kata yang benar dua kali otomatis ditandai hafal." : "Kata yang kamu jawab benar dua kali langsung ditandai hafal. Yang salah nanti muncul lagi."}</p>
+              )}
               <div className="row">
-                <button type="button" className="btn btn-primary" onClick={restart}>
-                  Kuis lagi
-                </button>
-                <button type="button" className="btn" onClick={onClose}>
+                {!review && (
+                  <button type="button" className="btn btn-primary" onClick={restart}>
+                    Kuis lagi
+                  </button>
+                )}
+                <button type="button" className={review ? "btn btn-primary" : "btn"} onClick={onClose}>
                   Selesai
                 </button>
               </div>

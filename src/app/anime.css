@@ -10953,3 +10953,42 @@ html[data-scene="photo"] .pixel-scene[data-current] {
   gap: 4px;
   min-width: 0;
 }
+
+/* ---------------------------------------------------------------- Ulangan kosakata */
+
+.wl-due {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 0 0 16px;
+  padding: 14px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 16px;
+  background: var(--tone);
+}
+
+.wl-due > svg {
+  flex: none;
+  align-self: flex-start;
+  margin-top: 2px;
+  color: var(--pen);
+}
+
+.wl-due > p,
+.wl-due > div {
+  flex: 1 1 220px;
+  margin: 0;
+}
+
+.wl-due .chips {
+  margin-top: 8px;
+}
+
+.wl-next {
+  margin: 0 0 16px;
+}
+
+.wl-due-summary {
+  margin-bottom: 24px;
+}

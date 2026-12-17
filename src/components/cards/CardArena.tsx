@@ -8,6 +8,7 @@ import { loadLexicon, type LangInfo, type Lexicon } from "@/lib/lexicon";
 import { buildDecks, enrichKanji, loadKanji, type Deck, type DeckGroup, type GameCard, type KanjiLevels } from "@/lib/decks";
 import { MODES, deckStars, langStars, saveGame, useCardScores, type GameMode } from "@/lib/cardGame";
 import { gainXp, mistakeIds, useProgress } from "@/lib/progress";
+import { reviewId, useWordCards, wordCardsFor } from "@/lib/wordScores";
 import { isPremium, useAccount } from "@/lib/account";
 import { setCurrentLang, useCurrentLang } from "@/lib/currentLang";
 import { sfx } from "@/lib/sfx";
@@ -48,6 +49,7 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
   const account = useAccount();
   const premium = isPremium(account);
   const progress = useProgress();
+  const wordCards = useWordCards();
 
   const slug = params.get("bahasa") ?? (stored && langs.some((l) => l.slug === stored) ? stored : langs[0].slug);
   const lang = langs.find((l) => l.slug === slug) ?? langs[0];
@@ -87,11 +89,21 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
     const wrong = mistakeIds(progress, lang.slug)
       .map((id) => byId.get(id))
       .filter((c): c is GameCard => !!c);
+    // Kata yang ditandai hafal di daftar kosakata per tingkat.
+    const listed: GameCard[] = wordCardsFor(wordCards, lang.slug, box, false).map((c) => ({
+      id: reviewId(c.w),
+      front: c.w,
+      roman: c.r,
+      back: c.m.replaceAll(";", ","),
+      say: c.s ?? c.w,
+    }));
+    due.push(...listed.filter((c) => box[c.id].due <= now));
     const out: Deck[] = [];
     if (due.length) out.push({ id: "pintar-jatuh-tempo", kind: "kosakata", title: "Jatuh tempo hari ini", tag: `${due.length} kartu`, premium: false, srs: true, cards: due });
     if (wrong.length >= 4) out.push({ id: "pintar-sering-salah", kind: "kosakata", title: "Sering salah", tag: `${wrong.length} kartu`, premium: false, srs: false, cards: wrong.slice(0, 40) });
+    if (listed.length) out.push({ id: "pintar-hafal", kind: "kosakata", title: "Kata hafal dari daftar kosakata", tag: `${listed.length} kata`, premium: false, srs: true, cards: listed });
     return out;
-  }, [data, groups, allCards, premium, progress, lang.slug]);
+  }, [data, groups, allCards, premium, progress, lang.slug, wordCards]);
 
   // Bahasa terpilih digeser ke tengah daftar (tanpa menggulir halaman).
   const langBar = useRef<HTMLElement>(null);
