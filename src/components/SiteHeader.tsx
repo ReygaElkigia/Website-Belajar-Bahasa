@@ -4,7 +4,7 @@ import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { ChevronDown, Clapperboard, Crown, Ellipsis, Music, Sparkles, X } from "lucide-react";
+import { ChevronDown, Clapperboard, Crown, Ellipsis, Music, Sparkles, Trophy, X } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundControls, SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
@@ -113,6 +113,7 @@ function MoreSheet({ extra, onClose }: { extra: ReturnType<typeof navItems>; onC
 
   const tiles = [
     ...extra.map(({ href, label, short, icon }) => ({ href, label: short ?? label, icon })),
+    { href: "/peringkat/", label: "Peringkat", icon: Trophy },
     { href: "/video/", label: "Video", icon: Clapperboard },
     { href: "/tuu/", label: "Ikana", icon: Sparkles },
   ];

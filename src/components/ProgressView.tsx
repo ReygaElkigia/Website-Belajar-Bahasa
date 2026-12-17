@@ -14,6 +14,7 @@ import { CountUp } from "./fx/CountUp";
 import { TuuSettingsPanel } from "./companion/TuuSettingsPanel";
 import { Flag } from "@/components/Flag";
 import { READING_IDS, WORK_PART_IDS, WRITING_PART_IDS, workExamId, writingExamId } from "@/data/progressMeta";
+import { LeaderboardMini } from "./Leaderboard";
 
 const DAYS = 28;
 
@@ -332,6 +333,10 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
       </section>
 
       <AppPanel langs={languages} />
+
+      <section className="panel">
+        <LeaderboardMini />
+      </section>
 
       <TuuSettingsPanel compact />
 
