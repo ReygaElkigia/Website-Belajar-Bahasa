@@ -52,7 +52,7 @@ import { hsk6Bank } from "./bank/hsk-6";
 import { goetheC1Bank } from "./bank/goethe-c1";
 import { dalfC1Bank } from "./bank/dalf-c1";
 import { deleC1Bank } from "./bank/dele-c1";
-import { cilsTreBank } from "./bank/cils-tre-quattro";
+import { cilsTreBank } from "./bank/cils-tre-c1";
 import { cimaB2Bank } from "./bank/cima-b2";
 import { hindiB2Bank } from "./bank/hindi-b2";
 import { cuTflAdvancedBank } from "./bank/cu-tfl-advanced";
@@ -60,7 +60,9 @@ import { hsk79Bank } from "./bank/hsk-7-9";
 import { goetheC2Bank } from "./bank/goethe-c2";
 import { dalfC2Bank } from "./bank/dalf-c2";
 import { deleC2Bank } from "./bank/dele-c2";
-import { trki34Bank } from "./bank/trki-3-4";
+import { trki3Bank } from "./bank/trki-3";
+import { trki4Bank } from "./bank/trki-4";
+import { cilsQuattroBank } from "./bank/cils-quattro-c2";
 import { cimaC1Bank } from "./bank/cima-c1";
 import { hindiC1Bank } from "./bank/hindi-c1";
 import { cuTflSuperiorBank } from "./bank/cu-tfl-superior";
@@ -84,6 +86,8 @@ import { goetheHigher } from "./goethe";
 import { delfHigher } from "./delf";
 import { deleHigher } from "./dele";
 import { cilsHigher, torflHigher } from "./torflcils";
+import { torflC2 } from "./trki4";
+import { cilsC2 } from "./cilsQuattro";
 import { cimaHigher } from "./cima";
 import { cutflHigher } from "./cutflLevels";
 import { hindiHigher } from "./hindiLevels";
@@ -105,8 +109,8 @@ const after: Record<string, Exam[]> = {
   "goethe-a1": goetheHigher,
   "delf-a1": delfHigher,
   "dele-a1": deleHigher,
-  "trki-teu": torflHigher,
-  "cils-a1": cilsHigher,
+  "trki-teu": [...torflHigher, torflC2],
+  "cils-a1": [...cilsHigher, cilsC2],
   toafl: cimaHigher,
   "cu-tfl": cutflHigher,
   "hindi-a1": hindiHigher,
@@ -186,7 +190,7 @@ const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = {
   "goethe-c1": goetheC1Bank,
   "dalf-c1": dalfC1Bank,
   "dele-c1": deleC1Bank,
-  "cils-tre-quattro": cilsTreBank,
+  "cils-tre-c1": cilsTreBank,
   "cima-b2": cimaB2Bank,
   "hindi-b2": hindiB2Bank,
   "cu-tfl-advanced": cuTflAdvancedBank,
@@ -194,7 +198,9 @@ const BANKS: Record<string, Pick<Exam, "bank" | "taskGroups" | "taskAlias">> = {
   "goethe-c2": goetheC2Bank,
   "dalf-c2": dalfC2Bank,
   "dele-c2": deleC2Bank,
-  "trki-3-4": trki34Bank,
+  "trki-3": trki3Bank,
+  "trki-4": trki4Bank,
+  "cils-quattro-c2": cilsQuattroBank,
   "cima-c1": cimaC1Bank,
   "hindi-c1": hindiC1Bank,
   "cu-tfl-superior": cuTflSuperiorBank,

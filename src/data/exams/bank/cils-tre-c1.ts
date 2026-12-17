@@ -2,7 +2,7 @@ import type { Exam, Question } from "../types";
 import { gap, mc } from "../build";
 
 /**
- * Bank soal CILS TRE-C1 dan QUATTRO-C2: 9 soal per jenis tugas objektif, 6 per
+ * Bank soal CILS TRE-C1: 9 soal per jenis tugas objektif, 6 per
  * tugas menulis, dan 6 per tugas berbicara, bertahap dari Dasar (C1 mantap)
  * lewat Menengah (C1) ke Mahir (mendekati C2). Semua soal ditulis tim Tutur
  * meniru jenis tugas resmi CILS, bukan salinan soal resmi.
