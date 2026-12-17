@@ -10,7 +10,7 @@ import { ExamCbt } from "./ExamCbt";
 const SIM_ID = "simulasi";
 
 interface Props {
-  exam: Pick<Exam, "id" | "lang" | "parts">;
+  exam: Pick<Exam, "id" | "lang" | "parts"> & { name?: string };
   tts: string;
   dir: "ltr" | "rtl";
   /** Tampilkan mode simulasi: semua bagian berurutan dengan satu batas waktu. */
@@ -71,6 +71,7 @@ export function ExamParts({ exam, tts, dir, simulate, cbt }: Props) {
         <ExamRunner
           key={part.id}
           examId={exam.id}
+          examName={exam.name}
           langSlug={exam.lang}
           part={part}
           tts={tts}

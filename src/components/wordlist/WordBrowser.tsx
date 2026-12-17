@@ -9,6 +9,8 @@ import { SpeakButton } from "@/components/Speak";
 import { sfx } from "@/lib/sfx";
 import { tuu } from "@/lib/companion";
 import { isWordKnown, recordWord, setWordKnown, useWordScores, wordKey } from "@/lib/wordScores";
+import { usePathname } from "next/navigation";
+import { ReportButton } from "@/components/ReportButton";
 
 type Filter = "semua" | "belum" | "hafal";
 
@@ -32,6 +34,7 @@ const first = (m: string) => m.split(";")[0].trim();
 
 export function WordBrowser({ slug, tts, label, words }: Props) {
   const scores = useWordScores();
+  const path = usePathname();
   const [filter, setFilter] = useState<Filter>("semua");
   const [query, setQuery] = useState("");
   const [quiz, setQuiz] = useState(false);
@@ -102,6 +105,17 @@ export function WordBrowser({ slug, tts, label, words }: Props) {
                   >
                     <Check size={18} aria-hidden />
                   </button>
+                  <ReportButton
+                    variant="icon"
+                    target={{
+                      kind: "kata",
+                      lang: slug,
+                      ref: `kosakata/${k}`,
+                      where: `Kosakata ${label}`,
+                      href: path,
+                      text: [w.w, readingOf(w), w.m].filter(Boolean).join(" · "),
+                    }}
+                  />
                 </span>
               </li>
             );

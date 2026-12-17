@@ -227,21 +227,21 @@ Forse la risposta non sta nello scegliere l'una o l'altra, ma nell'usarle entram
   hindi: {
     server: `
 वेबसाइट नौ बजे से नहीं खुल रही है। क्या हुआ? | vebsāiṭ nau baje se nahīṃ khul rahī hai. kyā huā?
-प्रमोशन के बाद ट्रैफ़िक तीन गुना हो गया, इसलिए मुख्य सर्वर पर ज़रूरत से ज़्यादा लोड है। | pramośan ke bād ṭraifik tīn gunā ho gayā, islie mukhya sarvar par zarūrat se zyādā loḍ hai.
+प्रमोशन के बाद ट्रैफ़िक तीन गुना हो गया, इसलिए मुख्य सर्वर पर ज़रूरत से ज़्यादा लोड है। | pramoshan ke bād ṭraifik tīn gunā ho gayā, islie mukhya sarvar par zarūrat se zyādā loḍ hai.
 क्या ग्राहकों का कोई डेटा खोया या लीक हुआ है? | kyā grāhakoṃ kā koī ḍeṭā khoyā yā līk huā hai?
 नहीं। डेटा सुरक्षित है, और आख़िरी बैकअप कल रात लिया गया था। | nahīṃ. ḍeṭā surakṣit hai, aur ākhirī baikap kal rāt liyā gayā thā.
-वेबसाइट को फिर से चालू होने में कितना समय लगेगा? | vebsāiṭ ko phir se cālū hone meṃ kitnā samay lagegā?
-हम लोड का कुछ हिस्सा क्लाउड सर्वर पर भेज रहे हैं; लगभग तीस मिनट और लगेंगे। | ham loḍ kā kuch hissā klāuḍ sarvar par bhej rahe haiṃ; lagbhag tīs minaṭ aur lageṃge.
-ठीक है। मैं सोशल मीडिया पर ग्राहकों को सूचित कर देती हूँ। | ṭhīk hai. maiṃ sośal mīḍiyā par grāhakoṃ ko sūcit kar detī hūṃ.
-इसके बाद, अगले प्रमोशन से पहले हमें सिस्टम को ज़्यादा लोड पर टेस्ट करना होगा। | iske bād, agle pramośan se pahle hameṃ sisṭam ko zyādā loḍ par ṭesṭ karnā hogā.`,
+वेबसाइट को फिर से चालू होने में कितना समय लगेगा? | vebsāiṭ ko phir se chālū hone meṃ kitnā samay lagegā?
+हम लोड का कुछ हिस्सा क्लाउड सर्वर पर भेज रहे हैं; लगभग तीस मिनट और लगेंगे। | ham loḍ kā kuchh hissā klāuḍ sarvar par bhej rahe haiṃ; lagbhag tīs minaṭ aur lageṃge.
+ठीक है। मैं सोशल मीडिया पर ग्राहकों को सूचित कर देती हूँ। | ṭhīk hai. maiṃ soshal mīḍiyā par grāhakoṃ ko sūchit kar detī hūṃ.
+इसके बाद, अगले प्रमोशन से पहले हमें सिस्टम को ज़्यादा लोड पर टेस्ट करना होगा। | iske bād, agle pramoshan se pahle hameṃ sisṭam ko zyādā loḍ par ṭesṭ karnā hogā.`,
     panel: `
-क्या मशीनी अनुवाद विदेशी भाषाएँ सीखने को अनावश्यक बना देगा? | kyā maśīnī anuvād videśī bhāṣāeṃ sīkhne ko anāvaśyak banā degā?
-मुझे संदेह है। शब्दों का अनुवाद करना दूसरों के सोचने के ढंग को समझने जैसा नहीं है। | mujhe sandeh hai. śabdoṃ kā anuvād karnā dūsroṃ ke socne ke ḍhaṅg ko samajhne jaisā nahīṃ hai.
-फिर भी यह मानना पड़ेगा कि रोज़मर्रा की ज़्यादातर ज़रूरतों के लिए मशीन काफ़ी से ज़्यादा है। | phir bhī yah mānnā paṛegā ki rozmarrā kī zyādātar zarūratoṃ ke lie maśīn kāfī se zyādā hai.
+क्या मशीनी अनुवाद विदेशी भाषाएँ सीखने को अनावश्यक बना देगा? | kyā mashīnī anuvād videshī bhāṣāeṃ sīkhne ko anāvashyak banā degā?
+मुझे संदेह है। शब्दों का अनुवाद करना दूसरों के सोचने के ढंग को समझने जैसा नहीं है। | mujhe sandeh hai. shabdoṃ kā anuvād karnā dūsroṃ ke sochne ke ḍhaṅg ko samajhne jaisā nahīṃ hai.
+फिर भी यह मानना पड़ेगा कि रोज़मर्रा की ज़्यादातर ज़रूरतों के लिए मशीन काफ़ी से ज़्यादा है। | phir bhī yah mānnā paṛegā ki rozmarrā kī zyādātar zarūratoṃ ke lie mashīn kāfī se zyādā hai.
 समस्या ठीक यहीं है: जो "काफ़ी" है, वह धीरे-धीरे "गहरे" की जगह ले रहा है। | samasyā ṭhīk yahīṃ hai: jo "kāfī" hai, vah dhīre-dhīre "gahre" kī jagah le rahā hai.
 यानी आपके हिसाब से इस सुविधा की एक क़ीमत है? | yānī āpke hisāb se is suvidhā kī ek qīmat hai?
 बिल्कुल। भाषा सिर्फ़ एक औज़ार नहीं, बल्कि किसी संस्कृति का दरवाज़ा है। | bilkul. bhāṣā sirf ek auzār nahīṃ, balki kisī saṃskṛti kā darvāzā hai.
-मैं कुछ हद तक सहमत हूँ, लेकिन तकनीक उन लोगों के लिए पहला दरवाज़ा भी बन सकती है जिन्होंने सीखने की कभी हिम्मत नहीं की। | maiṃ kuch had tak sahmat hūṃ, lekin taknīk un logoṃ ke lie pahlā darvāzā bhī ban saktī hai jinhoṃne sīkhne kī kabhī himmat nahīṃ kī.
-शायद जवाब किसी एक को चुनने में नहीं, बल्कि दोनों का समझदारी से इस्तेमाल करने में है। | śāyad javāb kisī ek ko cunne meṃ nahīṃ, balki donoṃ kā samajhdārī se istemāl karne meṃ hai.`,
+मैं कुछ हद तक सहमत हूँ, लेकिन तकनीक उन लोगों के लिए पहला दरवाज़ा भी बन सकती है जिन्होंने सीखने की कभी हिम्मत नहीं की। | maiṃ kuchh had tak sahmat hūṃ, lekin taknīk un logoṃ ke lie pahlā darvāzā bhī ban saktī hai jinhoṃne sīkhne kī kabhī himmat nahīṃ kī.
+शायद जवाब किसी एक को चुनने में नहीं, बल्कि दोनों का समझदारी से इस्तेमाल करने में है। | shāyad javāb kisī ek ko chunne meṃ nahīṃ, balki donoṃ kā samajhdārī se istemāl karne meṃ hai.`,
   },
 };

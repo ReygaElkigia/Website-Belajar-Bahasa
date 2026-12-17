@@ -7,10 +7,10 @@ import { LEVELS, bankGroups, bankKey, levelOf, preview, saveBankScore, useBankSc
 import { gainXp } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { XP } from "@/data/gamify";
-import { QuestionView, type Result } from "./ExamRunner";
+import { QuestionView, answerText, type Result } from "./ExamRunner";
 
 interface Props {
-  exam: Pick<Exam, "id" | "lang" | "parts" | "bank" | "taskGroups" | "taskAlias">;
+  exam: Pick<Exam, "id" | "name" | "lang" | "parts" | "bank" | "taskGroups" | "taskAlias">;
   tts: string;
   dir: "ltr" | "rtl";
 }
@@ -103,6 +103,15 @@ export function ExamBank({ exam, tts, dir }: Props) {
           onNext={() => (last ? go({ kind: "list", task: t.name }) : step(1))}
           last={last}
           nextLabel={last ? "Kembali ke daftar soal" : "Soal berikutnya"}
+          report={{
+            kind: "soal",
+            lang: exam.lang,
+            ref: `ujian/${exam.id}/bank/${key}`,
+            where: `${exam.name} · Bank soal · ${shortName(t.name, t.group)} · Soal ${view.n + 1}`,
+            href: `/ujian/${exam.id}/`,
+            text: preview(q),
+            answer: answerText(q),
+          }}
         />
       </div>
     );

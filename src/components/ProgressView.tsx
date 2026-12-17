@@ -344,6 +344,9 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
         <div className="mt-4">
           <BackupPanel />
         </div>
+        <p className="small muted mt-4">
+          Menemukan soal atau kata yang keliru? Laporanmu tersimpan di <Link href="/laporan/">halaman Laporan kesalahan</Link>.
+        </p>
         <div className="btn-row mt-5">
           {confirm ? (
             <>
