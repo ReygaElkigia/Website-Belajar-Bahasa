@@ -13,6 +13,7 @@ import { UnitIcon } from "@/components/UnitIcon";
 import { LangPill } from "./LangPill";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundMenu } from "./sound/SoundMenu";
+import { LeaderboardMini } from "./Leaderboard";
 
 /** Halaman yang tampil tanpa navigasi samping (halaman awal punya tata letaknya sendiri). */
 export const BARE = ["/mulai"];
@@ -29,7 +30,7 @@ function useLang(langs: LangMeta[]) {
   return { path, lang: langs.find((l) => l.slug === slug) ?? null };
 }
 
-export const MORE_PATHS = ["/video", "/tuu", "/kredit", "/kontak", "/syarat", "/privasi", "/pengembalian-dana"];
+export const MORE_PATHS = ["/peringkat", "/video", "/tuu", "/kredit", "/kontak", "/syarat", "/privasi", "/pengembalian-dana"];
 
 /**
  * Menu utama mengikuti bahasa yang dipilih: Ujian, Latihan, dan Kamus hanya
@@ -131,6 +132,7 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
           </button>
           {more && (
             <div className="side-more-menu panel" id="side-more-menu">
+              <Link href="/peringkat/">Papan peringkat</Link>
               <Link href="/video/">Video pilihan</Link>
               <Link href="/tuu/">Kenalan dengan Ikana</Link>
               <Link href="/langganan/">{isPremium(acct) ? "Langganan Premium" : "Coba Premium"}</Link>
@@ -251,6 +253,16 @@ export function SideRail({ langs }: { langs: LangMeta[] }) {
             </span>
           </div>
         </div>
+      </section>
+
+      <section className="rail-card">
+        <div className="rail-head">
+          <h2>Papan peringkat</h2>
+          <Link href="/peringkat/" className="rail-link">
+            Lihat
+          </Link>
+        </div>
+        <LeaderboardMini />
       </section>
 
       {acct.ready && (!acct.account || acct.account.kind === "guest") ? (
