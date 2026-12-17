@@ -166,6 +166,88 @@ const court: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...oCourt(1, "Bonne nouvelle pour les jardiniers urbains. La ville de Nantes lance un permis de végétaliser. Concrètement, les habitants qui le souhaitent pourront planter des fleurs ou des plantes grimpantes au pied des arbres, le long des façades ou dans des bacs installés sur les trottoirs. La demande se fait en ligne, et la ville fournit gratuitement la terre et les premières graines. En contrepartie, les habitants s'engagent à entretenir leurs plantations, sans utiliser de pesticides. Si un espace est laissé à l'abandon, la ville pourra retirer le permis.", [
+    {
+      q: "Que permet ce permis aux habitants ?",
+      opts: ["Planter des végétaux dans certains espaces de la rue", "Cultiver un potager dans les parcs municipaux", "Couper les arbres situés devant leur immeuble"],
+      explain: "Warga boleh menanam bunga atau tanaman rambat « au pied des arbres, le long des façades ou dans des bacs » di trotoar. Taman kota tidak disebut.",
+    },
+    {
+      q: "Quelle obligation les habitants doivent-ils respecter ?",
+      opts: ["Entretenir leurs plantations sans pesticides", "Payer la terre et les graines fournies", "Arroser tous les arbres de leur rue"],
+      explain: "« En contrepartie, les habitants s'engagent à entretenir leurs plantations, sans utiliser de pesticides. » Tanah dan benih diberikan gratis.",
+    },
+  ]),
+  ...oCourt(1, "Femme: Docteur Hamon, depuis quelques années, les médecins peuvent prescrire de l'activité physique, comme un médicament. À qui s'adresse ce sport sur ordonnance ? Homme: Surtout aux patients atteints de maladies chroniques, comme le diabète ou certaines maladies cardiaques. Une activité adaptée, encadrée par des professionnels formés, réduit les symptômes, et parfois même la quantité de médicaments nécessaires. Femme: Pourquoi n'est-il pas plus répandu ? Homme: Le principal frein, c'est l'argent. Les séances ne sont pas remboursées par la Sécurité sociale, sauf par certaines mutuelles ou certaines villes. Résultat, les patients qui en auraient le plus besoin, souvent les plus modestes, y renoncent.", [
+    {
+      q: "À qui le sport sur ordonnance s'adresse-t-il surtout ?",
+      opts: ["Aux personnes atteintes de maladies chroniques", "Aux sportifs blessés en compétition", "Aux enfants qui ne font pas de sport à l'école"],
+      explain: "« Surtout aux patients atteints de maladies chroniques, comme le diabète ou certaines maladies cardiaques. »",
+    },
+    {
+      q: "Quel est, selon le médecin, le principal obstacle à son développement ?",
+      opts: ["Les séances sont rarement remboursées.", "Les médecins refusent de le prescrire.", "Les patients n'aiment pas faire du sport."],
+      explain: "« Le principal frein, c'est l'argent » : Sécurité sociale tidak mengganti biayanya, sehingga pasien kurang mampu mundur.",
+    },
+  ]),
+  // Tambahan · Menengah
+  ...oCourt(
+    2,
+    "Depuis plusieurs hivers, les pharmaciens font face à des ruptures de stock de médicaments pourtant très courants, comme certains antibiotiques pour enfants. Comment expliquer qu'un pays riche manque de produits aussi simples ? La raison tient surtout à la mondialisation de la production. Pour réduire les coûts, la fabrication des principes actifs a été concentrée dans un petit nombre d'usines, principalement en Asie. Qu'une seule de ces usines connaisse un problème, et c'est toute la chaîne qui se bloque. Pour limiter le risque, le gouvernement impose désormais aux laboratoires de constituer des stocks de sécurité de plusieurs mois pour les médicaments jugés essentiels. Il souhaite aussi relocaliser en Europe la production de certaines molécules, mais cela prendra des années.",
+    [
+      {
+        q: "Selon le journaliste, quelle est la principale cause des pénuries ?",
+        opts: ["La concentration de la production dans un petit nombre d'usines", "Une forte hausse de la consommation de médicaments", "Le manque de pharmacies dans les petites villes"],
+        explain: "Produksi bahan aktif terpusat di sedikit pabrik; bila satu pabrik bermasalah, « c'est toute la chaîne qui se bloque ».",
+      },
+      {
+        q: "Quelle mesure le gouvernement a-t-il déjà prise ?",
+        opts: ["Obliger les laboratoires à constituer des stocks de sécurité", "Relocaliser immédiatement toute la production en Europe", "Baisser le prix des antibiotiques pour enfants"],
+        explain: "Stok pengaman « impose désormais » sudah berlaku. Relokasi ke Eropa baru keinginan dan « prendra des années ».",
+      },
+    ],
+  ),
+  ...oCourt(
+    2,
+    "Homme: Depuis deux mille dix-sept, la loi reconnaît aux salariés un droit à la déconnexion. Qu'est-ce que cela change concrètement ? Femme: La loi oblige les entreprises de plus de cinquante salariés à négocier les modalités de ce droit, par exemple les horaires pendant lesquels on n'envoie pas de courriels. Mais elle ne fixe aucune règle précise, et elle ne prévoit pas de sanction si la négociation n'aboutit pas. Homme: Donc, rien n'a changé ? Femme: Ce serait exagéré. Certaines entreprises bloquent les messageries le soir, et ça fonctionne plutôt bien. Mais le plus difficile, c'est la culture. Tant que les cadres répondront eux-mêmes à leurs courriels à minuit, leurs équipes se sentiront obligées d'en faire autant.",
+    [
+      {
+        q: "Que prévoit la loi, selon la chercheuse ?",
+        opts: ["Les entreprises doivent négocier la manière d'appliquer ce droit.", "Les courriels professionnels sont interdits après dix-huit heures.", "Les entreprises qui ne l'appliquent pas paient une amende."],
+        explain: "Perusahaan wajib merundingkan pelaksanaannya, tetapi hukum « ne fixe aucune règle précise » dan tidak ada sanksi.",
+      },
+      {
+        q: "Quel est, selon elle, l'obstacle le plus difficile ?",
+        opts: ["L'exemple des cadres qui répondent tard le soir", "Le blocage technique des messageries", "Le refus des salariés de se déconnecter"],
+        explain: "« Le plus difficile, c'est la culture » : selama atasan membalas surel tengah malam, tim merasa wajib ikut. Pemblokiran surel justru disebut berhasil.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...oCourt(
+    3,
+    "Homme: Madame Roux, vous dirigez des fouilles d'archéologie préventive. De quoi s'agit-il exactement ? Femme: Avant de construire une route, un lotissement ou un centre commercial, l'État peut exiger qu'on vérifie si le sous-sol contient des vestiges. Si c'est le cas, on fouille avant que les engins ne détruisent tout. Homme: Et ce sont les constructeurs qui paient ? Femme: En grande partie, oui, à travers une redevance et le financement des fouilles. D'où les critiques, d'ailleurs : on nous accuse de retarder les chantiers et d'alourdir la facture. Homme: Ces critiques sont-elles injustes ? Femme: Pas entièrement. Il arrive que les délais soient trop longs, et nous devons nous améliorer. Mais rappelons que sans ces fouilles, la plupart des sites découverts ces trente dernières années auraient tout simplement disparu sous le béton. Ce n'est pas un luxe, c'est notre seule chance de connaître ce passé.",
+    [
+      {
+        q: "Qui finance principalement les fouilles préventives ?",
+        opts: ["Les aménageurs qui construisent", "Les musées qui exposent les objets trouvés", "Les communes où se déroulent les fouilles"],
+        explain: "« En grande partie, oui » : pihak yang membangun membayar lewat retribusi dan pendanaan penggalian.",
+      },
+      {
+        q: "Comment l'archéologue réagit-elle aux critiques ?",
+        opts: ["Elle en admet une partie, tout en défendant l'utilité des fouilles.", "Elle les rejette comme totalement injustes.", "Elle propose de supprimer les fouilles trop longues."],
+        explain: "« Pas entièrement » : ia mengakui penundaan kadang terlalu lama, tetapi tanpa penggalian situs-situs itu akan lenyap di bawah beton.",
+      },
+    ],
+  ),
+  ...oCourt(3, "Après avoir presque disparu en France dans les années quatre-vingt, la consigne des bouteilles en verre fait son retour dans plusieurs régions. Le principe : le consommateur paie quelques centimes de plus, qu'il récupère en rapportant la bouteille vide au magasin. Celle-ci est ensuite lavée et réutilisée jusqu'à cinquante fois. Sur le papier, le bénéfice environnemental est considérable, puisque laver une bouteille demande bien moins d'énergie que d'en fondre une pour en fabriquer une nouvelle. Encore faut-il que les distances restent courtes. Si une bouteille doit parcourir des centaines de kilomètres en camion jusqu'à l'unité de lavage, l'avantage disparaît en grande partie. C'est pourquoi les promoteurs du système misent sur un réseau de petites stations de lavage, au plus près des producteurs.", [
+    {
+      q: "À quelle condition la consigne est-elle vraiment bénéfique pour l'environnement ?",
+      opts: ["Si les bouteilles ne parcourent pas de longues distances", "Si les bouteilles sont fondues après chaque usage", "Si le montant de la consigne est élevé"],
+      explain: "« Encore faut-il que les distances restent courtes » (encore faut-il que + subjonctif = syaratnya). Melebur botol justru lebih boros energi daripada mencucinya.",
+    },
+  ]),
 ];
 
 const long: Question[] = [
@@ -268,6 +350,94 @@ const long: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...oLong(
+    1,
+    "Bonjour à tous. Je voudrais commencer par une question : quand vous préparez un examen, que faites-vous ? La plupart d'entre vous relisent leurs notes, plusieurs fois, en surlignant les passages importants. C'est rassurant. Plus on relit, plus le texte nous semble familier, et l'on a l'impression de le connaître. Malheureusement, cette impression est en grande partie une illusion. Reconnaître une information n'est pas la même chose que savoir la retrouver seul, devant une feuille blanche. Les recherches en psychologie cognitive montrent qu'une méthode est beaucoup plus efficace : se tester. Fermer son cahier et essayer de se rappeler ce qu'on a appris, répondre à des questions, expliquer la leçon à quelqu'un. C'est plus fatigant, et l'on se trompe souvent, mais c'est précisément cet effort qui renforce la mémoire. Deuxième conseil : répartir ses révisions dans le temps. Trois séances de vingt minutes, espacées de quelques jours, valent mieux qu'une seule séance d'une heure la veille de l'examen. Autrement dit, pour retenir, il faut accepter d'oublier un peu entre deux révisions.",
+    [
+      {
+        q: "Pourquoi relire ses notes donne-t-il une fausse impression de maîtrise ?",
+        opts: ["On reconnaît le texte sans savoir retrouver seul l'information.", "On surligne trop de passages inutiles.", "On se fatigue trop vite en relisant."],
+        explain: "« Reconnaître une information n'est pas la même chose que savoir la retrouver seul, devant une feuille blanche. »",
+      },
+      {
+        q: "Que recommande la conférencière ?",
+        opts: ["Se tester et espacer les révisions dans le temps", "Réviser une heure entière la veille de l'examen", "Relire ses notes avec des surligneurs de couleurs différentes"],
+        explain: "Dua saran: menguji diri sendiri (« se tester ») dan membagi waktu belajar, tiga sesi 20 menit lebih baik daripada satu jam di malam sebelum ujian.",
+      },
+    ],
+  ),
+  ...oLong(
+    1,
+    "Homme: Madame la maire, depuis le premier janvier, la vitesse est limitée à trente kilomètres heure dans toute votre ville. Pourquoi une telle mesure ? Femme: Pour deux raisons principales. La sécurité d'abord : à trente, une voiture s'arrête beaucoup plus vite, et un piéton heurté a bien plus de chances de survivre. Le bruit ensuite, qui diminue nettement. Homme: En tant que président de l'association des usagers des transports, je ne conteste pas ces objectifs. Mais vous avez oublié les bus. Ils roulent désormais plus lentement, et certains trajets ont été allongés de dix minutes. Les gens qui n'ont pas de voiture sont donc les premiers pénalisés. Femme: Nos chiffres montrent un allongement beaucoup plus faible, mais j'entends votre remarque. Nous allons maintenir la limite à cinquante sur les grands boulevards empruntés par les bus. Homme: Dans ce cas, je serai le premier à défendre la mesure.",
+    [
+      {
+        q: "Quels objectifs la maire met-elle en avant ?",
+        opts: ["Améliorer la sécurité et réduire le bruit", "Réduire la pollution de l'air et les embouteillages", "Pousser les habitants à prendre le bus"],
+        explain: "« La sécurité d'abord… Le bruit ensuite. » Polusi udara dan kemacetan tidak disebut.",
+      },
+      {
+        q: "Quel compromis la maire propose-t-elle ?",
+        opts: ["Garder la limite à cinquante sur les grands axes empruntés par les bus", "Rendre les bus gratuits pendant un an", "Revenir à cinquante dans toute la ville"],
+        explain: "« Nous allons maintenir la limite à cinquante sur les grands boulevards empruntés par les bus. » Bagian kota lainnya tetap 30.",
+      },
+    ],
+  ),
+  // Tambahan · Menengah
+  ...oLong(
+    2,
+    "Pourquoi est-il si difficile de changer d'avis, même face à des preuves ? Les psychologues ont un nom pour l'un des mécanismes en jeu : le biais de confirmation. Il s'agit de notre tendance à rechercher, à retenir et à juger convaincantes les informations qui confirment ce que nous pensons déjà, tout en écartant celles qui nous contredisent. Ce n'est pas une question d'intelligence. Les personnes les plus instruites y sont tout aussi sujettes, et elles sont même parfois plus habiles pour trouver des arguments en faveur de leurs convictions. On en conclut souvent qu'il suffirait de donner davantage d'informations aux gens pour qu'ils changent d'avis. L'expérience montre que c'est rarement le cas. Lorsqu'une croyance est liée à notre identité, à notre groupe, la contredire frontalement peut même la renforcer. Que faire, alors ? Certaines études suggèrent qu'il est plus efficace de poser des questions que d'asséner des faits, par exemple de demander à quelqu'un d'expliquer en détail comment fonctionne ce qu'il défend. Bien souvent, en essayant, il découvre lui-même les limites de ses connaissances. Et surtout, il faut commencer par soi-même : nous voyons très bien les biais des autres, beaucoup moins les nôtres.",
+    [
+      {
+        q: "Selon la conférencière, qui est concerné par le biais de confirmation ?",
+        opts: ["Tout le monde, y compris les personnes très instruites", "Surtout les personnes peu instruites", "Seulement les militants politiques"],
+        explain: "« Ce n'est pas une question d'intelligence » : orang berpendidikan tinggi « y sont tout aussi sujettes ».",
+      },
+      {
+        q: "Quelle méthode lui semble la plus efficace pour faire évoluer une opinion ?",
+        opts: ["Demander à la personne d'expliquer en détail ce qu'elle défend", "Lui présenter le plus grand nombre possible de faits contraires", "Éviter complètement d'en discuter avec elle"],
+        explain: "Lebih efektif « poser des questions que d'asséner des faits ». Membantah langsung dengan banyak fakta justru bisa memperkuat keyakinan.",
+      },
+    ],
+  ),
+  ...oLong(
+    2,
+    "Femme: Monsieur Bernard, vous avez créé une ferme sur le toit d'un supermarché parisien. Peut-on vraiment nourrir les villes grâce à l'agriculture urbaine ? Homme: Les nourrir entièrement, non, et je ne l'ai jamais prétendu. Mais nous produisons chaque année plusieurs tonnes de légumes vendus directement en bas de l'immeuble, sans transport, et cueillis le matin même. Femme: En tant qu'agronome, je reste prudente. Les surfaces disponibles sur les toits sont minuscules par rapport aux besoins d'une ville comme Paris. Même en couvrant tous les toits possibles, on ne produirait qu'une petite part des légumes consommés. Et certaines installations, avec des serres chauffées et éclairées, consomment beaucoup d'énergie. Homme: C'est vrai pour certains projets, pas pour le nôtre, qui fonctionne en plein air. Et vous oubliez l'essentiel : des centaines d'écoliers viennent chaque année découvrir comment pousse une tomate. Femme: Là-dessus, je vous rejoins entièrement. La valeur de ces fermes est sans doute plus pédagogique qu'alimentaire. Ce que je crains, c'est qu'elles servent d'alibi pendant qu'on continue de bétonner les terres agricoles autour des villes.",
+    [
+      {
+        q: "Pourquoi l'agronome est-elle sceptique ?",
+        opts: ["Les toits disponibles sont trop petits pour couvrir les besoins de la ville.", "Les légumes cultivés sur les toits sont de mauvaise qualité.", "Les habitants refusent d'acheter ces légumes."],
+        explain: "Luas atap « minuscules par rapport aux besoins » ; seluruh atap pun hanya menghasilkan sebagian kecil sayur yang dikonsumsi.",
+      },
+      {
+        q: "Sur quel point les deux intervenants sont-ils d'accord ?",
+        opts: ["Ces fermes ont un réel intérêt pédagogique.", "Les serres chauffées sont indispensables en ville.", "L'agriculture urbaine peut nourrir toute une ville."],
+        explain: "« Là-dessus, je vous rejoins entièrement » : nilai kebun atap « plus pédagogique qu'alimentaire ».",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...oLong(
+    3,
+    "Mesdames et messieurs, en France, depuis la fin des années soixante-dix, nous sommes tous présumés donneurs d'organes. Autrement dit, la loi considère que toute personne décédée accepte le prélèvement de ses organes, sauf si elle s'y est opposée de son vivant, notamment en s'inscrivant sur un registre national des refus. Sur le papier, le système devrait donc fournir tous les greffons nécessaires. Or, des milliers de patients restent chaque année sur liste d'attente, et plusieurs centaines meurent faute d'avoir reçu un organe à temps. Comment expliquer ce paradoxe ? Il faut d'abord rappeler que seule une petite minorité de décès permet un prélèvement, dans des conditions médicales très particulières. Mais il existe une seconde raison, plus surprenante. Dans environ un cas sur trois, le prélèvement n'a pas lieu parce que les proches s'y opposent. Juridiquement, les médecins ne sont pas obligés de leur demander leur accord. Dans les faits, ils ne prélèvent presque jamais contre la volonté d'une famille en deuil, et je crois qu'ils ont raison. Le problème, c'est que bien souvent, ces familles ignorent ce que le défunt aurait souhaité. Dans le doute, elles refusent. Ma conclusion sera donc simple. La loi a fait sa part. Ce qui manque, c'est une conversation. Dites à vos proches ce que vous voulez. C'est cette parole, et non un article de loi, qui permettra de sauver des vies.",
+    [
+      {
+        q: "Que signifie le principe du consentement présumé ?",
+        opts: ["Toute personne est considérée comme donneuse, sauf si elle a exprimé son refus.", "Seules les personnes inscrites sur un registre peuvent donner leurs organes.", "Les familles doivent signer une autorisation avant tout prélèvement."],
+        explain: "Setiap orang dianggap setuju « sauf si elle s'y est opposée de son vivant ». Registernya adalah daftar penolakan, bukan daftar donor.",
+      },
+      {
+        q: "Pourquoi le prélèvement n'a-t-il pas lieu dans environ un cas sur trois ?",
+        opts: ["Les proches s'y opposent, souvent faute de connaître la volonté du défunt.", "La loi oblige les médecins à obtenir l'accord écrit de la famille.", "Les conditions médicales ne permettent pas le prélèvement."],
+        explain: "Keluarga menolak karena « ignorent ce que le défunt aurait souhaité ». Kondisi medis adalah alasan lain yang disebut terpisah, dan hukum tidak mewajibkan izin keluarga.",
+      },
+      {
+        q: "Que pense le conférencier de l'attitude des médecins face aux familles ?",
+        opts: ["Il approuve qu'ils respectent le refus des proches.", "Il souhaite qu'ils prélèvent même contre l'avis des familles.", "Il leur reproche de ne pas informer les familles."],
+        explain: "Dokter hampir tidak pernah mengambil organ bertentangan dengan keluarga, « et je crois qu'ils ont raison ». Solusinya adalah percakapan dalam keluarga, bukan memaksa.",
+      },
+    ],
+  ),
 ];
 
 // ================================================================
@@ -362,6 +532,88 @@ const informatif: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...eInf(
+    1,
+    "Un mentor pour trouver sa voie\nTrouver un stage ou un premier emploi n'est pas seulement une question de diplôme. C'est aussi une question de réseau, et tous les jeunes n'en disposent pas. Partant de ce constat, plusieurs associations mettent en relation des lycéens et des étudiants avec des professionnels bénévoles, qui les accompagnent pendant une année. Au programme : une rencontre par mois, des conseils pour rédiger un CV, la préparation d'entretiens, parfois une visite sur le lieu de travail du mentor.\nLes résultats sont encourageants. Selon une association, huit jeunes accompagnés sur dix trouvent un stage ou un emploi dans les six mois. Les mentors, eux, disent apprendre beaucoup : « Ces jeunes m'obligent à expliquer mon métier autrement et à regarder mon entreprise avec un œil neuf », confie l'un d'eux. Le principal défi reste de recruter assez de bénévoles, car la demande des jeunes dépasse largement l'offre.",
+    [
+      {
+        q: "À quel problème ces associations veulent-elles répondre ?",
+        opts: ["Tous les jeunes n'ont pas de réseau professionnel.", "Les jeunes ne font pas assez d'études.", "Les entreprises ne proposent plus de stages."],
+        explain: "Mencari kerja juga « une question de réseau, et tous les jeunes n'en disposent pas ». Kurangnya studi atau lowongan magang tidak disebut.",
+      },
+      {
+        q: "Quelle difficulté les associations rencontrent-elles ?",
+        opts: ["Elles manquent de mentors bénévoles.", "Les jeunes accompagnés trouvent rarement un emploi.", "Les mentors jugent l'expérience inutile."],
+        explain: "« Le principal défi reste de recruter assez de bénévoles. » Delapan dari sepuluh anak muda justru mendapat pekerjaan atau magang.",
+      },
+    ],
+  ),
+  ...eInf(
+    1,
+    "Des plages sans tabac\nDe plus en plus de communes du littoral interdisent de fumer sur leurs plages pendant l'été. Des panneaux indiquent les zones concernées, et les contrevenants s'exposent à une amende. L'objectif est double. Il s'agit d'abord de protéger les baigneurs, en particulier les enfants, de la fumée. Mais l'argument environnemental pèse tout autant : les mégots abandonnés dans le sable figurent parmi les déchets les plus fréquents sur les plages, et un seul mégot peut polluer plusieurs centaines de litres d'eau en libérant des substances toxiques.\nLes fumeurs ne sont pas tous convaincus, et certains dénoncent une mesure excessive en plein air. Pour l'instant pourtant, les contrôles restent rares : les mairies comptent surtout sur la pression des autres vacanciers pour faire respecter la règle.",
+    [
+      {
+        q: "Quel argument environnemental l'article avance-t-il ?",
+        opts: ["Les mégots polluent le sable et l'eau.", "La fumée abîme la végétation des dunes.", "Les fumeurs allument des feux sur la plage."],
+        explain: "Puntung rokok termasuk sampah paling umum di pantai, dan satu puntung « peut polluer plusieurs centaines de litres d'eau ».",
+      },
+      {
+        q: "Comment l'interdiction est-elle surtout appliquée ?",
+        opts: ["Grâce à la pression des autres vacanciers plutôt qu'à des contrôles", "Grâce à des contrôles quotidiens de la police municipale", "Grâce à l'interdiction de vendre des cigarettes près des plages"],
+        explain: "« Les contrôles restent rares : les mairies comptent surtout sur la pression des autres vacanciers. »",
+      },
+    ],
+  ),
+  // Tambahan · Menengah
+  ...eInf(
+    2,
+    "Les épluchures ne vont plus à la poubelle\nDepuis le 1er janvier 2024, toutes les collectivités françaises doivent proposer à leurs habitants une solution pour trier leurs biodéchets, c'est-à-dire les restes alimentaires et les déchets verts. Ces déchets représentent près d'un tiers du contenu de nos poubelles ordinaires. Jusqu'ici, ils étaient le plus souvent incinérés ou enfouis, alors qu'ils peuvent être transformés en compost ou en biogaz.\nPour appliquer cette obligation, les communes disposent d'une grande liberté. Certaines distribuent des composteurs individuels aux habitants qui possèdent un jardin. D'autres installent des composteurs collectifs au pied des immeubles, gérés par des habitants volontaires. Les grandes villes, enfin, mettent en place des bacs spécifiques ramassés par camion, comme pour le verre ou le papier.\nSur le terrain, la mise en œuvre reste inégale. Plusieurs mois après l'entrée en vigueur de l'obligation, une partie des Français déclaraient n'avoir reçu aucune information de leur commune. Certaines collectivités invoquent le coût de la collecte, d'autres la difficulté à convaincre les habitants de changer leurs habitudes.\nLes expériences les plus réussies ont pourtant un point commun : un accompagnement de proximité. Là où des « guides composteurs » viennent expliquer les gestes, répondre aux questions et rassurer sur les odeurs, la participation progresse nettement. Preuve que le tri ne dépend pas seulement de l'équipement, mais aussi de la confiance.",
+    [
+      {
+        q: "Que doivent faire les collectivités depuis 2024 ?",
+        opts: ["Proposer aux habitants une solution pour trier leurs biodéchets", "Interdire les déchets verts dans les jardins privés", "Installer un composteur dans chaque logement"],
+        explain: "Semua pemerintah daerah « doivent proposer à leurs habitants une solution pour trier leurs biodéchets ». Bentuknya bebas, tidak harus komposter di tiap rumah.",
+      },
+      {
+        q: "Que montre le deuxième paragraphe ?",
+        opts: ["Les communes choisissent librement la manière d'appliquer l'obligation.", "Toutes les communes ont adopté la même solution.", "Seules les grandes villes sont concernées par l'obligation."],
+        explain: "« Les communes disposent d'une grande liberté » : komposter pribadi, komposter bersama, atau tempat sampah khusus.",
+      },
+      {
+        q: "Quelles difficultés certaines collectivités mettent-elles en avant ?",
+        opts: ["Le coût de la collecte et les habitudes des habitants", "Le manque de place dans les jardins", "L'opposition des agriculteurs au compost"],
+        explain: "« Certaines collectivités invoquent le coût de la collecte, d'autres la difficulté à convaincre les habitants. »",
+      },
+      {
+        q: "Selon l'article, qu'est-ce qui favorise le plus la participation ?",
+        opts: ["Un accompagnement des habitants sur le terrain", "La distribution de bacs plus grands", "Des amendes pour ceux qui ne trient pas"],
+        explain: "Di tempat yang ada « guides composteurs », partisipasi « progresse nettement » ; kuncinya kepercayaan, bukan hanya peralatan.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...eInf(
+    3,
+    "La fin de l'argent liquide ?\nPaiement sans contact, smartphone, virement instantané : en quelques années, les espèces ont perdu du terrain dans la plupart des pays européens. En France, elles restent très utilisées pour les petits achats chez les commerçants, mais leur part ne cesse de reculer, et de nombreux jeunes déclarent ne presque jamais avoir de billets sur eux. Dans le même temps, des milliers de distributeurs automatiques ont disparu, en particulier dans les communes rurales, où les banques jugent leur entretien trop coûteux.\nCette évolution est souvent présentée comme un progrès naturel : le paiement électronique est rapide, il évite de transporter de l'argent et facilite la lutte contre la fraude fiscale. Certains pays du nord de l'Europe se sont d'ailleurs longtemps fixé l'objectif d'une société presque sans espèces.\nCe mouvement n'est pourtant pas sans risques, et certains de ces pays ont récemment nuancé leur position. Une partie de la population, notamment les personnes âgées ou en situation de précarité, maîtrise mal les outils numériques ou ne dispose pas de compte bancaire. Pour elles, l'argent liquide reste le seul moyen de payer, mais aussi de contrôler un budget serré : il est plus facile de savoir ce qui reste dans un porte-monnaie que sur une application. À cela s'ajoute une vulnérabilité collective. Une panne géante ou une cyberattaque pourrait paralyser l'ensemble des paiements d'un pays.\nC'est pourquoi la Banque centrale européenne défend le maintien des espèces aux côtés de l'euro numérique en préparation. Il ne s'agit pas de refuser l'innovation, mais de garantir que chacun conserve le choix de son moyen de paiement.",
+    [
+      {
+        q: "Pourquoi l'argent liquide reste-t-il important pour certaines personnes précaires ?",
+        opts: ["Il leur permet de payer et de mieux suivre un budget serré.", "Il leur permet d'échapper aux impôts.", "Il leur évite de se déplacer jusqu'aux distributeurs."],
+        explain: "Uang tunai adalah satu-satunya cara membayar bagi mereka dan membantu « contrôler un budget serré ». Mesin ATM justru makin sedikit, jadi opsi ketiga keliru.",
+      },
+      {
+        q: "Quelle « vulnérabilité collective » l'auteur évoque-t-il ?",
+        opts: ["Une panne ou une cyberattaque pourrait bloquer tous les paiements.", "Les fraudeurs préfèrent le paiement électronique.", "Les banques pourraient refuser les billets."],
+        explain: "« Une panne géante ou une cyberattaque pourrait paralyser l'ensemble des paiements d'un pays. » Pembayaran elektronik justru disebut membantu melawan penipuan pajak.",
+      },
+      {
+        q: "Quelle position le texte défend-il en conclusion ?",
+        opts: ["Garantir le libre choix du moyen de paiement plutôt que supprimer les espèces", "Renoncer au projet d'euro numérique", "Accélérer la disparition des espèces"],
+        explain: "« Il ne s'agit pas de refuser l'innovation, mais de garantir que chacun conserve le choix » : uang tunai dipertahankan berdampingan dengan euro digital.",
+      },
+    ],
+  ),
 ];
 
 const argumentatif: Question[] = [
@@ -452,6 +704,88 @@ const argumentatif: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...eArg(
+    1,
+    "Ouvrons grand les portes des musées\nDans de nombreux musées français, l'entrée coûte entre quinze et vingt euros. Pour une famille de quatre personnes, une visite devient vite une dépense importante. Je propose que les musées publics deviennent gratuits pour tous, comme c'est déjà le cas au Royaume-Uni pour les grandes collections nationales.\nOn m'objectera que la gratuité a un coût. C'est vrai, mais ces musées sont déjà largement financés par l'argent public : nous les payons donc deux fois, par nos impôts puis par notre billet. Surtout, la gratuité change le rapport au musée. On peut y entrer vingt minutes pour voir un seul tableau, revenir la semaine suivante, y emmener un ami. Le musée cesse alors d'être une sortie exceptionnelle pour devenir un lieu familier.\nLéa Martin, médiatrice culturelle",
+    [
+      {
+        q: "Comment l'auteure répond-elle à l'objection du coût ?",
+        opts: ["Les citoyens financent déjà les musées par leurs impôts.", "Les boutiques des musées rapportent assez d'argent.", "Les touristes étrangers paieraient pour tout le monde."],
+        explain: "Museum sudah dibiayai uang publik, jadi « nous les payons donc deux fois, par nos impôts puis par notre billet ».",
+      },
+      {
+        q: "Selon elle, que changerait la gratuité ?",
+        opts: ["On fréquenterait le musée plus souvent et plus simplement.", "Les musées accueilleraient moins de touristes.", "Les visites guidées deviendraient obligatoires."],
+        explain: "Orang bisa mampir 20 menit, kembali minggu depan, mengajak teman: museum menjadi « un lieu familier ».",
+      },
+    ],
+  ),
+  ...eArg(
+    1,
+    "Laissons nos enfants aller seuls à l'école\nIl y a quarante ans, la plupart des enfants de dix ans allaient seuls à l'école. Aujourd'hui, ils sont une minorité. Les parents invoquent la circulation et les dangers de la rue. Je les comprends, mais je crois que nous nous trompons de risque.\nEn accompagnant nos enfants partout, nous les privons d'un apprentissage précieux : s'orienter, traverser une rue, prendre une décision seul, faire face à un petit imprévu. Ces compétences ne s'acquièrent pas du jour au lendemain, à quatorze ans, lorsqu'on leur accorde brusquement leur liberté.\nIl ne s'agit pas d'être imprudent. On peut commencer par un trajet court, le faire plusieurs fois ensemble, puis laisser l'enfant partir avec un camarade. Mais à force de vouloir les protéger de tout, nous risquons de les rendre moins capables de se protéger eux-mêmes.\nThomas Girard, père de trois enfants",
+    [
+      {
+        q: "Selon l'auteur, quel risque les parents oublient-ils ?",
+        opts: ["Leurs enfants n'apprennent pas à se débrouiller seuls.", "Leurs enfants font moins d'exercice physique.", "Leurs enfants arrivent en retard à l'école."],
+        explain: "« Nous nous trompons de risque » : anak kehilangan kesempatan belajar mandiri (orientasi, menyeberang, mengambil keputusan).",
+      },
+      {
+        q: "Que conseille-t-il aux parents ?",
+        opts: ["Accorder l'autonomie peu à peu, en commençant par un trajet court", "Laisser les enfants totalement libres dès la maternelle", "Attendre que l'enfant ait quatorze ans"],
+        explain: "Mulai dari rute pendek, dilakukan bersama beberapa kali, lalu anak berangkat dengan teman. Usia 14 tahun justru contoh kebebasan yang datang terlalu tiba-tiba.",
+      },
+    ],
+  ),
+  // Tambahan · Menengah
+  ...eArg(
+    2,
+    "Faut-il encore apprendre à écrire à la main ?\nDans certains pays, l'écriture cursive a disparu des programmes scolaires, remplacée par l'apprentissage du clavier. Après tout, disent ses détracteurs, qui écrit encore des lettres ? Les adultes passent leurs journées devant un écran, et les élèves d'aujourd'hui seront les salariés de demain. Pourquoi consacrer des heures à un geste appelé à disparaître ?\nCet argument a l'apparence du bon sens. Il repose pourtant sur une confusion entre l'outil et ce qu'il permet d'apprendre. Écrire à la main n'est pas seulement une technique de communication. De nombreuses études suggèrent que le tracé des lettres aide les jeunes enfants à les reconnaître, et donc à apprendre à lire. D'autres travaux montrent que les étudiants qui prennent des notes à la main retiennent mieux le contenu d'un cours que ceux qui tapent sur un ordinateur : comme ils ne peuvent pas tout noter, ils sont obligés de reformuler, donc de comprendre.\nIl ne s'agit pas pour autant de refuser le numérique. Savoir taper vite et correctement est devenu indispensable, et l'école aurait tort de l'ignorer. Mais pourquoi faudrait-il choisir ? L'un n'exclut pas l'autre, à condition de ne pas sacrifier l'apprentissage le plus lent, et le plus fragile, au profit du plus pratique.\nOn perd rarement une compétence d'un seul coup. On la perd par petites économies de temps successives, jusqu'au jour où l'on découvre qu'on ne sait plus faire.",
+    [
+      {
+        q: "Quel argument les adversaires de l'écriture manuscrite avancent-ils ?",
+        opts: ["Ce geste serait inutile dans un monde où l'on écrit surtout sur écran.", "L'écriture cursive serait trop difficile pour les jeunes enfants.", "Les enseignants ne sauraient plus l'enseigner."],
+        explain: "« Qui écrit encore des lettres ? » Orang dewasa bekerja di depan layar, jadi menulis tangan dianggap « un geste appelé à disparaître ».",
+      },
+      {
+        q: "Selon l'auteur, pourquoi la prise de notes à la main est-elle efficace ?",
+        opts: ["Elle oblige à reformuler, donc à comprendre.", "Elle permet de noter davantage d'informations.", "Elle est plus rapide que la saisie au clavier."],
+        explain: "Karena tidak bisa mencatat semuanya, mahasiswa « sont obligés de reformuler, donc de comprendre ». Justru mereka mencatat lebih sedikit.",
+      },
+      {
+        q: "Quelle est la position de l'auteur sur le clavier ?",
+        opts: ["Il faut aussi l'enseigner, sans renoncer à l'écriture manuscrite.", "Il faut l'interdire à l'école primaire.", "Il doit remplacer peu à peu l'écriture à la main."],
+        explain: "« L'un n'exclut pas l'autre » : mengetik penting, asal pembelajaran menulis tangan tidak dikorbankan.",
+      },
+      {
+        q: "Que veut dire la dernière phrase du texte ?",
+        opts: ["Une compétence disparaît peu à peu, à force de petits renoncements.", "Il faut gagner du temps pour acquérir plus de compétences.", "On ne perd jamais vraiment une compétence apprise."],
+        explain: "Keterampilan hilang « par petites économies de temps successives » : sedikit demi sedikit, bukan sekaligus.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...eArg(
+    3,
+    "Reconstruire à l'identique, ou oser son époque ?\nChaque fois qu'un monument célèbre est détruit, par un incendie, une guerre ou une catastrophe naturelle, le même débat ressurgit. Faut-il le reconstruire tel qu'il était, pierre par pierre, ou profiter de l'occasion pour y inscrire la marque de notre temps ? L'émotion pousse presque toujours vers la première solution. On veut retrouver ce que l'on a perdu, comme si l'on pouvait effacer la blessure.\nJe comprends cette émotion, et je la partage. Mais il faut rappeler une évidence que l'on oublie volontiers : la plupart des monuments que nous admirons ne sont pas restés « tels qu'ils étaient ». Les cathédrales ont été modifiées, agrandies, restaurées au fil des siècles, souvent dans le style de l'époque de chaque intervention. Certaines flèches que l'on croit médiévales datent en réalité du XIXe siècle. Le « à l'identique » est donc parfois moins fidèle à l'histoire qu'il n'y paraît : il fige un instant arbitraire de la vie d'un édifice.\nFaut-il pour autant laisser les architectes contemporains libres de tout ? Certainement pas. Plus d'un projet « audacieux » proposé après un incendie relevait davantage du coup de communication que de la réflexion architecturale. L'audace n'est pas une vertu en soi.\nLa vraie question n'est peut-être pas de choisir entre copie et création, mais de savoir ce que nous voulons transmettre. Une reconstruction fidèle peut être un choix légitime, à condition qu'elle soit assumée comme un choix, et non présentée comme la seule façon possible de respecter le passé.",
+    [
+      {
+        q: "Pourquoi l'auteur juge-t-il discutable la notion de reconstruction « à l'identique » ?",
+        opts: ["Les monuments ont déjà été transformés à de nombreuses reprises au cours de leur histoire.", "Les techniques de construction anciennes ont été entièrement perdues.", "Une reconstruction à l'identique coûte beaucoup plus cher."],
+        explain: "Katedral « modifiées, agrandies, restaurées au fil des siècles », jadi « à l'identique » hanya membekukan « un instant arbitraire ». Teknik dan biaya tidak dibahas.",
+      },
+      {
+        q: "Que pense l'auteur de certains projets « audacieux » ?",
+        opts: ["Ils visaient davantage à faire parler d'eux qu'à penser l'architecture.", "Ils étaient la meilleure façon d'honorer le passé.", "Ils restaient trop fidèles au monument d'origine."],
+        explain: "Proyek itu « relevait davantage du coup de communication que de la réflexion architecturale » ; « L'audace n'est pas une vertu en soi. »",
+      },
+      {
+        q: "Quelle est la conclusion de l'auteur ?",
+        opts: ["Reconstruire à l'identique est légitime si c'est un choix assumé, et non une obligation.", "Il faut toujours préférer une architecture contemporaine.", "Il vaut mieux ne pas reconstruire les monuments détruits."],
+        explain: "Rekonstruksi setia boleh « à condition qu'elle soit assumée comme un choix », bukan disajikan sebagai satu-satunya cara menghormati masa lalu. Ia juga menolak kebebasan total arsitek modern.",
+      },
+    ],
+  ),
 ];
 
 // ================================================================
@@ -459,7 +793,7 @@ const argumentatif: Question[] = [
 // ================================================================
 
 const ARG_CHECK = [
-  "Pengantar: konteks, masalah, dan posisi Anda dengan jelas.",
+  "Pengantar: konteks, masalah, dan posisimu dengan jelas.",
   "Dua atau tiga argumen dalam paragraf terpisah, masing-masing dengan contoh konkret.",
   "Penghubung logis bervariasi (en effet, par ailleurs, en revanche, par conséquent, néanmoins).",
   "Mengakui pendapat lawan lalu membantahnya (Certes…, mais… / On objectera que…).",
@@ -538,7 +872,7 @@ const ecrit: Question[] = [
 const DEBAT_CHECK = [
   "Memperkenalkan dokumen dan merumuskan masalahnya (Ce document soulève la question de savoir si…).",
   "Mengumumkan posisi dan rencana (Je pense que… Je présenterai d'abord…, puis…).",
-  "Dua atau tiga argumen dengan contoh konkret, termasuk dari negara Anda.",
+  "Dua atau tiga argumen dengan contoh konkret, termasuk dari negaramu.",
   "Kesimpulan yang menegaskan posisi.",
   "Siap membela pendapat saat penguji membantah (Je comprends votre objection, mais…).",
 ];

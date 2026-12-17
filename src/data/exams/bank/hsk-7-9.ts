@@ -58,6 +58,21 @@ const listenTf: Question[] = [
     { s: "机器识别古籍文字以后，仍须专业人员校对。", ok: true, explain: "Karena banyak 异体字 (yìtǐzì, varian aksara) dan 通假字 (tōngjiǎzì, aksara pinjaman), hasil mesin 尚难令人满意 (belum memuaskan), 故 (maka) 仍须专业人员逐字校对 (zhúzì jiàoduì, diperiksa huruf demi huruf)." },
     { s: "有学者认为，古籍数字化以后便无须再修复原件。", ok: false, explain: "Para ahli justru menyatakan 数字化不能取代对原件的保护与修复 (tidak dapat menggantikan perawatan dan restorasi naskah asli); keduanya 相辅相成 (xiāng fǔ xiāng chéng, saling melengkapi)." },
   ]),
+  // Tambahan Dasar: pengumuman layanan publik
+  ...judge(1, "从下个月起，本市地铁二号线将试行“静音车厢”。每列列车的第一节和最后一节车厢被设为静音车厢，车厢内会张贴明显的标识。在静音车厢里，乘客使用手机时应调成静音或佩戴耳机，交谈时尽量轻声细语。地铁公司表示，静音车厢以倡导为主，不会对乘客进行罚款。试行期为三个月，届时将根据乘客的反馈，决定是否在其他线路推广。", [
+    { s: "在静音车厢里，乘客不得交谈。", ok: false, explain: "Penumpang hanya diminta 交谈时尽量轻声细语 (qīng shēng xì yǔ, bicara pelan-pelan), bukan dilarang bicara. Aturannya pun 以倡导为主 (bersifat imbauan) tanpa denda." },
+    { s: "试行结束后，地铁公司将决定是否在其他线路推广。", ok: true, explain: "届时将根据乘客的反馈，决定是否在其他线路推广 = pada waktunya (setelah tiga bulan) akan diputuskan, berdasarkan masukan penumpang, apakah diperluas ke jalur lain. 届时 (jièshí) = pada saat itu." },
+  ]),
+  // Tambahan Menengah: sains populer tentang tidur
+  ...judge(2, "不少学生考试前喜欢熬夜复习，认为多花时间总能多记一些。然而，睡眠研究表明，人在睡眠过程中，大脑并没有停止工作，而是在对白天接收的信息进行整理和巩固，把短期记忆转化为长期记忆。因此，牺牲睡眠来换取复习时间，往往得不偿失。此外，研究还发现，二三十分钟的午睡有助于恢复注意力；但午睡一旦超过一个小时，人醒来后反而容易头脑昏沉，需要较长时间才能进入状态。", [
+    { s: "睡眠过程中，大脑会对白天的信息进行整理。", ok: true, explain: "大脑并没有停止工作，而是在对白天接收的信息进行整理和巩固 (gǒnggù) = otak tidak berhenti bekerja, melainkan menata dan memperkuat informasi siang hari menjadi ingatan jangka panjang." },
+    { s: "午睡的时间越长，恢复注意力的效果越好。", ok: false, explain: "Yang membantu adalah tidur siang 二三十分钟 (20 sampai 30 menit). 午睡一旦超过一个小时 (begitu lebih dari satu jam), orang justru 头脑昏沉 (tóunǎo hūnchén, kepala berat dan linglung)." },
+  ]),
+  // Tambahan Mahir: kuliah arkeologi dengan 书面语
+  ...judge(3, "碳十四测年法是考古学中应用最为广泛的断代手段之一。其原理在于，生物在存活期间不断与外界交换碳元素，体内碳十四的含量与大气大致相当；生物死亡后，交换随即停止，碳十四则按固定速率衰变，其半衰期约为五千七百三十年。据此，测定遗存中碳十四的残余量，即可推算其死亡年代。需要指出的是，该方法仅适用于木炭、骨骼、种子等含碳的有机遗存，石器、陶器本身无法直接测定，通常须借助同一地层中的有机物间接推断。此外，由于历史上大气中碳十四的含量并非恒定不变，所得数据尚须依据树木年轮等资料加以校正，方能转换为较为可靠的日历年代。", [
+    { s: "碳十四测年法可以直接测定石器的年代。", ok: false, explain: "该方法仅适用于…含碳的有机遗存 (yíliú, sisa peninggalan) seperti arang, tulang, dan biji; 石器、陶器本身无法直接测定 = alat batu dan gerabah tidak bisa diukur langsung, hanya disimpulkan dari bahan organik di lapisan tanah yang sama." },
+    { s: "由于大气中碳十四的含量曾有变化，测定数据需要校正。", ok: true, explain: "大气中碳十四的含量并非恒定不变 (héngdìng, tetap) = kadarnya pernah berubah, sehingga data 尚须…加以校正 (jiàozhèng, dikalibrasi), misalnya dengan data 树木年轮 (lingkaran tahun pohon)." },
+  ]),
 ];
 
 // ---------- 听力: 长对话与讲座 ----------
@@ -85,6 +100,21 @@ const listenLong: Question[] = [
     { q: "关于经由日语传入的词语，可以知道什么？", opts: ["字形是汉字，意义却经过了重新诠释", "数量很少，影响不大", "全部是音译词", "已经被汉语淘汰了"], explain: "其词形虽为汉字，意义却经过了重新诠释 (quánshì) = bentuknya aksara Han, tetapi maknanya ditafsirkan ulang. 数量亦相当可观 (kěguān) = jumlahnya cukup besar, jadi bukan sedikit." },
     { q: "对于外来词，讲座持什么态度？", opts: ["可视为语言更新的契机，但不宜滥用", "应当全面禁止使用", "越多越好，不必加以限制", "正式场合应优先使用外来词"], explain: "与其担忧…不如将借词视为语言自我更新的契机 (qìjī, peluang), tetapi 这并不意味着可以滥用 (lànyòng, memakai berlebihan); di forum resmi 仍以使用译名为宜 (sebaiknya pakai padanan Mandarin)." },
   ]),
+  // Tambahan Dasar: wawancara tentang program mentor karyawan baru
+  ...listen(1, "男：张经理，听说贵公司为每位新员工都安排了一位“导师”，这个制度是怎么运作的？女：新员工入职后的头半年，我们会从同一部门挑选一位经验丰富的老员工，专门负责带他。导师除了教业务，还要帮新人熟悉公司文化，解答生活上的问题。男：老员工本身工作就很忙，他们愿意当导师吗？女：一开始确实有人觉得是额外负担。所以我们规定，担任导师期间，适当减少他们的日常工作量，带新人的成效也会计入年终考核。现在很多老员工都主动报名。男：这个制度效果怎么样？女：最明显的是新员工的流失率下降了。以前不少人干了两三个月就走了，现在第一年的留任率提高了将近三成。", [
+    { q: "公司怎样鼓励老员工担任导师？", opts: ["减少其工作量并计入年终考核", "给导师发一大笔奖金", "规定所有老员工必须当导师", "让导师提前晋升"], explain: "适当减少他们的日常工作量 (beban kerja harian dikurangi) dan 带新人的成效也会计入年终考核 (hasil membimbing dihitung dalam penilaian akhir tahun). Bonus dan kenaikan jabatan tidak disebut." },
+    { q: "导师制带来的最明显的变化是什么？", opts: ["新员工的流失率下降了", "老员工的工作更忙了", "公司招聘的人数增加了", "新员工的工资提高了"], explain: "最明显的是新员工的流失率 (liúshīlǜ, tingkat karyawan keluar) 下降了; tingkat bertahan tahun pertama 提高了将近三成 (naik hampir 30%)." },
+  ]),
+  // Tambahan Menengah: wawancara pakar tentang kota spons
+  ...listen(2, "女：最近经常听到“海绵城市”这个说法，能请您解释一下吗？男：简单地说，就是让城市像海绵一样，下雨时能把雨水吸收、储存起来，需要时再释放和利用。传统的做法是修更多、更粗的排水管道，把雨水尽快排走。但是，城市地面大多被水泥和沥青覆盖，雨水渗不下去，一旦降雨超过管道的能力，就会出现内涝。女：那海绵城市具体是怎么做的呢？男：比如铺设透水砖，让雨水能渗进地下；修建下沉式绿地和雨水花园，暂时储存雨水；收集起来的雨水还可以用来浇灌绿地、冲洗道路。女：听起来很理想，推广起来难吗？男：难点主要在老城区。老城区建筑密集、地下管线复杂，改造成本高，而且涉及规划、水务、园林等多个部门，协调起来不容易。所以我们一般是新区全面按标准建设，老城区则结合旧城改造逐步推进。", [
+    { q: "与传统做法相比，海绵城市的思路有什么不同？", opts: ["让雨水就地吸收、储存和利用", "修建更粗的排水管道", "用水泥覆盖更多地面", "把雨水尽快排进河里"], explain: "Cara lama adalah 把雨水尽快排走 (membuang air hujan secepatnya lewat pipa), sedangkan kota spons 把雨水吸收、储存起来，需要时再释放和利用 = menyerap, menyimpan, lalu memanfaatkan air hujan." },
+    { q: "男的认为在老城区推广海绵城市难在哪里？", opts: ["改造成本高，部门协调难", "居民普遍反对", "缺少专业的技术人员", "老城区很少下雨"], explain: "老城区建筑密集、地下管线复杂，改造成本高 (biaya renovasi tinggi), 而且涉及…多个部门，协调起来不容易 (melibatkan banyak instansi sehingga sulit dikoordinasikan)." },
+  ]),
+  // Tambahan Mahir: kuliah sosiologi
+  ...listen(3, "今天我们讨论社会网络研究中的一个经典命题，即“弱关系的力量”。上世纪七十年代，美国社会学家格兰诺维特调查了一批通过人际关系找到工作的人，发现为他们提供关键信息的，往往并非亲朋好友，而是平时只偶尔联系的熟人。其解释是：强关系中的成员彼此相似，掌握的信息高度重合；弱关系则如同桥梁，连接着不同的社交圈，能够带来圈子之外的新信息。这一发现颇具启发性，但亦不宜将其绝对化。其一，弱关系传递的多为信息，而在需要信任与担保的场合，诸如推荐职位、借贷互助，强关系往往更为关键。其二，在社交媒体高度发达的今天，人们维系弱关系的成本大为降低，弱关系的数量剧增，其价值是否随之稀释，尚有待新的实证研究加以检验。", [
+    { q: "根据讲座，弱关系为什么能在求职中发挥作用？", opts: ["能带来社交圈以外的新信息", "弱关系的成员彼此更信任", "熟人比亲友更愿意帮忙", "弱关系的数量比强关系少"], explain: "弱关系则如同桥梁 (qiáoliáng, jembatan)，连接着不同的社交圈 = ikatan lemah menghubungkan lingkaran sosial yang berbeda sehingga membawa informasi baru. Anggota 强关系 (ikatan kuat) saling mirip sehingga informasinya 高度重合 (banyak tumpang tindih)." },
+    { q: "讲者对“弱关系的力量”持什么态度？", opts: ["肯定其启发性，但认为不宜绝对化", "认为该理论已经完全过时", "认为强关系没有任何价值", "认为社交媒体证明了该理论完全正确"], explain: "这一发现颇具启发性 (qǐfāxìng, membuka wawasan)，但亦不宜将其绝对化 (tidak boleh dimutlakkan). Ia menyebut dua batas: urusan yang butuh kepercayaan lebih bergantung pada 强关系, dan dampak media sosial 尚有待…检验 (masih perlu diuji)." },
+  ]),
 ];
 
 // ---------- 阅读: 长文理解 ----------
@@ -101,6 +131,15 @@ const LEGACY =
 
 const REPLICATE =
   "科学结论之所以可信，很大程度上在于其可重复性：同一实验在相同条件下由不同研究者实施，理应得出一致的结果。然而，在心理学、医学等领域，诸多曾被广泛引用的研究在重复实验中未能得到验证，学界称之为“可重复性危机”。\n\n究其原因，固然不乏个别学者弄虚作假，但更为普遍的症结在于学术评价体制。期刊倾向于刊发结果“显著”、“新颖”的论文，而结果为阴性或仅是重复前人工作的研究，往往难以发表。研究者为求发表，便可能在数据分析中有意无意地反复尝试，直至得出“理想”的结论。此类做法虽未必构成造假，却大大增加了偶然结果被当作规律的风险。\n\n鉴于此，一些学者倡导“预注册”制度，即研究者在收集数据之前，便将研究假设与分析方法公之于众，以杜绝事后“挑数据”的可能。亦有期刊开始接受重复研究和阴性结果，以期矫正发表偏差。诚然，这些措施并非一劳永逸，但它们至少表明，科学共同体具备自我纠错的能力，而这恰恰是科学有别于其他知识体系的根本所在。";
+
+const NIGHT =
+  "夜幕降临，城市里的夜市、深夜食堂、二十四小时书店渐次热闹起来。近年来，许多城市把发展“夜间经济”作为拉动消费的新途径，延长商场和景区的营业时间，增开夜间公交线路。\n\n夜间经济的好处显而易见。对于白天忙于工作的上班族来说，晚上才是购物、休闲的主要时段；对于商家而言，营业时间延长，意味着更多的客流和收入；夜市摊位还为不少人提供了就业和创业的机会。\n\n然而，夜间经济也带来了一些问题。噪音扰民、垃圾增多、交通拥堵，常常引起附近居民的不满。有的城市尝试划定专门的夜市街区，规定营业结束时间，并安排专人负责清扫，力求在热闹与安宁之间找到平衡。";
+
+const FOURDAY =
+  "每周工作四天、休息三天，这在过去听起来像是天方夜谭，如今却已在一些国家和企业付诸实践。在一项为期半年的试点中，数十家企业在不降低工资的前提下，将员工的工作时间缩减为每周四天。结果显示，多数企业的营业收入基本持平，员工的病假天数和离职率则有所下降。参与者普遍表示，多出的一天让他们有更多时间陪伴家人、发展爱好，回到岗位后精力更为充沛。\n\n不过，四天工作制并非放之四海而皆准。对于医院、商场、物流等需要持续提供服务的行业而言，简单地减少一天工作，很可能影响服务质量，必须通过轮班等方式重新安排人力。此外，也有员工反映，为了在四天内完成原来五天的任务，工作节奏明显加快，压力反而增大。\n\n由此可见，四天工作制成功与否，关键不在于形式上少上一天班，而在于能否借机精简低效的会议和流程，真正提高单位时间的工作效率。";
+
+const SHAPE =
+  "语言是否会影响人的思维？这一问题由来已久。二十世纪上半叶，萨丕尔与沃尔夫的学说被后人概括为“语言相对论”，其强式观点认为，语言决定思维，人无法思考其母语中缺乏相应词汇的概念。此说一度风行，却也招致诸多批评：倘若语言果真决定思维，翻译便无从实现，儿童在掌握语言之前亦无法进行任何思考，这显然与事实不符。\n\n然而，强式观点的式微，并不意味着语言对思维毫无影响。近几十年的实验研究为其弱式观点提供了一定支持。以颜色为例，俄语中浅蓝与深蓝分属两个基本词汇，研究发现，俄语母语者区分这两种颜色的速度略快于英语母语者。由此可见，语言虽不能框定思维的边界，却可能影响人们感知与分类的习惯。\n\n诚然，此类研究的效应往往较为微弱，且易受实验设计的左右，其结论仍需审慎看待。但无论如何，语言与思维的关系已不再被简单地理解为“决定”与“被决定”，而是一种相互作用、彼此塑造的过程。";
 
 const readText: Question[] = [
   // Dasar: artikel kota, kosakata HSK 6 atas
@@ -120,6 +159,21 @@ const readText: Question[] = [
     { q: "作者认为，“可重复性危机”更为普遍的原因是：", opts: ["学术评价体制的导向", "个别学者弄虚作假", "实验设备普遍落后", "研究者能力不足"], explain: "固然不乏个别学者弄虚作假，但更为普遍的症结在于学术评价体制 = memang ada pemalsuan oleh segelintir orang, tetapi akar yang lebih umum adalah sistem penilaian yang hanya gemar menerbitkan hasil «显著» dan «新颖»." },
     { q: "实行“预注册”制度的目的是：", opts: ["防止事后挑选数据", "加快论文的发表", "减少研究经费", "保护研究者的隐私"], explain: "预注册 (yù zhùcè) = mengumumkan hipotesis dan metode sebelum mengumpulkan data, 以杜绝事后“挑数据”的可能 (dùjué, menutup kemungkinan memilih-milih data setelahnya)." },
     { q: "作者对上述改革措施持什么态度？", opts: ["肯定其意义，也承认其局限", "认为能一劳永逸地解决问题", "认为它们毫无作用", "认为它们损害了科学的声誉"], explain: "诚然，这些措施并非一劳永逸 (yì láo yǒng yì, beres sekali untuk selamanya) = mengakui keterbatasannya; 但它们至少表明…自我纠错的能力 = tetap menilai positif." },
+  ]),
+  // Tambahan Dasar: artikel ekonomi kota
+  ...read(1, NIGHT, [
+    { q: "根据第二段，下面哪一项不是文中提到的夜间经济的好处？", opts: ["缓解了城市的交通拥堵", "满足了上班族购物休闲的需要", "增加了商家的客流和收入", "提供了就业和创业的机会"], explain: "Paragraf dua menyebut tiga manfaat: waktu belanja bagi 上班族, pemasukan pedagang, dan lapangan kerja. 交通拥堵 (kemacetan) justru disebut di paragraf tiga sebagai masalah yang ditimbulkan, bukan diatasi." },
+    { q: "为了解决夜间经济带来的问题，有的城市采取了什么办法？", opts: ["划定专门的夜市街区并规定结束时间", "完全禁止夜市营业", "取消夜间公交线路", "让附近居民搬离市中心"], explain: "划定专门的夜市街区 (menetapkan kawasan khusus pasar malam), 规定营业结束时间 (menentukan jam tutup), dan 安排专人负责清扫 (petugas kebersihan khusus)." },
+  ]),
+  // Tambahan Menengah: isu ketenagakerjaan, sikap penulis
+  ...read(2, FOURDAY, [
+    { q: "根据试点结果，可以知道什么？", opts: ["多数企业的收入基本没有减少", "员工的工资普遍降低了", "员工的病假天数增加了", "所有企业都决定继续实行"], explain: "营业收入基本持平 (chípíng, relatif sama) = pendapatan sebagian besar perusahaan tetap. Gaji tidak dipotong (不降低工资), sedangkan cuti sakit dan tingkat keluar justru 有所下降 (agak turun)." },
+    { q: "作者认为四天工作制成功的关键是什么？", opts: ["借机精简流程，提高工作效率", "让所有行业都少上一天班", "加快员工的工作节奏", "延长每天的工作时间"], explain: "关键不在于形式上少上一天班，而在于能否借机精简 (jīngjiǎn, merampingkan) 低效的会议和流程. Ritme kerja yang makin cepat justru disebut sebagai masalah, dan 并非放之四海而皆准 berarti tidak cocok untuk semua bidang." },
+  ]),
+  // Tambahan Mahir: esai linguistik, argumen dan sikap penulis
+  ...read(3, SHAPE, [
+    { q: "文中批评语言相对论强式观点的理由是：", opts: ["若语言决定思维，翻译与儿童掌握语言前的思考都无从解释", "俄语母语者区分颜色的速度更快", "语言与思维之间毫无关系", "实验研究的效应过于明显"], explain: "倘若语言果真决定思维，翻译便无从实现，儿童在掌握语言之前亦无法进行任何思考 = jika bahasa benar-benar menentukan pikiran, penerjemahan mustahil dan anak sebelum berbahasa tak bisa berpikir, 显然与事实不符 (jelas bertentangan dengan fakta). Data bahasa Rusia justru mendukung versi lemah." },
+    { q: "作者对支持弱式观点的研究持什么态度？", opts: ["承认其提供了一定支持，但认为结论须审慎看待", "认为已经彻底证明了语言决定思维", "认为这些研究毫无价值", "认为应当停止相关研究"], explain: "为其弱式观点提供了一定支持 = memberi dukungan tertentu, tetapi 效应往往较为微弱 (efeknya lemah) dan 易受实验设计的左右, sehingga 其结论仍需审慎看待 (shěnshèn, harus disikapi hati-hati)." },
   ]),
 ];
 
@@ -142,6 +196,14 @@ const XINDAYA =
   "严复在《天演论》的“译例言”中提出“信、达、雅”三字，此后这一主张长期被中国译界奉为圭臬。（1）______，然而对“雅”的理解，历来众说纷纭。\n\n严复所谓的“雅”，主要指采用汉代以前的古雅文字。（2）______。后世译者则多将“雅”引申为译文的文采与风格，主张译文应与原作风格相称：原作质朴，译文便不宜刻意雕琢。\n\n由此可见，“信、达、雅”之所以历久弥新，（3）______。每一代译者都在其框架内注入新的理解，使之与时俱进。";
 const XINDAYA_S = ["这在白话文尚未通行的时代，是为了让译作更易为当时的士大夫所接受", "因此，现代译者应当一律采用文言翻译", "并不在于其定义一成不变，而恰恰在于它留有阐释的空间", "“信”与“达”分别指忠实于原文与译文通顺，对此学界争议不大"];
 
+const SHELF =
+  "去年，本市在十几个地铁站设立了“共享书架”。（1）______。乘客可以随手取一本书在车上阅读，看完后放回任意一个站点的书架即可，不需要办理任何手续。\n\n起初，不少人担心书会有借无还。（2）______：一年下来，书架上的书不但没有减少，还多了许多市民主动捐出的旧书。管理人员说，偶尔也有书丢失，但比例很低。\n\n如今，共享书架已经成为地铁站里一道温暖的风景。（3）______，也让这座城市多了一份书香。";
+const SHELF_S = ["事实却出人意料", "它不仅让乘客的通勤时间变得更加充实", "书架上摆放着小说、散文、科普读物等各类图书", "所以地铁公司决定向借书的乘客收取押金"];
+
+const ORAL =
+  "长期以来，历史书写主要依赖官方档案与文献典籍。（1）______。普通人的日常经验、情感与记忆，往往湮没于宏大叙事之中，鲜有记载。\n\n口述史的兴起，在一定程度上弥补了这一缺憾。研究者通过访谈亲历者，记录其对往事的回忆，使工人、农民、移民等群体得以“发声”。（2）______，这些口述材料常常能够揭示档案中未曾提及的细节，为理解历史提供新的视角。\n\n然而，口述史的局限亦不容忽视。记忆并非对往事的忠实录像，而是会随时间推移、个人立场乃至访谈情境而发生改变。（3）______，方能去伪存真，充分发挥其史料价值。";
+const ORAL_S = ["因此，研究者须将口述材料与文献、实物等相互印证", "然而，这些资料大多出自精英之手，关注的多为政治与军事要事", "由此可见，口述材料比档案更为可靠", "与冷冰冰的数字和条文相比"];
+
 const readSent: Question[] = [
   // Dasar: petunjuk kata hubung yang jelas (然而, 却, 当然)
   fill(1, NOTES, NOTES_S, 1, 3, "这 merujuk pada kebiasaan mencatat dengan laptop yang dianggap banyak orang cepat dan mudah dicari; lalu 然而 (rán'ér) membalikkan arah: tulisan tangan justru membantu pemahaman."),
@@ -155,6 +217,14 @@ const readSent: Question[] = [
   fill(3, XINDAYA, XINDAYA_S, 1, 3, "Kalimat sesudahnya berbunyi 然而对“雅”的理解，历来众说纷纭 (zhòng shuō fēn yún, pendapat beragam); jadi bagian ini harus menyatakan bahwa 信 dan 达 relatif tidak diperdebatkan."),
   fill(3, XINDAYA, XINDAYA_S, 2, 0, "Melanjutkan penjelasan 雅 versi Yan Fu (bahasa klasik pra-Han) dengan alasan historisnya: pembaca saat itu adalah 士大夫 (shìdàfū, kaum terpelajar). Kalimat «一律采用文言» bertentangan dengan tafsiran para penerjemah sesudahnya."),
   fill(3, XINDAYA, XINDAYA_S, 3, 2, "Menjawab 之所以历久弥新 (lì jiǔ mí xīn, tetap segar meski lama) dengan pola 不在于…而在于…; kalimat berikutnya (每一代译者都…注入新的理解) mendukung gagasan «ruang tafsir»."),
+  // Tambahan Dasar: berita kota dengan petunjuk 起初, 不仅…也…
+  fill(1, SHELF, SHELF_S, 1, 2, "Kalimat sesudahnya menjelaskan cara meminjam buku, jadi rumpang ini harus lebih dulu memperkenalkan isi rak: 摆放着小说、散文、科普读物等 (berisi novel, esai, buku sains populer, dan lain-lain)."),
+  fill(1, SHELF, SHELF_S, 2, 0, "起初…担心 (awalnya khawatir) disusul kenyataan yang berbeda: 事实却出人意料 (kenyataannya justru di luar dugaan); titik dua (：) mengantar rinciannya. Kalimat tentang 押金 (uang jaminan) bertentangan dengan 不需要办理任何手续 (tanpa prosedur apa pun)."),
+  fill(1, SHELF, SHELF_S, 3, 1, "Pasangan 不仅…也… (bùjǐn… yě…): rak buku bukan saja membuat waktu perjalanan 更加充实 (lebih berisi), 也让这座城市多了一份书香 (juga menambah suasana gemar membaca di kota)."),
+  // Tambahan Mahir: esai historiografi
+  fill(3, ORAL, ORAL_S, 1, 1, "Kalimat sesudahnya menyebut pengalaman orang biasa 湮没于宏大叙事 (tenggelam dalam narasi besar); maka rumpang ini menjelaskan sebabnya: arsip dan kitab 出自精英之手 (ditulis kaum elite) dan berfokus pada urusan politik serta militer."),
+  fill(3, ORAL, ORAL_S, 2, 3, "与…相比 (dibandingkan dengan …) membuka perbandingan: dibanding angka dan pasal yang kaku (冷冰冰), bahan lisan 能够揭示…细节 (mampu mengungkap detail). Koma sesudah rumpang menunjukkan klausa ini belum selesai."),
+  fill(3, ORAL, ORAL_S, 3, 0, "Ingatan bisa berubah, 因此 (karena itu) bahan lisan perlu 相互印证 (xiānghù yìnzhèng, saling dikonfirmasi) dengan dokumen dan benda; pola …方能… (barulah dapat) menutup kalimat. Kalimat «比档案更为可靠» bertentangan dengan paragraf tentang keterbatasan ingatan."),
 ];
 
 // ---------- 阅读: 词语与成语 ----------
@@ -208,6 +278,50 @@ const readWord: Question[] = [
       ["听取", "听从", "夺取", "录取"],
     ],
     explain: "着眼于 (zhuóyǎn yú) = berfokus pada; 着想 dipakai dalam 为…着想. 然 (rán) = namun, gaya tulis untuk kontras; 故 = maka, 亦 = juga. 以致 (yǐzhì) = sehingga (akibat yang tidak diinginkan); 以便/以免 menyatakan tujuan. 听取意见 (tīngqǔ yìjiàn) = mendengarkan masukan; 听从 = menuruti perintah.",
+  }),
+  // Tambahan Dasar
+  mc({ task: R_WORD, level: 1, prompt: `${PICK}\n他做事一向（　），接到任务马上动手，从不拖泥带水。`, opts: ["干脆利落", "优柔寡断", "犹豫不决", "粗心大意"], explain: "干脆利落 (gāncuì lìluo) = cekatan dan tegas, sejalan dengan 从不拖泥带水 (tidak pernah bertele-tele). 优柔寡断 dan 犹豫不决 = ragu-ragu, 粗心大意 = ceroboh." }),
+  gap({
+    task: R_WORD,
+    level: 1,
+    prompt: GAP,
+    text: "本届城市马拉松共有三千多名志愿者参与服务。他们[0]在补给站、医疗点和终点区域，为选手递水、指路、提供帮助。一位志愿者说，虽然站了一整天很累，但看到选手们[1]地冲过终点，自己也觉得特别有[2]。",
+    gaps: [
+      ["分布", "分配", "分享", "分析"],
+      ["兴高采烈", "无精打采", "垂头丧气", "漫不经心"],
+      ["成就感", "好奇心", "自尊心", "方向感"],
+    ],
+    explain: "分布在 (fēnbù zài) = tersebar di berbagai tempat; 分配 = membagikan dan butuh objek. 兴高采烈 (xìng gāo cǎi liè) = gembira bersemangat; 无精打采/垂头丧气 = lesu atau putus asa, 漫不经心 = acuh tak acuh. 有成就感 (chéngjiùgǎn) = merasa puas karena berhasil berbuat sesuatu.",
+  }),
+  // Tambahan Menengah
+  mc({ task: R_WORD, level: 2, prompt: `${PICK}\n这部悬疑片情节（　），观众直到最后一刻才猜出真相。`, opts: ["扑朔迷离", "一目了然", "平淡无奇", "千篇一律"], explain: "扑朔迷离 (pū shuò mí lí) = rumit dan membingungkan, cocok dengan 直到最后一刻才猜出 (baru tertebak di saat terakhir). 一目了然 = jelas sekilas pandang, 平淡无奇 = datar, 千篇一律 = seragam dan monoton." }),
+  gap({
+    task: R_WORD,
+    level: 2,
+    prompt: GAP,
+    text: "这家百年老字号曾因产品老化、营销方式[0]而一度陷入困境。近年来，企业在[1]传统工艺的基础上，推出了一系列符合年轻人口味的新品，并借助直播等渠道扩大影响，销量[2]回升。业内人士认为，老字号要想焕发新生，既不能故步自封，也不能[3]，丢掉自身的特色。",
+    gaps: [
+      ["陈旧", "陈列", "陈述", "悠久"],
+      ["坚守", "坚定", "坚强", "坚硬"],
+      ["稳步", "稳重", "安稳", "稳妥"],
+      ["盲目求新", "因循守旧", "墨守成规", "一成不变"],
+    ],
+    explain: "营销方式陈旧 (chénjiù) = cara pemasaran usang; 陈列 = memajang, 悠久 untuk sejarah yang panjang. 在坚守…的基础上 (jiānshǒu) = dengan tetap memegang teguh. 稳步回升 (wěnbù huíshēng) = naik kembali secara mantap; 稳重/稳妥 menggambarkan sifat orang atau cara kerja. Pola 既不能…也不能… menuntut dua kesalahan yang berlawanan: 故步自封 (terlalu kolot) dan 盲目求新 (asal mengejar yang baru); tiga pilihan lain bermakna sama dengan 故步自封.",
+  }),
+  // Tambahan Mahir
+  mc({ task: R_WORD, level: 3, prompt: `${PICK}\n本次义卖活动所得款项，将悉数（　）山区学校改善教学设施。`, opts: ["用于", "致力", "着眼", "归咎"], explain: "悉数用于 (xīshù yòngyú) = seluruhnya digunakan untuk. 致力于 dan 着眼于 butuh 于 dan bermakna «berupaya» serta «berfokus», sedangkan 归咎 (guījiù) = menimpakan kesalahan." }),
+  gap({
+    task: R_WORD,
+    level: 3,
+    prompt: GAP,
+    text: "[0]，人工智能在医学影像识别方面已展现出惊人的准确率，[1]其诊断结论仍须由医生审核确认。究其原因，一方面，算法的判断有赖于训练数据，[2]数据本身存在偏差，结论亦可能失准；另一方面，医疗决策关乎患者生命，一旦出现误诊，责任如何界定，仍[3]进一步明确。",
+    gaps: [
+      ["诚然", "果然", "居然", "依然"],
+      ["但", "故", "则", "乃"],
+      ["倘若", "尽管", "无论", "不论"],
+      ["有待", "业已", "无须", "姑且"],
+    ],
+    explain: "诚然 (chéngrán) = memang benar, mengakui satu sisi sebelum berbalik dengan 但 (namun); 故/则/乃 bermakna «maka» sehingga tidak cocok untuk kontras. 倘若 (tǎngruò) = seandainya, berpasangan dengan 亦 (juga) pada akibatnya; 尽管 = meskipun, 无论/不论 butuh pilihan. 仍有待 (yǒudài) = masih perlu; 业已 = sudah, 姑且 = untuk sementara.",
   }),
 ];
 

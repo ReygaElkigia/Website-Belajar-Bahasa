@@ -205,6 +205,179 @@ const long: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...oLong(
+    1,
+    "Femme: Dans un supermarché ordinaire, on trouve aujourd'hui des dizaines de variétés de yaourts, de céréales ou de shampoings. Vous soutenez que cette abondance ne nous rend pas plus heureux. Pourquoi ? Homme: Parce que choisir a un coût, que nous sous-estimons. Chaque option supplémentaire exige un effort de comparaison, et cet effort, répété des dizaines de fois par jour, finit par épuiser. Une expérience est souvent citée : sur un stand de dégustation, une grande variété de confitures attire davantage de curieux, mais une petite sélection fait davantage d'acheteurs. Face à trop d'options, beaucoup renoncent tout simplement à choisir. Femme: Les résultats de cette expérience ont pourtant été discutés. Homme: À juste titre. D'autres chercheurs n'ont pas toujours retrouvé le même effet, et je me garde bien d'en faire une loi universelle. Tout dépend de la situation : quand on sait précisément ce que l'on veut, l'abondance ne gêne guère. C'est lorsque nos préférences sont floues qu'elle devient pesante. Femme: Et une fois le choix fait ? Homme: C'est là le second coût, plus insidieux. Plus les options écartées étaient nombreuses, plus on est tenté d'imaginer que l'une d'elles aurait été meilleure. Le regret se nourrit de l'abondance. D'où mon conseil, qui peut sembler modeste : pour les décisions secondaires, se fixer un critère suffisant plutôt que de chercher l'option parfaite. Le mieux, disait-on autrefois, est l'ennemi du bien. Les psychologues n'ont fait que le vérifier.",
+    [
+      {
+        q: "Que montre, selon le psychologue, l'expérience des confitures ?",
+        opts: [
+          "Un large choix attire l'attention, mais décourage l'achat.",
+          "Les consommateurs préfèrent toujours les petites sélections.",
+          "Une grande variété fait vendre davantage de confitures.",
+          "Les dégustations n'ont aucune influence sur les achats.",
+        ],
+        explain: "Banyak varian « attire davantage de curieux », tetapi pilihan kecil « fait davantage d'acheteurs ». Kata « toujours » di opsi kedua bertentangan dengan pengakuannya bahwa efek ini tidak universal.",
+      },
+      {
+        q: "Comment le psychologue réagit-il à l'objection sur les résultats discutés ?",
+        opts: [
+          "Il l'admet et précise que l'effet dépend des situations.",
+          "Il la rejette en défendant la portée universelle de l'expérience.",
+          "Il reconnaît que l'expérience était entièrement erronée.",
+          "Il accuse les autres chercheurs d'avoir mal travaillé.",
+        ],
+        explain: "« À juste titre… je me garde bien d'en faire une loi universelle » : ia menerima keberatan itu lalu memberi syarat (preferensi yang kabur). Ia tidak menyebut eksperimen itu sepenuhnya salah.",
+      },
+      {
+        q: "Que conseille-t-il pour les décisions secondaires ?",
+        opts: [
+          "Se contenter d'une option suffisante sans viser la perfection",
+          "Comparer méthodiquement toutes les options disponibles",
+          "Éviter les magasins qui proposent trop de produits",
+          "Confier ces décisions à quelqu'un d'autre",
+        ],
+        explain: "« Se fixer un critère suffisant plutôt que de chercher l'option parfaite » ; peribahasa « le mieux est l'ennemi du bien » menegaskan hal yang sama.",
+      },
+    ],
+  ),
+  ...oLong(
+    1,
+    "Homme: La question de la restitution des objets d'art à leurs pays d'origine agite les musées européens depuis plusieurs années. Madame Kerjean, vous êtes conservatrice. Où en est-on ? Femme: Le débat a profondément changé de nature. Pendant longtemps, la réponse des musées était simple : les collections sont inaliénables, on ne rend rien. Aujourd'hui, plus personne ne peut se contenter de cette position. Encore faut-il distinguer les situations. Un objet acheté légalement à un artisan au dix-neuvième siècle et un objet emporté lors d'une expédition militaire ne posent pas du tout la même question. D'où l'importance de la recherche de provenance, qui consiste à reconstituer l'histoire de chaque pièce. C'est un travail long, souvent ingrat, mais sans lui, on décide à l'aveugle. Homme: Certains craignent que les musées européens ne se vident. Femme: C'est une crainte que je crois exagérée. Les demandes portent sur des objets précis, souvent chargés d'une valeur symbolique ou sacrée pour une communauté. Et la restitution n'est pas forcément la fin de l'histoire : elle ouvre parfois des collaborations, des prêts, des expositions communes. Un musée qui rend un objet ne s'appauvrit pas toujours ; il lui arrive de gagner un partenaire.",
+    [
+      {
+        q: "Pourquoi la conservatrice insiste-t-elle sur la recherche de provenance ?",
+        opts: [
+          "Elle permet de distinguer les objets selon les conditions de leur acquisition.",
+          "Elle permet de fixer la valeur marchande des objets restitués.",
+          "Elle prouve que tous les objets ont été acquis légalement.",
+          "Elle dispense les responsables politiques de décider.",
+        ],
+        explain: "Benda yang dibeli secara sah dan benda rampasan ekspedisi militer « ne posent pas du tout la même question » ; penelusuran asal-usul membuat keputusan tidak diambil « à l'aveugle ».",
+      },
+      {
+        q: "Que répond-elle à ceux qui craignent que les musées ne se vident ?",
+        opts: [
+          "Les demandes sont ciblées, et la restitution peut créer des partenariats.",
+          "Les musées européens rejetteront la plupart des demandes.",
+          "Les objets restitués reviendront tôt ou tard en Europe.",
+          "Les musées compenseront par de nouvelles acquisitions.",
+        ],
+        explain: "Permintaan menyangkut « des objets précis », dan restitusi bisa membuka kerja sama, peminjaman, pameran bersama: museum bisa « gagner un partenaire ».",
+      },
+    ],
+  ),
+  // Tambahan · Menengah
+  ...oLong(
+    2,
+    "Nous disposons de machines qui nous font gagner un temps considérable. Le lave-linge, le train à grande vitesse, le courrier électronique : chacune de ces inventions promettait de nous libérer du temps. Comment se fait-il, alors, que nous ayons le sentiment d'en manquer toujours davantage ? La réponse tient en une observation simple. Le temps gagné n'est pas mis de côté, il est aussitôt réinvesti. Le courriel, qui s'écrit plus vite qu'une lettre, ne nous a pas fait écrire moins ; il nous a fait écrire beaucoup plus, à beaucoup plus de gens. Le train rapide ne nous a pas permis de rester chez nous ; il nous a permis d'aller plus loin, plus souvent. Autrement dit, lorsque le volume des activités augmente plus vite que la vitesse des techniques, la pénurie de temps s'aggrave, malgré l'accélération, et en quelque sorte à cause d'elle. On pourrait en conclure qu'il suffirait de ralentir, et l'on voit fleurir les éloges de la lenteur. Je m'en méfie un peu. Pratiquée individuellement, la lenteur devient vite un privilège : celui qui peut se permettre de ne pas répondre tout de suite est rarement le plus précaire. Le serveur, le livreur, l'employé d'un centre d'appels n'ont guère le loisir de méditer. La question n'est donc pas seulement de savoir comment chacun peut ralentir, mais comment nous organisons collectivement nos rythmes, au travail, à l'école, dans la ville. Une société où nul ne serait tenu de répondre le soir n'imposerait à personne d'être un héros de la sérénité.",
+    [
+      {
+        q: "Comment le conférencier explique-t-il notre sentiment de manquer de temps ?",
+        opts: [
+          "Le temps gagné grâce aux techniques est aussitôt consacré à davantage d'activités.",
+          "Les techniques modernes sont moins efficaces qu'elles ne le prétendent.",
+          "Nous travaillons plus d'heures que les générations précédentes.",
+          "Les machines exigent un temps d'entretien considérable.",
+        ],
+        explain: "« Le temps gagné n'est pas mis de côté, il est aussitôt réinvesti » : surel membuat kita menulis lebih banyak, kereta cepat membuat kita pergi lebih jauh dan lebih sering.",
+      },
+      {
+        q: "Que reproche-t-il à l'éloge individuel de la lenteur ?",
+        opts: [
+          "Elle reste un privilège réservé à ceux qui peuvent se l'offrir.",
+          "Elle nuit à la productivité des entreprises.",
+          "Elle repose sur une vision idéalisée du passé.",
+          "Elle conduit à refuser tout progrès technique.",
+        ],
+        explain: "« Pratiquée individuellement, la lenteur devient vite un privilège » : pelayan, kurir, dan pegawai call center tidak punya kemewahan itu.",
+      },
+      {
+        q: "Que suggère la dernière phrase ?",
+        opts: [
+          "Des règles collectives épargneraient à chacun un effort héroïque de sérénité.",
+          "Chacun devrait s'exercer à devenir plus serein.",
+          "Il faudrait interdire toute forme de travail le soir.",
+          "La sérénité est une qualité qu'aucune règle ne peut produire.",
+        ],
+        explain: "Bila secara kolektif tidak ada yang wajib membalas pesan di malam hari, ketenangan tidak lagi menuntut kepahlawanan pribadi. Ia berbicara tentang kewajiban membalas, bukan larangan semua kerja malam.",
+      },
+    ],
+  ),
+  ...oLong(
+    2,
+    "Femme: La ville du quart d'heure, c'est l'idée que chacun puisse trouver à moins de quinze minutes, à pied ou à vélo, l'essentiel de ce dont il a besoin : commerces, écoles, soins, loisirs. Monsieur le conseiller, vous y êtes hostile ? Homme: Hostile, non. Sceptique, oui. Le concept est séduisant dans les quartiers centraux, qui disposent déjà de tout. Mais dans une banlieue pavillonnaire ou un bourg périurbain, il faudrait recréer de toutes pièces des services qui ont disparu faute de clients. On ne décrète pas l'ouverture d'une boulangerie. Femme: C'est précisément pour cela que la puissance publique doit intervenir, en implantant des services, en mêlant logements et activités au lieu de les séparer. Homme: Sur le principe, je vous suis. Mais il y a un risque dont on parle peu. Si l'on rend certains quartiers très agréables, leurs prix augmentent, et les habitants modestes sont repoussés plus loin, là où il faut justement prendre la voiture. La ville du quart d'heure pourrait devenir, si l'on n'y prend garde, la ville du quart d'heure pour ceux qui en ont les moyens. Femme: D'où la nécessité de l'accompagner d'une politique du logement. Homme: Nous sommes d'accord sur ce point. C'est l'ordre des priorités qui nous sépare.",
+    [
+      {
+        q: "Pourquoi le conseiller doute-t-il que le concept soit applicable en périphérie ?",
+        opts: [
+          "Les services y ont disparu faute de clients et ne renaissent pas par décret.",
+          "Les habitants de banlieue refusent de se déplacer à vélo.",
+          "Les quartiers centraux concentrent déjà trop de services.",
+          "Les communes périphériques manquent de terrains disponibles.",
+        ],
+        explain: "Layanan di pinggiran « ont disparu faute de clients », dan « on ne décrète pas l'ouverture d'une boulangerie ». Sikap warga terhadap sepeda dan lahan tidak disebut.",
+      },
+      {
+        q: "Quel risque le conseiller met-il en avant ?",
+        opts: [
+          "L'embellissement de certains quartiers pourrait en chasser les habitants modestes.",
+          "La ville du quart d'heure augmenterait la circulation dans le centre.",
+          "Les commerces du centre-ville perdraient leur clientèle.",
+          "Le mélange des logements et des activités créerait des nuisances.",
+        ],
+        explain: "Harga naik di kawasan yang dipercantik, sehingga warga kurang mampu terdorong ke tempat yang justru butuh mobil: kota 15 menit « pour ceux qui en ont les moyens ».",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...oLong(
+    3,
+    "On connaît la querelle qui opposa, à la fin du dix-huitième siècle, Benjamin Constant à Kant. Constant soutenait qu'un principe moral appliqué sans nuance devient absurde : si un assassin vous demande où se cache votre ami, nul ne vous reprochera de lui mentir. Kant lui répondit, avec une intransigeance qui a beaucoup choqué, que le devoir de véracité ne souffre aucune exception, pas même celle-là. On a coutume d'en rire, comme d'un excès de philosophe enfermé dans son système. Je voudrais, sinon défendre Kant, du moins le prendre au sérieux. Car l'essentiel, chez lui, n'est pas qu'il faille livrer l'ami ; c'est que le mensonge, fût-il bien intentionné, ruine la confiance sans laquelle aucune parole n'a de valeur. Celui qui s'autorise à mentir lorsqu'il le juge bon se fait juge, seul, de ce que les autres ont le droit de savoir. Et l'on sait combien, sous couvert de protéger, cette prérogative est commode. Que l'on songe aux mensonges dits pieux que l'on fait aux malades sur leur état, ou aux citoyens sur la gravité d'une crise, pour leur épargner une inquiétude que l'on juge excessive. Ce n'est pas que la vérité doive être assénée sans égard. Entre mentir et tout dire, il y a la place du silence, de la discrétion, du tact. Se taire n'est pas tromper. Peut-être est-ce là que Constant et Kant se seraient rejoints, s'ils avaient accepté de s'écouter : le devoir n'est pas de tout révéler, mais de ne pas fabriquer le faux. Reste le cas limite de l'assassin à la porte. Je n'ai pas la prétention de le trancher. Je constate seulement qu'il est commode de juger une morale sur ses cas extrêmes, et de s'en servir ensuite pour s'accorder, dans les cas ordinaires, des libertés que l'extrême ne justifiait pas.",
+    [
+      {
+        q: "Quelle attitude le conférencier adopte-t-il à l'égard de la thèse de Kant ?",
+        opts: [
+          "Sans la faire sienne, il refuse de la tourner en dérision.",
+          "Il la défend sans réserve contre Constant.",
+          "Il la juge absurde, comme la plupart des commentateurs.",
+          "Il estime qu'elle a été mal comprise par Constant seul.",
+        ],
+        explain: "« Je voudrais, sinon défendre Kant, du moins le prendre au sérieux » : ia tidak membela sepenuhnya, tetapi menolak menertawakannya. Ia juga mengaku tidak memutuskan kasus pembunuh di pintu.",
+      },
+      {
+        q: "Selon le conférencier, quel est l'essentiel de l'argument kantien ?",
+        opts: [
+          "Le mensonge, même bien intentionné, détruit la confiance qui donne sa valeur à la parole.",
+          "Il faut toujours dire la vérité à celui qui la demande, fût-il un assassin.",
+          "Le mensonge est un délit que la loi devrait punir.",
+          "Les intentions comptent davantage que les actes.",
+        ],
+        explain: "« L'essentiel, chez lui, n'est pas qu'il faille livrer l'ami ; c'est que le mensonge… ruine la confiance. » Opsi kedua adalah kesimpulan harfiah Kant, tetapi pembicara menegaskan itu bukan intinya.",
+      },
+      {
+        q: "Quelle distinction le conférencier propose-t-il pour concilier les deux positions ?",
+        opts: [
+          "entre se taire et tromper",
+          "entre mensonges publics et mensonges privés",
+          "entre intentions et conséquences",
+          "entre vérité scientifique et vérité morale",
+        ],
+        explain: "« Entre mentir et tout dire, il y a la place du silence… Se taire n'est pas tromper » : kewajiban bukan mengungkap segalanya, melainkan tidak membuat kepalsuan.",
+      },
+      {
+        q: "Que reproche-t-il, en conclusion, à l'usage des cas extrêmes ?",
+        opts: [
+          "Ils servent souvent à justifier des mensonges ordinaires qu'ils ne légitiment pas.",
+          "Ils sont trop rares pour intéresser la philosophie morale.",
+          "Ils prouvent que la morale de Kant est inapplicable.",
+          "Ils obligent à renoncer à tout principe moral.",
+        ],
+        explain: "Kasus ekstrem dipakai untuk memberi diri kebebasan « dans les cas ordinaires… que l'extrême ne justifiait pas ». Ia tidak menyimpulkan moral Kant tak dapat diterapkan.",
+      },
+    ],
+  ),
 ];
 
 // ================================================================
@@ -354,6 +527,167 @@ const court: Question[] = [
       explain: "« Il n'est pas jusqu'à X que… ne… » (struktur sastra dengan subjonctif) berarti « bahkan X pun… ». Dua negasinya saling meniadakan, jadi kalimatnya bermakna positif: kamus pun dicurigai.",
     },
   ]),
+  // Tambahan · Dasar
+  ...oCourt(1, "La direction du musée des Beaux-Arts de Lorvel annonce la fin de la gratuité du premier dimanche du mois. La mesure, explique-t-elle, n'avait pas atteint son objectif. Les enquêtes ont montré que ces journées attiraient surtout des visiteurs déjà familiers des musées, venus profiter de l'aubaine, tandis que les salles étaient si bondées que les œuvres devenaient difficiles à voir. Le musée réservera désormais des créneaux gratuits, sur inscription, aux associations de quartier et aux établissements scolaires.", [
+    {
+      q: "Pourquoi le musée met-il fin à la gratuité du premier dimanche ?",
+      opts: [
+        "Elle profitait surtout à un public déjà habitué des musées.",
+        "Elle coûtait trop cher au musée.",
+        "Elle n'attirait presque aucun visiteur.",
+        "Elle était réservée aux établissements scolaires.",
+      ],
+      explain: "Hari gratis itu menarik « surtout des visiteurs déjà familiers des musées », jadi tujuannya tidak tercapai. Ruangan justru terlalu penuh; biaya tidak disebut.",
+    },
+  ]),
+  ...oCourt(1, "Homme: Vous fabriquez des fromages au lait cru, alors que de plus en plus de producteurs passent au lait pasteurisé. Pourquoi résister ? Femme: Parce que le lait cru, c'est le goût du lieu. La flore du lait change selon les prés, les saisons, l'alimentation des bêtes. La pasteurisation élimine les risques, certes, mais elle efface aussi ces différences. On obtient un fromage sûr, régulier… et le même partout. Homme: Et les risques sanitaires ? Femme: Ils existent, je ne le nie pas. C'est pourquoi nos contrôles sont bien plus fréquents que ceux qu'impose la réglementation.", [
+    {
+      q: "Comment la fromagère répond-elle à la question des risques sanitaires ?",
+      opts: [
+        "Elle les reconnaît et multiplie les contrôles.",
+        "Elle affirme que le lait cru ne présente aucun risque.",
+        "Elle admet que la pasteurisation serait préférable.",
+        "Elle juge la réglementation trop sévère.",
+      ],
+      explain: "« Ils existent, je ne le nie pas » lalu pemeriksaannya « bien plus fréquents que ceux qu'impose la réglementation ». Ia tidak mengeluhkan aturan.",
+    },
+  ]),
+  ...oCourt(1, "Il est des mots qui, à force de servir, ne disent plus rien. Résilience en fait partie. Le terme désignait à l'origine la capacité d'un matériau à résister à un choc, puis, en psychologie, celle d'une personne à se reconstruire après un traumatisme. Le voici désormais appliqué aux villes, aux entreprises, aux chaînes logistiques, aux budgets. Le danger n'est pas seulement l'usure du mot. C'est qu'à force de louer la capacité à encaisser les chocs, on finit par ne plus se demander d'où ils viennent, ni s'il ne vaudrait pas mieux les éviter.", [
+    {
+      q: "Que reproche principalement le chroniqueur à l'usage actuel du mot « résilience » ?",
+      opts: [
+        "Il détourne l'attention des causes des chocs.",
+        "Il est employé dans un sens contraire à son origine.",
+        "Il appartient au vocabulaire technique des ingénieurs.",
+        "Il ne devrait s'appliquer qu'aux traumatismes individuels.",
+      ],
+      explain: "« Le danger n'est pas seulement l'usure du mot » : bahaya utamanya, kita berhenti bertanya dari mana guncangan datang dan apakah sebaiknya dicegah.",
+    },
+  ]),
+  ...oCourt(1, "Femme: Vous logez chez une dame de quatre-vingt-cinq ans, contre un loyer symbolique. Comment ça se passe ? Homme: Très bien. En échange, je m'engage à être présent le soir et à faire quelques courses. Ce n'est pas un travail d'aide à domicile, et ce n'est pas non plus une colocation ordinaire. Disons que c'est une présence. Elle se sent plus rassurée la nuit, et moi, je peux faire mes études à Paris, ce qui m'aurait été impossible avec les loyers actuels.", [
+    {
+      q: "Comment l'étudiant définit-il son rôle ?",
+      opts: [
+        "Comme une présence rassurante, distincte d'un emploi d'aide à domicile",
+        "Comme un emploi d'aide à domicile rémunéré",
+        "Comme une colocation ordinaire entre adultes",
+        "Comme un service de courses à domicile",
+      ],
+      explain: "« Ce n'est pas un travail d'aide à domicile, et ce n'est pas non plus une colocation ordinaire. Disons que c'est une présence. » Belanja hanya bagian kecil dari kesepakatan.",
+    },
+  ]),
+  // Tambahan · Menengah
+  ...oCourt(2, "On répète volontiers que lorsqu'un service est gratuit, c'est que vous êtes le produit. La formule est efficace, mais elle est trop simple. Les bibliothèques municipales sont gratuites, et personne ne revend vos lectures. La vraie question n'est pas de savoir si un service est payant, mais qui le finance, et ce que ce financeur attend en retour. Une gratuité financée par l'impôt n'engage pas l'usager de la même manière qu'une gratuité financée par la publicité.", [
+    {
+      q: "Pourquoi l'économiste juge-t-il la formule trop simple ?",
+      opts: [
+        "Toutes les gratuités ne reposent pas sur l'exploitation des usagers.",
+        "Les services payants exploitent davantage les usagers.",
+        "La publicité ne finance qu'une faible part des services gratuits.",
+        "Les bibliothèques revendent elles aussi les données de leurs lecteurs.",
+      ],
+      explain: "Perpustakaan gratis tanpa « revendre vos lectures » ; yang penting siapa yang membiayai dan apa harapannya. Layanan berbayar tidak dibandingkan.",
+    },
+  ]),
+  ...oCourt(2, "Femme: Tu as lu les critiques avant d'aller voir le film ? Homme: Jamais. Je préfère arriver vierge de tout jugement. Femme: Vierge, vraiment ? Tu as vu la bande-annonce, l'affiche, tu sais qui l'a réalisé. Homme: C'est vrai, mais ce sont des informations, pas des avis. Femme: Je n'en suis pas si sûre. Une bande-annonce, c'est un avis : celui du distributeur, qui a choisi ce qu'il fallait te montrer pour que tu viennes. Le critique, lui, au moins, n'a rien à te vendre.", [
+    {
+      q: "Quel argument la femme oppose-t-elle à l'homme ?",
+      opts: [
+        "La bande-annonce est déjà un jugement orienté, et intéressé.",
+        "Les critiques sont plus fiables que les avis des spectateurs.",
+        "On ne peut pas apprécier un film sans connaître son réalisateur.",
+        "Les affiches révèlent souvent la fin du film.",
+      ],
+      explain: "Trailer adalah « un avis : celui du distributeur », yang memilih apa yang ditampilkan agar penonton datang. Ulasan penonton tidak dibahas.",
+    },
+  ]),
+  ...oCourt(2, "On confond souvent pardonner et oublier, au point de croire que le pardon serait une forme d'amnésie volontaire. C'est presque l'inverse. On n'oublie que ce qui ne nous a pas atteints ; on ne pardonne que ce dont on se souvient. Le pardon suppose la mémoire de l'offense, et il consiste précisément à renoncer à la vengeance sans renoncer au souvenir. Celui qui a oublié n'a rien à pardonner.", [
+    {
+      q: "Selon le philosophe, quel rapport le pardon entretient-il avec la mémoire ?",
+      opts: [
+        "Il suppose que l'on se souvienne de l'offense.",
+        "Il exige que l'on efface le souvenir de l'offense.",
+        "Il est sans rapport avec le souvenir de l'offense.",
+        "Il conduit peu à peu à l'oubli de l'offense.",
+      ],
+      explain: "« On ne pardonne que ce dont on se souvient » : memaafkan berarti melepaskan balas dendam « sans renoncer au souvenir ».",
+    },
+  ]),
+  ...oCourt(
+    2,
+    "Homme: Le droit à l'oubli permet de demander aux moteurs de recherche de déréférencer certaines informations vous concernant. N'est-ce pas une forme de censure ? Femme: Le mot me paraît excessif. L'information n'est pas supprimée ; l'article reste en ligne, dans les archives du journal. Ce qui disparaît, c'est le lien qui apparaissait lorsqu'on tapait votre nom. Homme: La nuance est mince. Femme: Elle est essentielle. Il y a une différence entre une information qu'on peut retrouver si on la cherche et une information qui vous poursuit à chaque recherche, vingt ans après les faits. Cela dit, je reconnais que l'arbitrage est délicat : ce droit ne doit pas permettre à un responsable public d'effacer ce que les citoyens ont le droit de savoir.",
+    [
+      {
+        q: "Pourquoi la juriste récuse-t-elle le mot « censure » ?",
+        opts: [
+          "L'information reste accessible, seul le lien associé au nom disparaît.",
+          "Les journaux acceptent volontiers de supprimer leurs articles.",
+          "Le déréférencement ne concerne que des informations fausses.",
+          "Les moteurs de recherche refusent la plupart des demandes.",
+        ],
+        explain: "« L'article reste en ligne… Ce qui disparaît, c'est le lien » yang muncul saat nama seseorang dicari.",
+      },
+      {
+        q: "Quelle limite reconnaît-elle à ce droit ?",
+        opts: [
+          "Il ne doit pas servir aux responsables publics à cacher des informations d'intérêt général.",
+          "Il ne s'applique pas aux faits de plus de vingt ans.",
+          "Il ne protège que les personnes célèbres.",
+          "Il oblige les journaux à corriger leurs archives.",
+        ],
+        explain: "« Ce droit ne doit pas permettre à un responsable public d'effacer ce que les citoyens ont le droit de savoir. » Dua puluh tahun hanya contoh, bukan batas hukum.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...oCourt(3, "Réjouissons-nous : le malheur n'existe plus, il n'y a que des gens qui n'ont pas lu le bon livre. Vous êtes épuisé ? Vous manquez de gratitude. Votre entreprise licencie ? C'est l'occasion de sortir de votre zone de confort. Le loyer augmente ? Respirez profondément, visualisez l'abondance. Il fallait y penser : transformer chaque difficulté sociale en défaut de caractère, et vendre le remède à ceux-là mêmes qu'on vient de déclarer coupables. C'est, convenons-en, un modèle économique admirable.", [
+    {
+      q: "Que dénonce le chroniqueur ?",
+      opts: [
+        "Une littérature qui rend chacun responsable de difficultés collectives, et en tire profit",
+        "Le manque de gratitude des salariés envers leurs employeurs",
+        "L'inefficacité des techniques de respiration face au stress",
+        "La hausse des loyers dans les grandes villes",
+      ],
+      explain: "Antifrasis: « Réjouissons-nous », « modèle économique admirable » adalah ejekan. Intinya: masalah sosial diubah menjadi « défaut de caractère » lalu obatnya dijual kepada yang disalahkan.",
+    },
+  ]),
+  ...oCourt(3, "Femme: Alors, ce discours du ministre ? Homme: Disons qu'il ne restera pas dans les annales de l'éloquence. Femme: À ce point ? Homme: Il a eu le mérite de la brièveté, ce qui n'est pas rien quand on n'a rien à dire. Et je dois reconnaître qu'il n'a pas complètement perdu son auditoire : le premier rang est resté éveillé presque jusqu'à la fin.", [
+    {
+      q: "Quel jugement l'homme porte-t-il sur le discours ?",
+      opts: [
+        "Il le juge creux et ennuyeux, à coups de litotes et d'ironie.",
+        "Il salue sincèrement sa brièveté et son efficacité.",
+        "Il le trouve trop long, mais riche en idées.",
+        "Il reconnaît qu'il a captivé l'ensemble du public.",
+      ],
+      explain: "Litote « ne restera pas dans les annales » (= buruk), pujian palsu soal singkatnya « quand on n'a rien à dire » (= kosong), dan « le premier rang est resté éveillé presque » (= membosankan).",
+    },
+  ]),
+  ...oCourt(3, "Elle eût voulu qu'il parlât, qu'il se justifiât, fût-ce maladroitement ; n'importe quelle explication lui eût semblé préférable à ce silence poli. Mais il se contenta de la remercier de sa patience, avec une courtoisie si parfaite qu'elle comprit, mieux que par tous les aveux, qu'il n'y avait plus rien à attendre.", [
+    {
+      q: "Que comprend la femme à la fin de l'extrait ?",
+      opts: [
+        "Que cette courtoisie parfaite signifie la fin de tout espoir",
+        "Que l'homme va enfin lui fournir une explication",
+        "Que l'homme lui avoue maladroitement ses torts",
+        "Que sa patience a enfin été récompensée",
+      ],
+      explain: "Kesopanan yang « si parfaite » justru lebih jelas daripada pengakuan: « il n'y avait plus rien à attendre ». « Eût voulu », « parlât », « se justifiât », « fût-ce » adalah subjonctif imparfait/plus-que-parfait sastra; penjelasan yang ia harapkan tidak pernah datang.",
+    },
+  ]),
+  ...oCourt(3, "On tient souvent la honte et la culpabilité pour deux noms d'un même malaise. La distinction est pourtant précieuse. La culpabilité porte sur un acte : j'ai mal agi, et je peux réparer. La honte porte sur l'être : je suis indigne, et l'on ne répare pas ce que l'on est. C'est pourquoi la culpabilité peut être féconde, puisqu'elle ouvre la voie à la réparation, quand la honte, le plus souvent, enferme et pousse à se cacher.", [
+    {
+      q: "Pourquoi, selon l'auteur, la culpabilité peut-elle être féconde, contrairement à la honte ?",
+      opts: [
+        "Elle porte sur un acte, que l'on peut réparer.",
+        "Elle est moins douloureuse que la honte.",
+        "Elle concerne l'être tout entier.",
+        "Elle pousse à se retirer pour réfléchir.",
+      ],
+      explain: "Rasa bersalah menyangkut perbuatan (« je peux réparer »), sedangkan rasa malu menyangkut diri (« l'on ne répare pas ce que l'on est ») dan membuat orang bersembunyi.",
+    },
+  ]),
 ];
 
 // ================================================================
@@ -368,6 +702,15 @@ const DOSSIER_LANGUES =
 
 const DOSSIER_OEUVRE =
   "Document 1 – Extrait d'un essai\nJuger un roman à l'aune de la conduite de son auteur, c'est commettre une erreur de catégorie. L'œuvre, une fois publiée, échappe à celui qui l'a écrite ; elle vit de la lecture qu'on en fait, et non de la biographie de son créateur. Si l'on devait expurger les bibliothèques de tous les écrivains peu recommandables, elles seraient singulièrement dégarnies, et l'on n'y aurait guère gagné en morale.\n\nDocument 2 – Tribune d'une philosophe\nLa formule « séparer l'œuvre de l'artiste » a le mérite de la simplicité ; c'est d'ailleurs le seul. Elle suppose qu'une œuvre flotterait au-dessus de la vie qui l'a produite. Or, il arrive que l'œuvre elle-même porte la trace des actes qu'on reproche à son auteur, voire qu'elle les justifie. Dans ce cas, la lire sans rien en savoir, ce n'est pas faire preuve de rigueur, c'est choisir de ne pas voir. Je ne plaide pas pour la censure ; je plaide pour une lecture qui ne se bande pas les yeux.\n\nDocument 3 – Propos d'un directeur de musée\nNous n'avons retiré aucune toile de nos salles. Nous avons en revanche enrichi les cartels : la biographie de l'artiste y figure désormais, sans complaisance ni réquisitoire. Le public n'a pas besoin qu'on pense à sa place ; il a besoin qu'on ne lui cache rien.";
+
+const DOSSIER_CODE =
+  "Document 1 – Article\nPlusieurs pays ont introduit l'initiation à la programmation dès l'école primaire. Les élèves y apprennent à décomposer un problème en étapes, à formuler des instructions précises et à corriger leurs erreurs. Pour les promoteurs de cette réforme, il s'agit moins de former de futurs informaticiens que de développer une manière de raisonner utile dans toutes les disciplines.\n\nDocument 2 – Tribune d'une institutrice\nOn nous demande d'enseigner le code, l'anglais, l'éducation aux médias, le développement durable… Fort bien. Mais l'emploi du temps n'est pas extensible, et chaque nouvelle priorité se fait au détriment du français et des mathématiques, où les résultats de nos élèves reculent. Avant d'ajouter, il faudrait avoir le courage de choisir.\n\nDocument 3 – Propos d'un ingénieur\nApprendre à coder, ce n'est pas apprendre un langage informatique, qui sera dépassé dans dix ans. C'est comprendre que les applications que nous utilisons ont été conçues par des humains, avec des choix et des intentions. Un citoyen qui l'ignore est un usager docile ; celui qui le sait peut devenir un usager critique.";
+
+const DOSSIER_DIAGNOSTIC =
+  "Document 1 – Résumé d'une étude\nDans une étude portant sur plusieurs milliers de radiographies, un logiciel d'intelligence artificielle a détecté certaines tumeurs avec une précision comparable à celle de radiologues expérimentés. Les auteurs soulignent toutefois que ses performances chutent lorsque les images proviennent d'appareils ou d'hôpitaux différents de ceux qui ont servi à l'entraîner.\n\nDocument 2 – Témoignage d'un radiologue\nJe ne crains pas d'être remplacé ; je crains d'être tenté de ne plus regarder. Quand la machine a raison neuf fois sur dix, on finit par la croire la dixième. Or c'est précisément dans les cas rares, ceux qu'elle a peu vus, que notre regard est irremplaçable.\n\nDocument 3 – Tribune d'une association de patients\nDans les déserts médicaux, où il faut attendre des mois pour un examen, l'intelligence artificielle n'est pas une menace, c'est une chance. Nous ne demandons pas qu'on se passe des médecins ; nous demandons qu'on ne refuse pas, au nom d'une perfection abstraite, un outil qui permettrait d'être soigné plus tôt.";
+
+const DOSSIER_RUES =
+  "Document 1 – Extrait d'un rapport municipal\nPlusieurs rues de la ville portent le nom de personnalités dont le rôle dans la traite négrière est aujourd'hui documenté, à commencer par l'armateur Armand Delorme. La commission propose de conserver les plaques en y ajoutant un panneau explicatif, et de réserver les prochaines dénominations à des figures sous-représentées, notamment des femmes.\n\nDocument 2 – Tribune d'un historien\nDébaptiser une rue, ce n'est pas effacer l'histoire, contrairement à ce que l'on répète ; l'histoire s'écrit dans les livres et les archives, non sur les plaques. Une plaque n'enseigne rien : elle honore. La question n'est donc pas de savoir si un personnage a existé, mais si nous voulons continuer à l'honorer. On objecte qu'il serait injuste de juger un homme du XVIIIe siècle à l'aune de nos valeurs. L'argument serait recevable si nul, à son époque, n'avait rien trouvé à redire à la traite. Or des voix s'élevaient déjà contre elle de son vivant.\n\nDocument 3 – Lettre d'une habitante\nJ'habite rue Armand-Delorme depuis trente ans. On voudrait aujourd'hui que j'aie honte de mon adresse, ou que je change mes papiers, mes cartes, mes abonnements, pour soulager la conscience de quelques élus. Qu'on ajoute un panneau, soit. Mais qu'on ne fasse pas payer aux habitants le prix d'un débat qui se règle si commodément sur leur dos.";
 
 const dossier: Question[] = [
   // Dasar
@@ -492,6 +835,140 @@ const dossier: Question[] = [
         "Il se distingue des deux en laissant le public choisir les œuvres exposées.",
       ],
       explain: "Tidak ada lukisan yang diturunkan (sejalan dengan esais), tetapi biografi seniman kini dicantumkan karena publik « a besoin qu'on ne lui cache rien » (sejalan dengan filsuf). Filsuf sendiri tidak membela sensor.",
+    },
+  ]),
+  // Tambahan · Dasar
+  ...eDossier(1, DOSSIER_CODE, [
+    {
+      q: "Selon le document 1, quel est l'objectif principal de l'initiation au code ?",
+      opts: [
+        "Développer une manière de raisonner utile dans d'autres disciplines",
+        "Former dès l'enfance de futurs informaticiens",
+        "Remplacer une partie de l'enseignement des mathématiques",
+        "Apprendre aux élèves un langage informatique précis",
+      ],
+      explain: "« Il s'agit moins de former de futurs informaticiens que de développer une manière de raisonner utile dans toutes les disciplines » (moins… que = bukan terutama… melainkan).",
+    },
+    {
+      q: "Que reproche l'institutrice (document 2) aux réformes successives ?",
+      opts: [
+        "Elles ajoutent des priorités sans rien retrancher, au détriment des savoirs fondamentaux.",
+        "Elles négligent l'enseignement de l'anglais.",
+        "Elles reposent sur un matériel informatique trop coûteux.",
+        "Elles sont imposées sans formation des enseignants.",
+      ],
+      explain: "Jadwal « n'est pas extensible », setiap prioritas baru mengurangi bahasa Prancis dan matematika; « avant d'ajouter, il faudrait avoir le courage de choisir ». Biaya dan pelatihan guru tidak disebut.",
+    },
+    {
+      q: "Pour l'ingénieur (document 3), l'intérêt du code tient surtout au fait qu'il…",
+      opts: [
+        "fait comprendre que les outils numériques résultent de choix humains.",
+        "prépare aux métiers les mieux rémunérés.",
+        "donne la maîtrise d'un langage utile toute la vie.",
+        "rend les élèves plus dociles face à la technologie.",
+      ],
+      explain: "Bahasa pemrograman « sera dépassé dans dix ans » ; yang penting memahami bahwa aplikasi dirancang manusia « avec des choix et des intentions », agar menjadi pengguna kritis, bukan penurut.",
+    },
+    {
+      q: "Sur quel point les documents 1 et 3 se rejoignent-ils ?",
+      opts: [
+        "L'enjeu dépasse la maîtrise technique d'un langage de programmation.",
+        "Il faut réduire les heures de français pour enseigner le code.",
+        "Le code doit être enseigné par des ingénieurs.",
+        "Les langages informatiques évoluent trop vite pour être enseignés.",
+      ],
+      explain: "Dokumen 1 menekankan cara bernalar, dokumen 3 menekankan sikap kritis; keduanya menganggap tujuannya lebih dari keterampilan teknis. Opsi keempat hanya ada di dokumen 3, dan ia tidak menyimpulkan kode tak perlu diajarkan.",
+    },
+  ]),
+  // Tambahan · Menengah
+  ...eDossier(2, DOSSIER_DIAGNOSTIC, [
+    {
+      q: "Quelle réserve les auteurs de l'étude (document 1) formulent-ils ?",
+      opts: [
+        "Le logiciel est moins fiable sur des images différentes de celles de son entraînement.",
+        "Le logiciel se trompe plus souvent que les radiologues débutants.",
+        "Le logiciel ne détecte aucune tumeur.",
+        "Le logiciel coûte trop cher pour les hôpitaux publics.",
+      ],
+      explain: "« Ses performances chutent lorsque les images proviennent d'appareils ou d'hôpitaux différents » dari data latihannya. Dibandingkan dengan radiolog berpengalaman, presisinya setara.",
+    },
+    {
+      q: "Quel danger le radiologue (document 2) redoute-t-il ?",
+      opts: [
+        "Que la confiance accordée à la machine émousse la vigilance du médecin",
+        "Que la machine supprime son poste",
+        "Que les patients refusent les diagnostics automatisés",
+        "Que la machine se trompe neuf fois sur dix",
+      ],
+      explain: "« Je ne crains pas d'être remplacé ; je crains d'être tenté de ne plus regarder. » Mesin benar sembilan dari sepuluh kali, bukan salah.",
+    },
+    {
+      q: "Que reproche implicitement l'association de patients (document 3) aux adversaires de l'IA ?",
+      opts: [
+        "De sacrifier un bénéfice concret à un idéal de perfection",
+        "De vouloir se passer complètement des médecins",
+        "D'ignorer les conclusions de l'étude scientifique",
+        "De défendre les intérêts des fabricants de logiciels",
+      ],
+      explain: "Mereka meminta agar alat itu tidak ditolak « au nom d'une perfection abstraite », padahal bisa mempercepat pengobatan. Mereka sendiri menolak gagasan meniadakan dokter.",
+    },
+    {
+      q: "En rapprochant les documents 1 et 2, on peut conclure que…",
+      opts: [
+        "la machine faiblit face à ce qu'elle a peu vu, là où le regard du médecin reste nécessaire.",
+        "la machine surpasse le médecin dans les cas rares.",
+        "les radiologues expérimentés sont moins précis que le logiciel.",
+        "le logiciel fonctionne mieux dans les hôpitaux qui ne l'ont pas entraîné.",
+      ],
+      explain: "Dokumen 1: kinerja turun pada gambar di luar data latihannya; dokumen 2: pada kasus langka « ceux qu'elle a peu vus » mata dokter tak tergantikan. Keduanya menunjuk titik lemah yang sama.",
+    },
+  ]),
+  // Tambahan · Mahir
+  ...eDossier(3, DOSSIER_RUES, [
+    {
+      q: "Que propose la commission municipale (document 1) ?",
+      opts: [
+        "Conserver les noms en les expliquant et diversifier les futures dénominations",
+        "Débaptiser sans délai toutes les rues concernées",
+        "Laisser les habitants voter rue par rue",
+        "Retirer les plaques et les confier à un musée",
+      ],
+      explain: "Papan nama dipertahankan dengan « un panneau explicatif », dan nama jalan berikutnya untuk tokoh yang kurang terwakili, terutama perempuan.",
+    },
+    {
+      q: "Selon l'historien, pourquoi débaptiser une rue n'efface-t-il pas l'histoire ?",
+      opts: [
+        "Une plaque honore un personnage ; elle ne transmet pas la connaissance du passé.",
+        "Les archives municipales conservent tous les anciens noms de rues.",
+        "Les personnages concernés sont déjà oubliés du grand public.",
+        "Les livres d'histoire ne mentionnent jamais les noms de rues.",
+      ],
+      explain: "« Une plaque n'enseigne rien : elle honore » ; sejarah ditulis di buku dan arsip. Ia tidak berkata arsip menyimpan nama jalan lama.",
+    },
+    {
+      q: "Comment l'historien répond-il à l'objection de l'anachronisme ?",
+      opts: [
+        "Il la juge recevable en principe, mais inopérante ici, puisque des contemporains condamnaient déjà la traite.",
+        "Il la rejette, car toutes les époques partagent les mêmes valeurs.",
+        "Il l'accepte et renonce à juger les personnages du passé.",
+        "Il l'écarte sans discussion pour défendre les nouvelles dénominations.",
+      ],
+      explain: "« L'argument serait recevable si nul… n'avait rien trouvé à redire » (conditionnel = syarat yang tidak terpenuhi); « Or des voix s'élevaient déjà contre elle de son vivant. »",
+    },
+    {
+      q: "Quel est le ton de la dernière phrase de l'habitante ?",
+      opts: ["amer et accusateur", "enthousiaste", "résigné et indifférent", "neutre et informatif"],
+      explain: "« Si commodément sur leur dos » menuduh para pejabat menyelesaikan perdebatan dengan membebani warga. Ia jelas tidak acuh tak acuh.",
+    },
+    {
+      q: "Avec quel document la position de l'habitante converge-t-elle en partie ?",
+      opts: [
+        "Le document 1, puisqu'elle accepte l'ajout d'un panneau explicatif",
+        "Le document 2, puisqu'elle souhaite que sa rue change de nom",
+        "Aucun, puisqu'elle refuse toute intervention sur la plaque",
+        "Les deux, puisqu'elle approuve le changement de nom",
+      ],
+      explain: "« Qu'on ajoute un panneau, soit » : ia menerima usul komisi (dokumen 1), tetapi menolak penggantian nama. Jadi ia tidak menolak segala bentuk intervensi.",
     },
   ]),
 ];
@@ -647,6 +1124,162 @@ const implicite: Question[] = [
           "réclamer davantage de personnel pour le bâtiment",
         ],
         explain: "Pujian penutupnya ironis: « n'a reculé devant aucune dépense » mengingatkan pada pembengkakan biaya, dan « un monument à sa propre gloire » menuduh proyek itu demi gengsi. Klaim tidak ingin « accabler » adalah bagian dari prétérition.",
+      },
+    ],
+  ),
+  // Tambahan · Dasar
+  ...eImpl(
+    1,
+    "Madame,\nNous avons bien reçu votre candidature au poste de chargée de communication et vous remercions de l'intérêt que vous portez à notre entreprise. Votre parcours a retenu toute notre attention. Après un examen attentif, nous avons toutefois retenu des profils correspondant plus étroitement aux exigences du poste. Nous conservons votre dossier et ne manquerons pas de revenir vers vous si une opportunité se présentait.\nNous vous prions d'agréer, Madame, nos salutations distinguées.",
+    [
+      {
+        q: "Quel est le message essentiel de cette lettre ?",
+        opts: ["La candidature est refusée.", "La candidate est convoquée à un entretien.", "Le poste a été supprimé.", "La décision est reportée à plus tard."],
+        explain: "« Nous avons toutefois retenu des profils correspondant plus étroitement » : orang lain yang dipilih. « Toutefois » membalik semua kalimat sopan sebelumnya.",
+      },
+      {
+        q: "Quelle valeur a la formule « Votre parcours a retenu toute notre attention » ?",
+        opts: [
+          "une politesse d'usage qui adoucit un refus",
+          "l'annonce d'une embauche prochaine",
+          "une critique voilée du parcours de la candidate",
+          "une demande de précisions sur ce parcours",
+        ],
+        explain: "Ini rumus sopan baku dalam surat penolakan; kalimat sesudahnya langsung menyampaikan penolakan. Tidak ada kritik atau permintaan keterangan.",
+      },
+    ],
+  ),
+  ...eImpl(
+    1,
+    "L'annonce promettait un « appartement plein de charme, au cœur d'un quartier vivant ». Le charme tenait surtout à un parquet qui grinçait à chaque pas et à une fenêtre qui refusait obstinément de fermer. Quant au quartier vivant, nous en eûmes la confirmation vers deux heures du matin, lorsque le bar d'en face entama sa troisième chanson de la soirée, reprise en chœur par le trottoir tout entier.",
+    [
+      {
+        q: "Quel procédé le narrateur utilise-t-il à l'égard de l'annonce ?",
+        opts: [
+          "Il prend ses formules au mot pour en révéler les euphémismes.",
+          "Il la cite pour en confirmer l'exactitude.",
+          "Il exagère les qualités de l'appartement pour le vendre.",
+          "Il compare l'appartement à d'autres logements visités.",
+        ],
+        explain: "« Plein de charme » ternyata lantai berderit dan jendela rusak; « quartier vivant » ternyata bising pukul dua pagi. Ungkapan iklan diambil harfiah untuk membuka eufemismenya.",
+      },
+      {
+        q: "Que désigne ici « quartier vivant » ?",
+        opts: [
+          "un quartier bruyant, surtout la nuit",
+          "un quartier riche en commerces de proximité",
+          "un quartier où vivent de nombreuses familles",
+          "un quartier animé seulement en journée",
+        ],
+        explain: "Buktinya datang « vers deux heures du matin » : bar di seberang bernyanyi bersama seisi trotoar.",
+      },
+    ],
+  ),
+  // Tambahan · Menengah
+  ...eImpl(
+    2,
+    "Avouons-le : on n'attendait pas grand-chose de cette énième adaptation du Misanthrope. Le metteur en scène n'a pas cherché à moderniser à tout prix ; pas de téléphones, pas de vidéo, pas de clin d'œil appuyé. Il a fait plus difficile : il a fait confiance au texte. Le résultat n'est pas déplaisant, pour dire le moins, et l'Alceste de Julien Ferrand n'est pas loin d'être le meilleur qu'on ait vu depuis longtemps.",
+    [
+      {
+        q: "Quel est le jugement du critique sur le spectacle ?",
+        opts: ["très favorable, exprimé avec retenue", "plutôt défavorable", "mitigé et sans enthousiasme", "strictement neutre"],
+        explain: "Litote « n'est pas déplaisant, pour dire le moins » dan « n'est pas loin d'être le meilleur » menyatakan pujian besar dengan kata-kata yang menahan diri.",
+      },
+      {
+        q: "Que signifie « Il a fait plus difficile : il a fait confiance au texte » ?",
+        opts: [
+          "Servir sobrement le texte exige plus de talent que le moderniser.",
+          "Le metteur en scène a eu du mal à comprendre le texte.",
+          "Le texte de Molière est trop difficile pour le public actuel.",
+          "Le metteur en scène a réécrit une partie du texte.",
+        ],
+        explain: "Memodernkan dengan ponsel dan video adalah jalan mudah; mempercayakan pementasan pada teks Molière tanpa gimik dianggap « plus difficile ».",
+      },
+    ],
+  ),
+  ...eImpl(
+    2,
+    "On peut tenir les réseaux sociaux pour responsables de bien des maux, et nombre des reproches qu'on leur adresse sont fondés. Encore faudrait-il ne pas leur imputer ce qui leur préexistait. La polarisation des opinions, la défiance envers les institutions, le goût du scandale : tout cela précède de loin l'invention du premier fil d'actualité. Les réseaux n'ont pas créé nos passions ; ils les ont rendues rentables. Et c'est bien ce qui devrait nous inquiéter.",
+    [
+      {
+        q: "Quelle est la thèse de l'auteur ?",
+        opts: [
+          "Les réseaux exploitent commercialement des passions qui existaient avant eux.",
+          "Les réseaux sociaux sont à l'origine de la polarisation des opinions.",
+          "Les reproches adressés aux réseaux sociaux sont sans fondement.",
+          "Les réseaux sociaux ont fait reculer la défiance envers les institutions.",
+        ],
+        explain: "« Les réseaux n'ont pas créé nos passions ; ils les ont rendues rentables. » Polarisasi sudah ada jauh sebelumnya, dan banyak kritik diakui « fondés ».",
+      },
+      {
+        q: "Quel rôle joue la première phrase ?",
+        opts: [
+          "une concession que l'auteur nuance ensuite",
+          "la thèse principale de l'auteur",
+          "une hypothèse que l'auteur réfute entièrement",
+          "une citation d'un adversaire que l'auteur tourne en ridicule",
+        ],
+        explain: "Penulis mengakui kritik itu berdasar, lalu « Encore faudrait-il… » membatasinya. Itu pola konsesi, bukan bantahan total.",
+      },
+    ],
+  ),
+  ...eImpl(2, "La démocratie participative suscite volontiers l'enthousiasme, pour peu qu'elle ne coûte rien à ceux qui la célèbrent. Qu'une consultation aboutisse à une proposition dérangeante, et l'on découvre soudain qu'elle n'était pas représentative.", [
+    {
+      q: "Que sous-entend l'auteur ?",
+      opts: [
+        "Les responsables ne soutiennent la participation que tant qu'elle ne les contredit pas.",
+        "Les consultations citoyennes sont toujours représentatives.",
+        "La démocratie participative coûte trop cher à organiser.",
+        "Les citoyens se désintéressent des consultations.",
+      ],
+      explain: "« Pour peu que » = asalkan. Antusiasme hanya bertahan selama tidak merugikan; begitu hasilnya mengganggu, keabsahannya tiba-tiba dipersoalkan. « Coûter » di sini kiasan, bukan biaya penyelenggaraan.",
+    },
+  ]),
+  // Tambahan · Mahir
+  ...eImpl(
+    3,
+    "Madame de Saint-Aulaire recevait le jeudi. On y parlait beaucoup, de tout, et surtout de ceux qui n'étaient pas là. Il n'était pas de réputation qui résistât à deux heures de conversation dans son salon, et l'on y entrait avec la crainte, toujours fondée, d'en devenir le sujet dès qu'on en serait sorti. Aussi les habitués mettaient-ils un soin extrême à partir les derniers.",
+    [
+      {
+        q: "Pourquoi les habitués s'efforcent-ils de partir les derniers ?",
+        opts: [
+          "Pour ne pas être critiqués après leur départ",
+          "Pour profiter plus longtemps de la conversation",
+          "Par politesse envers la maîtresse de maison",
+          "Pour être sûrs d'être réinvités le jeudi suivant",
+        ],
+        explain: "Orang yang pergi lebih dulu langsung menjadi bahan gunjingan (« en devenir le sujet dès qu'on en serait sorti »). « Aussi » + inversi = maka dari itu.",
+      },
+      {
+        q: "Que signifie « Il n'était pas de réputation qui résistât à deux heures de conversation » ?",
+        opts: [
+          "Toutes les réputations sortaient ternies de ces conversations.",
+          "Aucune réputation n'était évoquée dans ce salon.",
+          "Seules les meilleures réputations survivaient à la conversation.",
+          "La conversation renforçait la réputation des invités.",
+        ],
+        explain: "« Il n'était pas de X qui… » + subjonctif imparfait (résistât) = tidak ada satu X pun yang…: semua reputasi rusak. Tidak ada pengecualian untuk reputasi terbaik.",
+      },
+    ],
+  ),
+  ...eImpl(
+    3,
+    "Dans le cadre de sa démarche d'optimisation, le groupe a engagé une réflexion sur l'adaptation de ses effectifs à la nouvelle configuration du marché. Un plan d'accompagnement ambitieux sera proposé aux collaborateurs concernés par cette évolution, afin de leur permettre de rebondir vers de nouveaux projets professionnels. La direction tient à saluer leur contribution passée.",
+    [
+      {
+        q: "Que désigne en réalité « l'adaptation de ses effectifs » ?",
+        opts: ["des suppressions d'emplois", "des recrutements massifs", "une réorganisation des horaires", "une formation des salariés aux nouveaux marchés"],
+        explain: "Karyawan « concernés » akan « rebondir vers de nouveaux projets professionnels » (yaitu di luar perusahaan), dan kontribusi mereka disebut « passée ». Semua itu eufemisme untuk PHK.",
+      },
+      {
+        q: "Quel effet produit le vocabulaire de ce communiqué ?",
+        opts: [
+          "Il masque la brutalité de la décision sous un langage positif et abstrait.",
+          "Il rend la décision plus claire pour les salariés.",
+          "Il exprime l'inquiétude sincère de la direction.",
+          "Il annonce une amélioration des conditions de travail.",
+        ],
+        explain: "Kata-kata seperti « optimisation », « accompagnement ambitieux », « rebondir » terdengar positif dan abstrak sehingga keputusan pahitnya tidak pernah disebut terang-terangan.",
       },
     ],
   ),

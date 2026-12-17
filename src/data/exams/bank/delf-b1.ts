@@ -165,6 +165,50 @@ const documents: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...oDoc(1, "Bonjour, vous êtes bien à la pharmacie Lemoine. La pharmacie sera exceptionnellement fermée ce lundi pour inventaire. En cas d'urgence, adressez-vous à la pharmacie du Marché, 12 rue Victor-Hugo, ouverte de huit heures à vingt heures. Nous vous retrouverons mardi aux horaires habituels.", [
+    {
+      q: "Où faut-il aller lundi pour acheter un médicament ?",
+      opts: ["À la pharmacie du Marché", "À la pharmacie Lemoine", "Aux urgences de l'hôpital"],
+      explain: "Apotek Lemoine tutup hari Senin untuk inventaris; untuk keperluan mendesak, pembeli diarahkan ke « la pharmacie du Marché ». Rumah sakit tidak disebut.",
+    },
+  ]),
+  ...oDoc(1, "Bonjour à tous, c'est Anne, la secrétaire de l'école de langues. Petite information pour le cours de conversation de jeudi soir : il aura lieu à la même heure, mais dans la salle douze, au deuxième étage, parce que la salle huit est en travaux. Le professeur reste le même. À jeudi !", [
+    {
+      q: "Qu'est-ce qui change pour le cours de jeudi ?",
+      opts: ["La salle", "L'heure du cours", "Le professeur"],
+      explain: "« À la même heure, mais dans la salle douze » dan « le professeur reste le même » : hanya ruangannya yang berubah.",
+    },
+  ]),
+  // Tambahan · Menengah
+  ...oDoc(
+    2,
+    "Bonjour monsieur Petit, ici le garage Martin. Nous avons trouvé l'origine du bruit de votre voiture : ce sont les freins arrière qu'il faut changer. Malheureusement, nous n'avons pas la pièce en stock. Nous l'avons commandée, elle arrivera mercredi, donc votre voiture sera prête jeudi en fin de journée, et non mercredi comme prévu. Le devis est de trois cent vingt euros. Si vous avez besoin d'un véhicule d'ici là, nous pouvons vous prêter une petite voiture gratuitement. Rappelez-nous pour nous dire si vous acceptez le devis.",
+    [
+      {
+        q: "Pourquoi la voiture ne sera-t-elle pas prête mercredi ?",
+        opts: ["Le garage attend une pièce commandée.", "Le garagiste est absent mercredi.", "Monsieur Petit n'a pas encore payé."],
+        explain: "Suku cadang rem « pas en stock » dan baru tiba hari Rabu, jadi mobil baru siap Kamis sore.",
+      },
+      {
+        q: "Que propose le garage à monsieur Petit ?",
+        opts: ["De lui prêter une voiture gratuitement", "De lui faire une réduction sur les freins", "De lui rapporter sa voiture à domicile"],
+        explain: "« Nous pouvons vous prêter une petite voiture gratuitement. » Harga tetap 320 euro; tidak ada potongan.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...oDoc(
+    3,
+    "Information aux passagers du ferry à destination d'Ajaccio. En raison d'un vent violent, le départ prévu à vingt heures est reporté à demain matin, sept heures. Les passagers voyageant avec un véhicule sont priés de le laisser dans la file d'embarquement. Les passagers qui avaient réservé une cabine pourront dormir à bord dès vingt-deux heures. Pour les autres, des bons de repas sont disponibles au guichet, sur présentation du billet. Les passagers qui souhaitent annuler leur voyage seront remboursés.",
+    [
+      {
+        q: "Qu'est-ce qui est vrai ?",
+        opts: ["Les passagers avec une cabine peuvent passer la nuit sur le bateau.", "Tous les passagers peuvent dormir à bord dès vingt-deux heures.", "Les bons de repas sont réservés aux passagers avec une cabine."],
+        explain: "Hanya yang memesan kabin boleh tidur di kapal mulai pukul 22.00. Voucher makan untuk « les autres », yaitu penumpang tanpa kabin.",
+      },
+    ],
+  ),
 ];
 
 const radio: Question[] = [
@@ -233,6 +277,52 @@ const radio: Question[] = [
         q: "Que conseille-t-elle aux parents ?",
         opts: ["Éteindre tous les écrans de la maison à une heure fixée ensemble", "Confisquer le téléphone de leur enfant le soir", "Demander à l'école de commencer les cours plus tard"],
         explain: "« Plutôt que de confisquer le téléphone » ia menyarankan jam mati layar untuk semua orang, termasuk orang tua.",
+      },
+    ],
+  ),
+  // Tambahan · Dasar
+  ...oRad(
+    1,
+    "Femme: Aujourd'hui, nous sommes dans une épicerie un peu particulière : ici, il n'y a aucun emballage. Homme: Exactement. Les clients viennent avec leurs propres bocaux, leurs boîtes ou leurs sacs en tissu. Ils pèsent le récipient vide, puis ils le remplissent de pâtes, de riz, de café ou de lessive. Femme: Et ceux qui oublient leurs bocaux ? Homme: On en vend à l'entrée, et on prête aussi des sacs en papier. Femme: C'est plus cher qu'au supermarché ? Homme: Pas forcément. Comme on achète seulement la quantité dont on a besoin, on jette moins, et au final, beaucoup de clients dépensent moins.",
+    [
+      {
+        q: "Que doivent apporter les clients ?",
+        opts: ["Leurs propres récipients", "Des sacs en plastique", "Leur carte de fidélité"],
+        explain: "Pembeli datang « avec leurs propres bocaux, leurs boîtes ou leurs sacs en tissu » : wadah milik sendiri.",
+      },
+      {
+        q: "Selon l'épicier, pourquoi beaucoup de clients dépensent-ils moins ?",
+        opts: ["Ils achètent seulement la quantité nécessaire.", "Les produits sont en promotion toute l'année.", "Les bocaux sont offerts à l'entrée."],
+        explain: "« On achète seulement la quantité dont on a besoin, on jette moins. » Toples dijual di pintu masuk, bukan dibagikan gratis.",
+      },
+    ],
+  ),
+  // Tambahan · Menengah
+  ...oRad(
+    2,
+    "Homme: Inès, vous êtes comptable dans une banque, et vous êtes aussi sapeur-pompier volontaire. Comment est-ce que ça a commencé ? Femme: Il y a cinq ans, mon voisin a fait un malaise dans l'escalier. Je ne savais pas quoi faire, et j'ai attendu les secours sans pouvoir l'aider. Je me suis promis que ça ne m'arriverait plus. Homme: Et comment faites-vous avec votre travail ? Femme: Ma banque a signé une convention avec les pompiers. Quand je suis de garde et qu'il y a une urgence, je peux quitter mon bureau, et je rattrape mes heures plus tard. Le reste du temps, je fais surtout des gardes la nuit et le week-end. Homme: Qu'est-ce que cette expérience vous apporte ? Femme: Beaucoup de confiance en moi. Et au bureau, maintenant, c'est moi qu'on appelle quand quelqu'un se blesse !",
+    [
+      {
+        q: "Pourquoi Inès est-elle devenue pompier volontaire ?",
+        opts: ["Elle n'avait pas su aider un voisin malade.", "Son père était lui aussi pompier.", "Elle voulait quitter son métier de comptable."],
+        explain: "Tetangganya pingsan dan ia « ne savait pas quoi faire » ; ia berjanji hal itu tidak terulang. Ia tetap bekerja sebagai akuntan.",
+      },
+      {
+        q: "Comment concilie-t-elle son travail et son engagement ?",
+        opts: ["Son employeur la laisse partir en cas d'urgence.", "Elle travaille à mi-temps à la banque.", "Elle intervient seulement pendant ses vacances."],
+        explain: "Banknya punya kesepakatan dengan pemadam kebakaran: saat ada keadaan darurat ia boleh meninggalkan kantor dan mengganti jamnya nanti.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...oRad(
+    3,
+    "Femme: Des millions de personnes apprennent une langue avec une application sur leur téléphone. Monsieur Faure, vous êtes professeur de langues. Est-ce efficace ? Homme: Ça dépend de ce qu'on en attend. Pour mémoriser du vocabulaire, c'est excellent : quelques minutes par jour, des répétitions régulières, c'est exactement ce dont la mémoire a besoin. Le problème, c'est l'oral. On apprend à reconnaître des phrases, pas à en construire soi-même face à quelqu'un qui parle vite. Femme: Vous déconseillez donc ces applications ? Homme: Pas du tout. Je dis qu'elles sont un bon complément, mais qu'il faut aussi parler, même mal, avec de vraies personnes, par exemple dans un échange linguistique. Et attention aux récompenses quand on joue tous les jours : certains finissent par choisir l'exercice le plus facile, juste pour ne pas perdre leur série.",
+    [
+      {
+        q: "Quelle est l'opinion du professeur sur ces applications ?",
+        opts: ["Elles aident à retenir le vocabulaire, mais ne suffisent pas pour parler.", "Elles sont inutiles et il vaut mieux les éviter.", "Elles remplacent très bien un cours avec un professeur."],
+        explain: "Untuk kosakata « c'est excellent », tetapi untuk berbicara kurang; ia menyebutnya « un bon complément », bukan pengganti, dan tidak melarangnya (« Pas du tout »).",
       },
     ],
   ),
@@ -311,6 +401,50 @@ const conversation: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...oConv(1, "Homme: Tu peux me remplacer samedi au magasin ? Ma sœur se marie. Femme: Samedi ? Je ne peux pas, je pars chez mes parents. Mais demande à Julien, il cherche des heures en plus. Homme: Bonne idée, je l'appelle tout de suite.", [
+    {
+      q: "Que conseille la femme ?",
+      opts: ["Demander à Julien de le remplacer", "Ne pas aller au mariage", "Parler au directeur du magasin"],
+      explain: "« Demande à Julien, il cherche des heures en plus » : Julien sedang mencari jam kerja tambahan.",
+    },
+  ]),
+  ...oConv(1, "Femme: Qu'est-ce qu'on offre à Martine pour son départ à la retraite ? Homme: Elle adore le jardinage. Pourquoi pas des outils ? Femme: Elle en a déjà plein. Elle m'a dit qu'elle rêvait de voyager en Italie. Homme: Alors un guide de voyage et une carte cadeau pour le train ? Femme: Parfait !", [
+    {
+      q: "Qu'est-ce qu'ils décident d'offrir à Martine ?",
+      opts: ["Un guide de voyage et une carte cadeau pour le train", "Des outils de jardinage", "Un voyage organisé en Italie"],
+      explain: "Alat berkebun ditolak karena Martine « en a déjà plein » ; mereka memilih buku panduan dan kartu hadiah kereta.",
+    },
+  ]),
+  // Tambahan · Menengah
+  ...oConv(
+    2,
+    "Femme: Pour l'exposé de géographie, j'ai pensé qu'on pourrait parler des inondations à Jakarta. Homme: Pourquoi pas, mais c'est un sujet que tout le monde choisit. Je préférerais parler de l'eau potable en Afrique de l'Ouest. Femme: C'est intéressant, mais on n'a que deux semaines, et je ne trouve presque pas de documents en français là-dessus. Homme: D'accord, tu as raison. Alors gardons Jakarta, mais avec un angle original : comment les habitants s'adaptent. Femme: Super. Moi, je cherche les chiffres, et toi, tu prépares les photos et les cartes ? Homme: Ça marche. On se retrouve mardi à la bibliothèque pour tout mettre en commun.",
+    [
+      {
+        q: "Pourquoi la femme refuse-t-elle le sujet proposé par l'homme ?",
+        opts: ["Elle trouve peu de documents en français sur ce sujet.", "Elle trouve ce sujet trop banal.", "Le professeur a déjà refusé ce sujet."],
+        explain: "« Je ne trouve presque pas de documents en français là-dessus. » Yang menganggap topik terlalu umum adalah si pria, tentang Jakarta.",
+      },
+      {
+        q: "Comment se partagent-ils le travail ?",
+        opts: ["Elle cherche les chiffres, il s'occupe des photos et des cartes.", "Ils feront toutes les recherches ensemble à la bibliothèque.", "Il cherche les chiffres, elle prépare les photos."],
+        explain: "« Moi, je cherche les chiffres, et toi, tu prépares les photos et les cartes ? » Di perpustakaan mereka hanya menggabungkan hasil.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...oConv(
+    3,
+    "Fils: Maman, avec Hugo et Léo, on voudrait aller au festival de musique de Carhaix en juillet. Trois jours, en camping. Mère: Tout seuls ? Tu as seize ans, Malik. Fils: On ne sera pas tout seuls, il y a des milliers de personnes ! Et j'ai économisé pour payer mon billet. Mère: Ce n'est pas l'argent qui m'inquiète. C'est le camping, la nuit, la foule… Fils: Le grand frère de Léo y va aussi, il a vingt-deux ans. Il pourrait rester avec nous. Mère: Hum. Si son frère s'engage à rester avec vous et que tu m'appelles chaque soir, je veux bien. Mais j'en parle d'abord avec les parents de Léo.",
+    [
+      {
+        q: "À quelles conditions la mère accepte-t-elle ?",
+        opts: ["Un adulte reste avec eux et son fils l'appelle chaque soir.", "Son fils paie lui-même son billet.", "Elle accompagne elle-même les garçons."],
+        explain: "« Si son frère s'engage à rester avec vous et que tu m'appelles chaque soir. » Uang tiket bukan masalah baginya (« ce n'est pas l'argent qui m'inquiète »).",
+      },
+    ],
+  ),
 ];
 
 // ================================================================
@@ -326,6 +460,9 @@ const LOCATIONS =
 const BENEVOLAT =
   "Devenez bénévole ! · Offres de la semaine\nA. Association Lire Ensemble. Aide aux devoirs pour des enfants de 8 à 11 ans, le lundi et le jeudi de 17 h à 19 h. Engagement pour toute l'année scolaire. Formation assurée.\nB. Festival Rives Sonores. Accueil du public, vente de boissons, montage des scènes. Du 10 au 14 juillet. Logement et repas offerts. 18 ans minimum. Anglais apprécié.\nC. Refuge animalier du Val. Promenade des chiens, nettoyage des enclos. Le samedi ou le dimanche matin, selon vos disponibilités. Engagement minimum : trois mois. Dès 16 ans, avec l'accord des parents.\nD. Épicerie solidaire. Caisse et accueil des familles. En semaine, de 9 h à 12 h, une matinée par semaine minimum. Aucune expérience demandée. Pas de durée minimum : venez quand vous pouvez.";
 
+const SPORTS =
+  "Sport pour tous · Offres de la rentrée\nA. Club de natation Les Dauphins. Le lundi et le mercredi, de 7 h à 8 h. Adultes uniquement. 220 € par an. Certificat médical obligatoire.\nB. Yoga au parc. Le dimanche à 10 h, au parc des Cèdres. Gratuit, apportez votre tapis. Annulé en cas de pluie.\nC. Salle d'escalade Vertical. Tous les soirs de 18 h à 22 h. Cours pour débutants le jeudi. Location du matériel sur place : 5 €. 15 € la séance. Dès 8 ans, accompagné d'un adulte.\nD. Les Foulées du canal. Course à pied en groupe le samedi à 8 h, sorties de 5 à 15 km, tous niveaux. 30 € par an. Café offert après chaque sortie pour faire connaissance.";
+
 const selectionner: Question[] = [
   // Dasar
   pickDoc(1, ATELIERS, "Paul travaille du lundi au vendredi. Il voudrait apprendre à faire de belles photos de voyage, mais il n'a pas d'appareil. Quel document lui convient ?", 0, "Kelas foto hari Sabtu (Paul libur) dan « appareil photo prêté » : kamera dipinjamkan."),
@@ -339,6 +476,13 @@ const selectionner: Question[] = [
   pickDoc(3, BENEVOLAT, "Clément, 17 ans, est lycéen. Il adore les animaux et voudrait se rendre utile le week-end, pendant toute l'année. Quel document lui convient ?", 2, "Penampungan hewan: akhir pekan, mulai 16 tahun dengan izin orang tua, minimal 3 bulan (bisa setahun). Festival B mensyaratkan 18 tahun."),
   pickDoc(3, BENEVOLAT, "Yasmine est retraitée. Elle est libre tous les matins en semaine, mais elle voyage souvent et ne veut pas s'engager pour une longue durée. Quel document lui convient ?", 3, "Épicerie solidaire: pagi hari kerja dan « pas de durée minimum ». Lire Ensemble (A) menuntut komitmen setahun dan sore hari."),
   pickDoc(3, BENEVOLAT, "Hugo, 20 ans, étudie l'anglais. Il cherche une expérience de bénévolat de quelques jours pendant l'été, mais il n'a pas les moyens de payer un logement. Quel document lui convient ?", 1, "Festival 10–14 Juli (beberapa hari di musim panas), « logement et repas offerts », bahasa Inggris jadi nilai tambah."),
+  // Tambahan: dokumen yang belum dipakai dan satu set dokumen baru.
+  pickDoc(1, ATELIERS, "Léa travaille dans un restaurant le week-end. Elle est libre le mardi soir et voudrait découvrir les plats d'autres pays sans acheter elle-même les produits. Quel document lui convient ?", 2, "Kelas masak hari Selasa malam, « un pays différent chaque semaine », dan « ingrédients compris » : bahan sudah termasuk harga."),
+  pickDoc(2, LOCATIONS, "Les Garnier, un couple avec quatre enfants, ont une voiture mais pas d'animal. Ils veulent une piscine et beaucoup de calme, pour 1 000 € maximum. Quel document leur convient ?", 0, "Gîte A: 6 orang, ada kolam renang, jauh dari desa (perlu mobil, dan mereka punya), 900 €. Chalet C cukup untuk 8 orang tetapi 1 100 €, melebihi anggaran."),
+  pickDoc(3, BENEVOLAT, "Nora prépare le concours de professeur des écoles. Ses cours finissent à 16 h et elle voudrait, pendant toute l'année, une première expérience avec des enfants, même si elle n'a jamais enseigné. Quel document lui convient ?", 0, "Lire Ensemble: bimbingan PR anak 8–11 tahun pukul 17.00–19.00, komitmen setahun, dan « formation assurée » bagi yang belum berpengalaman. Épicerie D buka pagi hari, saat Nora masih kuliah."),
+  pickDoc(1, SPORTS, "Marc a un petit budget. Il voudrait faire du sport en plein air le dimanche matin. Quel document lui convient ?", 1, "Yoga di taman hari Minggu pukul 10.00 dan « gratuit ». Klub lari D diadakan hari Sabtu."),
+  pickDoc(2, SPORTS, "Sofia voudrait pratiquer une activité le soir avec son fils de 10 ans. Ils n'en ont jamais fait et n'ont pas d'équipement. Quel document lui convient ?", 2, "Panjat dinding buka tiap malam, mulai 8 tahun bila didampingi orang dewasa, ada kelas pemula, dan peralatan bisa disewa di tempat. Klub renang A hanya untuk dewasa."),
+  pickDoc(3, SPORTS, "Hélène vient d'arriver dans la ville et ne connaît personne. Elle court déjà seule le soir, mais elle aimerait progresser avec d'autres coureurs sans dépenser beaucoup. Elle est libre le week-end. Quel document lui convient ?", 3, "Klub lari: Sabtu pagi, semua level, 30 € per tahun, dan ada kopi bersama untuk berkenalan. Yoga B juga gratis dan berkelompok, tetapi bukan lari, jadi tidak membantunya berkembang sebagai pelari."),
 ];
 
 const article: Question[] = [
@@ -431,6 +575,30 @@ const article: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...eArt(1, "Des paniers contre le gaspillage\nDans plusieurs villes, une application permet d'acheter à petit prix les produits que les boulangeries, les restaurants et les supermarchés n'ont pas vendus dans la journée. Le client réserve un « panier surprise » sur son téléphone, puis il va le chercher en fin de journée. Il ne sait pas exactement ce qu'il va trouver dedans, mais il paie environ trois fois moins cher. Pour les commerçants, c'est une façon de jeter moins de nourriture et de gagner un peu d'argent.", [
+    {
+      q: "Qu'est-ce que le client ne connaît pas à l'avance ?",
+      opts: ["Le contenu exact du panier", "Le prix du panier", "Le moment où il doit aller le chercher"],
+      explain: "« Il ne sait pas exactement ce qu'il va trouver dedans » : isinya kejutan. Harganya jelas lebih murah, dan diambil sore hari.",
+    },
+  ]),
+  // Tambahan · Menengah
+  ...eArt(2, "La couture revient à la mode\nLes cours de couture affichent complet. Dans les ateliers de Lille, la moitié des élèves ont aujourd'hui moins de trente ans, alors qu'il y a dix ans, il s'agissait surtout de retraitées. Pour Camille, 26 ans, tout a commencé avec un pantalon troué : « Le racheter coûtait quarante euros. Le réparer m'a pris vingt minutes. » Mais l'argent n'est pas la seule raison. Beaucoup de jeunes disent vouloir acheter moins de vêtements neufs, dont la fabrication pollue énormément. D'autres y trouvent simplement un moment de calme, loin des écrans. Les ateliers, eux, ont dû s'adapter : ils proposent désormais des cours le soir et des vidéos en ligne entre deux séances.", [
+    {
+      q: "Selon l'article, pourquoi les jeunes apprennent-ils la couture ?",
+      opts: ["Pour économiser, polluer moins et se détendre", "Pour trouver un emploi dans la mode", "Pour passer du temps avec des retraitées"],
+      explain: "Tiga alasan disebut: menghemat uang (celana Camille), mengurangi pakaian baru yang mencemari, dan « un moment de calme, loin des écrans ».",
+    },
+  ]),
+  // Tambahan · Mahir
+  ...eArt(3, "Faire la sieste au travail ?\nDans certaines entreprises françaises, des salles de repos ont été installées pour permettre aux salariés de dormir vingt minutes après le déjeuner. L'idée vient du Japon et des États-Unis, où des entreprises de technologie proposent depuis longtemps des fauteuils spéciaux. Selon plusieurs études, une sieste courte améliore la concentration et réduit le risque d'erreurs, en particulier chez ceux qui commencent très tôt le matin ou travaillent la nuit.\nPourtant, en France, la pratique reste rare et un peu mal vue. « Pour beaucoup de managers, dormir au bureau est encore un signe de paresse », explique une consultante. Les salariés eux-mêmes hésitent : même lorsque la salle existe, beaucoup n'osent pas y aller, de peur d'être jugés par leurs collègues. Pour que la sieste devienne normale, conclut-elle, il faut que les chefs montrent l'exemple.", [
+    {
+      q: "Pourquoi beaucoup de salariés n'utilisent-ils pas les salles de repos ?",
+      opts: ["Ils ont peur d'être jugés par leurs collègues.", "Leurs managers le leur interdisent.", "Ils préfèrent rentrer dormir chez eux à midi."],
+      explain: "« Beaucoup n'osent pas y aller, de peur d'être jugés par leurs collègues. » Para manajer menganggapnya tanda malas, tetapi teks tidak menyebut larangan.",
+    },
+  ]),
 ];
 
 const argumentatif: Question[] = [
@@ -502,6 +670,52 @@ const argumentatif: Question[] = [
       },
     ],
   ),
+  // Tambahan · Dasar
+  ...eArg(
+    1,
+    "Courrier des lecteurs · Fermons la rue de l'école aux voitures\nChaque matin, devant l'école Jules-Ferry, c'est la même scène : des voitures garées sur le trottoir, des moteurs qui tournent, des enfants qui passent entre les pare-chocs. Je propose que la rue soit fermée aux voitures une demi-heure le matin et le soir, comme cela se fait déjà dans d'autres villes. Les enfants seraient plus en sécurité et respireraient un air moins pollué. Certains parents diront qu'ils n'ont pas le temps de marcher. Mais le parking du supermarché est à deux cents mètres : trois minutes à pied, ce n'est pas la fin du monde !\nKarim, père d'élève",
+    [
+      {
+        q: "Que propose Karim ?",
+        opts: ["Fermer la rue aux voitures à l'entrée et à la sortie des classes", "Construire un parking devant l'école", "Fermer la rue aux voitures toute la journée"],
+        explain: "Jalan ditutup « une demi-heure le matin et le soir », yaitu saat anak masuk dan pulang sekolah, bukan sepanjang hari.",
+      },
+      {
+        q: "Comment répond-il aux parents qui manquent de temps ?",
+        opts: ["Ils peuvent se garer tout près et marcher trois minutes.", "Ils peuvent amener leurs enfants plus tôt.", "Ils peuvent inscrire leurs enfants au bus scolaire."],
+        explain: "Parkir supermarket hanya 200 meter: « trois minutes à pied, ce n'est pas la fin du monde ».",
+      },
+    ],
+  ),
+  // Tambahan · Menengah
+  ...eArg(
+    2,
+    "Les transports gratuits, une fausse bonne idée ?\nDans plusieurs villes françaises, les bus et les tramways sont désormais gratuits. L'idée est séduisante : qui pourrait être contre ? Pourtant, je crois qu'elle mérite d'être discutée.\nD'abord, rien n'est vraiment gratuit. Les billets représentaient une partie importante du budget des transports. Si les voyageurs ne paient plus, ce sont les impôts locaux qui paient à leur place.\nEnsuite, les études montrent que les nouveaux voyageurs sont souvent d'anciens piétons ou cyclistes, et non des automobilistes. Or, l'objectif était justement de réduire la circulation automobile.\nJe ne dis pas que le prix ne compte pas. Pour les familles modestes, un abonnement coûte cher, et il faut les aider. Mais un tarif très bas pour ceux qui en ont besoin serait plus juste. Et l'argent économisé pourrait servir à ce qui fait vraiment changer les habitudes : des bus plus fréquents, plus rapides, et qui circulent aussi le soir.",
+    [
+      {
+        q: "Selon l'auteur, qui sont souvent les nouveaux voyageurs ?",
+        opts: ["Des personnes qui marchaient ou roulaient à vélo", "Des automobilistes qui ont laissé leur voiture", "Des touristes de passage dans la ville"],
+        explain: "Penumpang baru « sont souvent d'anciens piétons ou cyclistes, et non des automobilistes », padahal tujuannya mengurangi mobil.",
+      },
+      {
+        q: "Que propose l'auteur ?",
+        opts: ["Un tarif très bas pour les familles modestes et des bus plus fréquents", "La gratuité seulement le week-end", "Une hausse du prix des billets pour tous"],
+        explain: "Tarif sangat murah bagi yang membutuhkan, lalu dana yang dihemat dipakai untuk bus yang lebih sering, lebih cepat, dan beroperasi malam hari.",
+      },
+    ],
+  ),
+  // Tambahan · Mahir
+  ...eArg(
+    3,
+    "Peut-on encore croire les avis en ligne ?\nAvant de choisir un restaurant, un hôtel ou même un médecin, nous sommes nombreux à consulter les avis des autres clients. Le principe est démocratique : chacun peut donner son opinion, et les bons professionnels sont récompensés. Le problème, c'est que ce système est facile à tromper. Certaines entreprises achètent de faux commentaires positifs ; d'autres en publient de négatifs sur leurs concurrents. Et les clients satisfaits écrivent moins souvent que les mécontents.\nFaut-il pour autant ignorer les avis ? Je ne le pense pas. Mais il faut apprendre à les lire : se méfier des notes parfaites, lire les commentaires détaillés plutôt que de regarder les étoiles, et observer comment le professionnel répond aux critiques. Un avis n'est pas une vérité, c'est un indice parmi d'autres.",
+    [
+      {
+        q: "Quelle est la position de l'auteur ?",
+        opts: ["Les avis restent utiles si on les lit de façon critique.", "Il vaut mieux ne plus consulter les avis en ligne.", "Seuls les avis négatifs sont vraiment fiables."],
+        explain: "« Faut-il pour autant ignorer les avis ? Je ne le pense pas » : ulasan tetap berguna asal dibaca dengan kritis. Ulasan negatif pun bisa palsu (dibuat pesaing).",
+      },
+    ],
+  ),
 ];
 
 // ================================================================
@@ -509,7 +723,7 @@ const argumentatif: Question[] = [
 // ================================================================
 
 const ESSAI_CHECK = [
-  "Pengantar: sebutkan topik dan pendapat Anda.",
+  "Pengantar: sebutkan topik dan pendapatmu.",
   "Dua atau tiga argumen, masing-masing dengan contoh.",
   "Penghubung logis (d'abord, de plus, cependant, donc, enfin).",
   "Kesimpulan yang menegaskan pendapat.",
@@ -690,7 +904,7 @@ const interaction: Question[] = [
 const POV_CHECK = [
   "Memperkenalkan tema dokumen dengan kata sendiri (Ce document parle de…).",
   "Pendapat jelas (Je pense que…, À mon avis…, Personnellement…).",
-  "Dua argumen dengan contoh dari pengalaman atau negara Anda.",
+  "Dua argumen dengan contoh dari pengalaman atau negaramu.",
   "Penghubung (d'abord, ensuite, par contre, donc) dan kesimpulan.",
 ];
 
@@ -708,7 +922,7 @@ const pointDeVue: Question[] = [
     S3,
     1,
     "Dégagez le thème du document. Selon vous, est-il important de connaître ses voisins ? Comment cela se passe-t-il dans votre pays ?",
-    [...POV_CHECK, "Membandingkan dengan kebiasaan di negara Anda."],
+    [...POV_CHECK, "Membandingkan dengan kebiasaan di negaramu."],
     "Ce document présente la fête des voisins, une fête où les habitants d'un immeuble ou d'une rue partagent un repas pour mieux se connaître. À mon avis, c'est très important de connaître ses voisins. D'abord, on peut s'entraider. Par exemple, quand je pars en vacances, ma voisine arrose mes plantes, et moi, je l'aide à porter ses courses. Ensuite, comme le dit le document, cela permet de lutter contre la solitude des personnes âgées. En Indonésie, dans les quartiers traditionnels, les voisins se connaissent bien : on prépare des repas ensemble pour les fêtes et on nettoie le quartier ensemble, c'est le gotong royong. Mais dans les grandes villes, avec les immeubles modernes, c'est moins le cas. Une fête comme celle-ci serait une bonne idée chez nous aussi.",
     "La fête des voisins\nChaque année, à la fin du mois de mai, des millions de personnes participent à la fête des voisins. Dans la cour d'un immeuble ou dans la rue, chacun apporte un plat ou une boisson à partager. L'objectif : apprendre à se connaître et créer des liens dans le quartier. Pour les organisateurs, c'est aussi un moyen de lutter contre la solitude, surtout chez les personnes âgées.",
   ),
@@ -742,7 +956,7 @@ const pointDeVue: Question[] = [
     S3,
     3,
     "Dégagez le thème du document, puis donnez votre opinion de façon argumentée : faut-il renoncer à l'avion pour protéger la planète ?",
-    [...POV_CHECK, "Struktur dua sisi (D'un côté… De l'autre…).", "Contoh dari situasi geografis negara Anda."],
+    [...POV_CHECK, "Struktur dua sisi (D'un côté… De l'autre…).", "Contoh dari situasi geografis negaramu."],
     "Ce document traite de l'impact de l'avion sur le climat et du choix de certains voyageurs, notamment en Suède, de ne plus prendre l'avion. C'est une question qui me touche, parce que je viens d'un pays composé de milliers d'îles. Je pense qu'il faut réduire nos voyages en avion, mais qu'on ne peut pas y renoncer complètement. D'un côté, les chiffres du document sont impressionnants, et quand le train existe, il faut le choisir. En Europe, par exemple, on peut facilement aller de Paris à Londres ou à Barcelone en train. De l'autre côté, en Indonésie, pour aller de Jakarta en Papouasie, il n'y a souvent pas d'autre solution que l'avion, ou alors un bateau qui met plusieurs jours. Par ailleurs, voyager permet de découvrir d'autres cultures, et ce serait dommage que ce soit réservé à ceux qui ont beaucoup de temps. À mon avis, la solution serait de voyager moins souvent, mais plus longtemps, et que les gouvernements investissent davantage dans les trains rapides. En conclusion, il ne faut pas avoir honte de prendre l'avion, mais il faut le prendre de manière raisonnable.",
     "Prendre moins l'avion ?\nUn aller-retour Paris–New York en avion émet autant de CO2 qu'une voiture qui roule pendant plusieurs mois. Face à ce constat, certains voyageurs ont choisi de renoncer à l'avion et privilégient le train, même pour de longues distances. En Suède, ce mouvement a même un nom : la « honte de prendre l'avion ». Mais pour beaucoup, voyager loin reste un rêve, et le train est souvent plus cher et plus long.",
   ),
