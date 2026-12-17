@@ -55,7 +55,7 @@ export default async function WordlistLevelPage({ params }: { params: Promise<{ 
       </PageHero>
       <section className="section">
         <div className="wrap">
-          <WordBrowser slug={slug} tts={l.tts} label={lv.label} words={words} />
+          <WordBrowser slug={slug} tts={l.tts} level={level} label={lv.label} words={words} />
         </div>
       </section>
     </Themed>

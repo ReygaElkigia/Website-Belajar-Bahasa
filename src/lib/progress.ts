@@ -379,6 +379,33 @@ export function reviewCard(lang: string, id: string, knew: boolean) {
   );
 }
 
+/** Memasukkan kartu ke jadwal ulang tanpa XP (mis. kata yang baru ditandai hafal). Kartu yang sudah terjadwal tidak diubah. */
+export function scheduleCards(lang: string, ids: string[], box = 2) {
+  ensureLoaded();
+  const deck = { ...(state.cards[lang] ?? {}) };
+  const due = Date.now() + BOX_DAYS[box] * 86_400_000;
+  let changed = false;
+  for (const id of ids)
+    if (!deck[id]) {
+      deck[id] = { box, due };
+      changed = true;
+    }
+  if (changed) commit({ ...state, cards: { ...state.cards, [lang]: deck } });
+}
+
+/** Mengeluarkan kartu dari jadwal ulang. */
+export function forgetCards(lang: string, ids: string[]) {
+  ensureLoaded();
+  const deck = { ...(state.cards[lang] ?? {}) };
+  let changed = false;
+  for (const id of ids)
+    if (deck[id]) {
+      delete deck[id];
+      changed = true;
+    }
+  if (changed) commit({ ...state, cards: { ...state.cards, [lang]: deck } });
+}
+
 export function toggleSaved(lang: string, id: string) {
   ensureLoaded();
   const list = state.saved[lang] ?? [];

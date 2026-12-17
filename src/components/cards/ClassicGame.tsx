@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Check, RotateCcw } from "lucide-react";
 import { getProgress, reviewCard } from "@/lib/progress";
+import { isListCard, reviewListCard } from "@/lib/wordScores";
 import { shuffle } from "@/lib/decks";
 import { starsFor } from "@/lib/cardGame";
 import { sfx } from "@/lib/sfx";
@@ -45,7 +46,7 @@ export function ClassicGame({ lang, cards, reverse, srs, backLabel, onFinish, on
   const grade = useCallback(
     (ok: boolean) => {
       if (!card || !flipped) return;
-      if (srs) reviewCard(lang.slug, card.id, ok);
+      if (srs) (isListCard(card.id) ? reviewListCard : reviewCard)(lang.slug, card.id, ok);
       tuu({ type: "answer", correct: ok, source: "card" });
       if (ok) {
         sfx.right();
