@@ -257,7 +257,7 @@ ___ وصلتَ إلى الفندق فاتصل بي. | إذا {idhā} | لو {law
 كان الجو ___ أمس. | باردا {bāridan} | بارد {bārid} / البارد {al-bārid} | Kemarin cuacanya dingin. | Predikat كان menjadi akusatif: باردا. | kāna al-jaww bāridan ams.
 أصبح أخي ___ في شركة كبيرة. | مهندسا {muhandisan} | مهندس {muhandis} / مهندسون {muhandisūn} | Saudara laki-laki saya menjadi insinyur di sebuah perusahaan besar. | Predikat أصبح akusatif dan tunggal sesuai subjeknya. | aṣbaḥa akhī muhandisan fī sharika kabīra.
 ما زال المطر ___. | غزيرا {ghazīran} | غزير {ghazīr} / الغزير {al-ghazīr} | Hujan masih deras. | ما زال (masih) termasuk saudara كان; predikatnya akusatif. | mā zāla al-maṭar ghazīran.
-ليس الطريق ___ من هنا. | بعيدا {baʿīdan} | بعيد {baʿīd} / البعيد {al-baʿīd} | Jalannya tidak jauh dari sini. | ليس juga membuat predikat akusatif. | laysa aṭ-ṭarīq baʿīdan min hunā.
+ليس الطريق ___ عن هنا. | بعيدا {baʿīdan} | بعيد {baʿīd} / البعيد {al-baʿīd} | Jalannya tidak jauh dari sini. | ليس juga membuat predikat akusatif. | laysa aṭ-ṭarīq baʿīdan ʿan hunā.
 ? | صار الطلاب مستعدين للامتحان. {ṣāra aṭ-ṭullāb mustaʿiddīna li-l-imtiḥān.} | صار الطلاب مستعدون للامتحان. {ṣāra aṭ-ṭullāb mustaʿiddūna li-l-imtiḥān.} / صار الطلاب مستعد للامتحان. {ṣāra aṭ-ṭullāb mustaʿidd li-l-imtiḥān.} | Para pelajar sudah siap menghadapi ujian. | Predikat jamak maskulin dalam akusatif berakhiran ـين. | ṣāra aṭ-ṭullāb mustaʿiddīna li-l-imtiḥān.
 ? | لستُ متأكدا من الموعد. {lastu mutaʾakkidan min al-mawʿid.} | ليس أنا متأكدا من الموعد. {laysa anā mutaʾakkidan min al-mawʿid.} / لستُ متأكد من الموعد. {lastu mutaʾakkid min al-mawʿid.} | Saya tidak yakin dengan jadwalnya. | ليس dikonjugasi seperti kata kerja lampau (لستُ), dan predikatnya akusatif. | lastu mutaʾakkidan min al-mawʿid.`,
 
