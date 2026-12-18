@@ -86,7 +86,7 @@ Capisco la sua preoccupazione, ma il divieto non è la soluzione.
 Noi usiamo i social anche per studiare e per comunicare con gli amici.
 E allora, che cosa proponi?
 La scuola dovrebbe insegnare a usare i social in modo responsabile.
-È una buona idea, purché anche i genitori vigilino sui figli.
+È una buona idea, purché anche i genitori controllino i figli.
 Quindi siete d'accordo che l'educazione sia più importante del divieto?
 Sì, anche se servono comunque regole chiare.`,
   iklim: `

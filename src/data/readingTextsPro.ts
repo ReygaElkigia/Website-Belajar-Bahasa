@@ -30,7 +30,7 @@ Let's get started. How are the sales figures this quarter?
 Sales are up ten percent, mainly thanks to our online promotions.
 However, our market share outside the city has actually dropped slightly.
 What do you think is behind that?
-Our competitors offer free delivery, and we don't yet.
+Our competitors offer free delivery, but we don't yet.
 In that case, we need to work out whether free delivery would still be profitable for us.
 I'll have the analysis ready before Friday's presentation.
 Good. Remember, our goal this year is to become the number one brand in the region.`,
@@ -68,7 +68,7 @@ Good. Remember, our goal this year is to become the number one brand in the regi
     klinik: `
 안녕하세요. 어디가 불편해서 오셨어요? | annyeonghaseyo. eodiga bulpyeonhaeseo osyeosseoyo?
 사흘 전부터 열이 나고 목이 너무 아파요. | saheul jeonbuteo yeori nago mogi neomu apayo.
-특정 약에 알레르기가 있으세요? | teukjeong yage allereugiga isseuseyo?
+혹시 알레르기가 있는 약이 있으세요? | hoksi allereugiga inneun yagi isseuseyo?
 제가 알기로는 없는데, 전에 항생제를 먹고 발진이 난 적이 있어요. | jega algironeun eomneunde, jeone hangsaengjereul meokgo baljini nan jeogi isseoyo.
 그럼 더 안전한 다른 약으로 처방해 드릴게요. | geureom deo anjeonhan dareun yageuro cheobanghae deurilgeyo.
 이 약은 하루 두 번 식후에 드시고, 푹 쉬세요. | i yageun haru du beon sikhue deusigo, puk swiseyo.
@@ -231,7 +231,7 @@ Certamente. Il nostro tecnico sarà da lei tra dieci minuti.`,
     rapat: `
 Cominciamo. Come vanno le vendite in questo trimestre?
 Le vendite sono aumentate del dieci per cento, soprattutto grazie alle promozioni online.
-Però la nostra quota di mercato fuori città è addirittura calata un po'.
+La nostra quota di mercato fuori città, invece, è calata un po'.
 Secondo te, qual è la causa?
 I concorrenti offrono la consegna gratuita, noi ancora no.
 Allora dobbiamo calcolare se la consegna gratuita sarebbe ancora redditizia per noi.
@@ -337,7 +337,7 @@ Bene. Ricorda: il nostro obiettivo quest'anno è diventare il marchio numero uno
 हाँ। रिपोर्ट कल आएगी, और अगर बुख़ार न उतरे तो फिर से आइए। | hāṃ. riporṭ kal āegī, aur agar bukhār na utre to phir se āie.`,
     hotel: `
 माफ़ कीजिए, मैंने दो लोगों के लिए समुद्र के नज़ारे वाला कमरा बुक किया था। | māf kījie, maiṃne do logoṃ ke lie samudra ke nazāre vālā kamrā buk kiyā thā.
-शुभ संध्या। क्या मैं आपकी बुकिंग का कन्फ़र्मेशन देख सकता हूँ? | shubh sandhyā. kyā maiṃ āpkī bukiṅg kā kanfarmeshan dekh saktā hūṃ?
+गुड ईवनिंग। क्या मैं आपकी बुकिंग का कन्फ़र्मेशन देख सकता हूँ? | guḍ īvniṅg. kyā maiṃ āpkī bukiṅg kā kanfarmeshan dekh saktā hūṃ?
 यह लीजिए। लेकिन मुझे जो कमरा मिला है, वह पार्किंग की तरफ़ है, और एसी भी काम नहीं कर रहा। | yah lījie. lekin mujhe jo kamrā milā hai, vah pārkiṅg kī taraf hai, aur esī bhī kām nahīṃ kar rahā.
 असुविधा के लिए हमें खेद है। मैं अभी देखता हूँ। | asuvidhā ke lie hameṃ khed hai. maiṃ abhī dekhtā hūṃ.
 आज रात सारे कमरे भरे हुए हैं, पर कल सुबह हम आपको आपके बुक किए हुए कमरे में शिफ़्ट कर देंगे। | āj rāt sāre kamre bhare hue haiṃ, par kal subah ham āpko āpke buk kie hue kamre meṃ shifṭ kar deṃge.
@@ -351,7 +351,7 @@ Bene. Ricorda: il nostro obiettivo quest'anno è diventare il marchio numero uno
 तुम्हारे हिसाब से इसकी वजह क्या है? | tumhāre hisāb se iskī vajah kyā hai?
 प्रतिस्पर्धी मुफ़्त डिलीवरी दे रहे हैं, और हम अभी नहीं देते। | pratispardhī muft ḍilīvarī de rahe haiṃ, aur ham abhī nahīṃ dete.
 तो हमें हिसाब लगाना होगा कि मुफ़्त डिलीवरी हमारे लिए फ़ायदेमंद रहेगी या नहीं। | to hameṃ hisāb lagānā hogā ki muft ḍilīvarī hamāre lie fāydemand rahegī yā nahīṃ.
-मैं शुक्रवार की प्रस्तुति से पहले विश्लेषण तैयार कर दूँगी। | maiṃ shukravār kī prastuti se pahle vishleṣaṇ taiyār kar dūṃgī.
+मैं शुक्रवार के प्रेज़ेंटेशन से पहले विश्लेषण तैयार कर दूँगी। | maiṃ shukravār ke prezeṇṭeshan se pahle vishleṣaṇ taiyār kar dūṃgī.
 बढ़िया। याद रखना, इस साल हमारा लक्ष्य इस क्षेत्र का नंबर एक ब्रांड बनना है। | baṛhiyā. yād rakhnā, is sāl hamārā lakṣya is kṣetra kā nambar ek brāṇḍ bannā hai.`,
   },
 };

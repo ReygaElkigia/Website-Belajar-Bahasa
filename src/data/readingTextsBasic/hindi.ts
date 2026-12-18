@@ -56,7 +56,7 @@ const texts: Record<string, string> = {
 अगर हम शुक्रवार से पहले टिकट ख़रीद लें, तो तीस प्रतिशत की छूट मिलेगी। | agar ham shukravār se pahle ṭikaṭ kharīd leṃ, to tīs pratishat kī chhūṭ milegī.
 ठीक है। हम ट्रेन से चलें या बस से? | ṭhīk hai. ham ṭren se chaleṃ yā bas se?
 ट्रेन से जाना बेहतर है, क्योंकि वह तेज़ है और जाम में नहीं फँसती। | ṭren se jānā behtar hai, kyoṃki vah tez hai aur jām meṃ nahīṃ phaṃstī.
-मैं सहमत हूँ। मैं आज रात रहने की जगह बुक कर दूँगी। | maiṃ sahmat hūṃ. maiṃ āj rāt rahne kī jagah buk kar dūṃgī.
+ठीक है। मैं आज रात रहने की जगह बुक कर दूँगी। | ṭhīk hai. maiṃ āj rāt rahne kī jagah buk kar dūṃgī.
 बढ़िया! तो टिकट मैं ख़रीदूँगा। | baṛhiyā! to ṭikaṭ maiṃ kharīdūṃgā.`,
   surat: `
 हैलो टिका, कैसी हो? | hailo Ṭikā, kaisī ho?

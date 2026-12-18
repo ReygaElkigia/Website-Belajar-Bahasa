@@ -73,7 +73,7 @@ const texts: Record<string, string> = {
 عندما كنت صغيرة، لم تكن في قريتنا كهرباء. | ʿindamā kuntu ṣaghīra, lam takun fī qaryatinā kahrabāʾ.
 كل ليلة، كنا ندرس على ضوء مصباح الزيت. | kulla layla, kunnā nadrusu ʿalā ḍawʾ miṣbāḥ az-zayt.
 كنت أمشي ساعة كاملة إلى المدرسة. | kuntu amshī sāʿa kāmila ilā al-madrasa.
-لم يكن عندنا تلفاز، لذلك كنا نستمع كثيرا إلى حكايات جدي. | lam yakun ʿindanā tilfāz, li-dhālika kunnā nastamiʿu kathīran ilā ḥikāyāt jaddī.
+لم يكن عندنا تلفزيون، لذلك كنا نستمع كثيرا إلى حكايات جدي. | lam yakun ʿindanā tilfizyūn, li-dhālika kunnā nastamiʿu kathīran ilā ḥikāyāt jaddī.
 الآن تغير كل شيء. | al-āna taghayyara kull shayʾ.
 أحفادي يذهبون إلى المدرسة بالدراجة النارية ويدرسون على الحاسوب المحمول. | aḥfādī yadhhabūna ilā al-madrasa bi-d-darrāja an-nāriyya wa-yadrusūna ʿalā al-ḥāsūb al-maḥmūl.
 الحياة أسهل الآن فعلا، لكن الناس صاروا يجتمعون أقل من قبل. | al-ḥayā ashal al-āna fiʿlan, lākinna an-nās ṣārū yajtamiʿūna aqall min qabl.

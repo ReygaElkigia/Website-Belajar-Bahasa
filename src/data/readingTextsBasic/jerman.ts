@@ -11,7 +11,7 @@ Freut mich, Sie kennenzulernen!`,
 Heute hat Lina Geburtstag.
 Sie ist sieben Jahre alt.
 Ihr großer Bruder ist zehn Jahre alt.
-Im Haus sind acht Freunde.
+Acht Freunde sind bei ihr zu Hause.
 Sie essen einen großen Kuchen.
 Lina bekommt drei Geschenke.`,
   ani: `
@@ -45,7 +45,7 @@ Jeden Samstagmorgen geht Frau Wati auf den Markt.
 Sie kauft Gemüse, Obst und Fisch.
 Sie findet, dass Tomaten auf dem Markt billiger sind als im Supermarkt.
 Frau Wati fragt immer zuerst nach dem Preis.
-Wenn der Preis zu hoch ist, handelt sie höflich.
+Wenn der Preis zu hoch ist, handelt sie ihn höflich herunter.
 Der Obsthändler ist ein alter Freund von ihr, deshalb bekommt sie oft einen Apfel geschenkt.
 Frau Wati bringt ihre eigene Tasche mit, weil sie keine Plastiktüten benutzen will.`,
   festival: `
@@ -88,7 +88,7 @@ Und was schlägst du vor?
 Die Schulen sollten beibringen, wie man soziale Medien verantwortungsvoll nutzt.
 Das ist eine gute Idee, vorausgesetzt, die Eltern passen auch mit auf.
 Sind sich also beide Seiten einig, dass Bildung wichtiger ist als ein Verbot?
-Ja, auch wenn klare Regeln trotzdem nötig sind.`,
+Ja, wobei klare Regeln trotzdem nötig sind.`,
   iklim: `
 In München wurde in diesem Jahr der heißeste Sommer seit fünfzig Jahren gemessen.
 Experten zufolge ist eine der Ursachen der Rückgang von Grünflächen in der Innenstadt.

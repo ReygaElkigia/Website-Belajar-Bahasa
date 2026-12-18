@@ -45,7 +45,7 @@ const texts: Record<string, string> = {
 她买蔬菜、水果和鱼。 | tā mǎi shūcài, shuǐguǒ hé yú.
 她觉得市场的西红柿比超市的便宜。 | tā juéde shìchǎng de xīhóngshì bǐ chāoshì de piányi.
 瓦蒂阿姨总是先问价格。 | Wǎdì āyí zǒngshì xiān wèn jiàgé.
-如果价格太贵，她就很有礼貌地讲价。 | rúguǒ jiàgé tài guì, tā jiù hěn yǒu lǐmào de jiǎngjià.
+如果价格太高，她就很有礼貌地讲价。 | rúguǒ jiàgé tài gāo, tā jiù hěn yǒu lǐmào de jiǎngjià.
 卖水果的是她的老朋友，所以常常白送她一个苹果。 | mài shuǐguǒ de shì tā de lǎo péngyou, suǒyǐ chángcháng báisòng tā yí ge píngguǒ.
 瓦蒂阿姨自己带袋子，因为她不想用塑料袋。 | Wǎdì āyí zìjǐ dài dàizi, yīnwèi tā bù xiǎng yòng sùliàodài.`,
   festival: `

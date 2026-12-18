@@ -1072,7 +1072,7 @@ Hai preso lucciole per lanterne. | Kamu salah paham besar.`,
         body: "Karena kata kerja Thai tidak berubah, pengandaian ditandai dengan kata bantu. Syarat biasa memakai ถ้า dan ก็ (ko) di induk kalimat: ถ้าฝนตก เราก็จะไม่ไป. Untuk pengandaian tidak nyata, induk kalimat memakai คง (khong) yang bernuansa dugaan, dan untuk masa lalu sering ditutup แล้ว: ถ้าออกเร็วกว่านี้ คงไม่พลาดรถไฟแล้ว. หาก dan ถ้าหาก lebih resmi. ก็ ditaruh setelah subjek, tidak di depannya: เราก็จะ.",
         examples: `
 ถ้าฝนตก เราก็จะไม่ไป | tha fon tok, rao ko cha mai pai. | Kalau hujan, kita tidak akan pergi.
-ถ้าออกเร็วกว่านี้ คงไม่พลาดรถไฟแล้ว | tha ok reo kwa ni, khong mai phlat rot fai laeo. | Kalau berangkat lebih awal, pasti tidak ketinggalan kereta.
+ถ้าออกเร็วกว่านี้ คงไม่ตกรถไฟแล้ว | tha ok reo kwa ni, khong mai tok rot fai laeo. | Kalau berangkat lebih awal, pasti tidak ketinggalan kereta.
 ถ้าฉันเป็นคุณ ฉันคงรับข้อเสนอนั้น | tha chan pen khun, chan khong rap kho sanoe nan. | Kalau saya jadi kamu, saya akan menerima tawaran itu.`,
       },
       {

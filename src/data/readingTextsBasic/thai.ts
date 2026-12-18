@@ -29,7 +29,7 @@ const texts: Record<string, string> = {
 เย็นค่ะ มีขนมปังไหมคะ | yen kha. mi khanom pang mai kha?
 มีครับ มีขนมปังช็อกโกแลตกับขนมปังชีส | mi khrap, mi khanom pang chokkolaet kap khanom pang chit.
 งั้นขอขนมปังชีสค่ะ | ngan kho khanom pang chit kha.
-ได้ครับ กรุณารอสักครู่นะครับ | dai khrap, karuna ro sak khru na khrap.
+ได้ครับ รอสักครู่นะครับ | dai khrap, ro sak khru na khrap.
 ขอบคุณค่ะ | khop khun kha.`,
   jalan: `
 ขอโทษครับ สถานีรถไฟอยู่ที่ไหนครับ | kho thot khrap, sathani rot fai yu thi nai khrap?
@@ -55,7 +55,7 @@ const texts: Record<string, string> = {
 ฟังดูสนุกดี แต่ตั๋วแพงไม่ใช่เหรอ | fang du sanuk di! tae tua phaeng mai chai roe?
 ถ้าเราซื้อก่อนวันศุกร์ จะได้ส่วนลดสามสิบเปอร์เซ็นต์ | tha rao sue kon wan suk, cha dai suan lot sam sip poesen.
 โอเค เราจะนั่งรถไฟหรือรถบัสดี | o khe. rao cha nang rot fai rue rot bat di?
-นั่งรถไฟดีกว่า เพราะเร็วกว่าและไม่ติดรถ | nang rot fai di kwa, phro reo kwa lae mai tit rot.
+นั่งรถไฟดีกว่า เพราะเร็วกว่าและไม่ต้องเจอรถติด | nang rot fai di kwa, phro reo kwa lae mai tong choe rot tit.
 ตกลง คืนนี้ฉันจะจองที่พักเอง | toklong. khuen ni chan cha chong thi phak eng.
 เยี่ยมเลย งั้นเราซื้อตั๋วเองนะ | yiam loei! ngan rao sue tua eng na.`,
   surat: `
@@ -77,7 +77,7 @@ const texts: Record<string, string> = {
 ตอนนี้ทุกอย่างเปลี่ยนไปหมดแล้ว | ton ni thuk yang plian pai mot laeo.
 หลานๆ ของฉันนั่งมอเตอร์ไซค์ไปโรงเรียนและเรียนด้วยแล็ปท็อป | lan lan khong chan nang motoesai pai rongrian lae rian duai laepthop.
 ชีวิตทุกวันนี้สะดวกขึ้นจริง แต่ผู้คนมารวมตัวกันน้อยลง | chiwit thuk wan ni saduak khuen ching, tae phu khon ma ruam tua kan noi long.
-บางครั้งฉันก็คิดถึงค่ำคืนอันเงียบสงบเหล่านั้น | bang khrang chan ko khit thueng kham khuen an ngiap sangop lao nan.
+บางครั้งฉันก็คิดถึงคืนที่เงียบสงบแบบนั้น | bang khrang chan ko khit thueng khuen thi ngiap sangop baep nan.
 เพราะอย่างนั้น ทุกวันอาทิตย์ฉันจึงชวนลูกหลานทั้งครอบครัวมากินข้าวด้วยกัน | phro yang nan, thuk wan athit chan chueng chuan luk lan thang khrop khrua ma kin khao duai kan.`,
   medsos: `
 ควรห้ามวัยรุ่นอายุต่ำกว่าสิบหกปีใช้โซเชียลมีเดียหรือไม่ครับ | khuan ham wairun ayu tam kwa sip hok pi chai sochian midia rue mai khrap?
