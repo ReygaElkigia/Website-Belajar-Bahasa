@@ -78,7 +78,7 @@ const texts: Record<string, string> = {
 孫たちはバイクで学校に行き、ノートパソコンで勉強しています。 | magotachi wa baiku de gakkō ni iki, nōto pasokon de benkyō shite imasu.
 確かに今の生活は昔より楽になりましたが、みんなで集まることは少なくなりました。 | tashika ni ima no seikatsu wa mukashi yori raku ni narimashita ga, minna de atsumaru koto wa sukunaku narimashita.
 ときどき、あの静かな夜が懐かしくなります。 | tokidoki, ano shizuka na yoru ga natsukashiku narimasu.
-だから、毎週日曜日には家族全員を招いて、一緒に食事をします。 | dakara, maishū nichiyōbi ni wa kazoku zen'in o maneite, issho ni shokuji o shimasu.`,
+だから、毎週日曜日には家族全員を呼んで、一緒に食事をします。 | dakara, maishū nichiyōbi ni wa kazoku zen'in o yonde, issho ni shokuji o shimasu.`,
   medsos: `
 十六歳未満の若者のSNS利用は禁止されるべきでしょうか？ | jūrokusai miman no wakamono no esuenuesu riyō wa kinshi sareru beki deshō ka?
 わたしは賛成です。夜遅くまでスマホを使って、睡眠不足になっている生徒が多いからです。 | watashi wa sansei desu. yoru osoku made sumaho o tsukatte, suimin busoku ni natte iru seito ga ōi kara desu.
@@ -97,7 +97,7 @@ const texts: Record<string, string> = {
 この問題に対処するため、市は三年間で一万本の木を植える計画だ。 | kono mondai ni taisho suru tame, shi wa sannenkan de ichimanbon no ki o ueru keikaku da.
 また、新しく建てられる建物の屋上は、植物で覆うか白く塗ることが義務づけられる。 | mata, atarashiku taterareru tatemono no okujō wa, shokubutsu de ōu ka shiroku nuru koto ga gimuzukerareru.
 この計画を歓迎する市民もいるが、効果を疑う声もある。 | kono keikaku o kangei suru shimin mo iru ga, kōka o utagau koe mo aru.
-ある店の店主は、新しい木が育つには何年もかかると話している。 | aru mise no tenshu wa, atarashii ki ga sodatsu ni wa nannen mo kakaru to hanashite iru.
+ある店のオーナーは、新しい木が育つには何年もかかると話している。 | aru mise no ōnā wa, atarashii ki ga sodatsu ni wa nannen mo kakaru to hanashite iru.
 研究者たちは、小さな取り組みでも継続すれば効果があるという点で一致している。 | kenkyūshatachi wa, chiisa na torikumi demo keizoku sureba kōka ga aru to iu ten de itchi shite iru.
 この計画が成功するかどうかは、数年後にならなければわからない。 | kono keikaku ga seikō suru ka dō ka wa, sūnengo ni naranakereba wakaranai.`,
   kerja: `

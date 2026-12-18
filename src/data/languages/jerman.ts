@@ -1310,7 +1310,7 @@ das Buch | buku`,
       title: "Kata benda selalu berhuruf kapital",
       body: "Dalam bahasa Indonesia, huruf kapital cuma untuk awal kalimat dan nama diri. Bahasa Jerman menulis semua kata benda dengan huruf awal kapital, di mana pun letaknya: Ich trinke Kaffee im Haus. Nama hari seperti am Sonntag juga termasuk. Ciri ini membantumu mengenali kata benda waktu membaca. Tapi kata sifat di depan kata benda jangan ikut dikapitalkan: yang benar ein großes Haus, bukan ein Großes Haus.",
       examples: `
-Ich trinke Kaffee im Haus. | Saya minum kopi di rumah.`,
+Ich trinke Kaffee zu Hause. | Saya minum kopi di rumah.`,
     },
     {
       title: "Kata kerja di posisi kedua",

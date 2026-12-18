@@ -77,14 +77,14 @@ It is in that space that I have, at last, learned to feel at home.`,
 でも、フライトは想像していたより快適でした。 | demo, furaito wa sōzō shite ita yori kaiteki deshita.
 一日目に道に迷って、おばあさんに道を聞きました。 | ichinichime ni michi ni mayotte, obāsan ni michi o kikimashita.
 おばあさんはとても親切で、駅まで連れて行ってくれました。 | obāsan wa totemo shinsetsu de, eki made tsurete itte kuremashita.
-一週間、博物館や公園や昔ながらの市場を訪れました。 | isshūkan, hakubutsukan ya kōen ya mukashinagara no ichiba o otozuremashita.
+一週間、博物館や公園や昔ながらの市場を回りました。 | isshūkan, hakubutsukan ya kōen ya mukashinagara no ichiba o mawarimashita.
 リナさんによると、市場の食べ物がいちばんおいしかったそうです。 | Rina-san ni yoru to, ichiba no tabemono ga ichiban oishikatta sō desu.
 毎晩、その日の経験を日記に書きました。 | maiban, sono hi no keiken o nikki ni kakimashita.
 帰る前に、家族へのお土産を買いました。 | kaeru mae ni, kazoku e no omiyage o kaimashita.
 来年また行くつもりなので、今は毎日日本語を勉強しています。 | rainen mata iku tsumori na node, ima wa mainichi nihongo o benkyō shite imasu.`,
     sari: `
 先月、サリさんは京都のIT企業のデータアナリストの職に応募した。 | sengetsu, Sari-san wa Kyōto no aitī kigyō no dēta anarisuto no shoku ni ōbo shita.
-書類選考に通り、月曜日の面接に招かれた。 | shorui senkō ni tōri, getsuyōbi no mensetsu ni manekareta.
+書類選考に通り、月曜日の面接に呼ばれた。 | shorui senkō ni tōri, getsuyōbi no mensetsu ni yobareta.
 面接官は、なぜ今の仕事を辞めたいのかと尋ねた。 | mensetsukan wa, naze ima no shigoto o yametai no ka to tazuneta.
 サリさんは、より大きな責任と成長の機会を求めていると答えた。 | Sari-san wa, yori ōki na sekinin to seichō no kikai o motomete iru to kotaeta.
 次に、失敗したプロジェクトについて説明するよう求められた。 | tsugi ni, shippai shita purojekuto ni tsuite setsumei suru yō motomerareta.
@@ -140,18 +140,18 @@ It is in that space that I have, at last, learned to feel at home.`,
 내년에 다시 갈 거라서 지금은 매일 한국어를 공부해요. | naenyeone dasi gal georaseo jigeumeun maeil hangugeoreul gongbuhaeyo.`,
     sari: `
 지난달 사리 씨는 부산에 있는 IT 회사의 데이터 분석가 자리에 지원했다. | jinandal Sari ssineun Busane inneun aiti hoesaui deiteo bunseokga jarie jiwonhaetda.
-서류 전형에 합격해서 월요일 면접에 초대되었다. | seoryu jeonhyeonge hapgyeokaeseo woryoil myeonjeobe chodaedoeeotda.
+서류 전형에 합격해서 월요일 면접에 오라는 연락을 받았다. | seoryu jeonhyeonge hapgyeokaeseo woryoil myeonjeobe oraneun yeollageul badatda.
 면접관은 왜 지금 직장을 그만두려고 하는지 물었다. | myeonjeopgwaneun wae jigeum jikjangeul geumanduryeogo haneunji mureotda.
 사리 씨는 더 큰 책임과 성장할 기회를 찾고 있다고 대답했다. | Sari ssineun deo keun chaegimgwa seongjanghal gihoereul chatgo itdago daedaphaetda.
 이어서 실패한 프로젝트에 대해 설명해 달라는 요청을 받았다. | ieoseo silpaehan peurojekteue daehae seolmyeonghae dallaneun yocheongeul badatda.
-긴장했지만 그녀는 자신의 실수를 인정하고 그 경험에서 배운 점을 설명했다. | ginjanghaetjiman geunyeoneun jasinui silsureul injeonghago geu gyeongheomeseo baeun jeomeul seolmyeonghaetda.
+긴장했지만 사리 씨는 자신의 실수를 인정하고 그 경험에서 배운 점을 설명했다. | ginjanghaetjiman Sari ssineun jasinui silsureul injeonghago geu gyeongheomeseo baeun jeomeul seolmyeonghaetda.
 일주일 후 회사는 그 자리가 이미 다른 사람으로 채워졌다고 알려 왔다. | iljuil hu hoesaneun geu jariga imi dareun sarameuro chaewojyeotdago allyeo watda.
 하지만 다른 팀에서 6개월 계약을 제안했다. | hajiman dareun timeseo yukgaewol gyeyageul jeanhaetda.
 실패에 대해 솔직하게 말하지 않았더라면 그 제안을 받지 못했을지도 모른다. | silpaee daehae soljikage malhaji anatdeoramyeon geu jeaneul batji motaesseuljido moreunda.
 사리 씨는 그 제안을 받아들였고, 지금은 그 면접을 소중한 경험으로 여긴다. | Sari ssineun geu jeaneul badadeuryeotgo, jigeumeun geu myeonjeobeul sojunghan gyeongheomeuro yeoginda.`,
     kota: `
 재택근무가 일상이 된 이후로 부산 도심의 많은 사무실 건물이 반쯤 비어 있다. | jaetaekgeunmuga ilsangi doen ihuro Busan dosimui maneun samusil geonmuri banjjeum bieo itda.
-주변 식당과 가게 주인들에게 직장인의 감소는 수입의 상당 부분을 잃는 것을 의미한다. | jubyeon sikdanggwa gage judeurege jikjanginui gamsoneun suibui sangdang bubuneul illeun geoseul uimihanda.
+주변 식당과 가게 주인들에게 직장인의 감소는 수입의 상당 부분을 잃는 것을 의미한다. | jubyeon sikdanggwa gage juindeurege jikjanginui gamsoneun suibui sangdang bubuneul illeun geoseul uimihanda.
 그러나 흔히 간과되는 것은 이 변화가 가져오는 기회이다. | geureona heunhi ganggwadoeneun geoseun i byeonhwaga gajyeooneun gihoeida.
 몇몇 도시는 빈 사무실을 주택으로 바꾸어 도심에 다시 주민을 불러들이고 있다. | myeonmyeot dosineun bin samusireul jutaegeuro bakkueo dosime dasi jumineul bulleodeurigo itda.
 이러한 정책은 물론 비용이 많이 들고 건축 규제의 변경도 필요하다. | ireohan jeongchaegeun mullon biyongi mani deulgo geonchuk gyujeui byeongyeongdo piryohada.
@@ -189,19 +189,19 @@ It is in that space that I have, at last, learned to feel at home.`,
 没想到，飞行比她想象的舒服多了。 | méi xiǎngdào, fēixíng bǐ tā xiǎngxiàng de shūfu duō le.
 第一天她迷路了，就向一位老奶奶问路。 | dì yī tiān tā mílù le, jiù xiàng yí wèi lǎo nǎinai wèn lù.
 老奶奶非常热情，一直把她送到了车站。 | lǎo nǎinai fēicháng rèqíng, yìzhí bǎ tā sòng dào le chēzhàn.
-一个星期里，她参观了博物馆、公园和传统市场。 | yí ge xīngqī lǐ, tā cānguān le bówùguǎn, gōngyuán hé chuántǒng shìchǎng.
+一个星期里，她去了博物馆、公园和传统市场。 | yí ge xīngqī lǐ, tā qù le bówùguǎn, gōngyuán hé chuántǒng shìchǎng.
 丽娜觉得市场里的东西最好吃。 | Lìnà juéde shìchǎng lǐ de dōngxi zuì hǎochī.
 每天晚上，她都把自己的经历写在日记里。 | měi tiān wǎnshang, tā dōu bǎ zìjǐ de jīnglì xiě zài rìjì lǐ.
 回国前，她给家人买了纪念品。 | huíguó qián, tā gěi jiārén mǎi le jìniànpǐn.
 她明年还要再去，所以现在每天都学习中文。 | tā míngnián hái yào zài qù, suǒyǐ xiànzài měi tiān dōu xuéxí Zhōngwén.`,
     sari: `
 上个月，萨丽在西安一家科技公司申请了数据分析师的职位。 | shàng ge yuè, Sàlì zài Xī'ān yì jiā kējì gōngsī shēnqǐng le shùjù fēnxīshī de zhíwèi.
-她的申请通过了，被邀请周一去面试。 | tā de shēnqǐng tōngguò le, bèi yāoqǐng zhōuyī qù miànshì.
+她的申请通过了，公司请她周一去面试。 | tā de shēnqǐng tōngguò le, gōngsī qǐng tā zhōuyī qù miànshì.
 面试官问她为什么想离开现在的工作。 | miànshìguān wèn tā wèishénme xiǎng líkāi xiànzài de gōngzuò.
-萨丽回答说，她在寻找更大的责任和成长的机会。 | Sàlì huídá shuō, tā zài xúnzhǎo gèng dà de zérèn hé chéngzhǎng de jīhuì.
+萨丽回答说，她在寻找能承担更大责任、获得成长的机会。 | Sàlì huídá shuō, tā zài xúnzhǎo néng chéngdān gèng dà zérèn, huòdé chéngzhǎng de jīhuì.
 接着，她被要求讲一个失败的项目。 | jiēzhe, tā bèi yāoqiú jiǎng yí ge shībài de xiàngmù.
 尽管很紧张，她还是承认了自己的错误，并说明了从中学到的东西。 | jǐnguǎn hěn jǐnzhāng, tā háishi chéngrèn le zìjǐ de cuòwù, bìng shuōmíng le cóng zhōng xuédào de dōngxi.
-一周后，公司通知她这个职位已经由别人担任了。 | yì zhōu hòu, gōngsī tōngzhī tā zhège zhíwèi yǐjīng yóu biérén dānrèn le.
+一周后，公司通知她这个职位已经招到别人了。 | yì zhōu hòu, gōngsī tōngzhī tā zhège zhíwèi yǐjīng zhāodào biérén le.
 不过，他们为她提供了另一个团队的六个月合同。 | búguò, tāmen wèi tā tígōng le lìng yí ge tuánduì de liù ge yuè hétong.
 要不是她坦诚地谈了自己的失败，也许就不会得到这个机会。 | yàobúshì tā tǎnchéng de tán le zìjǐ de shībài, yěxǔ jiù bú huì dédào zhège jīhuì.
 萨丽接受了这个机会，现在她把那次面试看作一次宝贵的经历。 | Sàlì jiēshòu le zhège jīhuì, xiànzài tā bǎ nà cì miànshì kànzuò yí cì bǎoguì de jīnglì.`,
@@ -235,7 +235,7 @@ It is in that space that I have, at last, learned to feel at home.`,
 اسمي ديماس، وأسكن في باندونغ. | ismī Dīmās, wa-askunu fī Bāndūng.
 أنا مشغول في أيام العمل، لذلك أحب عطلة نهاية الأسبوع. | anā mashghūl fī ayyām al-ʿamal, li-dhālika uḥibbu ʿuṭlat nihāyat al-usbūʿ.
 كل يوم سبت صباحا، أسبح مع أختي الكبرى. | kulla yawmi sabtin ṣabāḥan, asbaḥu maʿa ukhtī al-kubrā.
-في الظهر، أطبخ الأرز المقلي لعائلتي. | fī aẓ-ẓuhr, aṭbukhu al-aruzz al-maqlī li-ʿāʾilatī.
+عند الظهر، أطبخ الأرز المقلي لعائلتي. | ʿinda aẓ-ẓuhr, aṭbukhu al-aruzz al-maqlī li-ʿāʾilatī.
 يوم الأحد، نشاهد عادة فيلما في البيت. | yawma al-aḥad, nushāhidu ʿādatan fīlman fī al-bayt.
 أحب الأفلام الكوميدية لأنها مضحكة. | uḥibbu al-aflām al-kūmīdiyya li-annahā muḍḥika.
 في الأسبوع القادم، أريد أن ألعب كرة القدم مع أصدقائي. | fī al-usbūʿ al-qādim, urīdu an alʿaba kurat al-qadam maʿa aṣdiqāʾī.`,
@@ -322,7 +322,7 @@ Seit Homeoffice zum Alltag geworden ist, stehen viele Bürogebäude in der Münc
 Für die Besitzer nahe gelegener Restaurants und Geschäfte bedeutet der Rückgang der Büroangestellten den Verlust eines Großteils ihrer Einnahmen.
 Was dabei jedoch oft übersehen wird, sind die Chancen, die dieser Wandel mit sich bringt.
 Einige Städte haben leere Büros in Wohnungen umgewandelt und so wieder Bewohner ins Zentrum geholt.
-Solche Maßnahmen sind zwar teuer und erfordern Änderungen der Bauvorschriften.
+Solche Maßnahmen sind natürlich teuer und erfordern Änderungen der Bauvorschriften.
 Darüber hinaus eignet sich nicht jedes Gebäude für eine Umwandlung in Wohnraum.
 Kritiker meinen, die Regierung solle die Beschäftigten zur Rückkehr ins Büro bewegen.
 Menschen in alte Muster zurückzuzwingen, scheint jedoch kaum eine dauerhafte Lösung zu sein.
@@ -368,7 +368,7 @@ Sa candidature a été retenue, et elle a été invitée à un entretien le lund
 Le recruteur lui a demandé pourquoi elle voulait quitter son poste actuel.
 Sari a répondu qu'elle cherchait davantage de responsabilités et des perspectives d'évolution.
 On lui a ensuite demandé de décrire un projet qui avait échoué.
-Bien qu'elle fût nerveuse, elle a reconnu son erreur et expliqué ce qu'elle en avait appris.
+Même si elle était nerveuse, elle a reconnu son erreur et expliqué ce qu'elle en avait appris.
 Une semaine plus tard, l'entreprise l'a informée que le poste avait déjà été pourvu.
 Cependant, on lui a proposé un contrat de six mois dans une autre équipe.
 Si elle n'avait pas été honnête au sujet de son échec, elle n'aurait peut-être pas reçu cette offre.
@@ -550,8 +550,8 @@ Certo, misure del genere sono costose e richiedono modifiche ai regolamenti edil
 Inoltre, non tutti gli edifici si prestano a essere trasformati in abitazioni.
 I critici sostengono che il governo dovrebbe incoraggiare i dipendenti a tornare in ufficio.
 Costringere le persone a tornare alle vecchie abitudini, però, difficilmente sembra una soluzione duratura.
-Ciò di cui c'è bisogno è un'urbanistica che unisca abitare, lavoro e spazio pubblico.
-Solo così i centri storici potranno sopravvivere nell'era del lavoro flessibile.`,
+Ciò di cui c'è bisogno è un'urbanistica che unisca abitazioni, lavoro e spazio pubblico.
+Solo così i centri urbani potranno sopravvivere nell'era del lavoro flessibile.`,
     bahasa: `
 Si dice spesso che imparare una nuova lingua significhi acquistare una nuova anima.
 È una bella frase, ma forse un po' troppo semplice.
@@ -569,7 +569,7 @@ Tra due lingue esiste uno spazio che non appartiene del tutto a nessuna delle du
     city: "Chiang Mai",
     dimas: `
 ผมชื่อดิมัส ผมอยู่ที่บันดุง | phom chue Dimat, phom yu thi Bandung.
-วันธรรมดาผมยุ่ง ผมจึงชอบวันหยุดสุดสัปดาห์ | wan thammada phom yung, phom chueng chop wan yut sut sapda.
+วันธรรมดาผมยุ่ง ผมเลยชอบวันหยุดสุดสัปดาห์ | wan thammada phom yung, phom loei chop wan yut sut sapda.
 ทุกเช้าวันเสาร์ ผมไปว่ายน้ำกับพี่สาว | thuk chao wan sao, phom pai wai nam kap phi sao.
 ตอนเที่ยง ผมทำข้าวผัดให้ครอบครัว | ton thiang, phom tham khao phat hai khrop khrua.
 วันอาทิตย์ พวกเรามักดูหนังที่บ้าน | wan athit, phuak rao mak du nang thi ban.
@@ -578,7 +578,7 @@ Tra due lingue esiste uno spazio che non appartiene del tutto a nessuna delle du
     rina: `
 ปีที่แล้ว รีนาไปเชียงใหม่เป็นครั้งแรก | pi thi laeo, Rina pai Chiang Mai pen khrang raek.
 ก่อนออกเดินทาง เธอกังวลเพราะไม่เคยนั่งเครื่องบินมาก่อน | kon ok doen thang, thoe kangwon phro mai khoei nang khrueang bin ma kon.
-แต่เที่ยวบินกลับสบายกว่าที่เธอคิดไว้ | tae thiao bin klap sabai kwa thi thoe khit wai.
+แต่ปรากฏว่าเที่ยวบินสบายกว่าที่เธอคิดไว้ | tae prakot wa thiao bin sabai kwa thi thoe khit wai.
 วันแรก เธอหลงทางและถามทางคุณยายคนหนึ่ง | wan raek, thoe long thang lae tham thang khun yai khon nueng.
 คุณยายใจดีมากและพาเธอไปส่งถึงสถานี | khun yai chai di mak lae pha thoe pai song thueng sathani.
 ตลอดหนึ่งสัปดาห์ เธอไปเที่ยวพิพิธภัณฑ์ สวนสาธารณะ และตลาดพื้นเมือง | talot nueng sapda, thoe pai thiao phiphitthaphan, suan satharana lae talat phuen mueang.
@@ -625,7 +625,7 @@ Tra due lingue esiste uno spazio che non appartiene del tutto a nessuna delle du
     city: "Jaipur",
     dimas: `
 मेरा नाम दिमास है, और मैं बांडुंग में रहता हूँ। | merā nām Dimās hai, aur maiṃ Bāṇḍuṅg meṃ rahtā hūṃ.
-हफ़्ते के दिनों में मैं व्यस्त रहता हूँ, इसलिए मुझे सप्ताहांत पसंद है। | hafte ke dinoṃ meṃ maiṃ vyast rahtā hūṃ, islie mujhe saptāhānt pasand hai.
+हफ़्ते के दिनों में मैं व्यस्त रहता हूँ, इसलिए मुझे वीकेंड पसंद है। | hafte ke dinoṃ meṃ maiṃ vyast rahtā hūṃ, islie mujhe vīkeṇḍ pasand hai.
 हर शनिवार सुबह मैं अपनी बड़ी बहन के साथ तैरने जाता हूँ। | har shanivār subah maiṃ apnī baṛī bahan ke sāth tairne jātā hūṃ.
 दोपहर में मैं अपने परिवार के लिए नासी गोरेंग बनाता हूँ। | dopahar meṃ maiṃ apne parivār ke lie nāsī goreṅg banātā hūṃ.
 रविवार को हम आमतौर पर घर पर फ़िल्म देखते हैं। | ravivār ko ham āmtaur par ghar par film dekhte haiṃ.
@@ -637,22 +637,22 @@ Tra due lingue esiste uno spazio che non appartiene del tutto a nessuna delle du
 लेकिन उड़ान उसकी सोच से ज़्यादा आरामदायक थी। | lekin uṛān uskī soch se zyādā ārāmdāyak thī.
 पहले दिन वह रास्ता भटक गई और उसने एक बूढ़ी अम्मा से रास्ता पूछा। | pahle din vah rāstā bhaṭak gaī aur usne ek būṛhī ammā se rāstā pūchhā.
 अम्मा बहुत दयालु थीं और उसे स्टेशन तक छोड़ आईं। | ammā bahut dayālu thīṃ aur use sṭeshan tak chhoṛ āīṃ.
-एक हफ़्ते में उसने संग्रहालय, बाग़ और पारंपरिक बाज़ार देखे। | ek hafte meṃ usne saṅgrahālay, bāg aur pāramparik bāzār dekhe.
+एक हफ़्ते में उसने म्यूज़ियम, बाग़ और पारंपरिक बाज़ार देखे। | ek hafte meṃ usne myūziyam, bāg aur pāramparik bāzār dekhe.
 रीना के अनुसार बाज़ार का खाना सबसे स्वादिष्ट था। | Rīnā ke anusār bāzār kā khānā sabse svādiṣṭ thā.
 हर रात वह अपने अनुभव डायरी में लिखती थी। | har rāt vah apne anubhav ḍāyrī meṃ likhtī thī.
 लौटने से पहले उसने परिवार के लिए सुवेनियर ख़रीदे। | lauṭne se pahle usne parivār ke lie suveniyar kharīde.
 वह अगले साल फिर जाएगी, इसलिए अब वह रोज़ हिंदी सीखती है। | vah agle sāl phir jāegī, islie ab vah roz hindī sīkhtī hai.`,
     sari: `
 पिछले महीने सारी ने जयपुर की एक टेक्नोलॉजी कंपनी में डेटा विश्लेषक के पद के लिए आवेदन किया। | pichhle mahīne sārī ne jaypur kī ek ṭeknolôjī kampanī meṃ ḍeṭā vishleṣak ke pad ke lie āvedan kiyā.
-उसका आवेदन स्वीकार हो गया और उसे सोमवार को साक्षात्कार के लिए बुलाया गया। | uskā āvedan svīkār ho gayā aur use somvār ko sākṣātkār ke lie bulāyā gayā.
-साक्षात्कारकर्ता ने पूछा कि वह अपनी मौजूदा नौकरी क्यों छोड़ना चाहती है। | sākṣātkārkartā ne pūchhā ki vah apnī maujūdā naukrī kyoṃ chhoṛnā chāhtī hai.
+उसका आवेदन स्वीकार हो गया और उसे सोमवार को इंटरव्यू के लिए बुलाया गया। | uskā āvedan svīkār ho gayā aur use somvār ko iṇṭarvyū ke lie bulāyā gayā.
+इंटरव्यू लेने वाले ने पूछा कि वह अपनी मौजूदा नौकरी क्यों छोड़ना चाहती है। | iṇṭarvyū lene vāle ne pūchhā ki vah apnī maujūdā naukrī kyoṃ chhoṛnā chāhtī hai.
 सारी ने जवाब दिया कि वह ज़्यादा ज़िम्मेदारी और आगे बढ़ने के मौक़े चाहती है। | sārī ne javāb diyā ki vah zyādā zimmedārī aur āge baṛhne ke mauqe chāhtī hai.
 फिर उससे एक असफल प्रोजेक्ट के बारे में बताने को कहा गया। | phir usse ek asaphal projekṭ ke bāre meṃ batāne ko kahā gayā.
-घबराई होने के बावजूद उसने अपनी ग़लती मानी और बताया कि उससे क्या सीखा। | ghabrāī hone ke bāvjūd usne apnī galtī mānī aur batāyā ki usse kyā sīkhā.
+घबराहट के बावजूद उसने अपनी ग़लती मानी और बताया कि उससे क्या सीखा। | ghabrāhaṭ ke bāvjūd usne apnī galtī mānī aur batāyā ki usse kyā sīkhā.
 एक हफ़्ते बाद कंपनी ने बताया कि वह पद किसी और को दे दिया गया है। | ek hafte bād kampanī ne batāyā ki vah pad kisī aur ko de diyā gayā hai.
 लेकिन उन्होंने उसे दूसरी टीम में छह महीने का अनुबंध देने का प्रस्ताव रखा। | lekin unhoṃne use dūsrī ṭīm meṃ chhah mahīne kā anubandh dene kā prastāv rakhā.
 अगर वह अपनी असफलता के बारे में ईमानदार न होती, तो शायद उसे यह प्रस्ताव न मिलता। | agar vah apnī asaphaltā ke bāre meṃ īmāndār na hotī, to shāyad use yah prastāv na miltā.
-सारी ने प्रस्ताव स्वीकार कर लिया और अब वह उस साक्षात्कार को एक क़ीमती अनुभव मानती है। | sārī ne prastāv svīkār kar liyā aur ab vah us sākṣātkār ko ek qīmtī anubhav māntī hai.`,
+सारी ने प्रस्ताव स्वीकार कर लिया और अब वह उस इंटरव्यू को एक क़ीमती अनुभव मानती है। | sārī ne prastāv svīkār kar liyā aur ab vah us iṇṭarvyū ko ek qīmtī anubhav māntī hai.`,
     kota: `
 जब से घर से काम करना आम हुआ है, जयपुर के केंद्र की कई दफ़्तर इमारतें आधी ख़ाली पड़ी हैं। | jab se ghar se kām karnā ām huā hai, jaypur ke kendra kī kaī daftar imārateṃ ādhī khālī paṛī haiṃ.
 आसपास के रेस्तराँ और दुकानों के मालिकों के लिए कर्मचारियों की कमी का मतलब आमदनी का बड़ा हिस्सा खोना है। | āspās ke restarāṃ aur dukānoṃ ke mālikoṃ ke lie karmachāriyoṃ kī kamī kā matlab āmdanī kā baṛā hissā khonā hai.

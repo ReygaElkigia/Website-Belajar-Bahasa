@@ -41,13 +41,13 @@ const texts: Record<string, string> = {
 Большое спасибо! | bol'shoye spasibo!
 Не за что. Счастливого пути! | ne za chto. schastlivogo puti!`,
   pasar: `
-Каждую субботу утром госпожа Вати ходит на рынок. | kazhduyu subbotu utrom gospozha Vati khodit na rynok.
+Каждую субботу утром Вати ходит на рынок. | kazhduyu subbotu utrom Vati khodit na rynok.
 Она покупает овощи, фрукты и рыбу. | ona pokupayet ovoshchi, frukty i rybu.
 По её мнению, помидоры на рынке дешевле, чем в супермаркете. | po yeyo mneniyu, pomidory na rynke deshevle, chem v supermarkete.
-Госпожа Вати всегда сначала спрашивает цену. | gospozha Vati vsegda snachala sprashivayet tsenu.
+Вати всегда сначала спрашивает цену. | Vati vsegda snachala sprashivayet tsenu.
 Если цена слишком высокая, она вежливо торгуется. | yesli tsena slishkom vysokaya, ona vezhlivo torguyetsya.
 Она давно дружит с продавцом фруктов, поэтому часто получает одно яблоко бесплатно. | ona davno druzhit s prodavtsom fruktov, poetomu chasto poluchayet odno yabloko besplatno.
-Госпожа Вати берёт с собой свою сумку, потому что не хочет пользоваться пластиковыми пакетами. | gospozha Vati beryot s soboy svoyu sumku, potomu chto ne khochet pol'zovat'sya plastikovymi paketami.`,
+Вати берёт с собой свою сумку, потому что не хочет пользоваться пластиковыми пакетами. | Vati beryot s soboy svoyu sumku, potomu chto ne khochet pol'zovat'sya plastikovymi paketami.`,
   festival: `
 Синта, у тебя есть планы на эти выходные? | Sinta, u tebya yest' plany na eti vykhodnyye?
 Пока нет. А что? | poka net. a chto?

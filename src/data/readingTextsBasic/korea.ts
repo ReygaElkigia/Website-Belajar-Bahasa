@@ -23,7 +23,7 @@ const texts: Record<string, string> = {
 고양이 이름은 모치예요. | goyangi ireumeun Mochiyeyo.
 저는 우리 가족을 사랑해요. | jeoneun uri gajogeul saranghaeyo.`,
   kafe: `
-어서 오세요! 무엇을 주문하시겠어요? | eoseo oseyo! mueoseul jumunhasigesseoyo?
+어서 오세요! 뭐 드릴까요? | eoseo oseyo! mwo deurilkkayo?
 카페라테 한 잔 주세요. | kaperate han jan juseyo.
 따뜻한 걸로 드릴까요, 아이스로 드릴까요? | ttatteutan geollo deurilkkayo, aiseuro deurilkkayo?
 아이스로 주세요. 빵도 있어요? | aiseuro juseyo. ppangdo isseoyo?
@@ -39,7 +39,7 @@ const texts: Record<string, string> = {
 아니요, 걸어서 십 분쯤 걸려요. | aniyo, georeoseo sip bunjjeum geollyeoyo.
 역은 큰 은행 옆에 있어요. | yeogeun keun eunhaeng yeope isseoyo.
 정말 감사합니다! | jeongmal gamsahamnida!
-천만에요. 조심히 가세요! | cheonmaneyo. josimhi gaseyo!`,
+아니에요. 조심히 가세요! | anieyo. josimhi gaseyo!`,
   pasar: `
 와티 씨는 매주 토요일 아침에 시장에 가요. | Wati ssineun maeju toyoil achime sijange gayo.
 채소와 과일과 생선을 사요. | chaesowa gwailgwa saengseoneul sayo.

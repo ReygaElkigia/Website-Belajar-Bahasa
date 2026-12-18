@@ -76,7 +76,7 @@ J'allais à l'école à pied, et il me fallait une heure de marche.
 Nous n'avions pas de télévision, alors nous écoutions souvent les histoires de grand-père.
 Aujourd'hui, tout a changé.
 Mes petits-enfants vont à l'école à moto et étudient sur un ordinateur portable.
-La vie est certes plus facile aujourd'hui, mais les gens se réunissent moins souvent.
+C'est vrai que la vie est plus facile aujourd'hui, mais les gens se réunissent moins souvent.
 Parfois, ces soirées tranquilles me manquent.
 C'est pourquoi, tous les dimanches, j'invite toute la famille à venir manger ensemble.`,
   medsos: `

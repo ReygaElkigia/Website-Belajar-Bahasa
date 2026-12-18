@@ -189,7 +189,7 @@ Forse la risposta non sta nello scegliere l'una o l'altra, ma nell'usarle entram
 الموقع متوقف منذ الساعة التاسعة. ماذا حدث؟ | al-mawqiʿ mutawaqqif mundhu as-sāʿa at-tāsiʿa. mādhā ḥadath?
 الخادم الرئيسي يعاني من ضغط زائد، لأن عدد الزيارات تضاعف ثلاث مرات بعد العرض الترويجي. | al-khādim ar-raʾīsī yuʿānī min ḍaghṭ zāʾid, li-anna ʿadad az-ziyārāt taḍāʿafa thalātha marrāt baʿda al-ʿarḍ at-tarwījī.
 هل فُقدت بيانات العملاء أو تسرّبت؟ | hal fuqidat bayānāt al-ʿumalāʾ aw tasarrabat?
-لا. البيانات آمنة، وآخر نسخة احتياطية أُجريت مساء أمس. | lā. al-bayānāt āmina, wa-ākhir nuskha iḥtiyāṭiyya ujriyat masāʾa ams.
+لا. البيانات آمنة، وآخر نسخة احتياطية أُخذت مساء أمس. | lā. al-bayānāt āmina, wa-ākhir nuskha iḥtiyāṭiyya ukhidhat masāʾa ams.
 كم من الوقت يلزم حتى يعود الموقع إلى العمل؟ | kam min al-waqt yalzam ḥattā yaʿūda al-mawqiʿ ilā al-ʿamal?
 ننقل الآن جزءًا من الضغط إلى خوادم سحابية، وسيستغرق ذلك نحو ثلاثين دقيقة أخرى. | nanqulu al-ān juzʾan min aḍ-ḍaghṭ ilā khawādim saḥābiyya, wa-sa-yastaghriqu dhālika naḥwa thalāthīna daqīqa ukhrā.
 حسنًا. سأُبلغ العملاء عبر وسائل التواصل الاجتماعي. | ḥasanan. sa-ubalighu al-ʿumalāʾ ʿabra wasāʾil at-tawāṣul al-ijtimāʿī.

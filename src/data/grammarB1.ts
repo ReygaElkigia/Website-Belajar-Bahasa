@@ -423,7 +423,7 @@ Roma è più grande di Firenze. | Roma lebih besar daripada Firenze.
       body: "से sama dengan 'daripada', tapi letaknya di belakang pembanding, lalu kata sifat menyusul: हाथी घोड़े से बड़ा है (gajah lebih besar daripada kuda). Kata benda maskulin berakhiran -ā berubah ke -e sebelum से (घोड़ा jadi घोड़े से), dan kata ganti melebur: मुझसे, उससे. ज़्यादा (lebih) boleh ditambahkan atau dihilangkan. Untuk 'paling', pakai सबसे tepat di depan kata sifat: सबसे अच्छा. मैं से tidak ada; yang benar मुझसे.",
       examples: `
 ट्रेन बस से तेज़ है। | ṭren bas se tez hai. | Kereta lebih cepat daripada bus.
-यह किताब उससे ज़्यादा दिलचस्प है। | yah kitāb usse zyādā dilcasp hai. | Buku ini lebih menarik daripada buku itu.
+यह किताब उससे ज़्यादा दिलचस्प है। | yah kitāb usse zyādā dilchasp hai. | Buku ini lebih menarik daripada buku itu.
 यह सबसे अच्छा होटल है। | yah sabse achchhā hoṭal hai. | Ini hotel terbaik.`,
     },
   ],
