@@ -109,7 +109,7 @@ export default `
 열심히 | yeolsimhi | dengan giat
 발표 | balpyo | presentasi; pengumuman
 보고서 | bogoseo | laporan
-고객 | gogaek | pelanggan
+고객 | gogaek | pelanggan | jarang dipakai sehari-hari; lebih sering: 손님 (sonnim); 고객 istilah bisnis
 
 # Kesehatan dan tubuh
 허리 | heori | pinggang
@@ -227,9 +227,9 @@ export default `
 호수 | hosu | danau
 돌 | dol | batu
 풀 | pul | rumput; lem
-곤충 | gonchung | serangga
+곤충 | gonchung | serangga | jarang dipakai sehari-hari; lebih sering: 벌레 (beolle); 곤충 istilah ilmiah
 식물 | singmul | tumbuhan
-쌀쌀하다 | ssalssalhada | dingin menusuk (sejuk)
+쌀쌀하다 | ssalssalhada | agak dingin (cuaca); dingin (sikap)
 건조하다 | geonjohada | kering
 
 # Budaya dan hiburan
@@ -399,6 +399,6 @@ export default `
 그냥 | geunyang | begitu saja; hanya
 약간 | yakgan | sedikit; agak
 그러니까 | geureonikka | jadi; maka dari itu
-그러나 | geureona | namun
-또는 | ttoneun | atau
+그러나 | geureona | namun | jarang dipakai sehari-hari; lebih sering: 그런데 (geureonde) atau 하지만 (hajiman); 그러나 lebih ke tulisan
+또는 | ttoneun | atau | jarang dipakai sehari-hari; lebih sering: 아니면 (animyeon) atau 이나 (ina)
 `;

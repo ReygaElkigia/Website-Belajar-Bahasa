@@ -26,6 +26,8 @@ export interface ListWord {
   p?: string;
   /** Arti dalam bahasa Indonesia; beberapa arti dipisah "; ". */
   m: string;
+  /** Catatan opsional, mis. "jarang dipakai sehari-hari; lebih sering: …". */
+  n?: string;
 }
 
 /** Blurb CEFR A1–C1 dengan nama ujian yang setara di tiap tingkat. */

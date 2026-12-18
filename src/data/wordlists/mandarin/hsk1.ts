@@ -64,7 +64,7 @@ export default `
 个 | gè | kata penggolong umum
 本 | běn | kata penggolong buku
 块 | kuài | yuan (lisan); potong
-元 | yuán | yuan
+元 | yuán | yuan | jarang dipakai sehari-hari; lebih sering: 块 (kuài); 元 dipakai di tulisan dan label harga
 岁 | suì | tahun (umur)
 些 | xiē | beberapa
 一点儿 | yìdiǎnr | sedikit
@@ -107,7 +107,7 @@ export default `
 时间 | shíjiān | waktu
 年 | nián | tahun
 月 | yuè | bulan
-日 | rì | hari; tanggal
+日 | rì | hari; tanggal | jarang dipakai sehari-hari; lebih sering: 号 (hào) untuk tanggal; 日 dipakai di tulisan
 天 | tiān | hari; langit
 星期 | xīngqī | minggu (pekan)
 星期天 | xīngqītiān | hari Minggu
@@ -179,7 +179,7 @@ export default `
 猫 | māo | kucing
 狗 | gǒu | anjing
 天气 | tiānqì | cuaca
-汉语 | Hànyǔ | bahasa Mandarin
+汉语 | Hànyǔ | bahasa Mandarin | jarang dipakai sehari-hari; lebih sering: 中文 (Zhōngwén); 汉语 lebih sering di buku pelajaran
 中文 | Zhōngwén | bahasa Tionghoa
 英语 | Yīngyǔ | bahasa Inggris
 字 | zì | huruf; aksara

@@ -38,7 +38,7 @@ export default `
 ดัชนี | datchani | indeks
 สมการ | sommakan | persamaan (matematika)
 ค่าเฉลี่ย | kha chalia | rata-rata
-ร้อยละ | roila | persen
+ร้อยละ | roila | persen | jarang dipakai sehari-hari; lebih sering: เปอร์เซ็นต์ (poesen)
 อัตราส่วน | attrasuan | rasio
 ระยะยาว | raya yao | jangka panjang
 ระยะสั้น | raya san | jangka pendek
@@ -276,7 +276,7 @@ export default `
 บ่งชี้ | bongchi | mengindikasikan
 บ่งบอก | bongbok | menandakan
 สะสม | sasom | mengumpulkan; menimbun
-แสวงหา | sawaengha | mencari; mengejar
+แสวงหา | sawaengha | mencari; mengejar | jarang dipakai sehari-hari; lebih sering: หา (ha)
 กำหนด | kamnot | menetapkan; jadwal
 ครอบงำ | khropngam | mendominasi; menguasai
 ตระหนัก | tranak | menyadari
@@ -346,15 +346,15 @@ export default `
 เป็นที่ยอมรับ | pen thi yomrap | diakui; diterima umum
 
 # Penghubung formal
-อนึ่ง | anueng | perlu dicatat pula
-ทว่า | thawa | namun
-มิใช่ | mi chai | bukan
-หาก | hak | jika (formal)
+อนึ่ง | anueng | perlu dicatat pula | jarang dipakai sehari-hari; lebih sering: อีกอย่าง (ik yang)
+ทว่า | thawa | namun | jarang dipakai sehari-hari; lebih sering: แต่ (tae)
+มิใช่ | mi chai | bukan | jarang dipakai sehari-hari; lebih sering: ไม่ใช่ (mai chai)
+หาก | hak | jika (formal) | jarang dipakai sehari-hari; lebih sering: ถ้า (tha)
 หากแต่ | haktae | melainkan
-ด้วยเหตุนี้ | duai het ni | oleh sebab itu
+ด้วยเหตุนี้ | duai het ni | oleh sebab itu | jarang dipakai sehari-hari; lebih sering: ก็เลย (ko loei)
 อันเป็นผลมาจาก | an pen phon ma chak | sebagai akibat dari
 ประการแรก | prakan raek | pertama-tama
-ท้ายที่สุด | thaithisut | pada akhirnya
+ท้ายที่สุด | thaithisut | pada akhirnya | jarang dipakai sehari-hari; lebih sering: สุดท้าย (sutthai)
 กล่าวโดยสรุป | klao doi sarup | singkatnya
 ในทำนองเดียวกัน | nai thamnong diaokan | demikian pula
 ภายใต้ | phai tai | di bawah (aturan, kondisi)

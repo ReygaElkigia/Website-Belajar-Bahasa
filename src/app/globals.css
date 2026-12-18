@@ -2386,6 +2386,7 @@ body {
 
 .note-rare-tag {
   display: inline-block;
+  white-space: nowrap;
   margin-right: 4px;
   padding: 1px 8px;
   border-radius: var(--r-pill);

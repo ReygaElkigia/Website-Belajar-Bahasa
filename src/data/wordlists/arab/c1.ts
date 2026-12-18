@@ -163,7 +163,7 @@ export default `
 نَدِمَ | nadima | menyesal
 حَسَدَ | ḥasada | iri; mendengki
 تَعَاطَفَ | taʿāṭafa | bersimpati
-اِمْتَنَّ | imtanna | berterima kasih; bersyukur
+اِمْتَنَّ | imtanna | berterima kasih; bersyukur | jarang dipakai sehari-hari; lebih sering: شَكَرَ (shakara); gaya resmi
 
 # Geografi dan kependudukan
 مُسْتَنْقَع | mustanqaʿ | rawa
@@ -173,7 +173,7 @@ export default `
 اِسْتِصْلَاح | istiṣlāḥ | reklamasi lahan
 نُزُوح | nuzūḥ | pengungsian; perpindahan penduduk
 مَجَاعَة | majāʿa | bencana kelaparan
-شُحّ | shuḥḥ | kelangkaan
+شُحّ | shuḥḥ | kelangkaan | jarang dipakai sehari-hari; lebih sering: نَقْص (naqṣ); umum di berita
 
 # Ekonomi dan keuangan
 بُورْصَة | būrṣa | bursa efek
@@ -370,7 +370,7 @@ export default `
 تَفَادَى | tafādā | menghindari
 تَدَارَكَ | tadāraka | memperbaiki (kesalahan); menyusul
 أَسْهَمَ | ashama | berkontribusi
-اِنْبَثَقَ | inbathaqa | muncul; terpancar
+اِنْبَثَقَ | inbathaqa | muncul; terpancar | jarang dipakai sehari-hari; lebih sering: ظَهَرَ (ẓahara); gaya tulisan
 نَشَأَ | nashaʾa | timbul; tumbuh
 تَبَنَّى | tabannā | mengadopsi; menganut
 رَسَّخَ | rassakha | mengukuhkan
@@ -401,7 +401,7 @@ export default `
 تَعَذَّرَ | taʿadhdhara | tidak mungkin; sulit dilakukan
 اِسْتَبْعَدَ | istabʿada | mengesampingkan; menganggap mustahil
 رَجَّحَ | rajjaḥa | menganggap lebih kuat; mengunggulkan
-تَكَهَّنَ | takahhana | meramalkan
+تَكَهَّنَ | takahhana | meramalkan | jarang dipakai sehari-hari; lebih sering: تَوَقَّعَ (tawaqqaʿa)
 نَوَّهَ | nawwaha | menyinggung; memuji
 تَحَفَّظَ | taḥaffaẓa | menahan diri; berkeberatan
 تَرَدَّدَ | taraddada | ragu-ragu; bolak-balik
@@ -417,21 +417,21 @@ export default `
 تَذَرَّعَ | tadharraʿa | berdalih
 
 # Kata tugas
-بَيْدَ أَنَّ | bayda anna | akan tetapi; hanya saja
+بَيْدَ أَنَّ | bayda anna | akan tetapi; hanya saja | jarang dipakai sehari-hari; lebih sering: لَكِنَّ (lākinna); gaya sastra atau tulisan resmi
 فَضْلًا عَنْ | faḍlan ʿan | apalagi; selain
-نَظَرًا | naẓaran | mengingat; berhubung
-إِثْرَ | ithra | menyusul; segera setelah
-جَرَّاءَ | jarrāʾa | akibat
+نَظَرًا | naẓaran | mengingat; berhubung | jarang dipakai sehari-hari; lebih sering: بِسَبَبِ (bisababi); نظرًا لـ dipakai di tulisan resmi
+إِثْرَ | ithra | menyusul; segera setelah | jarang dipakai sehari-hari; lebih sering: بَعْدَ (baʿda); umum di berita
+جَرَّاءَ | jarrāʾa | akibat | jarang dipakai sehari-hari; lebih sering: بِسَبَبِ (bisababi); umum di berita
 إِزَاءَ | izāʾa | terhadap; menghadapi
 حِيَالَ | ḥiyāla | terhadap
-رَيْثَمَا | raythamā | sementara menunggu; sampai
+رَيْثَمَا | raythamā | sementara menunggu; sampai | jarang dipakai sehari-hari; lebih sering: حَتَّى (ḥattā) atau إِلَى أَنْ (ilā an); gaya sastra
 رَغْمَ | raghma | meskipun
-مِنْ ثَمَّ | min thamma | maka dari itu
-آنَذَاكَ | ānadhāka | pada waktu itu
-إِجْمَالًا | ijmālan | secara keseluruhan
+مِنْ ثَمَّ | min thamma | maka dari itu | jarang dipakai sehari-hari; lebih sering: لِذَلِكَ (lidhālika); gaya tulisan
+آنَذَاكَ | ānadhāka | pada waktu itu | jarang dipakai sehari-hari; lebih sering: فِي ذَلِكَ الْوَقْت (fī dhālika al-waqt); gaya tulisan
+إِجْمَالًا | ijmālan | secara keseluruhan | jarang dipakai sehari-hari; lebih sering: بِشَكْلٍ عَامّ (bishaklin ʿāmm)
 تَدْرِيجِيًّا | tadrījiyyan | secara bertahap
 أَسَاسًا | asāsan | pada dasarnya
-لَا سِيَّمَا | lā siyyamā | terutama; khususnya
+لَا سِيَّمَا | lā siyyamā | terutama; khususnya | jarang dipakai sehari-hari; lebih sering: خُصُوصًا (khuṣūṣan); gaya tulisan
 كَيْفَمَا | kayfamā | bagaimanapun
 مَهْمَا | mahmā | apa pun; betapa pun
 بِمُوجِب | bimūjib | berdasarkan

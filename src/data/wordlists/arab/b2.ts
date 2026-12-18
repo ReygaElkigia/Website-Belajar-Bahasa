@@ -70,7 +70,7 @@ export default `
 فَقْر | faqr | kemiskinan
 نُمُوّ | numuww | pertumbuhan
 رُكُود | rukūd | resesi; kelesuan
-مَصْرِف | maṣrif | bank
+مَصْرِف | maṣrif | bank | jarang dipakai sehari-hari; lebih sering: بَنْك (bank); مصرف dipakai di nama resmi dan tulisan
 تَمْوِيل | tamwīl | pembiayaan
 تَكْلِفَة | taklifa | biaya
 عَرْض | ʿarḍ | penawaran; pertunjukan; lebar
@@ -429,11 +429,11 @@ export default `
 لِذَلِكَ | lidhālika | oleh karena itu
 وَمَعَ ذَلِكَ | wa maʿa dhālika | namun demikian
 بِالْإِضَافَةِ إِلَى | bil-iḍāfati ilā | selain; di samping
-إِذْ | idh | karena; ketika
+إِذْ | idh | karena; ketika | jarang dipakai sehari-hari; lebih sering: لِأَنَّ (liʾanna); gaya tulisan
 سَوَاء | sawāʾ | sama; baik ... maupun
 وَفْقًا | wafqan | sesuai; menurut
 نَحْوَ | naḥwa | menuju; sekitar
-لَدَى | ladā | pada; di sisi
+لَدَى | ladā | pada; di sisi | jarang dipakai sehari-hari; lebih sering: عِنْدَ (ʿinda); لدى dipakai di tulisan resmi
 فِعْلًا | fiʿlan | memang; sungguh
 تَمَامًا | tamāman | sepenuhnya; persis
 إِطْلَاقًا | iṭlāqan | sama sekali

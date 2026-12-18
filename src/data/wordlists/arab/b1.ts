@@ -69,7 +69,7 @@ export default `
 زِرَاعَة | zirāʿa | pertanian
 
 # Teknologi dan media
-حَاسُوب | ḥāsūb | komputer
+حَاسُوب | ḥāsūb | komputer | jarang dipakai sehari-hari; lebih sering: كُمْبِيُوتَر (kumbyūtar); حاسوب lebih ke istilah resmi
 إِنْتَرْنِت | intarnit | internet
 شَاشَة | shāsha | layar
 مَوْقِع | mawqiʿ | situs; lokasi
@@ -195,7 +195,7 @@ export default `
 
 # Transportasi dan perjalanan
 مِتْرُو | mitrū | kereta bawah tanah; metro
-سَيَّارَةُ أُجْرَة | sayyārat ujra | taksi
+سَيَّارَةُ أُجْرَة | sayyārat ujra | taksi | jarang dipakai sehari-hari; lebih sering: تَاكْسِي (tāksī)
 رَاكِب | rākib | penumpang
 حَجْز | ḥajz | pemesanan; reservasi
 وُصُول | wuṣūl | kedatangan

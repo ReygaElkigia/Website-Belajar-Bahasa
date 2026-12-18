@@ -10,7 +10,7 @@ export default `
 세대 | sedae | generasi
 노인 | noin | orang lanjut usia
 청소년 | cheongsonyeon | remaja
-어린이 | eorini | anak-anak
+어린이 | eorini | anak-anak | jarang dipakai sehari-hari; lebih sering: 아이 (ai) atau 애 (ae); 어린이 dipakai di papan dan acara resmi
 고령화 | goryeonghwa | penuaan penduduk
 저출산 | jeochulsan | angka kelahiran rendah
 복지 | bokji | kesejahteraan
@@ -88,10 +88,10 @@ export default `
 부자 | buja | orang kaya
 절약하다 | jeoryakada | menghemat
 낭비하다 | nangbihada | memboroskan
-증가하다 | jeunggahada | meningkat
-감소하다 | gamsohada | menurun
-상승하다 | sangseunghada | naik; meningkat
-하락하다 | harakada | turun; merosot
+증가하다 | jeunggahada | meningkat | jarang dipakai sehari-hari; lebih sering: 늘다 (neulda) atau 늘어나다 (neureonada); 증가하다 dipakai di berita
+감소하다 | gamsohada | menurun | jarang dipakai sehari-hari; lebih sering: 줄다 (julda) atau 줄어들다 (jureodeulda); 감소하다 dipakai di berita
+상승하다 | sangseunghada | naik; meningkat | jarang dipakai sehari-hari; lebih sering: 오르다 (oreuda); 상승하다 dipakai di berita
+하락하다 | harakada | turun; merosot | jarang dipakai sehari-hari; lebih sering: 떨어지다 (tteoreojida) atau 내리다 (naerida); 하락하다 dipakai di berita
 환율 | hwanyul | nilai tukar
 
 # Pekerjaan dan organisasi
@@ -132,7 +132,7 @@ export default `
 인터뷰 | inteobyu | wawancara
 기자회견 | gijahoegyeon | konferensi pers
 소식 | sosik | kabar
-발생하다 | balsaenghada | terjadi
+발생하다 | balsaenghada | terjadi | jarang dipakai sehari-hari; lebih sering: 생기다 (saenggida) atau 일어나다 (ireonada); 발생하다 dipakai di berita
 조사 | josa | survei; penyelidikan
 통계 | tonggye | statistik
 비율 | biyul | rasio; persentase
@@ -189,12 +189,12 @@ export default `
 # Kesehatan
 진찰 | jinchal | pemeriksaan dokter
 예방 | yebang | pencegahan
-질병 | jilbyeong | penyakit
+질병 | jilbyeong | penyakit | jarang dipakai sehari-hari; lebih sering: 병 (byeong); 질병 istilah resmi
 암 | am | kanker
 혈압 | hyeorap | tekanan darah
 영양 | yeongyang | gizi
-수면 | sumyeon | tidur (istirahat)
-체중 | chejung | berat badan
+수면 | sumyeon | tidur (istirahat) | jarang dipakai sehari-hari; lebih sering: 잠 (jam); 수면 istilah kesehatan
+체중 | chejung | berat badan | jarang dipakai sehari-hari; lebih sering: 몸무게 (mommuge); 체중 istilah kesehatan
 비만 | biman | obesitas
 금연 | geumyeon | berhenti merokok; dilarang merokok
 담배 | dambae | rokok
@@ -274,7 +274,7 @@ export default `
 자연스럽다 | jayeonseureopda | wajar; alami
 
 # Konsep umum
-현재 | hyeonjae | masa kini; saat ini
+현재 | hyeonjae | masa kini; saat ini | jarang dipakai sehari-hari; lebih sering: 지금 (jigeum); 현재 dipakai di berita dan tulisan
 전체 | jeonche | keseluruhan
 나머지 | nameoji | sisanya
 기준 | gijun | standar; patokan
@@ -369,12 +369,12 @@ export default `
 
 # Kata keterangan dan penghubung
 겨우 | gyeou | baru; hanya; dengan susah payah
-따라서 | ttaraseo | oleh karena itu
+따라서 | ttaraseo | oleh karena itu | jarang dipakai sehari-hari; lebih sering: 그래서 (geuraeseo)
 게다가 | gedaga | lagi pula
 반면 | banmyeon | sebaliknya
 오히려 | ohiryeo | malah; justru
 결국 | gyeolguk | pada akhirnya
-점차 | jeomcha | berangsur-angsur
+점차 | jeomcha | berangsur-angsur | jarang dipakai sehari-hari; lebih sering: 점점 (jeomjeom)
 대체로 | daecheoro | pada umumnya
 최근 | choegeun | baru-baru ini
 당장 | dangjang | segera; saat ini juga
@@ -386,7 +386,7 @@ export default `
 실제로 | siljero | pada kenyataannya
 제대로 | jedaero | dengan benar
 우선 | useon | pertama-tama
-또한 | ttohan | juga
+또한 | ttohan | juga | jarang dipakai sehari-hari; lebih sering: 그리고 (geurigo) atau 또 (tto)
 한편 | hanpyeon | sementara itu
-즉 | jeuk | yaitu
+즉 | jeuk | yaitu | jarang dipakai sehari-hari; lebih sering: 그러니까 (geureonikka)
 `;

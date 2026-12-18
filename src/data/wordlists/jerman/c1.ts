@@ -23,7 +23,7 @@ die Annahme | n | asumsi; penerimaan
 die Schlussfolgerung | n | kesimpulan
 folgern | v | menyimpulkan
 ableiten | v | menurunkan; menyimpulkan
-erörtern | v | membahas secara mendalam
+erörtern | v | membahas secara mendalam | jarang dipakai sehari-hari; lebih sering: besprechen; diskutieren
 die Erörterung | n | pembahasan; esai argumentatif
 die Gliederung | n | kerangka; susunan
 das Fazit | n | kesimpulan akhir
@@ -119,7 +119,7 @@ die Kaufkraft | n | daya beli
 der Lebensstandard | n | standar hidup
 die Wertschöpfung | n | nilai tambah
 die Bilanz | n | neraca; hasil akhir
-der Etat | n | anggaran
+der Etat | n | anggaran | jarang dipakai sehari-hari; lebih sering: das Budget
 rentabel | adj | menguntungkan
 die Spekulation | n | spekulasi
 die Währung | n | mata uang
@@ -222,7 +222,7 @@ die Genugtuung | n | kepuasan batin
 der Neid | n | iri hati
 die Gier | n | keserakahan
 die Demut | n | kerendahan hati
-der Hochmut | n | kesombongan
+der Hochmut | n | kesombongan | jarang dipakai sehari-hari; lebih sering: die Arroganz
 die Hingabe | n | dedikasi; pengabdian
 die Sehnsucht | n | kerinduan
 die Verachtung | n | penghinaan; rasa jijik
@@ -245,12 +245,12 @@ abwägen | v | menimbang-nimbang
 anstreben | v | mengupayakan; mencita-citakan
 aufrechterhalten | v | mempertahankan
 ausüben | v | menjalankan (profesi); menggunakan (pengaruh)
-beanstanden | v | mengajukan keberatan
+beanstanden | v | mengajukan keberatan | jarang dipakai sehari-hari; lebih sering: sich beschweren
 bedingen | v | menyebabkan; mensyaratkan
 beeinträchtigen | v | mengganggu; merugikan
 begünstigen | v | menguntungkan; mendukung
-beheben | v | memperbaiki (kerusakan); mengatasi
-beibehalten | v | mempertahankan
+beheben | v | memperbaiki (kerusakan); mengatasi | jarang dipakai sehari-hari; lebih sering: reparieren
+beibehalten | v | mempertahankan | jarang dipakai sehari-hari; lebih sering: behalten
 bekräftigen | v | menegaskan
 belegen | v | membuktikan; menempati; mengikuti (kursus)
 bemängeln | v | mencela; mengkritik
@@ -259,11 +259,11 @@ bestreiten | v | menyangkal; membiayai
 betreiben | v | mengoperasikan; menjalankan
 bewirken | v | menimbulkan; mengakibatkan
 bezweifeln | v | meragukan
-darlegen | v | memaparkan
+darlegen | v | memaparkan | jarang dipakai sehari-hari; lebih sering: erklären
 einbeziehen | v | melibatkan; memasukkan
 eingreifen | v | campur tangan
-einräumen | v | mengakui; memberikan
-entgegnen | v | membalas (ucapan)
+einräumen | v | mengakui; memberikan | jarang dipakai sehari-hari; lebih sering: zugeben; untuk arti mengakui
+entgegnen | v | membalas (ucapan) | jarang dipakai sehari-hari; lebih sering: antworten
 entlasten | v | meringankan
 erfassen | v | mencatat; memahami
 erweitern | v | memperluas
@@ -280,9 +280,9 @@ spiegeln | v | mencerminkan
 überwiegen | v | mendominasi; lebih unggul
 untergraben | v | merongrong
 veranlassen | v | menyebabkan; memerintahkan
-verdeutlichen | v | memperjelas
+verdeutlichen | v | memperjelas | jarang dipakai sehari-hari; lebih sering: klarmachen
 vereinbaren | v | menyepakati
-verfügen | v | memiliki (über); memerintahkan
+verfügen | v | memiliki (über); memerintahkan | jarang dipakai sehari-hari; lebih sering: haben; untuk arti memiliki (über)
 vernachlässigen | v | mengabaikan
 verschärfen | v | memperketat; memperparah
 verweisen | v | merujuk
@@ -313,7 +313,7 @@ einschlägig | adj | relevan (di bidangnya)
 fragwürdig | adj | meragukan
 gängig | adj | lazim
 gravierend | adj | serius; berat
-hinreichend | adj | memadai
+hinreichend | adj | memadai | jarang dipakai sehari-hari; lebih sering: genug
 irreführend | adj | menyesatkan
 kontrovers | adj | kontroversial
 maßgeblich | adj | menentukan; berpengaruh
@@ -324,7 +324,7 @@ plausibel | adj | masuk akal
 prägnant | adj | ringkas dan tepat
 schlüssig | adj | logis; meyakinkan
 stichhaltig | adj | kuat (argumen); sahih
-unerlässlich | adj | sangat diperlukan
+unerlässlich | adj | sangat diperlukan | jarang dipakai sehari-hari; lebih sering: nötig; sehr wichtig
 unumgänglich | adj | tak terelakkan
 unvermeidlich | adj | tak terhindarkan
 verbindlich | adj | mengikat; ramah
@@ -348,14 +348,14 @@ unmittelbar | adj | langsung; segera
 effizient | adj | efisien
 
 # Keterangan dan kata penghubung
-demzufolge | adv | akibatnya
-folglich | adv | oleh karena itu
-infolgedessen | adv | sebagai akibatnya
-gleichwohl | adv | walaupun demikian
-nichtsdestotrotz | adv | meskipun begitu
-wohingegen | konj | sedangkan
+demzufolge | adv | akibatnya | jarang dipakai sehari-hari; lebih sering: deshalb; deswegen
+folglich | adv | oleh karena itu | jarang dipakai sehari-hari; lebih sering: also; deshalb
+infolgedessen | adv | sebagai akibatnya | jarang dipakai sehari-hari; lebih sering: deshalb; deswegen
+gleichwohl | adv | walaupun demikian | jarang dipakai sehari-hari; lebih sering: trotzdem
+nichtsdestotrotz | adv | meskipun begitu | jarang dipakai sehari-hari; lebih sering: trotzdem
+wohingegen | konj | sedangkan | jarang dipakai sehari-hari; lebih sering: während; aber
 zumal | konj | apalagi karena
-sofern | konj | asalkan; sejauh
+sofern | konj | asalkan; sejauh | jarang dipakai sehari-hari; lebih sering: wenn; falls
 insofern | adv | sejauh itu; dalam hal itu
 schließlich | adv | akhirnya; bagaimanapun juga
 letztlich | adv | pada akhirnya
@@ -366,15 +366,15 @@ durchaus | adv | sungguh; benar-benar
 ohnehin | adv | bagaimanapun; memang
 zwangsläufig | adv | mau tidak mau
 mittlerweile | adv | sementara itu; kini
-vorwiegend | adv | sebagian besar; terutama
+vorwiegend | adv | sebagian besar; terutama | jarang dipakai sehari-hari; lebih sering: meistens; vor allem
 vermutlich | adv | barangkali
 angesichts | prep | mengingat; dalam menghadapi
-hinsichtlich | prep | sehubungan dengan
+hinsichtlich | prep | sehubungan dengan | jarang dipakai sehari-hari; lebih sering: was ... angeht; wegen
 zugunsten | prep | demi kepentingan
-ungeachtet | prep | terlepas dari
-mittels | prep | dengan menggunakan
-seitens | prep | dari pihak
-zufolge | prep | menurut
+ungeachtet | prep | terlepas dari | jarang dipakai sehari-hari; lebih sering: trotz
+mittels | prep | dengan menggunakan | jarang dipakai sehari-hari; lebih sering: mit
+seitens | prep | dari pihak | jarang dipakai sehari-hari; lebih sering: von
+zufolge | prep | menurut | jarang dipakai sehari-hari; lebih sering: laut; nach
 im Hinblick auf | frasa | sehubungan dengan
 in Bezug auf | frasa | berkenaan dengan
 nicht zuletzt | frasa | terutama juga

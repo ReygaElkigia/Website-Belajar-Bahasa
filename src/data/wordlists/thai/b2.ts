@@ -87,11 +87,11 @@ export default `
 ฟื้นตัว | fuentua | pulih
 มูลค่า | munlakha | nilai
 ทรัพย์สิน | sapsin | harta
-หนี้สิน | nisin | utang piutang
+หนี้สิน | nisin | utang; kewajiban (keuangan)
 เงินกู้ | ngoenku | pinjaman
 สัดส่วน | satsuan | proporsi
-ร่ำรวย | ramruai | kaya raya
-ยากจน | yakchon | miskin
+ร่ำรวย | ramruai | kaya raya | jarang dipakai sehari-hari; lebih sering: รวย (ruai)
+ยากจน | yakchon | miskin | jarang dipakai sehari-hari; lebih sering: จน (chon)
 
 # Dunia kerja
 ลูกจ้าง | lukchang | pegawai; buruh
@@ -183,7 +183,7 @@ export default `
 จิตใจ | chitchai | jiwa; batin
 ความเครียด | khwam khriat | stres; tekanan
 พิการ | phikan | cacat; difabel
-ผู้ป่วย | phupuai | pasien
+ผู้ป่วย | phupuai | pasien | jarang dipakai sehari-hari; lebih sering: คนไข้ (khonkhai)
 การแพทย์ | kan phaet | kedokteran
 ประกันสุขภาพ | prakan sukkhaphap | asuransi kesehatan
 อายุขัย | ayukhai | harapan hidup; usia hidup
@@ -222,7 +222,7 @@ export default `
 ความเท่าเทียม | khwam thaothiam | kesetaraan
 การเลือกปฏิบัติ | kan lueak patibat | diskriminasi
 สิทธิมนุษยชน | sitthi manutsayachon | hak asasi manusia
-มนุษย์ | manut | manusia
+มนุษย์ | manut | manusia | jarang dipakai sehari-hari; lebih sering: คน (khon)
 ความยากจน | khwam yakchon | kemiskinan
 ชนชั้น | chonchan | kelas sosial
 รุ่น | run | generasi; angkatan; model
@@ -273,7 +273,7 @@ export default `
 ยืนยัน | yuenyan | menegaskan; mengonfirmasi
 อ้าง | ang | mengklaim; mengutip
 ระบุ | rabu | menyebutkan; menetapkan
-กล่าว | klao | berkata (formal)
+กล่าว | klao | berkata (formal) | jarang dipakai sehari-hari; lebih sering: พูด (phut) atau บอก (bok)
 แถลง | thalaeng | memberi pernyataan
 เปิดเผย | poetphoei | mengungkapkan
 ปกปิด | pokpit | menutupi; merahasiakan
@@ -283,10 +283,10 @@ export default `
 ส่งเสริม | songsoem | mempromosikan; mendorong
 ควบคุม | khuapkhum | mengendalikan
 จัดการ | chatkan | mengelola; mengurus
-ดำเนินการ | damnoenkan | melaksanakan
+ดำเนินการ | damnoenkan | melaksanakan | jarang dipakai sehari-hari; lebih sering: ทำ (tham); dipakai di bahasa kantor
 บริหาร | borihan | mengelola; administrasi
 ประกาศ | prakat | mengumumkan; pengumuman
-เผชิญ | phachoen | menghadapi
+เผชิญ | phachoen | menghadapi | jarang dipakai sehari-hari; lebih sering: เจอ (choe)
 รับมือ | rapmue | menangani
 ฟื้นฟู | fuenfu | memulihkan
 สะท้อน | sathon | mencerminkan; memantulkan
@@ -295,7 +295,7 @@ export default `
 พึ่งพา | phuengpha | bergantung
 ครอบคลุม | khropkhlum | mencakup
 จำกัด | chamkat | membatasi
-ลงนาม | longnam | menandatangani
+ลงนาม | longnam | menandatangani | jarang dipakai sehari-hari; lebih sering: เซ็นชื่อ (sen chue); dipakai di tulisan resmi
 ตรวจสอบ | truatsop | memverifikasi; memeriksa
 คาดการณ์ | khatkan | memprediksi
 สำรวจ | samruat | menyurvei; menjelajah
@@ -309,7 +309,7 @@ export default `
 ยกระดับ | yok radap | meningkatkan (taraf)
 ขัดแย้ง | khatyaeng | bertentangan; berkonflik
 บรรลุ | banlu | mencapai
-มอบ | mop | menyerahkan; memberikan
+มอบ | mop | menyerahkan; memberikan | jarang dipakai sehari-hari; lebih sering: ให้ (hai)
 อนุมัติ | anumat | menyetujui
 อวยพร | uaiphon | mendoakan; mengucapkan selamat
 แก้ปัญหา | kae panha | memecahkan masalah
@@ -345,11 +345,11 @@ export default `
 
 # Penghubung
 ในขณะเดียวกัน | nai khana diaokan | sementara itu; pada saat yang sama
-เนื่องจาก | nueangchak | dikarenakan
+เนื่องจาก | nueangchak | dikarenakan | jarang dipakai sehari-hari; lebih sering: เพราะ (phro)
 ทั้งนี้ | thang ni | dalam hal ini
-กล่าวคือ | klao khue | yakni; artinya
+กล่าวคือ | klao khue | yakni; artinya | jarang dipakai sehari-hari; lebih sering: คือ (khue)
 ยิ่งไปกว่านั้น | ying pai kwa nan | terlebih lagi
-มิฉะนั้น | michanan | jika tidak
+มิฉะนั้น | michanan | jika tidak | jarang dipakai sehari-hari; lebih sering: ไม่อย่างนั้น (mai yang nan)
 ตาม | tam | menurut; mengikuti
 ตามที่ | tam thi | sesuai dengan; seperti yang
 โดยเฉพาะอย่างยิ่ง | doi chapho yangying | terutama sekali

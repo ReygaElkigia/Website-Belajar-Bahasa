@@ -330,7 +330,7 @@ ricordare | v | mengingat
 dimenticare | v | lupa
 mandare | v | mengirim
 ricevere | v | menerima
-telefonare | v | menelepon
+telefonare | v | menelepon | jarang dipakai sehari-hari; lebih sering: chiamare (ti chiamo = aku teleponmu)
 sperare | v | berharap
 preferire | v | lebih suka
 

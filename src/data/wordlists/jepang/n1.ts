@@ -6,7 +6,7 @@ export default `
 辞任 | じにん | jinin | pengunduran diri (dari jabatan)
 就任 | しゅうにん | shūnin | memangku jabatan
 提携 | ていけい | teikei | kerja sama (bisnis)
-顧客 | こきゃく | kokyaku | pelanggan
+顧客 | こきゃく | kokyaku | pelanggan | jarang dipakai sehari-hari; lebih sering: お客さん (okyakusan); 顧客 istilah bisnis
 老舗 | しにせ | shinise | toko lama ternama
 弊社 | へいしゃ | heisha | perusahaan kami (merendah)
 貴社 | きしゃ | kisha | perusahaan lawan bicara (tulisan, hormat)
@@ -14,7 +14,7 @@ export default `
 手腕 | しゅわん | shuwan | kecakapan
 副業 | ふくぎょう | fukugyō | pekerjaan sampingan
 昇進 | しょうしん | shōshin | kenaikan jabatan
-賃金 | ちんぎん | chingin | upah
+賃金 | ちんぎん | chingin | upah | jarang dipakai sehari-hari; lebih sering: 給料 (kyūryō); 賃金 istilah ekonomi dan hukum
 派遣 | はけん | haken | pengiriman (tenaga kerja)
 設立 | せつりつ | setsuritsu | pendirian
 
@@ -230,9 +230,9 @@ export default `
 冠婚葬祭 | かんこんそうさい | kankonsōsai | upacara adat (pernikahan, duka, dsb.)
 縁起 | えんぎ | engi | pertanda (untung atau sial)
 処方 | しょほう | shohō | resep (dokter)
-疲労 | ひろう | hirō | kelelahan
-血液 | けつえき | ketsueki | darah
-皮膚 | ひふ | hifu | kulit
+疲労 | ひろう | hirō | kelelahan | jarang dipakai sehari-hari; lebih sering: 疲れ (tsukare)
+血液 | けつえき | ketsueki | darah | jarang dipakai sehari-hari; lebih sering: 血 (chi); 血液 dipakai di istilah medis, misalnya 血液型
+皮膚 | ひふ | hifu | kulit | jarang dipakai sehari-hari; lebih sering: 肌 (hada); 皮膚 istilah medis
 神経 | しんけい | shinkei | saraf
 
 # Alam
@@ -271,8 +271,8 @@ export default `
 築く | きずく | kizuku | membangun (hubungan, karier)
 鍛える | きたえる | kitaeru | melatih; menempa
 覆す | くつがえす | kutsugaesu | membalikkan; menggulingkan
-試みる | こころみる | kokoromiru | mencoba
-拒む | こばむ | kobamu | menolak
+試みる | こころみる | kokoromiru | mencoba | jarang dipakai sehari-hari; lebih sering: やってみる (yatte miru) atau 試す (tamesu)
+拒む | こばむ | kobamu | menolak | jarang dipakai sehari-hari; lebih sering: 断る (kotowaru)
 妨げる | さまたげる | samatageru | menghalangi
 悟る | さとる | satoru | menyadari
 損なう | そこなう | sokonau | merusak
@@ -288,7 +288,7 @@ export default `
 もたらす |  | motarasu | membawa (akibat)
 和らげる | やわらげる | yawarageru | meredakan
 揺らぐ | ゆらぐ | yuragu | goyah
-要する | ようする | yōsuru | memerlukan
+要する | ようする | yōsuru | memerlukan | jarang dipakai sehari-hari; lebih sering: かかる (kakaru) atau 必要 (hitsuyō)
 蘇る | よみがえる | yomigaeru | hidup kembali
 相次ぐ | あいつぐ | aitsugu | terjadi berturut-turut
 揉める | もめる | momeru | bertengkar; ribut
@@ -296,7 +296,7 @@ export default `
 補う | おぎなう | oginau | melengkapi; menutupi (kekurangan)
 傾く | かたむく | katamuku | miring; condong
 削る | けずる | kezuru | mengikis; memangkas
-異なる | ことなる | kotonaru | berbeda
+異なる | ことなる | kotonaru | berbeda | jarang dipakai sehari-hari; lebih sering: 違う (chigau)
 迫る | せまる | semaru | mendesak; mendekat
 占める | しめる | shimeru | menempati; menguasai (porsi)
 備える | そなえる | sonaeru | mempersiapkan
@@ -311,22 +311,22 @@ export default `
 基づく | もとづく | motozuku | berdasarkan
 養う | やしなう | yashinau | menghidupi; memupuk
 略す | りゃくす | ryakusu | menyingkat
-詫びる | わびる | wabiru | meminta maaf
-訪れる | おとずれる | otozureru | mengunjungi; tiba (musim)
+詫びる | わびる | wabiru | meminta maaf | jarang dipakai sehari-hari; lebih sering: 謝る (ayamaru)
+訪れる | おとずれる | otozureru | mengunjungi; tiba (musim) | jarang dipakai sehari-hari; lebih sering: 行く (iku) atau 来る (kuru)
 衰える | おとろえる | otoroeru | melemah
 劣る | おとる | otoru | kalah mutu; lebih rendah
 及ぼす | およぼす | oyobosu | menimbulkan (pengaruh)
 至る | いたる | itaru | sampai; mencapai
-敬う | うやまう | uyamau | menghormati
+敬う | うやまう | uyamau | menghormati | jarang dipakai sehari-hari; lebih sering: 尊敬する (sonkei suru)
 収める | おさめる | osameru | menyimpan; meraih (hasil)
 惜しむ | おしむ | oshimu | menyayangkan
 改める | あらためる | aratameru | memperbaiki; mengubah
-誤る | あやまる | ayamaru | keliru
-生じる | しょうじる | shōjiru | timbul
+誤る | あやまる | ayamaru | keliru | jarang dipakai sehari-hari; lebih sering: 間違える (machigaeru)
+生じる | しょうじる | shōjiru | timbul | jarang dipakai sehari-hari; lebih sering: 起こる (okoru) atau 出る (deru)
 命じる | めいじる | meijiru | memerintahkan
 応じる | おうじる | ōjiru | menanggapi; menyesuaikan
 論じる | ろんじる | ronjiru | membahas
-禁じる | きんじる | kinjiru | melarang
+禁じる | きんじる | kinjiru | melarang | jarang dipakai sehari-hari; lebih sering: 禁止する (kinshi suru)
 
 # Kata sifat -i
 厚かましい | あつかましい | atsukamashii | tidak tahu malu
@@ -347,15 +347,15 @@ export default `
 粘り強い | ねばりづよい | nebarizuyoi | gigih
 著しい | いちじるしい | ichijirushii | mencolok; signifikan
 険しい | けわしい | kewashii | terjal; keras (raut wajah)
-乏しい | とぼしい | toboshii | kurang; minim
+乏しい | とぼしい | toboshii | kurang; minim | jarang dipakai sehari-hari; lebih sering: 少ない (sukunai)
 憎い | にくい | nikui | dibenci; menjengkelkan
 望ましい | のぞましい | nozomashii | diharapkan; sebaiknya
-等しい | ひとしい | hitoshii | setara; sama
+等しい | ひとしい | hitoshii | setara; sama | jarang dipakai sehari-hari; lebih sering: 同じ (onaji)
 淡い | あわい | awai | pucat; samar
 
 # Kata sifat -na
-健やか | すこやか | sukoyaka | sehat
-速やか | すみやか | sumiyaka | segera; cepat
+健やか | すこやか | sukoyaka | sehat | jarang dipakai sehari-hari; lebih sering: 元気 (genki)
+速やか | すみやか | sumiyaka | segera; cepat | jarang dipakai sehari-hari; lebih sering: すぐに (sugu ni); 速やかに dipakai di pengumuman resmi
 緩やか | ゆるやか | yuruyaka | landai; perlahan
 和やか | なごやか | nagoyaka | akrab; harmonis
 鮮やか | あざやか | azayaka | cerah; jelas
@@ -384,7 +384,7 @@ export default `
 妙 | みょう | myō | aneh
 明確 | めいかく | meikaku | jelas; pasti
 愉快 | ゆかい | yukai | menyenangkan
-容易 | ようい | yōi | mudah
+容易 | ようい | yōi | mudah | jarang dipakai sehari-hari; lebih sering: 簡単 (kantan)
 密接 | みっせつ | missetsu | erat
 
 # Kata keterangan
@@ -393,12 +393,12 @@ export default `
 自ずと | おのずと | onozuto | dengan sendirinya
 極力 | きょくりょく | kyokuryoku | sebisa mungkin
 敢えて | あえて | aete | sengaja (berani melakukan)
-即座に | そくざに | sokuza ni | seketika
+即座に | そくざに | sokuza ni | seketika | jarang dipakai sehari-hari; lebih sering: すぐに (sugu ni)
 未だに | いまだに | imada ni | sampai sekarang pun
 とりわけ |  | toriwake | terutama
 ひたすら |  | hitasura | semata-mata; dengan tekun
-あたかも |  | atakamo | seolah-olah
-いささか |  | isasaka | sedikit; agak
+あたかも |  | atakamo | seolah-olah | jarang dipakai sehari-hari; lebih sering: まるで (marude)
+いささか |  | isasaka | sedikit; agak | jarang dipakai sehari-hari; lebih sering: ちょっと (chotto) atau 少し (sukoshi)
 かろうじて |  | karōjite | nyaris; dengan susah payah
 ことごとく |  | kotogotoku | semuanya tanpa kecuali
 なおさら |  | naosara | apalagi; terlebih lagi
@@ -408,20 +408,20 @@ export default `
 一概に | いちがいに | ichigai ni | secara pukul rata
 軒並み | のきなみ | nokinami | semuanya; berderet
 案の定 | あんのじょう | annojō | sesuai dugaan
-概ね | おおむね | ōmune | pada umumnya
+概ね | おおむね | ōmune | pada umumnya | jarang dipakai sehari-hari; lebih sering: だいたい (daitai)
 しみじみ |  | shimijimi | dalam-dalam (meresap)
 きっぱり |  | kippari | dengan tegas
 てきぱき |  | tekipaki | cekatan
 すんなり |  | sunnari | dengan lancar
 まちまち |  | machimachi | beragam; berbeda-beda
-しばしば |  | shibashiba | sering
-直ちに | ただちに | tadachini | segera
+しばしば |  | shibashiba | sering | jarang dipakai sehari-hari; lebih sering: よく (yoku)
+直ちに | ただちに | tadachini | segera | jarang dipakai sehari-hari; lebih sering: すぐに (sugu ni)
 たちまち |  | tachimachi | seketika
 単に | たんに | tan ni | hanya; semata
 もはや |  | mohaya | sudah tidak lagi
-やや |  | yaya | agak
+やや |  | yaya | agak | jarang dipakai sehari-hari; lebih sering: ちょっと (chotto) atau 少し (sukoshi)
 一層 | いっそう | issō | makin; lebih lagi
-極めて | きわめて | kiwamete | sangat; amat
+極めて | きわめて | kiwamete | sangat; amat | jarang dipakai sehari-hari; lebih sering: とても (totemo) atau すごく (sugoku)
 至急 | しきゅう | shikyū | segera; mendesak
 
 # Kata penghubung dan ungkapan
@@ -429,7 +429,7 @@ export default `
 恐縮 | きょうしゅく | kyōshuku | merasa sungkan
 ご無沙汰 | ごぶさた | gobusata | lama tidak berkabar
 やむを得ない | やむをえない | yamu o enai | apa boleh buat
-すなわち |  | sunawachi | yaitu
+すなわち |  | sunawachi | yaitu | jarang dipakai sehari-hari; lebih sering: つまり (tsumari)
 恐れ入ります | おそれいります | osoreirimasu | mohon maaf (sangat sopan); terima kasih
 差し支えない | さしつかえない | sashitsukaenai | tidak keberatan
 `;

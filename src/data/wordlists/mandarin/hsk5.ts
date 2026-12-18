@@ -98,7 +98,7 @@ export default `
 事故 | shìgù | kecelakaan
 救护车 | jiùhùchē | ambulans
 报警 | bàojǐng | melapor ke polisi
-驾驶 | jiàshǐ | mengemudikan
+驾驶 | jiàshǐ | mengemudikan | jarang dipakai sehari-hari; lebih sering: 开车 (kāichē); dipakai di tulisan resmi
 
 # Masyarakat dan budaya
 传统 | chuántǒng | tradisi; tradisional
@@ -196,7 +196,7 @@ export default `
 失眠 | shīmián | susah tidur
 过敏 | guòmǐn | alergi
 晕 | yūn | pusing; pingsan
-疲劳 | píláo | lelah; kelelahan
+疲劳 | píláo | lelah; kelelahan | jarang dipakai sehari-hari; lebih sering: 累 (lèi)
 
 # Perasaan dan sifat
 冷淡 | lěngdàn | dingin; acuh
@@ -282,7 +282,7 @@ export default `
 包括 | bāokuò | mencakup; termasuk
 属于 | shǔyú | termasuk; milik
 具备 | jùbèi | memiliki (syarat)
-具有 | jùyǒu | memiliki (sifat, makna)
+具有 | jùyǒu | memiliki (sifat, makna) | jarang dipakai sehari-hari; lebih sering: 有 (yǒu)
 存在 | cúnzài | ada; keberadaan
 消失 | xiāoshī | menghilang
 产生 | chǎnshēng | menghasilkan; timbul
@@ -334,7 +334,7 @@ export default `
 逃 | táo | melarikan diri
 躲 | duǒ | bersembunyi; menghindar
 追 | zhuī | mengejar
-寻找 | xúnzhǎo | mencari
+寻找 | xúnzhǎo | mencari | jarang dipakai sehari-hari; lebih sering: 找 (zhǎo)
 摸 | mō | meraba; menyentuh
 捡 | jiǎn | memungut
 摘 | zhāi | memetik; melepas (kacamata, topi)
@@ -365,30 +365,30 @@ export default `
 
 # Kata keterangan dan penghubung
 总之 | zǒngzhī | singkatnya
-此外 | cǐwài | selain itu
+此外 | cǐwài | selain itu | jarang dipakai sehari-hari; lebih sering: 另外 (lìngwài)
 总算 | zǒngsuàn | akhirnya (setelah lama)
 果然 | guǒrán | benar saja
 居然 | jūrán | tak disangka
-究竟 | jiūjìng | sebenarnya
+究竟 | jiūjìng | sebenarnya | jarang dipakai sehari-hari; lebih sering: 到底 (dàodǐ)
 毕竟 | bìjìng | bagaimanapun juga
-逐渐 | zhújiàn | berangsur-angsur
-始终 | shǐzhōng | dari awal sampai akhir; selalu
+逐渐 | zhújiàn | berangsur-angsur | jarang dipakai sehari-hari; lebih sering: 慢慢 (mànmàn)
+始终 | shǐzhōng | dari awal sampai akhir; selalu | jarang dipakai sehari-hari; lebih sering: 一直 (yìzhí)
 未必 | wèibì | belum tentu
 难免 | nánmiǎn | sulit dihindari
-似乎 | sìhū | tampaknya
+似乎 | sìhū | tampaknya | jarang dipakai sehari-hari; lebih sering: 好像 (hǎoxiàng)
 总共 | zǒnggòng | seluruhnya; total
-至今 | zhìjīn | hingga kini
-从而 | cóng'ér | sehingga
-假如 | jiǎrú | seandainya
+至今 | zhìjīn | hingga kini | jarang dipakai sehari-hari; lebih sering: 到现在 (dào xiànzài)
+从而 | cóng'ér | sehingga | jarang dipakai sehari-hari; lebih sering: 所以 (suǒyǐ)
+假如 | jiǎrú | seandainya | jarang dipakai sehari-hari; lebih sering: 如果 (rúguǒ) atau 要是 (yàoshi)
 要不 | yàobù | kalau tidak; bagaimana kalau
 并 | bìng | sama sekali (penegas negatif); dan
-则 | zé | maka; sedangkan
+则 | zé | maka; sedangkan | jarang dipakai sehari-hari; lebih sering: 就 (jiù)
 亲自 | qīnzì | secara langsung (sendiri)
 特意 | tèyì | sengaja (khusus)
 专心 | zhuānxīn | fokus; sepenuh hati
 彻底 | chèdǐ | tuntas; menyeluruh
-迅速 | xùnsù | cepat; kilat
-立即 | lìjí | seketika
+迅速 | xùnsù | cepat; kilat | jarang dipakai sehari-hari; lebih sering: 很快 (hěn kuài)
+立即 | lìjí | seketika | jarang dipakai sehari-hari; lebih sering: 马上 (mǎshàng)
 临时 | línshí | sementara; mendadak
 反而 | fǎn'ér | malah; justru
 一向 | yíxiàng | selalu; sejak dulu

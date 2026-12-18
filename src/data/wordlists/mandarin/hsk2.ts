@@ -52,7 +52,7 @@ export default `
 # Tempat dan arah
 外 | wài | luar; di luar
 公司 | gōngsī | perusahaan; kantor
-宾馆 | bīnguǎn | hotel
+宾馆 | bīnguǎn | hotel | jarang dipakai sehari-hari; lebih sering: 酒店 (jiǔdiàn)
 路 | lù | jalan
 里面 | lǐmiàn | di dalam
 上面 | shàngmiàn | di atas
@@ -101,7 +101,7 @@ export default `
 床 | chuáng | tempat tidur
 药 | yào | obat
 自行车 | zìxíngchē | sepeda
-公共汽车 | gōnggòng qìchē | bus
+公共汽车 | gōnggòng qìchē | bus | jarang dipakai sehari-hari; lebih sering: 公交车 (gōngjiāochē)
 船 | chuán | kapal; perahu
 裤子 | kùzi | celana
 裙子 | qúnzi | rok
@@ -115,7 +115,7 @@ export default `
 门口 | ménkǒu | depan pintu; pintu masuk
 电话 | diànhuà | telepon
 号码 | hàomǎ | nomor
-电子邮件 | diànzǐ yóujiàn | surel; email
+电子邮件 | diànzǐ yóujiàn | surel; email | jarang dipakai sehari-hari; lebih sering: 邮件 (yóujiàn)
 歌 | gē | lagu
 外国 | wàiguó | luar negeri; asing
 

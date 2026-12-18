@@ -13,13 +13,13 @@ export default `
 教授 | jiàoshòu | profesor
 师傅 | shīfu | tukang ahli; sapaan untuk sopir atau tukang
 亲戚 | qīnqi | kerabat; sanak saudara
-父亲 | fùqīn | ayah
-母亲 | mǔqīn | ibu
+父亲 | fùqīn | ayah | jarang dipakai sehari-hari; lebih sering: 爸爸 (bàba); 父亲 dipakai di tulisan atau situasi resmi
+母亲 | mǔqīn | ibu | jarang dipakai sehari-hari; lebih sering: 妈妈 (māma); 母亲 dipakai di tulisan atau situasi resmi
 顾客 | gùkè | pelanggan
 乘客 | chéngkè | penumpang
 观众 | guānzhòng | penonton
-售货员 | shòuhuòyuán | pramuniaga
-年龄 | niánlíng | usia
+售货员 | shòuhuòyuán | pramuniaga | jarang dipakai sehari-hari; lebih sering: 店员 (diànyuán) atau 服务员 (fúwùyuán)
+年龄 | niánlíng | usia | jarang dipakai sehari-hari; lebih sering: 多大 (duō dà) atau 年纪 (niánjì); 年龄 dipakai di formulir
 性别 | xìngbié | jenis kelamin
 国籍 | guójí | kewarganegaraan
 性格 | xìnggé | watak; kepribadian
@@ -163,7 +163,7 @@ export default `
 合作 | hézuò | bekerja sama
 经济 | jīngjì | ekonomi
 技术 | jìshù | teknologi; teknik
-使用 | shǐyòng | menggunakan
+使用 | shǐyòng | menggunakan | jarang dipakai sehari-hari; lebih sering: 用 (yòng)
 
 # Sekolah dan ilmu
 知识 | zhīshi | pengetahuan
@@ -203,7 +203,7 @@ export default `
 收拾 | shōushi | membereskan
 擦 | cā | menyeka; mengelap
 扔 | rēng | membuang; melempar
-修理 | xiūlǐ | memperbaiki
+修理 | xiūlǐ | memperbaiki | jarang dipakai sehari-hari; lebih sering: 修 (xiū)
 装 | zhuāng | memasang; mengisi
 挂 | guà | menggantung
 敲 | qiāo | mengetuk
@@ -250,10 +250,10 @@ export default `
 打折 | dǎzhé | diskon
 价格 | jiàgé | harga
 免费 | miǎnfèi | gratis
-付款 | fùkuǎn | membayar
+付款 | fùkuǎn | membayar | jarang dipakai sehari-hari; lebih sering: 付钱 (fùqián); 付款 dipakai di aplikasi dan tulisan
 现金 | xiànjīn | uang tunai
 零钱 | língqián | uang receh
-购物 | gòuwù | berbelanja
+购物 | gòuwù | berbelanja | jarang dipakai sehari-hari; lebih sering: 买东西 (mǎi dōngxi)
 排队 | páiduì | antre
 
 # Perjalanan dan lalu lintas
@@ -270,7 +270,7 @@ export default `
 到处 | dàochù | di mana-mana
 预订 | yùdìng | memesan (tempat)
 出发 | chūfā | berangkat
-到达 | dàodá | tiba
+到达 | dàodá | tiba | jarang dipakai sehari-hari; lebih sering: 到 (dào); dipakai di tulisan resmi
 来自 | láizì | berasal dari
 首都 | shǒudū | ibu kota
 公里 | gōnglǐ | kilometer
@@ -279,7 +279,7 @@ export default `
 咳嗽 | késou | batuk
 受伤 | shòushāng | terluka
 皮肤 | pífū | kulit
-牙齿 | yáchǐ | gigi
+牙齿 | yáchǐ | gigi | jarang dipakai sehari-hari; lebih sering: 牙 (yá)
 胳膊 | gēbo | lengan
 减肥 | jiǎnféi | diet; menurunkan berat badan
 抽烟 | chōuyān | merokok
@@ -309,7 +309,7 @@ export default `
 当时 | dāngshí | waktu itu
 同时 | tóngshí | pada saat yang sama
 及时 | jíshí | tepat pada waktunya; segera
-立刻 | lìkè | segera
+立刻 | lìkè | segera | jarang dipakai sehari-hari; lebih sering: 马上 (mǎshàng)
 赶紧 | gǎnjǐn | cepat-cepat
 提前 | tíqián | lebih awal; memajukan (waktu)
 首先 | shǒuxiān | pertama-tama
@@ -326,22 +326,22 @@ export default `
 # Kata penghubung dan keterangan
 尤其 | yóuqí | terutama
 甚至 | shènzhì | bahkan
-并且 | bìngqiě | dan juga; serta
+并且 | bìngqiě | dan juga; serta | jarang dipakai sehari-hari; lebih sering: 而且 (érqiě)
 不过 | búguò | tetapi; hanya saja
 不管 | bùguǎn | tidak peduli; bagaimanapun
-无论 | wúlùn | tidak peduli (apa, siapa); bagaimanapun
-即使 | jíshǐ | sekalipun; walaupun
+无论 | wúlùn | tidak peduli (apa, siapa); bagaimanapun | jarang dipakai sehari-hari; lebih sering: 不管 (bùguǎn)
+即使 | jíshǐ | sekalipun; walaupun | jarang dipakai sehari-hari; lebih sering: 就算 (jiùsuàn)
 尽管 | jǐnguǎn | meskipun
-否则 | fǒuzé | kalau tidak
-因此 | yīncǐ | oleh karena itu
-由于 | yóuyú | karena; disebabkan oleh
+否则 | fǒuzé | kalau tidak | jarang dipakai sehari-hari; lebih sering: 不然 (bùrán)
+因此 | yīncǐ | oleh karena itu | jarang dipakai sehari-hari; lebih sering: 所以 (suǒyǐ)
+由于 | yóuyú | karena; disebabkan oleh | jarang dipakai sehari-hari; lebih sering: 因为 (yīnwèi)
 于是 | yúshì | maka; lalu
-然而 | rán'ér | namun
+然而 | rán'ér | namun | jarang dipakai sehari-hari; lebih sering: 但是 (dànshì) atau 可是 (kěshì)
 而 | ér | dan; sedangkan
 却 | què | malah; tetapi
 既然 | jìrán | karena sudah; mengingat
 只要 | zhǐyào | asalkan
-例如 | lìrú | misalnya
+例如 | lìrú | misalnya | jarang dipakai sehari-hari; lebih sering: 比如 (bǐrú)
 大概 | dàgài | kira-kira; mungkin
 也许 | yěxǔ | mungkin
 恐怕 | kǒngpà | barangkali (khawatir); takut
@@ -353,11 +353,11 @@ export default `
 竟然 | jìngrán | ternyata (di luar dugaan)
 原来 | yuánlái | ternyata; semula
 本来 | běnlái | sebenarnya; semula
-仍然 | réngrán | masih; tetap
+仍然 | réngrán | masih; tetap | jarang dipakai sehari-hari; lebih sering: 还是 (háishi) atau 还 (hái)
 稍微 | shāowēi | sedikit; agak
-十分 | shífēn | sangat
+十分 | shífēn | sangat | jarang dipakai sehari-hari; lebih sering: 非常 (fēicháng) atau 很 (hěn)
 挺 | tǐng | lumayan; cukup
-相当 | xiāngdāng | cukup banyak; setara
+相当 | xiāngdāng | cukup; lumayan; setara
 完全 | wánquán | sepenuhnya
 全部 | quánbù | seluruh; semuanya
 故意 | gùyì | sengaja
@@ -370,7 +370,7 @@ export default `
 通过 | tōngguò | melalui; lulus (ujian)
 随着 | suízhe | seiring dengan
 左右 | zuǒyòu | sekitar (jumlah); kira-kira
-能够 | nénggòu | mampu; dapat
+能够 | nénggòu | mampu; dapat | jarang dipakai sehari-hari; lebih sering: 能 (néng)
 敢 | gǎn | berani (melakukan)
 肯 | kěn | mau; bersedia
 
@@ -387,7 +387,7 @@ export default `
 增长 | zēngzhǎng | tumbuh; meningkat
 降低 | jiàngdī | menurunkan
 达到 | dádào | mencapai
-获得 | huòdé | memperoleh
+获得 | huòdé | memperoleh | jarang dipakai sehari-hari; lebih sering: 得到 (dédào)
 引起 | yǐnqǐ | menimbulkan
 造成 | zàochéng | menyebabkan
 适应 | shìyìng | menyesuaikan diri
@@ -410,7 +410,7 @@ export default `
 受到 | shòudào | mendapat (perlakuan); mengalami
 使 | shǐ | membuat; menyebabkan
 继续 | jìxù | melanjutkan
-停止 | tíngzhǐ | berhenti
+停止 | tíngzhǐ | berhenti | jarang dipakai sehari-hari; lebih sering: 停 (tíng)
 实现 | shíxiàn | mewujudkan
 成为 | chéngwéi | menjadi
 留 | liú | tinggal; meninggalkan
@@ -429,7 +429,7 @@ export default `
 详细 | xiángxì | terperinci
 准确 | zhǔnquè | akurat
 精彩 | jīngcǎi | memukau; seru
-著名 | zhùmíng | terkenal
+著名 | zhùmíng | terkenal | jarang dipakai sehari-hari; lebih sering: 有名 (yǒumíng)
 流行 | liúxíng | populer; sedang tren
 复杂 | fùzá | rumit
 轻松 | qīngsōng | santai; ringan

@@ -100,7 +100,7 @@ export default `
 пальто | pal'to | mantel
 юбка | yubka | rok
 джинсы | dzhinsy | celana jin
-ботинки | botinki | sepatu bot
+ботинки | botinki | sepatu (semata kaki)
 носки | noski | kaus kaki
 сумка | sumka | tas
 очки | ochki | kacamata
@@ -249,7 +249,7 @@ export default `
 счастливый | schastlivyy | bahagia
 грустный | grustnyy | sedih
 весёлый | vesyolyy | gembira; ceria
-усталый | ustalyy | lelah
+усталый | ustalyy | lelah | jarang dipakai sehari-hari; lebih sering: устал (ustal), mis. я устал = aku lelah
 добрый | dobryy | baik hati
 умный | umnyy | pintar
 глупый | glupyy | bodoh
@@ -268,7 +268,7 @@ export default `
 важный | vazhnyy | penting
 дешёвый | deshyovyy | murah
 свободный | svobodnyy | bebas; luang
-занятой | zanyatoy | sibuk
+занятой | zanyatoy | sibuk | jarang dipakai sehari-hari; lebih sering: занят (zanyat), mis. я занят = aku sedang sibuk
 известный | izvestnyy | terkenal
 любимый | lyubimyy | kesayangan; favorit
 рад | rad | senang (bentuk pendek)

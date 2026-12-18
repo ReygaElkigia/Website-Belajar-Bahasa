@@ -146,7 +146,7 @@ T-shirt | n | kaus
 umbrella | n | payung
 price | n | harga
 pay | v | membayar
-cost | v | berharga; biaya
+cost | v | seharga; memakan biaya; biaya
 sell | v | menjual
 present | n | hadiah; masa kini
 photo | n | foto
@@ -157,7 +157,7 @@ paper | n | kertas
 newspaper | n | koran
 email | n | surel; email
 message | n | pesan
-television | n | televisi
+television | n | televisi | jarang dipakai sehari-hari; lebih sering: TV; television terdengar lebih resmi
 
 # Sekolah dan hobi
 lesson | n | pelajaran

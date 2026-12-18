@@ -137,7 +137,7 @@ la chiave | n | kunci
 la lampada | n | lampu
 il telefono | n | telepon
 la televisione | n | televisi
-il frigorifero | n | kulkas
+il frigorifero | n | kulkas | jarang dipakai sehari-hari; lebih sering: il frigo; bentuk lengkap lebih ke tulisan
 un appartamento | n | apartemen
 il giardino | n | taman; kebun
 

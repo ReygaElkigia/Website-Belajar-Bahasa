@@ -34,7 +34,7 @@ export default `
 # Hukum dan keamanan
 क़ानून | qānūn | hukum; undang-undang (m)
 अदालत | adālat | pengadilan (f)
-न्यायाधीश | nyāyādhīsh | hakim (m)
+न्यायाधीश | nyāyādhīsh | hakim (m) | jarang dipakai sehari-hari; lebih sering: जज (jaj)
 जज | jaj | hakim (sehari-hari) (m)
 मुक़दमा | muqadmā | perkara; gugatan (m)
 अपराध | aparādh | kejahatan (m)
@@ -69,10 +69,10 @@ export default `
 मुनाफ़ा | munāfā | keuntungan; laba (m)
 नुक़सान | nuqsān | kerugian (m)
 निवेश | nivesh | investasi (m)
-कर | kar | pajak (m)
+कर | kar | pajak (m) | jarang dipakai sehari-hari; lebih sering: टैक्स (ṭaiks); कर dipakai di dokumen resmi
 टैक्स | ṭaiks | pajak (sehari-hari) (m)
 बजट | bajaṭ | anggaran (m)
-आय | āy | pendapatan (f)
+आय | āy | pendapatan (f) | jarang dipakai sehari-hari; lebih sering: आमदनी (āmdanī) atau कमाई (kamāī)
 प्रतियोगिता | pratiyogitā | kompetisi; lomba (f)
 माँग | māṃg | permintaan; tuntutan (f)
 आपूर्ति | āpūrti | pasokan (f)
@@ -125,8 +125,8 @@ export default `
 प्रजाति | prajāti | spesies (f)
 विलुप्त | vilupt | punah
 अकाल | akāl | paceklik; kelaparan massal (m)
-वायु | vāyu | udara (f)
-जल | jal | air (formal) (m)
+वायु | vāyu | udara (f) | jarang dipakai sehari-hari; lebih sering: हवा (havā); वायु di istilah, mis. वायु प्रदूषण
+जल | jal | air (formal) (m) | jarang dipakai sehari-hari; lebih sering: पानी (pānī); जल di tulisan dan istilah, mis. जल संकट
 ईंधन | īndhan | bahan bakar (m)
 कोयला | koylā | batu bara (m)
 प्रयोग | prayog | percobaan; penggunaan (m)
@@ -148,7 +148,7 @@ export default `
 दबाव | dabāv | tekanan (m)
 
 # Kesehatan masyarakat
-स्वास्थ्य | svāsthya | kesehatan (m)
+स्वास्थ्य | svāsthya | kesehatan (m) | jarang dipakai sehari-hari; lebih sering: सेहत (sehat)
 बीमा | bīmā | asuransi (m)
 महामारी | mahāmārī | pandemi; wabah (f)
 संक्रमण | saṅkramaṇ | infeksi (m)
@@ -181,7 +181,7 @@ export default `
 प्रकाशित करना | prakāshit karnā | menerbitkan
 
 # Kantor dan karier
-कार्यालय | kāryālay | kantor (formal) (m)
+कार्यालय | kāryālay | kantor (formal) (m) | jarang dipakai sehari-hari; lebih sering: ऑफ़िस (ôfis) atau दफ़्तर (daftar)
 विभाग | vibhāg | departemen; bagian (m)
 पद | pad | jabatan; posisi (m)
 इस्तीफ़ा | istīfā | pengunduran diri (m)
@@ -194,7 +194,7 @@ export default `
 समय सीमा | samay sīmā | tenggat waktu (f)
 बैठक | baiṭhak | rapat; ruang tamu (f)
 प्रस्ताव | prastāv | usulan; proposal (m)
-परियोजना | pariyojnā | proyek (f)
+परियोजना | pariyojnā | proyek (f) | jarang dipakai sehari-hari; lebih sering: प्रोजेक्ट (projekṭ)
 प्रबंधन | prabandhan | manajemen (m)
 उपलब्धि | uplabdhi | pencapaian (f)
 सहयोग | sahyog | kerja sama (m)
@@ -207,10 +207,10 @@ export default `
 छात्रवृत्ति | chhātravṛtti | beasiswa (f)
 प्रोफ़ेसर | profesar | profesor (m)
 पाठ्यक्रम | pāṭhyakram | kurikulum; mata kuliah (m)
-व्याख्यान | vyākhyān | kuliah; ceramah (m)
+व्याख्यान | vyākhyān | kuliah; ceramah (m) | jarang dipakai sehari-hari; lebih sering: लेक्चर (lekchar)
 निबंध | nibandh | esai; karangan (m)
 प्रवेश | pravesh | masuk; penerimaan (m)
-प्रमाणपत्र | pramāṇpatra | sertifikat; ijazah (m)
+प्रमाणपत्र | pramāṇpatra | sertifikat; ijazah (m) | jarang dipakai sehari-hari; lebih sering: सर्टिफ़िकेट (sarṭifikeṭ)
 
 # Gagasan dan diskusi
 विचार | vichār | pemikiran; gagasan (m)
@@ -221,13 +221,13 @@ export default `
 मुद्दा | muddā | isu; persoalan (m)
 प्रभाव | prabhāv | pengaruh; dampak (m)
 परिणाम | pariṇām | hasil; akibat (m)
-उद्देश्य | uddeshya | tujuan (m)
+उद्देश्य | uddeshya | tujuan (m) | jarang dipakai sehari-hari; lebih sering: मक़सद (maqsad)
 महत्व | mahatva | arti penting (m)
 संबंध | sambandh | hubungan (m)
 स्थिति | sthiti | situasi; posisi (f)
-परिवर्तन | parivartan | perubahan (m)
+परिवर्तन | parivartan | perubahan (m) | jarang dipakai sehari-hari; lebih sering: बदलाव (badlāv)
 संभावना | sambhāvnā | kemungkinan (f)
-आवश्यकता | āvashyaktā | keperluan (f)
+आवश्यकता | āvashyaktā | keperluan (f) | jarang dipakai sehari-hari; lebih sering: ज़रूरत (zarūrat)
 अनुमान | anumān | perkiraan; dugaan (m)
 तथ्य | tathya | fakta (m)
 मान्यता | mānyatā | pengakuan; anggapan (f)
@@ -237,11 +237,11 @@ export default `
 अंतर | antar | perbedaan; selisih (m)
 समाधान | samādhān | solusi (m)
 जोखिम | jokhim | risiko (m)
-लाभ | lābh | manfaat; keuntungan (m)
-हानि | hāni | kerugian (f)
+लाभ | lābh | manfaat; keuntungan (m) | jarang dipakai sehari-hari; lebih sering: फ़ायदा (fāydā)
+हानि | hāni | kerugian (f) | jarang dipakai sehari-hari; lebih sering: नुक़सान (nuqsān)
 कमी | kamī | kekurangan (f)
-उपयोग | upyog | penggunaan (m)
-प्रयास | prayās | upaya (m)
+उपयोग | upyog | penggunaan (m) | jarang dipakai sehari-hari; lebih sering: इस्तेमाल (istemāl)
+प्रयास | prayās | upaya (m) | jarang dipakai sehari-hari; lebih sering: कोशिश (koshish)
 क्षमता | kṣamatā | kapasitas; kemampuan (f)
 माहौल | māhaul | suasana (m)
 वातावरण | vātāvaraṇ | suasana; atmosfer (m)
@@ -316,8 +316,8 @@ export default `
 प्रेरणा | preraṇā | inspirasi (f)
 
 # Perasaan dan watak
-ईर्ष्या | īrṣyā | iri hati (f)
-क्रोध | krodh | amarah (m)
+ईर्ष्या | īrṣyā | iri hati (f) | jarang dipakai sehari-hari; lebih sering: जलन (jalan)
+क्रोध | krodh | amarah (m) | jarang dipakai sehari-hari; lebih sering: ग़ुस्सा (ghussā)
 चिढ़ | chiṛh | kekesalan (f)
 संतोष | santoṣ | kepuasan (m)
 पछतावा | pachhtāvā | penyesalan (m)
@@ -325,7 +325,7 @@ export default `
 अपमान | apmān | penghinaan (m)
 सहानुभूति | sahānubhūti | simpati (f)
 आत्मविश्वास | ātmavishvās | kepercayaan diri (m)
-धैर्य | dhairya | kesabaran (m)
+धैर्य | dhairya | kesabaran (m) | jarang dipakai sehari-hari; lebih sering: सब्र (sabr)
 जिज्ञासा | jijñāsā | rasa ingin tahu (f)
 लालच | lālach | keserakahan (m)
 अहंकार | ahaṅkār | keangkuhan; ego (m)
@@ -336,9 +336,9 @@ export default `
 आभारी | ābhārī | berterima kasih
 
 # Keuangan pribadi
-ऋण | ṛṇ | pinjaman; utang (m)
+ऋण | ṛṇ | pinjaman; utang (m) | jarang dipakai sehari-hari; lebih sering: क़र्ज़ (qarz) atau लोन (lon)
 क़िस्त | qist | cicilan (f)
-भुगतान | bhugtān | pembayaran (m)
+भुगतान | bhugtān | pembayaran (m) | jarang dipakai sehari-hari; lebih sering: पेमेंट (pemeṇṭ)
 लेनदेन | lenden | transaksi (m)
 संपन्न | sampann | makmur
 दिवालिया | divāliyā | bangkrut
@@ -349,7 +349,7 @@ export default `
 विकसित करना | vikasit karnā | mengembangkan
 प्रभावित करना | prabhāvit karnā | memengaruhi
 निर्भर होना | nirbhar honā | bergantung
-निर्णय लेना | nirṇay lenā | mengambil keputusan
+निर्णय लेना | nirṇay lenā | mengambil keputusan | jarang dipakai sehari-hari; lebih sering: फ़ैसला करना (faislā karnā)
 सुझाव देना | sujhāv denā | menyarankan
 समझौता करना | samjhautā karnā | berkompromi; membuat kesepakatan
 स्वीकार करना | svīkār karnā | menerima; mengakui
@@ -364,7 +364,7 @@ export default `
 रोक लगाना | rok lagānā | melarang; membatasi
 जुड़ना | juṛnā | tergabung; terhubung
 भाग लेना | bhāg lenā | ikut serta
-अनुमति देना | anumati denā | mengizinkan
+अनुमति देना | anumati denā | mengizinkan | jarang dipakai sehari-hari; lebih sering: इजाज़त देना (ijāzat denā)
 आयोजित करना | āyojit karnā | menyelenggarakan
 पेश करना | pesh karnā | menyajikan; mengajukan
 जताना | jatānā | menyatakan; menunjukkan (perasaan)
@@ -388,10 +388,10 @@ export default `
 वैश्विक | vaishvik | global
 ग्रामीण | grāmīṇ | pedesaan
 शहरी | shaharī | perkotaan
-आवश्यक | āvashyak | perlu; wajib
+आवश्यक | āvashyak | perlu; wajib | jarang dipakai sehari-hari; lebih sering: ज़रूरी (zarūrī)
 महत्वपूर्ण | mahatvapūrṇ | penting
 गंभीर | gambhīr | serius; parah
-स्पष्ट | spaṣṭ | jelas
+स्पष्ट | spaṣṭ | jelas | jarang dipakai sehari-hari; lebih sering: साफ़ (sāf)
 सटीक | saṭīk | tepat; akurat
 उचित | uchit | pantas; wajar
 अनुचित | anuchit | tidak pantas
@@ -417,9 +417,9 @@ export default `
 कुल | kul | total; seluruhnya
 
 # Penghubung
-परंतु | parantu | tetapi (formal)
-किंतु | kintu | tetapi (formal)
-अतः | ataḥ | oleh karena itu (formal)
+परंतु | parantu | tetapi (formal) | jarang dipakai sehari-hari; lebih sering: लेकिन (lekin)
+किंतु | kintu | tetapi (formal) | jarang dipakai sehari-hari; lebih sering: लेकिन (lekin)
+अतः | ataḥ | oleh karena itu (formal) | jarang dipakai sehari-hari; lebih sering: इसलिए (islie)
 इसके विपरीत | iske viparīt | sebaliknya
 दूसरी ओर | dūsrī or | di sisi lain
 उदाहरण के लिए | udāharaṇ ke lie | misalnya
@@ -432,8 +432,8 @@ export default `
 के दौरान | ke daurān | selama
 के प्रति | ke prati | terhadap
 के माध्यम से | ke mādhyam se | melalui
-सामान्यतः | sāmānyataḥ | umumnya
-विशेष रूप से | visheṣ rūp se | khususnya
+सामान्यतः | sāmānyataḥ | umumnya | jarang dipakai sehari-hari; lebih sering: आमतौर पर (āmtaur par)
+विशेष रूप से | visheṣ rūp se | khususnya | jarang dipakai sehari-hari; lebih sering: ख़ासकर (khāskar)
 पूरी तरह | pūrī tarah | sepenuhnya
 संक्षेप में | saṅkṣep meṃ | singkatnya
 सचमुच | sachmuch | sungguh-sungguh; benar-benar
@@ -441,7 +441,7 @@ export default `
 बेशक | beshak | tentu saja
 ज़ाहिर है | zāhir hai | jelas sekali
 आमतौर पर | āmtaur par | biasanya
-अंततः | antataḥ | pada akhirnya
-तत्काल | tatkāl | seketika; segera
+अंततः | antataḥ | pada akhirnya | jarang dipakai sehari-hari; lebih sering: आख़िरकार (ākhirkār)
+तत्काल | tatkāl | seketika; segera | jarang dipakai sehari-hari; lebih sering: तुरंत (turant)
 स्वाभाविक रूप से | svābhāvik rūp se | secara alami; tentu saja
 `;

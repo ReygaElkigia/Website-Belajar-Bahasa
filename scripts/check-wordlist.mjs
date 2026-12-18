@@ -67,8 +67,14 @@ for (const slug of process.argv[2] ? [process.argv[2]] : Object.keys(ORDER)) {
       n++;
       const at = `${lv}:${i + 1} "${line.slice(0, 40)}"`;
       const c = line.split("|").map((s) => s.trim());
-      if (c.length !== COLS(slug)) return errs.push(`${at}: ${c.length} kolom, seharusnya ${COLS(slug)}`);
-      const m = c[c.length - 1];
+      if (c.length !== COLS(slug) && c.length !== COLS(slug) + 1) return errs.push(`${at}: ${c.length} kolom, seharusnya ${COLS(slug)} (+1 catatan)`);
+      const m = c[COLS(slug) - 1];
+      const note = c[COLS(slug)];
+      if (note !== undefined) {
+        if (!note) errs.push(`${at}: kolom catatan kosong`);
+        else if (/—|\bAnda\b/.test(note)) errs.push(`${at}: catatan memuat tanda pisah panjang atau "Anda"`);
+        else if (note.startsWith("jarang dipakai") && !note.startsWith("jarang dipakai sehari-hari; lebih sering: ")) errs.push(`${at}: format catatan jarang dipakai salah`);
+      }
       if (!c[0] || !m) return errs.push(`${at}: kata atau arti kosong`);
       if (/—|\bAnda\b/.test(m)) errs.push(`${at}: arti memuat tanda pisah panjang atau "Anda"`);
       if (LATIN.has(slug)) {

@@ -191,7 +191,7 @@ export default `
 бытие | bytiye | keberadaan; eksistensi
 сознательный | soznatel'nyy | sadar; dengan sengaja
 мировоззрение | mirovozzreniye | pandangan dunia
-истина | istina | kebenaran hakiki
+истина | istina | kebenaran hakiki | jarang dipakai sehari-hari; lebih sering: правда (pravda); истина terdengar filosofis
 заблуждение | zabluzhdeniye | kekeliruan; salah kaprah
 противоречие | protivorechiye | kontradiksi; pertentangan
 парадокс | paradoks | paradoks
@@ -239,7 +239,7 @@ export default `
 сочувствовать | sochuvstvovat' | bersimpati
 восхищаться | voskhishchat'sya | mengagumi (perf. voskhitit'sya)
 презирать | prezirat' | memandang rendah; membenci
-тосковать | toskovat' | merindukan; bersedih hati
+тосковать | toskovat' | merindukan; bersedih hati | jarang dipakai sehari-hari; lebih sering: скучать (skuchat')
 пренебрегать | prenebregat' | mengabaikan; meremehkan (perf. prenebrech')
 самолюбие | samolyubiye | gengsi; harga diri
 замешательство | zameshatel'stvo | kebingungan
@@ -383,17 +383,17 @@ export default `
 хрупкий | khrupkiy | rapuh
 
 # Kata kerja formal
-осуществлять | osushchestvlyat' | melaksanakan; mewujudkan (perf. osushchestvit')
+осуществлять | osushchestvlyat' | melaksanakan; mewujudkan (perf. osushchestvit') | jarang dipakai sehari-hari; lebih sering: делать (delat') atau проводить (provodit')
 обеспечивать | obespechivat' | menjamin; menyediakan (perf. obespechit')
-способствовать | sposobstvovat' | mendorong; turut membantu
-препятствовать | prepyatstvovat' | menghalangi
+способствовать | sposobstvovat' | mendorong; turut membantu | jarang dipakai sehari-hari; lebih sering: помогать (pomogat')
+препятствовать | prepyatstvovat' | menghalangi | jarang dipakai sehari-hari; lebih sering: мешать (meshat')
 предусматривать | predusmatrivat' | mengatur; memperhitungkan (perf. predusmotret')
-подразумевать | podrazumevat' | menyiratkan; bermaksud
+подразумевать | podrazumevat' | menyiratkan; bermaksud | jarang dipakai sehari-hari; lebih sering: иметь в виду (imet' v vidu)
 учитывать | uchityvat' | memperhitungkan (perf. uchest')
 отражать | otrazhat' | mencerminkan (perf. otrazit')
 обусловливать | obuslovlivat' | menyebabkan; menentukan (perf. obuslovit')
 характеризовать | kharakterizovat' | mencirikan
-свидетельствовать | svidetel'stvovat' | menunjukkan; bersaksi
+свидетельствовать | svidetel'stvovat' | menunjukkan; bersaksi | jarang dipakai sehari-hari; lebih sering: показывать (pokazyvat')
 устанавливать | ustanavlivat' | menetapkan; memasang (perf. ustanovit')
 формировать | formirovat' | membentuk (perf. sformirovat')
 внедрять | vnedryat' | menerapkan (perf. vnedrit')
@@ -403,11 +403,11 @@ export default `
 рассматривать | rassmatrivat' | meninjau; mempertimbangkan (perf. rassmotret')
 анализировать | analizirovat' | menganalisis (perf. proanalizirovat')
 обобщать | obobshchat' | merangkum; menggeneralisasi (perf. obobshchit')
-сопоставлять | sopostavlyat' | membandingkan; menyandingkan (perf. sopostavit')
+сопоставлять | sopostavlyat' | membandingkan; menyandingkan (perf. sopostavit') | jarang dipakai sehari-hari; lebih sering: сравнивать (sravnivat')
 противостоять | protivostoyat' | menentang; melawan
 допускать | dopuskat' | memperbolehkan; mengakui kemungkinan (perf. dopustit')
 стремиться | stremit'sya | berupaya; bercita-cita
-воздействовать | vozdeystvovat' | memengaruhi
+воздействовать | vozdeystvovat' | memengaruhi | jarang dipakai sehari-hari; lebih sering: влиять (vliyat')
 возникать | voznikat' | timbul; muncul (perf. vozniknut')
 сокращать | sokrashchat' | mengurangi; menyingkat (perf. sokratit')
 расширять | rasshiryat' | memperluas (perf. rasshirit')
@@ -415,7 +415,7 @@ export default `
 нуждаться | nuzhdat'sya | membutuhkan
 пересматривать | peresmatrivat' | meninjau ulang (perf. peresmotret')
 опираться | opirat'sya | bersandar; berpijak (perf. operet'sya)
-вынуждать | vynuzhdat' | memaksa (perf. vynudit')
+вынуждать | vynuzhdat' | memaksa (perf. vynudit') | jarang dipakai sehari-hari; lebih sering: заставлять (zastavlyat')
 провозглашать | provozglashat' | memproklamasikan (perf. provozglasit')
 посвящать | posvyashchat' | mendedikasikan; mengabdikan (perf. posvyatit')
 проявлять | proyavlyat' | menunjukkan; memperlihatkan (perf. proyavit')
@@ -427,28 +427,28 @@ export default `
 заключать | zaklyuchat' | menyimpulkan; mengadakan (kontrak) (perf. zaklyuchit')
 
 # Kata penghubung formal
-вследствие | vsledstviye | akibat; karena
-ввиду | vvidu | mengingat; karena
-согласно | soglasno | menurut; sesuai dengan
-относительно | otnositel'no | mengenai; secara relatif
-посредством | posredstvom | melalui; dengan perantaraan
+вследствие | vsledstviye | akibat; karena | jarang dipakai sehari-hari; lebih sering: из-за (iz-za)
+ввиду | vvidu | mengingat; karena | jarang dipakai sehari-hari; lebih sering: из-за (iz-za)
+согласно | soglasno | menurut; sesuai dengan | jarang dipakai sehari-hari; lebih sering: по (po), mis. по закону
+относительно | otnositel'no | mengenai; secara relatif | jarang dipakai sehari-hari; lebih sering: насчёт (naschyot) atau о (o) untuk arti mengenai
+посредством | posredstvom | melalui; dengan perantaraan | jarang dipakai sehari-hari; lebih sering: через (cherez) atau с помощью (s pomoshch'yu)
 в связи с | v svyazi s | sehubungan dengan
-в целях | v tselyakh | dengan tujuan
+в целях | v tselyakh | dengan tujuan | jarang dipakai sehari-hari; lebih sering: чтобы (chtoby) atau для (dlya)
 с точки зрения | s tochki zreniya | dari sudut pandang
 тем самым | tem samym | dengan demikian
 в частности | v chastnosti | khususnya
 в то время как | v to vremya kak | sementara; sedangkan
-поскольку | poskol'ku | karena; sejauh
+поскольку | poskol'ku | karena; sejauh | jarang dipakai sehari-hari; lebih sering: потому что (potomu chto)
 вопреки | vopreki | bertentangan dengan; meskipun
 наряду с | naryadu s | di samping; bersama dengan
 по мере | po mere | seiring dengan
 так или иначе | tak ili inache | bagaimanapun juga
 иными словами | inymi slovami | dengan kata lain
-безусловно | bezuslovno | tentu saja; tanpa syarat
+безусловно | bezuslovno | tentu saja; tanpa syarat | jarang dipakai sehari-hari; lebih sering: конечно (konechno)
 по сути | po suti | pada hakikatnya
 вкратце | vkrattse | singkatnya
-преимущественно | preimushchestvenno | terutama; sebagian besar
-отнюдь | otnyud' | sama sekali (tidak); sungguh bukan
+преимущественно | preimushchestvenno | terutama; sebagian besar | jarang dipakai sehari-hari; lebih sering: в основном (v osnovnom)
+отнюдь | otnyud' | sama sekali (tidak); sungguh bukan | jarang dipakai sehari-hari; lebih sering: совсем не (sovsem ne)
 тем более | tem boleye | apalagi; terlebih lagi
 в силу | v silu | karena; berdasarkan
 при условии | pri uslovii | dengan syarat

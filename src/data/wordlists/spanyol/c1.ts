@@ -1,15 +1,15 @@
 /** Kosakata spanyol tingkat c1. Format: lihat ../index.ts. */
 export default `
 # Penghubung formal
-asimismo | adv | demikian pula; juga
-por consiguiente | frasa | akibatnya; oleh sebab itu
+asimismo | adv | demikian pula; juga | jarang dipakai sehari-hari; lebih sering: también; asimismo dipakai di tulisan resmi
+por consiguiente | frasa | akibatnya; oleh sebab itu | jarang dipakai sehari-hari; lebih sering: por eso atau así que
 en consecuencia | frasa | sebagai akibatnya
 dado que | konj | mengingat bahwa
-habida cuenta de | frasa | mengingat; dengan memperhitungkan
-si bien | konj | walaupun; sekalipun
+habida cuenta de | frasa | mengingat; dengan memperhitungkan | jarang dipakai sehari-hari; lebih sering: teniendo en cuenta; habida cuenta de sangat formal
+si bien | konj | walaupun; sekalipun | jarang dipakai sehari-hari; lebih sering: aunque
 aun así | frasa | meski begitu
 a cambio de | frasa | sebagai imbalan atas
-a fin de | prep | agar; supaya
+a fin de | prep | agar; supaya | jarang dipakai sehari-hari; lebih sering: para; a fin de dipakai di tulisan resmi
 con el fin de | frasa | dengan tujuan
 de modo que | konj | sehingga
 de ahí que | konj | itulah sebabnya
@@ -17,18 +17,18 @@ en tanto que | konj | selama; sebagai
 en vista de | frasa | mengingat; melihat
 a raíz de | frasa | sebagai akibat dari; menyusul
 en virtud de | frasa | berdasarkan
-en aras de | frasa | demi
+en aras de | frasa | demi | jarang dipakai sehari-hari; lebih sering: para atau por el bien de
 al respecto | frasa | mengenai hal itu
 en lo que respecta a | frasa | sejauh menyangkut
 dicho de otro modo | frasa | dengan kata lain
 cabe destacar | frasa | perlu digarisbawahi
 a grandes rasgos | frasa | secara garis besar
 en términos generales | frasa | secara umum
-por ende | frasa | karena itu (formal)
+por ende | frasa | karena itu (formal) | jarang dipakai sehari-hari; lebih sering: por eso
 no solo | frasa | tidak hanya
 salvo | prep | kecuali
 mediante | prep | melalui; dengan cara
-tras | prep | setelah; di belakang
+tras | prep | setelah; di belakang | jarang dipakai sehari-hari; lebih sering: después de atau detrás de; tras sering di berita
 ante | prep | di hadapan; menghadapi
 a costa de | frasa | dengan mengorbankan
 a la larga | frasa | lama-kelamaan
@@ -36,7 +36,7 @@ de antemano | frasa | sebelumnya; terlebih dulu
 a duras penas | frasa | dengan susah payah
 
 # Keterangan
-paulatinamente | adv | sedikit demi sedikit; berangsur-angsur
+paulatinamente | adv | sedikit demi sedikit; berangsur-angsur | jarang dipakai sehari-hari; lebih sering: poco a poco
 presuntamente | adv | diduga
 supuestamente | adv | konon; seharusnya
 indudablemente | adv | tidak diragukan lagi
@@ -76,7 +76,7 @@ el fenómeno | n | fenomena
 el criterio | n | kriteria; pertimbangan
 la noción | n | pengertian; gagasan
 la índole | n | sifat; jenis
-la indagación | n | penyelidikan
+la indagación | n | penyelidikan | jarang dipakai sehari-hari; lebih sering: la investigación
 el hallazgo | n | temuan
 la pauta | n | pedoman; pola
 el rasgo | n | ciri; sifat
@@ -88,7 +88,7 @@ exhaustivo | adj | menyeluruh; tuntas
 coherente | adj | koheren; konsisten
 pertinente | adj | relevan; tepat
 sesgado | adj | bias; condong
-fidedigno | adj | dapat dipercaya
+fidedigno | adj | dapat dipercaya | jarang dipakai sehari-hari; lebih sering: fiable (de fiar); fidedigno dipakai untuk sumber resmi
 postular | v | mengemukakan (teori)
 corroborar | v | menguatkan; membenarkan
 refutar | v | membantah
@@ -106,7 +106,7 @@ el mandato | n | mandat; masa jabatan
 el escaño | n | kursi (di parlemen)
 la coalición | n | koalisi
 la oposición | n | oposisi; perlawanan
-los comicios | n | pemilihan umum
+los comicios | n | pemilihan umum | jarang dipakai sehari-hari; lebih sering: las elecciones; comicios dipakai di berita
 el sufragio | n | hak pilih
 el referéndum | n | referendum
 la corrupción | n | korupsi
@@ -273,7 +273,7 @@ agravar | v | memperparah
 
 # Kesehatan dan pikiran
 la secuela | n | efek lanjutan; akibat
-la dolencia | n | penyakit; keluhan
+la dolencia | n | penyakit; keluhan | jarang dipakai sehari-hari; lebih sering: la enfermedad atau el problema de salud
 el trastorno | n | gangguan
 la ansiedad | n | kecemasan
 la autoestima | n | harga diri
@@ -376,7 +376,7 @@ lamentable | adj | patut disesalkan
 desmesurado | adj | berlebihan
 somero | adj | dangkal; sekilas
 minucioso | adj | teliti; terperinci
-arduo | adj | berat; sulit
+arduo | adj | berat; sulit | jarang dipakai sehari-hari; lebih sering: difícil; arduo sering dalam frasa un arduo trabajo
 factible | adj | layak dilaksanakan
 viable | adj | layak; dapat dijalankan
 plausible | adj | masuk akal
@@ -420,10 +420,10 @@ entrañar | v | mengandung (risiko); melibatkan
 plasmar | v | menuangkan; mewujudkan
 vislumbrar | v | melihat samar-samar; memperkirakan
 constatar | v | memastikan; mencatat (fakta)
-cerciorarse | v | memastikan
+cerciorarse | v | memastikan | jarang dipakai sehari-hari; lebih sering: asegurarse
 dilucidar | v | menjernihkan; menjelaskan
 desentrañar | v | mengungkap; mengurai
-escudriñar | v | meneliti dengan saksama
+escudriñar | v | meneliti dengan saksama | jarang dipakai sehari-hari; lebih sering: revisar a fondo atau examinar
 sopesar | v | menimbang-nimbang
 discernir | v | membedakan; memahami
 prescindir | v | tidak memakai; mengesampingkan
@@ -433,7 +433,7 @@ soslayar | v | mengesampingkan; menghindari
 menoscabar | v | merusak; mengurangi
 mermar | v | menyusut; mengurangi
 socavar | v | merongrong; menggerus
-acrecentar | v | meningkatkan
+acrecentar | v | meningkatkan | jarang dipakai sehari-hari; lebih sering: aumentar
 afianzar | v | memperkuat; mengukuhkan
 consolidar | v | mengonsolidasi; memantapkan
 reforzar | v | memperkuat
@@ -443,7 +443,7 @@ afrontar | v | menghadapi
 acaparar | v | memonopoli; menimbun
 desempeñar | v | menjalankan (peran); menebus (gadai)
 ostentar | v | menyandang (jabatan); memamerkan
-otorgar | v | memberikan; menganugerahkan
+otorgar | v | memberikan; menganugerahkan | jarang dipakai sehari-hari; lebih sering: dar; otorgar dipakai untuk penghargaan atau izin resmi
 conceder | v | memberikan; mengakui
 asumir | v | menanggung; menerima (tanggung jawab)
 atribuir | v | mengaitkan; menganggap berasal dari
@@ -452,7 +452,7 @@ subsanar | v | memperbaiki (kekurangan)
 solventar | v | menyelesaikan (masalah)
 agilizar | v | mempercepat; memperlancar
 menospreciar | v | meremehkan; memandang rendah
-vaticinar | v | meramalkan
+vaticinar | v | meramalkan | jarang dipakai sehari-hari; lebih sering: predecir
 rebatir | v | membantah
 replicar | v | menyanggah; menjawab
 objetar | v | berkeberatan
@@ -461,7 +461,7 @@ cuestionar | v | mempertanyakan
 avalar | v | menjamin; mendukung
 respaldar | v | mendukung
 eximir | v | membebaskan (dari kewajiban)
-acontecer | v | terjadi
+acontecer | v | terjadi | jarang dipakai sehari-hari; lebih sering: pasar atau ocurrir; acontecer bernuansa sastra
 perdurar | v | bertahan lama
 prevalecer | v | berlaku unggul; bertahan
 sucumbir | v | menyerah; tunduk

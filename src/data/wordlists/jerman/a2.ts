@@ -11,7 +11,7 @@ die Geschwister | n | saudara kandung (jamak)
 die Hochzeit | n | pernikahan
 heiraten | v | menikah
 verheiratet | adj | sudah menikah
-ledig | adj | lajang
+ledig | adj | lajang | jarang dipakai sehari-hari; lebih sering: Single; ledig biasanya di formulir resmi
 geschieden | adj | bercerai
 der Partner | n | pasangan; mitra
 der Nachbar | n | tetangga

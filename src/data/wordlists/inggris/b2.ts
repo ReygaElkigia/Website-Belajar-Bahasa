@@ -129,7 +129,7 @@ nutrition | n | gizi
 obesity | n | obesitas
 anxiety | n | kecemasan
 depression | n | depresi
-fatigue | n | kelelahan
+fatigue | n | kelelahan | jarang dipakai sehari-hari; lebih sering: tiredness; feeling tired
 immune | adj | kebal
 pregnant | adj | hamil
 addiction | n | kecanduan
@@ -197,13 +197,13 @@ acknowledge | v | mengakui
 adapt | v | menyesuaikan diri
 adjust | v | menyesuaikan
 admire | v | mengagumi
-anticipate | v | mengantisipasi; memperkirakan
+anticipate | v | mengantisipasi; memperkirakan | jarang dipakai sehari-hari; lebih sering: expect
 appreciate | v | menghargai
 approve | v | menyetujui
 assess | v | menilai
 assume | v | menganggap; mengandaikan
 attach | v | melampirkan; memasang
-attempt | v | berusaha; mencoba
+attempt | v | berusaha; mencoba | jarang dipakai sehari-hari; lebih sering: try; attempt dipakai di tulisan resmi
 bother | v | mengganggu; repot-repot
 calculate | v | menghitung
 claim | v | mengklaim; menuntut
@@ -224,7 +224,7 @@ cope | v | bertahan; mengatasi
 declare | v | menyatakan
 decline | v | menurun; menolak
 defend | v | membela; mempertahankan
-demonstrate | v | memperagakan; berdemonstrasi
+demonstrate | v | memperagakan; berdemonstrasi | jarang dipakai sehari-hari; lebih sering: show
 deny | v | menyangkal
 deserve | v | layak mendapat
 detect | v | mendeteksi
@@ -232,19 +232,19 @@ determine | v | menentukan
 devote | v | mencurahkan
 distinguish | v | membedakan
 distract | v | mengalihkan perhatian
-distribute | v | membagikan; mendistribusikan
+distribute | v | membagikan; mendistribusikan | jarang dipakai sehari-hari; lebih sering: hand out
 dominate | v | mendominasi
 donate | v | menyumbangkan
-eliminate | v | menghilangkan
+eliminate | v | menghilangkan | jarang dipakai sehari-hari; lebih sering: get rid of
 emerge | v | muncul
-encounter | v | menjumpai
-enhance | v | meningkatkan
-ensure | v | memastikan
+encounter | v | menjumpai | jarang dipakai sehari-hari; lebih sering: come across; run into
+enhance | v | meningkatkan | jarang dipakai sehari-hari; lebih sering: improve
+ensure | v | memastikan | jarang dipakai sehari-hari; lebih sering: make sure
 estimate | v | memperkirakan
 evaluate | v | mengevaluasi
 exaggerate | v | melebih-lebihkan
-exceed | v | melebihi
-exclude | v | mengecualikan
+exceed | v | melebihi | jarang dipakai sehari-hari; lebih sering: go over; be more than
+exclude | v | mengecualikan | jarang dipakai sehari-hari; lebih sering: leave out
 expand | v | memperluas
 expose | v | mengekspos; membuka
 extend | v | memperpanjang
@@ -256,7 +256,7 @@ highlight | v | menyoroti
 identify | v | mengidentifikasi
 illustrate | v | menggambarkan
 imply | v | menyiratkan
-indicate | v | menunjukkan
+indicate | v | menunjukkan | jarang dipakai sehari-hari; lebih sering: show
 inherit | v | mewarisi
 inspire | v | mengilhami
 interpret | v | menafsirkan
@@ -269,13 +269,13 @@ monitor | v | memantau
 neglect | v | menelantarkan; mengabaikan
 obey | v | mematuhi
 observe | v | mengamati
-obtain | v | memperoleh
+obtain | v | memperoleh | jarang dipakai sehari-hari; lebih sering: get; obtain dipakai di tulisan resmi
 occupy | v | menempati; menduduki
-occur | v | terjadi
+occur | v | terjadi | jarang dipakai sehari-hari; lebih sering: happen; occur dipakai di tulisan resmi
 oppose | v | menentang
 overcome | v | mengatasi
 owe | v | berutang
-participate | v | berpartisipasi; ikut serta
+participate | v | berpartisipasi; ikut serta | jarang dipakai sehari-hari; lebih sering: take part; join
 pursue | v | mengejar
 recognize | v | mengenali (kembali); mengakui
 reflect | v | mencerminkan; merenung
@@ -283,23 +283,23 @@ reject | v | menolak
 release | v | melepaskan; merilis
 rely | v | mengandalkan
 represent | v | mewakili
-require | v | memerlukan
+require | v | memerlukan | jarang dipakai sehari-hari; lebih sering: need; require dipakai di tulisan resmi
 rescue | v | menyelamatkan
 resist | v | menahan; melawan
-resolve | v | menyelesaikan (masalah)
+resolve | v | menyelesaikan (masalah) | jarang dipakai sehari-hari; lebih sering: sort out; solve
 restore | v | memulihkan
 restrict | v | membatasi
 reveal | v | mengungkapkan
-seek | v | mencari
+seek | v | mencari | jarang dipakai sehari-hari; lebih sering: look for; seek dipakai di tulisan resmi
 shift | v | menggeser; berpindah
 strengthen | v | memperkuat
 struggle | v | berjuang; kesulitan
-submit | v | menyerahkan; mengajukan
+submit | v | menyerahkan; mengajukan | jarang dipakai sehari-hari; lebih sering: hand in; send
 substitute | v | mengganti
 surround | v | mengelilingi
 tackle | v | menanggulangi; menangani
 threaten | v | mengancam
-tolerate | v | menoleransi
+tolerate | v | menoleransi | jarang dipakai sehari-hari; lebih sering: put up with; stand
 transform | v | mengubah bentuk
 urge | v | mendorong; mendesak
 withdraw | v | menarik (uang); mundur
@@ -342,7 +342,7 @@ domestic | adj | dalam negeri; rumah tangga
 effective | adj | efektif
 enormous | adj | sangat besar
 essential | adj | pokok; mutlak perlu
-excessive | adj | berlebihan
+excessive | adj | berlebihan | jarang dipakai sehari-hari; lebih sering: too much
 flexible | adj | fleksibel; lentur
 former | adj | mantan; sebelumnya
 genuine | adj | asli; tulus
@@ -364,7 +364,7 @@ severe | adj | parah
 significant | adj | signifikan; berarti
 specific | adj | spesifik; tertentu
 stable | adj | stabil
-sufficient | adj | cukup
+sufficient | adj | cukup | jarang dipakai sehari-hari; lebih sering: enough
 temporary | adj | sementara
 tense | adj | tegang
 valid | adj | sah; berlaku
@@ -418,12 +418,12 @@ principle | n | prinsip
 # Keterangan, penghubung, dan ungkapan
 apparently | adv | rupanya; tampaknya
 gradually | adv | secara bertahap
-moreover | adv | lagi pula; selain itu
-nevertheless | adv | namun demikian
-thus | adv | dengan demikian
+moreover | adv | lagi pula; selain itu | jarang dipakai sehari-hari; lebih sering: also; besides
+nevertheless | adv | namun demikian | jarang dipakai sehari-hari; lebih sering: but; still
+thus | adv | dengan demikian | jarang dipakai sehari-hari; lebih sering: so; thus dipakai di tulisan resmi
 whereas | konj | sedangkan
-furthermore | adv | selanjutnya; lebih jauh
-consequently | adv | akibatnya
+furthermore | adv | selanjutnya; lebih jauh | jarang dipakai sehari-hari; lebih sering: also; and
+consequently | adv | akibatnya | jarang dipakai sehari-hari; lebih sering: so; as a result
 merely | adv | sekadar; hanya
 barely | adv | hampir tidak
 entirely | adv | sepenuhnya

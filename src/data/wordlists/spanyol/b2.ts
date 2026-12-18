@@ -1,10 +1,10 @@
 /** Kosakata spanyol tingkat b2. Format: lihat ../index.ts. */
 export default `
 # Penghubung dan ungkapan
-no obstante | konj | namun demikian
+no obstante | konj | namun demikian | jarang dipakai sehari-hari; lebih sering: sin embargo atau pero; no obstante dipakai di tulisan resmi
 por lo tanto | frasa | oleh karena itu
 así que | konj | jadi; sehingga
-puesto que | konj | karena; mengingat
+puesto que | konj | karena; mengingat | jarang dipakai sehari-hari; lebih sering: porque atau como; puesto que dipakai di tulisan resmi
 ya que | konj | karena; sebab
 a pesar de | prep | meskipun; walaupun
 en cuanto a | frasa | mengenai; sehubungan dengan
@@ -43,12 +43,12 @@ totalmente | adv | sepenuhnya
 completamente | adv | sama sekali; sepenuhnya
 precisamente | adv | justru; tepatnya
 absolutamente | adv | mutlak; sama sekali
-anteriormente | adv | sebelumnya
-posteriormente | adv | kemudian; sesudahnya
+anteriormente | adv | sebelumnya | jarang dipakai sehari-hari; lebih sering: antes
+posteriormente | adv | kemudian; sesudahnya | jarang dipakai sehari-hari; lebih sering: después atau luego
 recientemente | adv | baru-baru ini
 inmediatamente | adv | segera
 constantemente | adv | terus-menerus
-gradualmente | adv | secara bertahap
+gradualmente | adv | secara bertahap | jarang dipakai sehari-hari; lebih sering: poco a poco
 a menudo | frasa | sering
 de pronto | frasa | mendadak
 enseguida | adv | segera; langsung
@@ -232,7 +232,7 @@ la droga | n | narkoba; obat
 contagiar | v | menularkan
 prevenir | v | mencegah
 recuperarse | v | pulih
-padecer | v | menderita (penyakit)
+padecer | v | menderita (penyakit) | jarang dipakai sehari-hari; lebih sering: sufrir atau tener (tengo diabetes)
 diagnosticar | v | mendiagnosis
 respirar | v | bernapas
 
@@ -305,7 +305,7 @@ el voluntario | n | relawan
 la organización | n | organisasi
 la asociación | n | perkumpulan; asosiasi
 el bienestar | n | kesejahteraan
-la vivienda | n | perumahan; tempat tinggal
+la vivienda | n | perumahan; tempat tinggal | jarang dipakai sehari-hari; lebih sering: la casa atau el piso; vivienda dipakai di berita atau dokumen
 el nivel de vida | frasa | taraf hidup
 la calidad | n | kualitas
 el valor | n | nilai; keberanian
@@ -432,7 +432,7 @@ limitar | v | membatasi
 controlar | v | mengendalikan; memeriksa
 mantener | v | mempertahankan; menafkahi
 sostener | v | menopang; berpendapat
-obtener | v | memperoleh
+obtener | v | memperoleh | jarang dipakai sehari-hari; lebih sering: conseguir; obtener dipakai di tulisan resmi
 alcanzar | v | mencapai; menjangkau
 aprovechar | v | memanfaatkan
 enfrentarse | v | menghadapi
@@ -442,7 +442,7 @@ arriesgarse | v | mengambil risiko
 atreverse | v | berani
 convencer | v | meyakinkan
 insistir | v | bersikeras; mendesak
-advertir | v | memperingatkan
+advertir | v | memperingatkan | jarang dipakai sehari-hari; lebih sering: avisar; advertir bernuansa resmi
 admitir | v | mengakui; menerima
 confesar | v | mengaku
 justificar | v | membenarkan; menjustifikasi
@@ -464,6 +464,6 @@ sustituir | v | menggantikan
 transformar | v | mengubah
 evolucionar | v | berevolusi; berkembang
 ampliar | v | memperluas
-realizar | v | melaksanakan; mewujudkan
+realizar | v | melaksanakan; mewujudkan | jarang dipakai sehari-hari; lebih sering: hacer; realizar dipakai di tulisan resmi atau berita
 cometer | v | melakukan (kesalahan atau kejahatan)
 `;
