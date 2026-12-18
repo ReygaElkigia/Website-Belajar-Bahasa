@@ -232,7 +232,7 @@ Si nous ___ le temps, nous t'aiderions. | avions | aurions / avons | Kalau kami 
     "Pronoms relatifs composés: dont, lequel, auquel": `
 C'est le film ___ tout le monde parle. | dont | que / qui | Itulah film yang dibicarakan semua orang. | Parler de: dont menggantikan de + kata benda.
 Voici l'entreprise pour ___ je travaille. | laquelle | lequel / dont | Inilah perusahaan tempat saya bekerja. | Setelah preposisi pour dipakai lequel; entreprise feminin, jadi laquelle.
-Le collègue ___ j'ai envoyé le dossier n'a pas répondu. | auquel | à lequel / que | Rekan kerja yang saya kirimi berkas itu belum membalas. | Envoyer à: à + lequel melebur menjadi auquel.
+Le message ___ je n'ai pas encore répondu vient de mon patron. | auquel | à lequel / que | Pesan yang belum saya balas itu dari bos saya. | Répondre à: à + lequel melebur menjadi auquel. Untuk orang, penutur lebih sering memakai à qui.
 Ce sont des vacances ___ je me souviens encore. | dont | que / auxquelles | Itu liburan yang masih saya ingat. | Se souvenir de: de + kata benda digantikan oleh dont.
 ? | La conférence à laquelle j'ai assisté était passionnante. | La conférence à lequel j'ai assisté était passionnante. / La conférence que j'ai assisté était passionnante. | Konferensi yang saya hadiri sangat menarik. | Assister à + kata benda feminin menjadi à laquelle.
 ? | J'ai perdu le stylo avec lequel j'écris. | J'ai perdu le stylo avec laquelle j'écris. / J'ai perdu le stylo avec que j'écris. | Saya kehilangan pulpen yang biasa saya pakai menulis. | Setelah preposisi dipakai lequel, bukan que; stylo maskulin, jadi bukan laquelle.`,

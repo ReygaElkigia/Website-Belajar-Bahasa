@@ -259,7 +259,7 @@ ___ราคาน้ำมันสูงขึ้น ค่าขนส่ง�
 ? | เขาเดินเข้ามาในห้อง {khao doen khao ma nai hong} | เขาเดินมาเข้าในห้อง {khao doen ma khao nai hong} / เขาเข้าเดินมาในห้อง {khao khao doen ma nai hong} | Dia berjalan masuk ke ruangan, ke arah pembicara. | Urutannya cara (เดิน), arah (เข้า), lalu มา yang berarti mendekati pembicara. | khao doen khao ma nai hong.
 ? | ฉันจะไปซื้อกาแฟมาให้ {chan cha pai sue kafae ma hai} | ฉันจะซื้อไปกาแฟมาให้ {chan cha sue pai kafae ma hai} / ฉันจะไปซื้อมาให้กาแฟ {chan cha pai sue ma hai kafae} | Saya akan pergi membelikan kopi untukmu. | Kata kerja dirangkai tanpa penghubung: ไป + ซื้อ + objek + มา + ให้. | chan cha pai sue kafae ma hai.
 ภาษาไทยของคุณเก่ง___เยอะ | ขึ้น {khuen} | ลง {long} / ไป {pai} | Bahasa Thai-mu sudah jauh lebih bagus. | Kemajuan atau peningkatan memakai sifat + ขึ้น. | phasa thai khong khun keng khuen yoe.
-ช่วยเปิดเสียงให้เบา___หน่อย | ลง {long} | ขึ้น {khuen} / มา {ma} | Tolong kecilkan suaranya sedikit. | Volume yang mengecil memakai เบาลง; ขึ้น dipakai untuk yang bertambah, seperti ดังขึ้น. | chuai poet siang hai bao long noi.`,
+ช่วยเบาเสียง___หน่อย | ลง {long} | ขึ้น {khuen} / มา {ma} | Tolong kecilkan suaranya sedikit. | Volume yang mengecil memakai ลง (เบาเสียงลง); ขึ้น dipakai untuk yang bertambah, seperti ดังขึ้น. | chuai bao siang long noi.`,
 
     "Partikel penahan dan penekanan: ก็, เลย, จึง": `
 เนื่องจากสินค้าหมด ร้าน___ปิดเร็ว | จึง {chueng} | ดังนั้น {dangnan} / เพราะ {phro} | Karena barang habis, toko tutup lebih awal. | Dalam gaya resmi, จึง menandai akibat dan diletakkan setelah subjek. | nueang chak sinkha mot, ran chueng pit reo.

@@ -115,7 +115,7 @@ const data: DrillFile = {
 राम ___ खाना खाया। | ने {ne} | को {ko} / से {se} | Ram sudah makan. | Kata kerja transitif dalam bentuk lampau membuat subjeknya diberi ने. | Rām ne khānā khāyā.
 मेरे दोस्त कल ___। | आए {āe} | आया {āyā} / आई {āī} | Teman-teman saya datang kemarin. | आना intransitif, jadi mengikuti subjek jamak maskulin: akhiran -e. | mere dost kal āe.
 ? | मैंने चाय पी। {maiṃne chāy pī.} | मैं चाय पी। {maiṃ chāy pī.} / मैंने चाय पिया। {maiṃne chāy piyā.} | Saya minum teh. | पीना transitif: subjek memakai ने, dan kata kerja ikut चाय yang feminin. | maiṃne chāy pī.
-? | लड़की ने पत्र लिखा। {laṛkī ne patra likhā.} | लड़की ने पत्र लिखी। {laṛkī ne patra likhī.} / लड़की पत्र लिखी। {laṛkī patra likhī.} | Anak perempuan itu menulis surat. | Dengan ने, kata kerja mengikuti objek पत्र (maskulin), bukan subjek perempuan. | laṛkī ne patra likhā.`,
+? | लड़की ने ख़त लिखा। {laṛkī ne khat likhā.} | लड़की ने ख़त लिखी। {laṛkī ne khat likhī.} / लड़की ख़त लिखी। {laṛkī khat likhī.} | Anak perempuan itu menulis surat. | Dengan ने, kata kerja mengikuti objek ख़त (maskulin), bukan subjek perempuan. | laṛkī ne khat likhā.`,
 
     "Kebiasaan dan latar masa lalu: करता था, कर रहा था": `
 बचपन में राहुल हर गर्मी में नानी के घर ___ था। | जाता {jātā} | जाती {jātī} / गया {gayā} | Waktu kecil, Rahul pergi ke rumah nenek setiap musim panas. | Kebiasaan di masa lalu: batang kata + -tā + था; Rahul laki-laki, jadi जाता. | bachpan meṃ Rāhul har garmī meṃ nānī ke ghar jātā thā.
@@ -257,7 +257,7 @@ ___ कैसी हैं, दादी जी? | आप {āp} | तुम {tum
 यह अनिल ___ बहन है। | की {kī} | का {kā} / के {ke} | Ini saudara perempuan Anil. | Gender pemilik tidak berpengaruh; बहन feminin, jadi की. | yah Anil kī bahan hai.
 मेरी दोस्त ___ भाई डॉक्टर है। | का {kā} | की {kī} / के {ke} | Saudara laki-laki teman (perempuan) saya seorang dokter. | भाई maskulin tunggal, jadi का, walaupun pemiliknya perempuan. | merī dost kā bhāī ḍôkṭar hai.
 ये ___ बच्चे हैं। | मेरे {mere} | मेरा {merā} / मेरी {merī} | Ini anak-anak saya. | बच्चे maskulin jamak, jadi bentuknya मेरे. | ye mere bachche haiṃ.
-___ पत्नी अध्यापिका है। | उसकी {uskī} | उसका {uskā} / उसके {uske} | Istrinya seorang guru. | पत्नी feminin, jadi bentuk miliknya उसकी. | uskī patnī adhyāpikā hai.
+___ पत्नी टीचर है। | उसकी {uskī} | उसका {uskā} / उसके {uske} | Istrinya seorang guru. | पत्नी feminin, jadi bentuk miliknya उसकी. | uskī patnī ṭīchar hai.
 ? | यह मेरे पिता का कमरा है। {yah mere pitā kā kamrā hai.} | यह मेरा पिता का कमरा है। {yah merā pitā kā kamrā hai.} / यह कमरा का मेरे पिता है। {yah kamrā kā mere pitā hai.} | Ini kamar ayah saya. | Pemilik ditaruh di depan; sebelum का, मेरा berubah menjadi मेरे. | yah mere pitā kā kamrā hai.
 ? | मेरी माँ की गाड़ी लाल है। {merī māṃ kī gāṛī lāl hai.} | मेरी माँ का गाड़ी लाल है। {merī māṃ kā gāṛī lāl hai.} / गाड़ी की मेरी माँ लाल है। {gāṛī kī merī māṃ lāl hai.} | Mobil ibu saya berwarna merah. | गाड़ी feminin, jadi की; pemilik (मेरी माँ) diletakkan sebelum bendanya. | merī māṃ kī gāṛī lāl hai.`,
 
