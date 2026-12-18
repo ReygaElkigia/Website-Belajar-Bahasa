@@ -17,20 +17,20 @@ export default defineLanguage({
     "Bahasa ketiga terbesar di dunia. Sebagai penutur bahasa Indonesia, kamu punya keuntungan tersembunyi: kata seperti bhāshā (bahasa), guru, desh (desa, negeri), dan pustak (pustaka) berasal dari akar Sanskerta yang sama.",
   vocab: `
 halo | नमस्ते | namaste
-pagi | सुप्रभात | suprabhāt | sehari-hari cukup नमस्ते
-malam | शुभ संध्या | shubh sandhyā | sehari-hari cukup नमस्ते
+pagi | सुप्रभात | suprabhāt | jarang dipakai sehari-hari; lebih sering: नमस्ते (namaste) atau गुड मॉर्निंग (guḍ môrniṅg)
+malam | शुभ संध्या | shubh sandhyā | jarang dipakai sehari-hari; lebih sering: नमस्ते (namaste)
 terimakasih | धन्यवाद | dhanyavād | sehari-hari: शुक्रिया (shukriyā)
 samasama | कोई बात नहीं | koī bāt nahīṃ | arti harfiah: tidak masalah
 maaf | माफ़ कीजिए | māf kījiye
 permisi | सुनिए | suniye | untuk menarik perhatian
 ya | हाँ | hāṃ
 tidak | नहीं | nahīṃ
-dadah | अलविदा | alvidā | sehari-hari: फिर मिलेंगे (phir milenge)
+dadah | अलविदा | alvidā | jarang dipakai sehari-hari; lebih sering: फिर मिलेंगे (phir mileṅge); अलविदा terasa seperti perpisahan lama
 saya | मैं | maiṃ
 kamu | आप | āp | akrab: तुम (tum)
 nama | नाम | nām
 teman | दोस्त | dost
-guru | अध्यापक | adhyāpak | juga गुरु (guru) untuk guru spiritual
+guru | टीचर | ṭīchar | baku: शिक्षक (shikṣak); juga गुरु (guru) untuk guru spiritual
 pelajar | छात्र | chhātra
 negara | देश | desh
 bahasa | भाषा | bhāshā
@@ -48,7 +48,7 @@ sembilan | नौ | nau
 sepuluh | दस | das
 keluarga | परिवार | parivār
 ayah | पिता | pitā | akrab: पापा (pāpā)
-ibu | माता | mātā | akrab: माँ (māṃ)
+ibu | माँ | māṃ | resmi: माता (mātā); akrab: मम्मी (mammī)
 anak | बच्चा | bachchā
 saudaralk | भाई | bhāī
 saudarapr | बहन | bahan
@@ -84,7 +84,7 @@ dekat | पास | pās
 jauh | दूर | dūr
 stasiun | स्टेशन | sṭeshan
 rumah | घर | ghar
-toilet | शौचालय | shauchālay | sehari-hari: टॉयलेट
+toilet | टॉयलेट | ṭôyleṭ | papan tanda/resmi: शौचालय (shauchālay)
 hotel | होटल | hoṭal
 berapa | कितना | kitnā
 harga | दाम | dām
@@ -95,7 +95,7 @@ membeli | ख़रीदना | kharīdnā
 toko | दुकान | dukān
 ini | यह | yah
 itu | वह | vah
-membayar | भुगतान करना | bhugtān karnā
+membayar | पैसे देना | paise denā | resmi: भुगतान करना (bhugtān karnā); juga: पेमेंट करना (pemeṇṭ karnā)
 mobil | गाड़ी | gāṛī | juga कार (kār)
 bus | बस | bas
 kereta | रेलगाड़ी | relgāṛī | juga ट्रेन (ṭren)
@@ -104,7 +104,7 @@ sepeda | साइकिल | sāikil
 tiket | टिकट | ṭikaṭ
 jalan | सड़क | saṛak
 bandara | हवाई अड्डा | havāī aḍḍā
-berangkat | रवाना होना | ravānā honā
+berangkat | निकलना | nikalnā | resmi/berita: रवाना होना (ravānā honā)
 tiba | पहुँचना | pahuṃchnā
 kepala | सिर | sir
 mata | आँख | āṃkh
@@ -125,7 +125,7 @@ angin | हवा | havā
 laut | समुद्र | samudra
 gunung | पहाड़ | pahāṛ
 sungai | नदी | nadī
-musim | ऋतु | ṛtu | sehari-hari: मौसम
+musim | ऋतु | ṛtu | jarang dipakai sehari-hari; lebih sering: मौसम (mausam)
 bekerja | काम करना | kām karnā
 belajar | सीखना | sīkhnā | belajar di sekolah: पढ़ाई करना
 membaca | पढ़ना | paṛhnā
@@ -144,14 +144,14 @@ memasak | खाना बनाना | khānā banānā
 bernyanyi | गाना | gānā | juga berarti 'lagu'
 menonton | देखना | dekhnā
 bermain | खेलना | khelnā
-akhirpekan | सप्ताहांत | saptāhānt | sehari-hari: वीकेंड
+akhirpekan | वीकेंड | vīkeṇḍ | resmi: सप्ताहांत (saptāhānt)
 suka | पसंद करना | pasand karnā | मुझे … पसंद है = Saya suka …
 paspor | पासपोर्ट | pāsporṭ
 koper | सूटकेस | sūṭkes
-pantai | समुद्र तट | samudra taṭ | sehari-hari: बीच
+pantai | समुद्र तट | samudra taṭ | jarang dipakai sehari-hari; lebih sering: बीच (bīch)
 peta | नक़्शा | naqshā
 pemesanan | बुकिंग | buking | formal: आरक्षण (ārakṣaṇ)
-turis | पर्यटक | paryaṭak
+turis | टूरिस्ट | ṭūrisṭ | resmi/berita: पर्यटक (paryaṭak)
 oleholeh | सुवेनियर | suveniyar
 pemandangan | नज़ारा | nazārā | juga दृश्य
 pengalaman | अनुभव | anubhav
@@ -163,7 +163,7 @@ takut | डर | ḍar | मुझे डर लगता है = Saya takut.
 lelah | थका हुआ | thakā huā | perempuan: थकी हुई
 khawatir | चिंतित | chintit | मुझे चिंता है = Saya khawatir.
 menarik | दिलचस्प | dilchasp
-membosankan | उबाऊ | ubāū
+membosankan | बोरिंग | boriṅg | baku: उबाऊ (ubāū)
 setuju | सहमत होना | sahmat honā
 pendapat | राय | rāy
 dulu | पहले | pahle
@@ -177,13 +177,13 @@ belum | अभी तक नहीं | abhī tak nahīṃ
 mulai | शुरू करना | shurū karnā
 selesai | ख़त्म करना | khatm karnā | juga पूरा करना
 # ---------- B2: karier
-wawancara | साक्षात्कार | sākṣātkār | santai: इंटरव्यू
+wawancara | इंटरव्यू | inṭarvyū | resmi: साक्षात्कार (sākṣātkār)
 gaji | वेतन | vetan | santai: तनख़्वाह
 rapat | बैठक | baiṭhak | santai: मीटिंग
 tenggat | समय सीमा | samay sīmā | santai: डेडलाइन
 rekankerja | सहकर्मी | sahkarmī
 tanggungjawab | ज़िम्मेदारी | zimmedārī
-kontrak | अनुबंध | anubandh | santai: कॉन्ट्रैक्ट
+kontrak | कॉन्ट्रैक्ट | kônṭraikṭ | resmi: अनुबंध (anubandh)
 pengalamankerja | कार्य अनुभव | kārya anubhav
 melamar | आवेदन करना | āvedan karnā
 mengundurkan | इस्तीफ़ा देना | istīfā denā
@@ -191,7 +191,7 @@ mengundurkan | इस्तीफ़ा देना | istīfā denā
 berita | समाचार | samāchār | santai: ख़बर
 internet | इंटरनेट | inṭarneṭ
 data | डेटा | ḍeṭā | baku: आँकड़े
-privasi | निजता | nijtā
+privasi | प्राइवेसी | prāivesī | resmi: निजता (nijtā)
 aplikasi | ऐप | aip
 iklan | विज्ञापन | vijñāpan
 sumber | स्रोत | srot
@@ -206,7 +206,7 @@ sampah | कचरा | kachrā
 penduduk | जनसंख्या | jansaṅkhyā
 kebijakan | नीति | nīti
 sukarelawan | स्वयंसेवक | svayaṃsevak
-daurulang | पुनर्चक्रण करना | punarchakraṇ karnā | santai: रीसायकल करना
+daurulang | रीसायकल करना | rīsāikal karnā | resmi: पुनर्चक्रण करना (punarchakraṇ karnā)
 menghemat | बचाना | bachānā
 melindungi | रक्षा करना | rakṣā karnā
 # ---------- B2: diskusi
@@ -223,7 +223,7 @@ membuktikan | साबित करना | sābit karnā | baku: सिद्�
 # ---------- C1: ekonomi
 pasar | बाज़ार | bāzār
 investasi | निवेश | nivesh
-inflasi | मुद्रास्फीति | mudrāsphīti | santai: महँगाई
+inflasi | मुद्रास्फीति | mudrāsphīti | jarang dipakai sehari-hari; lebih sering: महँगाई (mahaṃgāī)
 pertumbuhan | वृद्धि | vṛddhi
 krisis | संकट | saṅkaṭ
 keuntungan | लाभ | lābh | santai: मुनाफ़ा
@@ -247,7 +247,7 @@ pemerintah | सरकार | sarkār
 pemilu | चुनाव | chunāv
 undangundang | क़ानून | qānūn
 ham | मानवाधिकार | mānavādhikār
-pengadilan | न्यायालय | nyāyālay | santai: अदालत
+pengadilan | न्यायालय | nyāyālay | jarang dipakai sehari-hari; lebih sering: अदालत (adālat)
 demokrasi | लोकतंत्र | loktantra
 kebebasan | स्वतंत्रता | svatantratā | juga: आज़ादी
 korupsi | भ्रष्टाचार | bhraṣṭāchār
@@ -302,7 +302,7 @@ peribahasa | कहावत | kahāvat
 kiasan | लाक्षणिक प्रयोग | lākṣaṇik prayog | मुहावरा (muhāvrā) = idiom
 perumpamaan | उपमा | upmā | metafora: रूपक
 sindiran | व्यंग्य | vyaṅgya | juga: ताना
-pepatah | सूक्ति | sūkti
+pepatah | सूक्ति | sūkti | jarang dipakai sehari-hari; lebih sering: कहावत (kahāvat)
 majas | अलंकार | alaṅkār
 amanat | सीख | sīkh | juga: नैतिक शिक्षा
 harfiah | शाब्दिक | shābdik
@@ -315,7 +315,7 @@ resep | नुस्ख़ा | nuskhā | santai: पर्ची
 operasi | ऑपरेशन | ôpareshan | baku: शल्य चिकित्सा
 pasien | मरीज़ | marīz | baku: रोगी
 perawat | नर्स | nars
-daruratmedis | आपातकाल | āpātkāl | UGD: इमरजेंसी
+daruratmedis | आपातकाल | āpātkāl | jarang dipakai sehari-hari; lebih sering: इमरजेंसी (imarjensī); UGD juga disebut इमरजेंसी
 alergi | एलर्जी | elarjī | alergi terhadap = ...से एलर्जी
 vaksin | टीका | ṭīkā | juga: वैक्सीन
 pemulihan | स्वास्थ्य लाभ | svāsthya lābh | santai: ठीक होना
@@ -337,7 +337,7 @@ keluhan | शिकायत | shikāyat
 rencanaperjalanan | यात्रा कार्यक्रम | yātrā kāryakram
 pemanduwisata | टूर गाइड | ṭūr gāiḍ | baku: पर्यटक गाइड
 paketwisata | टूर पैकेज | ṭūr paikej
-pembatalan | रद्दीकरण | raddīkaraṇ | santai: कैंसल
+pembatalan | रद्दीकरण | raddīkaraṇ | jarang dipakai sehari-hari; lebih sering: कैंसल (kainsal); membatalkan: रद्द करना (radd karnā)
 kamarkosong | ख़ाली कमरा | khālī kamrā
 pelanggan | ग्राहक | grāhak
 produk | उत्पाद | utpād | santai: प्रोडक्ट
@@ -347,7 +347,7 @@ promosi | प्रचार | prachār
 faktur | बिल | bil | resmi: चालान
 pengiriman | डिलीवरी | ḍilīvarī
 sasaran | लक्ष्य | lakṣya
-presentasi | प्रस्तुति | prastuti | santai: प्रेज़ेंटेशन
+presentasi | प्रस्तुति | prastuti | jarang dipakai sehari-hari; lebih sering: प्रेज़ेंटेशन (prezeṇṭeshan)
 pangsapasar | बाज़ार हिस्सेदारी | bāzār hissedārī
 # Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
 siang | नमस्ते | namaste
@@ -356,9 +356,9 @@ tolong | कृपया | kripyā
 selamat | बधाई हो | badhāī ho
 baik | अच्छा | achchhā
 oke | ठीक है | ṭhīk hai
-tuan | श्रीमान | shrīmān
-nyonya | महोदया | mahodyā
-selamattidur | शुभ रात्रि | shubh rātri
+tuan | श्रीमान | shrīmān | jarang dipakai sehari-hari; lebih sering: सर (sar) atau nama + जी (jī)
+nyonya | महोदया | mahodyā | jarang dipakai sehari-hari; lebih sering: मैडम (maiḍam) atau nama + जी (jī)
+selamattidur | शुभ रात्रि | shubh rātri | jarang dipakai sehari-hari; lebih sering: गुड नाइट (guḍ nāiṭ)
 sampaijumpa | फिर मिलेंगे | phir mileṅge
 ulangtahun | जन्मदिन की शुभकामनाएँ | janmadin kī shubhkāmnāeṃ
 dia | वह | vah
@@ -372,15 +372,15 @@ tinggal | रहना | rahnā
 umur | उम्र | umra
 pekerjaan | नौकरी | naukrī
 orang | व्यक्ति | vyakti
-lakilaki | पुरुष | puruṣ
+lakilaki | आदमी | ādmī | resmi/papan tanda: पुरुष (puruṣ)
 perempuan | महिला | mahilā
 telepon | फ़ोन | fon
 alamat | पता | patā
 kota | शहर | shahar
 mengerti | समझना | samajhnā
 tahu | जानना | jānnā
-menikah | विवाहित | vivāhit
-lajang | अविवाहित | avivāhit
+menikah | शादीशुदा | shādīshudā | resmi/formulir: विवाहित (vivāhit)
+lajang | कुँवारा | kuṃvārā | perempuan: कुँवारी (kuṃvārī); resmi/formulir: अविवाहित (avivāhit)
 nol | शून्य | shūnya
 sebelas | ग्यारह | gyārah
 duabelas | बारह | bārah
@@ -402,7 +402,7 @@ nomor | नंबर | nambar
 menghitung | गिनना | ginnā
 semua | सब | sab
 orangtua | माता-पिता | mātā-pitā
-bayi | शिशु | shishu
+bayi | शिशु | shishu | jarang dipakai sehari-hari; lebih sering: बच्चा (bachchā) atau बेबी (bebī)
 putra | बेटा | beṭā
 putri | बेटी | beṭī
 cucu | पोता | potā
@@ -413,17 +413,17 @@ keponakanlk | भतीजा | bhatījā
 keponakanpr | भतीजी | bhatījī
 kucing | बिल्ली | billī
 anjing | कुत्ता | kuttā
-tinggi | ऊँचा | ūṃchā
+tinggi | लंबा | lambā | untuk bangunan/gunung: ऊँचा (ūṃchā)
 pendek | नाटा | nāṭā
-muda | युवा | yuvā
+muda | जवान | javān | resmi: युवा (yuvā)
 tua | बूढ़ा | būṛhā
 cantik | सुंदर | sundar
 tampan | ख़ूबसूरत | khūbsūrat
 mencintai | प्यार करना | pyār karnā
-pernikahan | विवाह | vivāh
+pernikahan | शादी | shādī | resmi: विवाह (vivāh)
 sarapan | नाश्ता | nāshtā
-makansiang | दोपहर का भोजन | dopahar kā bhojan
-makanmalam | रात का भोजन | rāt kā bhojan
+makansiang | दोपहर का खाना | dopahar kā khānā | resmi: दोपहर का भोजन (dopahar kā bhojan)
+makanmalam | रात का खाना | rāt kā khānā | resmi: रात का भोजन (rāt kā bhojan)
 daging | गोश्त | gosht
 sayur | सब्ज़ी | sabzī
 buah | फल | phal
@@ -476,20 +476,20 @@ jembatan | पुल | pul
 taman | पार्क | pārk
 pasarw | बाज़ार | bāzār
 bank | बैंक | baiṅk
-kantorpos | डाकघर | ḍākghar
-museum | संग्रहालय | saṅgrahālay
+kantorpos | पोस्ट ऑफ़िस | posṭ ôfis | resmi: डाकघर (ḍākghar)
+museum | म्यूज़ियम | myūziyam | resmi: संग्रहालय (saṅgrahālay)
 belok | मुड़ना | muṛnā
 menyeberang | पार करना | pār karnā
 pintu | दरवाज़ा | darvāzā
 kamar | कमरा | kamrā
 lantai | मंज़िल | manzil
 baju | कपड़े | kapṛe
-celana | पतलून | patlūn
+celana | पैंट | paiṇṭ | kuno/resmi: पतलून (patlūn)
 kemeja | क़मीज़ | qamīz
 sepatu | जूता | jūtā
 tas | बैग | baig
 topi | टोपी | ṭopī
-ukuran | आकार | ākār
+ukuran | साइज़ | sāiz | baku: आकार (ākār)
 warna | रंग | raṅg
 merah | लाल | lāl
 biru | नीला | nīlā
@@ -511,12 +511,12 @@ motor | मोटरसाइकिल | moṭarsāikil
 taksi | टैक्सी | ṭaiksī
 halte | बस स्टॉप | bas sṭop
 pelabuhan | बंदरगाह | bandargāh
-jadwal | समय-सारणी | samay-sāraṇī
+jadwal | टाइम टेबल | ṭāim ṭebal | resmi: समय-सारणी (samay-sāraṇī)
 kursi | सीट | sīṭ
-sopir | चालक | chālak
-lalulintas | यातायात | yātāyāt
-kemacetan | चक्काजाम | chakkājām
-menunggu | प्रतीक्षा करना | pratīkṣā karnā
+sopir | ड्राइवर | ḍrāivar | resmi: चालक (chālak)
+lalulintas | ट्रैफ़िक | ṭraifik | resmi: यातायात (yātāyāt)
+kemacetan | ट्रैफ़िक जाम | ṭraifik jām | singkat: जाम (jām); चक्का जाम = blokade jalan saat demo
+menunggu | इंतज़ार करना | intazār karnā | resmi: प्रतीक्षा करना (pratīkṣā karnā)
 cepat | तेज़ | tez
 lambat | धीमा | dhīmā
 bensin | पेट्रोल | peṭrol
@@ -536,16 +536,16 @@ darah | ख़ून | khūn
 batuk | खांसी | khānsī
 pilek | ज़ुकाम | zukām
 luka | घाव | ghāv
-apotek | दवाख़ाना | davākhānā
+apotek | दवा की दुकान | davā kī dukān | juga: मेडिकल स्टोर (meḍikal sṭor)
 sehat | स्वस्थ | svasth
 istirahat | आराम करना | ārām karnā
 salju | बर्फ़ | barf
 awan | बादल | bādal
-langit | आकाश | ākāsh
+langit | आसमान | āsmān | baku/puitis: आकाश (ākāsh)
 badai | आंधी | āndhī
 petir | बिजली | bijlī
 hangat | गरम | garam
-sejuk | शीतल | shītal
+sejuk | शीतल | shītal | jarang dipakai sehari-hari; lebih sering: ठंडा (ṭhaṃḍā); cuaca sejuk: सुहाना मौसम (suhānā mausam)
 basah | गीला | gīlā
 kering | सूखा | sūkhā
 bintang | तारा | tārā
@@ -559,7 +559,7 @@ batu | पत्थर | patthar
 musimpanas | गर्मी | garmī
 musimdingin | सर्दी | sardī
 bangun | जागना | jāgnā
-mandi | स्नान करना | snān karnā
+mandi | नहाना | nahānā | resmi: स्नान करना (snān karnā)
 mencuci | धोना | dhonā
 membersihkan | साफ़ करना | sāf karnā
 membuka | खोलना | kholnā
@@ -589,7 +589,7 @@ sepakbola | फ़ुटबॉल | fuṭbol
 catur | शतरंज | shatrañj
 gitar | गिटार | giṭār
 piano | पियानो | piyāno
-perpustakaan | पुस्तकालय | pustakālay
+perpustakaan | लाइब्रेरी | lāibrerī | resmi: पुस्तकालय (pustakālay)
 konser | कॉन्सर्ट | konsarṭ
 bioskop | सिनेमा | sinemā
 memancing | मछली पकड़ना | machhlī pakaṛnā
@@ -600,13 +600,13 @@ liburan | छुट्टी | chhuṭṭī
 visa | वीज़ा | vīzā
 bagasi | सामान | sāmān
 penerbangan | उड़ान | uṛān
-tujuan | गंतव्य | gantavya
+tujuan | गंतव्य | gantavya | jarang dipakai sehari-hari; lebih sering: मंज़िल (manzil); गंतव्य dipakai di tiket dan pengumuman
 perjalananw | यात्रा | yātrā
 matauang | मुद्रा | mudrā
 menukar | पैसे बदलना | paise badalnā
 berkemas | सामान बाँधना | sāmān bāṃdhnā
-kedatangan | आगमन | āgman
-keberangkatan | प्रस्थान | prasthān
+kedatangan | आगमन | āgman | jarang dipakai sehari-hari; lebih sering: अराइवल (arāival); आगमन dipakai di papan bandara/stasiun
+keberangkatan | प्रस्थान | prasthān | jarang dipakai sehari-hari; lebih sering: डिपार्चर (ḍipārchar); प्रस्थान dipakai di papan bandara/stasiun
 perbatasan | सीमा | sīmā
 beacukai | सीमा शुल्क | sīmā shulk
 asing | विदेशी | videshī
@@ -617,18 +617,18 @@ budayaw | संस्कृति | sanskriti
 kecewa | निराश | nirāsh
 bangga | गर्वित | garvit
 malu | शर्मिंदा | sharmindā
-terkejut | चकित | chakit
-bingung | भ्रमित | bhramit
+terkejut | हैरान | hairān | baku: चकित (chakit)
+bingung | उलझन में | uljhan meṃ | santai: कन्फ़्यूज़ (kanfyūz); baku: भ्रमित (bhramit)
 gugup | घबराया हुआ | ghabrāyā huā
 tenang | शांत | shānt
 kesepian | अकेला | akelā
-cemburu | ईर्ष्यालु | īrṣyālu
+cemburu | जलन होना | jalan honā | मुझे जलन होती है = saya cemburu; baku: ईर्ष्यालु (īrṣyālu)
 bosan | ऊबा हुआ | ūbā huā
 puas | संतुष्ट | santuṣṭ
 bersyukur | आभारी | ābhārī
 cinta | प्यार | pyār
-benci | घृणा करना | ghriṇā karnā
-harapan | आशा | āshā
+benci | नफ़रत करना | nafrat karnā | baku: घृणा करना (ghriṇā karnā)
+harapan | उम्मीद | ummīd | baku: आशा (āshā)
 perasaanw | भावना | bhāvnā
 percaya | विश्वास करना | vishvās karnā
 berpikir | सोचना | sochnā
@@ -638,7 +638,7 @@ kisah | कहानी | kahānī
 sebelum | ... से पहले | ... se pahle
 sesudah | ... के बाद | ... ke bād
 segera | जल्द ही | jald hī
-akhirnya | अंततः | antataḥ
+akhirnya | आख़िरकार | ākhirkār | baku: अंततः (antataḥ)
 tibatiba | अचानक | achānak
 masakecil | बचपन | bachpan
 kenangan | याद | yād
@@ -649,27 +649,27 @@ lupa | भूलना | bhūlnā
 berubah | बदलना | badalnā
 tumbuh | बढ़ना | baṛhnā
 pindah | घर बदलना | ghar badalnā
-lulus | स्नातक होना | snātak honā
+lulus | पास होना | pās honā | lulus kuliah: ग्रेजुएशन करना (grejueshan karnā); baku: स्नातक होना
 mencoba | कोशिश करना | koshish karnā
-memutuskan | निर्णय करना | nirṇay karnā
-kesempatan | अवसर | avsar
-keputusan | निर्णय | nirṇay
+memutuskan | फ़ैसला करना | faislā karnā | baku: निर्णय करना (nirṇay karnā)
+kesempatan | मौक़ा | mauqā | baku: अवसर (avsar)
+keputusan | निर्णय | nirṇay | jarang dipakai sehari-hari; lebih sering: फ़ैसला (faislā)
 sejarah | इतिहास | itihās
 # B2–C2 tambahan
 # ---------- karier
-atasan | वरिष्ठ अधिकारी | variṣṭh adhikārī | santai: बॉस
+atasan | बॉस | bôs | resmi: वरिष्ठ अधिकारी (variṣṭh adhikārī)
 karyawan | कर्मचारी | karmachārī
 perusahaan | कंपनी | kampanī
-lowongan | रिक्ति | rikti | santai: वैकेंसी
-cuti | अवकाश | avkāsh | santai: छुट्टी
-kenaikanjabatan | पदोन्नति | padonnati | santai: प्रमोशन
+lowongan | वैकेंसी | vaikensī | resmi: रिक्ति (rikti)
+cuti | अवकाश | avkāsh | jarang dipakai sehari-hari; lebih sering: छुट्टी (chhuṭṭī)
+kenaikanjabatan | प्रमोशन | pramoshan | resmi: पदोन्नति (padonnati)
 lembur | ओवरटाइम | ovarṭāim
 keterampilan | कौशल | kaushal
-mempekerjakan | नियुक्त करना | niyukt karnā | santai: नौकरी पर रखना
-memecat | बर्ख़ास्त करना | barkhāst karnā | santai: नौकरी से निकालना
+mempekerjakan | नौकरी पर रखना | naukrī par rakhnā | resmi: नियुक्त करना (niyukt karnā)
+memecat | नौकरी से निकालना | naukrī se nikālnā | resmi: बर्ख़ास्त करना (barkhāst karnā)
 # ---------- media
 wartawan | पत्रकार | patrakār
-suratkabar | समाचार पत्र | samāchār patra | santai: अख़बार
+suratkabar | अख़बार | akhbār | resmi: समाचार पत्र (samāchār patra)
 mediasosial | सोशल मीडिया | soshal mīḍiyā
 situsweb | वेबसाइट | vebsāiṭ
 hoaks | फ़र्ज़ी ख़बर | farzī khabar | kabar burung: अफ़वाह
@@ -677,9 +677,9 @@ pengikut | फ़ॉलोअर | fôloar | baku: अनुयायी
 algoritma | एल्गोरिदम | elgoridam
 siaran | प्रसारण | prasāraṇ | siaran langsung: सीधा प्रसारण
 mengunggah | अपलोड करना | aploḍ karnā
-berlangganan | सदस्यता लेना | sadasyatā lenā | santai: सब्सक्राइब करना
+berlangganan | सब्सक्राइब करना | sabskrāib karnā | resmi: सदस्यता लेना (sadasyatā lenā)
 # ---------- lingkungan
-pemanasanglobal | वैश्विक तापमान वृद्धि | vaishvik tāpmān vṛddhi | santai: ग्लोबल वार्मिंग
+pemanasanglobal | ग्लोबल वार्मिंग | global vārmiṅg | resmi: वैश्विक तापमान वृद्धि (vaishvik tāpmān vṛddhi)
 emisi | कार्बन उत्सर्जन | kārban utsarjan
 kekeringan | सूखा | sūkhā
 penggundulanhutan | वनों की कटाई | vanoṃ kī kaṭāī
@@ -702,7 +702,7 @@ berdebat | बहस करना | bahas karnā | baku: वाद-विवा�
 meyakinkan | राज़ी करना | rāzī karnā | juga: मनाना
 # ---------- ekonomi
 utang | क़र्ज़ | qarz
-pinjaman | ऋण | ṛṇ | santai: लोन
+pinjaman | ऋण | ṛṇ | jarang dipakai sehari-hari; lebih sering: लोन (lon)
 sukubunga | ब्याज दर | byāj dar
 saham | शेयर | sheyar | pasar saham: शेयर बाज़ार
 pengangguran | बेरोज़गारी | berozgārī
@@ -723,7 +723,7 @@ penemuan | खोज | khoj | penemuan alat: आविष्कार
 mengamati | अवलोकन करना | avlokan karnā
 mengukur | मापना | māpnā
 # ---------- hukum
-hakim | न्यायाधीश | nyāyādhīsh | santai: जज
+hakim | न्यायाधीश | nyāyādhīsh | jarang dipakai sehari-hari; lebih sering: जज (jaj)
 pengacara | वकील | vakīl | baku: अधिवक्ता
 parlemen | संसद | saṃsad
 menteri | मंत्री | mantrī
@@ -747,9 +747,9 @@ menciptakan | रचना करना | rachnā karnā | juga: सृजन �
 # ---------- medis
 dokterspesialis | विशेषज्ञ डॉक्टर | visheṣajña ḍôkṭar
 infeksi | संक्रमण | saṅkramaṇ | santai: इन्फ़ेक्शन
-tekanandarah | रक्तचाप | raktachāp | santai: ब्लड प्रेशर
+tekanandarah | रक्तचाप | raktachāp | jarang dipakai sehari-hari; lebih sering: ब्लड प्रेशर (blaḍ preshar)
 suntikan | इंजेक्शन | injekshan
-efeksamping | दुष्प्रभाव | duṣprabhāv | santai: साइड इफ़ेक्ट
+efeksamping | दुष्प्रभाव | duṣprabhāv | jarang dipakai sehari-hari; lebih sering: साइड इफ़ेक्ट (sāiḍ ifekṭ)
 dosis | ख़ुराक | khurāk
 rawatinap | अस्पताल में भर्ती | aspatāl meṃ bhartī | pasien rawat inap: भर्ती मरीज़
 pemeriksaan | जाँच | jāṃch | pemeriksaan medis: चिकित्सा जाँच
@@ -762,7 +762,7 @@ enkripsi | एन्क्रिप्शन | enkripshan | baku: कूटल�
 peretas | हैकर | haikar
 viruskomputer | कंप्यूटर वायरस | kampyūṭar vāyras
 antarmuka | इंटरफ़ेस | inṭarfes
-pengguna | उपयोगकर्ता | upyogkartā | santai: यूज़र
+pengguna | उपयोगकर्ता | upyogkartā | jarang dipakai sehari-hari; lebih sering: यूज़र (yūzar)
 koneksi | कनेक्शन | kanekshan
 menginstal | इंस्टॉल करना | insṭôl karnā
 masukakun | लॉग इन करना | lôg in karnā
@@ -774,7 +774,7 @@ layanankamar | रूम सर्विस | rūm sarvis
 biroperjalanan | ट्रैवल एजेंसी | ṭraival ejensī
 kunjungan | दौरा | daurā | bertemu orang: मुलाक़ात
 musimramai | पीक सीज़न | pīk sīzan | musim wisata: पर्यटन का मौसम
-pengembaliandana | धनवापसी | dhanvāpasī | santai: रिफ़ंड
+pengembaliandana | धनवापसी | dhanvāpasī | jarang dipakai sehari-hari; lebih sering: रिफ़ंड (rifaṇḍ)
 melayani | सेवा करना | sevā karnā
 menyambut | स्वागत करना | svāgat karnā
 # ---------- pemasaran
@@ -804,8 +804,8 @@ atasperhatian | सधन्यवाद | sadhanyavād | ditulis sebelum penutu
 denganini | एतद्द्वारा | etaddvārā | 'dengan ini'; santai: इसके द्वारा
 yangterhormat | माननीय | mānanīya | pembuka surat: सेवा में, माननीय ...
 hormatsaya | आपका विश्वासी | āpkā vishvāsī | di atas tanda tangan; juga: भवदीय
-notulen | कार्यवृत्त | kāryavṛtt | santai: मिनट्स
-agenda | कार्यसूची | kāryasūchī | santai: एजेंडा
+notulen | कार्यवृत्त | kāryavṛtt | jarang dipakai sehari-hari; lebih sering: मिनट्स (minaṭs)
+agenda | कार्यसूची | kāryasūchī | jarang dipakai sehari-hari; lebih sering: एजेंडा (ejeṇḍā)
 permohonan | आवेदन | āvedan | surat permohonan: आवेदन पत्र
 pernyataan | आधिकारिक बयान | ādhikārik bayān | baku: वक्तव्य
 menyetujui | स्वीकृति देना | svīkṛti denā | juga: मंज़ूरी देना
@@ -838,15 +838,15 @@ magang | इंटर्नशिप | inṭarnship | peserta magang: इंट�
 riwayathidup | बायोडाटा | bāyoḍāṭā | juga: रिज़्यूमे
 jabatan | पद | pad
 tunjangan | भत्ता | bhattā | tunjangan perjalanan: यात्रा भत्ता
-kinerja | कार्य-निष्पादन | kārya-niṣpādan | santai: परफ़ॉर्मेंस
-pelatihan | प्रशिक्षण | prashikṣaṇ | santai: ट्रेनिंग
+kinerja | परफ़ॉर्मेंस | parfôrmens | resmi: कार्य-निष्पादन (kārya-niṣpādan)
+pelatihan | ट्रेनिंग | ṭreniṅg | resmi: प्रशिक्षण (prashikṣaṇ)
 kantorpusat | मुख्यालय | mukhyālay
-pensiun | सेवानिवृत्ति | sevānivṛtti | santai: रिटायरमेंट
+pensiun | रिटायरमेंट | riṭāyarmeṇṭ | resmi: सेवानिवृत्ति (sevānivṛtti)
 mendelegasikan | सौंपना | sauṃpnā | mendelegasikan tugas: काम सौंपना
-mengelola | प्रबंधन करना | prabandhan karnā | santai: सँभालना
+mengelola | सँभालना | saṃbhālnā | resmi: प्रबंधन करना (prabandhan karnā)
 # ---------- media
 judulberita | सुर्ख़ी | surkhī | juga: शीर्षक
-komentar | टिप्पणी | ṭippaṇī | santai: कमेंट
+komentar | कमेंट | kameṇṭ | resmi: टिप्पणी (ṭippaṇī)
 tautan | लिंक | liṅk
 siniar | पॉडकास्ट | pôḍkāsṭ
 majalah | पत्रिका | patrikā | santai: मैगज़ीन
@@ -856,7 +856,7 @@ liputan | कवरेज | kavrej | juga: रिपोर्टिंग
 memverifikasi | पुष्टि करना | puṣṭi karnā | juga: जाँच करना
 membagikan | शेयर करना | sheyar karnā | baku: साझा करना
 # ---------- lingkungan
-limbah | अपशिष्ट | apashiṣṭ | santai: कचरा
+limbah | अपशिष्ट | apashiṣṭ | jarang dipakai sehari-hari; lebih sering: कचरा (kachrā)
 ekosistem | पारिस्थितिकी तंत्र | pāristhitikī tantra
 keanekaragamanhayati | जैव विविधता | jaiv vividhatā
 panelsurya | सोलर पैनल | solar painal | baku: सौर पैनल
@@ -867,7 +867,7 @@ banjir | बाढ़ | bāṛh
 melestarikan | संरक्षण करना | saṃrakṣaṇ karnā | juga: बचाना
 menanam | लगाना | lagānā | menanam pohon: पेड़ लगाना; menabur benih: बोना
 # ---------- diskusi
-akibatnya | परिणामस्वरूप | pariṇāmsvarūp | santai: इसलिए
+akibatnya | परिणामस्वरूप | pariṇāmsvarūp | jarang dipakai sehari-hari; lebih sering: इसलिए (islie)
 disisilain | दूसरी ओर | dūsrī or
 padadasarnya | मूल रूप से | mūl rūp se | juga: असल में
 bagaimanapun | फिर भी | phir bhī | juga: जो भी हो
@@ -895,8 +895,8 @@ korelasi | सहसंबंध | sahsambandh
 makalah | शोध पत्र | shodh patra | santai: पेपर
 referensi | संदर्भ | sandarbh | daftar referensi: संदर्भ सूची
 beasiswa | छात्रवृत्ति | chhātravṛtti | santai: स्कॉलरशिप
-gelarakademik | उपाधि | upādhi | santai: डिग्री
-dosen | प्राध्यापक | prādhyāpak | perempuan: प्राध्यापिका; santai: प्रोफ़ेसर
+gelarakademik | उपाधि | upādhi | jarang dipakai sehari-hari; lebih sering: डिग्री (ḍigrī)
+dosen | प्राध्यापक | prādhyāpak | jarang dipakai sehari-hari; lebih sering: प्रोफ़ेसर (profesar); perempuan: प्राध्यापिका (prādhyāpikā)
 meneliti | शोध करना | shodh karnā | juga: अनुसंधान करना
 menerbitkan | प्रकाशित करना | prakāshit karnā
 # ---------- hukum
@@ -904,25 +904,25 @@ pemilih | मतदाता | matdātā
 oposisi | विपक्ष | vipakṣ
 kampanyepolitik | चुनाव प्रचार | chunāv prachār
 saksi | गवाह | gavāh | baku: साक्षी
-terdakwa | अभियुक्त | abhiyukt | santai: आरोपी
+terdakwa | अभियुक्त | abhiyukt | jarang dipakai sehari-hari; lebih sering: आरोपी (āropī)
 putusan | फ़ैसला | faislā | baku: निर्णय
 denda | जुर्माना | jurmānā
 rancanganuu | विधेयक | vidheyak | santai: बिल
 mengesahkan | पारित करना | pārit karnā | mengesahkan undang-undang: क़ानून पारित करना
-memberisuara | मतदान करना | matdān karnā | santai: वोट देना
+memberisuara | मतदान करना | matdān karnā | jarang dipakai sehari-hari; lebih sering: वोट देना (voṭ denā)
 # ---------- budaya
 sutradara | निर्देशक | nirdeshak
-galeri | कला दीर्घा | kalā dīrghā | santai: गैलरी
+galeri | कला दीर्घा | kalā dīrghā | jarang dipakai sehari-hari; lebih sering: गैलरी (gailarī)
 kerajinantangan | हस्तशिल्प | hastashilp
 pertunjukan | प्रस्तुति | prastuti | santai: शो
 naskah | पटकथा | paṭkathā | naskah film; naskah kuno: पांडुलिपि
-orkestra | वाद्यवृंद | vādyavṛnd | santai: ऑर्केस्ट्रा
+orkestra | वाद्यवृंद | vādyavṛnd | jarang dipakai sehari-hari; lebih sering: ऑर्केस्ट्रा (ôrkesṭrā)
 kostum | वेशभूषा | veshbhūṣā | santai: कॉस्ट्यूम
-motif | अलंकरण | alaṅkaraṇ | santai: डिज़ाइन
+motif | अलंकरण | alaṅkaraṇ | jarang dipakai sehari-hari; lebih sering: डिज़ाइन (ḍizāin)
 menampilkan | प्रस्तुत करना | prastut karnā
 melestarikanbudaya | सहेजना | sahejnā | juga: परंपरा को जीवित रखना
 # ---------- medis
-diabetes | मधुमेह | madhumeh | santai: शुगर, डायबिटीज़
+diabetes | मधुमेह | madhumeh | jarang dipakai sehari-hari; lebih sering: शुगर (shugar) atau डायबिटीज़ (ḍāyabiṭīz)
 kolesterol | कोलेस्ट्रॉल | kolesṭrôl
 rontgen | एक्स-रे | eks-re
 rujukan | रेफ़रल पत्र | refaral patra | dirujuk: रेफ़र किया जाना
@@ -934,7 +934,7 @@ mendiagnosis | निदान करना | nidān karnā
 merawat | देखभाल करना | dekhbhāl karnā | mengobati: इलाज करना
 # ---------- teknologi
 pengaturan | सेटिंग्स | seṭiṅgs
-pesangalat | त्रुटि संदेश | truṭi sandesh | santai: एरर मैसेज
+pesangalat | त्रुटि संदेश | truṭi sandesh | jarang dipakai sehari-hari; lebih sering: एरर मैसेज (erar maisej)
 jaringannirkabel | वायरलेस नेटवर्क | vāyarles neṭvark | santai: वाई-फ़ाई
 pemeliharaan | रखरखाव | rakhrakhāv | santai: मेंटेनेंस
 autentikasi | प्रमाणीकरण | pramāṇīkaraṇ
@@ -946,7 +946,7 @@ mencadangkan | बैकअप लेना | baikap lenā
 # ---------- pariwisata
 tarif | शुल्क | shulk | ongkos naik kendaraan: किराया
 cagarbudaya | धरोहर स्थल | dharohar sthal | juga: विरासत स्थल
-brosur | विवरणिका | vivaraṇikā | santai: ब्रोशर
+brosur | विवरणिका | vivaraṇikā | jarang dipakai sehari-hari; lebih sering: ब्रोशर (broshar)
 tiketmasuk | प्रवेश टिकट | pravesh ṭikaṭ
 ekowisata | पारिस्थितिक पर्यटन | pāristhitik paryaṭan | santai: इको-टूरिज़्म
 kuliner | खान-पान | khān-pān | masakan khas: व्यंजन
@@ -961,7 +961,7 @@ segmenpasar | बाज़ार खंड | bāzār khaṇḍ
 citramerek | ब्रांड छवि | brāṇḍ chhavi
 distribusi | वितरण | vitaraṇ
 kemasan | पैकेजिंग | paikejiṅg
-pemasok | आपूर्तिकर्ता | āpūrtikartā | santai: सप्लायर
+pemasok | आपूर्तिकर्ता | āpūrtikartā | jarang dipakai sehari-hari; lebih sering: सप्लायर (saplāyar)
 komisi | कमीशन | kamīshan
 mempromosikan | प्रचार करना | prachār karnā | santai: प्रमोट करना
 menargetkan | लक्षित करना | lakṣit karnā | santai: टारगेट करना
@@ -1049,7 +1049,7 @@ ujian | परीक्षा | parīkṣā | sehari-hari: एग्ज़ाम
 nilaiujian | अंक | aṅk | sehari-hari: नंबर (nambar)
 kampus | कैंपस | kaimpas | formal: परिसर (parisar)
 mahasiswa | कॉलेज छात्र | kôlej chhātra | perempuan: कॉलेज छात्रा (kôlej chhātrā)
-kepalasekolah | प्रधानाचार्य | pradhānāchārya | sehari-hari: प्रिंसिपल (prinsipal)
+kepalasekolah | प्रिंसिपल | prinsipal | formal: प्रधानाचार्य (pradhānāchārya)
 seragam | वर्दी | vardī | seragam sekolah: स्कूल ड्रेस (skūl ḍres)
 kursus | कोर्स | kors
 pendaftaran | रजिस्ट्रेशन | rajisṭreshan | formal: पंजीकरण (panjīkaraṇ); masuk sekolah: दाख़िला (dākhilā)
@@ -1058,8 +1058,8 @@ semester | सेमेस्टर | semesṭar
 kamus | शब्दकोश | shabdkosh | juga: डिक्शनरी (ḍikshanrī)
 bukucatatan | कॉपी | kôpī | juga: नोटबुक (noṭbuk)
 papantulis | ब्लैकबोर्ड | blaikborḍ | singkat: बोर्ड (borḍ)
-temansekelas | सहपाठी | sahpāṭhī | sehari-hari: क्लास का दोस्त
-asrama | छात्रावास | chhātrāvās | sehari-hari: हॉस्टल (hôsṭal)
+temansekelas | क्लास का दोस्त | klās kā dost | formal: सहपाठी (sahpāṭhī)
+asrama | हॉस्टल | hôsṭal | formal: छात्रावास (chhātrāvās)
 pelajaran | पाठ | pāṭh | juga: सबक़ (sabaq)
 mendaftar | दाख़िला लेना | dākhilā lenā | mendaftar lewat formulir: रजिस्टर करना
 menghafal | याद करना | yād karnā | menghafal mati: रटना (raṭnā)
@@ -1087,7 +1087,7 @@ paket | पार्सल | pārsal
 biaya | शुल्क | shulk | sehari-hari: फ़ीस (fīs)
 atm | एटीएम | eṭīem
 uangtunai | नक़द | naqad | sehari-hari: कैश (kaish)
-kantorimigrasi | आप्रवासन कार्यालय | āpravāsan kāryālay | kantor urusan orang asing: विदेशी पंजीकरण कार्यालय
+kantorimigrasi | इमिग्रेशन ऑफ़िस | imigreshan ôfis | formal: आप्रवासन कार्यालय (āpravāsan kāryālay)
 kantorpolisi | पुलिस स्टेशन | pulis sṭeshan | juga: थाना (thānā)
 janjitemu | अपॉइंटमेंट | apôiṇṭmeṇṭ | formal: मिलने का समय
 suratketerangan | प्रमाणपत्र | pramāṇpatra | juga: सर्टिफ़िकेट (sarṭifikeṭ)
@@ -1189,17 +1189,17 @@ w1 | कितने बजे हैं? | kitne baje haiṃ?
 w2 | आज कौन सा दिन है? | āj kaun sā din hai?
 w3 | कल मिलते हैं। | kal milte haiṃ.
 w4 | आज मैं व्यस्त हूँ। | āj maiṃ vyast hūṃ.
-d1 | शौचालय कहाँ है? | shauchālay kahāṃ hai?
+d1 | टॉयलेट कहाँ है? | ṭôyleṭ kahāṃ hai?
 d2 | बाएँ मुड़िए। | bāeṃ muṛiye.
 d3 | क्या यह यहाँ से दूर है? | kyā yah yahāṃ se dūr hai?
 d4 | मैं रास्ता भूल गया हूँ। | maiṃ rāstā bhūl gayā hūṃ. | penutur perempuan: गई (gaī)
 b1 | यह कितने का है? | yah kitne kā hai?
 b2 | यह बहुत महँगा है। | yah bahut mahaṃgā hai.
 b3 | मैं यह ख़रीदना चाहता हूँ। | maiṃ yah kharīdnā chāhtā hūṃ.
-b4 | क्या मैं कार्ड से भुगतान कर सकता हूँ? | kyā maiṃ kārḍ se bhugtān kar saktā hūṃ?
+b4 | क्या मैं कार्ड से पेमेंट कर सकता हूँ? | kyā maiṃ kārḍ se pemeṇṭ kar saktā hūṃ? | penutur perempuan: सकती (saktī)
 t1 | यह बस कहाँ जाती है? | yah bas kahāṃ jātī hai?
 t2 | बांडुंग का एक टिकट दीजिए। | Bāṃḍuṃg kā ek ṭikaṭ dījiye.
-t3 | ट्रेन कितने बजे रवाना होगी? | ṭren kitne baje ravānā hogī?
+t3 | ट्रेन कितने बजे निकलेगी? | ṭren kitne baje niklegī?
 h1 | मैं बीमार हूँ। | maiṃ bīmār hūṃ.
 h2 | मेरे सिर में दर्द है। | mere sir meṃ dard hai.
 h3 | कृपया डॉक्टर को बुलाइए! | kṛpayā ḍôkṭar ko bulāiye!
@@ -1210,7 +1210,7 @@ g1 | मैं दफ़्तर में काम करता हूँ। 
 g2 | मैं हर दिन पढ़ाई करता हूँ। | maiṃ har din paṛhāī kartā hūṃ. | penutur perempuan: करती हूँ
 g3 | आपके शौक़ क्या हैं? | āpke shauq kyā haiṃ?
 o1 | मुझे संगीत सुनना पसंद है। | mujhe saṅgīt sunnā pasand hai.
-o2 | आप सप्ताहांत में क्या करते हैं? | āp saptāhānt meṃ kyā karte haiṃ?
+o2 | आप वीकेंड पर क्या करते हैं? | āp vīkeṇḍ par kyā karte haiṃ?
 o3 | मैं हफ़्ते में दो बार फ़ुटबॉल खेलता हूँ। | maiṃ hafte meṃ do bār fuṭbôl kheltā hūṃ. | penutur perempuan: खेलती
 o4 | क्या हम साथ में फ़िल्म देखें? | kyā ham sāth meṃ film dekheṃ?
 j1 | मैंने दो रातों के लिए कमरा बुक किया है। | maiṃne do rātoṃ ke lie kamrā buk kiyā hai.
@@ -1219,7 +1219,7 @@ j3 | क्या आप कोई दिलचस्प जगह सुझा 
 j4 | नज़ारा मेरी सोच से भी ज़्यादा सुंदर है। | nazārā merī soch se bhī zyādā sundar hai.
 e1 | मेरी राय में यह विचार बहुत अच्छा है। | merī rāy meṃ yah vichār bahut achchhā hai.
 e2 | मैं आपकी राय से सहमत नहीं हूँ। | maiṃ āpkī rāy se sahmat nahīṃ hūṃ.
-e3 | कल मेरी परीक्षा है, इसलिए मैं चिंतित हूँ। | kal merī parīkṣā hai, islie maiṃ chintit hūṃ.
+e3 | कल मेरी परीक्षा है, इसलिए मुझे चिंता हो रही है। | kal merī parīkṣā hai, islie mujhe chintā ho rahī hai.
 e4 | यह फ़िल्म किताब से ज़्यादा दिलचस्प है। | yah film kitāb se zyādā dilchasp hai.
 r1 | बचपन में मैं एक गाँव में रहता था। | bachpan meṃ maiṃ ek gāṃv meṃ rahtā thā. | penutur perempuan: रहती थी
 r2 | मैं कभी हवाई जहाज़ में नहीं बैठा। | maiṃ kabhī havāī jahāz meṃ nahīṃ baiṭhā. | penutur perempuan: बैठी

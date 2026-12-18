@@ -100,7 +100,7 @@ mobil | car
 bus | bus
 kereta | train
 pesawat | airplane
-sepeda | bicycle
+sepeda | bicycle |  | jarang dipakai sehari-hari; lebih sering: bike
 tiket | ticket
 jalan | road | | jalan di kota: street
 bandara | airport
@@ -195,7 +195,7 @@ privasi | privacy
 aplikasi | app | | formal: application
 iklan | advertisement | | singkat: ad
 sumber | source
-ai | artificial intelligence | | singkatan: AI
+ai | artificial intelligence |  | jarang dipakai sehari-hari; lebih sering: AI (singkatan)
 mengunduh | to download
 menyebarkan | to spread | | menyebarkan berita palsu = spread fake news
 # ---------- B2: lingkungan
@@ -211,8 +211,8 @@ menghemat | to save | | menghemat energi = save energy
 melindungi | to protect
 # ---------- B2: diskusi
 namun | however
-olehkarena | therefore
-selainitu | moreover | | juga: furthermore, in addition
+olehkarena | therefore |  | jarang dipakai sehari-hari; lebih sering: so; therefore lebih umum di tulisan resmi
+selainitu | moreover |  | jarang dipakai sehari-hari; lebih sering: also, plus; juga: furthermore, in addition
 meskipun | although | | juga: even though
 menurutsaya | in my view | | juga: in my opinion
 sebaliknya | on the contrary
@@ -357,7 +357,7 @@ selamat | congratulations
 baik | good
 oke | OK
 tuan | sir
-nyonya | madam
+nyonya | madam |  | jarang dipakai sehari-hari; lebih sering: ma'am (AmE)
 selamattidur | good night
 sampaijumpa | see you
 ulangtahun | happy birthday
@@ -374,7 +374,7 @@ pekerjaan | job
 orang | person
 lakilaki | man
 perempuan | woman
-telepon | telephone
+telepon | phone |  | lebih resmi: telephone
 alamat | address
 kota | city
 mengerti | to understand
@@ -559,7 +559,7 @@ batu | stone
 musimpanas | summer
 musimdingin | winter
 bangun | to wake up
-mandi | to bathe
+mandi | to take a shower |  | berendam di bak: to take a bath; lebih resmi: to bathe
 mencuci | to wash
 membersihkan | to clean
 membuka | to open
@@ -582,7 +582,7 @@ buku | book
 lagu | song
 menggambar | to draw
 menari | to dance
-foto | photograph
+foto | photo |  | lebih resmi: photograph; juga: picture
 kamera | camera
 permainan | game
 sepakbola | football
@@ -742,8 +742,8 @@ tekanandarah | blood pressure
 suntikan | injection | | santai: shot (AmE), jab (BrE)
 efeksamping | side effect
 dosis | dose | | juga: dosage
-rawatinap | inpatient care | | dirawat inap = be hospitalized
-pemeriksaan | medical examination | | juga: check-up
+rawatinap | inpatient care |  | jarang dipakai sehari-hari; lebih sering: stay in the hospital; dirawat inap = be hospitalized
+pemeriksaan | medical examination |  | jarang dipakai sehari-hari; lebih sering: check-up
 kronis | chronic
 meresepkan | to prescribe
 perangkatkeras | hardware
@@ -909,7 +909,7 @@ mendiagnosis | to diagnose
 merawat | to treat | | merawat orang sakit: to care for
 pengaturan | settings | | bentuk jamak
 pesangalat | error message
-jaringannirkabel | wireless network | | juga: Wi-Fi
+jaringannirkabel | wireless network |  | jarang dipakai sehari-hari; lebih sering: Wi-Fi
 pemeliharaan | maintenance
 autentikasi | authentication
 akses | access
@@ -1135,7 +1135,7 @@ kesal | annoyed | | juga: upset
 `,
   phrases: `
 s1 | How are you?
-s2 | I'm fine, thank you.
+s2 | I'm good, thanks. |  | juga: I'm fine, thanks
 s3 | Nice to meet you.
 s4 | See you later.
 k1 | My name is Rina.
@@ -1237,8 +1237,8 @@ wc1 | The author implies that the policy has failed.
 wc2 | We need to look at the context first.
 wc3 | He admitted his mistake but denied the accusation.
 wc4 | Ironically, the solution only created new problems.
-ks1 | Little strokes fell great oaks. | | padanan: sedikit demi sedikit, lama-lama menjadi bukit
-ks2 | There's a snake in the grass. | | ada maksud tersembunyi
+ks1 | Little strokes fell great oaks. |  | jarang dipakai sehari-hari; lebih sering: every little bit helps; padanan: sedikit demi sedikit, lama-lama menjadi bukit
+ks2 | There's more to it than meets the eye. |  | ada maksud atau hal tersembunyi; santai: something's fishy
 ks3 | Empty vessels make the most noise. | | padanan: air beriak tanda tak dalam
 ks4 | There's no use crying over spilt milk. | | padanan: nasi sudah menjadi bubur
 kd1 | Are you allergic to any medication?

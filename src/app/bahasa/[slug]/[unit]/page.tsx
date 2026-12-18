@@ -6,7 +6,7 @@ import { unitPhrasesAll } from "@/data/speaking";
 import { unitsFor } from "@/data/curriculum";
 import { Quiz, type QuizItem } from "@/components/Quiz";
 import { SpeakButton } from "@/components/Speak";
-import { TermView } from "@/components/Term";
+import { TermView, NoteText } from "@/components/Term";
 import { VoiceNotice } from "@/components/VoiceNotice";
 import { NativeBadge } from "@/components/NativeBadge";
 import { LiveNativeBadge, NativePrefetch } from "@/components/NativeLive";
@@ -107,7 +107,7 @@ export default async function UnitPage({ params }: { params: Params }) {
                       {v.meaning}
                     </Link>
                     <span className="pos">{v.pos}</span>
-                    {v.term.note && <span className="term-note">{v.term.note}</span>}
+                    {v.term.note && <NoteText note={v.term.note} />}
                     {creditFor(l.slug, v.id) ? (
                       <NativeBadge credit={creditFor(l.slug, v.id)!} />
                     ) : (
@@ -131,7 +131,7 @@ export default async function UnitPage({ params }: { params: Params }) {
                   <TermView term={{ word: p.term.word, roman: p.term.roman, baca: p.term.baca }} lang={l} />
                   <span className="vocab-meaning">
                     <span style={{ fontWeight: 600 }}>{p.meaning}</span>
-                    {p.term.note && <span className="term-note">{p.term.note}</span>}
+                    {p.term.note && <NoteText note={p.term.note} />}
                   </span>
                   <SpeakButton text={p.term.word} lang={l.tts} />
                 </li>

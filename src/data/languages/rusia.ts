@@ -274,7 +274,7 @@ etika | этика | etika
 paradoks | парадокс | paradoks
 prasangka | предрассудок | predrassudok
 kebijaksanaan | мудрость | mudrost'
-keberadaan | бытие | bytiye | juga: существование
+keberadaan | существование | sushchestvovaniye | istilah filsafat: бытие (bytiye)
 # ---------- C2: formal
 sehubungan | в связи с | v svyazi s | + bentuk instrumental
 denganhormat | Уважаемый господин | uvazhayemyy gospodin | perempuan: Уважаемая госпожа
@@ -356,8 +356,8 @@ tolong | Пожалуйста | pozhaluysta
 selamat | Поздравляю | pozdravlyayu
 baik | хороший | khoroshiy
 oke | Хорошо | khorosho | akrab: Ладно (ladno)
-tuan | господин | gospodin
-nyonya | госпожа | gospozha
+tuan | господин | gospodin | jarang dipakai sehari-hari; lebih sering: nama + patronimik, mis. Иван Петрович (Ivan Petrovich); господин terasa resmi
+nyonya | госпожа | gospozha | jarang dipakai sehari-hari; lebih sering: nama + patronimik, mis. Анна Ивановна (Anna Ivanovna); госпожа terasa resmi
 selamattidur | Спокойной ночи | spokoynoy nochi
 sampaijumpa | До встречи | do vstrechi | akrab: Пока (poka)
 ulangtahun | С днём рождения | s dnyom rozhdeniya
@@ -466,7 +466,7 @@ sana | там | tam
 atas | вверх | vverkh
 bawah | вниз | vniz
 depan | впереди | vperedi
-belakang | позади | pozadi
+belakang | сзади | szadi | lebih resmi: позади (pozadi); di belakang rumah: за домом
 utara | север | sever
 selatan | юг | yug
 timur | восток | vostok
@@ -476,10 +476,10 @@ jembatan | мост | most
 taman | парк | park
 pasarw | рынок | rynok
 bank | банк | bank
-kantorpos | почтовое отделение | pochtovoye otdeleniye
+kantorpos | почта | pochta | lengkap: почтовое отделение (pochtovoye otdeleniye)
 museum | музей | muzey
 belok | поворачивать | povorachivat'
-menyeberang | пересекать | peresekat'
+menyeberang | переходить | perekhodit' | perfektif: перейти; переходить улицу = menyeberang jalan; resmi: пересекать (peresekat')
 pintu | дверь | dver'
 kamar | комната | komnata
 lantai | этаж | etazh
@@ -599,7 +599,7 @@ kegemaran | хобби | khobbi
 liburan | отпуск | otpusk
 visa | виза | viza
 bagasi | багаж | bagazh
-penerbangan | полёт | polyot
+penerbangan | рейс | reys | полёт (polyot) = proses terbangnya; nomor penerbangan: номер рейса
 tujuan | место назначения | mesto naznacheniya
 perjalananw | поездка | poyezdka
 matauang | валюта | valyuta
@@ -610,7 +610,7 @@ keberangkatan | отправление | otpravleniye
 perbatasan | граница | granitsa
 beacukai | таможня | tamozhnya
 asing | иностранный | inostrannyy
-luarnegeri | за рубежом | za rubezhom
+luarnegeri | за границу | za granitsu | di luar negeri: за границей (za granitsey); lebih resmi: за рубеж (za rubezh)
 menginap | останавливаться | ostanavlivat'sya
 petualangan | приключение | priklyucheniye
 budayaw | культура | kul'tura
@@ -623,7 +623,7 @@ gugup | нервный | nervnyy
 tenang | спокойный | spokoynyy
 kesepian | одинокий | odinokiy
 cemburu | ревнивый | revnivyy
-bosan | скучающий | skuchayushchiy
+bosan | скучно | skuchno | Мне скучно. = Saya bosan.; скучающий (skuchayushchiy) jarang dipakai
 puas | довольный | dovol'nyy
 bersyukur | благодарный | blagodarnyy
 cinta | любовь | lyubov'
@@ -776,7 +776,7 @@ logo | логотип | logotip
 penawaran | предложение | predlozheniye | спрос и предложение = permintaan dan penawaran
 permintaan | спрос | spros
 meluncurkan | запускать | zapuskat' | perfektif: запустить; ke pasar: выводить на рынок
-kebenaran | истина | istina | sehari-hari: правда
+kebenaran | истина | istina | jarang dipakai sehari-hari; lebih sering: правда (pravda); истина = kebenaran hakiki atau filosofis
 kebahagiaan | счастье | schast'ye
 moralitas | нравственность | nravstvennost' | juga: мораль
 takdir | судьба | sud'ba
@@ -798,7 +798,7 @@ menyetujui | одобрять | odobryat' | perfektif: одобрить; setuju:
 menyampaikan | передавать | peredavat' | perfektif: передать; menyampaikan terima kasih: выражать благодарность
 menafsirkan | толковать | tolkovat' | juga: интерпретировать
 mengkritik | критиковать | kritikovat'
-meringkas | резюмировать | rezyumirovat' | juga: кратко излагать
+meringkas | резюмировать | rezyumirovat' | jarang dipakai sehari-hari; lebih sering: кратко пересказать (kratko pereskazat'); juga: кратко излагать
 premis | посылка | posylka | juga: предпосылка
 kontradiksi | противоречие | protivorechiye
 ambiguitas | двусмысленность | dvusmyslennost' | istilah: неоднозначность
@@ -974,13 +974,13 @@ ungkapan | выражение | vyrazheniye
 maknaganda | двойной смысл | dvoynoy smysl
 sajak | стих | stikh | jamak: стихи; rima: рифма
 mitos | миф | mif
-perbandingan | сопоставление | sopostavleniye | juga: сравнение
+perbandingan | сопоставление | sopostavleniye | jarang dipakai sehari-hari; lebih sering: сравнение (sravneniye)
 mengibaratkan | сравнивать | sravnivat' | perfektif: сравнить; сравнивать с + instrumental
 melambangkan | символизировать | simvolizirovat'
 # ---------- B1: rumah
 apartemen | квартира | kvartira
 kos | съёмная комната | syomnaya komnata | menyewa kamar: снимать комнату
-uangsewa | арендная плата | arendnaya plata | santai: аренда
+uangsewa | аренда | arenda | lebih resmi: арендная плата (arendnaya plata)
 pemilikrumah | хозяин квартиры | khozyain kvartiry | perempuan: хозяйка квартиры
 tetangga | сосед | sosed | perempuan: соседка
 ruangtamu | гостиная | gostinaya

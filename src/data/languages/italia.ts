@@ -213,7 +213,7 @@ melindungi | proteggere
 namun | tuttavia | | juga: però
 olehkarena | quindi | | resmi: pertanto
 selainitu | inoltre
-meskipun | sebbene | | + congiuntivo; juga: nonostante
+meskipun | anche se |  | lebih resmi: sebbene (+ congiuntivo); juga: nonostante
 menurutsaya | secondo me | | resmi: a mio parere
 sebaliknya | al contrario
 alasan | il motivo | | juga: la ragione
@@ -288,7 +288,7 @@ kesepakatan | l'accordo
 delegasi | la delegazione
 # ---------- C2: wacana
 menegaskan | affermare | | menekankan: sottolineare
-menyiratkan | insinuare | | juga: lasciare intendere
+menyiratkan | lasciare intendere |  | insinuare bernada negatif (menuduh secara halus); juga: sottintendere
 mengakui | riconoscere | | mengakui kesalahan: ammettere
 membantah | confutare | | menyangkal: negare
 menyoroti | mettere in luce
@@ -439,8 +439,8 @@ restoran | il ristorante
 piring | il piatto
 gelas | il bicchiere
 sendok | il cucchiaio
-lapar | affamato
-haus | assetato
+lapar | avere fame |  | Ho fame. = Saya lapar.; affamato jarang dipakai untuk lapar biasa
+haus | avere sete |  | Ho sete. = Saya haus.; assetato jarang dipakai untuk haus biasa
 manis | dolce
 pedas | piccante
 menit | il minuto
@@ -507,7 +507,7 @@ kasir | il cassiere | perempuan: la cassiera
 buka | aperto
 tutup | chiuso
 kapal | la nave
-motor | la motocicletta
+motor | la moto |  | lengkap: la motocicletta; feminin walau berakhiran -o
 taksi | il taxi
 halte | la fermata d'autobus
 pelabuhan | il porto
@@ -559,13 +559,13 @@ batu | la pietra
 musimpanas | l'estate
 musimdingin | l'inverno
 bangun | svegliarsi
-mandi | farsi il bagno
+mandi | fare la doccia |  | berendam di bak: fare il bagno
 mencuci | lavare
 membersihkan | pulire
 membuka | aprire
 menutup | chiudere
 menelepon | chiamare
-mengirim | inviare
+mengirim | mandare |  | lebih resmi: inviare; mengirim paket: spedire
 membantu | aiutare
 bertanya | chiedere
 menjawab | rispondere
@@ -643,7 +643,7 @@ tibatiba | all'improvviso
 masakecil | l'infanzia
 kenangan | il ricordo
 kejadian | l'evento
-terjadi | accadere
+terjadi | succedere |  | Cosa è successo? = Apa yang terjadi?; lebih resmi: accadere
 ingat | ricordare
 lupa | dimenticare
 berubah | cambiare
@@ -680,7 +680,7 @@ pemanasanglobal | il riscaldamento globale
 emisi | le emissioni di carbonio | | juga: le emissioni di CO2
 kekeringan | la siccità
 penggundulanhutan | la deforestazione
-satwaliar | la fauna selvatica
+satwaliar | gli animali selvatici |  | istilah resmi: la fauna selvatica; bentuk jamak
 sumberdaya | le risorse naturali
 masyarakat | la società | | komunitas: la comunità
 kemiskinan | la povertà
@@ -922,7 +922,7 @@ cagarbudaya | il bene culturale | | warisan budaya: il patrimonio culturale
 brosur | l'opuscolo | | lembar lipat: il dépliant
 tiketmasuk | il biglietto d'ingresso
 ekowisata | l'ecoturismo
-kuliner | la gastronomia | | masakan khas: la cucina tipica
+kuliner | la gastronomia |  | jarang dipakai sehari-hari; lebih sering: la cucina; masakan khas: la cucina tipica
 resor | il resort | | juga: il villaggio turistico
 lapormasuk | il check-in
 memperpanjang | prolungare | | memperpanjang visa atau kontrak: rinnovare
@@ -1206,8 +1206,8 @@ lg2 | Il cambiamento climatico riguarda tutti.
 lg3 | Il governo ha bisogno di una politica energetica migliore.
 lg4 | Faccio volontariato ogni mese.
 ds1 | Secondo me, c'è un altro motivo.
-ds2 | Ciononostante, continuo a non essere d'accordo.
-ds3 | Pertanto, abbiamo bisogno di prove.
+ds2 | Nonostante questo, continuo a non essere d'accordo. |  | lebih resmi: Ciononostante
+ds3 | Quindi, abbiamo bisogno di prove. |  | lebih resmi: Pertanto
 ds4 | Qual è la conclusione di questa discussione?
 ek1 | L'inflazione quest'anno è più alta del previsto.
 ek2 | L'azienda sta investendo nel Sud-est asiatico.

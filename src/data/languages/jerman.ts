@@ -210,7 +210,7 @@ daurulang | recyceln
 menghemat | sparen | | Energie sparen = menghemat energi
 melindungi | schützen
 # ---------- B2: diskusi
-namun | jedoch | | juga: allerdings
+namun | jedoch |  | jarang dipakai sehari-hari; lebih sering: aber; juga: allerdings
 olehkarena | deshalb | | resmi: daher
 selainitu | außerdem | | resmi: darüber hinaus
 meskipun | obwohl | | kata kerja ke akhir kalimat
@@ -240,7 +240,7 @@ teori | die Theorie
 percobaan | das Experiment | | juga: der Versuch
 metode | die Methode
 temuan | die Erkenntnis | | jamak: die Erkenntnisse
-menyimpulkan | folgern | | juga: schließen
+menyimpulkan | folgern |  | jarang dipakai sehari-hari; lebih sering: schließen (daraus schließen)
 mengutip | zitieren
 # ---------- C1: hukum
 pemerintah | die Regierung
@@ -274,7 +274,7 @@ etika | die Ethik
 paradoks | das Paradox
 prasangka | das Vorurteil
 kebijaksanaan | die Weisheit
-keberadaan | das Dasein | | juga: die Existenz
+keberadaan | das Dasein |  | jarang dipakai sehari-hari; lebih sering: die Existenz; Dasein istilah filsafat
 # ---------- C2: formal
 sehubungan | bezüglich | | + Genitiv; juga: in Bezug auf
 denganhormat | Sehr geehrte Damen und Herren
@@ -314,11 +314,11 @@ gejalapenyakit | das Symptom
 resep | das Rezept
 operasi | die Operation
 pasien | der Patient | | perempuan: die Patientin
-perawat | die Pflegekraft | | laki-laki: der Krankenpfleger
+perawat | die Pflegekraft |  | jarang dipakai sehari-hari; lebih sering: die Krankenschwester, der Pfleger; laki-laki: der Krankenpfleger
 daruratmedis | der Notfall | | UGD: die Notaufnahme
 alergi | die Allergie | | alergi terhadap = allergisch gegen
 vaksin | der Impfstoff
-pemulihan | die Genesung
+pemulihan | die Genesung |  | jarang dipakai sehari-hari; lebih sering: die Erholung
 perangkatlunak | die Software
 basisdata | die Datenbank
 jaringan | das Netzwerk
@@ -326,7 +326,7 @@ keamanansiber | die Cybersicherheit
 katasandi | das Passwort
 server | der Server
 pembaruan | das Update | | juga: die Aktualisierung
-cadangan | die Sicherungskopie | | juga: das Backup
+cadangan | die Sicherungskopie |  | jarang dipakai sehari-hari; lebih sering: das Backup
 komputasiawan | das Cloud-Computing
 memprogram | programmieren
 reservasi | die Reservierung | | juga: die Buchung
@@ -380,7 +380,7 @@ kota | die Stadt
 mengerti | verstehen
 tahu | wissen
 menikah | verheiratet
-lajang | ledig
+lajang | ledig |  | jarang dipakai sehari-hari; lebih sering: Single (Ich bin Single); ledig dipakai di formulir
 nol | null
 sebelas | elf
 duabelas | zwölf
@@ -439,8 +439,8 @@ restoran | das Restaurant
 piring | der Teller
 gelas | das Glas
 sendok | der Löffel
-lapar | hungrig
-haus | durstig
+lapar | hungrig |  | jarang dipakai sehari-hari; lebih sering: Hunger haben (Ich habe Hunger)
+haus | durstig |  | jarang dipakai sehari-hari; lebih sering: Durst haben (Ich habe Durst)
 manis | süß
 pedas | scharf
 menit | die Minute
@@ -476,14 +476,14 @@ jembatan | die Brücke
 taman | der Park
 pasarw | der Markt
 bank | die Bank
-kantorpos | das Postamt
+kantorpos | die Post |  | lebih resmi: das Postamt
 museum | das Museum
 belok | abbiegen
 menyeberang | überqueren
 pintu | die Tür
-kamar | der Raum
+kamar | das Zimmer |  | ruang secara umum: der Raum
 lantai | das Stockwerk
-baju | die Kleider
+baju | die Kleidung |  | santai: die Klamotten; die Kleider biasanya berarti gaun
 celana | die Hose
 kemeja | das Hemd
 sepatu | der Schuh
@@ -559,7 +559,7 @@ batu | der Stein
 musimpanas | der Sommer
 musimdingin | der Winter
 bangun | aufwachen
-mandi | baden | mandi pancuran: duschen
+mandi | duschen |  | berendam di bak: baden
 mencuci | waschen
 membersihkan | putzen
 membuka | öffnen
@@ -643,7 +643,7 @@ tibatiba | plötzlich
 masakecil | die Kindheit
 kenangan | die Erinnerung
 kejadian | das Ereignis
-terjadi | geschehen
+terjadi | passieren |  | lebih resmi: geschehen
 ingat | sich erinnern
 lupa | vergessen
 berubah | sich ändern
@@ -727,7 +727,7 @@ kejahatan | das Verbrechen | | secara umum: die Kriminalität
 melanggar | verstoßen gegen | | gegen das Gesetz verstoßen = melanggar hukum
 menuntut | verklagen | | lampau: verklagt
 seniman | der Künstler | | perempuan: die Künstlerin
-lukisan | das Gemälde
+lukisan | das Gemälde |  | jarang dipakai sehari-hari; lebih sering: das Bild
 patung | die Skulptur | | juga: die Statue
 novel | der Roman
 puisi | das Gedicht | | puisi sebagai genre: die Lyrik
@@ -735,19 +735,19 @@ teater | das Theater
 festival | das Festival
 adatistiadat | die Sitten und Bräuche | | bentuk jamak
 upacara | die Zeremonie | | juga: die Feier
-menciptakan | erschaffen | | juga: schaffen
+menciptakan | erschaffen |  | jarang dipakai sehari-hari; lebih sering: schaffen
 dokterspesialis | der Facharzt | | perempuan: die Fachärztin
 infeksi | die Infektion
 tekanandarah | der Blutdruck
 suntikan | die Spritze | | resmi: die Injektion
 efeksamping | die Nebenwirkung | | jamak: die Nebenwirkungen
 dosis | die Dosis
-rawatinap | die stationäre Behandlung | | rawat jalan: ambulant
+rawatinap | die stationäre Behandlung |  | jarang dipakai sehari-hari; lebih sering: im Krankenhaus liegen; rawat jalan: ambulant
 pemeriksaan | die Untersuchung
 kronis | chronisch
 meresepkan | verschreiben | | lampau: verschrieben
 perangkatkeras | die Hardware
-kodeprogram | der Quellcode | | juga: der Code
+kodeprogram | der Quellcode |  | jarang dipakai sehari-hari; lebih sering: der Code; Quellcode = kode sumber
 enkripsi | die Verschlüsselung
 peretas | der Hacker | | perempuan: die Hackerin
 viruskomputer | der Computervirus | | jamak: die Computerviren
@@ -847,7 +847,7 @@ kompos | der Kompost
 banjir | die Überschwemmung | | juga: das Hochwasser
 melestarikan | erhalten | | juga: schützen; die Natur erhalten = melestarikan alam
 menanam | pflanzen
-akibatnya | folglich | | juga: infolgedessen
+akibatnya | folglich |  | jarang dipakai sehari-hari; lebih sering: deshalb, deswegen; juga: infolgedessen
 disisilain | andererseits | | einerseits … andererseits = di satu sisi … di sisi lain
 padadasarnya | im Grunde | | juga: grundsätzlich
 bagaimanapun | jedenfalls | | juga: wie auch immer
@@ -863,7 +863,7 @@ nilaitukar | der Wechselkurs
 perdagangan | der Handel
 tabungan | die Ersparnisse | | bentuk jamak
 asuransi | die Versicherung
-kebangkrutan | die Insolvenz | | santai: die Pleite
+kebangkrutan | die Insolvenz |  | jarang dipakai sehari-hari; lebih sering: die Pleite; Insolvenz istilah hukum
 monopoli | das Monopol
 berinvestasi | investieren | | investieren in = berinvestasi di
 menabung | Geld sparen | | sparen saja juga berarti menghemat
@@ -1091,7 +1091,7 @@ membatalkan | absagen | | membatalkan pesanan: stornieren
 menunda | verschieben
 menjemput | abholen | | Ich hole dich ab. = Saya jemput kamu.
 mentraktir | einladen | | Ich lade dich ein. = Saya traktir kamu.
-mengobrol | plaudern | | juga: sich unterhalten; santai: quatschen
+mengobrol | sich unterhalten |  | santai: quatschen; agak kuno: plaudern
 berkenalan | sich kennenlernen
 merayakan | feiern
 bertengkar | sich streiten | | lampau: gestritten
@@ -1156,7 +1156,7 @@ m4 | Die Rechnung, bitte.
 w1 | Wie spät ist es?
 w2 | Welcher Tag ist heute?
 w3 | Bis morgen!
-w4 | Ich bin heute beschäftigt.
+w4 | Ich habe heute viel zu tun. |  | juga: Ich bin heute beschäftigt
 d1 | Wo ist die Toilette?
 d2 | Biegen Sie links ab.
 d3 | Ist es weit von hier?

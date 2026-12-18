@@ -17,15 +17,15 @@ export default defineLanguage({
     "Bahasa tetangga ASEAN dengan tata bahasa yang ramah: tidak ada konjugasi, gender, atau jamak, dan urutan katanya sama dengan bahasa Indonesia. Tantangannya ada di nada dan aksara yang ditulis tanpa spasi antarkata.",
   vocab: `
 halo | สวัสดี | sawatdi | tambahkan ครับ (khrap) jika pria, ค่ะ (kha) jika wanita
-pagi | อรุณสวัสดิ์ | arun sawat | sehari-hari cukup สวัสดี
-malam | ราตรีสวัสดิ์ | ratri sawat | sehari-hari cukup สวัสดี
+pagi | อรุณสวัสดิ์ | arun sawat | jarang dipakai sehari-hari; lebih sering: สวัสดี (sawatdi)
+malam | ราตรีสวัสดิ์ | ratri sawat | jarang dipakai sehari-hari; lebih sering: สวัสดี (sawatdi); sebelum tidur: ฝันดี (fan di)
 terimakasih | ขอบคุณ | khop khun
 samasama | ไม่เป็นไร | mai pen rai | juga berarti 'tidak apa-apa'
 maaf | ขอโทษ | kho thot
 permisi | ขอทางหน่อย | kho thang noi | numpang lewat
 ya | ใช่ | chai
 tidak | ไม่ใช่ | mai chai
-dadah | ลาก่อน | la kon | akrab: แล้วเจอกัน (laeo choe kan)
+dadah | ลาก่อน | la kon | jarang dipakai sehari-hari; lebih sering: แล้วเจอกัน (laeo choe kan); ลาก่อน terkesan berpisah lama
 saya | ผม / ฉัน | phom / chan | penutur pria / wanita
 kamu | คุณ | khun
 nama | ชื่อ | chue
@@ -72,7 +72,7 @@ kemarin | เมื่อวาน | muea wan
 sekarang | ตอนนี้ | ton ni
 jam | ชั่วโมง | chua mong
 hari | วัน | wan
-minggu | สัปดาห์ | sapda | sehari-hari: อาทิตย์ (athit)
+minggu | สัปดาห์ | sapda | jarang dipakai sehari-hari; lebih sering: อาทิตย์ (athit)
 bulan | เดือน | duean
 tahun | ปี | pi
 pagihari | ตอนเช้า | ton chao
@@ -96,7 +96,7 @@ toko | ร้าน | ran
 ini | นี่ | ni
 itu | นั่น | nan
 membayar | จ่าย | chai
-mobil | รถยนต์ | rot yon | sehari-hari: รถ (rot)
+mobil | รถยนต์ | rot yon | jarang dipakai sehari-hari; lebih sering: รถ (rot)
 bus | รถเมล์ | rot me | bus antarkota: รถบัส
 kereta | รถไฟ | rot fai
 pesawat | เครื่องบิน | khrueang bin
@@ -120,12 +120,12 @@ cuaca | อากาศ | akat
 panas | ร้อน | ron
 dingin | หนาว | nao | benda dingin: เย็น (yen)
 hujan | ฝน | fon
-matahari | ดวงอาทิตย์ | duang athit
+matahari | พระอาทิตย์ | phra athit | istilah sains: ดวงอาทิตย์ (duang athit)
 angin | ลม | lom
 laut | ทะเล | thale
 gunung | ภูเขา | phukhao
 sungai | แม่น้ำ | maenam
-musim | ฤดู | ruedu
+musim | ฤดู | ruedu | jarang dipakai sehari-hari; lebih sering: หน้า… (na…), mis. หน้าฝน (na fon) = musim hujan
 bekerja | ทำงาน | tham ngan
 belajar | เรียน | rian
 membaca | อ่าน | an
@@ -133,20 +133,20 @@ menulis | เขียน | khian
 tidur | นอน | non
 pergi | ไป | pai
 datang | มา | ma
-kantor | สำนักงาน | samnakngan | sehari-hari: ออฟฟิศ
+kantor | สำนักงาน | samnakngan | jarang dipakai sehari-hari; lebih sering: ที่ทำงาน (thi tham ngan) atau ออฟฟิศ (offit)
 sekolah | โรงเรียน | rong rian
 libur | วันหยุด | wan yut
 musik | ดนตรี | dontri | lagu: เพลง (phleng)
-film | ภาพยนตร์ | phapphayon | sehari-hari: หนัง (nang)
+film | หนัง | nang | resmi/tulisan: ภาพยนตร์ (phapphayon)
 olahraga | กีฬา | kila
 berenang | ว่ายน้ำ | wai nam
 memasak | ทำอาหาร | tham ahan
 bernyanyi | ร้องเพลง | rong phleng
 menonton | ดู | du
 bermain | เล่น | len
-akhirpekan | สุดสัปดาห์ | sut sapda | sehari-hari: เสาร์อาทิตย์
+akhirpekan | สุดสัปดาห์ | sut sapda | jarang dipakai sehari-hari; lebih sering: เสาร์อาทิตย์ (sao athit)
 suka | ชอบ | chop
-paspor | หนังสือเดินทาง | nangsue doen thang | sehari-hari: พาสปอร์ต
+paspor | หนังสือเดินทาง | nangsue doen thang | jarang dipakai sehari-hari; lebih sering: พาสปอร์ต (phatsapot)
 koper | กระเป๋าเดินทาง | krapao doen thang
 pantai | ชายหาด | chai hat
 peta | แผนที่ | phaen thi
@@ -195,7 +195,7 @@ privasi | ความเป็นส่วนตัว | khwam pen suan tua
 aplikasi | แอปพลิเคชัน | aepphlikhechan | santai: แอป
 iklan | โฆษณา | khotsana
 sumber | แหล่งที่มา | laeng thi ma
-ai | ปัญญาประดิษฐ์ | panya pradit | santai: เอไอ
+ai | ปัญญาประดิษฐ์ | panya pradit | jarang dipakai sehari-hari; lebih sering: เอไอ (e ai)
 mengunduh | ดาวน์โหลด | daolot
 menyebarkan | เผยแพร่ | phoei phrae | menyebar (gosip): แพร่กระจาย
 # ---------- B2: lingkungan
@@ -210,11 +210,11 @@ daurulang | รีไซเคิล | risaikhoen
 menghemat | ประหยัด | prayat
 melindungi | ปกป้อง | pok pong | melestarikan: อนุรักษ์
 # ---------- B2: diskusi
-namun | อย่างไรก็ตาม | yang rai ko tam
-olehkarena | ดังนั้น | dang nan
-selainitu | นอกจากนี้ | nok chak ni
+namun | อย่างไรก็ตาม | yang rai ko tam | jarang dipakai sehari-hari; lebih sering: แต่ (tae)
+olehkarena | ดังนั้น | dang nan | jarang dipakai sehari-hari; lebih sering: เพราะฉะนั้น (phro chanan) atau ก็เลย (ko loei)
+selainitu | นอกจากนี้ | nok chak ni | jarang dipakai sehari-hari; lebih sering: อีกอย่าง (ik yang) atau แล้วก็ (laeo ko)
 meskipun | ถึงแม้ว่า | thueng mae wa
-menurutsaya | ในความคิดของฉัน | nai khwam khit khong chan | penutur pria: ผม
+menurutsaya | ในความคิดของฉัน | nai khwam khit khong chan | jarang dipakai sehari-hari; lebih sering: ฉันคิดว่า (chan khit wa); penutur pria: ผม
 sebaliknya | ในทางกลับกัน | nai thang klap kan
 alasan | เหตุผล | het phon
 kesimpulan | ข้อสรุป | kho sarup
@@ -313,7 +313,7 @@ diagnosis | การวินิจฉัย | kan winitchai
 gejalapenyakit | อาการ | akan
 resep | ใบสั่งยา | bai sang ya
 operasi | การผ่าตัด | kan pha tat
-pasien | ผู้ป่วย | phu puai | santai: คนไข้
+pasien | ผู้ป่วย | phu puai | jarang dipakai sehari-hari; lebih sering: คนไข้ (khon khai)
 perawat | พยาบาล | phayaban
 daruratmedis | ฉุกเฉิน | chuk choen | UGD: ห้องฉุกเฉิน
 alergi | ภูมิแพ้ | phum phae | alergi obat: แพ้ยา
@@ -335,7 +335,7 @@ resepsionis | พนักงานต้อนรับ | phanakngan ton rap | 
 fasilitas | สิ่งอำนวยความสะดวก | sing amnuai khwam saduak
 keluhan | ข้อร้องเรียน | kho rong rian
 rencanaperjalanan | แผนการเดินทาง | phaen kan doen thang
-pemanduwisata | มัคคุเทศก์ | makkhuthet | santai: ไกด์
+pemanduwisata | มัคคุเทศก์ | makkhuthet | jarang dipakai sehari-hari; lebih sering: ไกด์ (kai)
 paketwisata | แพ็กเกจทัวร์ | phaekket thua
 pembatalan | การยกเลิก | kan yok loek
 kamarkosong | ห้องว่าง | hong wang
@@ -352,13 +352,13 @@ pangsapasar | ส่วนแบ่งตลาด | suan baeng talat
 # Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
 siang | สวัสดี | sawatdi
 selamatdatang | ยินดีต้อนรับ | yindi tonrap
-tolong | กรุณา | karuna
+tolong | กรุณา | karuna | jarang dipakai sehari-hari; lebih sering: ช่วย… หน่อย (chuai… noi); กรุณา khas pengumuman/papan
 selamat | ยินดีด้วย | yindi duai
 baik | ดี | di
 oke | โอเค | okhe
-tuan | ท่าน | than
+tuan | ท่าน | than | jarang dipakai sehari-hari; lebih sering: คุณ (khun); ท่าน untuk orang yang sangat dihormati
 nyonya | คุณผู้หญิง | khun phu ying
-selamattidur | ราตรีสวัสดิ์ | ratrisawat
+selamattidur | ราตรีสวัสดิ์ | ratrisawat | jarang dipakai sehari-hari; lebih sering: ฝันดี (fan di)
 sampaijumpa | เจอกัน | choekan
 ulangtahun | สุขสันต์วันเกิด | suksan wankoet
 dia | เขา | khao
@@ -370,7 +370,7 @@ bagaimana | ยังไง | yangngai
 dari | จาก | chak
 tinggal | อยู่ | yu
 umur | อายุ | ayu
-pekerjaan | การงาน | kanngan
+pekerjaan | การงาน | kanngan | jarang dipakai sehari-hari; lebih sering: งาน (ngan)
 orang | คน | khon
 lakilaki | ผู้ชาย | phuchai
 perempuan | ผู้หญิง | phuying
@@ -398,7 +398,7 @@ ketiga | ที่สาม | thisam
 setengah | ครึ่ง | khrueng
 banyak | มาก | mak
 sedikit | น้อย | noi
-nomor | หมายเลข | mai lek
+nomor | หมายเลข | mai lek | jarang dipakai sehari-hari; lebih sering: เบอร์ (boe) untuk nomor telepon, เลข (lek) untuk angka
 menghitung | นับ | nap
 semua | ทั้งหมด | thangmot
 orangtua | พ่อแม่ | phomae
@@ -476,7 +476,7 @@ jembatan | สะพาน | saphan
 taman | สวนสาธารณะ | suansatharana
 pasarw | ตลาด | talat
 bank | ธนาคาร | thanakhan
-kantorpos | ที่ทำการไปรษณีย์ | thithamkanpraisani
+kantorpos | ไปรษณีย์ | praisani | resmi: ที่ทำการไปรษณีย์ (thithamkanpraisani)
 museum | พิพิธภัณฑ์ | phiphitthaphan
 belok | เลี้ยว | liao
 menyeberang | ข้าม | kham
@@ -507,7 +507,7 @@ kasir | แคชเชียร์ | khaetchia
 buka | เปิด | poet
 tutup | ปิด | pit
 kapal | เรือ | ruea
-motor | จักรยานยนต์ | chakkrayanyon
+motor | มอเตอร์ไซค์ | motoesai | resmi: จักรยานยนต์ (chakkrayanyon)
 taksi | แท็กซี่ | thaeksi
 halte | ป้ายรถเมล์ | pairotme
 pelabuhan | ท่าเรือ | tharuea
@@ -519,7 +519,7 @@ kemacetan | รถติด | rottit
 menunggu | รอ | ro
 cepat | เร็ว | reo
 lambat | ช้า | cha
-bensin | เบนซิน | bensin
+bensin | เบนซิน | bensin | jarang dipakai sehari-hari; lebih sering: น้ำมัน (nam man); isi bensin: เติมน้ำมัน (toem nam man)
 mengemudi | ขับ | khap
 parkir | จอด | chot
 tubuh | ร่างกาย | rangkai
@@ -533,9 +533,9 @@ jari | นิ้ว | nio
 punggung | หลัง | lang
 jantung | หัวใจ | huachai
 darah | เลือด | lueat
-batuk | การไอ | kan ai
+batuk | ไอ | ai | kata benda resmi: การไอ (kan ai)
 pilek | หวัด | wat
-luka | บาดแผล | batphlae
+luka | บาดแผล | batphlae | jarang dipakai sehari-hari; lebih sering: แผล (phlae)
 apotek | ร้านขายยา | rankhaiya
 sehat | แข็งแรง | khaengraeng
 istirahat | พักผ่อน | phakphon
@@ -549,15 +549,15 @@ sejuk | เย็นสบาย | yen sabai
 basah | เปียก | piak
 kering | แห้ง | haeng
 bintang | ดาว | dao
-bulanlangit | ดวงจันทร์ | duang chan
+bulanlangit | พระจันทร์ | phra chan | istilah sains: ดวงจันทร์ (duang chan)
 hutan | ป่า | pa
 danau | ทะเลสาบ | thale sap
 pulau | เกาะ | ko
 pohon | ต้นไม้ | tonmai
 bunga | ดอกไม้ | dok mai
 batu | หิน | hin
-musimpanas | ฤดูร้อน | rueduron
-musimdingin | ฤดูหนาว | ruedunao
+musimpanas | ฤดูร้อน | rueduron | jarang dipakai sehari-hari; lebih sering: หน้าร้อน (na ron)
+musimdingin | ฤดูหนาว | ruedunao | jarang dipakai sehari-hari; lebih sering: หน้าหนาว (na nao)
 bangun | ตื่น | tuen
 mandi | อาบน้ำ | ap nam
 mencuci | ล้าง | lang
@@ -566,7 +566,7 @@ membuka | เปิด | poet
 menutup | ปิด | pit
 menelepon | โทรหา | thoha
 mengirim | ส่ง | song
-membantu | ช่วยเหลือ | chuailuea
+membantu | ช่วย | chuai | lebih resmi: ช่วยเหลือ (chuailuea)
 bertanya | ถาม | tham
 menjawab | ตอบ | top
 mendengarkan | ฟัง | fang
@@ -577,11 +577,11 @@ berdiri | ยืน | yuen
 memberi | ให้ | hai
 mengambil | เอา | ao
 melihat | เห็น | hen
-bertemu | พบ | phop
+bertemu | พบ | phop | jarang dipakai sehari-hari; lebih sering: เจอ (choe)
 buku | หนังสือ | nangsue
 lagu | เพลง | phleng
 menggambar | วาด | wat
-menari | เต้นรำ | tenram
+menari | เต้นรำ | tenram | jarang dipakai sehari-hari; lebih sering: เต้น (ten); เต้นรำ = dansa berpasangan
 foto | รูปถ่าย | rupthai
 kamera | กล้องถ่ายรูป | klongthairup
 permainan | เกม | kem
@@ -591,18 +591,18 @@ gitar | กีตาร์ | kita
 piano | เปียโน | piano
 perpustakaan | ห้องสมุด | hongsamut
 konser | คอนเสิร์ต | khonsoet
-bioskop | โรงภาพยนตร์ | rongphapphayon
+bioskop | โรงหนัง | rongnang | resmi: โรงภาพยนตร์ (rongphapphayon)
 memancing | ตกปลา | tokpla
 bersepeda | ขี่จักรยาน | khi chakkrayan
 mendaki | ปีนเขา | pin khao
 kegemaran | งานอดิเรก | nganadirek
 liburan | วันหยุด | wanyut
 visa | วีซา | wisa
-bagasi | สัมภาระ | samphara
+bagasi | สัมภาระ | samphara | jarang dipakai sehari-hari; lebih sering: กระเป๋า (krapao); สัมภาระ khas bandara
 penerbangan | เที่ยวบิน | thiaobin
 tujuan | จุดหมาย | chutmai
 perjalananw | การเดินทาง | kandoenthang
-matauang | เงินตรา | ngoentra
+matauang | เงินตรา | ngoentra | jarang dipakai sehari-hari; lebih sering: สกุลเงิน (sakun ngoen)
 menukar | แลก | laek
 berkemas | เก็บกระเป๋า | kep krapao
 kedatangan | การมาถึง | kanmathueng
@@ -619,7 +619,7 @@ bangga | ภูมิใจ | phumchai
 malu | อาย | ai
 terkejut | ตกใจ | tok chai
 bingung | สับสน | sapson
-gugup | ประหม่า | pramma
+gugup | ประหม่า | pramma | jarang dipakai sehari-hari; lebih sering: ตื่นเต้น (tuen ten)
 tenang | สงบ | sangop
 kesepian | เหงา | ngao
 cemburu | หึง | hueng
@@ -637,7 +637,7 @@ ide | ความคิด | khwamkhit
 kisah | เรื่องราว | rueangrao
 sebelum | ก่อน | kon
 sesudah | หลัง | lang
-segera | ในไม่ช้า | nai mai cha
+segera | เร็ว ๆ นี้ | reo reo ni | seketika: ทันที (thanthi); tulisan: ในไม่ช้า (nai mai cha)
 akhirnya | ในที่สุด | nai thi sut
 tibatiba | จู่ๆ | chu chu
 masakecil | วัยเด็ก | waidek
@@ -650,7 +650,7 @@ berubah | เปลี่ยน | plian
 tumbuh | โต | to
 pindah | ย้าย | yai
 lulus | เรียนจบ | rian chop
-mencoba | พยายาม | phayayam
+mencoba | ลอง | long | berusaha keras: พยายาม (phayayam)
 memutuskan | ตัดสินใจ | tatsinchai
 kesempatan | โอกาส | okat
 keputusan | การตัดสินใจ | kan tatsinchai
@@ -662,7 +662,7 @@ perusahaan | บริษัท | borisat
 lowongan | ตำแหน่งงานว่าง | tamnaeng ngan wang
 cuti | การลา | kan la | cuti tahunan: ลาพักร้อน (la phak ron)
 kenaikanjabatan | การเลื่อนตำแหน่ง | kan luean tamnaeng
-lembur | ทำงานล่วงเวลา | tham ngan luang wela | santai: โอที (o thi)
+lembur | ทำงานล่วงเวลา | tham ngan luang wela | jarang dipakai sehari-hari; lebih sering: โอที (o thi), mis. ทำโอที
 keterampilan | ทักษะ | thaksa
 mempekerjakan | จ้าง | chang | juga: ว่าจ้าง (wa chang)
 memecat | ไล่ออก | lai ok | resmi: เลิกจ้าง (loek chang)
@@ -688,13 +688,13 @@ mencemari | ก่อมลพิษ | ko monlaphit
 mengurangi | ลด | lot | juga: ลดลง (berkurang)
 misalnya | ตัวอย่างเช่น | tua yang chen | singkat: เช่น (chen)
 sehingga | ทำให้ | tham hai | juga: จึง (chueng)
-dengankatalain | กล่าวอีกนัยหนึ่ง | klao ik nai nueng
-singkatnya | โดยสรุป | doi sarup | juga: กล่าวโดยย่อ (klao doi yo)
+dengankatalain | กล่าวอีกนัยหนึ่ง | klao ik nai nueng | jarang dipakai sehari-hari; lebih sering: พูดอีกอย่างก็คือ (phut ik yang ko khue)
+singkatnya | โดยสรุป | doi sarup | jarang dipakai sehari-hari; lebih sering: สรุปก็คือ (sarup ko khue); resmi juga: กล่าวโดยย่อ (klao doi yo)
 argumen | ข้อโต้แย้ง | kho to yaeng
 fakta | ข้อเท็จจริง | kho thet ching
 kelebihan | ข้อดี | kho di
 kekurangan | ข้อเสีย | kho sia | kelemahan: จุดอ่อน (chut on)
-berdebat | โต้วาที | to wathi | berbantah: เถียง (thiang)
+berdebat | โต้วาที | to wathi | jarang dipakai sehari-hari; lebih sering: เถียง (thiang); โต้วาที = debat resmi atau lomba
 meyakinkan | โน้มน้าว | nom nao | juga: ชักจูง (chak chung)
 utang | หนี้ | ni | juga: หนี้สิน (ni sin)
 pinjaman | เงินกู้ | ngoen ku | kredit bank: สินเชื่อ (sin chuea)
@@ -751,7 +751,7 @@ kodeprogram | โค้ด | khot | resmi: รหัสโปรแกรม (ra
 enkripsi | การเข้ารหัส | kan khao rahat
 peretas | แฮกเกอร์ | haekkoe
 viruskomputer | ไวรัสคอมพิวเตอร์ | wairat khomphiutoe
-antarmuka | ส่วนต่อประสาน | suan to prasan | santai: อินเทอร์เฟซ
+antarmuka | อินเทอร์เฟซ | inthoefet | istilah resmi: ส่วนต่อประสาน (suan to prasan)
 pengguna | ผู้ใช้ | phu chai
 koneksi | การเชื่อมต่อ | kan chueam to
 menginstal | ติดตั้ง | tit tang
@@ -850,7 +850,7 @@ menanam | ปลูก | pluk | menanam pohon: ปลูกต้นไม้
 akibatnya | ผลก็คือ | phon ko khue
 disisilain | ในอีกด้านหนึ่ง | nai ik dan nueng
 padadasarnya | โดยพื้นฐาน | doi phuen than | juga: โดยหลักแล้ว (doi lak laeo)
-bagaimanapun | ไม่ว่าอย่างไรก็ตาม | mai wa yang rai ko tam
+bagaimanapun | ไม่ว่าอย่างไรก็ตาม | mai wa yang rai ko tam | jarang dipakai sehari-hari; lebih sering: ยังไงก็ตาม (yang ngai ko tam)
 secaraumum | โดยทั่วไป | doi thua pai
 kompromi | การประนีประนอม | kan pranipranom
 keberatan | ข้อคัดค้าน | kho khat khan
@@ -1011,22 +1011,22 @@ rusak | เสีย | sia | rusak parah, ambruk: พัง (phang)
 # ---------- B1: pendidikan
 jurusan | สาขาวิชา | sakha wicha | singkat: สาขา; fakultas: คณะ (khana)
 matapelajaran | วิชา | wicha
-kelas | ชั้นเรียน | chan rian | sehari-hari: คลาส (khlat); ruang kelas: ห้องเรียน
+kelas | ชั้นเรียน | chan rian | jarang dipakai sehari-hari; lebih sering: คลาส (khlat); ruang kelas: ห้องเรียน (hong rian)
 tugas | การบ้าน | kan ban | tugas kuliah: งาน (ngan)
 ujian | การสอบ | kan sop | ikut ujian: สอบ (sop)
 nilaiujian | คะแนน | khanaen | nilai huruf: เกรด (kret)
-kampus | วิทยาเขต | witthayakhet | sehari-hari: มหาวิทยาลัย (mahawitthayalai)
+kampus | วิทยาเขต | witthayakhet | jarang dipakai sehari-hari; lebih sering: มหาวิทยาลัย (mahawitthayalai); วิทยาเขต = kampus cabang
 mahasiswa | นักศึกษา | nak sueksa
-kepalasekolah | ผู้อำนวยการโรงเรียน | phu amnuaikan rong rian | sehari-hari: ผอ. (pho o)
+kepalasekolah | ผู้อำนวยการโรงเรียน | phu amnuaikan rong rian | jarang dipakai sehari-hari; lebih sering: ผอ. (pho o)
 seragam | เครื่องแบบ | khrueang baep | seragam sekolah: ชุดนักเรียน (chut nak rian)
 kursus | คอร์ส | khot | les tambahan: เรียนพิเศษ (rian phiset)
 pendaftaran | การลงทะเบียน | kan long thabian
 ijazah | ประกาศนียบัตร | prakasaniyabat | ijazah sarjana: ปริญญาบัตร (parinya bat)
-semester | ภาคเรียน | phak rian | sehari-hari: เทอม (thoem)
+semester | ภาคเรียน | phak rian | jarang dipakai sehari-hari; lebih sering: เทอม (thoem)
 kamus | พจนานุกรม | photchananukrom | sehari-hari: ดิกชันนารี (dikchannari)
 bukucatatan | สมุดจด | samut chot | singkat: สมุด (samut)
 papantulis | กระดาน | kradan | papan putih: ไวท์บอร์ด (waibot)
-temansekelas | เพื่อนร่วมชั้น | phuean ruam chan | sehari-hari: เพื่อนในห้อง
+temansekelas | เพื่อนร่วมชั้น | phuean ruam chan | jarang dipakai sehari-hari; lebih sering: เพื่อนในห้อง (phuean nai hong)
 asrama | หอพักนักศึกษา | ho phak nak sueksa | asrama di dalam kampus: หอใน (ho nai)
 pelajaran | บทเรียน | bot rian
 mendaftar | สมัคร | samak | juga: ลงทะเบียน (long thabian)
@@ -1055,8 +1055,8 @@ paket | พัสดุ | phatsadu
 biaya | ค่าธรรมเนียม | kha thamniam | ongkos umum: ค่าใช้จ่าย (kha chai chai)
 atm | ตู้เอทีเอ็ม | tu e thi em
 uangtunai | เงินสด | ngoen sot
-kantorimigrasi | สำนักงานตรวจคนเข้าเมือง | samnakngan truat khon khao mueang | sehari-hari: ตม. (to mo)
-kantorpolisi | สถานีตำรวจ | sathani tamruat | sehari-hari: โรงพัก (rong phak)
+kantorimigrasi | สำนักงานตรวจคนเข้าเมือง | samnakngan truat khon khao mueang | jarang dipakai sehari-hari; lebih sering: ตม. (to mo)
+kantorpolisi | สถานีตำรวจ | sathani tamruat | jarang dipakai sehari-hari; lebih sering: โรงพัก (rong phak)
 janjitemu | นัด | nat
 suratketerangan | หนังสือรับรอง | nangsue rap rong
 stempel | ตราประทับ | tra prathap
@@ -1067,7 +1067,7 @@ menariktunai | ถอนเงิน | thon ngoen
 mentransfer | โอน | on | mentransfer uang: โอนเงิน (on ngoen)
 mencetak | พิมพ์ | phim | sehari-hari: ปริ้นต์ (prin)
 melapor | แจ้ง | chaeng | lapor ke polisi: แจ้งความ (chaeng khwam)
-menunjukkan | แสดง | sadaeng | sehari-hari: ให้ดู (hai du)
+menunjukkan | แสดง | sadaeng | jarang dipakai sehari-hari; lebih sering: ให้ดู (hai du)
 berlaku | ใช้ได้ | chai dai | formal: มีผลบังคับใช้
 kedaluwarsa | หมดอายุ | mot ayu
 # ---------- B1: pergaulan

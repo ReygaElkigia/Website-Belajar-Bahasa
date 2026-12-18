@@ -4,12 +4,16 @@ import { fullSentence } from "./grammarDrills/parse";
 import { readingsFor } from "./readings";
 import { mediaFor } from "./media";
 import { hasKanji, romajiToKana } from "@/lib/romajiKana";
+import { stripRare } from "./noteText";
 
 const KANA = /^[぀-ヿー・]+$/;
 
-/** Bacaan kana dari catatan, bila catatan diawali kana murni (mis. "しんだん" atau "よん, juga し"). */
+/**
+ * Bacaan kana dari catatan, bila catatan diawali kana murni (mis. "しんだん" atau "よん, juga し").
+ * Bagian "jarang dipakai sehari-hari; lebih sering: …" di depan dilewati dulu.
+ */
 function noteKana(note?: string) {
-  const first = note?.split(/[;,(（\s]/)[0]?.trim();
+  const first = stripRare(note)?.split(/[;,(（\s]/)[0]?.trim();
   return first && KANA.test(first) ? first : null;
 }
 

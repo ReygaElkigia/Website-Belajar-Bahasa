@@ -8,6 +8,8 @@
  * Hasil disimpan di localStorage agar tidak meminta ulang.
  */
 
+import { stripRare } from "@/data/noteText";
+
 const API = "https://commons.wikimedia.org/w/api.php";
 // v2: cache lama bisa berisi rekaman perekam di NOT_NATIVE.
 const KEY = "tutur:native:v2";
@@ -106,7 +108,7 @@ function variants(tts: string, word: string, note?: string) {
   const low = first.toLowerCase();
   for (const a of META[tts]?.articles ?? []) if (low.startsWith(a)) out.push(first.slice(a.length));
   if (tts === "ja-JP" && note) {
-    const kana = note.split(/[;,]/)[0].trim();
+    const kana = (stripRare(note) ?? "").split(/[;,]/)[0].trim();
     if (/^[぀-ヿ〜ー]+$/.test(kana)) out.push(kana);
   }
   if (tts === "ru-RU" && first.includes("ё")) out.push(first.replace(/ё/g, "е"));

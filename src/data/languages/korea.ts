@@ -17,23 +17,23 @@ export default defineLanguage({
     "Hangul dirancang pada abad ke-15 supaya gampang dipelajari siapa saja. Bentuk konsonannya meniru posisi mulut waktu mengucapkannya. Setelah hurufnya bisa kamu baca, tantangannya pindah ke akhiran kata kerja yang berubah sesuai tingkat kesopanan.",
   vocab: `
 halo | 안녕하세요 | annyeonghaseyo
-pagi | 좋은 아침이에요 | joeun achimieyo | sehari-hari tetap memakai 안녕하세요
-malam | 좋은 저녁이에요 | joeun jeonyeogieyo | sebelum tidur: 안녕히 주무세요
+pagi | 좋은 아침이에요 | joeun achimieyo | jarang dipakai sehari-hari; lebih sering: 안녕하세요 (annyeonghaseyo)
+malam | 좋은 저녁이에요 | joeun jeonyeogieyo | jarang dipakai sehari-hari; lebih sering: 안녕하세요 (annyeonghaseyo); sebelum tidur: 안녕히 주무세요
 terimakasih | 감사합니다 | gamsahamnida
-samasama | 천만에요 | cheonmaneyo
+samasama | 천만에요 | cheonmaneyo | jarang dipakai sehari-hari; lebih sering: 아니에요 (anieyo)
 maaf | 죄송합니다 | joesonghamnida
 permisi | 실례합니다 | sillyehamnida | memanggil pelayan: 저기요 (jeogiyo)
 ya | 네 | ne
 tidak | 아니요 | aniyo
 dadah | 안녕히 가세요 | annyeonghi gaseyo | kepada orang yang pergi
 saya | 저 | jeo | akrab: 나 (na)
-kamu | 당신 | dangsin | jarang dipakai; lebih sopan memakai nama + 씨
+kamu | 당신 | dangsin | jarang dipakai sehari-hari; lebih sering: nama + 씨 (ssi); 당신 bisa terdengar kasar
 nama | 이름 | ireum
 teman | 친구 | chingu
 guru | 선생님 | seonsaengnim
 pelajar | 학생 | haksaeng
 negara | 나라 | nara
-bahasa | 언어 | eoneo | nama bahasa memakai akhiran 〜어 (-eo)
+bahasa | 언어 | eoneo | jarang dipakai sehari-hari; lebih sering: 말 (mal); nama bahasa memakai akhiran 〜어 (-eo)
 indonesia | 인도네시아 | Indonesia
 berbicara | 말하다 | malhada
 satu | 일 | il | angka asli: 하나 (hana)
@@ -96,7 +96,7 @@ toko | 가게 | gage
 ini | 이것 | igeot | lisan: 이거
 itu | 그것 | geugeot | lisan: 그거
 membayar | 계산하다 | gyesanhada
-mobil | 자동차 | jadongcha | singkat: 차
+mobil | 자동차 | jadongcha | jarang dipakai sehari-hari; lebih sering: 차 (cha)
 bus | 버스 | beoseu
 kereta | 기차 | gicha | kereta bawah tanah: 지하철
 pesawat | 비행기 | bihaenggi
@@ -147,7 +147,7 @@ bermain | 놀다 | nolda | bermain olahraga: (운동)하다
 akhirpekan | 주말 | jumal
 suka | 좋아하다 | joahada
 paspor | 여권 | yeogwon
-koper | 여행 가방 | yeohaeng gabang | juga 캐리어
+koper | 캐리어 | kaerieo | lebih resmi: 여행 가방 (yeohaeng gabang)
 pantai | 해변 | haebyeon
 peta | 지도 | jido
 pemesanan | 예약 | yeyak
@@ -155,7 +155,7 @@ turis | 관광객 | gwangwanggaek
 oleholeh | 기념품 | ginyeompum
 pemandangan | 경치 | gyeongchi
 pengalaman | 경험 | gyeongheom
-mengunjungi | 방문하다 | bangmunhada
+mengunjungi | 방문하다 | bangmunhada | jarang dipakai sehari-hari; lebih sering: 가다 (gada) / 놀러 가다 (nolleo gada)
 senang | 기쁘다 | gippeuda | bahagia: 행복하다
 sedih | 슬프다 | seulpeuda
 marah | 화가 나다 | hwaga nada
@@ -186,7 +186,7 @@ tanggungjawab | 책임 | chaegim
 kontrak | 계약 | gyeyak
 pengalamankerja | 경력 | gyeongnyeok
 melamar | 지원하다 | jiwonhada
-mengundurkan | 사직하다 | sajikhada | santai: 회사를 그만두다
+mengundurkan | 사직하다 | sajikhada | jarang dipakai sehari-hari; lebih sering: 회사를 그만두다 (hoesareul geumanduda)
 # ---------- B2: media
 berita | 뉴스 | nyuseu | formal: 보도
 internet | 인터넷 | inteonet
@@ -210,10 +210,10 @@ daurulang | 재활용하다 | jaehwaryonghada
 menghemat | 절약하다 | jeoryakada
 melindungi | 보호하다 | bohohada | juga: 지키다
 # ---------- B2: diskusi
-namun | 그러나 | geureona | santai: 하지만
-olehkarena | 따라서 | ttaraseo | juga: 그러므로
+namun | 그러나 | geureona | jarang dipakai sehari-hari; lebih sering: 하지만 (hajiman)
+olehkarena | 따라서 | ttaraseo | jarang dipakai sehari-hari; lebih sering: 그래서 (geuraeseo); juga: 그러므로
 selainitu | 게다가 | gedaga | formal: 또한
-meskipun | -에도 불구하고 | -edo bulguhago | santai: -지만
+meskipun | -에도 불구하고 | -edo bulguhago | jarang dipakai sehari-hari; lebih sering: -지만 (-jiman)
 menurutsaya | 제 생각에는 | je saenggageneun
 sebaliknya | 반대로 | bandaero
 alasan | 이유 | iyu
@@ -361,11 +361,11 @@ nyonya | 사모님 | samonim
 selamattidur | 안녕히 주무세요 | annyeonghi jumuseyo
 sampaijumpa | 또 만나요 | tto mannayo
 ulangtahun | 생일 축하해요 | saengil chukahaeyo
-dia | 그 | geu
+dia | 그 | geu | jarang dipakai sehari-hari; lebih sering: 그 사람 (geu saram); 그 lebih ke bahasa tulisan
 kami | 우리 | uri
-mereka | 그들 | geudeul
+mereka | 그들 | geudeul | jarang dipakai sehari-hari; lebih sering: 그 사람들 (geu saramdeul)
 siapa | 누구 | nugu
-apa | 무엇 | mueot
+apa | 무엇 | mueot | jarang dipakai sehari-hari; lebih sering: 뭐 (mwo)
 bagaimana | 어떻게 | eotteoke
 dari | -에서 | eseo
 tinggal | 살다 | salda
@@ -417,7 +417,7 @@ tinggi | 크다 | keuda
 pendek | 작다 | jakda
 muda | 어리다 | eorida
 tua | 늙다 | neukda
-cantik | 아름답다 | areumdapda
+cantik | 예쁘다 | yeppeuda | lebih puitis/resmi: 아름답다 (areumdapda)
 tampan | 잘생기다 | jalsaenggida
 mencintai | 사랑하다 | saranghada
 pernikahan | 결혼식 | gyeolhonsik
@@ -441,7 +441,7 @@ gelas | 컵 | keop
 sendok | 숟가락 | sutgarak
 lapar | 배고프다 | baegopeuda
 haus | 목마르다 | mongmareuda
-manis | 달콤하다 | dalkomhada
+manis | 달다 | dalda | 달콤하다 (dalkomhada) = manis yang enak, lebih ekspresif
 pedas | 맵다 | maepda
 menit | 분 | bun
 detik | 초 | cho
@@ -458,19 +458,19 @@ hariminggu | 일요일 | iryoil
 terlambat | 늦다 | neutda
 awal | 이르다 | ireuda
 selalu | 항상 | hangsang
-kadang | 때때로 | ttaettaero
+kadang | 가끔 | gakkeum | lebih resmi/tulisan: 때때로 (ttaettaero)
 sering | 자주 | jaju
-jarang | 드물게 | deumulge
+jarang | 드물게 | deumulge | jarang dipakai sehari-hari; lebih sering: 잘 안 (jal an) + kata kerja, mis. 잘 안 가요
 sini | 여기 | yeogi
 sana | 저기 | jeogi
 atas | 위에 | wie
 bawah | 아래에 | araee
 depan | 앞에 | ape
 belakang | 뒤에 | dwie
-utara | 북 | buk
-selatan | 남 | nam
-timur | 동 | dong
-barat | 서 | seo
+utara | 북쪽 | bukjjok | bentuk singkat 북 (buk) dipakai dalam gabungan, mis. 북한
+selatan | 남쪽 | namjjok | bentuk singkat 남 (nam) dipakai dalam gabungan, mis. 남한
+timur | 동쪽 | dongjjok | bentuk singkat 동 (dong) dipakai dalam gabungan, mis. 동해
+barat | 서쪽 | seojjok | bentuk singkat 서 (seo) dipakai dalam gabungan, mis. 서해
 persimpangan | 사거리 | sageori
 jembatan | 다리 | dari
 taman | 공원 | gongwon
@@ -489,17 +489,17 @@ kemeja | 셔츠 | syeocheu
 sepatu | 신발 | sinbal
 tas | 가방 | gabang
 topi | 모자 | moja
-ukuran | 크기 | keugi
+ukuran | 사이즈 | saijeu | ukuran secara umum: 크기 (keugi)
 warna | 색깔 | saekkkal
 merah | 빨갛다 | ppalgata
 biru | 파랗다 | parata
 hijau | 초록색 | chorokssaek
 kuning | 노랗다 | norata
 hitam | 검다 | geomda
-putih | 희다 | huida
+putih | 하얗다 | hayata | lebih tulisan: 희다 (huida); warna putih: 흰색 (huinsaek)
 besar | 크다 | keuda
 kecil | 작다 | jakda
-barua | 새롭다 | saeropda
+barua | 새 | sae | dipakai di depan benda, mis. 새 옷 = baju baru; 새롭다 (saeropda) = terasa baru/segar
 kartu | 카드 | kadeu
 diskon | 할인 | harin
 menjual | 팔다 | palda
@@ -513,13 +513,13 @@ halte | 정류장 | jeongnyujang
 pelabuhan | 항구 | hanggu
 jadwal | 시간표 | siganpyo
 kursi | 자리 | jari
-sopir | 운전사 | unjeonsa
+sopir | 운전사 | unjeonsa | jarang dipakai sehari-hari; lebih sering: 기사님 (gisanim), mis. 택시 기사님
 lalulintas | 교통 | gyotong
-kemacetan | 교통 체증 | gyotong chejeung
+kemacetan | 교통 체증 | gyotong chejeung | jarang dipakai sehari-hari; lebih sering: 차가 막히다 (chaga makida) = macet
 menunggu | 기다리다 | gidarida
 cepat | 빠르다 | ppareuda
 lambat | 느리다 | neurida
-bensin | 휘발유 | hwiballyu
+bensin | 휘발유 | hwiballyu | jarang dipakai sehari-hari; lebih sering: 기름 (gireum), mis. 기름을 넣다
 mengemudi | 운전하다 | unjeonhada
 parkir | 주차하다 | juchahada
 tubuh | 몸 | mom
@@ -559,7 +559,7 @@ batu | 돌 | dol
 musimpanas | 여름 | yeoreum
 musimdingin | 겨울 | gyeoul
 bangun | 일어나다 | ireonada
-mandi | 목욕하다 | mogyokhada
+mandi | 샤워하다 | syawohada | mandi berendam: 목욕하다 (mogyokhada); santai: 씻다 (ssitda)
 mencuci | 씻다 | ssitda
 membersihkan | 청소하다 | cheongsohada
 membuka | 열다 | yeolda
@@ -567,7 +567,7 @@ menutup | 닫다 | datda
 menelepon | 전화하다 | jeonhwahada
 mengirim | 보내다 | bonaeda
 membantu | 돕다 | dopda
-bertanya | 묻다 | mutda
+bertanya | 묻다 | mutda | jarang dipakai sehari-hari; lebih sering: 물어보다 (mureoboda)
 menjawab | 대답하다 | daedapada
 mendengarkan | 듣다 | deutda
 berjalan | 걷다 | geotda
@@ -598,12 +598,12 @@ mendaki | 등산하다 | deungsanhada
 kegemaran | 취미 | chwimi
 liburan | 휴가 | hyuga
 visa | 비자 | bija
-bagasi | 수하물 | suhamul
+bagasi | 수하물 | suhamul | jarang dipakai sehari-hari; lebih sering: 짐 (jim); 수하물 dipakai di bandara
 penerbangan | 항공편 | hanggongpyeon
 tujuan | 목적지 | mokjeokji
 perjalananw | 여행 | yeohaeng
 matauang | 통화 | tonghwa
-menukar | 교환하다 | gyohwanhada
+menukar | 환전하다 | hwanjeonhada | menukar uang; menukar barang: 교환하다 (gyohwanhada)
 berkemas | 짐을 싸다 | jimeul ssada
 kedatangan | 도착 | dochak
 keberangkatan | 출발 | chulbal
@@ -620,7 +620,7 @@ malu | 부끄럽다 | bukkeureopda
 terkejut | 놀란 | nollan
 bingung | 혼란스러운 | hollanseureoun
 gugup | 긴장한 | ginjanghan
-tenang | 고요하다 | goyohada
+tenang | 차분하다 | chabunhada | 고요하다 (goyohada) = sunyi/hening, lebih puitis
 kesepian | 외롭다 | oeropda
 cemburu | 질투하다 | jiltuhada
 bosan | 심심하다 | simsimhada
@@ -650,7 +650,7 @@ berubah | 바뀌다 | bakkwida
 tumbuh | 자라다 | jarada
 pindah | 이사하다 | isahada
 lulus | 졸업하다 | joreophada
-mencoba | 시도하다 | sidohada
+mencoba | 시도하다 | sidohada | jarang dipakai sehari-hari; lebih sering: 해 보다 (hae boda), pola -아/어 보다
 memutuskan | 결정하다 | gyeoljeonghada
 kesempatan | 기회 | gihoe
 keputusan | 결정 | gyeoljeong
@@ -658,7 +658,7 @@ sejarah | 역사 | yeoksa
 # B2–C2 tambahan
 atasan | 상사 | sangsa
 karyawan | 직원 | jigwon | juga: 회사원
-perusahaan | 기업 | gieop | sehari-hari: 회사
+perusahaan | 기업 | gieop | jarang dipakai sehari-hari; lebih sering: 회사 (hoesa)
 lowongan | 채용 공고 | chaeyong gonggo | juga: 구인
 cuti | 연차 | yeoncha | cuti tahunan; umum: 휴가
 kenaikanjabatan | 승진 | seungjin
@@ -668,7 +668,7 @@ mempekerjakan | 고용하다 | goyonghada | merekrut: 채용하다
 memecat | 해고하다 | haegohada
 wartawan | 기자 | gija
 suratkabar | 신문 | sinmun
-mediasosial | 소셜 미디어 | sosyeol midieo | juga: SNS
+mediasosial | 소셜 미디어 | sosyeol midieo | jarang dipakai sehari-hari; lebih sering: SNS (eseu-en-eseu)
 situsweb | 웹사이트 | wepsaiteu
 hoaks | 가짜 뉴스 | gajja nyuseu | formal: 허위 정보
 pengikut | 팔로워 | pallowo
@@ -683,13 +683,13 @@ penggundulanhutan | 삼림 벌채 | samnim beolchae
 satwaliar | 야생 동물 | yasaeng dongmul
 sumberdaya | 천연자원 | cheonyeonjawon
 masyarakat | 사회 | sahoe | warga setempat: 지역 사회
-kemiskinan | 빈곤 | bingon | sehari-hari: 가난
+kemiskinan | 빈곤 | bingon | jarang dipakai sehari-hari; lebih sering: 가난 (ganan)
 mencemari | 오염시키다 | oyeomsikida
 mengurangi | 줄이다 | jurida | formal: 감소시키다
 misalnya | 예를 들어 | yereul deureo
 sehingga | 그 결과 | geu gyeolgwa | dalam kalimat: -아서/어서
 dengankatalain | 다시 말해 | dasi malhae
-singkatnya | 요컨대 | yokeondae | santai: 간단히 말해
+singkatnya | 요컨대 | yokeondae | jarang dipakai sehari-hari; lebih sering: 간단히 말해 (gandanhi malhae)
 argumen | 논거 | nongeo | juga: 논증
 fakta | 사실 | sasil
 kelebihan | 장점 | jangjeom
@@ -715,7 +715,7 @@ tesis | 논문 | nonmun | skripsi: 졸업 논문, tesis S2: 석사 논문
 statistik | 통계 | tonggye
 penemuan | 발견 | balgyeon | penciptaan: 발명
 mengamati | 관찰하다 | gwanchalhada
-mengukur | 측정하다 | cheukjeonghada | sehari-hari: 재다
+mengukur | 측정하다 | cheukjeonghada | jarang dipakai sehari-hari; lebih sering: 재다 (jaeda)
 hakim | 판사 | pansa
 pengacara | 변호사 | byeonhosa
 parlemen | 국회 | gukhoe | umum: 의회
@@ -734,8 +734,8 @@ puisi | 시 | si
 teater | 연극 | yeongeuk | gedung: 극장
 festival | 축제 | chukje | juga: 페스티벌
 adatistiadat | 풍습 | pungseup | juga: 관습
-upacara | 의례 | uirye | acara resmi: -식 (mis. 졸업식 'upacara wisuda')
-menciptakan | 창조하다 | changjohada | karya seni: 창작하다
+upacara | 의례 | uirye | jarang dipakai sehari-hari; lebih sering: 〜식 (-sik), mis. 졸업식 = upacara wisuda
+menciptakan | 창조하다 | changjohada | jarang dipakai sehari-hari; lebih sering: 만들다 (mandeulda); karya seni: 창작하다
 dokterspesialis | 전문의 | jeonmunui
 infeksi | 감염 | gamyeom | penyakit infeksi: 감염병
 tekanandarah | 혈압 | hyeorap
@@ -825,7 +825,7 @@ kinerja | 성과 | seonggwa | juga: 실적
 pelatihan | 연수 | yeonsu | juga: 교육, 훈련
 kantorpusat | 본사 | bonsa
 pensiun | 은퇴 | euntoe | pensiun karena usia: 정년퇴직; masa setelah pensiun: 노후
-mendelegasikan | 위임하다 | wiimhada | sehari-hari: 맡기다
+mendelegasikan | 위임하다 | wiimhada | jarang dipakai sehari-hari; lebih sering: 맡기다 (matgida)
 mengelola | 관리하다 | gwallihada | mengelola usaha: 경영하다
 judulberita | 헤드라인 | hedeurain | juga: 기사 제목
 komentar | 댓글 | daetgeul | komentar di internet; tanggapan resmi: 논평
@@ -847,7 +847,7 @@ kompos | 퇴비 | toebi
 banjir | 홍수 | hongsu
 melestarikan | 보호하다 | bohohada | juga: 보전하다
 menanam | 심다 | simda
-akibatnya | 따라서 | ttaraseo | sehari-hari: 그래서
+akibatnya | 따라서 | ttaraseo | jarang dipakai sehari-hari; lebih sering: 그래서 (geuraeseo)
 disisilain | 반면에 | banmyeone | juga: 한편
 padadasarnya | 기본적으로 | gibonjeogeuro
 bagaimanapun | 어쨌든 | eojjaetdeun | juga: 아무튼
@@ -866,7 +866,7 @@ asuransi | 보험 | boheom
 kebangkrutan | 파산 | pasan | perusahaan: 도산
 monopoli | 독점 | dokjeom
 berinvestasi | 투자하다 | tujahada
-menabung | 저축하다 | jeochukada | sehari-hari: 돈을 모으다
+menabung | 저축하다 | jeochukada | jarang dipakai sehari-hari; lebih sering: 돈을 모으다 (doneul moeuda)
 kuesioner | 설문지 | seolmunji
 responden | 응답자 | eungdapja
 korelasi | 상관관계 | sanggwangwangye
@@ -909,7 +909,7 @@ mendiagnosis | 진단하다 | jindanhada
 merawat | 간호하다 | ganhohada | mengobati: 치료하다; merawat keluarga yang sakit: 간병하다
 pengaturan | 설정 | seoljeong
 pesangalat | 오류 메시지 | oryu mesiji | juga: 에러 메시지
-jaringannirkabel | 무선 네트워크 | museon neteuwokeu | sehari-hari: 와이파이
+jaringannirkabel | 무선 네트워크 | museon neteuwokeu | jarang dipakai sehari-hari; lebih sering: 와이파이 (waipai)
 pemeliharaan | 유지 보수 | yuji bosu | pemeriksaan berkala: 점검
 autentikasi | 인증 | injeung
 akses | 접근 | jeopgeun | juga: 액세스
@@ -945,7 +945,7 @@ pengorbanan | 희생 | huisaeng
 kerinduan | 그리움 | geurium
 keyakinan | 신념 | sinnyeom | yakin akan sesuatu: 확신
 integritas | 진실성 | jinsilseong | dalam jabatan: 청렴
-merenungkan | 성찰하다 | seongchalhada | juga: 곰곰이 생각하다
+merenungkan | 성찰하다 | seongchalhada | jarang dipakai sehari-hari; lebih sering: 곰곰이 생각하다 (gomgomi saenggakhada)
 menyadari | 깨닫다 | kkaedatda | juga: 알아차리다
 lampiran | 첨부 서류 | cheombu seoryu | lampiran surel: 첨부 파일
 tembusan | 참조 | chamjo | surel: CC
@@ -965,7 +965,7 @@ generalisasi | 일반화 | ilbanhwa
 sarkasme | 빈정거림 | binjeonggeorim | juga: 비꼬기
 analogi | 유추 | yuchu | juga: 비유
 penekanan | 강조 | gangjo
-mengutarakan | 표명하다 | pyomyeonghada | mengutarakan pendapat: 의견을 말하다
+mengutarakan | 표명하다 | pyomyeonghada | jarang dipakai sehari-hari; lebih sering: 말하다 (malhada); mengutarakan pendapat: 의견을 말하다
 memelintir | 왜곡하다 | waegokada | memelintir fakta: 사실을 왜곡하다
 personifikasi | 의인법 | uiinbeop
 alegori | 우의 | uui | juga: 알레고리
@@ -984,14 +984,14 @@ uangsewa | 월세 | wolse | sewa dengan deposit besar tanpa bayar bulanan: 전�
 pemilikrumah | 집주인 | jipjuin
 tetangga | 이웃 | iut | tetangga sebelah: 옆집 사람 (yeopjip saram)
 ruangtamu | 거실 | geosil
-kamarmandi | 욕실 | yoksil | sehari-hari juga 화장실 (hwajangsil)
+kamarmandi | 욕실 | yoksil | jarang dipakai sehari-hari; lebih sering: 화장실 (hwajangsil)
 dapur | 부엌 | bueok | juga 주방 (jubang)
-kamartidur | 침실 | chimsil | sehari-hari: 방 (bang)
+kamartidur | 침실 | chimsil | jarang dipakai sehari-hari; lebih sering: 방 (bang)
 jendela | 창문 | changmun
 tangga | 계단 | gyedan
 atap | 지붕 | jibung
 kunci | 열쇠 | yeolsoe | kunci pintu digital: 도어록 (doeorok)
-lampu | 전등 | jeondeung | sehari-hari: 불 (bul), mis. 불을 켜다 = menyalakan lampu
+lampu | 전등 | jeondeung | jarang dipakai sehari-hari; lebih sering: 불 (bul), mis. 불을 켜다 = menyalakan lampu
 kulkas | 냉장고 | naengjanggo
 mesincuci | 세탁기 | setakgi
 lemari | 옷장 | otjang | lemari pakaian; lemari dapur: 찬장 (chanjang)
@@ -1053,7 +1053,7 @@ prangko | 우표 | upyo
 amplop | 봉투 | bongtu
 paket | 소포 | sopo | paket kurir: 택배 (taekbae)
 biaya | 요금 | yogeum | biaya administrasi: 수수료 (susuryo)
-atm | 현금인출기 | hyeongeum inchulgi | sehari-hari: ATM (에이티엠)
+atm | 현금인출기 | hyeongeum inchulgi | jarang dipakai sehari-hari; lebih sering: ATM (eitiem)
 uangtunai | 현금 | hyeongeum
 kantorimigrasi | 출입국관리사무소 | churipguk gwalli samuso
 kantorpolisi | 경찰서 | gyeongchalseo | pos polisi kecil: 파출소 (pachulso)
@@ -1119,7 +1119,7 @@ solusi | 해결책 | haegyeolchaek
 mengeluh | 불평하다 | bulpyeonghada | keluhan resmi: 항의하다 (hanguihada)
 mengganti | 바꾸다 | bakkuda | menukar barang: 교환하다 (gyohwanhada)
 mencari | 찾다 | chatda
-menemukan | 발견하다 | balgyeonhada | sehari-hari: 찾았다 (chajatda) = sudah ketemu
+menemukan | 발견하다 | balgyeonhada | jarang dipakai sehari-hari; lebih sering: 찾다 (chatda), mis. 찾았다 = sudah ketemu
 kehilangan | 잃어버리다 | ireobeorida
 memeriksa | 확인하다 | hwaginhada | memeriksa teliti: 검사하다 (geomsahada)
 memintamaaf | 사과하다 | sagwahada

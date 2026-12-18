@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
 import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
-import { Baca } from "@/components/Term";
+import { Baca, NoteText } from "@/components/Term";
 import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, checkBuild, checkTyped, gapExercises, LESSON_INTRO, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
 import { kanjiTrack, type Track } from "@/lib/pathTracks";
 import type { UnitDetail } from "@/lib/unitPacks";
@@ -742,7 +742,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
                       </span>
                       <span className="learn-meaning">
                         {it.meaning}
-                        {it.note && <small>{it.note}</small>}
+                        {it.note && <NoteText note={it.note} className="learn-note" />}
                       </span>
                     </button>
                   </li>
