@@ -18,7 +18,7 @@ export default defineLanguage({
   vocab: `
 halo | 你好 | nǐ hǎo
 pagi | 早上好 | zǎoshang hǎo
-malam | 晚上好 | wǎnshang hǎo
+malam | 晚上好 | wǎnshang hǎo | jarang dipakai sehari-hari; lebih sering: 你好 (nǐ hǎo); 晚上好 dipakai di acara resmi atau layanan
 terimakasih | 谢谢 | xièxie
 samasama | 不客气 | bú kèqi
 maaf | 对不起 | duìbuqǐ
@@ -52,8 +52,8 @@ ibu | 妈妈 | māma | formal: 母亲 (mǔqīn)
 anak | 孩子 | háizi
 saudaralk | 哥哥 / 弟弟 | gēge / dìdi | kakak / adik laki-laki
 saudarapr | 姐姐 / 妹妹 | jiějie / mèimei | kakak / adik perempuan
-suami | 丈夫 | zhàngfu
-istri | 妻子 | qīzi
+suami | 丈夫 | zhàngfu | jarang dipakai sehari-hari; lebih sering: 老公 (lǎogōng); 丈夫 terdengar resmi
+istri | 妻子 | qīzi | jarang dipakai sehari-hari; lebih sering: 老婆 (lǎopo); 妻子 terdengar resmi
 kakek | 爷爷 | yéye | dari pihak ibu: 外公 (wàigōng)
 nenek | 奶奶 | nǎinai | dari pihak ibu: 外婆 (wàipó)
 makan | 吃 | chī
@@ -207,14 +207,14 @@ penduduk | 人口 | rénkǒu | warga: 居民 (jūmín)
 kebijakan | 政策 | zhèngcè
 sukarelawan | 志愿者 | zhìyuànzhě
 daurulang | 回收 | huíshōu | daur ulang: 循环利用
-menghemat | 节约 | jiéyuē
+menghemat | 节约 | jiéyuē | jarang dipakai sehari-hari; lebih sering: 省 (shěng), mis. 省钱 (shěng qián)
 melindungi | 保护 | bǎohù
 # ---------- B2: diskusi
-namun | 然而 | rán'ér | santai: 但是
-olehkarena | 因此 | yīncǐ
-selainitu | 此外 | cǐwài | juga: 而且
+namun | 然而 | rán'ér | jarang dipakai sehari-hari; lebih sering: 但是 (dànshì)
+olehkarena | 因此 | yīncǐ | jarang dipakai sehari-hari; lebih sering: 所以 (suǒyǐ)
+selainitu | 此外 | cǐwài | jarang dipakai sehari-hari; lebih sering: 而且 (érqiě) atau 另外 (lìngwài)
 meskipun | 尽管 | jǐnguǎn | santai: 虽然
-menurutsaya | 在我看来 | zài wǒ kànlái
+menurutsaya | 在我看来 | zài wǒ kànlái | jarang dipakai sehari-hari; lebih sering: 我觉得 (wǒ juéde)
 sebaliknya | 相反 | xiāngfǎn
 alasan | 理由 | lǐyóu | juga: 原因 (sebab)
 kesimpulan | 结论 | jiélùn
@@ -331,7 +331,7 @@ komputasiawan | 云计算 | yún jìsuàn
 memprogram | 编程 | biānchéng
 reservasi | 预订 | yùdìng
 tamuhotel | 住客 | zhùkè | juga: 客人
-resepsionis | 前台接待 | qiántái jiēdài
+resepsionis | 前台 | qiántái | lengkap/resmi: 前台接待 (qiántái jiēdài)
 fasilitas | 设施 | shèshī
 keluhan | 投诉 | tóusù
 rencanaperjalanan | 行程 | xíngchéng
@@ -350,7 +350,7 @@ sasaran | 目标 | mùbiāo
 presentasi | 演示 | yǎnshì | juga: 汇报
 pangsapasar | 市场份额 | shìchǎng fèn'é
 # Kosakata tambahan A1–B1 (sumber: Wiktionary, CC BY-SA; diperiksa ulang)
-siang | 下午好 | xiàwǔhǎo
+siang | 下午好 | xiàwǔhǎo | jarang dipakai sehari-hari; lebih sering: 你好 (nǐ hǎo); 下午好 dipakai di acara resmi atau layanan
 selamatdatang | 欢迎 | huānyíng
 tolong | 请 | qǐng
 selamat | 恭喜 | gōngxǐ
@@ -379,7 +379,7 @@ alamat | 地址 | dìzhǐ
 kota | 城市 | chéngshì
 mengerti | 明白 | míngbái
 tahu | 知道 | zhīdao
-menikah | 已婚 | yǐhūn
+menikah | 已婚 | yǐhūn | jarang dipakai sehari-hari; lebih sering: 结婚了 (jiéhūn le); 已婚 dipakai di formulir
 lajang | 单身 | dānshēn
 nol | 零 | líng
 sebelas | 十一 | shíyī
@@ -402,7 +402,7 @@ nomor | 号码 | hàomǎ
 menghitung | 数 | shǔ
 semua | 所有 | suǒyǒu
 orangtua | 父母 | fùmǔ
-bayi | 婴儿 | yīng'ér
+bayi | 婴儿 | yīng'ér | jarang dipakai sehari-hari; lebih sering: 宝宝 (bǎobao); 婴儿 lebih ke istilah tulisan
 putra | 儿子 | érzi
 putri | 女儿 | nǚ'ér
 cucu | 孙子 | sūnzi
@@ -446,7 +446,7 @@ pedas | 辣 | là
 menit | 分钟 | fēnzhōng
 detik | 秒钟 | miǎozhōng
 siangh | 下午 | xiàwǔ
-malamh | 夜晚 | yèwǎn
+malamh | 夜晚 | yèwǎn | jarang dipakai sehari-hari; lebih sering: 晚上 (wǎnshang) atau 夜里 (yèli); 夜晚 terdengar sastra
 sore | 晚上 | wǎnshang
 senin | 星期一 | xīngqīyī
 selasa | 星期二 | xīngqī'èr
@@ -454,7 +454,7 @@ rabu | 星期三 | xīngqīsān
 kamis | 星期四 | xīngqīsì
 jumat | 星期五 | xīngqīwǔ
 sabtu | 星期六 | xīngqīliù
-hariminggu | 星期日 | xīngqīrì
+hariminggu | 星期日 | xīngqīrì | jarang dipakai sehari-hari; lebih sering: 星期天 (xīngqītiān); 星期日 umum di tulisan
 terlambat | 迟到 | chídào
 awal | 早 | zǎo
 selalu | 总是 | zǒngshì
@@ -530,7 +530,7 @@ telinga | 耳朵 | ěrduo
 gigi | 牙齿 | yáchǐ
 rambut | 头发 | tóufa
 jari | 手指 | shǒuzhǐ
-punggung | 背部 | bèibù
+punggung | 后背 | hòubèi | istilah medis/tulisan: 背部 (bèibù)
 jantung | 心脏 | xīnzàng
 darah | 血 | xuè
 batuk | 咳嗽 | késou
@@ -542,21 +542,21 @@ istirahat | 休息 | xiūxí
 salju | 雪 | xuě
 awan | 云 | yún
 langit | 天 | tiān
-badai | 风暴 | fēngbào
+badai | 风暴 | fēngbào | jarang dipakai sehari-hari; lebih sering: 暴风雨 (bàofēngyǔ); topan: 台风 (táifēng)
 petir | 闪电 | shǎndiàn
 hangat | 暖和 | nuǎnhuó
 sejuk | 凉快 | liángkuài
 basah | 湿 | shī
 kering | 干 | gān
-bintang | 星 | xīng
+bintang | 星星 | xīngxing
 bulanlangit | 月亮 | yuèliàng
 hutan | 森林 | sēnlín
 danau | 湖 | hú
 pulau | 岛 | dǎo
 pohon | 树 | shù
 bunga | 花 | huā
-batu | 石 | shí
-musimpanas | 夏季 | xiàjì
+batu | 石头 | shítou
+musimpanas | 夏天 | xiàtiān | lebih resmi: 夏季 (xiàjì)
 musimdingin | 冬天 | dōngtiān
 bangun | 醒 | xǐng
 mandi | 洗澡 | xǐzǎo
@@ -565,8 +565,8 @@ membersihkan | 打扫 | dǎsǎo
 membuka | 开 | kāi
 menutup | 关 | guān
 menelepon | 打电话 | dǎ diànhuà
-mengirim | 发送 | fāsòng
-membantu | 帮助 | bāngzhù
+mengirim | 发送 | fāsòng | jarang dipakai sehari-hari; lebih sering: 发 (fā); kirim paket atau surat: 寄 (jì)
+membantu | 帮助 | bāngzhù | jarang dipakai sehari-hari; lebih sering: 帮 (bāng); juga 帮忙 (bāngmáng)
 bertanya | 问 | wèn
 menjawab | 回答 | huídá
 mendengarkan | 听 | tīng
@@ -603,7 +603,7 @@ penerbangan | 航班 | hángbān
 tujuan | 目的地 | mùdìdì
 perjalananw | 旅行 | lǚxíng
 matauang | 货币 | huòbì
-menukar | 兑换 | duìhuàn
+menukar | 兑换 | duìhuàn | jarang dipakai sehari-hari; lebih sering: 换 (huàn); tukar uang: 换钱 (huàn qián)
 berkemas | 收拾行李 | shōushi xíngli
 kedatangan | 到达 | dàodá
 keberangkatan | 出发 | chūfā
@@ -611,7 +611,7 @@ perbatasan | 边境 | biānjìng
 beacukai | 海关 | hǎiguān
 asing | 外国的 | wàiguóde
 luarnegeri | 国外 | guówài
-menginap | 住宿 | zhùsù
+menginap | 住宿 | zhùsù | jarang dipakai sehari-hari; lebih sering: 住 (zhù); 住宿 = penginapan, istilah resmi
 petualangan | 冒险 | màoxiǎn
 budayaw | 文化 | wénhuà
 kecewa | 失望 | shīwàng
@@ -632,17 +632,17 @@ harapan | 希望 | xīwàng
 perasaanw | 感情 | gǎnqíng
 percaya | 相信 | xiāngxìn
 berpikir | 想 | xiǎng
-merasa | 感到 | gǎndào
+merasa | 感到 | gǎndào | jarang dipakai sehari-hari; lebih sering: 觉得 (juéde)
 ide | 主意 | zhǔyi
 kisah | 故事 | gùshi
 sebelum | ...以前 | ...yǐqián
 sesudah | 以后 | yǐhòu
-segera | 不久 | bùjiǔ
+segera | 马上 | mǎshàng | tak lama kemudian: 不久 (bùjiǔ)
 akhirnya | 终于 | zhōngyú
 tibatiba | 突然 | tūrán
 masakecil | 童年 | tóngnián
 kenangan | 回忆 | huíyì
-kejadian | 事件 | shìjiàn
+kejadian | 事件 | shìjiàn | jarang dipakai sehari-hari; lebih sering: 事情 (shìqing) atau 事 (shì); 事件 = insiden, kata berita
 terjadi | 发生 | fāshēng
 ingat | 记得 | jìde
 lupa | 忘记 | wàngjì
@@ -650,7 +650,7 @@ berubah | 变 | biàn
 tumbuh | 长大 | zhǎngdà
 pindah | 搬家 | bānjiā
 lulus | 毕业 | bìyè
-mencoba | 尝试 | chángshì
+mencoba | 尝试 | chángshì | jarang dipakai sehari-hari; lebih sering: 试 (shì), mis. 试试 (shìshi)
 memutuskan | 决定 | juédìng | 解决 (jiějué) = menyelesaikan masalah
 kesempatan | 机会 | jīhuì
 keputusan | 决定 | juédìng
@@ -687,7 +687,7 @@ kemiskinan | 贫困 | pínkùn
 mencemari | 污染 | wūrǎn | sama dengan nominanya
 mengurangi | 减少 | jiǎnshǎo
 misalnya | 例如 | lìrú | santai: 比如 (bǐrú)
-sehingga | 从而 | cóng'ér | santai: 所以 (suǒyǐ)
+sehingga | 从而 | cóng'ér | jarang dipakai sehari-hari; lebih sering: 所以 (suǒyǐ)
 dengankatalain | 换句话说 | huàn jù huà shuō
 singkatnya | 总之 | zǒngzhī | juga: 简而言之 (jiǎn ér yán zhī)
 argumen | 论点 | lùndiǎn
@@ -984,7 +984,7 @@ uangsewa | 房租 | fángzū
 pemilikrumah | 房东 | fángdōng
 tetangga | 邻居 | línjū
 ruangtamu | 客厅 | kètīng
-kamarmandi | 浴室 | yùshì | kamar mandi sekaligus toilet: 卫生间 (wèishēngjiān)
+kamarmandi | 浴室 | yùshì | jarang dipakai sehari-hari; lebih sering: 卫生间 (wèishēngjiān); 浴室 = ruang mandi/shower
 dapur | 厨房 | chúfáng
 kamartidur | 卧室 | wòshì
 jendela | 窗户 | chuānghu
@@ -1083,7 +1083,7 @@ gosip | 八卦 | bāguà
 hubungan | 关系 | guānxi
 pacar | 男朋友 / 女朋友 | nánpéngyou / nǚpéngyou | pacar laki-laki / perempuan
 reuni | 同学聚会 | tóngxué jùhuì
-obrolan | 谈话 | tánhuà | ngobrol santai: 聊天 (liáotiān)
+obrolan | 谈话 | tánhuà | jarang dipakai sehari-hari; lebih sering: 聊天 (liáotiān); 谈话 = pembicaraan serius
 mengundang | 邀请 | yāoqǐng
 menolak | 拒绝 | jùjué
 menerima | 接受 | jiēshòu | menerima barang: 收到 (shōudào)
@@ -1134,13 +1134,13 @@ salah | 错 | cuò
 kesal | 烦 | fán | sangat kesal: 生气 (shēngqì)
 `,
   phrases: `
-s1 | 你好吗？ | nǐ hǎo ma?
+s1 | 你好吗？ | nǐ hǎo ma? | jarang dipakai sehari-hari; lebih sering: 最近怎么样？ (zuìjìn zěnmeyàng?)
 s2 | 我很好。 | wǒ hěn hǎo.
 s3 | 很高兴认识你。 | hěn gāoxìng rènshi nǐ.
 s4 | 回头见。 | huítóu jiàn.
 k1 | 我叫丽娜。 | wǒ jiào Lìnà.
 k2 | 你叫什么名字？ | nǐ jiào shénme míngzi?
-k3 | 我来自印度尼西亚。 | wǒ láizì Yìndùníxīyà.
+k3 | 我是从印尼来的。 | wǒ shì cóng Yìnní lái de. | lebih resmi: 我来自印度尼西亚
 k4 | 我听不懂。 | wǒ tīng bu dǒng.
 k5 | 请说慢一点。 | qǐng shuō màn yìdiǎn.
 a1 | 你多大了？ | nǐ duō dà le?

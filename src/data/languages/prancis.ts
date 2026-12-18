@@ -89,12 +89,12 @@ hotel | l'hôtel
 berapa | combien
 harga | le prix
 mahal | cher
-murah | bon marché
+murah | bon marché |  | jarang dipakai sehari-hari; lebih sering: pas cher
 uang | l'argent
 membeli | acheter
 toko | le magasin
-ini | ceci | lisan: ça
-itu | cela
+ini | ceci |  | jarang dipakai sehari-hari; lebih sering: ça; ça bisa berarti ini atau itu
+itu | cela |  | jarang dipakai sehari-hari; lebih sering: ça
 membayar | payer
 mobil | la voiture
 bus | le bus
@@ -166,7 +166,7 @@ menarik | intéressant
 membosankan | ennuyeux
 setuju | être d'accord
 pendapat | l'avis | | juga: l'opinion
-dulu | autrefois | | kebiasaan lampau memakai imparfait
+dulu | autrefois |  | jarang dipakai sehari-hari; lebih sering: avant; kebiasaan lampau memakai imparfait
 nanti | plus tard
 rencana | le projet
 mimpi | le rêve
@@ -213,7 +213,7 @@ melindungi | protéger
 namun | cependant | | juga: toutefois
 olehkarena | par conséquent | | juga: c'est pourquoi
 selainitu | de plus | | juga: en outre
-meskipun | bien que | | + subjonctif
+meskipun | bien que |  | jarang dipakai sehari-hari; lebih sering: même si; bien que + subjonctif
 menurutsaya | à mon avis
 sebaliknya | au contraire
 alasan | la raison
@@ -327,7 +327,7 @@ katasandi | le mot de passe
 server | le serveur
 pembaruan | la mise à jour
 cadangan | la sauvegarde
-komputasiawan | l'informatique en nuage (f) | | sehari-hari: le cloud
+komputasiawan | l'informatique en nuage (f) |  | jarang dipakai sehari-hari; lebih sering: le cloud
 memprogram | programmer | | santai: coder
 reservasi | la réservation
 tamuhotel | le client | | juga: l'hôte (f) di bahasa formal
@@ -513,7 +513,7 @@ halte | l'arrêt de bus
 pelabuhan | le port
 jadwal | l'horaire
 kursi | la place
-sopir | le conducteur | perempuan: la conductrice
+sopir | le chauffeur |  | perempuan: la chauffeuse; pengemudi secara umum: le conducteur
 lalulintas | la circulation
 kemacetan | l'embouteillage
 menunggu | attendre
@@ -559,7 +559,7 @@ batu | la pierre
 musimpanas | l'été
 musimdingin | l'hiver
 bangun | se réveiller
-mandi | prendre un bain
+mandi | prendre une douche |  | berendam di bak: prendre un bain
 mencuci | laver
 membersihkan | nettoyer
 membuka | ouvrir
@@ -618,7 +618,7 @@ kecewa | déçu
 bangga | fier
 malu | embarrassé
 terkejut | surpris
-bingung | confus
+bingung | confus |  | jarang dipakai sehari-hari; lebih sering: perdu (Je suis un peu perdu); confus juga berarti malu atau sungkan
 gugup | nerveux
 tenang | calme
 kesepian | seul
@@ -627,7 +627,7 @@ bosan | s'ennuyer
 puas | satisfait
 bersyukur | reconnaissant
 cinta | l'amour
-benci | haïr
+benci | détester |  | lebih kuat dan jarang dipakai sehari-hari: haïr
 harapan | l'espoir
 perasaanw | le sentiment
 percaya | croire
@@ -639,7 +639,7 @@ sebelum | avant
 sesudah | après
 segera | bientôt
 akhirnya | enfin
-tibatiba | soudainement
+tibatiba | soudainement |  | jarang dipakai sehari-hari; lebih sering: tout à coup
 masakecil | l'enfance
 kenangan | le souvenir
 kejadian | l'événement
@@ -656,7 +656,7 @@ kesempatan | l'occasion
 keputusan | la décision
 sejarah | l'histoire
 # B2–C2 tambahan
-atasan | le supérieur hiérarchique | | santai: le chef; perempuan: la supérieure
+atasan | le supérieur hiérarchique |  | jarang dipakai sehari-hari; lebih sering: le chef; perempuan: la supérieure
 karyawan | l'employé | | perempuan: l'employée
 perusahaan | l'entreprise | | juga: la société
 lowongan | l'offre d'emploi | | feminin; juga: le poste vacant
@@ -866,7 +866,7 @@ asuransi | l'assurance | | feminin
 kebangkrutan | la faillite
 monopoli | le monopole
 berinvestasi | investir
-menabung | épargner | | santai: mettre de l'argent de côté
+menabung | épargner |  | jarang dipakai sehari-hari; lebih sering: économiser, mettre de l'argent de côté
 kuesioner | le questionnaire
 responden | la personne interrogée | | jamak: les personnes interrogées; juga: le répondant
 korelasi | la corrélation
@@ -874,7 +874,7 @@ makalah | l'article scientifique | | maskulin; makalah konferensi: la communicat
 referensi | la référence | | daftar pustaka: la bibliographie
 beasiswa | la bourse d'études | | singkat: la bourse
 gelarakademik | le diplôme universitaire | | juga: le grade universitaire
-dosen | l'enseignant-chercheur | | perempuan: l'enseignante-chercheuse; santai: le prof de fac
+dosen | l'enseignant-chercheur |  | jarang dipakai sehari-hari; lebih sering: le prof de fac; perempuan: l'enseignante-chercheuse
 meneliti | faire des recherches | | juga: étudier
 menerbitkan | publier
 pemilih | l'électeur | | perempuan: l'électrice
@@ -909,7 +909,7 @@ mendiagnosis | diagnostiquer
 merawat | soigner | | juga: prendre soin de
 pengaturan | les paramètres | | juga: les réglages
 pesangalat | le message d'erreur
-jaringannirkabel | le réseau sans fil | | santai: le wifi
+jaringannirkabel | le réseau sans fil |  | jarang dipakai sehari-hari; lebih sering: le wifi
 pemeliharaan | la maintenance
 autentikasi | l'authentification | | feminin
 akses | l'accès | | maskulin

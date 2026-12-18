@@ -25,15 +25,15 @@ maaf | ごめんなさい | gomen nasai
 permisi | すみません | sumimasen | juga untuk memanggil pelayan
 ya | はい | hai
 tidak | いいえ | iie
-dadah | さようなら | sayōnara
+dadah | さようなら | sayōnara | jarang dipakai sehari-hari; lebih sering: じゃあね (jā ne) / またね (mata ne); さようなら terasa seperti pisah lama
 saya | 私 | watashi | わたし
-kamu | あなた | anata | lebih sopan memakai nama + さん
+kamu | あなた | anata | jarang dipakai sehari-hari; lebih sering: nama + さん (-san); あなた bisa terdengar kurang sopan
 nama | 名前 | namae | なまえ
 teman | 友達 | tomodachi | ともだち
 guru | 先生 | sensei | せんせい
 pelajar | 学生 | gakusei | がくせい
 negara | 国 | kuni | くに
-bahasa | 言語 | gengo | げんご; nama bahasa memakai akhiran 〜語 (-go)
+bahasa | 言語 | gengo | jarang dipakai sehari-hari; lebih sering: 言葉 (kotoba); げんご; nama bahasa memakai akhiran 〜語 (-go)
 indonesia | インドネシア | Indoneshia
 berbicara | 話す | hanasu | はなす
 satu | 一 | ichi | いち
@@ -148,14 +148,14 @@ akhirpekan | 週末 | shūmatsu | しゅうまつ
 suka | 好き | suki | すき; pola: 〜が好きです
 paspor | パスポート | pasupōto
 koper | スーツケース | sūtsukēsu
-pantai | 海岸 | kaigan | かいがん; sehari-hari: ビーチ
+pantai | 海岸 | kaigan | jarang dipakai sehari-hari; lebih sering: ビーチ (bīchi) atau 海 (umi); かいがん
 peta | 地図 | chizu | ちず
 pemesanan | 予約 | yoyaku | よやく
 turis | 観光客 | kankōkyaku | かんこうきゃく
 oleholeh | お土産 | omiyage | おみやげ
 pemandangan | 景色 | keshiki | けしき
 pengalaman | 経験 | keiken | けいけん
-mengunjungi | 訪れる | otozureru | おとずれる; sehari-hari: 行く
+mengunjungi | 訪れる | otozureru | jarang dipakai sehari-hari; lebih sering: 行く (iku); おとずれる
 senang | うれしい | ureshii
 sedih | 悲しい | kanashii | かなしい
 marah | 怒る | okoru | おこる; kata kerja
@@ -195,7 +195,7 @@ privasi | プライバシー | puraibashī
 aplikasi | アプリ | apuri
 iklan | 広告 | kōkoku | こうこく
 sumber | 情報源 | jōhōgen | じょうほうげん
-ai | 人工知能 | jinkō chinō | じんこうちのう; juga AI (エーアイ)
+ai | 人工知能 | jinkō chinō | jarang dipakai sehari-hari; lebih sering: AI (ēai); じんこうちのう
 mengunduh | ダウンロードする | daunrōdo suru
 menyebarkan | 広める | hiromeru | ひろめる; berita palsu menyebar: 拡散する (kakusan suru)
 # ---------- B2: lingkungan
@@ -210,11 +210,11 @@ daurulang | リサイクルする | risaikuru suru
 menghemat | 節約する | setsuyaku suru | せつやくする
 melindungi | 守る | mamoru | まもる; juga 保護する (hogo suru)
 # ---------- B2: diskusi
-namun | しかし | shikashi
-olehkarena | したがって | shitagatte | lebih santai: だから
+namun | しかし | shikashi | jarang dipakai sehari-hari; lebih sering: でも (demo)
+olehkarena | したがって | shitagatte | jarang dipakai sehari-hari; lebih sering: だから (dakara)
 selainitu | さらに | sarani | juga: その上 (sono ue)
-meskipun | にもかかわらず | ni mo kakawarazu | santai: のに / けど
-menurutsaya | 私の考えでは | watashi no kangae de wa | わたしのかんがえでは
+meskipun | にもかかわらず | ni mo kakawarazu | jarang dipakai sehari-hari; lebih sering: のに (noni) / けど (kedo)
+menurutsaya | 私の考えでは | watashi no kangae de wa | jarang dipakai sehari-hari; lebih sering: 〜と思います (to omoimasu); わたしのかんがえでは
 sebaliknya | 逆に | gyaku ni | ぎゃくに
 alasan | 理由 | riyū | りゆう
 kesimpulan | 結論 | ketsuron | けつろん
@@ -296,7 +296,7 @@ konteks | 文脈 | bunmyaku | ぶんみゃく
 nuansa | ニュアンス | nyuansu
 ironi | 皮肉 | hiniku | ひにく
 retorika | 修辞 | shūji | しゅうじ; juga レトリック
-implikasi | 含意 | gan'i | がんい
+implikasi | 含意 | gan'i | jarang dipakai sehari-hari; lebih sering: 意味合い (imiai); がんい
 # ---------- C2: kiasan
 peribahasa | ことわざ | kotowaza
 kiasan | 比喩 | hiyu | ひゆ
@@ -331,10 +331,10 @@ komputasiawan | クラウドコンピューティング | kuraudo konpyūtingu
 memprogram | プログラミングする | puroguramingu suru
 reservasi | 予約 | yoyaku | よやく
 tamuhotel | 宿泊客 | shukuhakukyaku | しゅくはくきゃく
-resepsionis | 受付係 | uketsukegakari | meja depan: フロント
+resepsionis | 受付係 | uketsukegakari | jarang dipakai sehari-hari; lebih sering: 受付の人 (uketsuke no hito); うけつけがかり; meja depan: フロント
 fasilitas | 設備 | setsubi | せつび
 keluhan | 苦情 | kujō | くじょう; juga: クレーム
-rencanaperjalanan | 旅程 | ryotei | りょてい
+rencanaperjalanan | 旅程 | ryotei | jarang dipakai sehari-hari; lebih sering: 旅行の日程 (ryokō no nittei); りょてい
 pemanduwisata | ツアーガイド | tsuā gaido
 paketwisata | パックツアー | pakku tsuā
 pembatalan | キャンセル | kyanseru | resmi: 取り消し
@@ -354,29 +354,29 @@ siang | こんにちは | konnichiwa
 selamatdatang | ようこそ | yōkoso
 tolong | お願いします | onegai shimasu | おねがいします
 selamat | おめでとう | omedetō
-baik | 良い | yoi | いい / よい
+baik | 良い | yoi | jarang dipakai sehari-hari; lebih sering: いい (ii); bentuk lain tetap よ-, mis. よかった
 oke | オーケー | ōkē | akrab: いいよ (ii yo)
 tuan | 〜さん | -san | sangat sopan: 〜様 (-sama)
-nyonya | 奥様 | okusama | おくさま
+nyonya | 奥様 | okusama | jarang dipakai sehari-hari; lebih sering: nama + さん (-san); おくさま; 奥様 = istri orang lain, sangat sopan
 selamattidur | おやすみなさい | oyasuminasai
 sampaijumpa | じゃあね | jā ne
 ulangtahun | お誕生日おめでとうございます | o-tanjōbi omedetō gozaimasu | おたんじょうびおめでとうございます
-dia | 彼 | kare | かれ
+dia | 彼 | kare | jarang dipakai sehari-hari; lebih sering: あの人 (ano hito) atau nama + さん; かれ; 彼 juga berarti pacar
 kami | 私達 | watashitachi | わたしたち
 mereka | 彼ら | karera | かれら
 siapa | 誰 | dare | だれ
 apa | 何 | nani | なに
-bagaimana | どのように | dono yō ni
+bagaimana | どう | dō | juga どうやって (dōyatte) untuk cara; lebih resmi: どのように (dono yō ni)
 dari | から | kara
 tinggal | 住む | sumu | すむ
-umur | 年齢 | nenrei | ねんれい
+umur | 年齢 | nenrei | jarang dipakai sehari-hari; lebih sering: 年 (toshi), mis. 何歳ですか; ねんれい
 pekerjaan | 仕事 | shigoto | しごと
 orang | 人 | hito | ひと
 lakilaki | 男の人 | otoko no hito | おとこのひと
 perempuan | 女の人 | onna no hito | おんなのひと
 telepon | 電話 | denwa | でんわ
 alamat | 住所 | jūsho | じゅうしょ
-kota | 都市 | toshi | とし
+kota | 町 | machi | まち; 都市 (toshi) = kota besar, lebih resmi
 mengerti | 分かる | wakaru | わかる
 tahu | 知る | shiru | しる
 menikah | 結婚している | kekkon shite iru
@@ -396,11 +396,11 @@ pertama | 一番目 | ichiban-me | いちばんめ
 kedua | 二番目 | niban-me | にばんめ
 ketiga | 三番目 | sanban-me | さんばんめ
 setengah | 半分 | hanbun | はんぶん
-banyak | 多くの | ōkuno | おおくの
+banyak | たくさん | takusan | lebih resmi/tulisan: 多くの (ōku no)
 sedikit | 少し | sukoshi | すこし
 nomor | 番号 | bangō | ばんごう
 menghitung | 数える | kazoeru | かぞえる
-semua | 全て | subete | すべて
+semua | 全部 | zenbu | ぜんぶ; untuk orang: みんな (minna); lebih resmi: 全て (subete)
 orangtua | 親 | oya | おや
 bayi | 赤ちゃん | akachan | あかちゃん
 putra | 息子 | musuko | むすこ
@@ -417,13 +417,13 @@ tinggi | 高い | takai | たかい
 pendek | 低い | hikui | ひくい
 muda | 若い | wakai | わかい
 tua | 年をとった | toshi o totta | としをとった
-cantik | 美しい | utsukushii | うつくしい
-tampan | ハンサムな | hansamu na
-mencintai | 愛する | aisuru | あいする
+cantik | きれい | kirei | juga berarti bersih; lebih resmi/tulisan: 美しい (utsukushii)
+tampan | かっこいい | kakkoii | juga イケメン (ikemen); ハンサム terdengar kuno
+mencintai | 愛する | aisuru | jarang dipakai sehari-hari; lebih sering: 好き (suki) / 大好き (daisuki); あいする
 pernikahan | 結婚式 | kekkonshiki | けっこんしき
-sarapan | 朝食 | chōshoku | ちょうしょく
-makansiang | 昼食 | chūshoku | ちゅうしょく
-makanmalam | 夕食 | yūshoku | ゆうしょく
+sarapan | 朝ご飯 | asagohan | あさごはん; lebih resmi: 朝食 (chōshoku)
+makansiang | 昼ご飯 | hirugohan | ひるごはん; lebih resmi: 昼食 (chūshoku)
+makanmalam | 晩ご飯 | bangohan | ばんごはん; juga 夕ご飯 (yūgohan); lebih resmi: 夕食 (yūshoku)
 daging | 肉 | niku | にく
 sayur | 野菜 | yasai | やさい
 buah | 果物 | kudamono | くだもの
@@ -483,7 +483,7 @@ menyeberang | 渡る | wataru | わたる
 pintu | ドア | doa
 kamar | 部屋 | heya | へや
 lantai | 階 | kai | かい
-baju | 衣服 | ifuku | いふく
+baju | 服 | fuku | ふく; lebih resmi: 衣服 (ifuku)
 celana | ズボン | zubon
 kemeja | シャツ | shatsu
 sepatu | 靴 | kutsu | くつ
@@ -503,11 +503,11 @@ barua | 新しい | atarashii | あたらしい
 kartu | カード | kādo
 diskon | 割引 | waribiki | わりびき
 menjual | 売る | uru | うる
-kasir | レジ係 | reji-gakari | レジがかり
+kasir | レジ係 | reji-gakari | jarang dipakai sehari-hari; lebih sering: レジの人 (reji no hito); レジがかり
 buka | 開いている | aite iru | あいている
 tutup | 閉まっている | shimatte iru | しまっている
 kapal | 船 | fune | ふね
-motor | オートバイ | ōtobai
+motor | バイク | baiku | lebih resmi/kuno: オートバイ (ōtobai)
 taksi | タクシー | takushī
 halte | バス停 | basutei | バスてい
 pelabuhan | 港 | minato | みなと
@@ -515,7 +515,7 @@ jadwal | 時刻表 | jikokuhyō | じこくひょう
 kursi | 席 | seki | せき
 sopir | 運転手 | untenshu | うんてんしゅ
 lalulintas | 交通 | kōtsū | こうつう
-kemacetan | 交通渋滞 | kōtsū jūtai | こうつうじゅうたい
+kemacetan | 渋滞 | jūtai | じゅうたい; lengkap: 交通渋滞 (kōtsū jūtai)
 menunggu | 待つ | matsu | まつ
 cepat | 速い | hayai | はやい
 lambat | 遅い | osoi | おそい
@@ -543,7 +543,7 @@ salju | 雪 | yuki | ゆき
 awan | 雲 | kumo | くも
 langit | 空 | sora | そら
 badai | 嵐 | arashi | あらし
-petir | 稲妻 | inazuma | いなずま
+petir | 雷 | kaminari | かみなり; 稲妻 (inazuma) = kilatan petir, lebih puitis
 hangat | 暖かい | atatakai | あたたかい
 sejuk | 涼しい | suzushii | すずしい
 basah | 濡れた | nureta | ぬれた
@@ -558,7 +558,7 @@ bunga | 花 | hana | はな
 batu | 石 | ishi | いし
 musimpanas | 夏 | natsu | なつ
 musimdingin | 冬 | fuyu | ふゆ
-bangun | 目覚める | mezameru | めざめる
+bangun | 起きる | okiru | おきる; lebih tulisan: 目覚める (mezameru)
 mandi | お風呂に入る | ofuro ni hairu | おふろにはいる
 mencuci | 洗う | arau | あらう
 membersihkan | 掃除する | sōji suru | そうじする
@@ -574,7 +574,7 @@ berjalan | 歩く | aruku | あるく
 berlari | 走る | hashiru | はしる
 duduk | 座る | suwaru | すわる
 berdiri | 立つ | tatsu | たつ
-memberi | 与える | ataeru | あたえる
+memberi | あげる | ageru | kepada saya: くれる (kureru); lebih resmi: 与える (ataeru)
 mengambil | 取る | toru | とる
 melihat | 見る | miru | みる
 bertemu | 会う | au | あう
@@ -596,7 +596,7 @@ memancing | 釣りをする | tsuri o suru | つりをする
 bersepeda | 自転車に乗る | jitensha ni noru | じてんしゃにのる
 mendaki | 登山する | tozan suru | とざんする
 kegemaran | 趣味 | shumi | しゅみ
-liburan | 休暇 | kyūka | きゅうか
+liburan | 休暇 | kyūka | jarang dipakai sehari-hari; lebih sering: 休み (yasumi), mis. 夏休み; きゅうか
 visa | ビザ | biza
 bagasi | 荷物 | nimotsu | にもつ
 penerbangan | フライト | furaito
@@ -614,7 +614,7 @@ luarnegeri | 海外に | kaigai ni | かいがいに
 menginap | 泊まる | tomaru | とまる
 petualangan | 冒険 | bōken | ぼうけん
 budayaw | 文化 | bunka | ぶんか
-kecewa | 失望した | shitsubō shita | しつぼうした
+kecewa | がっかりした | gakkari shita | lebih resmi/tulisan: 失望した (shitsubō shita)
 bangga | 誇らしい | hokorashii | ほこらしい
 malu | 恥ずかしい | hazukashii | はずかしい
 terkejut | びっくりした | bikkuri-shita
@@ -627,14 +627,14 @@ bosan | 退屈した | taikutsu shita | たいくつした
 puas | 満足した | manzoku shita | まんぞくした
 bersyukur | 感謝している | kansha shite iru | かんしゃしている
 cinta | 愛 | ai | あい
-benci | 憎む | nikumu | にくむ
+benci | 憎む | nikumu | jarang dipakai sehari-hari; lebih sering: 嫌い (kirai), mis. 〜が嫌い; にくむ
 harapan | 希望 | kibō | きぼう
-perasaanw | 感情 | kanjō | かんじょう
+perasaanw | 気持ち | kimochi | きもち; 感情 (kanjō) = emosi, lebih resmi
 percaya | 信じる | shinjiru | しんじる
 berpikir | 考える | kangaeru | かんがえる
 merasa | 感じる | kanjiru | かんじる
 ide | アイデア | aidea
-kisah | 物語 | monogatari | ものがたり
+kisah | 物語 | monogatari | jarang dipakai sehari-hari; lebih sering: 話 (hanashi); ものがたり; 物語 = kisah/dongeng
 sebelum | …の前に | … no mae ni | …のまえに
 sesudah | …の後で | … no ato de | …のあとで
 segera | すぐに | sugu ni
@@ -658,17 +658,17 @@ sejarah | 歴史 | rekishi | れきし
 # B2–C2 tambahan
 atasan | 上司 | jōshi | じょうし
 karyawan | 社員 | shain | しゃいん; juga 従業員 (jūgyōin)
-perusahaan | 企業 | kigyō | きぎょう; sehari-hari: 会社 (kaisha)
+perusahaan | 企業 | kigyō | jarang dipakai sehari-hari; lebih sering: 会社 (kaisha); きぎょう
 lowongan | 求人 | kyūjin | きゅうじん
 cuti | 有給休暇 | yūkyū kyūka | ゆうきゅうきゅうか; singkat: 有給 (yūkyū); juga 休暇 (kyūka)
 kenaikanjabatan | 昇進 | shōshin | しょうしん
 lembur | 残業 | zangyō | ざんぎょう
-keterampilan | 技能 | ginō | ぎのう; juga スキル (sukiru)
+keterampilan | 技能 | ginō | jarang dipakai sehari-hari; lebih sering: スキル (sukiru); ぎのう
 mempekerjakan | 雇う | yatou | やとう; merekrut: 採用する (saiyō suru)
-memecat | 解雇する | kaiko suru | かいこする; santai: クビにする
+memecat | 解雇する | kaiko suru | jarang dipakai sehari-hari; lebih sering: クビにする (kubi ni suru); かいこする
 wartawan | 記者 | kisha | きしゃ
 suratkabar | 新聞 | shinbun | しんぶん
-mediasosial | ソーシャルメディア | sōsharu media | juga SNS (esu-enu-esu)
+mediasosial | ソーシャルメディア | sōsharu media | jarang dipakai sehari-hari; lebih sering: SNS (esu-enu-esu)
 situsweb | ウェブサイト | webusaito
 hoaks | デマ | dema | berita palsu: フェイクニュース (feiku nyūsu)
 pengikut | フォロワー | forowā
@@ -715,7 +715,7 @@ tesis | 論文 | ronbun | ろんぶん; skripsi: 卒業論文, tesis S2: 修士�
 statistik | 統計 | tōkei | とうけい
 penemuan | 発見 | hakken | はっけん; penciptaan: 発明 (hatsumei)
 mengamati | 観察する | kansatsu suru | かんさつする
-mengukur | 測定する | sokutei suru | そくていする; sehari-hari: 測る (hakaru)
+mengukur | 測定する | sokutei suru | jarang dipakai sehari-hari; lebih sering: 測る (hakaru); そくていする
 hakim | 裁判官 | saibankan | さいばんかん
 pengacara | 弁護士 | bengoshi | べんごし
 parlemen | 国会 | kokkai | こっかい; umum: 議会 (gikai)
@@ -727,7 +727,7 @@ kejahatan | 犯罪 | hanzai | はんざい
 melanggar | 違反する | ihan suru | いはんする; melanggar hukum: 法律に違反する
 menuntut | 訴える | uttaeru | うったえる; formal: 提訴する (teiso suru)
 seniman | 芸術家 | geijutsuka | げいじゅつか; juga アーティスト
-lukisan | 絵画 | kaiga | かいが; sehari-hari: 絵 (e)
+lukisan | 絵画 | kaiga | jarang dipakai sehari-hari; lebih sering: 絵 (e); かいが
 patung | 彫刻 | chōkoku | ちょうこく; patung sosok: 像 (zō)
 novel | 小説 | shōsetsu | しょうせつ
 puisi | 詩 | shi | し
@@ -735,7 +735,7 @@ teater | 演劇 | engeki | えんげき; gedung: 劇場 (gekijō)
 festival | 祭り | matsuri | まつり; festival film/musik: フェスティバル
 adatistiadat | 風習 | fūshū | ふうしゅう; juga 慣習 (kanshū)
 upacara | 儀式 | gishiki | ぎしき; acara resmi: 式典 (shikiten)
-menciptakan | 創造する | sōzō suru | そうぞうする; karya seni: 創作する (sōsaku suru)
+menciptakan | 創造する | sōzō suru | jarang dipakai sehari-hari; lebih sering: 作る (tsukuru); そうぞうする; karya seni: 創作する (sōsaku suru)
 dokterspesialis | 専門医 | senmon'i | せんもんい
 infeksi | 感染 | kansen | かんせん; penyakit infeksi: 感染症 (kansenshō)
 tekanandarah | 血圧 | ketsuatsu | けつあつ
@@ -777,7 +777,7 @@ penawaran | 供給 | kyōkyū | きょうきゅう; penawaran khusus: 特別オ�
 permintaan | 需要 | juyō | じゅよう
 meluncurkan | 発売する | hatsubai suru | はつばいする; layanan: ローンチする
 kebenaran | 真実 | shinjitsu | しんじつ; kebenaran filosofis: 真理 (shinri)
-kebahagiaan | 幸福 | kōfuku | こうふく; sehari-hari: 幸せ (shiawase)
+kebahagiaan | 幸福 | kōfuku | jarang dipakai sehari-hari; lebih sering: 幸せ (shiawase); こうふく
 moralitas | 道徳 | dōtoku | どうとく
 takdir | 運命 | unmei | うんめい
 martabat | 尊厳 | songen | そんげん
@@ -909,7 +909,7 @@ mendiagnosis | 診断する | shindan suru | しんだんする
 merawat | 看護する | kango suru | かんごする; mengobati: 治療する (chiryō suru); merawat keluarga yang sakit: 看病する (kanbyō suru)
 pengaturan | 設定 | settei | せってい
 pesangalat | エラーメッセージ | erā messēji
-jaringannirkabel | 無線ネットワーク | musen nettowāku | むせんネットワーク; sehari-hari: Wi-Fi (waifai)
+jaringannirkabel | 無線ネットワーク | musen nettowāku | jarang dipakai sehari-hari; lebih sering: Wi-Fi (waifai); むせんネットワーク
 pemeliharaan | メンテナンス | mentenansu | juga 保守 (hoshu)
 autentikasi | 認証 | ninshō | にんしょう
 akses | アクセス | akusesu
@@ -945,7 +945,7 @@ pengorbanan | 犠牲 | gisei | ぎせい
 kerinduan | 恋しさ | koishisa | こいしさ; rindu kampung halaman: 郷愁 (kyōshū)
 keyakinan | 信念 | shinnen | しんねん; yakin akan sesuatu: 確信 (kakushin)
 integritas | 誠実さ | seijitsusa | せいじつさ; juga 高潔さ (kōketsusa)
-merenungkan | 熟考する | jukkō suru | じゅっこうする; merenungkan masa lalu: 振り返る (furikaeru)
+merenungkan | 熟考する | jukkō suru | jarang dipakai sehari-hari; lebih sering: よく考える (yoku kangaeru); じゅっこうする; masa lalu: 振り返る (furikaeru)
 menyadari | 気づく | kizuku | きづく; juga 自覚する (jikaku suru)
 lampiran | 添付資料 | tenpu shiryō | てんぷしりょう; lampiran surel: 添付ファイル (tenpu fairu)
 tembusan | 写し | utsushi | うつし; surel: CC (shī-shī)
@@ -983,7 +983,7 @@ kos | 下宿 | geshuku | げしゅく; rumah berbagi: シェアハウス (shea h
 uangsewa | 家賃 | yachin | やちん
 pemilikrumah | 大家さん | ōya-san | おおやさん
 tetangga | 隣の人 | tonari no hito | となりのひと; orang di sekitar rumah: 近所の人 (kinjo no hito)
-ruangtamu | 居間 | ima | いま; juga リビング (ribingu)
+ruangtamu | 居間 | ima | jarang dipakai sehari-hari; lebih sering: リビング (ribingu); いま
 kamarmandi | お風呂 | o-furo | おふろ; toilet biasanya ruangan terpisah: トイレ
 dapur | 台所 | daidokoro | だいどころ; juga キッチン (kitchin)
 kamartidur | 寝室 | shinshitsu | しんしつ
@@ -1051,7 +1051,7 @@ dokumen | 書類 | shorui | しょるい
 fotokopi | コピー | kopī
 prangko | 切手 | kitte | きって
 amplop | 封筒 | fūtō | ふうとう
-paket | 小包 | kozutsumi | こづつみ; sehari-hari: 荷物 (nimotsu)
+paket | 小包 | kozutsumi | jarang dipakai sehari-hari; lebih sering: 荷物 (nimotsu); こづつみ
 biaya | 料金 | ryōkin | りょうきん; biaya administrasi: 手数料 (tesūryō)
 atm | ATM | ētīemu | エーティーエム
 uangtunai | 現金 | genkin | げんきん
@@ -1063,10 +1063,10 @@ stempel | はんこ | hanko | resmi: 印鑑 (inkan); di Jepang sering menggantik
 mengisi | 記入する | kinyū suru | きにゅうする
 mengantre | 並ぶ | narabu | ならぶ
 menyetor | 預ける | azukeru | あずける; istilah bank: 入金する (nyūkin suru)
-menariktunai | 引き出す | hikidasu | ひきだす; sehari-hari: お金を下ろす (okane o orosu)
+menariktunai | 引き出す | hikidasu | jarang dipakai sehari-hari; lebih sering: お金を下ろす (okane o orosu); ひきだす
 mentransfer | 振り込む | furikomu | ふりこむ
 mencetak | 印刷する | insatsu suru | いんさつする
-melapor | 届け出る | todokederu | とどけでる; melapor ke polisi: 警察に届ける
+melapor | 届け出る | todokederu | jarang dipakai sehari-hari; lebih sering: 届ける (todokeru); とどけでる; melapor ke polisi: 警察に届ける
 menunjukkan | 見せる | miseru | みせる
 berlaku | 有効な | yūkō na | ゆうこうな
 kedaluwarsa | 期限切れの | kigengire no | きげんぎれの
@@ -1106,7 +1106,7 @@ masalahw | 問題 | mondai | もんだい; masalah tak terduga: トラブル (to
 kerusakan | 故障 | koshō | こしょう; untuk mesin dan alat
 kesalahan | 間違い | machigai | まちがい; juga ミス (misu)
 dompet | 財布 | saifu | さいふ
-ponsel | 携帯電話 | keitai denwa | けいたいでんわ; sehari-hari: スマホ (sumaho)
+ponsel | 携帯電話 | keitai denwa | jarang dipakai sehari-hari; lebih sering: スマホ (sumaho) atau 携帯 (keitai); けいたいでんわ
 baterai | 電池 | denchi | でんち; baterai ponsel: バッテリー (batterī)
 tagihan | 請求書 | seikyūsho | せいきゅうしょ; di restoran: お会計 (o-kaikei)
 struk | レシート | reshīto | kuitansi resmi: 領収書 (ryōshūsho)
@@ -1138,7 +1138,7 @@ s1 | お元気ですか？ | o-genki desu ka?
 s2 | 元気です。 | genki desu.
 s3 | はじめまして。 | hajimemashite. | diucapkan saat pertama bertemu
 s4 | またね。 | mata ne.
-k1 | 私の名前はリナです。 | watashi no namae wa Rina desu.
+k1 | 私の名前はリナです。 | watashi no namae wa Rina desu. | jarang dipakai sehari-hari; lebih sering: リナです。(Rina desu.)
 k2 | お名前は何ですか？ | o-namae wa nan desu ka?
 k3 | インドネシアから来ました。 | Indoneshia kara kimashita.
 k4 | わかりません。 | wakarimasen.
@@ -1146,7 +1146,7 @@ k5 | ゆっくり話してください。 | yukkuri hanashite kudasai.
 a1 | 何歳ですか？ | nan-sai desu ka?
 a2 | 二十歳です。 | hatachi desu. | 20 tahun dibaca khusus: hatachi
 a3 | もう一つください。 | mō hitotsu kudasai.
-f1 | これは私の母です。 | kore wa watashi no haha desu.
+f1 | こちらは私の母です。 | kochira wa watashi no haha desu. | untuk memperkenalkan orang pakai こちら, bukan これ
 f2 | 兄弟はいますか？ | kyōdai wa imasu ka?
 f3 | 家族はジャカルタに住んでいます。 | kazoku wa Jakaruta ni sunde imasu.
 m1 | お腹がすきました。 | onaka ga sukimashita.

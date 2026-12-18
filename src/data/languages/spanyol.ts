@@ -186,7 +186,7 @@ tanggungjawab | la responsabilidad
 kontrak | el contrato
 pengalamankerja | la experiencia laboral
 melamar | solicitar un puesto | | juga: postularse (Amerika Latin)
-mengundurkan | dimitir | | santai: renunciar
+mengundurkan | renunciar |  | untuk pejabat atau politikus: dimitir
 # ---------- B2: media
 berita | las noticias
 internet | internet
@@ -202,7 +202,7 @@ menyebarkan | difundir | | juga: propagar
 polusi | la contaminación
 iklim | el cambio climático
 energi | las energías renovables
-sampah | los residuos | | santai: la basura
+sampah | los residuos |  | jarang dipakai sehari-hari; lebih sering: la basura; residuos dipakai di berita dan tulisan resmi
 penduduk | la población
 kebijakan | la política | | satu langkah: la medida
 sukarelawan | el voluntario | | perempuan: la voluntaria
@@ -327,7 +327,7 @@ katasandi | la contraseña
 server | el servidor
 pembaruan | la actualización
 cadangan | la copia de seguridad
-komputasiawan | la computación en la nube
+komputasiawan | la computación en la nube |  | jarang dipakai sehari-hari; lebih sering: la nube
 memprogram | programar
 reservasi | la reserva
 tamuhotel | el huésped
@@ -439,15 +439,15 @@ restoran | el restaurante
 piring | el plato
 gelas | el vaso
 sendok | la cuchara
-lapar | hambriento
-haus | sediento
+lapar | tener hambre |  | lebih kaku: hambriento; Tengo hambre. = Saya lapar
+haus | tener sed |  | lebih kaku: sediento; Tengo sed. = Saya haus
 manis | dulce
 pedas | picante
 menit | el minuto
 detik | el segundo
 siangh | la tarde
 malamh | la noche
-sore | el atardecer
+sore | el atardecer |  | jarang dipakai sehari-hari; lebih sering: la tarde; atardecer = saat matahari terbenam
 senin | el lunes
 selasa | el martes
 rabu | el miércoles
@@ -479,7 +479,7 @@ bank | el banco
 kantorpos | la oficina de correos
 museum | el museo
 belok | girar
-menyeberang | atravesar
+menyeberang | cruzar |  | lebih kaku: atravesar; cruzar la calle = menyeberang jalan
 pintu | la puerta
 kamar | la habitación
 lantai | el piso
@@ -507,7 +507,7 @@ kasir | el cajero | perempuan: la cajera
 buka | abierto
 tutup | cerrado
 kapal | el barco
-motor | la motocicleta
+motor | la moto |  | lengkap: la motocicleta
 taksi | el taxi
 halte | la parada de autobús
 pelabuhan | el puerto
@@ -620,8 +620,8 @@ malu | avergonzado
 terkejut | sorprendido
 bingung | confundido
 gugup | nervioso
-tenang | calmado
-kesepian | solitario
+tenang | calmado |  | jarang dipakai sehari-hari; lebih sering: tranquilo
+kesepian | solo |  | Me siento solo. = Saya kesepian; perempuan: sola; solitario = suka menyendiri
 cemburu | celoso
 bosan | aburrido
 puas | satisfecho
@@ -634,16 +634,16 @@ percaya | creer
 berpikir | pensar
 merasa | sentir
 ide | la idea
-kisah | el relato
+kisah | el relato |  | jarang dipakai sehari-hari; lebih sering: la historia; historia juga berarti sejarah
 sebelum | antes de
 sesudah | después de
 segera | pronto
 akhirnya | por fin
-tibatiba | repentinamente
+tibatiba | de repente |  | lebih kaku: repentinamente
 masakecil | la niñez
 kenangan | el recuerdo
 kejadian | el suceso
-terjadi | suceder
+terjadi | suceder |  | jarang dipakai sehari-hari; lebih sering: pasar; ¿Qué pasó? = Apa yang terjadi?
 ingat | recordar
 lupa | olvidar
 berubah | cambiar
@@ -772,7 +772,7 @@ pesaing | el competidor | | perempuan: la competidora
 survei | la encuesta
 kualitas | la calidad
 garansi | la garantía
-logo | el logotipo | | santai: el logo
+logo | el logotipo |  | jarang dipakai sehari-hari; lebih sering: el logo
 penawaran | la oferta
 permintaan | la demanda | | la oferta y la demanda = penawaran dan permintaan
 meluncurkan | lanzar | | lanzar un producto = meluncurkan produk
@@ -847,7 +847,7 @@ kompos | el compost | | juga: el abono orgánico
 banjir | la inundación
 melestarikan | conservar | | juga: preservar
 menanam | plantar
-akibatnya | por consiguiente | | juga: como consecuencia
+akibatnya | por consiguiente |  | jarang dipakai sehari-hari; lebih sering: por eso; juga: como consecuencia
 disisilain | por otro lado | | juga: en cambio
 padadasarnya | en el fondo | | juga: básicamente
 bagaimanapun | de todos modos | | juga: en cualquier caso
@@ -909,7 +909,7 @@ mendiagnosis | diagnosticar
 merawat | atender | | juga: cuidar
 pengaturan | la configuración | | juga: los ajustes
 pesangalat | el mensaje de error
-jaringannirkabel | la red inalámbrica | | santai: el wifi
+jaringannirkabel | la red inalámbrica |  | jarang dipakai sehari-hari; lebih sering: el wifi
 pemeliharaan | el mantenimiento
 autentikasi | la autenticación
 akses | el acceso

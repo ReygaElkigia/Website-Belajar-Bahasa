@@ -21,7 +21,7 @@ import { LEVEL_INFO } from "@/data/kanji/meta";
 import { stagesFor, type LevelStage } from "@/data/levelPaths";
 import { stageGuide } from "@/data/stageGuides";
 import { SpeakButton } from "@/components/Speak";
-import { TermView } from "@/components/Term";
+import { NoteText, TermView } from "@/components/Term";
 import { GlyphGrid } from "@/components/GlyphGrid";
 import { Reader } from "@/components/Reader";
 import { PremiumGate } from "@/components/account/PremiumGate";
@@ -212,7 +212,7 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
                       <span className="vocab-meaning">
                         <span style={{ fontWeight: 600 }}>{v.meaning}</span>
                         <span className="pos">{v.pos}</span>
-                        {v.term.note && <span className="term-note">{v.term.note}</span>}
+                        {v.term.note && <NoteText note={v.term.note} />}
                       </span>
                       <SpeakButton text={v.term.word.split(" / ")[0]} lang={l.tts} />
                     </li>
@@ -229,7 +229,7 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
                       <TermView term={{ word: p.term.word, roman: p.term.roman, baca: p.term.baca }} lang={l} showNote={false} />
                       <span className="vocab-meaning">
                         <span style={{ fontWeight: 600 }}>{p.meaning}</span>
-                        {p.term.note && <span className="term-note">{p.term.note}</span>}
+                        {p.term.note && <NoteText note={p.term.note} />}
                       </span>
                       <SpeakButton text={p.term.word} lang={l.tts} />
                     </li>

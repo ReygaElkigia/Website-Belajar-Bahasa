@@ -10,6 +10,7 @@ import { sfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
 import { SayButton, TargetText, type GameProps } from "./ui";
+import { NoteText } from "@/components/Term";
 
 const SESSION = 12;
 
@@ -115,7 +116,7 @@ export function ClassicGame({ lang, cards, reverse, srs, backLabel, onFinish, on
           <span className="cg-face cg-face-back" aria-hidden={!flipped}>
             {reverse ? <TargetText card={card} lang={lang} big /> : <span className="cg-id">{card.back}</span>}
             {!reverse && <TargetText card={card} lang={lang} />}
-            {card.note && <span className="cg-note">{card.note}</span>}
+            {card.note && <NoteText note={card.note} className="cg-note" />}
           </span>
         </span>
       </button>

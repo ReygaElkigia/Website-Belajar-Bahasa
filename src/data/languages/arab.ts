@@ -290,7 +290,7 @@ delegasi | وفد | wafd
 menegaskan | يؤكد | yuʾakkid
 menyiratkan | يلمّح | yulammiḥ
 mengakui | يعترف | yaʿtarif
-membantah | يفنّد | yufannid | menyangkal: ينفي
+membantah | يفنّد | yufannid | jarang dipakai sehari-hari; lebih sering: ينفي (yanfī); يفنّد = membantah dengan argumen
 menyoroti | يسلط الضوء على | yusalliṭ aḍ-ḍawʾ ʿalā
 konteks | سياق | siyāq
 nuansa | فارق دقيق | fāriq daqīq
@@ -301,7 +301,7 @@ implikasi | دلالة | dalāla | dampak: تبعات
 peribahasa | مثل | mathal | jamak: أمثال
 kiasan | مجاز | majāz
 perumpamaan | تشبيه | tashbīh | metafora: استعارة
-sindiran | تهكم | tahakkum
+sindiran | تهكم | tahakkum | jarang dipakai sehari-hari; lebih sering: سخرية (sukhriya)
 pepatah | حكمة | ḥikma | juga: قول مأثور
 majas | الصور البلاغية | aṣ-ṣuwar al-balāghiyya
 amanat | العبرة | al-ʿibra
@@ -456,11 +456,11 @@ jumat | الجمعة | al-jumuʿa
 sabtu | السبت | as-sabt
 hariminggu | الأحد | al-ʾaḥad
 terlambat | متأخر | mutaʾakhkhir
-awal | باكر | bākir
+awal | مبكرا | mubakkiran | contoh: وصلت مبكرا (waṣaltu mubakkiran) = saya datang lebih awal
 selalu | دائما | dāʾiman
 kadang | أحيانا | ʾaḥyānan
 sering | كثيرا | kathīran
-jarang | قليلا | qalīlan
+jarang | نادرا | nādiran | قليلا (qalīlan) artinya 'sedikit'
 sini | هنا | hunā
 sana | هناك | hunāka
 atas | فوق | fawqa
@@ -471,7 +471,7 @@ utara | شمال | shamāl
 selatan | جنوب | janūb
 timur | شرق | sharq
 barat | غرب | gharb
-persimpangan | مفترق | muftaraq
+persimpangan | تقاطع | taqāṭuʿ | juga: مفترق طرق (muftaraq ṭuruq)
 jembatan | جسر | jisr
 taman | حديقة | ḥadīqa
 pasarw | سوق | sūq
@@ -533,7 +533,7 @@ jari | إصبع | ʾiṣbaʿ
 punggung | ظهر | ẓahr
 jantung | قلب | qalb
 darah | دم | dam
-batuk | سعلة | suʿla
+batuk | سعال | suʿāl | sekali batuk: سعلة (suʿla)
 pilek | زكام | zukām
 luka | جرح | jurḥ
 apotek | صيدلية | ṣaydaliyya
@@ -606,12 +606,12 @@ matauang | عملة | ʿumla
 menukar | صرف | ṣarafa | bentuk kamus (lampau, 'ia telah ...')
 berkemas | وضب | waḍḍaba | bentuk kamus (lampau, 'ia telah ...')
 kedatangan | وصول | wuṣūl
-keberangkatan | رحيل | raḥīl
+keberangkatan | مغادرة | mughādara | lebih sastrawi: رحيل (raḥīl); di papan bandara: المغادرة (al-mughādara)
 perbatasan | حدود | ḥudūd
 beacukai | الجمارك | al-jamārik
 asing | أجنبي | ʾajnabiyy
 luarnegeri | إلى الخارج | ilā l-khārij
-menginap | مكث | makatha | bentuk kamus (lampau, 'ia telah ...')
+menginap | أقام | ʾaqāma | bentuk kamus (lampau, 'ia telah ...'); lebih sastrawi: مكث (makatha)
 petualangan | مغامرة | mughāmara
 budayaw | ثقافة | thaqāfa
 kecewa | خائب الأمل | khāʾib al-ʾamal
@@ -619,19 +619,19 @@ bangga | فخور | fakhūr
 malu | محرج | muḥraj
 terkejut | مندهش | mundahish
 bingung | حائر | ḥāʾir
-gugup | عصبي | ʿaṣabiyy
+gugup | متوتر | mutawattir | عصبي (ʿaṣabiyy) lebih sering berarti 'gampang marah'
 tenang | هادئ | hādiʾ
 kesepian | وحيد | waḥīd
 cemburu | غيور | ghayūr
-bosan | ملول | malūl
+bosan | يشعر بالملل | yashʿuru bi-l-malal | harfiah: merasa bosan; ملول (malūl) = orang yang gampang bosan
 puas | راض | rāḍin
 bersyukur | ممتن | mumtann
 cinta | حب | ḥubb
 benci | كره | kariha | bentuk kamus (lampau, 'ia telah ...')
 harapan | أمل | ʾamal
-perasaanw | عاطفة | ʿāṭifa
+perasaanw | شعور | shuʿūr | jamak: مشاعر (mashāʿir); emosi/kasih sayang: عاطفة (ʿāṭifa)
 percaya | صدق | ṣaddaqa | bentuk kamus (lampau, 'ia telah ...')
-berpikir | فكر | fakara | bentuk kamus (lampau, 'ia telah ...')
+berpikir | فكّر | fakkara | bentuk kamus (lampau, 'ia telah ...'); berpikir tentang: فكّر في
 merasa | شعر | shaʿara | bentuk kamus (lampau, 'ia telah ...')
 ide | فكرة | fikra
 kisah | قصة | qiṣṣa
@@ -756,7 +756,7 @@ pemeriksaan | فحص | faḥṣ | pemeriksaan medis: فحص طبي
 kronis | مزمن | muzmin | penyakit kronis: مرض مزمن
 meresepkan | يصف | yaṣif | kata dasar: وصف; يصف دواء = meresepkan obat
 # ---------- teknologi
-perangkatkeras | عتاد | ʿatād | juga: المكونات المادية
+perangkatkeras | عتاد | ʿatād | jarang dipakai sehari-hari; lebih sering: هاردوير (hārdwēr); juga: المكونات المادية
 kodeprogram | شيفرة برمجية | shīfra barmajiyya | santai: كود
 enkripsi | تشفير | tashfīr
 peretas | مخترق | mukhtariq | juga: هاكر

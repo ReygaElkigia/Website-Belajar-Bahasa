@@ -9,6 +9,7 @@ import kanjiLevels from "./kanji/levels.json";
 import type { PracticeSet } from "@/components/writing/StrokePractice";
 
 import { WRITING_SLUGS, isWritingSlug, type WritingSlug } from "./writingSlugs";
+import { stripRare } from "./noteText";
 export { WRITING_SLUGS, isWritingSlug, type WritingSlug };
 
 /** Aturan menulis per aksara, seperti di halaman depan buku latihan. */
@@ -162,7 +163,7 @@ function wordsFor(l: Language, chars: Set<string>): BookWord[] {
   for (const c of concepts) {
     const t = l.vocab[c.id];
     if (!t) continue;
-    const kana = l.slug === "jepang" ? t.note?.match(KANA)?.[0] : undefined;
+    const kana = l.slug === "jepang" ? stripRare(t.note)?.match(KANA)?.[0] : undefined;
     for (const text of [t.word, t.word.toLowerCase(), kana]) {
       if (!text || seen.has(text)) continue;
       const cs = [...text];
