@@ -45,7 +45,7 @@ export default `
 阶层 | jiēcéng | lapisan sosial
 群体 | qúntǐ | kelompok
 设施 | shèshī | fasilitas
-乡村 | xiāngcūn | pedesaan
+乡村 | xiāngcūn | pedesaan | jarang dipakai sehari-hari; lebih sering: 农村 (nóngcūn)
 
 # Ekonomi dan bisnis
 财政 | cáizhèng | keuangan negara
@@ -63,7 +63,7 @@ export default `
 物价 | wùjià | harga barang
 汇率 | huìlǜ | kurs
 外汇 | wàihuì | valuta asing
-储蓄 | chǔxù | tabungan; menabung
+储蓄 | chǔxù | tabungan; menabung | jarang dipakai sehari-hari; lebih sering: 存钱 (cúnqián)
 股东 | gǔdōng | pemegang saham
 董事长 | dǒngshìzhǎng | ketua dewan direksi
 总裁 | zǒngcái | direktur utama
@@ -86,7 +86,7 @@ export default `
 聘请 | pìnqǐng | mempekerjakan; mengundang (ahli)
 解雇 | jiěgù | memecat
 兼职 | jiānzhí | kerja sampingan
-薪水 | xīnshui | gaji
+薪水 | xīnshui | gaji | jarang dipakai sehari-hari; lebih sering: 工资 (gōngzī)
 待遇 | dàiyù | perlakuan; tunjangan
 汇报 | huìbào | melapor (ke atasan)
 请示 | qǐngshì | meminta petunjuk (atasan)
@@ -287,7 +287,7 @@ export default `
 朴素 | pǔsù | sederhana; bersahaja
 奢侈 | shēchǐ | mewah; boros
 节俭 | jiéjiǎn | hemat
-吝啬 | lìnsè | kikir
+吝啬 | lìnsè | kikir | jarang dipakai sehari-hari; lebih sering: 小气 (xiǎoqi)
 慷慨 | kāngkǎi | dermawan
 恶劣 | èliè | buruk sekali
 优越 | yōuyuè | lebih unggul
@@ -305,18 +305,18 @@ export default `
 永恒 | yǒnghéng | abadi
 悠久 | yōujiǔ | lama sekali (sejarah)
 崭新 | zhǎnxīn | baru sekali
-陈旧 | chénjiù | usang
+陈旧 | chénjiù | usang | jarang dipakai sehari-hari; lebih sering: 旧 (jiù)
 过时 | guòshí | ketinggalan zaman
 新颖 | xīnyǐng | baru dan orisinal
-罕见 | hǎnjiàn | jarang terlihat
+罕见 | hǎnjiàn | jarang terlihat | jarang dipakai sehari-hari; lebih sering: 很少见 (hěn shǎo jiàn)
 惊人 | jīngrén | mencengangkan
 荒谬 | huāngmiù | absurd; tidak masuk akal
 
 # Perasaan
 焦虑 | jiāolǜ | cemas
 沮丧 | jǔsàng | putus asa; lesu
-愤怒 | fènnù | marah besar
-恐惧 | kǒngjù | ketakutan
+愤怒 | fènnù | marah besar | jarang dipakai sehari-hari; lebih sering: 生气 (shēngqì)
+恐惧 | kǒngjù | ketakutan | jarang dipakai sehari-hari; lebih sering: 害怕 (hàipà)
 欣慰 | xīnwèi | lega dan senang
 惋惜 | wǎnxī | menyayangkan
 无奈 | wúnài | tidak berdaya; apa boleh buat
@@ -325,27 +325,27 @@ export default `
 感慨 | gǎnkǎi | terharu sambil merenung
 
 # Kata keterangan dan penghubung
-鉴于 | jiànyú | mengingat (bahwa)
-倘若 | tǎngruò | seandainya
-况且 | kuàngqiě | lagi pula
-以免 | yǐmiǎn | agar tidak
+鉴于 | jiànyú | mengingat (bahwa) | jarang dipakai sehari-hari; lebih sering: 因为 (yīnwèi); dipakai di tulisan resmi
+倘若 | tǎngruò | seandainya | jarang dipakai sehari-hari; lebih sering: 如果 (rúguǒ)
+况且 | kuàngqiě | lagi pula | jarang dipakai sehari-hari; lebih sering: 再说 (zàishuō) atau 而且 (érqiě)
+以免 | yǐmiǎn | agar tidak | jarang dipakai sehari-hari; lebih sering: 免得 (miǎnde)
 以便 | yǐbiàn | agar; supaya
-即便 | jíbiàn | sekalipun
+即便 | jíbiàn | sekalipun | jarang dipakai sehari-hari; lebih sering: 就算 (jiùsuàn)
 宁可 | nìngkě | lebih baik (memilih)
 与其 | yǔqí | daripada
 固然 | gùrán | memang (benar, tetapi)
 不免 | bùmiǎn | mau tidak mau
 未免 | wèimiǎn | agak terlalu
-不禁 | bùjīn | tak dapat menahan diri
-务必 | wùbì | harus; wajib
+不禁 | bùjīn | tak dapat menahan diri | jarang dipakai sehari-hari; lebih sering: 忍不住 (rěnbuzhù)
+务必 | wùbì | harus; wajib | jarang dipakai sehari-hari; lebih sering: 一定要 (yídìng yào)
 势必 | shìbì | pasti akan
-截至 | jiézhì | sampai dengan (tanggal)
-历来 | lìlái | sejak dahulu
-随即 | suíjí | segera sesudah itu
-顿时 | dùnshí | seketika
+截至 | jiézhì | sampai dengan (tanggal) | jarang dipakai sehari-hari; lebih sering: 到 (dào); dipakai di tulisan resmi
+历来 | lìlái | sejak dahulu | jarang dipakai sehari-hari; lebih sering: 一直 (yìzhí)
+随即 | suíjí | segera sesudah itu | jarang dipakai sehari-hari; lebih sering: 马上 (mǎshàng)
+顿时 | dùnshí | seketika | jarang dipakai sehari-hari; lebih sering: 一下子 (yíxiàzi)
 一度 | yídù | pernah (sekali waktu)
-屡次 | lǚcì | berulang kali
-日益 | rìyì | makin hari makin
+屡次 | lǚcì | berulang kali | jarang dipakai sehari-hari; lebih sering: 好几次 (hǎo jǐ cì)
+日益 | rìyì | makin hari makin | jarang dipakai sehari-hari; lebih sering: 越来越 (yuèláiyuè)
 大致 | dàzhì | secara garis besar
 总而言之 | zǒng'éryánzhī | singkat kata
 归根到底 | guīgēndàodǐ | pada akhirnya; pada dasarnya
@@ -360,7 +360,7 @@ export default `
 逻辑 | luójí | logika
 哲学 | zhéxué | filsafat
 性质 | xìngzhì | sifat; karakter
-岛屿 | dǎoyǔ | pulau-pulau
+岛屿 | dǎoyǔ | pulau-pulau | jarang dipakai sehari-hari; lebih sering: 岛 (dǎo)
 朝代 | cháodài | dinasti
 概括 | gàikuò | merangkum
 固执 | gùzhi | keras kepala
@@ -368,8 +368,8 @@ export default `
 惭愧 | cánkuì | malu (karena merasa bersalah)
 抽象 | chōuxiàng | abstrak
 繁荣 | fánróng | makmur
-因而 | yīn'ér | karena itu
+因而 | yīn'ér | karena itu | jarang dipakai sehari-hari; lebih sering: 所以 (suǒyǐ)
 何况 | hékuàng | apalagi
 陆续 | lùxù | satu per satu; berturut-turut
-依然 | yīrán | masih; tetap seperti dulu
+依然 | yīrán | masih; tetap seperti dulu | jarang dipakai sehari-hari; lebih sering: 还是 (háishi)
 `;

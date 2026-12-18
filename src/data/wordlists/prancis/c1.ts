@@ -66,7 +66,7 @@ confirmer | v | menegaskan; mengonfirmasi
 corroborer | v | menguatkan (bukti)
 déduire | v | menyimpulkan; memotong (biaya)
 induire | v | menyebabkan; menginduksi
-inférer | v | menyimpulkan
+inférer | v | menyimpulkan | jarang dipakai sehari-hari; lebih sering: déduire; inférer istilah akademik
 examiner | v | memeriksa; menelaah
 évaluer | v | menilai; mengevaluasi
 quantifier | v | mengukur jumlah
@@ -84,9 +84,9 @@ découler | v | berasal; timbul dari
 impliquer | v | melibatkan; berimplikasi
 renforcer | v | memperkuat
 atténuer | v | meredam; mengurangi
-accroître | v | meningkatkan
+accroître | v | meningkatkan | jarang dipakai sehari-hari; lebih sering: augmenter; accroître dipakai di tulisan resmi
 susciter | v | membangkitkan; menimbulkan
-engendrer | v | melahirkan; menimbulkan
+engendrer | v | melahirkan; menimbulkan | jarang dipakai sehari-hari; lebih sering: provoquer atau causer
 aboutir | v | berujung; berhasil
 reposer sur | v | bertumpu pada
 relever de | v | termasuk wewenang; tergolong
@@ -351,13 +351,13 @@ la critique | n | kritik; kritikus
 la traduction | n | terjemahan
 évoquer | v | membangkitkan (ingatan); menyinggung
 suggérer | v | menyarankan; mengisyaratkan
-dépeindre | v | menggambarkan
-narrer | v | menuturkan
+dépeindre | v | menggambarkan | jarang dipakai sehari-hari; lebih sering: décrire; dépeindre bernuansa sastra
+narrer | v | menuturkan | jarang dipakai sehari-hari; lebih sering: raconter; narrer bernuansa sastra
 littéraire | adj | sastra; kesusastraan
 éloquent | adj | fasih; mengesankan
 
 # Sifat bernuansa
-ardu | adj | sulit; berat
+ardu | adj | sulit; berat | jarang dipakai sehari-hari; lebih sering: difficile
 complexe | adj | kompleks
 délicat | adj | rumit; peka; halus
 épineux | adj | pelik; berduri
@@ -419,8 +419,8 @@ céder | v | menyerahkan; mengalah
 déployer | v | mengerahkan; membentangkan
 discerner | v | membedakan; melihat
 déceler | v | mendeteksi; menemukan
-dissimuler | v | menyembunyikan
-s'efforcer | v | berusaha keras
+dissimuler | v | menyembunyikan | jarang dipakai sehari-hari; lebih sering: cacher
+s'efforcer | v | berusaha keras | jarang dipakai sehari-hari; lebih sering: essayer de (faire de son mieux)
 incomber | v | menjadi kewajiban
 émerger | v | muncul
 converger | v | bertemu; mengarah sama
@@ -431,8 +431,8 @@ exercer | v | menjalankan; melatih
 détenir | v | memegang; menahan
 attribuer | v | memberikan; menghubungkan dengan
 accorder | v | memberikan; menyelaraskan
-solliciter | v | meminta; memohon
-redouter | v | sangat takut
+solliciter | v | meminta; memohon | jarang dipakai sehari-hari; lebih sering: demander; solliciter dipakai di surat resmi
+redouter | v | sangat takut | jarang dipakai sehari-hari; lebih sering: avoir très peur de; redouter bernuansa tulisan
 déplorer | v | menyesalkan
 s'accommoder de | v | menerima saja; puas dengan
 
@@ -445,24 +445,24 @@ en somme | frasa | singkatnya
 dans la mesure où | konj | sejauh; karena
 étant donné que | konj | mengingat bahwa
 compte tenu de | prep | mengingat
-eu égard à | prep | mengingat; berkenaan dengan
+eu égard à | prep | mengingat; berkenaan dengan | jarang dipakai sehari-hari; lebih sering: vu atau étant donné; eu égard à sangat formal
 vis-à-vis de | prep | terhadap
 au détriment de | prep | dengan mengorbankan
 au profit de | prep | demi keuntungan
 à l'égard de | prep | terhadap
 faute de | prep | karena tidak ada
-moyennant | prep | dengan imbalan
-hormis | prep | kecuali
-nonobstant | prep | meskipun
+moyennant | prep | dengan imbalan | jarang dipakai sehari-hari; lebih sering: contre atau en échange de; moyennant dipakai di kontrak
+hormis | prep | kecuali | jarang dipakai sehari-hari; lebih sering: sauf; hormis sangat formal
+nonobstant | prep | meskipun | jarang dipakai sehari-hari; lebih sering: malgré; nonobstant istilah hukum atau sangat formal
 dès lors | frasa | sejak itu; oleh karena itu
-de surcroît | frasa | lagi pula
+de surcroît | frasa | lagi pula | jarang dipakai sehari-hari; lebih sering: en plus; de surcroît sangat formal
 qui plus est | frasa | lebih dari itu
 a fortiori | adv | apalagi
 certes | adv | memang; tentu
 or | konj | padahal; nah
-quoique | konj | meskipun
+quoique | konj | meskipun | jarang dipakai sehari-hari; lebih sering: même si; quoique cenderung sastrawi
 pour autant | frasa | namun demikian
 en dépit de | prep | meskipun
-au demeurant | frasa | lagi pula; bagaimanapun
+au demeurant | frasa | lagi pula; bagaimanapun | jarang dipakai sehari-hari; lebih sering: d'ailleurs; au demeurant sangat formal
 d'autant plus que | konj | terlebih lagi karena
 `;

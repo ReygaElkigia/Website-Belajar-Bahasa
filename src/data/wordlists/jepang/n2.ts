@@ -6,7 +6,7 @@ export default `
 退職 | たいしょく | taishoku | berhenti kerja; pensiun
 出勤 | しゅっきん | shukkin | masuk kerja
 欠勤 | けっきん | kekkin | absen kerja
-給与 | きゅうよ | kyūyo | gaji
+給与 | きゅうよ | kyūyo | gaji | jarang dipakai sehari-hari; lebih sering: 給料 (kyūryō); 給与 dipakai di dokumen resmi
 同僚 | どうりょう | dōryō | rekan kerja
 取引 | とりひき | torihiki | transaksi
 営業 | えいぎょう | eigyō | penjualan; usaha (bisnis)
@@ -242,7 +242,7 @@ export default `
 胃 | い | i | lambung
 肺 | はい | hai | paru-paru
 脳 | のう | nō | otak
-外見 | がいけん | gaiken | penampilan luar
+外見 | がいけん | gaiken | penampilan luar | jarang dipakai sehari-hari; lebih sering: 見た目 (mitame)
 売り切れ | うりきれ | urikire | habis terjual
 
 # Alam
@@ -260,7 +260,7 @@ export default `
 日差し | ひざし | hizashi | sinar matahari
 夜明け | よあけ | yoake | fajar
 酸素 | さんそ | sanso | oksigen
-昆虫 | こんちゅう | konchū | serangga
+昆虫 | こんちゅう | konchū | serangga | jarang dipakai sehari-hari; lebih sering: 虫 (mushi); 昆虫 istilah ilmiah
 生物 | せいぶつ | seibutsu | makhluk hidup
 種 | たね | tane | biji; benih
 芽 | め | me | tunas
@@ -292,7 +292,7 @@ export default `
 燃やす | もやす | moyasu | membakar
 浮かぶ | うかぶ | ukabu | mengapung; terlintas
 埋める | うめる | umeru | mengubur; mengisi
-得る | える | eru | memperoleh
+得る | える | eru | memperoleh | jarang dipakai sehari-hari; lebih sering: もらう (morau) atau 手に入れる (te ni ireru)
 追いつく | おいつく | oitsuku | menyusul
 取り入れる | とりいれる | toriireru | menerapkan; mengadopsi
 見逃す | みのがす | minogasu | melewatkan; membiarkan
@@ -380,7 +380,7 @@ export default `
 一応 | いちおう | ichiō | untuk sementara; setidaknya
 一斉に | いっせいに | issei ni | serentak
 いわゆる |  | iwayuru | yang disebut
-おそらく |  | osoraku | barangkali
+おそらく |  | osoraku | barangkali | jarang dipakai sehari-hari; lebih sering: たぶん (tabun)
 思わず | おもわず | omowazu | tanpa sadar
 かえって |  | kaette | malahan
 必ずしも | かならずしも | kanarazushimo | belum tentu
@@ -388,20 +388,20 @@ export default `
 少なくとも | すくなくとも | sukunakutomo | setidaknya
 たとえ |  | tatoe | sekalipun
 ついに |  | tsuini | akhirnya
-常に | つねに | tsune ni | selalu
+常に | つねに | tsune ni | selalu | jarang dipakai sehari-hari; lebih sering: いつも (itsumo)
 てっきり |  | tekkiri | kukira pasti
 どうせ |  | dōse | toh; bagaimanapun juga
 とっくに |  | tokkuni | sudah lama
 なお |  | nao | masih; lagi pula
 ひとまず |  | hitomazu | untuk sementara
-再び | ふたたび | futatabi | sekali lagi
+再び | ふたたび | futatabi | sekali lagi | jarang dipakai sehari-hari; lebih sering: また (mata) atau もう一度 (mō ichido)
 ほぼ |  | hobo | hampir
 まさに |  | masani | tepat sekali
-まもなく |  | mamonaku | sebentar lagi
+まもなく |  | mamonaku | sebentar lagi | jarang dipakai sehari-hari; lebih sering: もうすぐ (mōsugu); まもなく sering di pengumuman stasiun
 むしろ |  | mushiro | malah; lebih baik
 めったに |  | mettani | jarang (sekali)
-やがて |  | yagate | tak lama kemudian
-ようやく |  | yōyaku | akhirnya
+やがて |  | yagate | tak lama kemudian | jarang dipakai sehari-hari; lebih sering: そのうち (sonouchi)
+ようやく |  | yōyaku | akhirnya | jarang dipakai sehari-hari; lebih sering: やっと (yatto)
 わざと |  | wazato | sengaja
 わずか |  | wazuka | sedikit; hanya
 あらかじめ |  | arakajime | sebelumnya
@@ -412,15 +412,15 @@ export default `
 ぎっしり |  | gisshiri | penuh sesak
 こつこつ |  | kotsukotsu | tekun sedikit demi sedikit
 じっくり |  | jikkuri | dengan saksama
-互いに | たがいに | tagai ni | saling
+互いに | たがいに | tagai ni | saling | jarang dipakai sehari-hari; lebih sering: お互いに (otagai ni)
 当然 | とうぜん | tōzen | tentu saja; wajar
 主に | おもに | omo ni | terutama
-最も | もっとも | mottomo | paling
+最も | もっとも | mottomo | paling | jarang dipakai sehari-hari; lebih sering: 一番 (ichiban)
 
 # Kata penghubung dan ungkapan
-したがって |  | shitagatte | oleh karena itu
+したがって |  | shitagatte | oleh karena itu | jarang dipakai sehari-hari; lebih sering: だから (dakara)
 それなのに |  | sorenanoni | meskipun begitu
-にもかかわらず |  | nimokakawarazu | walaupun
+にもかかわらず |  | nimokakawarazu | walaupun | jarang dipakai sehari-hari; lebih sering: のに (noni) atau それなのに (sorenanoni)
 一方 | いっぽう | ippō | di sisi lain
 要するに | ようするに | yōsuru ni | singkatnya
 ちなみに |  | chinamini | omong-omong

@@ -124,7 +124,7 @@ export default `
 иностранный | inostrannyy | asing; luar negeri
 путь | put' | jalan; perjalanan
 отъезд | ot'yezd | keberangkatan
-прибытие | pribytiye | kedatangan
+прибытие | pribytiye | kedatangan | jarang dipakai sehari-hari; lebih sering: приезд (priyezd); прибытие dipakai di pengumuman dan jadwal
 порт | port | pelabuhan
 достопримечательность | dostoprimechatel'nost' | objek wisata
 за границей | za granitsey | di luar negeri
@@ -145,13 +145,13 @@ export default `
 адрес | adres | alamat
 посылка | posylka | paket kiriman
 экран | ekran | layar
-электронная почта | elektronnaya pochta | surel; email
+электронная почта | elektronnaya pochta | surel; email | jarang dipakai sehari-hari; lebih sering: почта (pochta) atau имейл (imeyl)
 связь | svyaz' | hubungan; koneksi; komunikasi
 информация | informatsiya | informasi
 мнение | mneniye | pendapat
 канал | kanal | saluran; kanal
 конверт | konvert | amplop
-мобильный телефон | mobil'nyy telefon | ponsel
+мобильный телефон | mobil'nyy telefon | ponsel | jarang dipakai sehari-hari; lebih sering: телефон (telefon)
 фотоаппарат | fotoapparat | kamera
 
 # Rumah tangga
@@ -275,7 +275,7 @@ export default `
 пригород | prigorod | pinggiran kota
 население | naseleniye | penduduk; populasi
 тротуар | trotuar | trotoar
-стоянка | stoyanka | tempat parkir; pangkalan
+стоянка | stoyanka | tempat parkir; pangkalan | jarang dipakai sehari-hari; lebih sering: парковка (parkovka) untuk tempat parkir
 отделение | otdeleniye | cabang; bagian; unit
 зоопарк | zoopark | kebun binatang
 
@@ -367,7 +367,7 @@ export default `
 бедный | bednyy | miskin
 полный | polnyy | penuh; gemuk
 общий | obshchiy | umum; bersama
-необходимый | neobkhodimyy | mutlak perlu; wajib
+необходимый | neobkhodimyy | mutlak perlu; wajib | jarang dipakai sehari-hari; lebih sering: нужный (nuzhnyy); необходимый lebih resmi
 
 # Kata kerja
 становиться | stanovit'sya | menjadi (perf. stat')
@@ -457,7 +457,7 @@ export default `
 даже | dazhe | bahkan
 именно | imenno | justru; tepatnya
 хотя | khotya | meskipun
-однако | odnako | namun
+однако | odnako | namun | jarang dipakai sehari-hari; lebih sering: но (no); однако lebih ke tulisan
 кроме | krome | kecuali; selain
 вместо | vmesto | sebagai ganti
 против | protiv | melawan; menentang

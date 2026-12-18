@@ -141,14 +141,14 @@ export default `
 우체국 | ucheguk | kantor pos
 극장 | geukjang | teater; bioskop
 영화관 | yeonghwagwan | bioskop
-백화점 | baekhwajeom | pusat perbelanjaan
+백화점 | baekhwajeom | toserba; department store
 편의점 | pyeonuijeom | minimarket
 대학교 | daehakgyo | universitas
 교실 | gyosil | ruang kelas
 도시 | dosi | kota
 시골 | sigol | desa; kampung halaman
 호텔 | hotel | hotel
-커피숍 | keopisyop | kedai kopi
+커피숍 | keopisyop | kedai kopi | jarang dipakai sehari-hari; lebih sering: 카페 (kape)
 서점 | seojeom | toko buku
 수영장 | suyeongjang | kolam renang
 정류장 | jeongnyujang | halte
@@ -354,7 +354,7 @@ export default `
 늦게 | neutge | terlambat; larut
 별로 | byeollo | tidak terlalu
 전혀 | jeonhyeo | sama sekali (tidak)
-함께 | hamkke | bersama
+함께 | hamkke | bersama | jarang dipakai sehari-hari; lebih sering: 같이 (gachi); 함께 lebih ke tulisan
 아마 | ama | mungkin
 잠깐 | jamkkan | sebentar
 왜냐하면 | waenyahamyeon | sebab; karena

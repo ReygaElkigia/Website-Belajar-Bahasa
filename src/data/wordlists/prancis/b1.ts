@@ -201,7 +201,7 @@ le clavier | n | papan ketik
 le logiciel | n | perangkat lunak
 une application | n | aplikasi
 le message | n | pesan
-le courriel | n | surel; email
+le courriel | n | surel; email | jarang dipakai sehari-hari; lebih sering: un mail (un e-mail); courriel istilah resmi, umum di Quebec
 le mot de passe | n | kata sandi
 le réseau | n | jaringan
 le portable | n | ponsel; laptop
@@ -318,7 +318,7 @@ emprunter | v | meminjam
 prêter | v | meminjamkan
 commander | v | memesan
 livrer | v | mengantar (barang)
-bon marché | adj | murah
+bon marché | adj | murah | jarang dipakai sehari-hari; lebih sering: pas cher
 
 # Kejadian dan cerita
 un événement | n | peristiwa
@@ -344,9 +344,9 @@ perdre | v | kehilangan; kalah
 disparaître | v | menghilang
 découvrir | v | menemukan; menyingkap
 remarquer | v | memperhatikan
-se produire | v | terjadi; tampil
+se produire | v | terjadi; tampil | jarang dipakai sehari-hari; lebih sering: se passer; se produire lebih sering di berita atau tulisan
 soudain | adv | tiba-tiba
-autrefois | adv | dulu
+autrefois | adv | dulu | jarang dipakai sehari-hari; lebih sering: avant (dulu); autrefois agak sastrawi
 dès que | konj | begitu; segera setelah
 
 # Kegiatan umum
@@ -426,7 +426,7 @@ précédent | adj | sebelumnya
 
 # Penghubung dan keterangan
 pourtant | adv | namun
-cependant | adv | akan tetapi
+cependant | adv | akan tetapi | jarang dipakai sehari-hari; lebih sering: mais; cependant dipakai di tulisan atau pidato
 d'abord | adv | pertama-tama
 enfin | adv | akhirnya
 finalement | adv | pada akhirnya
@@ -437,10 +437,10 @@ vraiment | adv | sungguh-sungguh
 plutôt | adv | agak; lebih baik
 ailleurs | adv | di tempat lain
 partout | adv | di mana-mana
-lorsque | konj | ketika
+lorsque | konj | ketika | jarang dipakai sehari-hari; lebih sering: quand; lorsque lebih sering di tulisan
 pendant que | konj | sementara
-bien que | konj | meskipun
-afin de | prep | agar; untuk
+bien que | konj | meskipun | jarang dipakai sehari-hari; lebih sering: même si; bien que (dengan subjonctif) lebih resmi
+afin de | prep | agar; untuk | jarang dipakai sehari-hari; lebih sering: pour; afin de dipakai di tulisan resmi
 grâce à | prep | berkat
 à cause de | prep | karena; akibat
 malgré | prep | meskipun; walaupun

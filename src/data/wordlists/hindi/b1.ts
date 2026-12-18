@@ -8,7 +8,7 @@ export default `
 बॉस | bôs | atasan; bos (m)
 मैनेजर | mainejar | manajer (m)
 अनुभव | anubhav | pengalaman (m)
-आवेदन | āvedan | lamaran; permohonan (m)
+आवेदन | āvedan | lamaran; permohonan (m) | jarang dipakai sehari-hari; lebih sering: अप्लीकेशन (aplīkeshan); आवेदन di formulir resmi
 इंटरव्यू | inṭarvyū | wawancara (m)
 ज़िम्मेदारी | zimmedārī | tanggung jawab (f)
 तरक़्क़ी | taraqqī | kemajuan; kenaikan pangkat (f)
@@ -50,7 +50,7 @@ export default `
 तैयारी | taiyārī | persiapan (f)
 अभ्यास | abhyās | latihan (m)
 अध्याय | adhyāy | bab (m)
-शब्दकोश | shabdkosh | kamus (m)
+शब्दकोश | shabdkosh | kamus (m) | jarang dipakai sehari-hari; lebih sering: डिक्शनरी (ḍikshanrī)
 ज्ञान | jñān | pengetahuan (m)
 अनुवाद | anuvād | terjemahan (m)
 उदाहरण | udāharaṇ | contoh (m)
@@ -68,7 +68,7 @@ export default `
 चक्कर | chakkar | pusing; putaran (m)
 घाव | ghāv | luka (m)
 ख़ुराक | khurāk | dosis; takaran makanan (f)
-व्यायाम | vyāyām | latihan fisik (m)
+व्यायाम | vyāyām | latihan fisik (m) | jarang dipakai sehari-hari; lebih sering: कसरत (kasrat) atau एक्सरसाइज़ (eksarsāiz)
 वज़न | vazan | berat badan; bobot (m)
 स्वस्थ | svasth | sehat
 कमज़ोर | kamzor | lemah
@@ -88,18 +88,18 @@ export default `
 सीमा | sīmā | batas; perbatasan (f)
 विदेश | videsh | luar negeri (m)
 विदेशी | videshī | orang asing (m); asing
-दृश्य | dṛshya | pemandangan; adegan (m)
+दृश्य | dṛshya | pemandangan; adegan (m) | jarang dipakai sehari-hari; lebih sering: नज़ारा (nazārā); दृश्य juga berarti adegan film
 नज़ारा | nazārā | pemandangan (m)
 यात्री | yātrī | penumpang; pelancong (m)
 किनारा | kinārā | tepi; pinggir (m)
 द्वीप | dvīp | pulau (m)
 झरना | jharnā | air terjun (m)
 रेगिस्तान | registān | gurun (m)
-संग्रहालय | saṅgrahālay | museum (m)
+संग्रहालय | saṅgrahālay | museum (m) | jarang dipakai sehari-hari; lebih sering: म्यूज़ियम (myūziyam)
 किला | kilā | benteng (m)
 महल | mahal | istana (m)
 ऐतिहासिक | aitihāsik | bersejarah
-प्रसिद्ध | prasiddh | terkenal
+प्रसिद्ध | prasiddh | terkenal | jarang dipakai sehari-hari; lebih sering: मशहूर (mashhūr)
 मशहूर | mashhūr | terkenal (sehari-hari)
 भीड़ | bhīṛ | keramaian; kerumunan (f)
 रवाना होना | ravānā honā | berangkat
@@ -144,7 +144,7 @@ export default `
 नाराज़ | nārāz | marah; kesal
 उत्साहित | utsāhit | bersemangat
 निराश | nirāsh | kecewa
-आश्चर्य | āshcharya | keheranan (m)
+आश्चर्य | āshcharya | keheranan (m) | jarang dipakai sehari-hari; lebih sering: हैरानी (hairānī)
 अजीब | ajīb | aneh
 मुस्कुराना | muskurānā | tersenyum
 चिल्लाना | chillānā | berteriak
@@ -241,7 +241,7 @@ export default `
 पहचान पत्र | pahchān patra | kartu identitas (m)
 
 # Makanan dan memasak
-भोजन | bhojan | makanan; hidangan (m)
+भोजन | bhojan | makanan; hidangan (m) | jarang dipakai sehari-hari; lebih sering: खाना (khānā)
 स्वाद | svād | rasa (m)
 अदरक | adrak | jahe (m)
 लहसुन | lahsun | bawang putih (m)
@@ -410,14 +410,14 @@ export default `
 ज़िंदा | zindā | hidup; masih hidup
 मरा हुआ | marā huā | mati
 जटिल | jaṭil | rumit
-सरल | saral | sederhana; mudah
+सरल | saral | sederhana; mudah | jarang dipakai sehari-hari; lebih sering: आसान (āsān)
 उपयोगी | upyogī | berguna
 बेकार | bekār | tidak berguna; sia-sia
 संभव | sambhav | mungkin terjadi
 असंभव | asambhav | mustahil
 निजी | nijī | pribadi
 सार्वजनिक | sārvajanik | umum; publik
-स्थानीय | sthānīya | lokal; setempat
+स्थानीय | sthānīya | lokal; setempat | jarang dipakai sehari-hari; lebih sering: लोकल (lokal)
 
 # Penghubung dan keterangan
 हालाँकि | hālāṃki | meskipun
@@ -429,7 +429,7 @@ export default `
 मानो | māno | seolah-olah
 अचानक | achānak | tiba-tiba
 आख़िरकार | ākhirkār | akhirnya
-वास्तव में | vāstav meṃ | sebenarnya
+वास्तव में | vāstav meṃ | sebenarnya | jarang dipakai sehari-hari; lebih sering: असल में (asal meṃ)
 असल में | asal meṃ | sebenarnya (sehari-hari)
 ख़ासकर | khāskar | terutama
 कम से कम | kam se kam | setidaknya

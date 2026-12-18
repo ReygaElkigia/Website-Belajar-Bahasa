@@ -176,7 +176,7 @@ tariff | n | tarif (bea masuk)
 commodity | n | komoditas
 monopoly | n | monopoli
 incentive | n | insentif
-expenditure | n | pengeluaran; belanja
+expenditure | n | pengeluaran; belanja | jarang dipakai sehari-hari; lebih sering: spending
 turnover | n | omzet; pergantian karyawan
 forecast | n | prakiraan
 quota | n | kuota
@@ -197,12 +197,12 @@ consolidate | v | mengonsolidasikan; memperkuat
 diversify | v | menganekaragamkan
 benchmark | n | tolok ukur
 agenda | n | agenda; acara rapat
-memorandum | n | memo; nota
+memorandum | n | memo; nota | jarang dipakai sehari-hari; lebih sering: memo
 initiative | n | inisiatif; prakarsa
 venture | n | usaha (berisiko)
 enterprise | n | perusahaan; badan usaha
-personnel | n | personel; staf
-remuneration | n | remunerasi; imbalan
+personnel | n | personel; staf | jarang dipakai sehari-hari; lebih sering: staff
+remuneration | n | remunerasi; imbalan | jarang dipakai sehari-hari; lebih sering: pay; salary
 pension | n | dana pensiun
 tenure | n | masa jabatan
 probation | n | masa percobaan
@@ -221,72 +221,72 @@ accumulate | v | mengumpulkan; menumpuk
 advocate | v | menganjurkan; membela
 alleviate | v | meringankan
 amend | v | mengubah (dokumen resmi)
-ascertain | v | mencari kepastian
+ascertain | v | mencari kepastian | jarang dipakai sehari-hari; lebih sering: find out; make sure
 aspire | v | bercita-cita
 assert | v | menegaskan
-attain | v | mencapai
+attain | v | mencapai | jarang dipakai sehari-hari; lebih sering: reach; get
 bolster | v | menopang; memperkuat
-cease | v | menghentikan; berhenti
-compel | v | memaksa
+cease | v | menghentikan; berhenti | jarang dipakai sehari-hari; lebih sering: stop; cease dipakai di tulisan resmi atau hukum
+compel | v | memaksa | jarang dipakai sehari-hari; lebih sering: force; make (someone do)
 compensate | v | mengganti rugi; mengimbangi
-comprehend | v | memahami
-concede | v | mengakui (kekalahan); mengalah
+comprehend | v | memahami | jarang dipakai sehari-hari; lebih sering: understand
+concede | v | mengakui (kekalahan); mengalah | jarang dipakai sehari-hari; lebih sering: admit
 condemn | v | mengecam; mengutuk
 constrain | v | mengekang; membatasi
-contemplate | v | merenungkan; mempertimbangkan
+contemplate | v | merenungkan; mempertimbangkan | jarang dipakai sehari-hari; lebih sering: think about
 convey | v | menyampaikan
 curb | v | mengendalikan; mengekang
-deem | v | menganggap
-deteriorate | v | memburuk
+deem | v | menganggap | jarang dipakai sehari-hari; lebih sering: consider; think
+deteriorate | v | memburuk | jarang dipakai sehari-hari; lebih sering: get worse
 deter | v | mencegah; menghalangi
-devise | v | merancang
-diminish | v | berkurang; mengurangi
+devise | v | merancang | jarang dipakai sehari-hari; lebih sering: come up with; plan
+diminish | v | berkurang; mengurangi | jarang dipakai sehari-hari; lebih sering: go down; get smaller
 disclose | v | membeberkan; mengungkapkan
 dispute | v | membantah; mempersengketakan
 disrupt | v | mengganggu (jalannya)
 embrace | v | menerima dengan baik; memeluk
 endorse | v | mendukung (secara resmi)
 endure | v | menanggung; bertahan
-entail | v | melibatkan; membawa akibat
+entail | v | melibatkan; membawa akibat | jarang dipakai sehari-hari; lebih sering: involve; mean
 erode | v | mengikis
 evoke | v | membangkitkan (perasaan)
 exploit | v | mengeksploitasi; memanfaatkan
-fluctuate | v | naik turun; berfluktuasi
+fluctuate | v | naik turun; berfluktuasi | jarang dipakai sehari-hari; lebih sering: go up and down
 foster | v | memupuk; mengasuh
-hinder | v | menghambat
+hinder | v | menghambat | jarang dipakai sehari-hari; lebih sering: hold back; get in the way of
 incorporate | v | memasukkan; menggabungkan
 inhibit | v | menghalangi; menekan
-initiate | v | memulai; memprakarsai
-intervene | v | campur tangan
-mitigate | v | mengurangi (dampak)
+initiate | v | memulai; memprakarsai | jarang dipakai sehari-hari; lebih sering: start
+intervene | v | campur tangan | jarang dipakai sehari-hari; lebih sering: step in
+mitigate | v | mengurangi (dampak) | jarang dipakai sehari-hari; lebih sering: reduce
 nurture | v | memelihara; membina
 overlook | v | melewatkan; menghadap ke
-perceive | v | memandang; merasakan
+perceive | v | memandang; merasakan | jarang dipakai sehari-hari; lebih sering: see
 persist | v | terus berlanjut; bersikeras
-precede | v | mendahului
-presume | v | menduga; menganggap
+precede | v | mendahului | jarang dipakai sehari-hari; lebih sering: come before
+presume | v | menduga; menganggap | jarang dipakai sehari-hari; lebih sering: guess; suppose
 prevail | v | menang; berlaku
 prolong | v | memperpanjang (waktu)
 provoke | v | memprovokasi; memancing
 reconcile | v | mendamaikan; menyelaraskan
 refine | v | memperhalus; menyuling
-refrain | v | menahan diri
+refrain | v | menahan diri | jarang dipakai sehari-hari; lebih sering: avoid; don't (do something)
 reinforce | v | memperkuat
-retain | v | tetap memiliki; mempertahankan
+retain | v | tetap memiliki; mempertahankan | jarang dipakai sehari-hari; lebih sering: keep
 speculate | v | berspekulasi
 stimulate | v | merangsang
-subside | v | mereda
-succumb | v | menyerah; tunduk
+subside | v | mereda | jarang dipakai sehari-hari; lebih sering: die down; calm down
+succumb | v | menyerah; tunduk | jarang dipakai sehari-hari; lebih sering: give in
 suppress | v | menekan; menindas
 sustain | v | menunjang; mempertahankan
 transmit | v | mengirimkan; menularkan
 trigger | v | memicu
-undergo | v | menjalani
+undergo | v | menjalani | jarang dipakai sehari-hari; lebih sering: go through; have
 undermine | v | melemahkan
 uphold | v | menjunjung; menegakkan
 withstand | v | tahan terhadap
 yield | v | menghasilkan; menyerah
-encompass | v | mencakup
+encompass | v | mencakup | jarang dipakai sehari-hari; lebih sering: include; cover
 harness | v | memanfaatkan (tenaga)
 
 # Kata kerja frasa
@@ -301,38 +301,38 @@ lay off | v | memberhentikan (karyawan)
 live up to | v | memenuhi (harapan)
 
 # Kata sifat
-adverse | adj | tidak menguntungkan; buruk
+adverse | adj | tidak menguntungkan; buruk | jarang dipakai sehari-hari; lebih sering: bad; negative
 acute | adj | akut; tajam
-ample | adj | lebih dari cukup
+ample | adj | lebih dari cukup | jarang dipakai sehari-hari; lebih sering: plenty of; more than enough
 compelling | adj | memikat; meyakinkan
 complacent | adj | puas diri
 conducive | adj | kondusif; mendukung
 credible | adj | kredibel; dapat dipercaya
 daunting | adj | menciutkan nyali
 deliberate | adj | disengaja
-detrimental | adj | merugikan
-diligent | adj | rajin; tekun
+detrimental | adj | merugikan | jarang dipakai sehari-hari; lebih sering: harmful; bad for
+diligent | adj | rajin; tekun | jarang dipakai sehari-hari; lebih sering: hard-working
 diverse | adj | beragam
 dubious | adj | meragukan
 eloquent | adj | fasih; pandai berbicara
 fragile | adj | rapuh
-futile | adj | sia-sia
+futile | adj | sia-sia | jarang dipakai sehari-hari; lebih sering: pointless; useless
 hypothetical | adj | hipotetis
-imminent | adj | segera terjadi
+imminent | adj | segera terjadi | jarang dipakai sehari-hari; lebih sering: about to happen
 impartial | adj | tidak memihak
 indifferent | adj | acuh tak acuh
 indispensable | adj | sangat diperlukan
 intricate | adj | rumit; berseluk-beluk
-meticulous | adj | sangat teliti
+meticulous | adj | sangat teliti | jarang dipakai sehari-hari; lebih sering: very careful
 notorious | adj | terkenal buruk
-obsolete | adj | usang
-paramount | adj | terpenting
+obsolete | adj | usang | jarang dipakai sehari-hari; lebih sering: outdated; out of date
+paramount | adj | terpenting | jarang dipakai sehari-hari; lebih sering: most important
 pervasive | adj | merajalela; meresap
 pragmatic | adj | pragmatis
 precarious | adj | genting; rawan
 prominent | adj | terkemuka; menonjol
 prone | adj | cenderung; rentan
-prudent | adj | bijaksana; hati-hati
+prudent | adj | bijaksana; hati-hati | jarang dipakai sehari-hari; lebih sering: wise; sensible
 reluctant | adj | enggan
 resilient | adj | tangguh
 robust | adj | kokoh; kuat
@@ -341,7 +341,7 @@ sophisticated | adj | canggih; berkelas
 subtle | adj | halus; samar
 superficial | adj | dangkal
 tangible | adj | nyata; berwujud
-tedious | adj | membosankan
+tedious | adj | membosankan | jarang dipakai sehari-hari; lebih sering: boring
 trivial | adj | remeh
 unprecedented | adj | belum pernah terjadi
 versatile | adj | serbaguna
@@ -361,7 +361,7 @@ credibility | n | kredibilitas
 dignity | n | martabat
 discrepancy | n | ketidaksesuaian
 disparity | n | kesenjangan
-endeavor | n | usaha; upaya
+endeavor | n | usaha; upaya | jarang dipakai sehari-hari; lebih sering: effort; try
 ethics | n | etika
 expertise | n | keahlian
 fallacy | n | kekeliruan (logika)
@@ -410,27 +410,27 @@ algorithm | n | algoritme
 automation | n | otomatisasi
 
 # Keterangan, penghubung, dan ungkapan
-hence | adv | oleh sebab itu
-nonetheless | adv | walaupun begitu
+hence | adv | oleh sebab itu | jarang dipakai sehari-hari; lebih sering: so
+nonetheless | adv | walaupun begitu | jarang dipakai sehari-hari; lebih sering: still; even so
 thereby | adv | dengan begitu
-albeit | konj | meskipun; walau
-predominantly | adv | sebagian besar
+albeit | konj | meskipun; walau | jarang dipakai sehari-hari; lebih sering: although; though
+predominantly | adv | sebagian besar | jarang dipakai sehari-hari; lebih sering: mostly; mainly
 arguably | adv | bisa dibilang
 conversely | adv | sebaliknya
-subsequently | adv | kemudian; selanjutnya
-presumably | adv | barangkali; dapat diduga
+subsequently | adv | kemudian; selanjutnya | jarang dipakai sehari-hari; lebih sering: later; then
+presumably | adv | barangkali; dapat diduga | jarang dipakai sehari-hari; lebih sering: probably
 seemingly | adv | kelihatannya
-inadvertently | adv | tanpa sengaja
-simultaneously | adv | secara bersamaan
+inadvertently | adv | tanpa sengaja | jarang dipakai sehari-hari; lebih sering: by accident; accidentally
+simultaneously | adv | secara bersamaan | jarang dipakai sehari-hari; lebih sering: at the same time
 substantially | adv | secara substansial; jauh
 ultimately | adv | pada akhirnya
 in light of | frasa | mengingat; berdasarkan
-with regard to | frasa | sehubungan dengan
-in the wake of | frasa | menyusul; setelah
+with regard to | frasa | sehubungan dengan | jarang dipakai sehari-hari; lebih sering: about
+in the wake of | frasa | menyusul; setelah | jarang dipakai sehari-hari; lebih sering: after
 on the verge of | frasa | di ambang
-by virtue of | frasa | berkat; karena
+by virtue of | frasa | berkat; karena | jarang dipakai sehari-hari; lebih sering: because of
 in accordance with | frasa | sesuai dengan
-in the event of | frasa | jika terjadi
+in the event of | frasa | jika terjadi | jarang dipakai sehari-hari; lebih sering: if there is; in case of
 for the sake of | frasa | demi
 at the expense of | frasa | dengan mengorbankan
 come to terms with | frasa | menerima (kenyataan)

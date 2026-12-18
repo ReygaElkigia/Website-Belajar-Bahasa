@@ -9,7 +9,7 @@ il relatore | n | pembimbing skripsi; pembicara
 il docente | n | dosen; pengajar
 la facoltà | n | fakultas; kemampuan
 il dottorato | n | program doktor
-un ateneo | n | universitas
+un ateneo | n | universitas | jarang dipakai sehari-hari; lebih sering: l'università; ateneo dipakai di berita atau tulisan resmi
 il seminario | n | seminar
 la conferenza | n | konferensi; ceramah
 un'ipotesi | n | hipotesis
@@ -48,7 +48,7 @@ empirico | adj | empiris
 astratto | adj | abstrak
 concreto | adj | konkret
 rigoroso | adj | ketat; teliti
-esauriente | adj | menyeluruh; lengkap
+esauriente | adj | menyeluruh; lengkap | jarang dipakai sehari-hari; lebih sering: completo
 attendibile | adj | dapat dipercaya
 coerente | adj | konsisten; koheren
 pertinente | adj | relevan; berkaitan
@@ -98,7 +98,7 @@ presupporre | v | mengandaikan
 concepire | v | menyusun gagasan; mengandung (anak)
 percepire | v | merasakan; menangkap; menerima (gaji)
 contemplare | v | merenungkan; mencakup
-ponderare | v | menimbang-nimbang
+ponderare | v | menimbang-nimbang | jarang dipakai sehari-hari; lebih sering: valutare; pensarci bene
 
 # Hukum dan administrasi
 la normativa | n | peraturan; regulasi
@@ -111,10 +111,10 @@ la giurisdizione | n | yurisdiksi
 la magistratura | n | lembaga kehakiman
 il magistrato | n | hakim; jaksa
 la procura | n | kejaksaan; surat kuasa
-la querela | n | gugatan; pengaduan pidana
+la querela | n | pengaduan pidana (oleh korban)
 il ricorso | n | banding; permohonan
 la sanzione | n | sanksi
-un'ammenda | n | denda
+un'ammenda | n | denda | jarang dipakai sehari-hari; lebih sering: la multa; ammenda istilah hukum
 la condanna | n | vonis; kecaman
 un'assoluzione | n | pembebasan (dari dakwaan)
 la prescrizione | n | kedaluwarsa (hukum); resep dokter
@@ -167,7 +167,7 @@ la fusione | n | merger; peleburan
 un'acquisizione | n | akuisisi
 la recessione | n | resesi
 la ripresa | n | pemulihan; pengambilan ulang
-il disavanzo | n | defisit
+il disavanzo | n | defisit | jarang dipakai sehari-hari; lebih sering: il deficit
 il deficit | n | defisit
 il PIL | n | produk domestik bruto
 il tasso | n | suku (bunga); tingkat
@@ -196,7 +196,7 @@ redditizio | adj | menguntungkan
 competitivo | adj | kompetitif
 fiorente | adj | berkembang pesat
 stagnante | adj | stagnan; mandek
-ingente | adj | sangat besar (jumlah)
+ingente | adj | sangat besar (jumlah) | jarang dipakai sehari-hari; lebih sering: enorme; molto grande
 
 # Politik dan masyarakat
 le istituzioni | n | lembaga-lembaga
@@ -263,7 +263,7 @@ ribadire | v | menegaskan kembali
 replicare | v | membalas; mengulang
 divulgare | v | menyebarluaskan
 enfatizzare | v | menekankan
-eludere | v | menghindari; mengelak
+eludere | v | menghindari; mengelak | jarang dipakai sehari-hari; lebih sering: evitare
 insinuare | v | menyiratkan; menyindir
 ironico | adj | ironis
 eloquente | adj | fasih; penuh makna
@@ -320,7 +320,7 @@ la flessibilità | n | fleksibilitas
 la mansione | n | tugas jabatan
 un incarico | n | tugas; jabatan
 la delega | n | pendelegasian; surat kuasa
-la retribuzione | n | upah; imbalan
+la retribuzione | n | upah; imbalan | jarang dipakai sehari-hari; lebih sering: lo stipendio; retribuzione istilah kontrak kerja
 lo smart working | n | kerja jarak jauh
 il tirocinio | n | magang; praktik kerja
 la mobilità | n | mobilitas
@@ -332,7 +332,7 @@ delegare | v | mendelegasikan
 pianificare | v | merencanakan
 ottimizzare | v | mengoptimalkan
 incaricare | v | menugaskan
-retribuire | v | menggaji; membayar
+retribuire | v | menggaji; membayar | jarang dipakai sehari-hari; lebih sering: pagare
 autonomo | adj | mandiri; otonom
 subordinato | adj | bawahan; bergantung
 
@@ -371,33 +371,33 @@ pentirsi | v | menyesal; bertobat
 indignarsi | v | marah karena tidak adil
 
 # Kata kerja formal
-attuare | v | melaksanakan
-avvalersi | v | memanfaatkan
+attuare | v | melaksanakan | jarang dipakai sehari-hari; lebih sering: realizzare; mettere in pratica
+avvalersi | v | memanfaatkan | jarang dipakai sehari-hari; lebih sering: usare; servirsi di
 comportare | v | mengakibatkan; melibatkan
-conseguire | v | meraih; mencapai
+conseguire | v | meraih; mencapai | jarang dipakai sehari-hari; lebih sering: ottenere; prendere (mis. prendere la laurea)
 constatare | v | mendapati; memastikan
 delineare | v | menguraikan garis besar
 designare | v | menunjuk; menetapkan
 favorire | v | mendukung; memudahkan
-incrementare | v | meningkatkan
+incrementare | v | meningkatkan | jarang dipakai sehari-hari; lebih sering: aumentare
 intraprendere | v | memulai; mengambil (langkah)
 perseguire | v | mengejar (tujuan); menuntut
-pervenire | v | sampai; tiba (pada)
-predisporre | v | mempersiapkan
+pervenire | v | sampai; tiba (pada) | jarang dipakai sehari-hari; lebih sering: arrivare
+predisporre | v | mempersiapkan | jarang dipakai sehari-hari; lebih sering: preparare
 prescindere | v | mengesampingkan
-procrastinare | v | menunda-nunda
+procrastinare | v | menunda-nunda | jarang dipakai sehari-hari; lebih sering: rimandare
 scaturire | v | timbul; bersumber
 soddisfare | v | memuaskan; memenuhi
 sopprimere | v | menghapus; menindas
 sottoporre | v | mengajukan; menundukkan
 subire | v | mengalami; menderita
 svolgere | v | menjalankan; melaksanakan
-tutelare | v | melindungi
-usufruire | v | memanfaatkan; menikmati (layanan)
-vagliare | v | menyaring; mempertimbangkan
-fronteggiare | v | menghadapi
+tutelare | v | melindungi | jarang dipakai sehari-hari; lebih sering: proteggere; tutelare istilah hukum
+usufruire | v | memanfaatkan; menikmati (layanan) | jarang dipakai sehari-hari; lebih sering: usare
+vagliare | v | menyaring; mempertimbangkan | jarang dipakai sehari-hari; lebih sering: valutare; esaminare
+fronteggiare | v | menghadapi | jarang dipakai sehari-hari; lebih sering: affrontare
 ostacolare | v | menghalangi
-agevolare | v | memudahkan
+agevolare | v | memudahkan | jarang dipakai sehari-hari; lebih sering: facilitare; aiutare
 accertare | v | memastikan
 attenersi | v | mematuhi; berpegang pada
 discostarsi | v | menyimpang; menjauh
@@ -408,47 +408,47 @@ precisare | v | memperjelas; merinci
 # Kata sifat lanjutan
 cruciale | adj | krusial; sangat penting
 fondamentale | adj | mendasar
-imprescindibile | adj | tak terelakkan; mutlak perlu
+imprescindibile | adj | mutlak perlu; tidak bisa diabaikan | jarang dipakai sehari-hari; lebih sering: indispensabile; essenziale
 marginale | adj | marginal; kecil
-esiguo | adj | sedikit; minim
-cospicuo | adj | cukup besar; mencolok
+esiguo | adj | sedikit; minim | jarang dipakai sehari-hari; lebih sering: scarso; poco
+cospicuo | adj | cukup besar; mencolok | jarang dipakai sehari-hari; lebih sering: notevole; consistente
 arbitrario | adj | sewenang-wenang
 controverso | adj | kontroversial
 inequivocabile | adj | tidak ambigu; tegas
 plausibile | adj | masuk akal
 verosimile | adj | mungkin benar; masuk akal
-ineluttabile | adj | tak terelakkan
+ineluttabile | adj | tak terelakkan | jarang dipakai sehari-hari; lebih sering: inevitabile
 inedito | adj | belum pernah diterbitkan; baru
 obsoleto | adj | usang
 lungimirante | adj | berpandangan jauh
 sostanziale | adj | substansial; mendasar
 eterogeneo | adj | heterogen; beragam
 omogeneo | adj | homogen
-proficuo | adj | menguntungkan; bermanfaat
-gravoso | adj | berat; membebani
+proficuo | adj | menguntungkan; bermanfaat | jarang dipakai sehari-hari; lebih sering: utile
+gravoso | adj | berat; membebani | jarang dipakai sehari-hari; lebih sering: pesante
 tempestivo | adj | tepat waktu
 dettagliato | adj | terperinci
 ingombrante | adj | memakan tempat; merepotkan
 
 # Penghubung dan ungkapan formal
-qualora | konj | seandainya; apabila
+qualora | konj | seandainya; apabila | jarang dipakai sehari-hari; lebih sering: se; qualora dipakai di tulisan resmi
 laddove | konj | sementara; di mana
-nonché | konj | serta; dan juga
-ovvero | konj | yaitu; atau
-bensì | konj | melainkan
-ciononostante | adv | meskipun demikian
-peraltro | adv | lagi pula; selain itu
-altresì | adv | juga; demikian pula
+nonché | konj | serta; dan juga | jarang dipakai sehari-hari; lebih sering: e anche
+ovvero | konj | yaitu; atau | jarang dipakai sehari-hari; lebih sering: cioè (yaitu) atau oppure (atau)
+bensì | konj | melainkan | jarang dipakai sehari-hari; lebih sering: ma
+ciononostante | adv | meskipun demikian | jarang dipakai sehari-hari; lebih sering: però; comunque
+peraltro | adv | lagi pula; selain itu | jarang dipakai sehari-hari; lebih sering: tra l'altro
+altresì | adv | juga; demikian pula | jarang dipakai sehari-hari; lebih sering: anche
 viceversa | adv | sebaliknya
 tuttora | adv | hingga kini
 tutt'al più | adv | paling banyak; paling-paling
 a prescindere da | prep | terlepas dari
-in virtù di | prep | berdasarkan; berkat
+in virtù di | prep | berdasarkan; berkat | jarang dipakai sehari-hari; lebih sering: grazie a
 alla luce di | prep | mengingat; dengan mempertimbangkan
-in merito a | prep | mengenai
+in merito a | prep | mengenai | jarang dipakai sehari-hari; lebih sering: riguardo a; su
 a fronte di | prep | dibandingkan dengan; menghadapi
 in seguito a | prep | menyusul; akibat
-ai sensi di | prep | menurut (pasal atau undang-undang)
+ai sensi di | prep | menurut (pasal atau undang-undang) | jarang dipakai sehari-hari; lebih sering: secondo; istilah hukum
 per quanto riguarda | frasa | sejauh menyangkut
 in linea di massima | frasa | pada umumnya
 a lungo termine | frasa | jangka panjang

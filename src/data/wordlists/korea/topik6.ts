@@ -318,19 +318,19 @@ export default `
 역동적 | yeokdongjeok | dinamis
 
 # Kata keterangan tingkat lanjut
-도리어 | dorieo | malah sebaliknya
+도리어 | dorieo | malah sebaliknya | jarang dipakai sehari-hari; lebih sering: 오히려 (ohiryeo)
 하물며 | hamulmyeo | apalagi
-가령 | garyeong | misalnya
+가령 | garyeong | misalnya | jarang dipakai sehari-hari; lebih sering: 예를 들어 (yereul deureo)
 설령 | seollyeong | sekalipun
-기필코 | gipilko | bagaimanapun juga; pasti
+기필코 | gipilko | bagaimanapun juga; pasti | jarang dipakai sehari-hari; lebih sering: 꼭 (kkok) atau 반드시 (bandeusi)
 어차피 | eochapi | toh; bagaimanapun
 부디 | budi | semoga; mohon dengan sangat
 차라리 | charari | lebih baik
 고작 | gojak | paling-paling; cuma
 무릇 | mureut | pada dasarnya; umumnya
-이를테면 | ireulteomyeon | sebagai contoh
-급기야 | geupgiya | akhirnya (sampai pada hal buruk)
+이를테면 | ireulteomyeon | sebagai contoh | jarang dipakai sehari-hari; lebih sering: 예를 들면 (yereul deulmyeon)
+급기야 | geupgiya | akhirnya (sampai pada hal buruk) | jarang dipakai sehari-hari; lebih sering: 결국 (gyeolguk)
 아랑곳없이 | arangodeopsi | tanpa peduli
-누누이 | nunui | berulang kali
-가급적 | gageupjeok | sebisa mungkin
+누누이 | nunui | berulang kali | jarang dipakai sehari-hari; lebih sering: 여러 번 (yeoreo beon)
+가급적 | gageupjeok | sebisa mungkin | jarang dipakai sehari-hari; lebih sering: 되도록 (doedorok) atau 웬만하면 (wenmanhamyeon)
 `;

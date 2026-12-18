@@ -42,7 +42,7 @@ realmente | adv | benar-benar; sungguh
 actualmente | adv | saat ini; dewasa ini
 finalmente | adv | akhirnya
 especialmente | adv | khususnya
-seguramente | adv | pasti; kemungkinan besar
+seguramente | adv | kemungkinan besar; barangkali
 probablemente | adv | mungkin; kemungkinan besar
 tampoco | adv | juga tidak
 mientras tanto | frasa | sementara itu
@@ -411,7 +411,7 @@ lograr | v | mencapai; berhasil
 elegir | v | memilih
 decidir | v | memutuskan
 cumplir | v | memenuhi; berulang tahun ke-
-ocurrir | v | terjadi
+ocurrir | v | terjadi | jarang dipakai sehari-hari; lebih sering: pasar (¿qué pasó?); ocurrir lebih sering di berita
 existir | v | ada; eksis
 aceptar | v | menerima
 rechazar | v | menolak

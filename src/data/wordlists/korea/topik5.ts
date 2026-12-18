@@ -36,7 +36,7 @@ export default `
 비중 | bijung | bobot; porsi
 범위 | beomwi | cakupan
 대조 | daejo | kontras; perbandingan
-유사하다 | yusahada | serupa
+유사하다 | yusahada | serupa | jarang dipakai sehari-hari; lebih sering: 비슷하다 (biseutada)
 변수 | byeonsu | variabel
 표본 | pyobon | sampel
 탐구하다 | tamguhada | meneliti; mendalami
@@ -152,12 +152,12 @@ export default `
 난민 | nanmin | pengungsi
 인권 | ingwon | hak asasi manusia
 성차별 | seongchabyeol | diskriminasi gender
-빈곤 | bingon | kemiskinan
+빈곤 | bingon | kemiskinan | jarang dipakai sehari-hari; lebih sering: 가난 (ganan); 빈곤 istilah resmi
 격차 | gyeokcha | kesenjangan
 계층 | gyecheung | lapisan sosial
 공동체 | gongdongche | komunitas
-여성 | yeoseong | perempuan; wanita
-남성 | namseong | laki-laki; pria
+여성 | yeoseong | perempuan; wanita | jarang dipakai sehari-hari; lebih sering: 여자 (yeoja); 여성 dipakai di tulisan resmi
+남성 | namseong | laki-laki; pria | jarang dipakai sehari-hari; lebih sering: 남자 (namja); 남성 dipakai di tulisan resmi
 윤리 | yulli | etika
 도덕 | dodeok | moral
 가치관 | gachigwan | pandangan nilai
@@ -284,7 +284,7 @@ export default `
 보완하다 | bowanhada | melengkapi; menyempurnakan
 극대화하다 | geukdaehwahada | memaksimalkan
 최소화하다 | choesohwahada | meminimalkan
-우려하다 | uryeohada | mengkhawatirkan
+우려하다 | uryeohada | mengkhawatirkan | jarang dipakai sehari-hari; lebih sering: 걱정하다 (geokjeonghada)
 간과하다 | gangwahada | mengabaikan; luput memperhatikan
 모색하다 | mosaekada | mencari (jalan keluar)
 
@@ -316,8 +316,8 @@ export default `
 유용하다 | yuyonghada | berguna
 
 # Kata keterangan formal
-더욱 | deouk | lebih lagi
-매우 | maeu | sangat
+더욱 | deouk | lebih lagi | jarang dipakai sehari-hari; lebih sering: 더 (deo)
+매우 | maeu | sangat | jarang dipakai sehari-hari; lebih sering: 아주 (aju), 정말 (jeongmal) atau 너무 (neomu)
 상당히 | sangdanghi | cukup; lumayan
 과연 | gwayeon | benar-benar; memang
 비로소 | biroso | barulah
@@ -326,7 +326,7 @@ export default `
 여전히 | yeojeonhi | masih tetap
 끊임없이 | kkeunimeopsi | tanpa henti
 궁극적으로 | gunggeukjeogeuro | pada akhirnya
-요컨대 | yokeondae | singkatnya
+요컨대 | yokeondae | singkatnya | jarang dipakai sehari-hari; lebih sering: 그러니까 (geureonikka) atau 한마디로 (hanmadiro)
 이른바 | ireunba | yang disebut
-아울러 | aulleo | sekaligus; serta
+아울러 | aulleo | sekaligus; serta | jarang dipakai sehari-hari; lebih sering: 그리고 (geurigo) atau 또 (tto)
 `;

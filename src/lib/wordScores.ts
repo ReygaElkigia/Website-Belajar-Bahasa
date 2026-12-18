@@ -93,6 +93,8 @@ export interface WordCard {
   /** Teks yang dibacakan, bila berbeda dari kata. */
   s?: string;
   m: string;
+  /** Catatan kata, bila ada. */
+  n?: string;
   /** Id tingkat daftar kata, mis. "a1" atau "hsk2". */
   lv: string;
   /** Nama tingkat, mis. "HSK 2". */
@@ -170,7 +172,7 @@ export function scheduleWords(slug: string, items: WordCard[]) {
   let changed = false;
   for (const c of items) {
     const key = wordKey(slug, c.w);
-    if (!next[key] || next[key].lv !== c.lv || next[key].m !== c.m) {
+    if (!next[key] || next[key].lv !== c.lv || next[key].m !== c.m || next[key].n !== c.n) {
       next[key] = c;
       changed = true;
     }

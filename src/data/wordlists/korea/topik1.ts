@@ -20,14 +20,14 @@ export default `
 나 | na | aku
 너 | neo | kamu (akrab)
 우리 | uri | kami; kita
-이것 | igeot | ini (benda)
-그것 | geugeot | itu (benda)
-저것 | jeogeot | itu (yang jauh)
+이것 | igeot | ini (benda) | jarang dipakai sehari-hari; lebih sering: 이거 (igeo); 이것 dipakai di tulisan
+그것 | geugeot | itu (benda) | jarang dipakai sehari-hari; lebih sering: 그거 (geugeo); 그것 dipakai di tulisan
+저것 | jeogeot | itu (yang jauh) | jarang dipakai sehari-hari; lebih sering: 저거 (jeogeo); 저것 dipakai di tulisan
 여기 | yeogi | sini
 거기 | geogi | situ
 저기 | jeogi | sana
 누구 | nugu | siapa
-무엇 | mueot | apa
+무엇 | mueot | apa | jarang dipakai sehari-hari; lebih sering: 뭐 (mwo); 무엇 dipakai di tulisan
 뭐 | mwo | apa (lisan)
 언제 | eonje | kapan
 어디 | eodi | di mana; mana

@@ -267,7 +267,7 @@ beitragen | v | berkontribusi
 berücksichtigen | v | mempertimbangkan
 beurteilen | v | menilai
 bewerten | v | mengevaluasi; memberi nilai
-erfordern | v | memerlukan
+erfordern | v | memerlukan | jarang dipakai sehari-hari; lebih sering: brauchen
 ermöglichen | v | memungkinkan
 fördern | v | mendorong; mendukung
 verhindern | v | mencegah
@@ -288,7 +288,7 @@ darstellen | v | menggambarkan; merupakan
 durchführen | v | melaksanakan
 einführen | v | memperkenalkan; mengimpor
 entstehen | v | timbul; terbentuk
-erhalten | v | menerima; memelihara
+erhalten | v | menerima; memelihara | jarang dipakai sehari-hari; lebih sering: bekommen; untuk arti menerima
 ersetzen | v | mengganti
 feststellen | v | memastikan; mendapati
 gründen | v | mendirikan
@@ -305,7 +305,7 @@ vertreten | v | mewakili
 verzichten | v | melepaskan; tidak jadi memakai (auf)
 wahrnehmen | v | mempersepsikan; memanfaatkan (kesempatan)
 beschließen | v | memutuskan
-bewältigen | v | mengatasi
+bewältigen | v | mengatasi | jarang dipakai sehari-hari; lebih sering: schaffen
 sich einsetzen | v | memperjuangkan
 verlassen | v | meninggalkan; sich verlassen auf: mengandalkan
 
@@ -315,16 +315,16 @@ offensichtlich | adj | jelas; nyata
 eindeutig | adj | jelas; tegas
 umstritten | adj | kontroversial
 wesentlich | adj | esensial; jauh (lebih)
-zahlreich | adj | banyak sekali
-gegenwärtig | adj | saat ini
-künftig | adj | mendatang
+zahlreich | adj | banyak sekali | jarang dipakai sehari-hari; lebih sering: viele
+gegenwärtig | adj | saat ini | jarang dipakai sehari-hari; lebih sering: zurzeit; im Moment
+künftig | adj | mendatang | jarang dipakai sehari-hari; lebih sering: in Zukunft
 ständig | adj | terus-menerus
 allmählich | adv | perlahan-lahan
 tatsächlich | adv | sungguh; ternyata
-dennoch | adv | namun demikian
-jedoch | adv | akan tetapi
-hingegen | adv | sebaliknya
-zudem | adv | lagi pula
+dennoch | adv | namun demikian | jarang dipakai sehari-hari; lebih sering: trotzdem
+jedoch | adv | akan tetapi | jarang dipakai sehari-hari; lebih sering: aber; jedoch dipakai di tulisan
+hingegen | adv | sebaliknya | jarang dipakai sehari-hari; lebih sering: aber; dagegen
+zudem | adv | lagi pula | jarang dipakai sehari-hari; lebih sering: außerdem
 daher | adv | oleh karena itu
 insgesamt | adv | secara keseluruhan
 vor allem | frasa | terutama
@@ -333,7 +333,7 @@ zum Beispiel | frasa | misalnya
 abhängig | adj | tergantung
 unabhängig | adj | mandiri; tidak tergantung
 angemessen | adj | pantas; memadai
-vorhanden | adj | ada; tersedia
+vorhanden | adj | ada; tersedia | jarang dipakai sehari-hari; lebih sering: da (ada)
 zuständig | adj | berwenang; bertanggung jawab
 wirksam | adj | efektif
 nützlich | adj | berguna
@@ -352,11 +352,11 @@ indem | konj | dengan cara
 sodass | konj | sehingga
 je | konj | makin (je ... desto: makin ... makin)
 sowohl | konj | baik (sowohl ... als auch: baik ... maupun)
-aufgrund | prep | karena; berdasarkan
+aufgrund | prep | karena; berdasarkan | jarang dipakai sehari-hari; lebih sering: wegen
 anhand | prep | berdasarkan
-bezüglich | prep | mengenai
+bezüglich | prep | mengenai | jarang dipakai sehari-hari; lebih sering: wegen; zu
 innerhalb | prep | di dalam (batas); dalam kurun
-infolge | prep | akibat
+infolge | prep | akibat | jarang dipakai sehari-hari; lebih sering: wegen
 # Kesehatan
 die Vorsorge | n | pencegahan; pemeriksaan pencegahan
 die Verletzung | n | cedera
@@ -418,7 +418,7 @@ hochladen | v | mengunggah
 
 # Hubungan dan sosial
 die Ehe | n | pernikahan (ikatan)
-der Ehepartner | n | suami atau istri
+der Ehepartner | n | suami atau istri | jarang dipakai sehari-hari; lebih sering: mein Mann; meine Frau; Ehepartner dipakai di formulir
 die Partnerschaft | n | kemitraan; hubungan pasangan
 die Trennung | n | perpisahan
 die Scheidung | n | perceraian

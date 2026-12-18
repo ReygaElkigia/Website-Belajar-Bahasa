@@ -259,7 +259,7 @@ export default `
 способность | sposobnost' | kemampuan
 сомнение | somneniye | keraguan
 стыд | styd | rasa malu
-гнев | gnev | amarah
+гнев | gnev | amarah | jarang dipakai sehari-hari; lebih sering: злость (zlost')
 обида | obida | sakit hati
 уважение | uvazheniye | rasa hormat
 терпение | terpeniye | kesabaran
@@ -366,7 +366,7 @@ export default `
 правильный | pravil'nyy | benar; tepat
 неправильный | nepravil'nyy | salah; keliru
 очевидный | ochevidnyy | jelas; nyata
-краткий | kratkiy | singkat
+краткий | kratkiy | singkat | jarang dipakai sehari-hari; lebih sering: короткий (korotkiy); краткий dipakai di tulisan
 конкретный | konkretnyy | konkret
 
 # Kata kerja
@@ -397,7 +397,7 @@ export default `
 создавать | sozdavat' | menciptakan (perf. sozdat')
 сохранять | sokhranyat' | menyimpan; melestarikan (perf. sokhranit')
 поддерживать | podderzhivat' | mendukung; menopang (perf. podderzhat')
-сообщать | soobshchat' | memberitahukan; melaporkan (perf. soobshchit')
+сообщать | soobshchat' | memberitahukan; melaporkan (perf. soobshchit') | jarang dipakai sehari-hari; lebih sering: сказать (skazat'); сообщать dipakai di berita atau surat resmi
 доказывать | dokazyvat' | membuktikan (perf. dokazat')
 описывать | opisyvat' | menggambarkan (perf. opisat')
 оценивать | otsenivat' | menilai (perf. otsenit')
@@ -412,9 +412,9 @@ export default `
 жаловаться | zhalovat'sya | mengeluh (perf. pozhalovat'sya)
 убеждать | ubezhdat' | meyakinkan (perf. ubedit')
 признавать | priznavat' | mengakui (perf. priznat')
-ожидать | ozhidat' | mengharapkan; menantikan
+ожидать | ozhidat' | mengharapkan; menantikan | jarang dipakai sehari-hari; lebih sering: ждать (zhdat')
 представлять | predstavlyat' | memperkenalkan; membayangkan (perf. predstavit')
-изменять | izmenyat' | mengubah (perf. izmenit')
+изменять | izmenyat' | mengubah (perf. izmenit') | jarang dipakai sehari-hari; lebih sering: менять (menyat'); изменять juga berarti berselingkuh
 улучшать | uluchshat' | memperbaiki; meningkatkan (perf. uluchshit')
 принадлежать | prinadlezhat' | dimiliki; termasuk
 уничтожать | unichtozhat' | memusnahkan (perf. unichtozhit')
@@ -432,11 +432,11 @@ export default `
 благодаря | blagodarya | berkat
 наверху | naverkhu | di atas; di lantai atas
 внизу | vnizu | di bawah; di lantai bawah
-итак | itak | jadi; maka
+итак | itak | jadi; maka | jarang dipakai sehari-hari; lebih sering: так (tak) atau в общем (v obshchem)
 зато | zato | tetapi sebagai gantinya
-либо | libo | atau
+либо | libo | atau | jarang dipakai sehari-hari; lebih sering: или (ili)
 разве | razve | masa; apakah benar
-ежедневно | yezhednevno | setiap hari
+ежедневно | yezhednevno | setiap hari | jarang dipakai sehari-hari; lebih sering: каждый день (kazhdyy den')
 кроме того | krome togo | selain itu
 в течение | v techeniye | selama
 в результате | v rezul'tate | akibatnya; sebagai hasilnya
@@ -454,6 +454,6 @@ export default `
 заранее | zaraneye | sebelumnya; lebih dulu
 в общем | v obshchem | pada umumnya
 впрочем | vprochem | omong-omong; namun
-следовательно | sledovatel'no | oleh karena itu
+следовательно | sledovatel'no | oleh karena itu | jarang dipakai sehari-hari; lebih sering: значит (znachit) atau поэтому (poetomu)
 специально | spetsial'no | sengaja; khusus
 `;

@@ -7,6 +7,8 @@
  *   mandarin, korea, rusia, arab, thai, hindi:  kata | romanisasi | arti
  *
  * Arti ditulis dalam bahasa Indonesia; beberapa arti dipisah "; ".
+ * Kolom catatan boleh ditambahkan di akhir baris (opsional), mis.
+ * "jarang dipakai sehari-hari; lebih sering: …".
  * Baris kosong dan baris berawalan # diabaikan. Dipakai saat build saja.
  */
 import { LATIN_WORDLISTS, WORDLIST_LEVELS, type ListWord } from "./meta";
@@ -95,9 +97,9 @@ function parse(slug: string, src: string): ListWord[] {
     .filter((l) => l && !l.startsWith("#"))
     .map((l) => {
       const c = l.split("|").map((s) => s.trim());
-      if (slug === "jepang") return { w: c[0], k: c[1] || undefined, r: c[2], m: c[3] };
-      if (LATIN_WORDLISTS.has(slug)) return { w: c[0], p: c[1], m: c[2] };
-      return { w: c[0], r: c[1], m: c[2] };
+      if (slug === "jepang") return { w: c[0], k: c[1] || undefined, r: c[2], m: c[3], n: c[4] || undefined };
+      if (LATIN_WORDLISTS.has(slug)) return { w: c[0], p: c[1], m: c[2], n: c[3] || undefined };
+      return { w: c[0], r: c[1], m: c[2], n: c[3] || undefined };
     });
 }
 

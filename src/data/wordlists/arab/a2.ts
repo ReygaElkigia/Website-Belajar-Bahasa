@@ -29,7 +29,7 @@ export default `
 فُرْن | furn | oven; tungku; toko roti
 سَجَّادَة | sajjāda | karpet; sajadah
 مِصْبَاح | miṣbāḥ | lampu
-تِلْفَاز | tilfāz | televisi
+تِلْفَاز | tilfāz | televisi | jarang dipakai sehari-hari; lebih sering: تِلِفِزْيُون (tilifizyūn)
 وِسَادَة | wisāda | bantal
 بَطَّانِيَّة | baṭṭāniyya | selimut
 صَابُون | ṣābūn | sabun

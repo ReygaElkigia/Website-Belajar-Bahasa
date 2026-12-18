@@ -52,7 +52,7 @@ der Vorschlag | n | usulan
 überzeugen | v | meyakinkan
 sich beschweren | v | mengeluh
 die Beschwerde | n | keluhan
-mitteilen | v | memberitahukan
+mitteilen | v | memberitahukan | jarang dipakai sehari-hari; lebih sering: Bescheid sagen; sagen; mitteilen dipakai di surat resmi
 die Durchsage | n | pengumuman (lewat pengeras suara)
 herunterladen | v | mengunduh
 die Webseite | n | situs web
@@ -77,7 +77,7 @@ die Luft | n | udara
 die Energie | n | energi
 der Strom | n | listrik; arus
 sparen | v | menghemat; menabung
-der Abfall | n | sampah; limbah
+der Abfall | n | sampah; limbah | jarang dipakai sehari-hari; lebih sering: der Müll; Abfall lebih resmi atau teknis
 trennen | v | memisahkan; memilah
 die Pflanze | n | tumbuhan
 die Erde | n | bumi; tanah
@@ -292,7 +292,7 @@ der Lärm | n | kebisingan
 stören | v | mengganggu
 die Umgebung | n | lingkungan sekitar
 die Gegend | n | daerah
-die Wohngemeinschaft | n | hunian bersama
+die Wohngemeinschaft | n | hunian bersama | jarang dipakai sehari-hari; lebih sering: die WG (singkatan); bentuk panjang jarang diucapkan
 der Haushalt | n | rumah tangga; anggaran
 bügeln | v | menyetrika
 das Werkzeug | n | perkakas
@@ -309,7 +309,7 @@ der Reiseführer | n | pemandu wisata; buku panduan wisata
 das Visum | n | visa
 der Zoll | n | bea cukai
 die Grenze | n | perbatasan; batas
-die Autobahn | n | jalan tol
+die Autobahn | n | jalan bebas hambatan (di Jerman umumnya tanpa bayar tol)
 der Stau | n | kemacetan
 die Ampel | n | lampu lalu lintas
 die Kreuzung | n | persimpangan
@@ -363,7 +363,7 @@ beschreiben | v | menggambarkan
 erzählen | v | menceritakan
 bemerken | v | menyadari; memperhatikan
 erwarten | v | mengharapkan; menunggu
-gehören | v | milik; termasuk
+gehören | v | menjadi milik; termasuk (zu)
 passieren | v | terjadi
 verbessern | v | memperbaiki; meningkatkan
 vorstellen | v | memperkenalkan; membayangkan (sich)

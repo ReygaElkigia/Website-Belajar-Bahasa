@@ -20,13 +20,13 @@ export default `
 शोध प्रबंध | shodh prabandh | disertasi (m)
 सारांश | sārāṃsh | ringkasan; abstrak (m)
 अनुपात | anupāt | rasio; perbandingan (m)
-प्रतिशत | pratishat | persen (m)
+प्रतिशत | pratishat | persen (m) | jarang dipakai sehari-hari; lebih sering: परसेंट (parseṇṭ)
 औसत | ausat | rata-rata (m)
 आयाम | āyām | dimensi (m)
 प्रवृत्ति | pravṛtti | kecenderungan; tren (f)
 पूर्वानुमान | pūrvānumān | prakiraan; prediksi (m)
 सटीकता | saṭīktā | ketepatan (f)
-त्रुटि | truṭi | galat; kekeliruan (f)
+त्रुटि | truṭi | galat; kekeliruan (f) | jarang dipakai sehari-hari; lebih sering: ग़लती (ghaltī)
 सिद्ध करना | siddh karnā | membuktikan
 प्रमाणित करना | pramāṇit karnā | mengesahkan; membuktikan
 तुलनात्मक | tulnātmak | komparatif
@@ -43,9 +43,9 @@ export default `
 चेतना | chetnā | kesadaran (f)
 अस्तित्व | astitva | keberadaan; eksistensi (m)
 नैतिकता | naitiktā | etika; moralitas (f)
-मूल्य | mūlya | nilai; harga (m)
+मूल्य | mūlya | nilai; harga (m) | jarang dipakai sehari-hari; lebih sering: क़ीमत (qīmat) untuk harga; मूल्य juga berarti nilai moral
 आदर्श | ādarsh | ideal; teladan (m)
-सत्य | satya | kebenaran (m)
+सत्य | satya | kebenaran (m) | jarang dipakai sehari-hari; lebih sering: सच (sach)
 अर्थ | arth | makna; arti (m)
 पहचान | pahchān | identitas; pengenalan (f)
 स्वतंत्रता | svatantratā | kemerdekaan; kebebasan (f)
@@ -56,7 +56,7 @@ export default `
 मानवता | mānavtā | kemanusiaan (f)
 कर्म | karm | perbuatan; karma (m)
 भाग्य | bhāgya | nasib; takdir (m)
-उत्तरदायित्व | uttardāyitva | tanggung jawab (formal) (m)
+उत्तरदायित्व | uttardāyitva | tanggung jawab (formal) (m) | jarang dipakai sehari-hari; lebih sering: ज़िम्मेदारी (zimmedārī)
 अंतरात्मा | antarātmā | hati nurani (f)
 विडंबना | viḍambanā | ironi (f)
 दुविधा | duvidhā | dilema (f)
@@ -70,7 +70,7 @@ export default `
 संविधान | saṃvidhān | konstitusi (m)
 अधिनियम | adhiniyam | undang-undang (m)
 विधेयक | vidheyak | rancangan undang-undang (m)
-न्यायालय | nyāyālay | pengadilan (formal) (m)
+न्यायालय | nyāyālay | pengadilan (formal) (m) | jarang dipakai sehari-hari; lebih sering: अदालत (adālat)
 याचिका | yāchikā | petisi; permohonan (f)
 निर्णय | nirṇay | putusan; keputusan (m)
 अपील | apīl | banding (f)
@@ -133,9 +133,9 @@ export default `
 खगोल विज्ञान | khagol vijñān | astronomi (m)
 चिकित्सा | chikitsā | pengobatan; ilmu kedokteran (f)
 निदान | nidān | diagnosis (m)
-रोगी | rogī | pasien (formal) (m)
-जीवाणु | jīvāṇu | bakteri (m)
-विषाणु | viṣāṇu | virus (m)
+रोगी | rogī | pasien (formal) (m) | jarang dipakai sehari-hari; lebih sering: मरीज़ (marīz)
+जीवाणु | jīvāṇu | bakteri (m) | jarang dipakai sehari-hari; lebih sering: बैक्टीरिया (baikṭīriyā)
+विषाणु | viṣāṇu | virus (m) | jarang dipakai sehari-hari; lebih sering: वायरस (vāyras)
 प्रतिरक्षा | pratirakṣā | kekebalan (f)
 आनुवंशिक | ānuvaṃshik | genetik
 कोशिका | koshikā | sel (f)
@@ -150,12 +150,12 @@ export default `
 वनों की कटाई | vanoṃ kī kaṭāī | penggundulan hutan (f)
 पुनर्चक्रण | punarchakraṇ | daur ulang (m)
 उपग्रह | upgrah | satelit (m)
-प्रौद्योगिकी | praudyogikī | teknologi (f)
+प्रौद्योगिकी | praudyogikī | teknologi (f) | jarang dipakai sehari-hari; lebih sering: टेक्नोलॉजी (ṭeknolôjī) atau तकनीक (taknīk)
 कृत्रिम बुद्धिमत्ता | kṛtrim buddhimattā | kecerdasan buatan (f)
 
 # Komunikasi formal dan wacana
 संवाद | saṃvād | dialog (m)
-वक्तव्य | vaktavya | pernyataan (m)
+वक्तव्य | vaktavya | pernyataan (m) | jarang dipakai sehari-hari; lebih sering: बयान (bayān)
 बयान | bayān | pernyataan; kesaksian (m)
 अभिव्यक्ति | abhivyakti | ekspresi; pengungkapan (f)
 तात्पर्य | tātparya | maksud; tujuan pembicaraan (m)
@@ -172,7 +172,7 @@ export default `
 प्रतिनिधिमंडल | pratinidhimaṇḍal | delegasi (m)
 सम्मेलन | sammelan | konferensi (m)
 कार्यसूची | kāryasūchī | agenda (f)
-प्रतिवेदन | prativedan | laporan resmi (m)
+प्रतिवेदन | prativedan | laporan resmi (m) | jarang dipakai sehari-hari; lebih sering: रिपोर्ट (riporṭ)
 परिपत्र | paripatra | surat edaran (m)
 अधिसूचना | adhisūchnā | pemberitahuan resmi (f)
 आपत्ति | āpatti | keberatan (f)
@@ -234,13 +234,13 @@ export default `
 साम्राज्य | sāmrājya | kekaisaran (m)
 उपनिवेश | upnivesh | koloni (m)
 उपनिवेशवाद | upniveshvād | kolonialisme (m)
-स्वाधीनता | svādhīntā | kemerdekaan (f)
+स्वाधीनता | svādhīntā | kemerdekaan (f) | jarang dipakai sehari-hari; lebih sering: आज़ादी (āzādī)
 क्रांति | krānti | revolusi (f)
 विभाजन | vibhājan | pemisahan; partisi (m)
 पुरातत्व | purātatva | arkeologi (m)
 अवशेष | avsheṣ | sisa; peninggalan (m)
 युग | yug | zaman; era (m)
-शताब्दी | shatābdī | abad (formal) (f)
+शताब्दी | shatābdī | abad (formal) (f) | jarang dipakai sehari-hari; lebih sering: सदी (sadī)
 महाद्वीप | mahādvīp | benua (m)
 भूभाग | bhūbhāg | wilayah daratan (m)
 प्रवास | pravās | migrasi; perantauan (m)
@@ -248,10 +248,10 @@ export default `
 
 # Psikologi dan kesehatan
 मनोविज्ञान | manovijñān | psikologi (m)
-अवसाद | avsād | depresi (m)
+अवसाद | avsād | depresi (m) | jarang dipakai sehari-hari; lebih sering: डिप्रेशन (ḍipreshan)
 व्यक्तित्व | vyaktitva | kepribadian (m)
 व्यवहार | vyavahār | perilaku (m)
-मनोदशा | manodashā | suasana hati (f)
+मनोदशा | manodashā | suasana hati (f) | jarang dipakai sehari-hari; lebih sering: मूड (mūḍ)
 प्रेरक | prerak | pendorong; motivator (m)
 आघात | āghāt | trauma; pukulan (m)
 लत | lat | kecanduan (f)
@@ -259,13 +259,13 @@ export default `
 कुपोषण | kupoṣaṇ | gizi buruk (m)
 मृत्यु दर | mṛtyu dar | angka kematian (f)
 जन्म दर | janm dar | angka kelahiran (f)
-औषधि | auṣadhi | obat (formal) (f)
+औषधि | auṣadhi | obat (formal) (f) | jarang dipakai sehari-hari; lebih sering: दवा (davā)
 शल्य चिकित्सा | shalya chikitsā | pembedahan (f)
 संक्रामक | saṅkrāmak | menular
 दीर्घायु | dīrghāyu | panjang umur
 
 # Pertanian dan sumber daya
-कृषि | kṛṣi | pertanian (f)
+कृषि | kṛṣi | pertanian (f) | jarang dipakai sehari-hari; lebih sering: खेती (khetī)
 फ़सल | fasal | panen; tanaman pangan (f)
 सिंचाई | sinchāī | irigasi (f)
 उर्वरक | urvarak | pupuk (m)
@@ -285,12 +285,12 @@ export default `
 कार्यकुशलता | kāryakushaltā | efisiensi kerja (f)
 कार्यबल | kāryabal | tenaga kerja (m)
 भर्ती | bhartī | perekrutan (f)
-पदोन्नति | padonnati | promosi jabatan (f)
+पदोन्नति | padonnati | promosi jabatan (f) | jarang dipakai sehari-hari; lebih sering: प्रमोशन (pramoshan) atau तरक़्क़ी (taraqqī)
 बर्ख़ास्तगी | barkhāstagī | pemecatan (f)
 तिमाही | timāhī | kuartal; triwulan (f)
 दायित्व | dāyitva | kewajiban; tanggungan (m)
 कार्यवृत्त | kāryavṛtt | notulen (m)
-परामर्श | parāmarsh | konsultasi (m)
+परामर्श | parāmarsh | konsultasi (m) | jarang dipakai sehari-hari; lebih sering: सलाह (salāh)
 सलाहकार | salāhkār | penasihat; konsultan (m)
 निविदा | nividā | tender (f)
 प्रायोजक | prāyojak | sponsor (m)
@@ -378,9 +378,9 @@ export default `
 नकारना | nakārnā | menyangkal
 ठानना | ṭhānnā | bertekad
 प्रकट करना | prakaṭ karnā | mengungkapkan
-अवगत कराना | avgat karānā | memberitahukan (formal)
+अवगत कराना | avgat karānā | memberitahukan (formal) | jarang dipakai sehari-hari; lebih sering: बताना (batānā)
 आश्वासन देना | āshvāsan denā | meyakinkan; menjamin
-सम्मिलित होना | sammilit honā | ikut serta (formal)
+सम्मिलित होना | sammilit honā | ikut serta (formal) | jarang dipakai sehari-hari; lebih sering: शामिल होना (shāmil honā)
 उत्पन्न होना | utpann honā | timbul; muncul
 विघटित होना | vighaṭit honā | terurai; bubar
 परिलक्षित होना | parilakṣit honā | tercermin
@@ -413,7 +413,7 @@ export default `
 निष्क्रिय | niṣkriya | pasif
 अस्थिर | asthir | tidak stabil
 संदिग्ध | sandigdh | mencurigakan; meragukan
-अत्यधिक | atyadhik | berlebihan
+अत्यधिक | atyadhik | berlebihan | jarang dipakai sehari-hari; lebih sering: बहुत ज़्यादा (bahut zyādā)
 न्यूनतम | nyūntam | minimal
 अधिकतम | adhikatam | maksimal
 प्रतिकूल | pratikūl | merugikan; tidak menguntungkan
@@ -427,26 +427,26 @@ export default `
 जघन्य | jaghanya | keji
 
 # Penghubung dan keterangan formal
-अर्थात | arthāt | yaitu; dengan kata lain
-तथा | tathā | serta; dan (formal)
-एवं | evaṃ | dan (formal)
-अथवा | athvā | atau (formal)
-यद्यपि | yadyapi | walaupun (formal)
-तथापि | tathāpi | namun demikian (formal)
-फलस्वरूप | phalsvarūp | sebagai akibatnya
+अर्थात | arthāt | yaitu; dengan kata lain | jarang dipakai sehari-hari; lebih sering: यानी (yānī)
+तथा | tathā | serta; dan (formal) | jarang dipakai sehari-hari; lebih sering: और (aur)
+एवं | evaṃ | dan (formal) | jarang dipakai sehari-hari; lebih sering: और (aur)
+अथवा | athvā | atau (formal) | jarang dipakai sehari-hari; lebih sering: या (yā)
+यद्यपि | yadyapi | walaupun (formal) | jarang dipakai sehari-hari; lebih sering: हालाँकि (hālāṃki)
+तथापि | tathāpi | namun demikian (formal) | jarang dipakai sehari-hari; lebih sering: फिर भी (phir bhī)
+फलस्वरूप | phalsvarūp | sebagai akibatnya | jarang dipakai sehari-hari; lebih sering: इस वजह से (is vajah se)
 परिणामस्वरूप | pariṇāmsvarūp | sebagai hasilnya
-अन्यथा | anyathā | jika tidak; sebaliknya
-प्रायः | prāyaḥ | sering; biasanya
+अन्यथा | anyathā | jika tidak; sebaliknya | jarang dipakai sehari-hari; lebih sering: वरना (varnā)
+प्रायः | prāyaḥ | sering; biasanya | jarang dipakai sehari-hari; lebih sering: अक्सर (aksar)
 क्रमशः | kramashaḥ | berturut-turut; masing-masing
-स्वतः | svataḥ | dengan sendirinya
+स्वतः | svataḥ | dengan sendirinya | jarang dipakai sehari-hari; lebih sering: अपने आप (apne āp)
 मुख्यतः | mukhyataḥ | terutama
-विशेषतः | visheṣataḥ | khususnya (formal)
-इस प्रकार | is prakār | dengan demikian
+विशेषतः | visheṣataḥ | khususnya (formal) | jarang dipakai sehari-hari; lebih sering: ख़ासकर (khāskar)
+इस प्रकार | is prakār | dengan demikian | jarang dipakai sehari-hari; lebih sering: इस तरह (is tarah)
 के संदर्भ में | ke sandarbh meṃ | dalam konteks
-के संबंध में | ke sambandh meṃ | sehubungan dengan
+के संबंध में | ke sambandh meṃ | sehubungan dengan | jarang dipakai sehari-hari; lebih sering: के बारे में (ke bāre meṃ)
 के आधार पर | ke ādhār par | berdasarkan
 के मद्देनज़र | ke maddenazar | mengingat; dengan mempertimbangkan
 के तहत | ke tahat | di bawah (aturan); berdasarkan
-के अतिरिक्त | ke atirikt | selain (formal)
-की अपेक्षा | kī apekṣā | dibandingkan dengan
+के अतिरिक्त | ke atirikt | selain (formal) | jarang dipakai sehari-hari; lebih sering: के अलावा (ke alāvā)
+की अपेक्षा | kī apekṣā | dibandingkan dengan | jarang dipakai sehari-hari; lebih sering: के मुक़ाबले (ke muqāble)
 `;

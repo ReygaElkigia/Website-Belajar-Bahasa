@@ -269,7 +269,7 @@ die Jacke | n | jaket
 # Belanja dan uang
 das Geld | n | uang
 der Preis | n | harga
-kosten | v | berharga; seharga
+kosten | v | seharga; memakan biaya
 das Geschäft | n | toko; bisnis
 
 # Kata tugas

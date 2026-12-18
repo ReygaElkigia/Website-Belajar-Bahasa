@@ -40,7 +40,7 @@ le toit | n | atap
 le canapé | n | sofa
 une armoire | n | lemari
 le placard | n | lemari dinding
-le réfrigérateur | n | kulkas
+le réfrigérateur | n | kulkas | jarang dipakai sehari-hari; lebih sering: le frigo; réfrigérateur dipakai di toko atau tulisan
 le four | n | oven
 la douche | n | pancuran; mandi
 le miroir | n | cermin

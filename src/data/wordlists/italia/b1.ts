@@ -72,7 +72,7 @@ pigro | adj | malas
 coraggioso | adj | berani
 sincero | adj | tulus; jujur
 paziente | adj | sabar
-educato | adj | sopan; terdidik
+educato | adj | sopan; santun
 maleducato | adj | tidak sopan
 allegro | adj | ceria
 serio | adj | serius
@@ -109,7 +109,7 @@ il dentista | n | dokter gigi
 la visita | n | kunjungan; pemeriksaan (dokter)
 la dieta | n | diet; pola makan
 il peso | n | berat; beban
-ferirsi | v | terluka
+ferirsi | v | terluka | jarang dipakai sehari-hari; lebih sering: farsi male
 guarire | v | sembuh; menyembuhkan
 curare | v | merawat; mengobati
 fumare | v | merokok
@@ -136,7 +136,7 @@ l'aria condizionata | n | penyejuk udara (feminin)
 la spazzatura | n | sampah
 il rubinetto | n | keran
 il tetto | n | atap
-il cancello | n | pagar; gerbang
+il cancello | n | gerbang; pintu pagar
 il cortile | n | halaman
 la cantina | n | ruang bawah tanah; gudang anggur
 il trasloco | n | pindahan rumah
@@ -172,7 +172,7 @@ la marmellata | n | selai
 la ciliegia | n | ceri
 la pesca | n | buah persik; memancing
 il melone | n | melon
-il fagiolo | n | kacang buncis
+il fagiolo | n | kacang (biji, mis. kacang merah)
 il pisello | n | kacang polong
 il fungo | n | jamur
 la melanzana | n | terung
@@ -337,7 +337,7 @@ il canale | n | saluran; kanal
 la radio | n | radio
 il sito | n | situs
 la rete | n | jaringan; internet; jaring
-la posta elettronica | n | surat elektronik
+la posta elettronica | n | surat elektronik | jarang dipakai sehari-hari; lebih sering: la mail (email)
 il messaggio | n | pesan
 lo schermo | n | layar
 la tastiera | n | papan ketik
@@ -374,7 +374,7 @@ la nebbia | n | kabut
 il fulmine | n | petir
 l'ambiente | n | lingkungan (maskulin)
 l'inquinamento | n | polusi (maskulin)
-il riciclaggio | n | daur ulang
+il riciclaggio | n | daur ulang | jarang dipakai sehari-hari; lebih sering: il riciclo; riciclaggio juga berarti pencucian uang
 l'energia | n | energi (feminin)
 la pianta | n | tanaman; denah
 la foglia | n | daun
@@ -434,7 +434,7 @@ restituire | v | mengembalikan
 ringraziare | v | berterima kasih
 discutere | v | berdiskusi; membahas
 sognare | v | bermimpi
-temere | v | takut; khawatir
+temere | v | takut; khawatir | jarang dipakai sehari-hari; lebih sering: avere paura (di)
 immaginare | v | membayangkan
 preparare | v | menyiapkan
 raggiungere | v | mencapai
@@ -452,7 +452,7 @@ abbastanza | adv | cukup
 eppure | konj | namun; meskipun begitu
 infatti | konj | memang; sungguh
 oppure | konj | atau
-sebbene | konj | meskipun
+sebbene | konj | meskipun | jarang dipakai sehari-hari; lebih sering: anche se; sebbene lebih resmi
 anzi | konj | malah; bahkan sebaliknya
 invece | adv | sebaliknya; sedangkan
 purtroppo | adv | sayangnya
@@ -466,7 +466,7 @@ ovviamente | adv | tentu saja
 probabilmente | adv | mungkin; kemungkinan besar
 addirittura | adv | bahkan
 neanche | adv | bahkan tidak; juga tidak
-tuttavia | konj | namun
+tuttavia | konj | namun | jarang dipakai sehari-hari; lebih sering: però; tuttavia lebih ke tulisan
 nonostante | prep | meskipun; walaupun
 secondo me | frasa | menurutku
 `;

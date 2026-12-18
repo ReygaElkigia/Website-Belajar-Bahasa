@@ -11,7 +11,7 @@ export default `
 ठीक है | ṭhīk hai | baiklah; oke
 कृपया | kṛpayā | tolong; silakan
 फिर मिलेंगे | phir mileṅge | sampai jumpa
-अलविदा | alvidā | selamat tinggal
+अलविदा | alvidā | selamat tinggal | jarang dipakai sehari-hari; lebih sering: फिर मिलेंगे (phir mileṅge) atau bye; अलविदा terkesan dramatis
 स्वागत है | svāgat hai | selamat datang
 आप कैसे हैं | āp kaise haiṃ | apa kabar
 मैं ठीक हूँ | maiṃ ṭhīk hūṃ | saya baik-baik saja
@@ -44,7 +44,7 @@ export default `
 कितना | kitnā | berapa (banyak)
 
 # Angka
-शून्य | shūnya | nol
+शून्य | shūnya | nol | jarang dipakai sehari-hari; lebih sering: ज़ीरो (zīro)
 एक | ek | satu
 दो | do | dua
 तीन | tīn | tiga
@@ -71,7 +71,7 @@ export default `
 # Keluarga dan orang
 परिवार | parivār | keluarga (m)
 माँ | māṃ | ibu (f)
-पिता | pitā | ayah (m)
+पिता | pitā | ayah (m) | jarang dipakai sehari-hari; lebih sering: पापा (pāpā) atau पिताजी (pitājī)
 भाई | bhāī | saudara laki-laki; kakak atau adik laki-laki (m)
 बहन | bahan | saudara perempuan; kakak atau adik perempuan (f)
 बेटा | beṭā | putra (m)
@@ -89,7 +89,7 @@ export default `
 लड़का | laṛkā | anak laki-laki; pemuda (m)
 लड़की | laṛkī | anak perempuan; gadis (f)
 लोग | log | orang-orang (m)
-अध्यापक | adhyāpak | guru (m)
+अध्यापक | adhyāpak | guru (m) | jarang dipakai sehari-hari; lebih sering: टीचर (ṭīchar) atau मास्टर जी (māsṭar jī)
 छात्र | chhātra | murid; pelajar (m)
 डॉक्टर | ḍôkṭar | dokter (m)
 
@@ -121,7 +121,7 @@ export default `
 आम | ām | mangga (m); umum; biasa
 अंडा | aṇḍā | telur (m)
 मछली | machhlī | ikan (f)
-मांस | māṃs | daging (m)
+मांस | māṃs | daging (m) | jarang dipakai sehari-hari; lebih sering: गोश्त (gosht) atau मीट (mīṭ)
 चीनी | chīnī | gula (f); Tionghoa
 नमक | namak | garam (m)
 मीठा | mīṭhā | manis
@@ -139,7 +139,7 @@ export default `
 बिस्तर | bistar | tempat tidur; kasur (m)
 रसोई | rasoī | dapur (f)
 किताब | kitāb | buku (f)
-कलम | kalam | pena (f)
+कलम | kalam | pena (f) | jarang dipakai sehari-hari; lebih sering: पेन (pen)
 फ़ोन | fon | telepon (m)
 चाबी | chābī | kunci (f)
 

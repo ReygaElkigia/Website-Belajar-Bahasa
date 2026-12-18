@@ -91,7 +91,7 @@ la crisi | n | krisis
 la crescita | n | pertumbuhan
 l'inflazione | n | inflasi (feminin)
 la tassa | n | pajak; biaya
-le imposte | n | pajak-pajak
+le imposte | n | pajak-pajak | jarang dipakai sehari-hari; lebih sering: le tasse; imposte istilah resmi perpajakan
 il bilancio | n | anggaran; neraca
 il debito | n | utang
 il prestito | n | pinjaman
@@ -117,7 +117,7 @@ un'importazione | n | impor
 la borsa valori | n | bursa efek
 un'azione | n | tindakan; saham
 il costo | n | biaya
-il salario | n | upah
+il salario | n | upah | jarang dipakai sehari-hari; lebih sering: lo stipendio; salario lebih ke istilah ekonomi
 la richiesta | n | permintaan; permohonan
 un'offerta | n | penawaran; tawaran
 il fallimento | n | kebangkrutan; kegagalan
@@ -430,7 +430,7 @@ adattarsi | v | menyesuaikan diri
 abituarsi | v | membiasakan diri
 occuparsi | v | mengurus; menangani
 rinunciare | v | melepaskan; menyerah
-tentare | v | mencoba
+tentare | v | mencoba | jarang dipakai sehari-hari; lebih sering: provare
 diffidare | v | tidak percaya; curiga
 sopportare | v | menahan; tahan terhadap
 suscitare | v | menimbulkan
@@ -439,11 +439,11 @@ sparire | v | menghilang
 apparire | v | muncul; tampak
 
 # Kata penghubung dan keterangan
-benché | konj | meskipun
-affinché | konj | agar; supaya
-purché | konj | asalkan
+benché | konj | meskipun | jarang dipakai sehari-hari; lebih sering: anche se; benché lebih resmi
+affinché | konj | agar; supaya | jarang dipakai sehari-hari; lebih sering: perché (+ congiuntivo) atau così; affinché lebih resmi
+purché | konj | asalkan | jarang dipakai sehari-hari; lebih sering: basta che
 dunque | konj | jadi; maka
-pertanto | konj | oleh karena itu
+pertanto | konj | oleh karena itu | jarang dipakai sehari-hari; lebih sering: quindi; pertanto dipakai di tulisan resmi
 inoltre | adv | selain itu
 nemmeno | adv | bahkan tidak
 altrimenti | adv | jika tidak; kalau tidak

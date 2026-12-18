@@ -12,6 +12,7 @@ import { answerWord, isWordKnown, markWord, reviewId, reviewWord, scheduleWords,
 import { useProgress } from "@/lib/progress";
 import { usePathname } from "next/navigation";
 import { ReportButton } from "@/components/ReportButton";
+import { NoteText } from "@/components/Term";
 
 type Filter = "semua" | "belum" | "hafal";
 
@@ -60,7 +61,7 @@ export function WordBrowser({ slug, tts, level, label, words }: Props) {
 
   const key = (w: ListWord) => wordKey(slug, w.w);
   const known = words.filter((w) => isWordKnown(scores, key(w))).length;
-  const toCard = (w: ListWord): WordCard => ({ w: w.w, r: readingOf(w) || undefined, s: w.k && w.k !== w.w ? w.k : undefined, m: w.m, lv: level, label });
+  const toCard = (w: ListWord): WordCard => ({ w: w.w, r: readingOf(w) || undefined, s: w.k && w.k !== w.w ? w.k : undefined, m: w.m, n: w.n, lv: level, label });
 
   // Jadwal ulang kata di tingkat ini.
   const boxes = progress.cards[slug];
@@ -167,7 +168,10 @@ export function WordBrowser({ slug, tts, level, label, words }: Props) {
                   </span>
                   <span className="wl-r">{readingOf(w)}</span>
                 </span>
-                <span className="wl-m">{w.m}</span>
+                <span className="wl-m">
+                  {w.m}
+                  {w.n && <NoteText note={w.n} className="wl-note" />}
+                </span>
                 <span className="wl-act">
                   <SpeakButton text={spoken(w)} lang={tts} label={`Dengarkan: ${w.w}`} />
                   <button
@@ -344,6 +348,7 @@ function WordQuiz({ slug, tts, label, words, review, toCard, onClose }: QuizProp
                     <span lang={tts}>{q.word.w}</span>
                     {readingOf(q.word) && !q.word.p ? ` (${readingOf(q.word)})` : ""} artinya {q.word.m.replaceAll(";", ",")}.
                   </p>
+                  {q.word.n && <NoteText note={q.word.n} className="wl-note" />}
                   <button type="button" className="btn btn-primary" onClick={next} autoFocus>
                     {n + 1 >= qs.length ? "Lihat hasil" : "Lanjut"}
                   </button>

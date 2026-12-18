@@ -30,10 +30,10 @@ export default `
 
 # Waktu
 季节 | jìjié | musim
-春 | chūn | musim semi
-夏 | xià | musim panas
-秋 | qiū | musim gugur
-冬 | dōng | musim dingin
+春 | chūn | musim semi | jarang dipakai sehari-hari; lebih sering: 春天 (chūntiān); 春 sendirian dipakai di tulisan atau kata majemuk
+夏 | xià | musim panas | jarang dipakai sehari-hari; lebih sering: 夏天 (xiàtiān); 夏 sendirian dipakai di tulisan atau kata majemuk
+秋 | qiū | musim gugur | jarang dipakai sehari-hari; lebih sering: 秋天 (qiūtiān); 秋 sendirian dipakai di tulisan atau kata majemuk
+冬 | dōng | musim dingin | jarang dipakai sehari-hari; lebih sering: 冬天 (dōngtiān); 冬 sendirian dipakai di tulisan atau kata majemuk
 节日 | jiérì | hari raya; hari besar
 春节 | Chūnjié | Tahun Baru Imlek
 周 | zhōu | minggu (pekan)
@@ -120,7 +120,7 @@ export default `
 钱包 | qiánbāo | dompet
 冰箱 | bīngxiāng | kulkas
 空调 | kōngtiáo | pendingin udara
-照相机 | zhàoxiàngjī | kamera
+照相机 | zhàoxiàngjī | kamera | jarang dipakai sehari-hari; lebih sering: 相机 (xiàngjī)
 灯 | dēng | lampu
 伞 | sǎn | payung
 盘子 | pánzi | piring
@@ -147,7 +147,7 @@ export default `
 头疼 | tóuténg | sakit kepala
 
 # Makanan
-蔬菜 | shūcài | sayur-sayuran
+蔬菜 | shūcài | sayur-sayuran | jarang dipakai sehari-hari; lebih sering: 菜 (cài); 蔬菜 dipakai di tulisan atau label
 啤酒 | píjiǔ | bir
 包子 | bāozi | bakpao
 饺子 | jiǎozi | pangsit
@@ -176,7 +176,7 @@ export default `
 种 | zhǒng | jenis; macam
 公斤 | gōngjīn | kilogram
 斤 | jīn | setengah kilogram
-角 | jiǎo | sepersepuluh yuan; sudut
+角 | jiǎo | sepersepuluh yuan; sudut | jarang dipakai sehari-hari; lebih sering: 毛 (máo); 角 dipakai di tulisan dan uang kertas
 分 | fēn | menit; nilai; sen
 
 # Sekolah dan budaya
@@ -273,7 +273,7 @@ export default `
 上学 | shàngxué | bersekolah
 停 | tíng | berhenti; parkir
 打开 | dǎkāi | membuka; menyalakan
-照相 | zhàoxiàng | memotret; berfoto
+照相 | zhàoxiàng | memotret; berfoto | jarang dipakai sehari-hari; lebih sering: 拍照 (pāizhào)
 收到 | shōudào | menerima
 寄 | jì | mengirim (lewat pos)
 修 | xiū | memperbaiki

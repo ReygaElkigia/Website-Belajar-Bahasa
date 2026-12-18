@@ -115,7 +115,7 @@ export default `
 将来 | しょうらい | shōrai | masa depan
 今度 | こんど | kondo | kali ini; lain kali
 この間 | このあいだ | konoaida | beberapa waktu lalu
-夕べ | ゆうべ | yūbe | tadi malam
+夕べ | ゆうべ | yūbe | tadi malam | jarang dipakai sehari-hari; lebih sering: 昨日の夜 (kinō no yoru)
 再来週 | さらいしゅう | saraishū | dua minggu lagi
 週末 | しゅうまつ | shūmatsu | akhir pekan
 季節 | きせつ | kisetsu | musim
@@ -190,7 +190,7 @@ export default `
 毛 | け | ke | bulu; rambut
 
 # Benda, belanja, dan makanan
-携帯電話 | けいたいでんわ | keitai denwa | telepon genggam
+携帯電話 | けいたいでんわ | keitai denwa | telepon genggam | jarang dipakai sehari-hari; lebih sering: スマホ (sumaho) atau 携帯 (keitai)
 着物 | きもの | kimono | kimono
 手袋 | てぶくろ | tebukuro | sarung tangan
 人形 | にんぎょう | ningyō | boneka
@@ -301,7 +301,7 @@ export default `
 柔らかい | やわらかい | yawarakai | lembut; empuk
 眠い | ねむい | nemui | mengantuk
 うるさい |  | urusai | berisik
-美しい | うつくしい | utsukushii | indah
+美しい | うつくしい | utsukushii | indah | jarang dipakai sehari-hari; lebih sering: きれい (kirei); 美しい lebih ke tulisan atau puisi
 素晴らしい | すばらしい | subarashii | luar biasa; hebat
 ひどい |  | hidoi | parah; kejam
 すごい |  | sugoi | hebat; luar biasa
@@ -346,9 +346,9 @@ export default `
 決して | けっして | kesshite | sama sekali tidak
 たまに |  | tama ni | sesekali
 だから |  | dakara | oleh karena itu
-しかし |  | shikashi | akan tetapi
+しかし |  | shikashi | akan tetapi | jarang dipakai sehari-hari; lebih sering: でも (demo) atau だけど (dakedo); しかし lebih ke tulisan
 それに |  | sore ni | lagi pula
-けれども |  | keredomo | namun; walaupun
+けれども |  | keredomo | namun; walaupun | jarang dipakai sehari-hari; lebih sering: けど (kedo)
 それで |  | sorede | lalu; oleh sebab itu
 ところで |  | tokorode | ngomong-ngomong
 `;

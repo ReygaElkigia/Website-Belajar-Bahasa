@@ -10,7 +10,7 @@ le député | n | anggota parlemen
 le sénat | n | senat
 le parti | n | partai
 la campagne électorale | n | kampanye pemilu
-le scrutin | n | pemungutan suara
+le scrutin | n | pemungutan suara | jarang dipakai sehari-hari; lebih sering: le vote; scrutin istilah pemilu di berita
 un électeur | n | pemilih
 le maire | n | wali kota
 la majorité | n | mayoritas
@@ -208,7 +208,7 @@ une espèce | n | spesies; jenis
 la biodiversité | n | keanekaragaman hayati
 la sécheresse | n | kekeringan
 une inondation | n | banjir
-le séisme | n | gempa bumi
+le séisme | n | gempa bumi | jarang dipakai sehari-hari; lebih sering: le tremblement de terre; séisme lebih sering di berita
 la catastrophe | n | bencana
 la ressource | n | sumber daya
 le pétrole | n | minyak bumi
@@ -371,7 +371,7 @@ se rendre compte | v | menyadari
 se débrouiller | v | mengatasi sendiri
 évoluer | v | berkembang
 diminuer | v | berkurang; mengurangi
-disposer de | v | memiliki; mempunyai
+disposer de | v | memiliki; mempunyai | jarang dipakai sehari-hari; lebih sering: avoir; disposer de dipakai di tulisan resmi
 appartenir | v | termasuk; milik
 contribuer | v | berkontribusi
 participer | v | berpartisipasi
@@ -386,7 +386,7 @@ consacrer | v | mencurahkan; membaktikan
 renoncer | v | melepaskan; menyerah
 hésiter | v | ragu-ragu
 oser | v | berani
-craindre | v | takut; khawatir
+craindre | v | takut; khawatir | jarang dipakai sehari-hari; lebih sering: avoir peur de; craindre bernuansa resmi
 supporter | v | menahan; tahan terhadap
 
 # Sifat abstrak
@@ -422,14 +422,14 @@ conscient | adj | sadar
 responsable | adj | bertanggung jawab
 
 # Penghubung dan keterangan
-néanmoins | adv | meskipun demikian
-toutefois | adv | namun demikian
+néanmoins | adv | meskipun demikian | jarang dipakai sehari-hari; lebih sering: quand même atau mais; néanmoins dipakai di tulisan resmi
+toutefois | adv | namun demikian | jarang dipakai sehari-hari; lebih sering: mais; toutefois dipakai di tulisan resmi
 en revanche | frasa | sebaliknya
-par conséquent | frasa | oleh karena itu
+par conséquent | frasa | oleh karena itu | jarang dipakai sehari-hari; lebih sering: donc; par conséquent dipakai di tulisan atau esai
 en effet | frasa | memang; sebab
 ainsi | adv | dengan demikian; begitu
 d'ailleurs | adv | lagi pula
-en outre | frasa | selain itu
+en outre | frasa | selain itu | jarang dipakai sehari-hari; lebih sering: en plus; en outre dipakai di tulisan resmi
 de plus | frasa | lagi pula; selain itu
 quant à | prep | mengenai; adapun
 à condition que | konj | asalkan
@@ -440,7 +440,7 @@ pour que | konj | supaya
 sinon | konj | jika tidak
 par ailleurs | frasa | di samping itu
 notamment | adv | terutama; antara lain
-désormais | adv | mulai sekarang
+désormais | adv | mulai sekarang | jarang dipakai sehari-hari; lebih sering: maintenant atau à partir de maintenant
 actuellement | adv | saat ini
 autrement dit | frasa | dengan kata lain
 du moins | frasa | setidaknya

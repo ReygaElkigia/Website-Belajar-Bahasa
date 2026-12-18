@@ -1,7 +1,7 @@
 /** Kosakata rusia tingkat a1. Format: lihat ../index.ts. */
 export default `
 # Salam dan ungkapan
-здравствуйте | zdravstvuyte | halo; selamat siang (sopan)
+здравствуйте | zdravstvuyte | halo (sopan, kapan saja)
 привет | privet | hai; halo (akrab)
 до свидания | do svidaniya | sampai jumpa; selamat tinggal
 пока | poka | dah (akrab); sementara; selama

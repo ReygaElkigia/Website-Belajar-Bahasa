@@ -23,8 +23,8 @@ export default `
 ขอบใจ | khopchai | terima kasih (kepada yang lebih muda)
 เชิญ | choen | mengundang; silakan
 เจอ | choe | bertemu (sehari-hari)
-ชาย | chai | pria
-หญิง | ying | wanita
+ชาย | chai | pria | jarang dipakai sehari-hari; lebih sering: ผู้ชาย (phuchai); ชาย dipakai di papan tanda dan tulisan
+หญิง | ying | wanita | jarang dipakai sehari-hari; lebih sering: ผู้หญิง (phuying); หญิง dipakai di papan tanda dan tulisan
 
 # Budaya dan agama
 ประเพณี | prapheni | tradisi
@@ -57,7 +57,7 @@ export default `
 ขี้โมโห | khimoho | pemarah
 มีน้ำใจ | mi namchai | suka menolong
 โง่ | ngo | bodoh
-มีชื่อเสียง | mi chuesiang | terkenal
+มีชื่อเสียง | mi chuesiang | terkenal | jarang dipakai sehari-hari; lebih sering: ดัง (dang)
 
 # Perasaan
 อารมณ์ | arom | suasana hati; emosi
@@ -86,7 +86,7 @@ export default `
 หนังสือพิมพ์ | nangsuephim | koran
 นิตยสาร | nittayasan | majalah
 โฆษณา | khotsana | iklan
-ภาพยนตร์ | phapphayon | film (formal)
+ภาพยนตร์ | phapphayon | film (formal) | jarang dipakai sehari-hari; lebih sering: หนัง (nang)
 อินเทอร์เน็ต | inthoenet | internet
 เว็บไซต์ | wepsai | situs web
 อีเมล | imel | surel
@@ -111,9 +111,9 @@ export default `
 ทันสมัย | thansamai | modern
 
 # Alam dan lingkungan
-ฤดูหนาว | ruedu nao | musim dingin
-ดวงอาทิตย์ | duang athit | matahari
-ดวงจันทร์ | duang chan | bulan (benda langit)
+ฤดูหนาว | ruedu nao | musim dingin | jarang dipakai sehari-hari; lebih sering: หน้าหนาว (na nao)
+ดวงอาทิตย์ | duang athit | matahari | jarang dipakai sehari-hari; lebih sering: พระอาทิตย์ (phra athit); ดวงอาทิตย์ istilah ilmiah
+ดวงจันทร์ | duang chan | bulan (benda langit) | jarang dipakai sehari-hari; lebih sering: พระจันทร์ (phra chan); ดวงจันทร์ istilah ilmiah
 พายุ | phayu | badai
 องศา | ongsa | derajat
 ชื้น | chuen | lembap
@@ -244,7 +244,7 @@ export default `
 แผน | phaen | rencana
 
 # Kota dan layanan
-อาคาร | akhan | gedung; bangunan
+อาคาร | akhan | gedung; bangunan | jarang dipakai sehari-hari; lebih sering: ตึก (tuek)
 ชนบท | chonnabot | pedesaan
 สถานทูต | sathanthut | kedutaan
 สถานีตำรวจ | sathani tamruat | kantor polisi
@@ -384,15 +384,15 @@ export default `
 
 # Penghubung dan keterangan
 เพราะ | phro | karena
-ดังนั้น | dangnan | oleh karena itu
+ดังนั้น | dangnan | oleh karena itu | jarang dipakai sehari-hari; lebih sering: ก็เลย (ko loei)
 ถ้า | tha | jika
 แม้ว่า | maewa | meskipun
 เพื่อ | phuea | untuk; agar
 หรือเปล่า | rueplao | atau tidak
-อย่างไรก็ตาม | yangrai kotam | namun demikian
-นอกจากนี้ | nokchak ni | selain itu
-ในที่สุด | nai thi sut | akhirnya
-ขณะที่ | khana thi | sementara; ketika
+อย่างไรก็ตาม | yangrai kotam | namun demikian | jarang dipakai sehari-hari; lebih sering: ยังไงก็ตาม (yangngai kotam) atau แต่ (tae)
+นอกจากนี้ | nokchak ni | selain itu | jarang dipakai sehari-hari; lebih sering: อีกอย่าง (ik yang)
+ในที่สุด | nai thi sut | akhirnya | jarang dipakai sehari-hari; lebih sering: สุดท้าย (sutthai)
+ขณะที่ | khana thi | sementara; ketika | jarang dipakai sehari-hari; lebih sering: ตอนที่ (ton thi)
 จนกว่า | chon kwa | sampai (waktu)
 ตั้งแต่ | tangtae | sejak
 เกือบ | kueap | hampir
@@ -437,6 +437,6 @@ export default `
 ตั้งแคมป์ | tang khaem | berkemah
 คอนเสิร์ต | khonsoet | konser
 นิทรรศการ | nithatsakan | pameran
-ท่องเที่ยว | thongthiao | berwisata
+ท่องเที่ยว | thongthiao | berwisata | jarang dipakai sehari-hari; lebih sering: เที่ยว (thiao)
 พักร้อน | phak ron | cuti liburan
 `;

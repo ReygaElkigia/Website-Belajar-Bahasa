@@ -32,9 +32,9 @@ export default `
 เบียร์ | bia | bir
 ส้อม | som | garpu
 ตะเกียบ | takiap | sumpit
-อาหารเช้า | ahan chao | sarapan
+อาหารเช้า | ahan chao | sarapan | jarang dipakai sehari-hari; lebih sering: ข้าวเช้า (khao chao)
 ห้องครัว | hong khrua | dapur
-ทำอาหาร | tham ahan | memasak
+ทำอาหาร | tham ahan | memasak | jarang dipakai sehari-hari; lebih sering: ทำกับข้าว (tham kap khao)
 น้ำปลา | nampla | kecap ikan
 พริก | phrik | cabai
 ขนม | khanom | kue; jajanan
@@ -140,7 +140,7 @@ export default `
 ข้าม | kham | menyeberang
 ตรงไป | trong pai | lurus
 ถึง | thueng | sampai; tiba
-หนังสือเดินทาง | nangsue doenthang | paspor
+หนังสือเดินทาง | nangsue doenthang | paspor | jarang dipakai sehari-hari; lebih sering: พาสปอร์ต (phatsapot)
 กระเป๋าเดินทาง | krapao doenthang | koper
 จอง | chong | memesan (tempat)
 ต่างประเทศ | tang prathet | luar negeri
@@ -174,9 +174,9 @@ export default `
 หิมะ | hima | salju
 ฟ้า | fa | langit
 ดาว | dao | bintang
-ฤดู | ruedu | musim
-ฤดูร้อน | ruedu ron | musim panas
-ฤดูฝน | ruedu fon | musim hujan
+ฤดู | ruedu | musim | jarang dipakai sehari-hari; lebih sering: หน้า (na), misalnya หน้าร้อน (na ron)
+ฤดูร้อน | ruedu ron | musim panas | jarang dipakai sehari-hari; lebih sering: หน้าร้อน (na ron)
+ฤดูฝน | ruedu fon | musim hujan | jarang dipakai sehari-hari; lebih sering: หน้าฝน (na fon)
 ต้นไม้ | tonmai | pohon
 ดอกไม้ | dokmai | bunga
 ป่า | pa | hutan
@@ -205,7 +205,7 @@ export default `
 งาน | ngan | pekerjaan; acara
 อาชีพ | achip | profesi
 บริษัท | borisat | perusahaan
-สำนักงาน | samnakngan | kantor
+สำนักงาน | samnakngan | kantor | jarang dipakai sehari-hari; lebih sering: ที่ทำงาน (thi thamngan) atau ออฟฟิศ (ofit); สำนักงาน dipakai di nama resmi
 เจ้านาย | chaonai | atasan; bos
 พนักงาน | phanakngan | karyawan
 ลูกค้า | lukkha | pelanggan
@@ -303,7 +303,7 @@ export default `
 ควร | khuan | sebaiknya; seharusnya
 เชื่อ | chuea | percaya
 หวัง | wang | berharap
-พบ | phop | bertemu; menemukan
+พบ | phop | bertemu; menemukan | jarang dipakai sehari-hari; lebih sering: เจอ (choe); dipakai di tulisan resmi
 ยืม | yuem | meminjam
 คืน | khuen | mengembalikan; malam (hitungan)
 หยุด | yut | berhenti

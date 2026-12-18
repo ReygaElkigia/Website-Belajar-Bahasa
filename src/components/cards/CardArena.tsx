@@ -95,6 +95,7 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
       front: c.w,
       roman: c.r,
       back: c.m.replaceAll(";", ","),
+      note: c.n,
       say: c.s ?? c.w,
     }));
     due.push(...listed.filter((c) => box[c.id].due <= now));

@@ -11260,3 +11260,12 @@ html[data-scene="photo"] .pixel-scene[data-current] {
   align-items: center;
   gap: 4px;
 }
+
+.wl-m .wl-note,
+.kj-quiz-feedback .wl-note {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 400;
+}

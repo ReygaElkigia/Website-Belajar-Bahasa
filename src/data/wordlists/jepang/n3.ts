@@ -4,11 +4,11 @@ export default `
 後輩 | こうはい | kōhai | junior; adik kelas
 知り合い | しりあい | shiriai | kenalan
 仲間 | なかま | nakama | kawan; rekan
-恋人 | こいびと | koibito | kekasih
+恋人 | こいびと | koibito | kekasih | jarang dipakai sehari-hari; lebih sering: 彼氏 (kareshi) atau 彼女 (kanojo)
 夫婦 | ふうふ | fūfu | suami istri
 親戚 | しんせき | shinseki | kerabat
 若者 | わかもの | wakamono | anak muda
-老人 | ろうじん | rōjin | orang lanjut usia
+老人 | ろうじん | rōjin | orang lanjut usia | jarang dipakai sehari-hari; lebih sering: お年寄り (otoshiyori); 老人 terdengar kaku
 相手 | あいて | aite | lawan; pasangan (bicara)
 他人 | たにん | tanin | orang lain
 本人 | ほんにん | honnin | orang yang bersangkutan
@@ -17,11 +17,11 @@ export default `
 部下 | ぶか | buka | bawahan
 主婦 | しゅふ | shufu | ibu rumah tangga
 選手 | せんしゅ | senshu | atlet; pemain
-職業 | しょくぎょう | shokugyō | profesi; pekerjaan
+職業 | しょくぎょう | shokugyō | profesi; pekerjaan | jarang dipakai sehari-hari; lebih sering: 仕事 (shigoto); 職業 dipakai di formulir
 国民 | こくみん | kokumin | rakyat; warga negara
 人生 | じんせい | jinsei | kehidupan; hidup
 性格 | せいかく | seikaku | sifat; karakter
-年齢 | ねんれい | nenrei | usia
+年齢 | ねんれい | nenrei | usia | jarang dipakai sehari-hari; lebih sering: 年 (toshi); 年齢 dipakai di formulir
 心 | こころ | kokoro | hati; perasaan
 力 | ちから | chikara | tenaga; kekuatan
 
@@ -192,7 +192,7 @@ export default `
 祝日 | しゅくじつ | shukujitsu | hari libur nasional
 休日 | きゅうじつ | kyūjitsu | hari libur
 深夜 | しんや | shin'ya | larut malam
-現在 | げんざい | genzai | saat ini
+現在 | げんざい | genzai | saat ini | jarang dipakai sehari-hari; lebih sering: 今 (ima); 現在 dipakai di berita dan tulisan resmi
 過去 | かこ | kako | masa lalu
 未来 | みらい | mirai | masa depan
 当時 | とうじ | tōji | waktu itu
@@ -241,7 +241,7 @@ export default `
 下げる | さげる | sageru | menurunkan
 預ける | あずける | azukeru | menitipkan
 預かる | あずかる | azukaru | menerima titipan
-与える | あたえる | ataeru | memberikan
+与える | あたえる | ataeru | memberikan | jarang dipakai sehari-hari; lebih sering: あげる (ageru); 与える lebih ke tulisan
 表す | あらわす | arawasu | menyatakan; menunjukkan
 現れる | あらわれる | arawareru | muncul
 祈る | いのる | inoru | berdoa
@@ -330,7 +330,7 @@ export default `
 盗む | ぬすむ | nusumu | mencuri
 塗る | ぬる | nuru | mengoleskan; mengecat
 濡れる | ぬれる | nureru | basah
-眠る | ねむる | nemuru | tidur; terlelap
+眠る | ねむる | nemuru | tidur; terlelap | jarang dipakai sehari-hari; lebih sering: 寝る (neru)
 伸びる | のびる | nobiru | memanjang; meningkat
 登る | のぼる | noboru | mendaki; naik
 測る | はかる | hakaru | mengukur
@@ -389,7 +389,7 @@ export default `
 詳しい | くわしい | kuwashii | terperinci; paham betul
 懐かしい | なつかしい | natsukashii | rindu (pada masa lalu)
 羨ましい | うらやましい | urayamashii | iri
-恐ろしい | おそろしい | osoroshii | mengerikan
+恐ろしい | おそろしい | osoroshii | mengerikan | jarang dipakai sehari-hari; lebih sering: 怖い (kowai)
 丸い | まるい | marui | bulat
 ぬるい |  | nurui | suam-suam kuku
 痒い | かゆい | kayui | gatal
@@ -412,7 +412,7 @@ export default `
 平気 | へいき | heiki | tidak apa-apa; tenang saja
 
 # Keterangan dan penghubung
-非常に | ひじょうに | hijō ni | sangat; luar biasa
+非常に | ひじょうに | hijō ni | sangat; luar biasa | jarang dipakai sehari-hari; lebih sering: とても (totemo) atau すごく (sugoku)
 突然 | とつぜん | totsuzen | tiba-tiba
 実は | じつは | jitsu wa | sebenarnya
 結局 | けっきょく | kekkyoku | akhirnya; pada akhirnya
@@ -431,12 +431,12 @@ export default `
 ほっと |  | hotto | (merasa) lega
 まるで |  | marude | seolah-olah
 もしかしたら |  | moshikashitara | jangan-jangan; mungkin
-やはり |  | yahari | ternyata memang; sudah kuduga
+やはり |  | yahari | ternyata memang; sudah kuduga | jarang dipakai sehari-hari; lebih sering: やっぱり (yappari)
 全く | まったく | mattaku | sama sekali; benar-benar
 普段 | ふだん | fudan | biasanya; sehari-hari
 つまり |  | tsumari | dengan kata lain
 それとも |  | soretomo | atau (dalam pertanyaan)
-または |  | mata wa | atau
+または |  | mata wa | atau | jarang dipakai sehari-hari; lebih sering: か (ka) atau それか (soreka); または dipakai di tulisan dan pengumuman
 すると |  | suruto | lalu; kemudian
 
 # Sifat, keterangan, dan penghubung lain
@@ -444,7 +444,7 @@ export default `
 賢い | かしこい | kashikoi | pintar
 悔しい | くやしい | kuyashii | kesal (karena kalah)
 親しい | したしい | shitashii | akrab
-貧しい | まずしい | mazushii | miskin
+貧しい | まずしい | mazushii | miskin | jarang dipakai sehari-hari; lebih sering: 貧乏 (binbō)
 きつい |  | kitsui | sempit; berat (melelahkan)
 意外 | いがい | igai | tak terduga
 素直 | すなお | sunao | penurut; jujur
@@ -454,12 +454,12 @@ export default `
 一体 | いったい | ittai | sebenarnya (dalam pertanyaan)
 ぐっすり |  | gussuri | (tidur) nyenyak
 さすが |  | sasuga | memang hebat; sesuai harapan
-次第に | しだいに | shidai ni | lambat laun
+次第に | しだいに | shidai ni | lambat laun | jarang dipakai sehari-hari; lebih sering: だんだん (dandan)
 のんびり |  | nonbiri | santai
 まさか |  | masaka | masa sih; tak mungkin
 うっかり |  | ukkari | tak sengaja (karena lalai)
 偶然 | ぐうぜん | gūzen | kebetulan
 ただし |  | tadashi | akan tetapi; dengan catatan
-なぜなら |  | nazenara | sebab
+なぜなら |  | nazenara | sebab | jarang dipakai sehari-hari; lebih sering: だって (datte); なぜなら lebih ke tulisan
 ところが |  | tokoroga | namun ternyata
 `;

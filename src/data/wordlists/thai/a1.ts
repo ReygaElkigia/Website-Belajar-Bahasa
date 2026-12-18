@@ -9,7 +9,7 @@ export default `
 ค่ะ | kha | partikel sopan (penutur perempuan)
 ใช่ | chai | ya; benar
 ไม่ | mai | tidak
-ลาก่อน | la kon | selamat tinggal
+ลาก่อน | la kon | selamat tinggal | jarang dipakai sehari-hari; lebih sering: แล้วเจอกัน (laeo choe kan) atau ไปก่อนนะ (pai kon na); kesannya berpisah lama
 แล้วเจอกัน | laeo choe kan | sampai jumpa
 ยินดีที่ได้รู้จัก | yindi thi dai ruchak | senang berkenalan
 สบายดีไหม | sabai di mai | apa kabar
@@ -36,7 +36,7 @@ export default `
 ที่ไหน | thi nai | di mana
 เมื่อไร | muearai | kapan
 ทำไม | thammai | mengapa
-อย่างไร | yangrai | bagaimana
+อย่างไร | yangrai | bagaimana | jarang dipakai sehari-hari; lebih sering: ยังไง (yangngai)
 เท่าไร | thaorai | berapa (harga, jumlah)
 กี่ | ki | berapa (banyaknya)
 ไหน | nai | yang mana
@@ -110,7 +110,7 @@ export default `
 กลางวัน | klangwan | siang
 เย็น | yen | sore; sejuk; dingin (benda)
 กลางคืน | klangkhuen | malam
-สัปดาห์ | sapda | minggu (tujuh hari)
+สัปดาห์ | sapda | minggu (tujuh hari) | jarang dipakai sehari-hari; lebih sering: อาทิตย์ (athit)
 อาทิตย์ | athit | minggu; matahari
 เดือน | duean | bulan
 ปี | pi | tahun

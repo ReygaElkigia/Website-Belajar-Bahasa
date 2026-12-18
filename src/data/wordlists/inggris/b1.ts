@@ -101,7 +101,7 @@ fever | n | demam
 cough | n | batuk
 sore | adj | sakit; perih (tenggorokan, otot)
 injury | n | cedera; luka
-injure | v | melukai; mencederai
+injure | v | melukai; mencederai | jarang dipakai sehari-hari; lebih sering: hurt; injure biasanya di berita atau konteks medis
 disease | n | penyakit
 appointment | n | janji temu
 ambulance | n | ambulans
@@ -335,7 +335,7 @@ throw | v | melempar
 wonder | v | bertanya-tanya
 warn | v | memperingatkan
 attack | v | menyerang
-belong | v | milik; termasuk (kelompok)
+belong | v | menjadi milik (to); termasuk (kelompok)
 celebrate | v | merayakan
 collect | v | mengumpulkan
 contain | v | berisi; mengandung
