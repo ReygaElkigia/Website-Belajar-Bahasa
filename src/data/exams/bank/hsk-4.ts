@@ -103,7 +103,7 @@ const listenLong: Question[] = [
     { q: "男的什么时候去帮忙？", opts: ["周日上午", "周六上午", "周六下午", "周日晚上"], explain: "周六要加班 (jiābān) = Sabtu lembur; ia datang 周日上午 (zhōurì shàngwǔ) = Minggu pagi untuk mengangkat perabot (家具 jiājù)." },
   ]),
   ...listen(L_LONG, 1, "男：这件衬衫你穿着有点儿大吧？女：是有点儿大，我想换小一号的。男：那我陪你去商店换吧，正好我也想买双袜子。女：好，谢谢你。", [
-    { q: "女的为什么要去商店？", opts: ["换一件小一点儿的衬衫", "买袜子", "买新裤子", "退还一件毛衣"], explain: "换小一号的 (huàn xiǎo yí hào de) = menukar dengan ukuran lebih kecil. Yang mau membeli kaus kaki (袜子 wàzi) adalah si laki-laki." },
+    { q: "女的为什么要去商店？", opts: ["换一件小一点儿的衬衫", "买袜子", "买新裤子", "退一件毛衣"], explain: "换小一号的 (huàn xiǎo yí hào de) = menukar dengan ukuran lebih kecil. Yang mau membeli kaus kaki (袜子 wàzi) adalah si laki-laki." },
   ]),
   ...listen(L_LONG, 1, "女：喂，李老师，我是小明的妈妈。小明今天发烧了，不能去学校了。男：严重吗？女：三十八度，我一会儿带他去医院。男：好的，让他好好休息。", [
     { q: "小明今天为什么不去学校？", opts: ["发烧了", "去旅游了", "学校放假了", "要去考试"], explain: "发烧 (fāshāo) = demam, 三十八度 = 38 derajat. 严重 (yánzhòng) = parah." },

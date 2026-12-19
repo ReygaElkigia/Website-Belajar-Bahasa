@@ -139,7 +139,7 @@ const essaysRead: Question[] = [
   ]),
   ...choose(R_ESSAY, 3, { passage: P_ANCHAL }, [
     ["आलोचक के अनुसार मैला आँचल की नवीनता क्या थी?", ["उसका नायक कोई व्यक्ति नहीं, एक पूरा अंचल था", "वह पूरी तरह बोली में लिखा गया था", "उसमें राजनीति का कोई उल्लेख नहीं था", "वह हिंदी का पहला उपन्यास था"], "Tokoh utamanya adalah wilayah पूर्णिया secara utuh, lengkap dengan dialek, lagu, takhayul, dan gejolak politiknya. Teks justru menyebut राजनीतिक उथल-पुथल."],
-    ["आलोचक किस प्रकार की रचनाओं की आलोचना करता है?", ["जो अंचल को बाहरी, पर्यटक जैसी दृष्टि से देखकर विचित्र और मनोरंजक बना देती हैं", "जो अंचल के अंतर्विरोधों को भीतर से दिखाती हैं", "जो मानक हिंदी में लिखी जाती हैं", "जो केवल शहरों के बारे में लिखी जाती हैं"], "Yang dikritik adalah 'warna lokal' tempelan: taburan kata dialek dan lagu rakyat yang membuat wilayah itu eksotis, bukan dipahami. Opsi kedua justru ciri आँचलिकता sejati."],
+    ["आलोचक किस प्रकार की रचनाओं की आलोचना करता है?", ["जो अंचल को बाहरी, पर्यटक जैसी दृष्टि से देखकर विचित्र और मनोरंजक बना देती हैं", "जो अंचल के अंतर्विरोधों को भीतर से दिखाती हैं", "जो मानक हिंदी में लिखी जाती हैं", "जो केवल शहरों के बारे में लिखी जाती हैं"], "Yang dikritik adalah 'warna lokal' tempelan: taburan kata dialek dan lagu rakyat yang membuat wilayah itu eksotis, bukan dipahami. Menampilkan pertentangan wilayah dari dalam justru ciri आँचलिकता sejati."],
     ["'स्थानीयता का अतिक्रमण करता है' का यहाँ क्या आशय है?", ["एक क्षेत्र का चित्रण होकर भी व्यापक, सार्वभौमिक अर्थ प्राप्त करता है", "स्थानीय लोगों की ज़मीन पर क़ब्ज़ा करता है", "स्थानीय बोली का प्रयोग पूरी तरह छोड़ देता है", "स्थानीय पाठकों की समझ से बाहर हो जाता है"], "अतिक्रमण bisa berarti 'perambahan', tetapi dalam kritik sastra berarti 'melampaui'. Kalimat sesudahnya memastikan: potret jujur satu desa bisa bercerita tentang seluruh negeri."],
   ]),
 ];
@@ -280,7 +280,7 @@ const style: Question[] = [
   ]),
   ...choose(S_STYLE, 3, {}, [
     ["'किसी भी हालत में यह छूट दोबारा नहीं दी जाएगी' का विधिक-प्रशासनिक शैली में सबसे उपयुक्त रूप कौन-सा है?", ["यह छूट किसी भी दशा में पुनः प्रदान नहीं की जाएगी।", "यह छूट किसी भी हालत में फिर से नहीं दिया जाएगा।", "किसी भी सिचुएशन में यह छूट रिपीट नहीं होगी।", "यह छूट शायद कभी भी दोबारा नहीं मिल पाएगी।"], "Gaya hukum-administratif: किसी भी दशा में, पुनः, प्रदान करना. छूट feminin, jadi की जाएगी. शायद melemahkan ketegasan aturan."],
-    ["'Penelitian ini tidak dimaksudkan untuk menggeneralisasi, melainkan untuk memahami secara mendalam.' Terjemahan akademik yang paling tepat adalah …", ["इस शोध का उद्देश्य सामान्यीकरण करना नहीं, बल्कि गहन बोध प्राप्त करना है।", "यह शोध सामान्यीकरण करने के लिए है, गहराई से समझने के लिए नहीं।", "इस रिसर्च का मक़सद जनरलाइज़ करना नहीं, डीप समझना है।", "इस शोध का उद्देश्य सामान्यीकरण करना नहीं, तथापि गहन बोध प्राप्त करना है।"], "Pola 'bukan …, melainkan …' = नहीं, बल्कि. तथापि berarti 'namun demikian' (pasangan यद्यपि), tidak cocok. Opsi kedua membalik maknanya."],
+    ["'Penelitian ini tidak dimaksudkan untuk menggeneralisasi, melainkan untuk memahami secara mendalam.' Terjemahan akademik yang paling tepat adalah …", ["इस शोध का उद्देश्य सामान्यीकरण करना नहीं, बल्कि गहन बोध प्राप्त करना है।", "यह शोध सामान्यीकरण करने के लिए है, गहराई से समझने के लिए नहीं।", "इस रिसर्च का मक़सद जनरलाइज़ करना नहीं, डीप समझना है।", "इस शोध का उद्देश्य सामान्यीकरण करना नहीं, तथापि गहन बोध प्राप्त करना है।"], "Pola 'bukan …, melainkan …' = नहीं, बल्कि. तथापि berarti 'namun demikian' (pasangan यद्यपि), tidak cocok. Opsi यह शोध सामान्यीकरण करने के लिए है… membalik maknanya."],
   ]),
 ];
 

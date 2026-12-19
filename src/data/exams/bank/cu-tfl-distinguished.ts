@@ -91,7 +91,7 @@ const listenSpeech: Question[] = [
   ...speech(1, LECT_COMPOUND, [
     ["ตามการบรรยาย คำซ้อนเกิดจากอะไร", ["การนำคำที่มีความหมายเหมือน ใกล้เคียง หรือตรงข้ามกันมาเรียงต่อกัน", "การซ้ำคำเดิมสองครั้ง เช่น ดี ๆ", "การยืมคำจากภาษาอังกฤษ", "การรวมพยางค์ที่ไม่มีความหมายเข้าด้วยกัน"], "คำซ้อน (kham son) menggabungkan dua kata BERBEDA yang maknanya mirip atau berlawanan (บ้านเรือน, ดีชั่ว). Mengulang kata yang sama (ดี ๆ) disebut คำซ้ำ (kham sam), jenis lain."],
     ["ผู้บรรยายยกคำว่า “ทรัพย์สิน” มาเป็นตัวอย่างของอะไร", ["คำซ้อนที่ประกอบด้วยคำยืมกับคำไทย", "คำซ้อนที่มีความหมายตรงข้ามกัน", "คำที่ยืมมาจากภาษาเขมรทั้งคำ", "คำที่เลิกใช้ไปแล้ว"], "ทรัพย์ (sap) dari Sanskerta + สิน (sin) kata Thai asli: kata pinjaman dipasangkan dengan padanan Thai-nya."],
-    ["ข้อใดไม่ใช่ประโยชน์ของคำซ้อนตามที่บรรยาย", ["ทำให้ประโยคสั้นลง", "ช่วยให้เข้าใจความหมายของคำยืม", "ทำให้ภาษามีจังหวะ", "ทำให้ภาษาไพเราะ"], "Kuliah menyebut tiga manfaat: membantu memahami kata pinjaman, memberi irama (จังหวะ), dan keindahan (ไพเราะ). Kata ulang justru membuat ungkapan lebih panjang."],
+    ["ข้อใดไม่ใช่ประโยชน์ของคำซ้อนตามที่บรรยาย", ["ทำให้ประโยคสั้นลง", "ช่วยให้เข้าใจความหมายของคำยืม", "ทำให้ภาษามีจังหวะ", "ทำให้ภาษาไพเราะ"], "Kuliah menyebut tiga manfaat: membantu memahami kata pinjaman, memberi irama (จังหวะ), dan keindahan (ไพเราะ). Kata majemuk seperti ini justru membuat ungkapan lebih panjang."],
   ]),
   ...speech(2, KEYNOTE_WATER, [
     ["ผู้พูดกล่าวถึงอดีตของกรุงเทพฯ เพื่อชี้ให้เห็นอะไร", ["ความสัมพันธ์ที่เคยกลมกลืนระหว่างเมืองกับน้ำ", "ความยากลำบากของการเดินทางทางน้ำ", "ความงามของเมืองเวนิส", "ความล้มเหลวของตลาดน้ำ"], "Rumah menghadap air dan banjir musiman bukan bencana (มิใช่ภัยพิบัติ): dulu kota hidup selaras dengan air."],
@@ -255,7 +255,7 @@ const idioms: Question[] = [
         "เขาซื้อหุ้นตอนราคาตกแล้วขายตอนราคาขึ้น นับเป็นการตีวัวกระทบคราด",
         "ทั้งสองแต่งงานกันอย่างเหมาะสม นับเป็นการตีวัวกระทบคราด",
       ],
-      "ตีวัวกระทบคราด (memukul sapi mengenai garu) = melampiaskan kemarahan atau sindiran kepada satu pihak agar pihak lain yang dituju ikut 'kena'. Opsi kedua menggambarkan ปิดทองหลังพระ.",
+      "ตีวัวกระทบคราด (memukul sapi mengenai garu) = melampiaskan kemarahan atau sindiran kepada satu pihak agar pihak lain yang dituju ikut 'kena'. Opsi tentang kerja keras yang tak dihargai menggambarkan ปิดทองหลังพระ.",
     ],
     ["«ความวัวไม่ทันหาย ความควายเข้ามาแทรก» ใช้กับสถานการณ์ใด", ["ปัญหาเดิมยังแก้ไม่เสร็จ ปัญหาใหม่ก็เกิดขึ้นอีก", "ทำผิดซ้ำแล้วซ้ำอีก", "ปศุสัตว์ล้มตายเป็นจำนวนมาก", "ยอมเสียส่วนน้อยเพื่อได้ส่วนใหญ่"], "Perkara sapi belum beres, perkara kerbau sudah menyusul: masalah baru datang sebelum masalah lama selesai."],
     ["สำนวนคู่ใดมีความหมายใกล้เคียงกันที่สุด", ["ตักน้ำรดหัวตอ – สีซอให้ควายฟัง", "น้ำขึ้นให้รีบตัก – กินน้ำไม่เผื่อแล้ง", "ปิดทองหลังพระ – ผักชีโรยหน้า", "ช้า ๆ ได้พร้าเล่มงาม – ตำข้าวสารกรอกหม้อ"], "Menyiram tunggul dan menggesek rebab untuk kerbau sama-sama berarti nasihat yang sia-sia. Pasangan lain justru berlawanan: ปิดทองหลังพระ (tulus tanpa pamer) vs ผักชีโรยหน้า (pamer di permukaan)."],

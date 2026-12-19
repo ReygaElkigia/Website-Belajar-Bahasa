@@ -354,7 +354,7 @@ const long: Question[] = [
           "Le mensonge est un délit que la loi devrait punir.",
           "Les intentions comptent davantage que les actes.",
         ],
-        explain: "« L'essentiel, chez lui, n'est pas qu'il faille livrer l'ami ; c'est que le mensonge… ruine la confiance. » Opsi kedua adalah kesimpulan harfiah Kant, tetapi pembicara menegaskan itu bukan intinya.",
+        explain: "« L'essentiel, chez lui, n'est pas qu'il faille livrer l'ami ; c'est que le mensonge… ruine la confiance. » Opsi « Il faut toujours dire la vérité… » adalah kesimpulan harfiah Kant, tetapi pembicara menegaskan itu bukan intinya.",
       },
       {
         q: "Quelle distinction le conférencier propose-t-il pour concilier les deux positions ?",
@@ -1130,7 +1130,7 @@ const implicite: Question[] = [
   // Tambahan · Dasar
   ...eImpl(
     1,
-    "Madame,\nNous avons bien reçu votre candidature au poste de chargée de communication et vous remercions de l'intérêt que vous portez à notre entreprise. Votre parcours a retenu toute notre attention. Après un examen attentif, nous avons toutefois retenu des profils correspondant plus étroitement aux exigences du poste. Nous conservons votre dossier et ne manquerons pas de revenir vers vous si une opportunité se présentait.\nNous vous prions d'agréer, Madame, nos salutations distinguées.",
+    "Madame,\nNous avons bien reçu votre candidature au poste de chargée de communication et vous remercions de l'intérêt que vous portez à notre entreprise. Votre parcours a retenu toute notre attention. Après un examen attentif, nous avons toutefois retenu des profils correspondant plus étroitement aux exigences du poste. Nous conservons votre dossier et ne manquerons pas de revenir vers vous si une opportunité se présente.\nNous vous prions d'agréer, Madame, nos salutations distinguées.",
     [
       {
         q: "Quel est le message essentiel de cette lettre ?",

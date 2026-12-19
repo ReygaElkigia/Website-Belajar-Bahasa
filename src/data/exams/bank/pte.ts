@@ -402,7 +402,7 @@ const rwFib = [
     gaps: [
       ["role", "job", "place", "position"],
       ["processes", "processing", "process", "processed"],
-      ["remember", "remind", "memorise", "recall"],
+      ["remember", "remind", "memory", "reminder"],
     ],
   }),
   gap({
@@ -679,7 +679,7 @@ const listeningMcm = [
   }),
   multi(3, "Listening: Multiple Choice, Multiple Answers", {
     audio:
-      "When choosing a university accommodation, students should consider several factors. Cost is obviously important, but so is the distance to campus, since long journeys can reduce study time. Students should also check whether the accommodation offers quiet study areas. Interestingly, our survey found that the size of the room mattered much less to students than we expected.",
+      "When choosing university accommodation, students should consider several factors. Cost is obviously important, but so is the distance to campus, since long journeys can reduce study time. Students should also check whether the accommodation offers quiet study areas. Interestingly, our survey found that the size of the room mattered much less to students than we expected.",
     prompt: "Which factors does the speaker recommend considering? Pilih semua yang benar.",
     options: ["Cost", "Distance to campus", "Room size", "Quiet study areas", "Number of flatmates"],
     answers: [0, 1, 3],
