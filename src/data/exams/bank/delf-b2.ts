@@ -600,7 +600,7 @@ const informatif: Question[] = [
       {
         q: "Pourquoi l'argent liquide reste-t-il important pour certaines personnes précaires ?",
         opts: ["Il leur permet de payer et de mieux suivre un budget serré.", "Il leur permet d'échapper aux impôts.", "Il leur évite de se déplacer jusqu'aux distributeurs."],
-        explain: "Uang tunai adalah satu-satunya cara membayar bagi mereka dan membantu « contrôler un budget serré ». Mesin ATM justru makin sedikit, jadi opsi ketiga keliru.",
+        explain: "Uang tunai adalah satu-satunya cara membayar bagi mereka dan membantu « contrôler un budget serré ». Mesin ATM justru makin sedikit, jadi opsi tentang distributeurs keliru.",
       },
       {
         q: "Quelle « vulnérabilité collective » l'auteur évoque-t-il ?",

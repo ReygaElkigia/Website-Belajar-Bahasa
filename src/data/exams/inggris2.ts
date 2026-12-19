@@ -261,14 +261,14 @@ export const toeic: Exam = {
         mc({
           task: "Part 3: Conversations",
           audio:
-            "Woman: Hi, this is Linda from Carver Design. I'm calling about the conference room we booked for Thursday. Man: Yes, Ms. Carver, I have your booking here for twenty people. Woman: Actually, we now expect around thirty-five. Is there a larger room available? Man: Our Harbor Room seats forty, but it costs fifty dollars more. Woman: That's fine. Please switch us to that one.",
+            "Woman: Hi, this is Linda from Carver Design. I'm calling about the conference room we booked for Thursday. Man: Yes, I have your booking here for twenty people. Woman: Actually, we now expect around thirty-five. Is there a larger room available? Man: Our Harbor Room seats forty, but it costs fifty dollars more. Woman: That's fine. Please switch us to that one.",
           prompt: "Why is the woman calling?",
           opts: ["To change a room booking", "To cancel a conference", "To order catering", "To ask for directions"],
         }),
         mc({
           task: "Part 3: Conversations",
           audio:
-            "Woman: Hi, this is Linda from Carver Design. I'm calling about the conference room we booked for Thursday. Man: Yes, Ms. Carver, I have your booking here for twenty people. Woman: Actually, we now expect around thirty-five. Is there a larger room available? Man: Our Harbor Room seats forty, but it costs fifty dollars more. Woman: That's fine. Please switch us to that one.",
+            "Woman: Hi, this is Linda from Carver Design. I'm calling about the conference room we booked for Thursday. Man: Yes, I have your booking here for twenty people. Woman: Actually, we now expect around thirty-five. Is there a larger room available? Man: Our Harbor Room seats forty, but it costs fifty dollars more. Woman: That's fine. Please switch us to that one.",
           prompt: "What does the man say about the Harbor Room?",
           opts: ["It is more expensive.", "It is already booked.", "It has a sea view.", "It seats thirty people."],
         }),
@@ -413,7 +413,7 @@ export const cambridgeFirst: Exam = {
             "Panjang 140 sampai 190 kata.",
           ],
           model:
-            "Mobile phones have become part of almost every teenager's life, so it is not surprising that many schools are considering banning them. In my view, a ban during lessons makes sense, but a complete ban is unnecessary.\n\nFirstly, phones are a constant distraction. Even when they are silent, students are tempted to check messages, which makes it harder to concentrate on what the teacher is saying. Removing phones from classrooms would almost certainly improve attention.\n\nOn the other hand, many parents want their children to be able to contact them, especially on the way to and from school. A total ban could make families feel less safe.\n\nAnother point to consider is that phones can be useful learning tools. Students can look up information, record lectures or use language apps if teachers allow it.\n\nIn conclusion, I believe the best solution is to keep phones in lockers during lessons while allowing students to use them before and after school. This would reduce distraction without taking away the benefits.",
+            "Mobile phones have become part of almost every teenager's life, so it is not surprising that many schools are considering banning them. In my view, a ban during lessons makes sense, but a complete ban is unnecessary.\n\nFirstly, phones are a constant distraction. Even when they are silent, students are tempted to check messages, which makes it harder to concentrate on what the teacher is saying. Removing phones from classrooms would almost certainly improve attention.\n\nOn the other hand, many parents want their children to be able to contact them, especially on the way to and from school. A total ban could make families feel less safe.\n\nAnother point to consider is that phones can be useful learning tools. Students can look up information, record lessons or use language apps if teachers allow it.\n\nIn conclusion, I believe the best solution is to keep phones in lockers during lessons while allowing students to use them before and after school. This would reduce distraction without taking away the benefits.",
         },
       ],
     },

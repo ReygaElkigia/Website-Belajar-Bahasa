@@ -433,7 +433,7 @@ deleC1.parts.push({
       prompt: "¿Qué considera clave el urbanista?",
       opts: ["que las alternativas al coche sean más cómodas", "prohibir los coches por completo", "construir más aparcamientos", "subir el precio de la gasolina"],
     }),
-    mc({ task: "Uso de la lengua", prompt: "(　) que me lo pidas mil veces, no voy a cambiar de opinión.", opts: ["Aunque", "Ya", "Puesto", "Dado"], explain: "Aunque + subjuntivo (konsesi hipotetis)." }),
+    mc({ task: "Uso de la lengua", prompt: "(　) me lo pidas mil veces, no voy a cambiar de opinión.", opts: ["Aunque", "Ya que", "Puesto que", "Dado que"], explain: "Aunque + subjuntivo (konsesi hipotetis)." }),
     mc({ task: "Léxico", prompt: "La empresa decidió (　) el proyecto por falta de financiación.", opts: ["paralizar", "fomentar", "impulsar", "agilizar"] }),
     gap({
       task: "Uso de la lengua: texto",

@@ -82,7 +82,7 @@ export const EXTRA_4: Record<string, PracticePart[]> = {
         mc({ task: "Comprensión auditiva", audio: "Experta: El problema no es usar el móvil, sino usarlo de forma automática. Les recomiendo desactivar las notificaciones que no sean urgentes.", prompt: "¿Qué recomienda la experta?", opts: ["Desactivar las notificaciones no urgentes", "Dejar de usar el móvil", "Comprar otro móvil", "Usar el móvil solo de noche"] }),
         mc({ task: "Léxico", prompt: "La empresa decidió ___ a cien trabajadores.", opts: ["contratar", "contestar", "contrastar", "contar"] }),
         mc({ task: "Gramática", prompt: "Me sorprendió que no ___ nadie a la reunión.", opts: ["viniera", "vino", "venía", "vendrá"] }),
-        mc({ task: "Gramática", prompt: "Por más que lo ___, no lo entiendo.", opts: ["intento", "intente", "intenté", "intentaré"], explain: "Por más que + indicativo untuk fakta nyata." }),
+        mc({ task: "Gramática", prompt: "Por más que lo ___, no lo entiendo.", opts: ["intento", "intentaría", "intentar", "intentaré"], explain: "Por más que + indikatif untuk fakta nyata: usaha itu memang sedang dilakukan." }),
         gap({
           task: "Texto con huecos",
           prompt: "Pilih kata yang paling tepat.",
