@@ -36,7 +36,7 @@ fr-diskusi-2 | ช่วยยกตัวอย่างหน่อยได�
 fr-diskusi-3 | ด้านหนึ่งราคาถูก แต่อีกด้านหนึ่งคุณภาพต่ำ | dan nueng rakha thuk, tae ik dan nueng khunnaphap tam.
 fr-diskusi-4 | เป็นประเด็นที่น่าสนใจ | pen praden thi na son chai.
 fr-diskusi-5 | ฉันเห็นด้วยแค่บางส่วน | chan hen duai khae bang suan.
-fr-diskusi-6 | หลักฐานคืออะไร | lak than khue arai?
+fr-diskusi-6 | มีหลักฐานอะไรไหม | mi lak than arai mai?
 fr-diskusi-7 | กลับมาที่ประเด็นหลักกันเถอะ | klap ma thi praden lak kan thoe.
 fr-diskusi-8 | สรุปก็คือ ทั้งสองทางเลือกมีข้อดี | sarup ko khue, thang song thang lueak mi kho di.
 
@@ -72,8 +72,8 @@ fr-hukum-8 | การทุจริตทำลายความเชื่�
 
 # unit budaya
 fr-budaya-1 | นิทรรศการนี้เปิดถึงสิ้นเดือน | nithatsakan ni poet thueng sin duean.
-fr-budaya-2 | ใครเป็นจิตรกรของผลงานชิ้นนี้ | khrai pen chittrakon khong phon ngan chin ni?
-fr-budaya-3 | นวนิยายเล่มนี้ได้รับการแปลเป็นหลายภาษาแล้ว | nawaniyai lem ni dai rap kan plae pen lai phasa laeo.
+fr-budaya-2 | ใครเป็นคนวาดภาพนี้ | khrai pen khon wat phap ni?
+fr-budaya-3 | นิยายเล่มนี้แปลเป็นหลายภาษาแล้ว | niyai lem ni plae pen lai phasa laeo.
 fr-budaya-4 | เพลงนี้ทำให้ฉันนึกถึงตอนเด็กๆ | phleng ni tham hai chan nuek thueng ton dek dek.
 fr-budaya-5 | แต่ละท้องถิ่นก็มีประเพณีของตัวเอง | tae la thong thin ko mi prapheni khong tua eng.
 fr-budaya-6 | ฉันอยากเรียนรำพื้นเมือง | chan yak rian ram phuen mueang.
@@ -95,7 +95,7 @@ fr-teknologi-1 | รหัสผ่านของคุณอ่อนเกิ
 fr-teknologi-2 | เปิดใช้การยืนยันตัวตนสองขั้นตอนด้วย | poet chai kan yuen yan tua ton song khan ton duai.
 fr-teknologi-3 | แอปค้างอยู่เรื่อยเลย | aep khang yu rueai loei.
 fr-teknologi-4 | ข้อมูลลูกค้าเก็บไว้ในเซิร์ฟเวอร์ | kho mun luk kha kep wai nai soefwoe.
-fr-teknologi-5 | ตอนนี้เครือข่ายช้าอยู่ | ton ni khruea khai cha yu.
+fr-teknologi-5 | ตอนนี้เน็ตช้าอยู่ | ton ni net cha yu.
 fr-teknologi-6 | อย่าติดตั้งโปรแกรมเถื่อน | ya tit tang prokraem thuean.
 fr-teknologi-7 | อีเมลนั้นน่าจะเป็นการหลอกลวง | imel nan na cha pen kan lok luang.
 fr-teknologi-8 | เรากำลังพัฒนาแอปใหม่ | rao kamlang phatthana aep mai.
@@ -184,7 +184,7 @@ dl-media-6 | รูปอาจเอามาจากที่อื่นก�
 dl-media-7 | อืม เธอพูดถูก ที่นั่นไม่มีข่าวนี้เลย | uem, thoe phut thuk. thi nan mai mi khao ni loei.
 dl-media-8 | แถมการประปายังออกมาชี้แจงด้วย ข่าวนี้ปลอม | thaem kan prapa yang ok ma chi chaeng duai. khao ni plom.
 dl-media-9 | โห ดีนะที่ฉันยังไม่ได้แชร์ | ho, di na thi chan yang mai dai chae.
-dl-media-10 | คราวหน้าตรวจสอบก่อนแชร์นะ | khrao na truat sop kon chae na.
+dl-media-10 | คราวหน้าเช็กก่อนแชร์นะ | khrao na chek kon chae na.
 dl-media-11 | ทำไมคนชอบสร้างข่าวปลอมแบบนี้นะ | thammai khon chop sang khao plom baep ni na?
 dl-media-12 | อาจจะอยากเรียกร้องความสนใจ หรือเพราะข่าวที่น่าตกใจมีคนคลิกเยอะกว่า | at cha yak riak rong khwam son chai, rue phro khao thi na tok chai mi khon khlik yoe kwa.
 
@@ -212,7 +212,7 @@ dl-diskusi-6 | ก็ได้ แต่การประชุมออนไ�
 dl-diskusi-7 | ฉันไม่เห็นด้วยทั้งหมดนะ ประชุมออนไลน์กลับสั้นกว่าด้วยซ้ำ | chan mai hen duai thang mot na. prachum onlai klap san kwa duai sam.
 dl-diskusi-8 | ก็จริงอยู่ แต่ถึงอย่างนั้น พนักงานใหม่ก็ยังต้องการคนสอนงานแบบตัวต่อตัว | ko ching yu. tae thueng yang nan, phanakngan mai ko yang tong kan khon son ngan baep tua to tua.
 dl-diskusi-9 | อืม ฉันยังไม่ได้คิดถึงเรื่องนั้นเลย | uem, chan yang mai dai khit thueng rueang nan loei.
-dl-diskusi-10 | ดังนั้น ระบบไฮบริดน่าจะเป็นทางสายกลางที่ดีที่สุด | dang nan, rabop haibrit na cha pen thang sai klang thi di thi sut.
+dl-diskusi-10 | งั้นระบบไฮบริดน่าจะเป็นทางสายกลางที่ดีที่สุด | ngan rabop haibrit na cha pen thang sai klang thi di thi sut.
 dl-diskusi-11 | โอเค สรุปคือ ทำงานแบบยืดหยุ่น แต่ก็ยังมีวันที่ต้องเข้าออฟฟิศ | oke, sarup khue, tham ngan baep yuet yun, tae ko yang mi wan thi tong khao offit.
 dl-diskusi-12 | ถูกต้องเลย นั่นแหละที่ฉันอยากจะพูด | thuk tong loei. nan lae thi chan yak cha phut.
 

@@ -64,7 +64,7 @@ bb-hukum-3-t | Насколько важна свобода прессы в де
 bb-hukum-3-c | Очень важна. Журналисты помогают гражданам следить за правительством, а без этого властью легко злоупотреблять. | ochen' vazhna. zhurnalisty pomogayut grazhdanam sledit' za pravitel'stvom, a bez etogo vlast'yu legko zloupotreblyat'.
 bb-hukum-3-k | свобод / пресс / демократи / журналист / правительств | svobod / press / demokrati / zhurnalist / pravitel'stv
 bb-budaya-1-t | Расскажи о какой-нибудь традиции твоего региона. | rasskazhi o kakoy-nibud' traditsii tvoyego regiona.
-bb-budaya-1-c | В моём регионе есть традиция устраивать общую трапезу после сбора урожая. Все жители приносят еду и делятся друг с другом. | v moyom regione yest' traditsiya ustraivat' obshchuyu trapezu posle sbora urozhaya. vse zhiteli prinosyat yedu i delyatsya drug s drugom.
+bb-budaya-1-c | В моём регионе есть традиция собираться за общим столом после сбора урожая. Все жители приносят еду и делятся друг с другом. | v moyom regione yest' traditsiya sobirat'sya za obshchim stolom posle sbora urozhaya. vse zhiteli prinosyat yedu i delyatsya drug s drugom.
 bb-budaya-1-k | традици / регион / жител / обряд / вместе | traditsi / region / zhitel / obryad / vmeste
 bb-budaya-2-t | Какой фильм или произведение искусства произвёл на тебя самое сильное впечатление? Почему? | kakoy fil'm ili proizvedeniye iskusstva proizvyol na tebya samoye sil'noye vpechatleniye? pochemu?
 bb-budaya-2-c | Меня очень впечатлил фильм об учительнице в отдалённой деревне. История простая, но посыл сильный. | menya ochen' vpechatlil fil'm ob uchitel'nitse v otdalyonnoy derevne. istoriya prostaya, no posyl sil'nyy.

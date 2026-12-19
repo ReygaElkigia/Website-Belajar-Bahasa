@@ -31,7 +31,7 @@ fr-diskusi-4 | 흥미로운 지적이네요. | heungmiroun jijeogineyo.
 fr-diskusi-5 | 부분적으로만 동의해요. | bubunjeogeuroman donguihaeyo.
 fr-diskusi-6 | 근거가 뭐예요? | geungeoga mwoyeyo?
 fr-diskusi-7 | 다시 본론으로 돌아가죠. | dasi bolloneuro doragajyo.
-fr-diskusi-8 | 요컨대, 두 선택지 모두 장점이 있어요. | yokeondae, du seontaekji modu jangjeomi isseoyo.
+fr-diskusi-8 | 정리하면, 두 선택지 모두 장점이 있어요. | jeongnihamyeon, du seontaekji modu jangjeomi isseoyo.
 fr-ekonomi-1 | 물가가 계속 오르고 있어요. | mulgaga gyesok oreugo isseoyo.
 fr-ekonomi-2 | 생산 비용을 줄여야 합니다. | saengsan biyongeul juryeoya hamnida.
 fr-ekonomi-3 | 시장 수요가 줄어들고 있어요. | sijang suyoga jureodeulgo isseoyo.
@@ -260,7 +260,7 @@ dl-pariwisata-8 | 물론입니다. 칠 층에 바다가 보이는 빈 객실이 
 dl-pariwisata-9 | 추가 요금이 있나요? | chuga yogeumi innayo?
 dl-pariwisata-10 | 없습니다, 고객님. 사과의 의미로 내일 조식도 무료로 제공해 드리겠습니다. | eopseumnida, gogaengnim. sagwaui uimiro naeil josikdo muryoro jegonghae deurigetseumnida.
 dl-pariwisata-11 | 알겠어요, 도와줘서 고마워요. | algesseoyo, dowajwoseo gomawoyo.
-dl-pariwisata-12 | 천만에요. 저희 직원이 고객님 짐을 옮겨 드릴 겁니다. | cheonmaneyo. jeohui jigwoni gogaengnim jimeul omgyeo deuril geomnida.
+dl-pariwisata-12 | 아닙니다. 저희 직원이 고객님 짐을 옮겨 드릴 겁니다. | animnida. jeohui jigwoni gogaengnim jimeul omgyeo deuril geomnida.
 dl-pemasaran-1 | 신제품 판매가 아직 목표에 못 미치고 있어요. 좋은 아이디어 있어요? | sinjepum panmaega ajik mokpyoe mot michigo isseoyo. joeun aidieo isseoyo?
 dl-pemasaran-2 | 저희 데이터에 따르면 구매자 대부분이 이십 대예요. | jeohui deiteoe ttareumyeon gumaeja daebubuni isip daeyeyo.
 dl-pemasaran-3 | 그럼 그 사람들한테는 어떤 전략이 맞을까요? | geureom geu saramdeulhanteneun eotteon jeollyagi majeulkkayo?

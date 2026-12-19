@@ -260,14 +260,14 @@ dl-pariwisata-9 | C'è un supplemento? | cé un sup-plé-MÉN-to?
 dl-pariwisata-10 | No, signore. Per scusarci, domani la colazione è offerta da noi. | no, si-NYO-ré. pér sku-ZAR-ci, do-MA-ni la ko-lat-TSYO-né é of-FÉR-ta da noi.
 dl-pariwisata-11 | Va bene, grazie per l'aiuto. | va BÉ-né, GRAT-tsyé pér la-YU-to.
 dl-pariwisata-12 | Si figuri. Un nostro collega l'aiuterà a portare le valigie. | si fi-GU-ri. un NOS-tro kol-LÉ-ga la-yu-té-RA a por-TA-ré lé va-LI-jé.
-dl-pemasaran-1 | Le vendite del nostro nuovo prodotto non hanno ancora raggiunto l'obiettivo. Che cosa proponi? | lé vén-DI-té dél NOS-tro NUO-vo pro-DOT-to non AN-no ang-KO-ra rad-JUN-to lo-byét-TI-vo. ké KO-za pro-PO-ni?
+dl-pemasaran-1 | Le vendite del nostro nuovo prodotto non hanno ancora raggiunto l'obiettivo. Che cosa proponi? | lé VÉN-di-té dél NOS-tro NUO-vo pro-DOT-to non AN-no ang-KO-ra rad-JUN-to lo-byét-TI-vo. ké KO-za pro-PO-ni?
 dl-pemasaran-2 | Secondo i nostri dati, la maggior parte degli acquirenti ha tra i venti e i trent'anni. | sé-KON-do i NOS-tri DA-ti, la mad-JOR PAR-té DÉ-lyi ak-kui-RÉN-ti a tra i VÉN-ti é i trén-TAN-ni.
 dl-pemasaran-3 | E quale strategia funzionerebbe con loro? | é KUA-lé stra-té-JI-a fun-tsyo-né-RÉB-bé kon LO-ro?
 dl-pemasaran-4 | Potremmo collaborare con dei creatori di contenuti sui social. | po-TRÉM-mo kol-la-bo-RA-ré kon déi kré-a-TO-ri di kon-té-NU-ti sui SO-syal.
 dl-pemasaran-5 | Non costerebbe troppo? | non kos-té-RÉB-bé TROP-po?
-dl-pemasaran-6 | Non per forza. Spesso i creatori più piccoli godono di più fiducia tra i loro seguaci. | non pér FOR-tsa. SPÉS-so i kré-a-TO-ri pyu PIK-ko-li GO-do-no di pyu fi-DU-ca tra i LO-ro sé-GUA-ci.
+dl-pemasaran-6 | Non per forza. Spesso i creatori più piccoli godono di più fiducia tra i loro follower. | non pér FOR-tsa. SPÉS-so i kré-a-TO-ri pyu PIK-ko-li GO-do-no di pyu fi-DU-ca tra i LO-ro FOL-lo-uér.
 dl-pemasaran-7 | Come misuriamo il successo? | KO-mé mi-zu-RYA-mo il sut-CÉS-so?
-dl-pemasaran-8 | Monitoriamo i clic, le vendite con il codice promozionale e le recensioni dei clienti. | mo-ni-to-RYA-mo i klik, lé vén-DI-té kon il KO-di-cé pro-mot-tsyo-NA-lé é lé ré-cén-SYO-ni déi kli-ÉN-ti.
+dl-pemasaran-8 | Monitoriamo i clic, le vendite con il codice promozionale e le recensioni dei clienti. | mo-ni-to-RYA-mo i klik, lé VÉN-di-té kon il KO-di-cé pro-mot-tsyo-NA-lé é lé ré-cén-SYO-ni déi kli-ÉN-ti.
 dl-pemasaran-9 | Di quanto budget hai bisogno? | di KUAN-to BAD-jét ai bi-ZO-nyo?
 dl-pemasaran-10 | Circa il quindici per cento del budget mensile per il marketing. | CIR-ka il KUIN-di-ci pér CÉN-to dél BAD-jét mén-SI-lé pér il MAR-ké-ting.
 dl-pemasaran-11 | Va bene, intanto provala per un mese. | va BÉ-né, in-TAN-to PRO-va-la pér un MÉ-zé.

@@ -91,8 +91,8 @@ bb-teknologi-3-t | Which app do you use most often, and which feature is the mos
 bb-teknologi-3-c | I use a maps app most often. Its most useful feature is the directions it gives when there's heavy traffic. | ai yuuz e méps ép moust O-fen. its moust YUUS-fel FII-cer iz dhe de-RÉK-syenz it givz wén dhérz HÉ-vi TRÉ-fik.
 bb-teknologi-3-k | app / feature / useful / often / use | ép / FII-cer / YUUS-fel / O-fen / yuuz
 bb-pariwisata-1-t | Tell me about your favorite tourist spot in Indonesia. | tél mi e-BAUT yor FÉI-ve-rit TU-rist spat in in-de-NII-zye.
-bb-pariwisata-1-c | My favorite place is Lake Toba. The view is beautiful, and the local cuisine is delicious. | mai FÉI-ve-rit pléis iz léik TOU-ba. dhe vyuu iz BYUU-te-fel, énd dhe LOU-kel kwi-ZIIN iz di-LI-syes.
-bb-pariwisata-1-k | tourist spot / view / cuisine / beautiful / lake | TU-rist spat / vyuu / kwi-ZIIN / BYUU-te-fel / léik
+bb-pariwisata-1-c | My favorite place is Lake Toba. The view is beautiful, and the local food is delicious. | mai FÉI-ve-rit pléis iz léik TOU-ba. dhe vyuu iz BYUU-te-fel, énd dhe LOU-kel fuud iz di-LI-syes.
+bb-pariwisata-1-k | tourist spot / view / food / beautiful / lake | TU-rist spat / vyuu / fuud / BYUU-te-fel / léik
 bb-pariwisata-2-t | You work at a hotel. How do you respond to a guest who complains? | yu werk ét e hou-TÉL. hau du yu ri-SPAND tu e gést huu kem-PLÉINZ?
 bb-pariwisata-2-c | I politely say I'm sorry and listen to the guest's complaint. Then I quickly look for a solution, for example moving them to another room. | ai pe-LAIT-li séi aim SA-ri énd LI-sen tu dhe gésts kem-PLÉINT. dhén ai KWIK-li luk for e se-LUU-syen, for ig-ZÉM-pel MUU-ving dhém tu e-NA-dher ruum.
 bb-pariwisata-2-k | guest / complain / sorry / solution / room | gést / kem-PLÉIN / SA-ri / se-LUU-syen / ruum

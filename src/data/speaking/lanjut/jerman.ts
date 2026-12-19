@@ -65,7 +65,7 @@ fr-budaya-6 | Ich möchte einen traditionellen Tanz lernen. | ikh MÖKH-te AI-ne
 fr-budaya-7 | Der Film hat viele Preise gewonnen. | déér film hat FII-le PRAI-ze ge-VO-nen.
 fr-budaya-8 | Wir sollten andere Kulturen respektieren. | viir ZOL-ten AN-de-re kul-TUU-ren rés-pék-TII-ren.
 fr-medis-1 | Ich habe diese Symptome schon seit einer Woche. | ikh HAA-be DII-ze zümp-TOO-me syoon zait AI-na VO-khe.
-fr-medis-2 | Muss ich stationär aufgenommen werden? | mus ikh syta-tsio-NÉÉR AUF-ge-no-men VÉÉR-den?
+fr-medis-2 | Muss ich im Krankenhaus bleiben? | mus ikh im KRANG-ken-haus BLAI-ben?
 fr-medis-3 | Welche Nebenwirkungen hat dieses Medikament? | VÉL-khe NÉÉ-ben-vir-kun-gen hat DII-zes mé-di-ka-MÉNT?
 fr-medis-4 | Ich bin allergisch gegen Penicillin. | ikh bin a-LÉR-gisy GÉÉ-gen pé-ni-tsi-LIIN.
 fr-medis-5 | Wann soll ich zur Kontrolle wiederkommen? | van zol ikh tsuur kon-TRO-le VII-da-ko-men?
@@ -89,7 +89,7 @@ fr-pariwisata-6 | Herzlich willkommen, fühlen Sie sich wie zu Hause. | HÉRTS-l
 fr-pariwisata-7 | Können Sie ein Restaurant in der Nähe empfehlen? | KÖ-nen zii ain rés-to-RANG in déér NÉÉ-e ém-PFÉÉ-len?
 fr-pariwisata-8 | Ich möchte meinen Aufenthalt um eine Nacht verlängern. | ikh MÖKH-te MAI-nen AUF-ent-halt um AI-ne nakht fer-LÉ-ngan.
 fr-pemasaran-1 | Wer ist unsere Zielgruppe? | véér ist UN-ze-re TSIIL-gru-pe?
-fr-pemasaran-2 | Diese Marke ist weithin bekannt. | DII-ze MAR-ke ist VAIT-hin be-KANT.
+fr-pemasaran-2 | Diese Marke ist überall bekannt. | DII-ze MAR-ke ist üü-ba-AL be-KANT.
 fr-pemasaran-3 | Wir bieten Stammkunden einen Rabatt an. | viir BII-ten SYTAM-kun-den AI-nen ra-BAT an.
 fr-pemasaran-4 | Kundenbewertungen sind für uns sehr wichtig. | KUN-den-be-véér-tun-gen zint füür uns zéér VIKH-tikh.
 fr-pemasaran-5 | Diese Werbung fällt kaum auf. | DII-ze VÉR-bung félt kaum auf.
@@ -142,7 +142,7 @@ dl-karier-10 | Ja. Ich habe beide Seiten an einen Tisch geholt, bis wir einen Ko
 dl-karier-11 | Gut. Haben Sie noch Fragen an uns? | guut. HAA-ben zii nokh FRAA-gen an uns?
 dl-karier-12 | Ja, wie sieht die Einarbeitung für neue Mitarbeiter hier aus? | yaa, vii ziit dii AIN-ar-bai-tung füür NOI-e MIT-ar-bai-ta hiir aus?
 dl-media-1 | Hast du das schon gesehen? Angeblich ist das Leitungswasser in unserer Stadt giftig. | hast duu das syoon ge-ZÉÉ-en? AN-géép-likh ist das LAI-tungs-va-sa in UN-ze-ra sytat GIF-tikh.
-dl-media-2 | Nein, noch nicht. Woher stammt das? | nain, nokh nikht. vo-HÉÉR sytamt das?
+dl-media-2 | Nein, noch nicht. Wo kommt das her? | nain, nokh nikht. voo komt das héér?
 dl-media-3 | Aus dem Familienchat. Alle haben es schon geteilt. | aus déém fa-MII-lien-tsyét. A-le HAA-ben és syoon ge-TAILT.
 dl-media-4 | Vorsicht, viele solche Nachrichten sind am Ende Fake News. | FOOR-zikht, FII-le ZOL-khe NAAKH-rikh-ten zint am ÉN-de féik nyuus.
 dl-media-5 | Aber da sind auch Fotos und Zahlen dabei. | AA-ba daa zint aukh FOO-tos unt TSAA-len da-BAI.
@@ -188,7 +188,7 @@ dl-ekonomi-8 | Acht Prozent können wir akzeptieren, vorausgesetzt, die Lieferun
 dl-ekonomi-9 | Das garantieren wir. Bei Verspätung übernehmen wir die Versandkosten. | das ga-ran-TII-ren viir. bai fer-SYPÉÉ-tung üü-ba-NÉÉ-men viir dii fer-ZANT-kos-ten.
 dl-ekonomi-10 | Gut. Können wir diese Vereinbarung schriftlich in einem Vertrag festhalten? | guut. KÖ-nen viir DII-ze fer-AIN-baa-rung SYRIFT-likh in AI-nem fer-TRAAK FÉST-hal-ten?
 dl-ekonomi-11 | Selbstverständlich. Den Vertragsentwurf schicken wir Ihnen diese Woche. | ZÉLPST-fer-sytént-likh. déén fer-TRAAKS-ent-vurf SYI-ken viir II-nen DII-ze VO-khe.
-dl-ekonomi-12 | Vielen Dank. Es ist eine Freude, mit Ihnen Geschäfte zu machen. | FII-len dangk. és ist AI-ne FROI-de, mit II-nen ge-SYÉF-te tsuu MA-khen.
+dl-ekonomi-12 | Vielen Dank. Schön, mit Ihnen ins Geschäft zu kommen. | FII-len dangk. syöön, mit II-nen ins ge-SYÉFT tsuu KO-men.
 dl-ilmu-1 | Ich habe Ihren Entwurf gelesen. Was ist Ihr wichtigstes Ergebnis? | ikh HAA-be II-ren ent-VURF ge-LÉÉ-zen. vas ist iir VIKH-tikhs-tes er-GÉÉP-nis?
 dl-ilmu-2 | Schüler, die genug schlafen, schneiden in Prüfungen tatsächlich besser ab. | SYÜÜ-la, dii ge-NUUK SYLAA-fen, SYNAI-den in PRÜÜ-fun-gen tat-ZÉKH-likh BÉ-sa ap.
 dl-ilmu-3 | Wie viele Teilnehmer haben Sie einbezogen? | vii FII-le TAIL-néé-ma HAA-ben zii AIN-be-tsoo-gen?
@@ -200,7 +200,7 @@ dl-ilmu-8 | Ja, aber der Zusammenhang ist nicht besonders stark. | yaa, AA-ba d�
 dl-ilmu-9 | Denken Sie daran: Korrelation bedeutet nicht unbedingt Kausalität. | DÉNG-ken zii da-RAN, ko-re-la-TSIOON be-DOI-tet nikht UN-be-dingt kau-za-li-TÉÉT.
 dl-ilmu-10 | Da stimme ich zu. Das schreibe ich in den Abschnitt zu den Grenzen der Studie. | daa SYTI-me ikh tsuu. das SYRAI-be ikh in déén AP-synit tsuu déén GRÉN-tsen déér SYTUU-die.
 dl-ilmu-11 | Gut. Was empfehlen Sie für künftige Forschung? | guut. vas ém-PFÉÉ-len zii füür KÜNF-ti-ge FOR-syung?
-dl-ilmu-12 | Künftige Studien sollten eine größere Stichprobe und einen längeren Zeitraum verwenden. | KÜNF-ti-ge SYTUU-dien ZOL-ten AI-ne GRÖÖ-se-re SYTIKH-proo-be unt AI-nen LÉ-nge-ren TSAIT-raum fer-VÉN-den.
+dl-ilmu-12 | Künftige Studien sollten eine größere Stichprobe und einen längeren Zeitraum untersuchen. | KÜNF-ti-ge SYTUU-dien ZOL-ten AI-ne GRÖÖ-se-re SYTIKH-proo-be unt AI-nen LÉ-nge-ren TSAIT-raum un-ta-ZUU-khen.
 dl-hukum-1 | Ich gehe dieses Jahr vielleicht nicht wählen. | ikh GÉÉ-e DII-zes yaar fi-LAIKHT nikht VÉÉ-len.
 dl-hukum-2 | Warum nicht? Wählen ist unser Recht und zugleich unsere Verantwortung. | va-RUM nikht? VÉÉ-len ist UN-za rékht unt tsu-GLAIKH UN-ze-re fer-ANT-vor-tung.
 dl-hukum-3 | Ich finde, die Kandidaten sind doch alle gleich. | ikh FIN-de, dii kan-di-DAA-ten zint dokh A-le glaikh.
@@ -244,13 +244,13 @@ dl-teknologi-4 | Ja, da steht, das Sicherheitszertifikat sei ungültig. | yaa, d
 dl-teknologi-5 | Haben Sie vor Kurzem ein Systemupdate installiert? | HAA-ben zii foor KUR-tsem ain züs-TÉÉM-ap-déit in-sta-LIIRT?
 dl-teknologi-6 | Ja, letzte Nacht hat mein Laptop automatisch ein Update installiert. | yaa, LÉTS-te nakht hat main LÉP-top au-to-MAA-tisy ain AP-déit in-sta-LIIRT.
 dl-teknologi-7 | Das ist wahrscheinlich die Ursache. Starten Sie Ihren Laptop bitte erst einmal neu. | das ist vaar-SYAIN-likh dii UUR-za-khe. SYTAR-ten zii II-ren LÉP-top BI-te éérst AIN-maal noi.
-dl-teknologi-8 | Das habe ich schon versucht, aber das Problem besteht weiterhin. | das HAA-be ikh syoon fer-ZUUKHT, AA-ba das pro-BLÉÉM be-SYTÉÉT VAI-ta-hin.
+dl-teknologi-8 | Das habe ich schon versucht, aber das Problem ist immer noch da. | das HAA-be ikh syoon fer-ZUUKHT, AA-ba das pro-BLÉÉM ist I-ma nokh daa.
 dl-teknologi-9 | Gut, dann greife ich per Fernzugriff auf Ihren Laptop zu. Sind Sie einverstanden? | guut, dan GRAI-fe ikh pér FÉRN-tsuu-grif auf II-ren LÉP-top tsuu. zint zii AIN-fer-sytan-den?
 dl-teknologi-10 | Ja, bitte. Sind meine Daten dabei sicher? | yaa, BI-te. zint MAI-ne DAA-ten da-BAI ZI-kha?
 dl-teknologi-11 | Ja, keine Sorge. Ich aktualisiere nur die Netzwerkeinstellungen. | yaa, KAI-ne ZOR-ge. ikh ak-tu-a-li-ZII-re nuur dii NÉTS-vérk-ain-syté-lun-gen.
 dl-teknologi-12 | Danke. Ich sollte meine Daten wohl auch sichern, oder? | DANG-ke. ikh ZOL-te MAI-ne DAA-ten vool aukh ZI-khan, OO-da?
 dl-pariwisata-1 | Entschuldigung, ich möchte mich beschweren. | ent-SYUL-di-gung, ikh MÖKH-te mikh be-SYVÉÉ-ren.
-dl-pariwisata-2 | Selbstverständlich, mein Herr. Wie kann ich Ihnen helfen? | ZÉLPST-fer-sytént-likh, main hér. vii kan ikh II-nen HÉL-fen?
+dl-pariwisata-2 | Selbstverständlich. Wie kann ich Ihnen helfen? | ZÉLPST-fer-sytént-likh. vii kan ikh II-nen HÉL-fen?
 dl-pariwisata-3 | Die Klimaanlage in meinem Zimmer ist kaputt, und ich konnte letzte Nacht nicht schlafen. | dii KLII-ma-an-laa-ge in MAI-nem TSI-ma ist ka-PUT, unt ikh KON-te LÉTS-te nakht nikht SYLAA-fen.
 dl-pariwisata-4 | Das tut mir sehr leid. Darf ich nach Ihrer Zimmernummer fragen? | das tuut miir zéér lait. darf ikh naakh II-ra TSI-ma-nu-ma FRAA-gen?
 dl-pariwisata-5 | Zimmer vierhundertzwölf. | TSI-ma FIIR-hun-dat-tsvölf.
@@ -258,7 +258,7 @@ dl-pariwisata-6 | Danke. Ich schicke sofort einen Techniker auf Ihr Zimmer. | DA
 dl-pariwisata-7 | Ich will nicht noch länger warten. Kann ich das Zimmer wechseln? | ikh vil nikht nokh LÉ-nga VAR-ten. kan ikh das TSI-ma VÉK-seln?
 dl-pariwisata-8 | Aber natürlich. Wir haben im siebten Stock ein freies Zimmer mit Meerblick. | AA-ba na-TÜÜR-likh. viir HAA-ben im ZIIP-ten sytok ain FRAI-es TSI-ma mit MÉÉR-blik.
 dl-pariwisata-9 | Kostet das extra? | KOS-tet das ÉKS-tra?
-dl-pariwisata-10 | Nein, mein Herr. Als Entschuldigung ist Ihr Frühstück morgen außerdem kostenlos. | nain, main hér. als ent-SYUL-di-gung ist iir FRÜÜ-sytük MOR-gen AU-sa-déém KOS-ten-loos.
+dl-pariwisata-10 | Nein, das kostet nichts extra. Als Entschuldigung ist Ihr Frühstück morgen außerdem kostenlos. | nain, das KOS-tet nikhts ÉKS-tra. als ent-SYUL-di-gung ist iir FRÜÜ-sytük MOR-gen AU-sa-déém KOS-ten-loos.
 dl-pariwisata-11 | Na gut, danke für Ihre Hilfe. | naa guut, DANG-ke füür II-re HIL-fe.
 dl-pariwisata-12 | Gern geschehen. Unser Personal hilft Ihnen mit Ihrem Gepäck. | gérn ge-SYÉÉ-en. UN-za pér-zo-NAAL hilft II-nen mit II-rem ge-PÉK.
 dl-pemasaran-1 | Die Verkaufszahlen unseres neuen Produkts liegen noch unter dem Ziel. Was schlägst du vor? | dii fer-KAUFS-tsaa-len UN-ze-res NOI-en pro-DUKTS LII-gen nokh UN-ta déém tsiil. vas sylékst duu foor?

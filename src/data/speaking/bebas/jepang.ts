@@ -9,7 +9,7 @@ bb-karier-2-k | 締め切り / 優先 / 同僚 / 残業 / 仕事 | shimekiri / y
 bb-karier-3-t | 社員に好かれる上司は、どんな上司だと思いますか？ | shain ni sukareru jōshi wa, donna jōshi da to omoimasu ka?
 bb-karier-3-c | いい上司は社員の話をよく聞いて、はっきりとアドバイスをしてくれます。チームの成果もきちんと評価します。 | ii jōshi wa shain no hanashi o yoku kiite, hakkiri to adobaisu o shite kuremasu. chīmu no seika mo kichinto hyōka shimasu.
 bb-karier-3-k | 上司 / 社員 / 聞 / 成果 / チーム | jōshi / shain / kiku / seika / chīmu
-bb-media-1-t | ふだん、ニュースはどこから得ていますか？どうしてですか？ | fudan, nyūsu wa doko kara ete imasu ka? dōshite desu ka?
+bb-media-1-t | ふだん、ニュースはどこで見ていますか？どうしてですか？ | fudan, nyūsu wa doko de mite imasu ka? dōshite desu ka?
 bb-media-1-c | たいてい新聞社のウェブサイトでニュースを読みます。情報源がはっきりしているからです。SNSのニュースはあまり信じません。 | taitei shinbunsha no webusaito de nyūsu o yomimasu. jōhōgen ga hakkiri shite iru kara desu. esu-enu-esu no nyūsu wa amari shinjimasen.
 bb-media-1-k | ニュース / ウェブサイト / 情報源 / SNS / 新聞 | nyūsu / webusaito / jōhōgen / esu-enu-esu / shinbun
 bb-media-2-t | あるニュースがデマかどうか、どうやって確かめますか？ | aru nyūsu ga dema ka dō ka, dō yatte tashikamemasu ka?

@@ -6,7 +6,7 @@ fr-salam-3 | วันนี้ก็ดีนะ | wan ni ko di na.
 fr-salam-4 | ไม่เจอกันนานเลย | mai choe kan nan loei!
 fr-salam-5 | ฉันสบายดี | chan sabai di.
 fr-salam-6 | พรุ่งนี้เจอกัน | phrung ni choe kan.
-fr-salam-7 | ฝากความคิดถึงถึงครอบครัวด้วยนะ | fak khwam khit thueng thueng khrop khrua duai na.
+fr-salam-7 | ฝากความคิดถึงไปถึงครอบครัวด้วยนะ | fak khwam khit thueng pai thueng khrop khrua duai na.
 fr-salam-8 | ขอบคุณที่ช่วยนะ | khop khun thi chuai na.
 fr-kenalan-1 | ฉันอยู่ที่จาการ์ตา | chan yu thi Chakarta.
 fr-kenalan-2 | ฉันเป็นพยาบาล | chan pen phayaban.
@@ -22,7 +22,7 @@ fr-angka-3 | บ้านฉันเลขที่เจ็ด | ban chan lek 
 fr-angka-4 | ที่นี่มีห้าคน | thi ni mi ha khon.
 fr-angka-5 | ฉันเอาสองอัน ไม่ใช่สามอันค่ะ | chan ao song an, mai chai sam an kha.
 fr-angka-6 | รอสิบนาทีนะคะ | ro sip nathi na kha.
-fr-angka-7 | ห้องหมายเลขแปด | hong mai lek paet.
+fr-angka-7 | ห้องเบอร์แปด | hong boe paet.
 fr-angka-8 | ทั้งหมดมีเท่าไหร่ | thang mot mi thao rai?
 fr-keluarga-1 | พ่อของฉันเป็นหมอ | pho khong chan pen mo.
 fr-keluarga-2 | แม่ของฉันชอบทำอาหาร | mae khong chan chop tham ahan.
@@ -86,7 +86,7 @@ fr-cuaca-3 | พรุ่งนี้หิมะอาจจะตก | phrung 
 fr-cuaca-4 | ฉันชอบฤดูใบไม้ผลิ | chan chop ruedu bai mai phli.
 fr-cuaca-5 | ลมแรงมาก | lom raeng mak.
 fr-cuaca-6 | อากาศที่นั่นเป็นยังไงบ้าง | akat thi nan pen yang ngai bang?
-fr-cuaca-7 | ท้องฟ้ามืดครึ้ม | thong fa muet khruem.
+fr-cuaca-7 | ฟ้าครึ้มแล้ว | fa khruem laeo.
 fr-cuaca-8 | ประเทศของฉันไม่มีฤดูหนาว | prathet khong chan mai mi ruedu nao.
 fr-kegiatan-1 | ฉันทำงานที่บ้าน | chan tham ngan thi ban.
 fr-kegiatan-2 | ฉันยังเรียนมหาวิทยาลัยอยู่ | chan yang rian mahawitthayalai yu.
@@ -99,7 +99,7 @@ fr-kegiatan-8 | คุณเรียนสาขาอะไร | khun rian sak
 fr-hobi-1 | ฉันชอบฟังเพลง | chan chop fang phleng.
 fr-hobi-2 | ฉันไม่ค่อยดูทีวี | chan mai khoi du thiwi.
 fr-hobi-3 | ฉันกำลังหัดเล่นกีตาร์ | chan kamlang hat len kita.
-fr-hobi-4 | สุดสัปดาห์นี้คุณจะไปไหน | sut sapda ni khun cha pai nai?
+fr-hobi-4 | เสาร์อาทิตย์นี้คุณจะไปไหน | sao athit ni khun cha pai nai?
 fr-hobi-5 | คุณชอบดูหนังอะไร | khun chop du nang arai?
 fr-hobi-6 | ฉันชอบอ่านหนังสือมากกว่าดูหนัง | chan chop an nangsue mak kwa du nang.
 fr-hobi-7 | ไปเล่นด้วยกันเถอะ | pai len duai kan thoe!
@@ -118,7 +118,7 @@ fr-perasaan-3 | ฉันไม่เห็นด้วยกับความ�
 fr-perasaan-4 | ฉันว่านั่นเป็นไอเดียที่ดี | chan wa nan pen aidia thi di.
 fr-perasaan-5 | ฉันผิดหวังที่งานถูกยกเลิก | chan phit wang thi ngan thuk yok loek.
 fr-perasaan-6 | ง่ายกว่าที่ฉันคิดไว้เยอะเลย | ngai kwa thi chan khit wai yoe loei.
-fr-perasaan-7 | ไม่ต้องห่วง ทุกอย่างจะไม่เป็นไร | mai tong huang, thuk yang cha mai pen rai.
+fr-perasaan-7 | ไม่ต้องห่วง เดี๋ยวทุกอย่างก็ดีเอง | mai tong huang, diao thuk yang ko di eng.
 fr-perasaan-8 | ฉันภูมิใจในตัวคุณ | chan phumchai nai tua khun.
 fr-cerita-1 | เมื่อวานฉันเจอเพื่อนเก่า | muea wan chan choe phuean kao.
 fr-cerita-2 | ตอนเด็กๆ ฉันอยู่ที่ชนบท | ton dek dek chan yu thi chonnabot.
@@ -127,7 +127,7 @@ fr-cerita-4 | ปีหน้าฉันจะเปลี่ยนงาน | 
 fr-cerita-5 | ฉันเคยนั่งเครื่องบินแล้ว | chan khoei nang khrueang bin laeo.
 fr-cerita-6 | ฉันยังไม่เคยกินอาหารนั้นเลย | chan yang mai khoei kin ahan nan loei.
 fr-cerita-7 | เรียนจบแล้วฉันอยากเป็นครู | rian chop laeo chan yak pen khru.
-fr-cerita-8 | สุดสัปดาห์ที่แล้วฉันทำความสะอาดบ้าน | sut sapda thi laeo chan tham khwam sa-at ban.
+fr-cerita-8 | เสาร์อาทิตย์ที่แล้วฉันทำความสะอาดบ้าน | sao athit thi laeo chan tham khwam sa-at ban.
 
 # salam: tetangga (pria)
 dl-salam-1 | อรุณสวัสดิ์ครับ | arun sawat khrap!
@@ -136,7 +136,7 @@ dl-salam-3 | สบายดีครับ ขอบคุณครับ แ�
 dl-salam-4 | ฉันก็สบายดีค่ะ | chan ko sabai di kha.
 dl-salam-5 | จะไปไหนครับ | cha pai nai khrap?
 dl-salam-6 | จะไปโรงเรียนค่ะ | cha pai rongrian kha.
-dl-salam-7 | เดินทางปลอดภัยนะครับ | doen thang plot phai na khrap!
+dl-salam-7 | ไปดีๆ นะครับ | pai di di na khrap!
 dl-salam-8 | ขอบคุณค่ะ แล้วเจอกันนะคะ | khop khun kha. laeo choe kan na kha!
 # kenalan: teman sekelas (pria)
 dl-kenalan-1 | สวัสดีครับ ผมชื่อสมชาย คุณชื่ออะไรครับ | sawatdi khrap, phom chue Somchai. khun chue arai khrap? | Halo, nama saya Somchai. Siapa namamu?
@@ -220,7 +220,7 @@ dl-kesehatan-6 | เป็นอะไรมากไหมคะคุณหม
 dl-kesehatan-7 | ไม่เป็นอะไรมากครับ ทานยานี้วันละสามครั้ง แล้วพักผ่อนมากๆ นะครับ | mai pen arai mak khrap. than ya ni wan la sam khrang, laeo phak phon mak mak na khrap.
 dl-kesehatan-8 | ค่ะ ขอบคุณค่ะคุณหมอ | kha, khop khun kha khun mo.
 # cuaca: teman (santai)
-dl-cuaca-1 | วันนี้อากาศแจ่มใสมากเลย | wan ni akat chaem sai mak loei.
+dl-cuaca-1 | วันนี้ฟ้าใสมากเลย | wan ni fa sai mak loei.
 dl-cuaca-2 | ใช่ น่าออกไปเดินเล่นนะ | chai, na ok pai doen len na.
 dl-cuaca-3 | ไปปิกนิกที่สวนสาธารณะกันไหม | pai piknik thi suan satharana kan mai?
 dl-cuaca-4 | ไอเดียดีนะ แต่ได้ยินว่าตอนบ่ายฝนจะตก | aidia di na! tae dai yin wa ton bai fon cha tok.
@@ -253,7 +253,7 @@ dl-perjalanan-3 | ค่ะ พักสามคืนใช่ไหมคะ 
 dl-perjalanan-4 | ใช่ค่ะ รวมอาหารเช้าด้วยไหมคะ | chai kha. ruam ahan chao duai mai kha?
 dl-perjalanan-5 | รวมค่ะ อาหารเช้าเสิร์ฟตั้งแต่หกโมงถึงสิบโมงค่ะ | ruam kha. ahan chao soep tang tae hok mong thueng sip mong kha.
 dl-perjalanan-6 | ขอห้องที่ไม่ติดถนนได้ไหมคะ ฉันอยากนอนเงียบๆ | kho hong thi mai tit thanon dai mai kha? chan yak non ngiap ngiap.
-dl-perjalanan-7 | ได้ค่ะ เราจะให้ห้องที่ชั้นห้า ซึ่งเงียบกว่าค่ะ | dai kha, rao cha hai hong thi chan ha, sueng ngiap kwa kha.
+dl-perjalanan-7 | ได้ค่ะ เราจะให้ห้องที่ชั้นห้านะคะ เงียบกว่าค่ะ | dai kha, rao cha hai hong thi chan ha na kha, ngiap kwa kha.
 dl-perjalanan-8 | ขอบคุณค่ะ แถวนี้มีที่เที่ยวที่คุณแนะนำไหมคะ | khop khun kha. thaeo ni mi thi thiao thi khun naenam mai kha?
 dl-perjalanan-9 | พิพิธภัณฑ์ของเมืองเดินไปแค่สิบนาที น่าสนใจมากค่ะ | phiphitthaphan khong mueang doen pai khae sip nathi, na son chai mak kha.
 dl-perjalanan-10 | ดีจัง พรุ่งนี้ฉันจะไปที่นั่นค่ะ | di chang, phrung ni chan cha pai thi nan kha.
@@ -301,7 +301,7 @@ fr-layanan-4 | บัตรประจำตัวของฉันหมด�
 fr-layanan-5 | ค่าส่งเท่าไหร่คะ | kha song thao rai kha?
 fr-layanan-6 | ฉันอยากโอนเงินเข้าบัญชีนี้ค่ะ | chan yak on ngoen khao banchi ni kha.
 fr-layanan-7 | ช่องไหนรับทำพาสปอร์ตคะ | chong nai rap tham phatsapot kha?
-fr-layanan-8 | ฉันต้องการถ่ายเอกสารสองแผ่นค่ะ | chan tongkan thai ekkasan song phaen kha.
+fr-layanan-8 | ขอถ่ายเอกสารสองแผ่นค่ะ | kho thai ekkasan song phaen kha.
 fr-pergaulan-1 | เราเป็นเพื่อนกันตั้งแต่มัธยมปลาย | rao pen phuean kan tang tae matthayom plai.
 fr-pergaulan-2 | เย็นนี้ไปนั่งชิลที่คาเฟ่กัน | yen ni pai nang chin thi khafe kan.
 fr-pergaulan-3 | เดี๋ยวฉันไปรับตอนหนึ่งทุ่มนะ | diao chan pai rap ton nueng thum na.
@@ -315,9 +315,9 @@ fr-masalah-2 | แบตหมดเร็ว | baet mot reo.
 fr-masalah-3 | ฉันอยากคืนสินค้านี้ค่ะ | chan yak khuen sinkha ni kha.
 fr-masalah-4 | ของที่สั่งไว้ยังไม่มาเลย | khong thi sang wai yang mai ma loei.
 fr-masalah-5 | ฉันหลงทาง ที่นี่ที่ไหนคะ | chan long thang. thi ni thi nai kha?
-fr-masalah-6 | ไม่เป็นไร ฉันให้อภัย | mai pen rai, chan hai aphai.
+fr-masalah-6 | ไม่เป็นไร ฉันไม่โกรธแล้ว | mai pen rai, chan mai krot laeo. | Tidak apa-apa, saya sudah tidak marah.
 fr-masalah-7 | เปลี่ยนเป็นอันใหม่ได้ไหมคะ | plian pen an mai dai mai kha?
-fr-masalah-8 | ปัญหาเรียบร้อยแล้ว ขอบคุณที่ช่วยนะคะ | panha riap roi laeo. khop khun thi chuai na kha.
+fr-masalah-8 | แก้ปัญหาได้แล้ว ขอบคุณที่ช่วยนะคะ | kae panha dai laeo. khop khun thi chuai na kha.
 # rumah: pemilik apartemen (pria)
 dl-rumah-1 | เชิญเข้ามาเลยครับ นี่ห้องนั่งเล่นครับ | choen khao ma loei khrap. ni hong nang len khrap.
 dl-rumah-2 | ว้าว กว้างดีนะคะ มีห้องนอนกี่ห้องคะ | wao, kwang di na kha. mi hong non ki hong kha?

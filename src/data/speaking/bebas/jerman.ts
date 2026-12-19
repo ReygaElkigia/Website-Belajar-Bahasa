@@ -37,8 +37,8 @@ bb-diskusi-3-t | Wie überzeugst du einen Freund, der anderer Meinung ist als du
 bb-diskusi-3-c | Zuerst versuche ich, ihm gut zuzuhören und seine Gründe zu verstehen. Dann bringe ich Fakten und Beispiele, damit mein Argument stärker wird. | tsu-ÉÉRST fer-ZUU-khe ikh, iim guut TSUU-tsu-höö-ren unt ZAI-ne GRÜN-de tsu fer-SYTÉÉ-en. dan BRI-nge ikh FAK-ten unt BAI-sypii-le, da-MIT main ar-gu-MÉNT SYTÉR-ka virt.
 bb-diskusi-3-k | Grund / Fakt / Beispiel / Argument / hören | grunt / fakt / BAI-sypiil / ar-gu-MÉNT / HÖÖ-ren
 bb-ekonomi-1-t | Wie beeinflusst die Inflation deinen Alltag? | vii be-AIN-flust dii in-fla-TSIOON DAI-nen AL-taak?
-bb-ekonomi-1-c | Wegen der Inflation steigen die Preise für Lebensmittel und Fahrkarten. Folglich muss ich weniger ausgeben und mehr sparen. | VÉÉ-gen déér in-fla-TSIOON SYTAI-gen dii PRAI-ze füür LÉÉ-bens-mi-tel unt FAAR-kar-ten. FOLK-likh mus ikh VÉÉ-ni-ga AUS-géé-ben unt méér SYPAA-ren.
-bb-ekonomi-1-k | Inflation / Preis / steigen / sparen / folglich | in-fla-TSIOON / prais / SYTAI-gen / SYPAA-ren / FOLK-likh
+bb-ekonomi-1-c | Wegen der Inflation steigen die Preise für Lebensmittel und Fahrkarten. Deshalb muss ich weniger ausgeben und mehr sparen. | VÉÉ-gen déér in-fla-TSIOON SYTAI-gen dii PRAI-ze füür LÉÉ-bens-mi-tel unt FAAR-kar-ten. DÉS-halp mus ikh VÉÉ-ni-ga AUS-géé-ben unt méér SYPAA-ren.
+bb-ekonomi-1-k | Inflation / Preis / steigen / sparen / deshalb | in-fla-TSIOON / prais / SYTAI-gen / SYPAA-ren / DÉS-halp
 bb-ekonomi-2-t | Wenn du Startkapital hättest, was für ein Geschäft würdest du eröffnen? Warum? | vén duu SYTART-ka-pi-taal HÉ-test, vas füür ain ge-SYÉFT VÜR-dest duu er-Ö-fnen? va-RUM?
 bb-ekonomi-2-c | Ich würde gern ein kleines Café eröffnen. Die Nachfrage ist groß, und man braucht nicht allzu viel Kapital. | ikh VÜR-de gérn ain KLAI-nes ka-FÉÉ er-Ö-fnen. dii NAAKH-fraa-ge ist groos, unt man braukht nikht AL-tsu fiil ka-pi-TAAL.
 bb-ekonomi-2-k | Kapital / Geschäft / Nachfrage / Gewinn / Kunde | ka-pi-TAAL / ge-SYÉFT / NAAKH-fraa-ge / ge-VIN / KUN-de

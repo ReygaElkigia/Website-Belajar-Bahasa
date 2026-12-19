@@ -9,7 +9,7 @@ bb-karier-2-k | 마감 / 우선순위 / 동료 / 야근 / 업무 | magam / useon
 bb-karier-3-t | 직원들이 좋아하는 상사는 어떤 사람이라고 생각해요? | jigwondeuri joahaneun sangsaneun eotteon saramirago saenggakaeyo?
 bb-karier-3-c | 좋은 상사는 직원들의 말을 잘 듣고 피드백을 분명하게 줘요. 그리고 팀의 성과도 제대로 인정해 줘요. | joeun sangsaneun jigwondeurui mareul jal deutgo pideubaegeul bunmyeonghage jwoyo. geurigo timui seonggwado jedaero injeonghae jwoyo.
 bb-karier-3-k | 상사 / 직원 / 듣 / 성과 / 팀 | sangsa / jigwon / deutda / seonggwa / tim
-bb-media-1-t | 보통 어디에서 뉴스를 접해요? 왜요? | botong eodieseo nyuseureul jeopaeyo? waeyo?
+bb-media-1-t | 보통 어디에서 뉴스를 봐요? 왜요? | botong eodieseo nyuseureul bwayo? waeyo?
 bb-media-1-c | 저는 보통 신문사 웹사이트에서 뉴스를 읽어요. 출처가 더 분명하기 때문이에요. 소셜 미디어의 뉴스는 잘 안 믿어요. | jeoneun botong sinmunsa wepsaiteueseo nyuseureul ilgeoyo. chulcheoga deo bunmyeonghagi ttaemunieyo. sosyeol midieoui nyuseuneun jal an mideoyo.
 bb-media-1-k | 뉴스 / 웹사이트 / 출처 / 소셜 / 신문 | nyuseu / wepsaiteu / chulcheo / sosyeol / sinmun
 bb-media-2-t | 어떤 뉴스가 가짜 뉴스인지 어떻게 확인해요? | eotteon nyuseuga gajja nyuseuinji eotteoke hwaginhaeyo?
@@ -37,8 +37,8 @@ bb-diskusi-3-t | 나와 생각이 다른 친구를 어떻게 설득해요? | naw
 bb-diskusi-3-c | 먼저 친구가 그렇게 생각하는 이유를 잘 들어요. 그다음에 사실과 예시를 들어서 제 주장을 더 설득력 있게 만들어요. | meonjeo chinguga geureoke saenggakaneun iyureul jal deureoyo. geudaeume sasilgwa yesireul deureoseo je jujangeul deo seoldeungnyeok itge mandeureoyo.
 bb-diskusi-3-k | 이유 / 사실 / 예시 / 주장 / 듣 | iyu / sasil / yesi / jujang / deutda
 bb-ekonomi-1-t | 인플레이션이 일상생활에 어떤 영향을 줘요? | inpeulleisyeoni ilsangsaenghware eotteon yeonghyangeul jwoyo?
-bb-ekonomi-1-c | 인플레이션 때문에 물가가 올라서 음식값과 교통비가 비싸졌어요. 따라서 더 절약하고 저축도 더 많이 해야 해요. | inpeulleisyeon ttaemune mulgaga ollaseo eumsikgapgwa gyotongbiga bissajyeosseoyo. ttaraseo deo jeoryakago jeochukdo deo mani haeya haeyo.
-bb-ekonomi-1-k | 인플레이션 / 물가 / 올라 / 저축 / 따라서 | inpeulleisyeon / mulga / olla / jeochuk / ttaraseo
+bb-ekonomi-1-c | 인플레이션 때문에 물가가 올라서 음식값과 교통비가 비싸졌어요. 그래서 더 절약하고 저축도 더 많이 해야 해요. | inpeulleisyeon ttaemune mulgaga ollaseo eumsikgapgwa gyotongbiga bissajyeosseoyo. geuraeseo deo jeoryakago jeochukdo deo mani haeya haeyo.
+bb-ekonomi-1-k | 인플레이션 / 물가 / 올라 / 저축 / 그래서 | inpeulleisyeon / mulga / olla / jeochuk / geuraeseo
 bb-ekonomi-2-t | 자본이 있다면 어떤 사업을 시작하고 싶어요? 왜요? | jaboni itdamyeon eotteon saeobeul sijakago sipeoyo? waeyo?
 bb-ekonomi-2-c | 작은 카페를 열고 싶어요. 수요가 많고, 필요한 자본도 그렇게 크지 않아요. | jageun kapereul yeolgo sipeoyo. suyoga manko, piryohan jabondo geureoke keuji anayo.
 bb-ekonomi-2-k | 자본 / 사업 / 수요 / 이익 / 손님 | jabon / saeop / suyo / iik / sonnim
@@ -69,7 +69,7 @@ bb-budaya-1-k | 전통 / 고향 / 주민 / 의식 / 같이 | jeontong / gohyang 
 bb-budaya-2-t | 가장 기억에 남는 영화나 예술 작품은 뭐예요? 왜요? | gajang gieoge namneun yeonghwana yesul jakpumeun mwoyeyo? waeyo?
 bb-budaya-2-c | 외딴 시골 마을의 선생님에 대한 영화가 정말 기억에 남아요. 이야기는 단순하지만 메시지가 강해요. | oettan sigol maeurui seonsaengnime daehan yeonghwaga jeongmal gieoge namayo. iyagineun dansunhajiman mesijiga ganghaeyo.
 bb-budaya-2-k | 영화 / 이야기 / 메시지 / 감독 / 기억 | yeonghwa / iyagi / mesiji / gamdok / gieok
-bb-budaya-3-t | 젊은 사람들은 전통문화를 지키는 데 어떻게 함께할 수 있을까요? | jeolmeun saramdeureun jeontongmunhwareul jikineun de eotteoke hamkkehal su isseulkkayo?
+bb-budaya-3-t | 젊은 사람들은 전통문화를 지키기 위해 무엇을 할 수 있을까요? | jeolmeun saramdeureun jeontongmunhwareul jikigi wihae mueoseul hal su isseulkkayo?
 bb-budaya-3-c | 젊은이들은 전통 춤이나 공예를 배워서 소셜 미디어에 소개할 수 있어요. 그러면 전통이 계속 살아 있을 거예요. | jeolmeunideureun jeontong chumina gongyereul baewoseo sosyeol midieoe sogaehal su isseoyo. geureomyeon jeontongi gyesok sara isseul geoyeyo.
 bb-budaya-3-k | 지키 / 전통 / 젊은 / 공예 / 소셜 | jikida / jeontong / jeolmeun / gongye / sosyeol
 bb-medis-1-t | 감기에 걸렸을 때의 증상을 의사 선생님께 설명해 보세요. | gamgie geollyeosseul ttaeui jeungsangeul uisa seonsaengnimkke seolmyeonghae boseyo.
@@ -94,7 +94,7 @@ bb-pariwisata-1-t | 인도네시아에서 가장 좋아하는 관광지를 소�
 bb-pariwisata-1-c | 제가 가장 좋아하는 곳은 토바 호수예요. 경치가 아름답고 음식도 정말 맛있어요. | jega gajang joahaneun goseun toba hosuyeyo. gyeongchiga areumdapgo eumsikdo jeongmal masisseoyo.
 bb-pariwisata-1-k | 관광지 / 경치 / 음식 / 아름답 / 호수 | gwangwangji / gyeongchi / eumsik / areumdapda / hosu
 bb-pariwisata-2-t | 호텔에서 일한다고 생각해 보세요. 불만을 말하는 손님에게 어떻게 대응해요? | hoteleseo ilhandago saenggakae boseyo. bulmaneul malhaneun sonnimege eotteoke daeeunghaeyo?
-bb-pariwisata-2-c | 먼저 정중하게 사과하고 손님의 불만을 잘 들어요. 그다음에 다른 방으로 옮겨 드리는 것처럼 바로 해결책을 찾아요. | meonjeo jeongjunghage sagwahago sonnimui bulmaneul jal deureoyo. geudaeume dareun bangeuro omgyeo deurineun geotcheoreom baro haegyeolchaegeul chajayo.
+bb-pariwisata-2-c | 먼저 정중하게 사과하고 손님의 불만을 잘 들어요. 그다음에 다른 방으로 옮겨 드리는 등 바로 해결책을 찾아요. | meonjeo jeongjunghage sagwahago sonnimui bulmaneul jal deureoyo. geudaeume dareun bangeuro omgyeo deurineun deung baro haegyeolchaegeul chajayo.
 bb-pariwisata-2-k | 손님 / 불만 / 사과 / 해결 / 방 | sonnim / bulman / sagwa / haegyeol / bang
 bb-pariwisata-3-t | 해외여행을 가기 전에 보통 무엇을 준비해요? | haeoeyeohaengeul gagi jeone botong mueoseul junbihaeyo?
 bb-pariwisata-3-c | 여권과 비자를 확인하고 숙소를 예약해요. 여행 계획도 세워요. | yeogwongwa bijareul hwaginhago suksoreul yeyakaeyo. yeohaeng gyehoekdo sewoyo.

@@ -86,7 +86,7 @@ fr-cuaca-3 | Morgen schneit es vielleicht. | MOR-gen synait és fi-LAIKHT.
 fr-cuaca-4 | Ich mag den Frühling. | ikh maak déén FRÜÜ-ling.
 fr-cuaca-5 | Es ist sehr windig. | és ist zéér VIN-dikh.
 fr-cuaca-6 | Wie ist das Wetter bei dir? | vii ist das VÉ-ta bai diir?
-fr-cuaca-7 | Der Himmel ist bewölkt. | déér HI-mel ist be-VÖLKT.
+fr-cuaca-7 | Es ist bewölkt. | és ist be-VÖLKT.
 fr-cuaca-8 | In meinem Land gibt es keinen Winter. | in MAI-nem lant gipt és KAI-nen VIN-ta.
 fr-kegiatan-1 | Ich arbeite von zu Hause. | ikh AR-bai-te fon tsuu HAU-ze.
 fr-kegiatan-2 | Ich studiere noch. | ikh sytu-DII-re nokh.

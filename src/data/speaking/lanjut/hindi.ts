@@ -11,7 +11,7 @@ fr-karier-7 | यह प्रोजेक्ट महीने के आख�
 fr-karier-8 | मैं अपनी नेतृत्व क्षमता बढ़ाना चाहती हूँ। | maiṃ apnī netṛtva kṣamtā baṛhānā chāhtī hūṃ.
 # unit media
 fr-media-1 | मैं हर सुबह ख़बरें पढ़ती हूँ। | maiṃ har subah khabreṃ paṛhtī hūṃ.
-fr-media-2 | शीर्षक भ्रामक है। | shīrshak bhrāmak hai.
+fr-media-2 | हेडलाइन गुमराह करने वाली है। | heḍlāin gumrāh karne vālī hai.
 fr-media-3 | क्या इस जानकारी की जाँच हो चुकी है? | kyā is jānkārī kī jāṃch ho chukī hai?
 fr-media-4 | मैं सोशल मीडिया का कम ही इस्तेमाल करती हूँ। | maiṃ soshal mīḍiyā kā kam hī istemāl kartī hūṃ.
 fr-media-5 | संदिग्ध लिंक पर क्लिक न करें। | sandigdh liṃk par klik na kareṃ.
@@ -24,7 +24,7 @@ fr-lingkungan-2 | जब ज़रूरत न हो, तो लाइट ब�
 fr-lingkungan-3 | बारिश का मौसम अब देर से आने लगा है। | bārish kā mausam ab der se āne lagā hai.
 fr-lingkungan-4 | कई नदियाँ कचरे से प्रदूषित हैं। | kaī nadiyāṃ kachre se pradūshit haiṃ.
 fr-lingkungan-5 | हम घर पर पानी बचा सकते हैं। | ham ghar par pānī bachā sakte haiṃ.
-fr-lingkungan-6 | सार्वजनिक परिवहन पर्यावरण के लिए बेहतर है। | sārvajanik parivahan paryāvaraṇ ke lie behtar hai.
+fr-lingkungan-6 | पब्लिक ट्रांसपोर्ट पर्यावरण के लिए बेहतर है। | pablik ṭrānsporṭ paryāvaraṇ ke lie behtar hai.
 fr-lingkungan-7 | इस जंगल की रक्षा होनी चाहिए। | is jangal kī rakṣā honī chāhie.
 fr-lingkungan-8 | हर कोई अपना योगदान दे सकता है। | har koī apnā yogdān de saktā hai.
 # unit diskusi
@@ -32,7 +32,7 @@ fr-diskusi-1 | मैं तुम्हारी बात समझती ह�
 fr-diskusi-2 | क्या तुम कोई उदाहरण दे सकते हो? | kyā tum koī udāharaṇ de sakte ho?
 fr-diskusi-3 | एक तरफ़ यह सस्ता है, दूसरी तरफ़ इसकी क्वालिटी ख़राब है। | ek taraf yah sastā hai, dūsrī taraf iskī kvāliṭī kharāb hai.
 fr-diskusi-4 | यह एक दिलचस्प बात है। | yah ek dilchasp bāt hai.
-fr-diskusi-5 | मैं इससे आंशिक रूप से ही सहमत हूँ। | maiṃ isse āṃshik rūp se hī sahmat hūṃ.
+fr-diskusi-5 | मैं इससे कुछ हद तक ही सहमत हूँ। | maiṃ isse kuchh had tak hī sahmat hūṃ.
 fr-diskusi-6 | इसका सबूत क्या है? | iskā sabūt kyā hai?
 fr-diskusi-7 | चलिए, मुख्य विषय पर वापस आते हैं। | chaliye, mukhya vishay par vāpas āte haiṃ.
 fr-diskusi-8 | संक्षेप में, दोनों विकल्पों के अपने-अपने फ़ायदे हैं। | saṃkṣep meṃ, donoṃ vikalpoṃ ke apne-apne fāyde haiṃ.
@@ -180,14 +180,14 @@ dl-lingkungan-6 | हम उससे पार्क के लिए खाद
 dl-lingkungan-7 | और प्लास्टिक का क्या? | aur plāsṭik kā kyā?
 dl-lingkungan-8 | हम किसी रीसाइक्लिंग केंद्र के साथ मिलकर काम कर सकते हैं। प्लास्टिक तो बेचा भी जा सकता है। | ham kisī rīsāikliṃg kendra ke sāth milkar kām kar sakte haiṃ. plāsṭik to bechā bhī jā saktā hai. | Kita bisa bekerja sama dengan pusat daur ulang. Plastiknya bahkan bisa dijual.
 dl-lingkungan-9 | इसकी ज़िम्मेदारी कौन लेगा? | iskī zimmedārī kaun legā?
-dl-lingkungan-10 | मैं कुछ और पड़ोसियों के साथ स्वयंसेवक बनने को तैयार हूँ। | maiṃ kuchh aur paṛosiyoṃ ke sāth svayaṃsevak banne ko taiyār hūṃ.
+dl-lingkungan-10 | मैं कुछ और पड़ोसियों के साथ वॉलंटियर बनने को तैयार हूँ। | maiṃ kuchh aur paṛosiyoṃ ke sāth vôlaṃṭiyar banne ko taiyār hūṃ.
 dl-lingkungan-11 | ठीक है। तीन महीने आज़माकर देखते हैं, फिर समीक्षा करेंगे। | ṭhīk hai. tīn mahīne āzmākar dekhte haiṃ, phir samīkṣā karenge.
 dl-lingkungan-12 | सहमत हूँ। उम्मीद है हमारा मोहल्ला और साफ़ हो जाएगा। | sahmat hūṃ. ummīd hai hamārā mohallā aur sāf ho jāegā.
 # dialog diskusi (rekan kerja perempuan; तुम)
 dl-diskusi-1 | तुम्हें क्या लगता है, क्या हमें रोज़ घर से ही काम करना चाहिए? | tumheṃ kyā lagtā hai, kyā hameṃ roz ghar se hī kām karnā chāhie?
 dl-diskusi-2 | रोज़ नहीं। मेरे ख़याल से हफ़्ते में दो-तीन दिन काफ़ी हैं। | roz nahīṃ. mere khayāl se hafte meṃ do-tīn din kāfī haiṃ.
 dl-diskusi-3 | क्यों? घर से काम करने में तो समय बचता है। | kyoṃ? ghar se kām karne meṃ to samay bachtā hai.
-dl-diskusi-4 | सही है, लेकिन फिर हम कम मिल पाते हैं और विचारों का आदान-प्रदान कम होता है। | sahī hai, lekin phir ham kam mil pāte haiṃ aur vichāroṃ kā ādān-pradān kam hotā hai.
+dl-diskusi-4 | सही है, लेकिन फिर हम कम मिल पाते हैं और आइडिया भी कम शेयर कर पाते हैं। | sahī hai, lekin phir ham kam mil pāte haiṃ aur āiḍiyā bhī kam sheyar kar pāte haiṃ.
 dl-diskusi-5 | हम वीडियो पर मीटिंग कर सकते हैं। | ham vīḍiyo par mīṭiṃg kar sakte haiṃ.
 dl-diskusi-6 | हाँ, कर सकते हैं, लेकिन ऑनलाइन मीटिंग हमेशा असरदार नहीं होतीं। | hāṃ, kar sakte haiṃ, lekin ônlāin mīṭiṃg hameshā asardār nahīṃ hotīṃ.
 dl-diskusi-7 | मैं पूरी तरह सहमत नहीं हूँ। ऑनलाइन मीटिंग तो उल्टा छोटी होती हैं। | maiṃ pūrī tarah sahmat nahīṃ hūṃ. ônlāin mīṭiṃg to ulṭā chhoṭī hotī haiṃ.
@@ -246,7 +246,7 @@ dl-budaya-7 | क्या तुम्हें लगता है कि प�
 dl-budaya-8 | ज़रूरी नहीं, लेकिन परंपरा तभी ज़िंदा रहती है जब उसकी नए सिरे से व्याख्या होती रहे। | zarūrī nahīṃ, lekin paramparā tabhī zindā rahtī hai jab uskī nae sire se vyākhyā hotī rahe.
 dl-budaya-9 | दिलचस्प। यानी कला हमेशा अपने समय के साथ बदलती रहती है। | dilchasp. yānī kalā hameshā apne samay ke sāth badaltī rahtī hai.
 dl-budaya-10 | बिल्कुल, हालाँकि उसकी जड़ें वही रहती हैं। | bilkul, hālāṃki uskī jaṛeṃ vahī rahtī haiṃ.
-dl-budaya-11 | इसके बाद बगल वाले हॉल में नृत्य प्रस्तुति देखने चलोगी? | iske bād bagal vāle hôl meṃ nṛtya prastuti dekhne chalogī?
+dl-budaya-11 | इसके बाद बगल वाले हॉल में डांस परफ़ॉर्मेंस देखने चलोगी? | iske bād bagal vāle hôl meṃ ḍāṃs parfôrmeṃs dekhne chalogī?
 dl-budaya-12 | ज़रूर चलूँगी। मुझे वह कंटेम्पररी डांस देखने की बड़ी उत्सुकता है। | zarūr chalūṃgī. mujhe vah kaṃṭemparrī ḍāṃs dekhne kī baṛī utsuktā hai.
 # dialog medis (dokter laki-laki; आप)
 dl-medis-1 | आपकी ब्लड टेस्ट की रिपोर्ट आ गई है। | āpkī blaḍ ṭesṭ kī riporṭ ā gaī hai.

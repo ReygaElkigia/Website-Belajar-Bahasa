@@ -16,7 +16,7 @@ fr-media-2 | 这个标题有误导性。 | zhège biāotí yǒu wùdǎoxìng.
 fr-media-3 | 这条信息核实过了吗？ | zhè tiáo xìnxī héshí guo le ma?
 fr-media-4 | 我很少用社交媒体。 | wǒ hěn shǎo yòng shèjiāo méitǐ.
 fr-media-5 | 不要点击可疑的链接。 | bú yào diǎnjī kěyí de liànjiē.
-fr-media-6 | 那个视频被观看了几百万次。 | nàge shìpín bèi guānkàn le jǐ bǎi wàn cì.
+fr-media-6 | 那个视频播放了几百万次。 | nàge shìpín bōfàng le jǐ bǎi wàn cì.
 fr-media-7 | 我们要保护好自己的个人信息。 | wǒmen yào bǎohù hǎo zìjǐ de gèrén xìnxī.
 fr-media-8 | 在我看来，这篇报道有些片面。 | zài wǒ kàn lái, zhè piān bàodào yǒuxiē piànmiàn.
 
@@ -182,9 +182,9 @@ dl-media-4 | 小心点，这种新闻很多最后都是谣言。 | xiǎoxīn di�
 dl-media-5 | 可是还有照片和数据啊。 | kěshì hái yǒu zhàopiàn hé shùjù a.
 dl-media-6 | 照片也可能是从别的地方拿来的。我们去官方新闻网站查一下吧。 | zhàopiàn yě kěnéng shì cóng bié de dìfang ná lái de. wǒmen qù guānfāng xīnwén wǎngzhàn chá yíxià ba.
 dl-media-7 | 嗯，你说得对。上面根本没有这条新闻。 | ǹg, nǐ shuō de duì. shàngmiàn gēnběn méiyǒu zhè tiáo xīnwén.
-dl-media-8 | 自来水公司甚至还发了澄清。这条新闻是假的。 | zìláishuǐ gōngsī shènzhì hái fā le chéngqīng. zhè tiáo xīnwén shì jiǎ de.
+dl-media-8 | 自来水公司甚至还出来辟谣了。这条新闻是假的。 | zìláishuǐ gōngsī shènzhì hái chūlái pìyáo le. zhè tiáo xīnwén shì jiǎ de.
 dl-media-9 | 哇，幸好我还没转发。 | wā, xìnghǎo wǒ hái méi zhuǎnfā.
-dl-media-10 | 下次转发之前，先核实一下。 | xià cì zhuǎnfā zhīqián, xiān héshí yíxià.
+dl-media-10 | 下次转发之前，先查一下真假。 | xià cì zhuǎnfā zhīqián, xiān chá yíxià zhēnjiǎ.
 dl-media-11 | 为什么有人喜欢造这种谣呢？ | wèishénme yǒu rén xǐhuan zào zhè zhǒng yáo ne?
 dl-media-12 | 可能是为了博眼球，或者因为越吓人的新闻点击量越高。 | kěnéng shì wèile bó yǎnqiú, huòzhě yīnwèi yuè xiàrén de xīnwén diǎnjīliàng yuè gāo.
 
@@ -214,7 +214,7 @@ dl-diskusi-8 | 这倒也是。不过，新员工还是需要面对面的指导�
 dl-diskusi-9 | 嗯，这一点我倒没想到。 | ǹg, zhè yì diǎn wǒ dào méi xiǎngdào.
 dl-diskusi-10 | 所以，混合办公也许是最好的折中办法。 | suǒyǐ, hùnhé bàngōng yěxǔ shì zuì hǎo de zhézhōng bànfǎ.
 dl-diskusi-11 | 好吧。总结一下：工作方式灵活，但还是要有到办公室的日子。 | hǎo ba. zǒngjié yíxià: gōngzuò fāngshì línghuó, dàn háishi yào yǒu dào bàngōngshì de rìzi.
-dl-diskusi-12 | 完全正确。我就是这个意思。 | wánquán zhèngquè. wǒ jiù shì zhège yìsi.
+dl-diskusi-12 | 没错，我就是这个意思。 | méi cuò, wǒ jiù shì zhège yìsi.
 
 # dialog ekonomi (pemasok)
 dl-ekonomi-1 | 订购一千件的话，我们的价格是每件十二美元。 | dìnggòu yìqiān jiàn de huà, wǒmen de jiàgé shì měi jiàn shí'èr měiyuán.
@@ -275,9 +275,9 @@ dl-budaya-12 | 好啊！我很好奇他们的当代舞是什么样的。 | hǎo 
 # dialog medis (dokter)
 dl-medis-1 | 您的验血结果出来了。 | nín de yànxuè jiéguǒ chūlái le.
 dl-medis-2 | 结果怎么样，医生？ | jiéguǒ zěnmeyàng, yīshēng?
-dl-medis-3 | 您的血糖稍微高于正常值。 | nín de xuètáng shāowēi gāo yú zhèngchángzhí.
+dl-medis-3 | 您的血糖比正常值稍微高一点。 | nín de xuètáng bǐ zhèngchángzhí shāowēi gāo yìdiǎn.
 dl-medis-4 | 这是不是说明我得了糖尿病？ | zhè shì bu shì shuōmíng wǒ dé le tángniàobìng?
-dl-medis-5 | 还没有。现在还处于糖尿病前期，所以还可以预防。 | hái méiyǒu. xiànzài hái chǔyú tángniàobìng qiánqī, suǒyǐ hái kěyǐ yùfáng.
+dl-medis-5 | 还没有。现在还只是糖尿病前期，所以还可以预防。 | hái méiyǒu. xiànzài hái zhǐshì tángniàobìng qiánqī, suǒyǐ hái kěyǐ yùfáng.
 dl-medis-6 | 谢天谢地。那我应该怎么做？ | xiè tiān xiè dì. nà wǒ yīnggāi zěnme zuò?
 dl-medis-7 | 少吃甜食，每天至少运动三十分钟。 | shǎo chī tiánshí, měitiān zhìshǎo yùndòng sānshí fēnzhōng.
 dl-medis-8 | 我需要吃药吗？ | wǒ xūyào chī yào ma?
