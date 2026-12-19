@@ -299,7 +299,7 @@ fr-masalah-2 | バッテリーの減りが早いです。 | batterī no heri ga 
 fr-masalah-3 | これを返品したいのですが。 | kore o henpin shitai no desu ga.
 fr-masalah-4 | 注文した物がまだ届いていません。 | chūmon shita mono ga mada todoite imasen.
 fr-masalah-5 | 道に迷ってしまいました。ここはどこですか？ | michi ni mayotte shimaimashita. koko wa doko desu ka?
-fr-masalah-6 | 大丈夫ですよ、許します。 | daijōbu desu yo, yurushimasu.
+fr-masalah-6 | 大丈夫ですよ、気にしないでください。 | daijōbu desu yo, ki ni shinaide kudasai. | Tidak apa-apa, jangan dipikirkan.
 fr-masalah-7 | 新しいものと交換してもらえますか？ | atarashii mono to kōkan shite moraemasu ka?
 fr-masalah-8 | 問題は解決しました。助けていただいて、ありがとうございました。 | mondai wa kaiketsu shimashita. tasukete itadaite, arigatō gozaimashita.
 dl-rumah-1 | どうぞ、お入りください。こちらがリビングです。 | dōzo, o-hairi kudasai. kochira ga ribingu desu.

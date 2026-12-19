@@ -171,7 +171,7 @@ dl-diskusi-4 | Это так, но тогда мы редко видимся и 
 dl-diskusi-5 | Можно проводить встречи по видеосвязи. | mozhno provodit' vstrechi po videosvyazi.
 dl-diskusi-6 | Можно, но онлайн-встречи не всегда эффективны. | mozhno, no onlayn-vstrechi ne vsegda effektivny.
 dl-diskusi-7 | Не могу полностью согласиться. Наоборот, онлайн-встречи короче. | ne mogu polnost'yu soglasit'sya. naoborot, onlayn-vstrechi koroche.
-dl-diskusi-8 | Тоже верно. И всё же новичкам нужно, чтобы их наставляли лично. | tozhe verno. i vsyo zhe novichkam nuzhno, chtoby ikh nastavlyali lichno.
+dl-diskusi-8 | Тоже верно. И всё же новичков нужно обучать лично. | tozhe verno. i vsyo zhe novichkov nuzhno obuchat' lichno.
 dl-diskusi-9 | Хм, об этом я не подумала. | khm, ob etom ya ne podumala.
 dl-diskusi-10 | Так что, наверное, гибридный формат — лучший компромисс. | tak chto, navernoye, gibridnyy format — luchshiy kompromiss.
 dl-diskusi-11 | Ладно. Подытожим: гибкий график, но несколько дней всё-таки в офисе. | ladno. podytozhim: gibkiy grafik, no neskol'ko dney vsyo-taki v ofise.
@@ -188,7 +188,7 @@ dl-ekonomi-9 | Гарантируем. В случае задержки расх
 dl-ekonomi-10 | Хорошо. Можно закрепить эти условия в письменном договоре? | khorosho. mozhno zakrepit' eti usloviya v pis'mennom dogovore?
 dl-ekonomi-11 | Конечно. Проект договора мы пришлём на этой неделе. | konechno. proyekt dogovora my prishlyom na etoy nedele.
 dl-ekonomi-12 | Спасибо. Приятно иметь с вами дело. | spasibo. priyatno imet' s vami delo.
-dl-ilmu-1 | Я прочитала ваш черновик. Каков главный результат? | ya prochitala vash chernovik. kakov glavnyy rezul'tat?
+dl-ilmu-1 | Я прочитала ваш черновик. Какой главный результат? | ya prochitala vash chernovik. kakoy glavnyy rezul'tat?
 dl-ilmu-2 | Оказалось, что школьники, которые высыпаются, получают более высокие оценки на экзаменах. | okazalos', chto shkol'niki, kotoryye vysypayutsya, poluchayut boleye vysokiye otsenki na ekzamenakh.
 dl-ilmu-3 | Сколько респондентов участвовало в исследовании? | skol'ko respondentov uchastvovalo v issledovanii?
 dl-ilmu-4 | Двести школьников из четырёх разных школ. | dvesti shkol'nikov iz chetyryokh raznykh shkol.

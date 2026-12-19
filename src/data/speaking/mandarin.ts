@@ -119,7 +119,7 @@ fr-perasaan-4 | 我觉得这是个好主意。 | wǒ juéde zhè shì ge hǎo zh
 fr-perasaan-5 | 活动取消了，我很失望。 | huódòng qǔxiāo le, wǒ hěn shīwàng.
 fr-perasaan-6 | 这比我想的容易多了。 | zhè bǐ wǒ xiǎng de róngyì duō le.
 fr-perasaan-7 | 别担心，一切都会好的。 | bié dānxīn, yíqiè dōu huì hǎo de.
-fr-perasaan-8 | 我为你感到骄傲。 | wǒ wèi nǐ gǎndào jiāo'ào.
+fr-perasaan-8 | 我真为你骄傲。 | wǒ zhēn wèi nǐ jiāo'ào.
 fr-cerita-1 | 昨天我遇到了一个老朋友。 | zuótiān wǒ yùdào le yí ge lǎo péngyou.
 fr-cerita-2 | 我小时候住在农村。 | wǒ xiǎoshíhou zhù zài nóngcūn.
 fr-cerita-3 | 我以前不喜欢吃蔬菜。 | wǒ yǐqián bù xǐhuan chī shūcài.
@@ -315,7 +315,7 @@ fr-masalah-2 | 电池很快就没电了。 | diànchí hěn kuài jiù méi dià
 fr-masalah-3 | 这个东西我想退货。 | zhège dōngxi wǒ xiǎng tuìhuò.
 fr-masalah-4 | 我订的东西还没到。 | wǒ dìng de dōngxi hái méi dào.
 fr-masalah-5 | 我迷路了。这是哪儿？ | wǒ mílù le. zhè shì nǎr?
-fr-masalah-6 | 没关系，我原谅你。 | méi guānxi, wǒ yuánliàng nǐ.
+fr-masalah-6 | 没关系，我不怪你。 | méi guānxi, wǒ bú guài nǐ. | Tidak apa-apa, saya tidak menyalahkanmu.
 fr-masalah-7 | 能换一个新的吗？ | néng huàn yí ge xīn de ma?
 fr-masalah-8 | 问题解决了。谢谢您的帮助。 | wèntí jiějué le. xièxie nín de bāngzhù.
 # rumah: pemilik apartemen

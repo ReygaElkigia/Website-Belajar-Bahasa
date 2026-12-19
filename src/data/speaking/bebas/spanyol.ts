@@ -105,8 +105,8 @@ bb-pemasaran-1-k | promoci / producto / redes sociales / descuento / jóvenes | 
 bb-pemasaran-2-t | ¿Por qué son importantes las reseñas de los clientes para una marca? | por ké son im-por-TAN-tés las rré-SÉ-nyas dé los kli-ÉN-tés PA-ra U-na MAR-ka?
 bb-pemasaran-2-c | Porque los posibles compradores confían en la experiencia de otras personas. Las buenas reseñas construyen la imagen de marca. | POR-ké los po-SI-blés kom-pra-DO-rés kon-FI-an én la éks-pé-RYÉN-thya dé O-tras pér-SO-nas. las BUÉ-nas rré-SÉ-nyas kons-TRU-yén la i-MA-khén dé MAR-ka.
 bb-pemasaran-2-k | reseña / cliente / marca / confi / imagen | rré-SÉ-nya / kli-ÉN-té / MAR-ka / kon-FYAN-tha / i-MA-khén
-bb-pemasaran-3-t | Cuéntame un anuncio que te parezca exitoso. ¿Por qué? | KUÉN-ta-mé un a-NUN-thyo ké té pa-RÉTH-ka ék-si-TO-so. por ké?
-bb-pemasaran-3-c | Hay un anuncio de una bebida con una historia divertida y fácil de recordar. Después de emitirse, las ventas del producto subieron. | ai un a-NUN-thyo dé U-na bé-BI-da kon U-na is-TO-rya di-bér-TI-da i FA-thil dé rré-kor-DAR. dés-PUÉS dé é-mi-TIR-sé, las BÉN-tas dél pro-DUK-to su-BYÉ-ron.
+bb-pemasaran-3-t | Háblame de un anuncio que te parezca exitoso. ¿Por qué? | HA-bla-mé dé un a-NUN-thyo ké té pa-RÉTH-ka ék-si-TO-so. por ké?
+bb-pemasaran-3-c | Hay un anuncio de una bebida con una historia divertida y fácil de recordar. Después de que se emitiera, las ventas del producto subieron. | ai un a-NUN-thyo dé U-na bé-BI-da kon U-na is-TO-rya di-bér-TI-da i FA-thil dé rré-kor-DAR. dés-PUÉS dé ké sé é-mi-TYÉ-ra, las BÉN-tas dél pro-DUK-to su-BYÉ-ron.
 bb-pemasaran-3-k | anuncio / venta / producto / record / historia | a-NUN-thyo / BÉN-ta / pro-DUK-to / rré-kor-DAR / is-TO-rya
 bb-abstrak-1-t | Para ti, ¿qué es la felicidad? | PA-ra ti, ké és la fé-li-thi-DAD?
 bb-abstrak-1-c | Para mí, la felicidad es sentirme satisfecha con lo que tengo y estar cerca de las personas que quiero. La felicidad no siempre viene de la riqueza. | PA-ra mi, la fé-li-thi-DAD és sén-TIR-mé sa-tis-FÉ-ca kon lo ké TÉN-go i és-TAR THÉR-ka dé las pér-SO-nas ké KYÉ-ro. la fé-li-thi-DAD no SYÉM-pré BYÉ-né dé la rri-KÉ-tha.

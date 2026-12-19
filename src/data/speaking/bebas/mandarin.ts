@@ -2,7 +2,7 @@
 export default `
 # unit karier
 bb-karier-1-t | 说说你理想的工作吧。你为什么对这份工作感兴趣？ | shuōshuo nǐ lǐxiǎng de gōngzuò ba. nǐ wèishénme duì zhè fèn gōngzuò gǎn xìngqù?
-bb-karier-1-c | 我想在一家国际公司当项目经理。我喜欢承担重大的责任，也想提高自己的领导能力。 | wǒ xiǎng zài yì jiā guójì gōngsī dāng xiàngmù jīnglǐ. wǒ xǐhuan chéngdān zhòngdà de zérèn, yě xiǎng tígāo zìjǐ de lǐngdǎo nénglì.
+bb-karier-1-c | 我想在一家国际公司当项目经理。我喜欢承担比较大的责任，也想提高自己的领导能力。 | wǒ xiǎng zài yì jiā guójì gōngsī dāng xiàngmù jīnglǐ. wǒ xǐhuan chéngdān bǐjiào dà de zérèn, yě xiǎng tígāo zìjǐ de lǐngdǎo nénglì.
 bb-karier-1-k | 公司 / 责任 / 能力 / 工作 / 工资 | gōngsī / zérèn / nénglì / gōngzuò / gōngzī
 bb-karier-2-t | 如果截止日期快到了，你一般会怎么做？ | rúguǒ jiézhǐ rìqī kuài dào le, nǐ yìbān huì zěnme zuò?
 bb-karier-2-c | 我会先排好优先顺序，再把一部分任务交给同事。必要的话，我会加班，让项目按时完成。 | wǒ huì xiān pái hǎo yōuxiān shùnxù, zài bǎ yí bùfen rènwu jiāo gěi tóngshì. bìyào de huà, wǒ huì jiābān, ràng xiàngmù ànshí wánchéng.
@@ -12,11 +12,11 @@ bb-karier-3-c | 好的上司愿意倾听员工的意见，并给出清楚的反�
 bb-karier-3-k | 上司 / 员工 / 听 / 绩效 / 团队 | shàngsi / yuángōng / tīng / jìxiào / tuánduì
 
 # unit media
-bb-media-1-t | 你平时从哪里获取新闻？为什么？ | nǐ píngshí cóng nǎlǐ huòqǔ xīnwén? wèishénme?
+bb-media-1-t | 你平时在哪里看新闻？为什么？ | nǐ píngshí zài nǎlǐ kàn xīnwén? wèishénme?
 bb-media-1-c | 我一般在报纸的网站上看新闻，因为来源比较清楚。我很少相信社交媒体上的新闻。 | wǒ yìbān zài bàozhǐ de wǎngzhàn shang kàn xīnwén, yīnwèi láiyuán bǐjiào qīngchu. wǒ hěn shǎo xiāngxìn shèjiāo méitǐ shang de xīnwén.
 bb-media-1-k | 新闻 / 网站 / 来源 / 社交媒体 / 报纸 | xīnwén / wǎngzhàn / láiyuán / shèjiāo méitǐ / bàozhǐ
 bb-media-2-t | 你怎么判断一条新闻是不是假新闻？ | nǐ zěnme pànduàn yì tiáo xīnwén shì bu shì jiǎ xīnwén?
-bb-media-2-c | 我会查看它的来源，再和其他媒体的报道比较一下。如果标题太耸人听闻，我通常会怀疑。 | wǒ huì chákàn tā de láiyuán, zài hé qítā méitǐ de bàodào bǐjiào yíxià. rúguǒ biāotí tài sǒng rén tīng wén, wǒ tōngcháng huì huáiyí.
+bb-media-2-c | 我会查看它的来源，再和其他媒体的报道比较一下。如果标题太夸张，我通常会怀疑。 | wǒ huì chákàn tā de láiyuán, zài hé qítā méitǐ de bàodào bǐjiào yíxià. rúguǒ biāotí tài kuāzhāng, wǒ tōngcháng huì huáiyí.
 bb-media-2-k | 来源 / 假新闻 / 标题 / 查 / 新闻 | láiyuán / jiǎ xīnwén / biāotí / chá / xīnwén
 bb-media-3-t | 你怎么看日常生活中的人工智能？ | nǐ zěnme kàn rìcháng shēnghuó zhōng de réngōng zhìnéng?
 bb-media-3-c | 人工智能很有帮助，比如可以用来翻译。不过，我们要注意保护自己的数据隐私。 | réngōng zhìnéng hěn yǒu bāngzhù, bǐrú kěyǐ yònglái fānyì. búguò, wǒmen yào zhùyì bǎohù zìjǐ de shùjù yǐnsī.
@@ -27,7 +27,7 @@ bb-lingkungan-1-t | 你在家里做些什么来保护环境？ | nǐ zài jiā l
 bb-lingkungan-1-c | 我会给垃圾分类，回收塑料瓶。我也会随手关灯，节约用电。 | wǒ huì gěi lājī fēnlèi, huíshōu sùliàopíng. wǒ yě huì suíshǒu guān dēng, jiéyuē yòngdiàn.
 bb-lingkungan-1-k | 垃圾 / 回收 / 塑料 / 节约 / 电 | lājī / huíshōu / sùliào / jiéyuē / diàn
 bb-lingkungan-2-t | 你觉得你所在的城市最大的环境问题是什么？ | nǐ juéde nǐ suǒzài de chéngshì zuì dà de huánjìng wèntí shì shénme?
-bb-lingkungan-2-c | 最大的问题是空气污染，因为车辆太多了。政府需要改善公共交通。 | zuì dà de wèntí shì kōngqì wūrǎn, yīnwèi chēliàng tài duō le. zhèngfǔ xūyào gǎishàn gōnggòng jiāotōng.
+bb-lingkungan-2-c | 最大的问题是空气污染，因为车太多了。政府需要改善公共交通。 | zuì dà de wèntí shì kōngqì wūrǎn, yīnwèi chē tài duō le. zhèngfǔ xūyào gǎishàn gōnggòng jiāotōng.
 bb-lingkungan-2-k | 污染 / 车 / 政府 / 空气 / 公共交通 | wūrǎn / chē / zhèngfǔ / kōngqì / gōnggòng jiāotōng
 bb-lingkungan-3-t | 可再生能源能取代化石燃料吗？请说说你的看法。 | kě zàishēng néngyuán néng qǔdài huàshí ránliào ma? qǐng shuōshuo nǐ de kànfǎ.
 bb-lingkungan-3-c | 我觉得可以，但是需要时间。太阳能板越来越便宜，所以越来越多的家庭用得起。 | wǒ juéde kěyǐ, dànshì xūyào shíjiān. tàiyángnéng bǎn yuè lái yuè piányi, suǒyǐ yuè lái yuè duō de jiātíng yòng de qǐ.
@@ -118,7 +118,7 @@ bb-pariwisata-2-t | 假设你在酒店工作，你会怎么回应投诉的客人
 bb-pariwisata-2-c | 我会礼貌地道歉，并认真听客人的投诉。然后我会马上想办法解决，比如给客人换一个房间。 | wǒ huì lǐmào de dàoqiàn, bìng rènzhēn tīng kèrén de tóusù. ránhòu wǒ huì mǎshàng xiǎng bànfǎ jiějué, bǐrú gěi kèrén huàn yí ge fángjiān.
 bb-pariwisata-2-k | 客人 / 投诉 / 道歉 / 解决 / 房间 | kèrén / tóusù / dàoqiàn / jiějué / fángjiān
 bb-pariwisata-3-t | 出国旅行前，你一般会准备些什么？ | chūguó lǚxíng qián, nǐ yìbān huì zhǔnbèi xiē shénme?
-bb-pariwisata-3-c | 我会检查护照和签证，然后预订住宿。我还会制定旅行计划。 | wǒ huì jiǎnchá hùzhào hé qiānzhèng, ránhòu yùdìng zhùsù. wǒ hái huì zhìdìng lǚxíng jìhuà.
+bb-pariwisata-3-c | 我会检查护照和签证，然后预订住宿。我还会做一个旅行计划。 | wǒ huì jiǎnchá hùzhào hé qiānzhèng, ránhòu yùdìng zhùsù. wǒ hái huì zuò yí ge lǚxíng jìhuà.
 bb-pariwisata-3-k | 护照 / 签证 / 住宿 / 计划 / 预订 | hùzhào / qiānzhèng / zhùsù / jìhuà / yùdìng
 
 # unit pemasaran

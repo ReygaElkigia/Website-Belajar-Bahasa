@@ -86,7 +86,7 @@ fr-cuaca-3 | It might snow tomorrow. | it mait snou te-MA-rou.
 fr-cuaca-4 | I like spring. | ai laik spring.
 fr-cuaca-5 | It's very windy. | its VÉ-ri WIN-di.
 fr-cuaca-6 | How's the weather there? | hauz dhe WÉ-dher dhér?
-fr-cuaca-7 | The sky is cloudy. | dhe skai iz KLAU-di.
+fr-cuaca-7 | It's cloudy. | its KLAU-di.
 fr-cuaca-8 | We don't have winter in my country. | wii dount hév WIN-ter in mai KAN-tri.
 fr-kegiatan-1 | I work from home. | ai werk fram houm.
 fr-kegiatan-2 | I'm still in college. | aim stil in KA-lij.

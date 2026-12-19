@@ -42,7 +42,7 @@ fr-makan-2 | मैं मांस नहीं खाती। | maiṃ māṃ
 fr-makan-3 | कृपया ज़्यादा तीखा न बनाइए। | kṛpayā zyādā tīkhā na banāiye.
 fr-makan-4 | क्या एक गिलास पानी मिलेगा? | kyā ek gilās pānī milegā?
 fr-makan-5 | खाना बहुत स्वादिष्ट है। | khānā bahut svādiṣṭ hai.
-fr-makan-6 | क्या मैं कार्ड से भुगतान कर सकती हूँ? | kyā maiṃ kārḍ se bhugtān kar saktī hūṃ?
+fr-makan-6 | क्या मैं कार्ड से पेमेंट कर सकती हूँ? | kyā maiṃ kārḍ se pemeṃṭ kar saktī hūṃ?
 fr-makan-7 | कृपया दो लोगों के लिए एक टेबल दीजिए। | kṛpayā do logoṃ ke lie ek ṭebal dījiye.
 fr-makan-8 | क्या इसे पैक कर सकते हैं? | kyā ise paik kar sakte haiṃ?
 # unit waktu
@@ -123,7 +123,7 @@ fr-perjalanan-2 | मेरे कमरे का एसी काम नही
 fr-perjalanan-3 | मुझे कमरा कितने बजे ख़ाली करना है? | mujhe kamrā kitne baje khālī karnā hai?
 fr-perjalanan-4 | क्या आप मेरे लिए टैक्सी बुला सकते हैं? | kyā āp mere lie ṭaiksī bulā sakte haiṃ?
 fr-perjalanan-5 | पिछले साल मैं छुट्टियों में बाली गई थी। | pichhle sāl maiṃ chhuṭṭiyoṃ meṃ Bālī gaī thī.
-fr-perjalanan-6 | मैं यहाँ का स्थानीय खाना चखना चाहती हूँ। | maiṃ yahāṃ kā sthānīy khānā chakhnā chāhtī hūṃ.
+fr-perjalanan-6 | मैं यहाँ का लोकल खाना चखना चाहती हूँ। | maiṃ yahāṃ kā lokal khānā chakhnā chāhtī hūṃ.
 fr-perjalanan-7 | मेरा पासपोर्ट खो गया है। | merā pāsporṭ kho gayā hai.
 fr-perjalanan-8 | इस बार की छुट्टियाँ सच में बहुत मज़ेदार रहीं। | is bār kī chhuṭṭiyāṃ sach meṃ bahut mazedār rahīṃ.
 # unit perasaan
@@ -131,7 +131,7 @@ fr-perasaan-1 | आज मैं बहुत ख़ुश हूँ। | āj ma
 fr-perasaan-2 | मुझे कल की परीक्षा की थोड़ी चिंता है। | mujhe kal kī parīkṣā kī thoṛī chintā hai.
 fr-perasaan-3 | मैं तुम्हारी बात से सहमत नहीं हूँ। | maiṃ tumhārī bāt se sahmat nahīṃ hūṃ.
 fr-perasaan-4 | मेरे ख़याल से यह अच्छा आइडिया है। | mere khayāl se yah achchhā āiḍiyā hai.
-fr-perasaan-5 | कार्यक्रम रद्द हो गया, इसलिए मैं निराश हूँ। | kāryakram radd ho gayā, islie maiṃ nirāsh hūṃ.
+fr-perasaan-5 | प्रोग्राम कैंसिल हो गया, इसलिए मैं निराश हूँ। | progrām kaiṃsil ho gayā, islie maiṃ nirāsh hūṃ.
 fr-perasaan-6 | यह मेरी सोच से कहीं ज़्यादा आसान है। | yah merī soch se kahīṃ zyādā āsān hai.
 fr-perasaan-7 | चिंता मत करो, सब ठीक हो जाएगा। | chintā mat karo, sab ṭhīk ho jāegā.
 fr-perasaan-8 | मुझे तुम पर गर्व है। | mujhe tum par garv hai.
@@ -182,7 +182,7 @@ dl-keluarga-6 | मेरी एक बड़ी बहन और एक छो�
 dl-keluarga-7 | तुम्हारा परिवार कहाँ रहता है? | tumhārā parivār kahāṃ rahtā hai?
 dl-keluarga-8 | वे सुराबाया में रहते हैं। | ve Surābāyā meṃ rahte haiṃ.
 # dialog makan (pelayan)
-dl-makan-1 | शुभ संध्या। कितने लोग हैं? | shubh sandhyā. kitne log haiṃ?
+dl-makan-1 | गुड ईवनिंग। कितने लोग हैं? | guḍ īvniṅg. kitne log haiṃ?
 dl-makan-2 | दो लोग। | do log.
 dl-makan-3 | बैठिए। यह रहा मेन्यू। | baiṭhiye. yah rahā menyū.
 dl-makan-4 | धन्यवाद। यहाँ क्या अच्छा मिलता है? | dhanyavād. yahāṃ kyā achchhā miltā hai?
@@ -263,8 +263,8 @@ dl-hobi-6 | हाँ, ज़रूर! कहाँ? | hāṃ, zarūr! kahāṃ
 dl-hobi-7 | कॉलेज के पास वाले स्पोर्ट्स हॉल में। | kôlej ke pās vāle sporṭs hôl meṃ.
 dl-hobi-8 | ठीक है, मैं रैकेट ले आऊँगी। | ṭhīk hai, maiṃ raikeṭ le āūṃgī.
 # dialog perjalanan (resepsionis laki-laki)
-dl-perjalanan-1 | शुभ संध्या, हमारे होटल में आपका स्वागत है। | shubh sandhyā, hamāre hoṭal meṃ āpkā svāgat hai.
-dl-perjalanan-2 | शुभ संध्या। मैंने रीना के नाम से कमरा बुक किया है। | shubh sandhyā. maiṃne Rīnā ke nām se kamrā buk kiyā hai.
+dl-perjalanan-1 | गुड ईवनिंग, हमारे होटल में आपका स्वागत है। | guḍ īvniṅg, hamāre hoṭal meṃ āpkā svāgat hai.
+dl-perjalanan-2 | गुड ईवनिंग। मैंने रीना के नाम से कमरा बुक किया है। | guḍ īvniṅg. maiṃne Rīnā ke nām se kamrā buk kiyā hai.
 dl-perjalanan-3 | जी, तीन रातों के लिए, है ना? | jī, tīn rātoṃ ke lie, hai nā?
 dl-perjalanan-4 | जी हाँ। क्या नाश्ता शामिल है? | jī hāṃ. kyā nāshtā shāmil hai?
 dl-perjalanan-5 | जी हाँ। नाश्ता सुबह छह से दस बजे तक मिलता है। | jī hāṃ. nāshtā subah chhah se das baje tak miltā hai.
@@ -316,7 +316,7 @@ fr-pendidikan-8 | अगले साल मैं ग्रेजुएट ह�
 fr-layanan-1 | मुझे पैसे बदलवाने हैं। | mujhe paise badalvāne haiṃ.
 fr-layanan-2 | कृपया टोकन नंबर ले लीजिए। | kṛpayā ṭokan nambar le lījiye.
 fr-layanan-3 | कृपया यहाँ साइन कीजिए। | kṛpayā yahāṃ sāin kījiye.
-fr-layanan-4 | मेरे पहचान पत्र की अवधि ख़त्म हो गई है। | mere pahchān patra kī avadhi khatm ho gaī hai.
+fr-layanan-4 | मेरा पहचान पत्र एक्सपायर हो गया है। | merā pahchān patra ekspāyar ho gayā hai.
 fr-layanan-5 | भेजने का ख़र्च कितना है? | bhejne kā kharch kitnā hai?
 fr-layanan-6 | मुझे इस खाते में पैसे ट्रांसफ़र करने हैं। | mujhe is khāte meṃ paise ṭrānsfar karne haiṃ.
 fr-layanan-7 | पासपोर्ट का काम किस काउंटर पर होता है? | pāsporṭ kā kām kis kāunṭar par hotā hai?
@@ -336,7 +336,7 @@ fr-masalah-2 | बैटरी जल्दी ख़त्म हो जात�
 fr-masalah-3 | मैं यह सामान वापस करना चाहती हूँ। | maiṃ yah sāmān vāpas karnā chāhtī hūṃ.
 fr-masalah-4 | मेरा ऑर्डर अभी तक नहीं आया। | merā ôrḍar abhī tak nahīṃ āyā.
 fr-masalah-5 | मैं रास्ता भटक गई हूँ। यह कौन सी जगह है? | maiṃ rāstā bhaṭak gaī hūṃ. yah kaun sī jagah hai?
-fr-masalah-6 | कोई बात नहीं, मैंने तुम्हें माफ़ किया। | koī bāt nahīṃ, maiṃne tumheṃ māf kiyā.
+fr-masalah-6 | कोई बात नहीं, मैंने तुम्हें माफ़ कर दिया। | koī bāt nahīṃ, maiṃne tumheṃ māf kar diyā.
 fr-masalah-7 | क्या इसे नए से बदला जा सकता है? | kyā ise nae se badlā jā saktā hai?
 fr-masalah-8 | समस्या हल हो गई। आपकी मदद के लिए धन्यवाद। | samasyā hal ho gaī. āpkī madad ke lie dhanyavād.
 # dialog rumah (pemilik apartemen laki-laki)

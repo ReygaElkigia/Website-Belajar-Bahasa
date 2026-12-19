@@ -15,18 +15,18 @@ bb-media-1-t | तुम आमतौर पर ख़बरें कहाँ 
 bb-media-1-c | मैं आमतौर पर अख़बारों की वेबसाइट पर ख़बरें पढ़ती हूँ क्योंकि उनका स्रोत ज़्यादा साफ़ होता है। मैं सोशल मीडिया की ख़बरों पर कम ही भरोसा करती हूँ। | maiṃ āmtaur par akhbāroṃ kī vebsāiṭ par khabreṃ paṛhtī hūṃ kyoṃki unkā srot zyādā sāf hotā hai. maiṃ soshal mīḍiyā kī khabroṃ par kam hī bharosā kartī hūṃ.
 bb-media-1-k | ख़बर / वेबसाइट / स्रोत / सोशल मीडिया / अख़बार | khabar / vebsāiṭ / srot / soshal mīḍiyā / akhbār
 bb-media-2-t | तुम कैसे जाँचती हो कि कोई ख़बर फ़र्ज़ी है या नहीं? | tum kaise jāṃchtī ho ki koī khabar farzī hai yā nahīṃ?
-bb-media-2-c | मैं उसका स्रोत जाँचती हूँ और दूसरे मीडिया की ख़बरों से उसकी तुलना करती हूँ। अगर शीर्षक बहुत चौंकाने वाला हो, तो मुझे आमतौर पर शक होता है। | maiṃ uskā srot jāṃchtī hūṃ aur dūsre mīḍiyā kī khabroṃ se uskī tulnā kartī hūṃ. agar shīrṣak bahut chauṃkāne vālā ho, to mujhe āmtaur par shak hotā hai.
-bb-media-2-k | स्रोत / फ़र्ज़ी / शीर्षक / जाँच / ख़बर | srot / farzī / shīrṣak / jāṃch / khabar
+bb-media-2-c | मैं उसका स्रोत जाँचती हूँ और दूसरे मीडिया की ख़बरों से उसकी तुलना करती हूँ। अगर हेडलाइन बहुत चौंकाने वाली हो, तो मुझे आमतौर पर शक होता है। | maiṃ uskā srot jāṃchtī hūṃ aur dūsre mīḍiyā kī khabroṃ se uskī tulnā kartī hūṃ. agar heḍlāin bahut chauṃkāne vālī ho, to mujhe āmtaur par shak hotā hai.
+bb-media-2-k | स्रोत / फ़र्ज़ी / हेडलाइन / जाँच / ख़बर | srot / farzī / heḍlāin / jāṃch / khabar
 bb-media-3-t | रोज़मर्रा की ज़िंदगी में कृत्रिम बुद्धिमत्ता यानी एआई के बारे में तुम्हारी क्या राय है? | rozmarrā kī zindagī meṃ kṛtrim buddhimattā yānī eāī ke bāre meṃ tumhārī kyā rāy hai?
-bb-media-3-c | एआई बहुत मददगार है, जैसे अनुवाद करने में। लेकिन हमें अपने डेटा की निजता को लेकर सावधान रहना चाहिए। | eāī bahut madadgār hai, jaise anuvād karne meṃ. lekin hameṃ apne ḍeṭā kī nijtā ko lekar sāvdhān rahnā chāhie.
-bb-media-3-k | एआई / डेटा / निजता / मदद / ऐप | eāī / ḍeṭā / nijtā / madad / aip
+bb-media-3-c | एआई बहुत मददगार है, जैसे अनुवाद करने में। लेकिन हमें अपने डेटा की प्राइवेसी को लेकर सावधान रहना चाहिए। | eāī bahut madadgār hai, jaise anuvād karne meṃ. lekin hameṃ apne ḍeṭā kī prāivesī ko lekar sāvdhān rahnā chāhie.
+bb-media-3-k | एआई / डेटा / प्राइवेसी / मदद / ऐप | eāī / ḍeṭā / prāivesī / madad / aip
 # unit lingkungan
 bb-lingkungan-1-t | पर्यावरण की रक्षा के लिए तुम घर पर क्या करती हो? | paryāvaraṇ kī rakṣā ke lie tum ghar par kyā kartī ho?
 bb-lingkungan-1-c | मैं कचरा अलग-अलग करती हूँ और प्लास्टिक की बोतलें रीसायकल करती हूँ। मैं बत्तियाँ बंद करके बिजली भी बचाती हूँ। | maiṃ kachrā alag-alag kartī hūṃ aur plāsṭik kī botleṃ rīsāikal kartī hūṃ. maiṃ battiyāṃ band karke bijlī bhī bachātī hūṃ.
 bb-lingkungan-1-k | कचरा / रीसायकल / प्लास्टिक / बचा / बिजली | kachrā / rīsāikal / plāsṭik / bachā / bijlī
 bb-lingkungan-2-t | तुम्हारे हिसाब से तुम्हारे शहर की सबसे बड़ी पर्यावरण समस्या क्या है? | tumhāre hisāb se tumhāre shahar kī sabse baṛī paryāvaraṇ samasyā kyā hai?
-bb-lingkungan-2-c | सबसे बड़ी समस्या हवा का प्रदूषण है, क्योंकि वाहन बहुत ज़्यादा हैं। सरकार को सार्वजनिक परिवहन सुधारना चाहिए। | sabse baṛī samasyā havā kā pradūṣaṇ hai, kyoṃki vāhan bahut zyādā haiṃ. sarkār ko sārvajanik parivahan sudhārnā chāhie.
-bb-lingkungan-2-k | प्रदूषण / वाहन / सरकार / हवा / परिवहन | pradūṣaṇ / vāhan / sarkār / havā / parivahan
+bb-lingkungan-2-c | सबसे बड़ी समस्या हवा का प्रदूषण है, क्योंकि वाहन बहुत ज़्यादा हैं। सरकार को पब्लिक ट्रांसपोर्ट सुधारना चाहिए। | sabse baṛī samasyā havā kā pradūṣaṇ hai, kyoṃki vāhan bahut zyādā haiṃ. sarkār ko pablik ṭrānsporṭ sudhārnā chāhie.
+bb-lingkungan-2-k | प्रदूषण / वाहन / सरकार / हवा / ट्रांसपोर्ट | pradūṣaṇ / vāhan / sarkār / havā / ṭrānsporṭ
 bb-lingkungan-3-t | क्या नवीकरणीय ऊर्जा जीवाश्म ईंधन की जगह ले सकती है? समझाओ। | kyā navīkaraṇīy ūrjā jīvāshm īṃdhan kī jagah le saktī hai? samjhāo.
 bb-lingkungan-3-c | मुझे लगता है कि नवीकरणीय ऊर्जा ऐसा कर सकती है, लेकिन इसमें समय लगेगा। सोलर पैनल सस्ते होते जा रहे हैं, इसलिए ज़्यादा घर उन्हें लगा पा रहे हैं। | mujhe lagtā hai ki navīkaraṇīy ūrjā aisā kar saktī hai, lekin ismeṃ samay lagegā. solar painal saste hote jā rahe haiṃ, islie zyādā ghar unheṃ lagā pā rahe haiṃ.
 bb-lingkungan-3-k | नवीकरणीय / ईंधन / सोलर / सस्ते / समय | navīkaraṇīy / īṃdhan / solar / saste / samay
@@ -48,7 +48,7 @@ bb-ekonomi-2-t | अगर तुम्हारे पास पूँजी �
 bb-ekonomi-2-c | मैं एक छोटा-सा कैफ़े खोलना चाहूँगी। इसकी माँग ज़्यादा है, और इसके लिए बहुत ज़्यादा पूँजी की ज़रूरत नहीं होती। | maiṃ ek chhoṭā-sā kaife kholnā chāhūṃgī. iskī māṃg zyādā hai, aur iske lie bahut zyādā pūṃjī kī zarūrat nahīṃ hotī.
 bb-ekonomi-2-k | पूँजी / व्यापार / माँग / मुनाफ़ा / ग्राहक | pūṃjī / vyāpār / māṃg / munāfā / grāhak
 bb-ekonomi-3-t | बचत करना बेहतर है या निवेश करना? अपनी राय समझाओ। | bachat karnā behtar hai yā nivesh karnā? apnī rāy samjhāo.
-bb-ekonomi-3-c | मेरे हिसाब से दोनों ज़रूरी हैं। बचत आपातकाल के लिए होती है, जबकि निवेश लंबे समय के लिए। | mere hisāb se donoṃ zarūrī haiṃ. bachat āpātkāl ke lie hotī hai, jabki nivesh lambe samay ke lie.
+bb-ekonomi-3-c | मेरे हिसाब से दोनों ज़रूरी हैं। बचत इमरजेंसी के लिए होती है, जबकि निवेश लंबे समय के लिए। | mere hisāb se donoṃ zarūrī haiṃ. bachat imarjeṃsī ke lie hotī hai, jabki nivesh lambe samay ke lie.
 bb-ekonomi-3-k | बचा / निवेश / बचत / लंबे समय / जोखिम | bachā / nivesh / bachat / lambe samay / jokhim
 # unit ilmu
 bb-ilmu-1-t | कोई शोध या प्रयोग बताओ जो तुमने कभी किया हो। | koī shodh yā prayog batāo jo tumne kabhī kiyā ho.
@@ -114,11 +114,11 @@ bb-pariwisata-3-k | पासपोर्ट / वीज़ा / रहने �
 bb-pemasaran-1-t | तुम किसी नए प्रोडक्ट का प्रचार युवाओं के बीच कैसे करोगी? | tum kisī nae proḍakṭ kā prachār yuvāoṃ ke bīch kaise karogī?
 bb-pemasaran-1-c | मैं सोशल मीडिया पर कंटेंट क्रिएटर्स के साथ मिलकर काम करूँगी। पहले ख़रीदारों को मैं छूट भी दूँगी। | maiṃ soshal mīḍiyā par kanṭenṭ krieṭars ke sāth milkar kām karūṃgī. pahle kharīdāroṃ ko maiṃ chhūṭ bhī dūṃgī.
 bb-pemasaran-1-k | प्रचार / प्रोडक्ट / सोशल मीडिया / छूट / युवा | prachār / proḍakṭ / soshal mīḍiyā / chhūṭ / yuvā
-bb-pemasaran-2-t | किसी ब्रांड के लिए ग्राहकों की समीक्षाएँ क्यों ज़रूरी हैं? | kisī brāṇḍ ke lie grāhakoṃ kī samīkṣāeṃ kyoṃ zarūrī haiṃ?
+bb-pemasaran-2-t | किसी ब्रांड के लिए ग्राहकों के रिव्यू क्यों ज़रूरी हैं? | kisī brāṇḍ ke lie grāhakoṃ ke rivyū kyoṃ zarūrī haiṃ?
 bb-pemasaran-2-c | क्योंकि संभावित ख़रीदार दूसरों के अनुभव पर भरोसा करते हैं। अच्छे रिव्यू ब्रांड की छवि बनाते हैं। | kyoṃki sambhāvit kharīdār dūsroṃ ke anubhav par bharosā karte haiṃ. achchhe rivyū brāṇḍ kī chhavi banāte haiṃ.
 bb-pemasaran-2-k | रिव्यू / ग्राहक / ब्रांड / भरोसा / छवि | rivyū / grāhak / brāṇḍ / bharosā / chhavi
 bb-pemasaran-3-t | कोई विज्ञापन बताओ जो तुम्हारे हिसाब से सफल रहा। क्यों? | koī vijñāpan batāo jo tumhāre hisāb se saphal rahā. kyoṃ?
-bb-pemasaran-3-c | एक पेय का विज्ञापन था जिसकी कहानी मज़ेदार और याद रखने में आसान थी। वह विज्ञापन आने के बाद उस प्रोडक्ट की बिक्री बढ़ गई। | ek pey kā vijñāpan thā jiskī kahānī mazedār aur yād rakhne meṃ āsān thī. vah vijñāpan āne ke bād us proḍakṭ kī bikrī baṛh gaī.
+bb-pemasaran-3-c | एक ड्रिंक का विज्ञापन था जिसकी कहानी मज़ेदार और याद रखने में आसान थी। वह विज्ञापन आने के बाद उस प्रोडक्ट की बिक्री बढ़ गई। | ek ḍriṅk kā vijñāpan thā jiskī kahānī mazedār aur yād rakhne meṃ āsān thī. vah vijñāpan āne ke bād us proḍakṭ kī bikrī baṛh gaī.
 bb-pemasaran-3-k | विज्ञापन / बिक्री / प्रोडक्ट / याद / कहानी | vijñāpan / bikrī / proḍakṭ / yād / kahānī
 # unit abstrak
 bb-abstrak-1-t | तुम्हारे लिए ख़ुशी का क्या मतलब है? | tumhāre lie khushī kā kyā matlab hai?

@@ -47,7 +47,7 @@ fr-waktu-4 | Demain, je suis en congé. | de-méng, zye süi ang kong-zyé.
 fr-waktu-5 | On se voit la semaine prochaine. | ong se vwa la se-mén pro-syén.
 fr-waktu-6 | Le magasin ouvre à neuf heures. | le ma-ga-zéng uvr a nö vör.
 fr-waktu-7 | J'arrive dans dix minutes. | zya-riv dang di mi-nüt.
-fr-waktu-8 | Quel jour sommes-nous aujourd'hui ? | kél zyur som nu o-zyur-düi?
+fr-waktu-8 | On est quel jour aujourd'hui ? | ong né kél zyur o-zyur-düi?
 fr-arah-1 | Je me suis perdue. | zye me süi pér-dü.
 fr-arah-2 | Vous pouvez me montrer sur la carte ? | vu pu-vé me mong-tré sür la kart?
 fr-arah-3 | Les toilettes, c'est où ? | lé twa-lét, sé u?

@@ -105,7 +105,7 @@ fr-hobi-6 | 저는 영화 보는 것보다 책 읽는 걸 더 좋아해요. | je
 fr-hobi-7 | 같이 놀아요! | gachi norayo!
 fr-hobi-8 | 저는 사진 동아리에서 활동하고 있어요. | jeoneun sajin dongarieseo hwaldonghago isseoyo.
 fr-perjalanan-1 | 오늘 밤에 빈방 있어요? | oneul bame binbang isseoyo?
-fr-perjalanan-2 | 제 방 에어컨이 작동하지 않아요. | je bang eeokeoni jakdonghaji anayo.
+fr-perjalanan-2 | 제 방 에어컨이 안 돼요. | je bang eeokeoni an dwaeyo.
 fr-perjalanan-3 | 체크아웃은 몇 시까지예요? | chekeuauseun myeot sikkajiyeyo?
 fr-perjalanan-4 | 택시 좀 불러 주시겠어요? | taeksi jom bulleo jusigesseoyo?
 fr-perjalanan-5 | 작년에 발리로 여행을 갔어요. | jangnyeone Balliro yeohaengeul gasseoyo.
@@ -299,7 +299,7 @@ fr-masalah-2 | 배터리가 빨리 닳아요. | baeteoriga ppalli darayo.
 fr-masalah-3 | 이 물건을 반품하고 싶어요. | i mulgeoneul banpumhago sipeoyo.
 fr-masalah-4 | 주문한 게 아직 안 왔어요. | jumunhan ge ajik an wasseoyo.
 fr-masalah-5 | 길을 잃었어요. 여기가 어디예요? | gireul ireosseoyo. yeogiga eodiyeyo?
-fr-masalah-6 | 괜찮아요, 용서할게요. | gwaenchanayo, yongseohalgeyo.
+fr-masalah-6 | 괜찮아요, 신경 쓰지 마세요. | gwaenchanayo, singyeong sseuji maseyo. | Tidak apa-apa, jangan dipikirkan.
 fr-masalah-7 | 새 걸로 바꿔 주실 수 있어요? | sae geollo bakkwo jusil su isseoyo?
 fr-masalah-8 | 문제가 해결됐어요. 도와주셔서 감사합니다. | munjega haegyeoldwaesseoyo. dowajusyeoseo gamsahamnida.
 dl-rumah-1 | 들어오세요. 여기가 거실이에요. | deureooseyo. yeogiga geosirieyo.

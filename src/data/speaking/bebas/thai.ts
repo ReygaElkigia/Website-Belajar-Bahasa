@@ -18,13 +18,13 @@ bb-media-1-k | ข่าว / เว็บไซต์ / แหล่งที�
 bb-media-2-t | คุณตรวจสอบอย่างไรว่าข่าวไหนเป็นข่าวปลอมคะ | khun truat sop yang rai wa khao nai pen khao plom kha?
 bb-media-2-c | ฉันตรวจสอบแหล่งที่มา แล้วเปรียบเทียบกับข่าวจากสื่ออื่นค่ะ ถ้าพาดหัวน่าตกใจเกินไป ฉันมักจะสงสัยไว้ก่อนค่ะ | chan truat sop laeng thi ma, laeo priap thiap kap khao chak sue uen kha. tha phat hua na tok chai koen pai, chan mak cha songsai wai kon kha.
 bb-media-2-k | แหล่งที่มา / ข่าวปลอม / พาดหัว / ตรวจสอบ / ข่าว | laeng thi ma / khao plom / phat hua / truat sop / khao
-bb-media-3-t | คุณคิดอย่างไรกับปัญญาประดิษฐ์ในชีวิตประจำวันคะ | khun khit yang rai kap panya pradit nai chiwit pracham wan kha?
-bb-media-3-c | ปัญญาประดิษฐ์ช่วยได้มากค่ะ เช่น ช่วยแปลภาษา แต่เราก็ต้องระวังเรื่องความเป็นส่วนตัวของข้อมูลด้วยค่ะ | panya pradit chuai dai mak kha, chen chuai plae phasa. tae rao ko tong rawang rueang khwam pen suan tua khong khomun duai kha.
-bb-media-3-k | ปัญญาประดิษฐ์ / ข้อมูล / ความเป็นส่วนตัว / ช่วย / แอป | panya pradit / khomun / khwam pen suan tua / chuai / aep
+bb-media-3-t | คุณคิดอย่างไรกับเอไอในชีวิตประจำวันคะ | khun khit yang rai kap e ai nai chiwit pracham wan kha?
+bb-media-3-c | เอไอช่วยได้มากค่ะ เช่น ช่วยแปลภาษา แต่เราก็ต้องระวังเรื่องความเป็นส่วนตัวของข้อมูลด้วยค่ะ | e ai chuai dai mak kha, chen chuai plae phasa. tae rao ko tong rawang rueang khwam pen suan tua khong khomun duai kha.
+bb-media-3-k | เอไอ / ข้อมูล / ความเป็นส่วนตัว / ช่วย / แอป | e ai / khomun / khwam pen suan tua / chuai / aep
 
 # unit lingkungan
 bb-lingkungan-1-t | คุณทำอะไรที่บ้านเพื่อช่วยรักษาสิ่งแวดล้อมบ้างคะ | khun tham arai thi ban phuea chuai raksa sing waet lom bang kha?
-bb-lingkungan-1-c | ฉันแยกขยะ และนำขวดพลาสติกไปรีไซเคิลค่ะ ฉันยังประหยัดไฟด้วยการปิดไฟเมื่อไม่ใช้ค่ะ | chan yaek khaya lae nam khuat phlatsatik pai risaikhoen kha. chan yang prayat fai duai kan pit fai muea mai chai kha.
+bb-lingkungan-1-c | ฉันแยกขยะ และเอาขวดพลาสติกไปรีไซเคิลค่ะ ฉันยังประหยัดไฟด้วยการปิดไฟตอนไม่ใช้ค่ะ | chan yaek khaya lae ao khuat phlatsatik pai risaikhoen kha. chan yang prayat fai duai kan pit fai ton mai chai kha.
 bb-lingkungan-1-k | ขยะ / รีไซเคิล / พลาสติก / ประหยัด / ไฟ | khaya / risaikhoen / phlatsatik / prayat / fai
 bb-lingkungan-2-t | คุณคิดว่าปัญหาสิ่งแวดล้อมที่ใหญ่ที่สุดในเมืองของคุณคืออะไรคะ | khun khit wa panha sing waet lom thi yai thi sut nai mueang khong khun khue arai kha?
 bb-lingkungan-2-c | ปัญหาที่ใหญ่ที่สุดคือมลพิษทางอากาศ เพราะมีรถมากเกินไปค่ะ รัฐบาลต้องปรับปรุงระบบขนส่งสาธารณะค่ะ | panha thi yai thi sut khue monlaphit thang akat, phro mi rot mak koen pai kha. ratthaban tong prapprung rabop khon song satharana kha.
@@ -79,7 +79,7 @@ bb-hukum-3-k | เสรีภาพ / สื่อ / ประชาธิป�
 
 # unit budaya
 bb-budaya-1-t | เล่าถึงประเพณีหนึ่งในท้องถิ่นของคุณหน่อยค่ะ | lao thueng prapheni nueng nai thong thin khong khun noi kha.
-bb-budaya-1-c | ที่บ้านเกิดของฉันมีประเพณีกินข้าวร่วมกันหลังฤดูเก็บเกี่ยวค่ะ ชาวบ้านทุกคนนำอาหารมาแบ่งปันกันค่ะ | thi ban koet khong chan mi prapheni kin khao ruam kan lang ruedu kep kiao kha. chao ban thuk khon nam ahan ma baeng pan kan kha.
+bb-budaya-1-c | ที่บ้านเกิดของฉันมีประเพณีกินข้าวร่วมกันหลังฤดูเก็บเกี่ยวค่ะ ชาวบ้านทุกคนเอาอาหารมาแบ่งปันกันค่ะ | thi ban koet khong chan mi prapheni kin khao ruam kan lang ruedu kep kiao kha. chao ban thuk khon ao ahan ma baeng pan kan kha.
 bb-budaya-1-k | ประเพณี / ท้องถิ่น / ชาวบ้าน / พิธี / ร่วมกัน | prapheni / thong thin / chao ban / phithi / ruam kan
 bb-budaya-2-t | ภาพยนตร์หรือผลงานศิลปะเรื่องไหนที่คุณประทับใจที่สุดคะ เพราะอะไรคะ | phapphayon rue phon ngan sinlapa rueang nai thi khun prathap chai thi sut kha? phro arai kha?
 bb-budaya-2-c | ฉันประทับใจหนังเรื่องหนึ่งเกี่ยวกับครูในหมู่บ้านห่างไกลมากค่ะ เรื่องราวเรียบง่าย แต่ข้อคิดลึกซึ้งค่ะ | chan prathap chai nang rueang nueng kiao kap khru nai mu ban hang klai mak kha. rueang rao riap ngai, tae kho khit luek sueng kha.
@@ -101,8 +101,8 @@ bb-medis-3-k | ป้องกัน / วัคซีน / ตรวจ / โ�
 
 # unit teknologi
 bb-teknologi-1-t | คุณดูแลความปลอดภัยของบัญชีออนไลน์ของคุณอย่างไรคะ | khun du lae khwam plot phai khong banchi onlai khong khun yang rai kha?
-bb-teknologi-1-c | ฉันใช้รหัสผ่านที่รัดกุมและไม่ซ้ำกันในแต่ละบัญชีค่ะ ฉันยังเปิดการยืนยันตัวตนสองขั้นตอนด้วยค่ะ | chan chai rahat phan thi ratkum lae mai sam kan nai tae la banchi kha. chan yang poet kan yuen yan tua ton song khan ton duai kha.
-bb-teknologi-1-k | รหัสผ่าน / บัญชี / ปลอดภัย / ยืนยัน / รัดกุม | rahat phan / banchi / plot phai / yuen yan / ratkum
+bb-teknologi-1-c | ฉันใช้รหัสผ่านที่เดายากและไม่ซ้ำกันในแต่ละบัญชีค่ะ ฉันยังเปิดการยืนยันตัวตนสองขั้นตอนด้วยค่ะ | chan chai rahat phan thi dao yak lae mai sam kan nai tae la banchi kha. chan yang poet kan yuen yan tua ton song khan ton duai kha.
+bb-teknologi-1-k | รหัสผ่าน / บัญชี / ปลอดภัย / ยืนยัน / เดายาก | rahat phan / banchi / plot phai / yuen yan / dao yak
 bb-teknologi-2-t | เล่าถึงปัญหาทางเทคโนโลยีที่คุณเคยเจอ และวิธีแก้ไขหน่อยค่ะ | lao thueng panha thang theknoloyi thi khun khoei choe lae withi kaekhai noi kha.
 bb-teknologi-2-c | ครั้งหนึ่งโน้ตบุ๊กของฉันต่ออินเทอร์เน็ตไม่ได้ค่ะ ฉันรีสตาร์ตเครื่อง แล้วอัปเดตการตั้งค่าเครือข่ายค่ะ | khrang nueng notbuk khong chan to inthoenet mai dai kha. chan ristat khrueang, laeo apdet kan tang kha khruea khai kha.
 bb-teknologi-2-k | ปัญหา / โน้ตบุ๊ก / อินเทอร์เน็ต / รีสตาร์ต / ตั้งค่า | panha / notbuk / inthoenet / ristat / tang kha

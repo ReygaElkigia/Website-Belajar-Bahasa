@@ -82,7 +82,7 @@ fr-transportasi-6 | من أين يمكنني شراء التذكرة؟ | min ayn
 fr-transportasi-7 | هل هذا المقعد فارغ؟ | hal hādhā al-maqʿad fārigh?
 fr-transportasi-8 | فاتتني الحافلة. | fātatnī al-ḥāfila.
 # unit kesehatan
-fr-kesehatan-1 | أشعر بتوعك. | ashʿuru bitawaʿʿuk.
+fr-kesehatan-1 | لست على ما يرام. | lastu ʿalā mā yurām.
 fr-kesehatan-2 | بطني يؤلمني. | baṭnī yuʾlimunī.
 fr-kesehatan-3 | يجب أن أذهب إلى الطبيب. | yajibu an adhhaba ilā aṭ-ṭabīb.
 fr-kesehatan-4 | اطلب سيارة إسعاف من فضلك! | uṭlub sayyārat isʿāf min faḍlik!
@@ -237,7 +237,7 @@ dl-kesehatan-7 | لا. خذي هذا الدواء ثلاث مرات في الي�
 dl-kesehatan-8 | حسنا، شكرا يا دكتور. | ḥasanan, shukran yā duktūr.
 # dialog cuaca (teman perempuan)
 dl-cuaca-1 | الجو مشمس جدا اليوم. | al-jaww mushmis jiddan al-yawm.
-dl-cuaca-2 | نعم، إنه جميل للتنزه. | naʿam, innahu jamīl lit-tanazzuh.
+dl-cuaca-2 | نعم، الجو مناسب للتنزه. | naʿam, al-jaww munāsib lit-tanazzuh.
 dl-cuaca-3 | ما رأيكِ أن نذهب في نزهة إلى الحديقة؟ | mā raʾyuki an nadhhaba fī nuzha ilā al-ḥadīqa?
 dl-cuaca-4 | فكرة جميلة! لكن يقولون إنها ستمطر بعد الظهر. | fikra jamīla! lākin yaqūlūna innahā sa-tumṭir baʿda aẓ-ẓuhr.
 dl-cuaca-5 | إذن نذهب في الصباح. | idhan nadhhabu fī aṣ-ṣabāḥ.
@@ -320,7 +320,7 @@ fr-layanan-4 | انتهت صلاحية بطاقة هويتي. | intahat ṣalā�
 fr-layanan-5 | كم تكلفة الشحن؟ | kam taklifat ash-shaḥn?
 fr-layanan-6 | أريد أن أحول مالا إلى هذا الحساب. | urīdu an uḥawwila mālan ilā hādhā al-ḥisāb.
 fr-layanan-7 | أي شباك مسؤول عن جوازات السفر؟ | ayyu shubbāk masʾūl ʿan jawāzāt as-safar?
-fr-layanan-8 | أحتاج إلى نسختين مصورتين. | aḥtāju ilā nuskhatayn muṣawwaratayn.
+fr-layanan-8 | أحتاج إلى تصوير نسختين. | aḥtāju ilā taṣwīr nuskhatayn.
 # unit pergaulan
 fr-pergaulan-1 | نحن أصدقاء منذ المدرسة الثانوية. | naḥnu aṣdiqāʾ mundhu al-madrasa ath-thānawiyya.
 fr-pergaulan-2 | هيا نجلس في المقهى بعد العصر. | hayyā najlis fī al-maqhā baʿda al-ʿaṣr.

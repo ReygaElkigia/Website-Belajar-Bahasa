@@ -93,7 +93,7 @@ fr-pemasaran-2 | このブランドは広く知られています。 | kono bura
 fr-pemasaran-3 | 常連のお客様には割引をご用意しています。 | jōren no o-kyakusama ni wa waribiki o go-yōi shite imasu.
 fr-pemasaran-4 | お客様のレビューは私たちにとってとても大切です。 | o-kyakusama no rebyū wa watashitachi ni totte totemo taisetsu desu.
 fr-pemasaran-5 | この広告はあまり目を引きません。 | kono kōkoku wa amari me o hikimasen.
-fr-pemasaran-6 | この商品は祝祭日の前に一番よく売れます。 | kono shōhin wa shukusaijitsu no mae ni ichiban yoku uremasu.
+fr-pemasaran-6 | この商品は祝日の前に一番よく売れます。 | kono shōhin wa shukujitsu no mae ni ichiban yoku uremasu.
 fr-pemasaran-7 | お客様のニーズを理解しなければなりません。 | o-kyakusama no nīzu o rikai shinakereba narimasen.
 fr-pemasaran-8 | このキャンペーンは今週限りです。 | kono kyanpēn wa konshū kagiri desu.
 fr-abstrak-1 | 自由には常に責任が伴います。 | jiyū ni wa tsune ni sekinin ga tomonaimasu.
@@ -216,7 +216,7 @@ dl-hukum-12 | よかったら、一緒に候補者の公約を比べてみよう
 dl-budaya-1 | この大きな絵、どう思う？ | kono ōki na e, dō omou?
 dl-budaya-2 | 色使いがすごく大胆だね。都会の不安を表してるんだと思う。 | irozukai ga sugoku daitan da ne. tokai no fuan o arawashiteru n da to omou.
 dl-budaya-3 | 私はむしろ、意味がよくわからないな。 | watashi wa mushiro, imi ga yoku wakaranai na.
-dl-budaya-4 | 説明を読んでみて。作者はジャカルタの渋滞から着想を得たんだって。 | setsumei o yonde mite. sakusha wa Jakaruta no jūtai kara chakusō o eta n datte.
+dl-budaya-4 | 説明を読んでみて。作者はジャカルタの渋滞からヒントを得たんだって。 | setsumei o yonde mite. sakusha wa Jakaruta no jūtai kara hinto o eta n datte.
 dl-budaya-5 | ああ、だから線がたくさんぶつかり合ってるんだ。 | ā, dakara sen ga takusan butsukariatteru n da.
 dl-budaya-6 | バティックの模様を現代的なスタイルと組み合わせているところが好き。 | batikku no moyō o gendaiteki na sutairu to kumiawasete iru tokoro ga suki.
 dl-budaya-7 | 伝統芸術は現代風にするべきだと思う？ | dentō geijutsu wa gendaifū ni suru beki da to omou?
@@ -260,7 +260,7 @@ dl-pariwisata-8 | もちろんでございます。七階に、海の見える�
 dl-pariwisata-9 | 追加料金はかかりますか？ | tsuika ryōkin wa kakarimasu ka?
 dl-pariwisata-10 | いいえ、かかりません。お詫びとして、明日の朝食も無料でご用意いたします。 | iie, kakarimasen. o-wabi to shite, ashita no chōshoku mo muryō de go-yōi itashimasu.
 dl-pariwisata-11 | わかりました。対応してくれてありがとう。 | wakarimashita. taiō shite kurete arigatō.
-dl-pariwisata-12 | どういたしまして。係の者がお荷物をお運びいたします。 | dō itashimashite. kakari no mono ga o-nimotsu o o-hakobi itashimasu.
+dl-pariwisata-12 | とんでもございません。係の者がお荷物をお運びいたします。 | tondemo gozaimasen. kakari no mono ga o-nimotsu o o-hakobi itashimasu.
 dl-pemasaran-1 | 新商品の売り上げが、まだ目標に届いていないんだ。何かいい案はある？ | shinshōhin no uriage ga, mada mokuhyō ni todoite inai n da. nani ka ii an wa aru?
 dl-pemasaran-2 | 私たちのデータによると、購入者の大半は二十代です。 | watashitachi no dēta ni yoru to, kōnyūsha no taihan wa nijū-dai desu.
 dl-pemasaran-3 | じゃあ、どんな戦略が合うと思う？ | jā, donna senryaku ga au to omou?
