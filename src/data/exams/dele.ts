@@ -50,7 +50,7 @@ export const deleA2: Exam = {
         }),
         mc({
           task: "Comprensión auditiva",
-          audio: "Atención, señores pasajeros: el tren con destino a Valencia, que tenía salida a las diez y cuarto, saldrá con veinte minutos de retraso desde la vía cuatro.",
+          audio: "Atención, señores pasajeros: el tren con destino a Valencia, con salida prevista a las diez y cuarto, saldrá con veinte minutos de retraso por la vía cuatro.",
           prompt: "¿A qué hora sale el tren a Valencia?",
           opts: ["a las diez y treinta y cinco", "a las diez y cuarto", "a las diez y veinte", "a las cuatro"],
         }),

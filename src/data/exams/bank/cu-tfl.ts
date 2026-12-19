@@ -399,7 +399,7 @@ const readText: Question[] = [
     ["กุญแจอยู่ที่ไหน", ["ใต้กระถางสีเขียว", "ในกระเป๋าของป้าศรี", "หน้าประตูบ้าน", "ที่บ้านของคุณเจน"], "กุญแจ (kunchae) = kunci, ใต้ (tai) = di bawah, กระถาง (krathang) = pot tanaman."],
   ]),
   ...text(2, ANNA, [
-    ["แอนนาเขียนข้อความนี้เพื่ออะไร", ["ขอเปลี่ยนวันเรียน", "ขอยกเลิกการเรียน", "ชวนคุณสมศักดิ์ไปต่างจังหวัด", "ขอเปลี่ยนเวลาเรียนเป็นหกโมงเย็น"], "ขอเลื่อนนัด (kho luean nat) = minta menggeser janji dari Selasa ke Kamis. Jamnya tetap: เวลาเดิม (wela doem) = waktu semula."],
+    ["แอนนาเขียนข้อความนี้เพื่ออะไร", ["ขอเปลี่ยนวันเรียน", "ขอยกเลิกการเรียน", "ชวนคุณสมศักดิ์ไปต่างจังหวัด", "ขอเปลี่ยนเวลาเรียนเป็นหกโมงเย็น"], "ขอเลื่อนนัด (kho luean nat) = minta menggeser janji dari Selasa ke Kamis. Jamnya tetap: เวลาเหมือนเดิม (wela muean doem) = waktunya sama seperti semula."],
     ["ทำไมแอนนาเรียนวันอังคารไม่ได้", ["ต้องไปต่างจังหวัดกับบริษัท", "ไม่สบาย", "ต้องทำงานถึงหกโมงเย็น", "ต้องไปเรียนที่อื่น"], "เพราะ (phro) = karena: ต้องไปต่างจังหวัดกับบริษัท (tong pai tang changwat kap borisat) = harus ke luar kota bersama kantor."],
   ]),
   ...text(2, ROOM, [

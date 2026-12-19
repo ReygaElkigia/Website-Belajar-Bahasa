@@ -1105,7 +1105,7 @@ const repondre: Question[] = [
     2,
     "Vous allez faire un séjour linguistique en France. Votre famille d'accueil vous écrit. Vous répondez à toutes ses questions et vous posez une question à votre tour.",
     [...REPONDRE_CHECK, "Tanggal dan jam kedatangan.", "Makanan yang disukai/tidak disukai (J'aime…, Je ne mange pas…).", "Satu pertanyaan untuk keluarga."],
-    "Bonjour Madame Dubois,\nMerci beaucoup pour votre message. J'arrive à Nantes le samedi 5 juillet, à quatorze heures, en train de Paris. Je mange presque tout, j'adore les légumes et le fromage ! Mais je ne mange pas de porc. Le week-end, j'aimerais visiter la ville et faire du vélo. Est-ce que la maison est loin de l'école de langue ? J'ai hâte de vous rencontrer !\nCordialement,\nFajar",
+    "Bonjour Madame Dubois,\nMerci beaucoup pour votre message. J'arrive à Nantes le samedi 5 juillet, à quatorze heures, en train de Paris. Je mange presque tout, j'adore les légumes et le fromage ! Mais je ne mange pas de porc. Le week-end, j'aimerais visiter la ville et faire du vélo. Est-ce que la maison est loin de l'école de langues ? J'ai hâte de vous rencontrer !\nCordialement,\nFajar",
     "Bonjour,\nNous sommes très contents de vous accueillir cet été ! Quel jour et à quelle heure arrivez-vous ? Est-ce qu'il y a des choses que vous ne mangez pas ? Et qu'est-ce que vous aimez faire le week-end ?\nSylvie Dubois",
   ),
   // Mahir
@@ -1145,7 +1145,7 @@ const entretien: Question[] = [
     1,
     "L'examinateur vous demande : « Où est-ce que vous habitez ? Décrivez votre logement et votre quartier. »",
     ["Jenis tempat tinggal (une maison, un appartement).", "Ruangan dan deskripsi (Il y a…, grand, clair, calme).", "Lingkungan sekitar (près de, à côté de, loin de).", "Pendapat (J'aime / Je n'aime pas… parce que…)."],
-    "J'habite dans un petit appartement au centre de Surabaya. Il y a une chambre, un salon, une cuisine et une salle de bains. Mon appartement est au cinquième étage, alors il est très clair. Mon quartier est animé : il y a un marché, des restaurants et une station de bus à côté de chez moi. J'aime mon quartier parce que tout est près, mais il est un peu bruyant le soir.",
+    "J'habite dans un petit appartement au centre de Surabaya. Il y a une chambre, un salon, une cuisine et une salle de bains. Mon appartement est au cinquième étage, alors il est très clair. Mon quartier est animé : il y a un marché, des restaurants et un arrêt de bus à côté de chez moi. J'aime mon quartier parce que tout est près, mais il est un peu bruyant le soir.",
   ),
   // Menengah
   speak(
@@ -1188,7 +1188,7 @@ const monologue: Question[] = [
     1,
     "Sujet : Votre plat préféré. Quel est ce plat ? Comment est-ce qu'on le prépare ? Quand est-ce que vous le mangez ?",
     [...MONO_CHECK, "Kosakata makanan dan rasa (épicé, sucré, délicieux)."],
-    "Mon plat préféré, c'est le rendang. C'est un plat de viande de bœuf de l'ouest de Sumatra. On cuit la viande pendant plusieurs heures avec du lait de coco et beaucoup d'épices. C'est un peu épicé mais délicieux. D'habitude, je le mange avec du riz blanc. Chez moi, ma mère le prépare pour les fêtes, surtout pour l'Aïd. Quand je mange du rendang, je pense à ma famille.",
+    "Mon plat préféré, c'est le rendang. C'est un plat de bœuf de l'ouest de Sumatra. On fait cuire la viande pendant plusieurs heures avec du lait de coco et beaucoup d'épices. C'est un peu épicé mais délicieux. D'habitude, je le mange avec du riz blanc. Chez moi, ma mère le prépare pour les fêtes, surtout pour l'Aïd. Quand je mange du rendang, je pense à ma famille.",
   ),
   speak(
     S2,
@@ -1210,7 +1210,7 @@ const monologue: Question[] = [
     2,
     "Sujet : Internet et votre téléphone. Comment est-ce que vous utilisez internet et votre téléphone dans la vie de tous les jours ? Qu'est-ce que vous aimez et qu'est-ce qui ne vous plaît pas ?",
     [...MONO_CHECK, "Kebiasaan dengan présent dan frekuensi (tous les jours, souvent, le soir).", "Hal positif dan negatif (J'aime…, mais je n'aime pas…)."],
-    "J'utilise mon téléphone tous les jours, du matin au soir. D'abord, je l'utilise pour parler avec ma famille et mes amis, surtout avec des messages. Ensuite, je regarde des vidéos et j'écoute de la musique dans le bus. J'apprends aussi le français avec une application. J'aime internet parce que c'est pratique et rapide. Mais je n'aime pas passer trop de temps sur les réseaux sociaux. Le soir, j'essaie d'éteindre mon téléphone une heure avant de dormir.",
+    "J'utilise mon téléphone tous les jours, du matin au soir. D'abord, je l'utilise pour parler avec ma famille et mes amis, surtout par messages. Ensuite, je regarde des vidéos et j'écoute de la musique dans le bus. J'apprends aussi le français avec une application. J'aime internet parce que c'est pratique et rapide. Mais je n'aime pas passer trop de temps sur les réseaux sociaux. Le soir, j'essaie d'éteindre mon téléphone une heure avant de dormir.",
   ),
   // Mahir
   speak(

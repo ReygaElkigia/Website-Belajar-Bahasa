@@ -358,7 +358,7 @@ export const b1Preliminary: Exam = {
           "Max",
           "Hi!\nGuess what? My family is moving to your town next month, and I'll be starting at your school in September! (1) What's the school like? (2) Is there anything I should bring on the first day? (3) I love sport, so are there any good clubs? (4)\nSee you soon,\nMax",
           ["Great news!", "Tell Max", "Yes, explain", "Suggest…"],
-          "Hi Max,\nThat's great news! I'm so happy you're coming here.\nOur school is quite big, but the teachers are friendly and the students are nice. The best thing is the huge sports field behind the main building.\nOn the first day, bring your timetable and some money for lunch, because the canteen doesn't take cards. You'll also need a PE kit.\nThere's a football club on Tuesdays and a basketball club on Fridays. I'm in the basketball club, so you could join with me. We could also meet before school starts.\nSee you soon,\nBagas",
+          "Hi Max,\nThat's great news! I'm so happy you're coming here.\nOur school is quite big, but the teachers are friendly and the students are nice. The best thing is the huge sports field behind the main building.\nOn the first day, bring your timetable and some money for lunch, because the canteen doesn't take cards. You'll also need a PE kit.\nThere's a football club on Tuesdays and a basketball club on Fridays. I'm in the basketball club, so you could join too. We could also meet before school starts.\nSee you soon,\nBagas",
         ),
         P.story(
           2,

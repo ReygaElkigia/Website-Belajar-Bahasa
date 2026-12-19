@@ -18,7 +18,7 @@ export const EXTRA_8: Record<string, PracticePart[]> = {
     mc({ task: "Lesen", passage: "Ich arbeite seit einem Jahr im Homeoffice. Ich spare viel Zeit, aber mir fehlen die Gespräche mit den Kollegen.", prompt: "Wie findet die Person das Homeoffice?", opts: ["Es hat Vor- und Nachteile.", "Nur positiv.", "Nur negativ.", "Sie arbeitet nicht im Homeoffice."] }),
     mc({ task: "Hören", audio: "Liebe Fahrgäste, wegen Bauarbeiten hält dieser Zug heute nicht in Rosenheim. Bitte steigen Sie in München um.", prompt: "Wo sollen die Fahrgäste umsteigen?", opts: ["in München", "in Rosenheim", "in Salzburg", "gar nicht"] }),
     mc({ task: "Hören", audio: "Frau: Ich hätte gern einen Termin beim Zahnarzt. Rezeption: Morgen um 10 Uhr oder Donnerstag um 15 Uhr? Frau: Donnerstag passt besser.", prompt: "Wann hat die Frau ihren Termin?", opts: ["Donnerstag um 15 Uhr", "morgen um 10 Uhr", "Donnerstag um 10 Uhr", "morgen um 15 Uhr"] }),
-    mc({ task: "Hören", audio: "Mann: Ich habe mir ein Elektroauto gekauft. Das Laden dauert zwar länger, aber ich spare viel Geld beim Tanken.", prompt: "Welchen Vorteil nennt der Mann?", opts: ["Er spart Geld.", "Das Laden geht schnell.", "Das Auto war billig.", "Das Auto ist schneller."] }),
+    mc({ task: "Hören", audio: "Mann: Ich habe mir ein Elektroauto gekauft. Das Laden dauert zwar länger, aber ich spare viel Geld, weil ich nicht mehr tanken muss.", prompt: "Welchen Vorteil nennt der Mann?", opts: ["Er spart Geld.", "Das Laden geht schnell.", "Das Auto war billig.", "Das Auto ist schneller."] }),
   ]),
 
   "goethe-c1": part("Lesen · Hören · Wortschatz und Strukturen", 20, "Wählen Sie die richtige Lösung.", [

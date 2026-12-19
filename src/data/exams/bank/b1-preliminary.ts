@@ -599,7 +599,7 @@ const listen2: Question[] = [
     ["You will hear a woman telling a friend about a restaurant. What did she like about it?", ["the staff", "the location", "the prices"], "Lokasinya jauh dan tidak murah; yang dipuji adalah pelayannya."],
   ]),
   ...choose(L2, 2, { audio: "Boy: I think we should do our project on recycling. Girl: Everyone's doing that. What about something on local history? Boy: Hmm, that could be interesting. We'd have to visit the museum, though. Girl: That's fine. It's free, and it's near the school. Boy: OK, let's do it." }, [
-    ["You will hear two students talking about a project. What do they agree to do?", ["a project about local history", "a project about recycling", "a project about the school"], "OK, let's do it menanggapi usul sejarah lokal. Daur ulang ditolak karena semua orang memakainya."],
+    ["You will hear two students talking about a project. What do they agree to do?", ["a project about local history", "a project about recycling", "a project about the school"], "OK, let's do it menanggapi usul sejarah lokal. Daur ulang ditolak karena semua orang sudah memilih topik itu."],
   ]),
   ...choose(L2, 2, { audio: "Woman: You saw the new space film, didn't you? Man: Yeah. Everyone said it was amazing, and the special effects were good, I suppose. But the story was so predictable. I knew how it would end after twenty minutes. Woman: Oh, that's a shame." }, [
     ["You will hear a man talking about a film. What's his opinion of it?", ["It was disappointing.", "It was too long.", "It was frightening."], "Semua bilang luar biasa, tetapi ceritanya mudah ditebak: mengecewakan."],

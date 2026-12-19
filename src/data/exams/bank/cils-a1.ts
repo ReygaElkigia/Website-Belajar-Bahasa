@@ -446,7 +446,7 @@ const presentazioni: Question[] = [
     3,
     "Parla della tua città: dov'è, com'è, che cosa c'è da vedere. Che cosa ti piace e che cosa non ti piace?",
     ["Lokasi kota (è nel nord / al centro di…).", "Deskripsi dan tempat menarik (c'è… / ci sono…).", "Pendapat suka dan tidak suka dengan alasan sederhana (perché…)."],
-    "Sono di Yogyakarta, una città al centro dell'isola di Giava. È una città antica e tranquilla. Ci sono molti studenti, perché ci sono tante università. Vicino alla città c'è il tempio di Borobudur. Mi piace il cibo per strada, ma non mi piace il traffico.",
+    "Sono di Yogyakarta, una città al centro dell'isola di Giava. È una città antica e tranquilla. Ci sono molti studenti, perché ci sono tante università. Vicino alla città c'è il tempio di Borobudur. Mi piace il cibo di strada, ma non mi piace il traffico.",
   ),
 ];
 

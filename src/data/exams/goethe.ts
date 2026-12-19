@@ -132,7 +132,7 @@ export const goetheB1: Exam = {
         }),
         mc({
           task: "Teil 4: Meinungen",
-          passage: "Thema: Sollen Kinder ein eigenes Handy haben?\nMarco: »Ein Handy gibt Eltern Sicherheit. Man kann sein Kind jederzeit erreichen.«\nSabine: »Kinder sollen draußen spielen, nicht auf einen Bildschirm schauen. Vor zwölf Jahren braucht niemand ein Handy.«",
+          passage: "Thema: Sollen Kinder ein eigenes Handy haben?\nMarco: »Ein Handy gibt Eltern Sicherheit. Man kann sein Kind jederzeit erreichen.«\nSabine: »Kinder sollen draußen spielen, nicht auf einen Bildschirm schauen. Unter zwölf Jahren braucht kein Kind ein Handy.«",
           prompt: "Ist Sabine für ein eigenes Handy für Kinder?",
           opts: ["Nein", "Ja"],
         }),
