@@ -341,7 +341,7 @@ const hoeren1: Question[] = [
 // ----- Teil 2: tur atau ceramah, a/b/c -----
 
 const fuehrungGarten =
-  "Herzlich willkommen im Botanischen Garten! Mein Name ist Frau Lehmann, und ich begleite Sie heute auf unserem Rundgang. Wir beginnen hier am Eingang mit den Pflanzen aus Europa. Danach gehen wir ins große Tropenhaus. Dort ist es sehr warm und feucht, Sie können Ihre Jacken also gern hier an der Garderobe lassen. Bitte berühren Sie die Pflanzen nicht, denn manche sind giftig. Zum Schluss besuchen wir unseren Kräutergarten. Dort dürfen Sie an den Pflanzen riechen und auch ein paar Blätter probieren. Die Führung dauert ungefähr neunzig Minuten. Im Shop am Ausgang können Sie Samen und kleine Pflanzen kaufen.";
+  "Herzlich willkommen im Botanischen Garten! Ich bin Frau Lehmann, und ich begleite Sie heute auf unserem Rundgang. Wir beginnen hier am Eingang mit den Pflanzen aus Europa. Danach gehen wir ins große Tropenhaus. Dort ist es sehr warm und feucht, Sie können Ihre Jacken also gern hier an der Garderobe lassen. Bitte berühren Sie die Pflanzen nicht, denn manche sind giftig. Zum Schluss besuchen wir unseren Kräutergarten. Dort dürfen Sie an den Pflanzen riechen und auch ein paar Blätter probieren. Die Führung dauert ungefähr neunzig Minuten. Im Shop am Ausgang können Sie Samen und kleine Pflanzen kaufen.";
 const fuehrungKlinik =
   "Guten Morgen und herzlich willkommen am Klinikum Süd! Ich bin Herr Albrecht aus der Personalabteilung und zeige Ihnen heute, an Ihrem ersten Tag, unser Haus. Wir stehen hier in der Eingangshalle. Links ist die Information. Dort bekommen Sie heute Nachmittag auch Ihren Mitarbeiterausweis. Bitte bringen Sie dafür ein Passfoto mit, falls Sie noch keins abgegeben haben. Ihre Arbeitskleidung holen Sie im Untergeschoss ab, gleich neben den Umkleideräumen. Die Kantine finden Sie im zweiten Stock. Mitarbeiter bekommen dort ein Mittagessen für drei Euro fünfzig. In den ersten drei Wochen arbeitet jeder von Ihnen mit einer erfahrenen Kollegin oder einem erfahrenen Kollegen zusammen. Und noch etwas Wichtiges. Am Freitag findet für alle neuen Auszubildenden ein Erste-Hilfe-Kurs statt. Die Teilnahme ist Pflicht.";
 const vortragSchlaf =
@@ -480,7 +480,7 @@ const schreiben2: Question[] = [
     "Lara",
     "Nach der Arbeit bin ich zu müde zum Kochen. Ich bestelle fast jeden Abend Essen, das ist bequem und schmeckt gut.",
     ["Penghubung sederhana namun beragam: denn, weil, außerdem, aber."],
-    "Ich kann Lara gut verstehen, denn nach einem langen Arbeitstag hat man oft keine Energie mehr. Trotzdem bin ich anderer Meinung. Ich koche fast jeden Abend selbst, obwohl ich auch Vollzeit arbeite. Das dauert oft nur zwanzig Minuten, zum Beispiel bei Nudeln mit Gemüse. Selbst gekochtes Essen ist gesünder, weil man weiß, was drin ist. Außerdem ist es viel billiger als bestellen. In Indonesien kocht man in vielen Familien jeden Tag frisch, und das finde ich schön. Ab und zu etwas zu bestellen ist okay, aber nicht jeden Tag.",
+    "Ich kann Lara gut verstehen, denn nach einem langen Arbeitstag hat man oft keine Energie mehr. Trotzdem bin ich anderer Meinung. Ich koche fast jeden Abend selbst, obwohl ich auch Vollzeit arbeite. Das dauert oft nur zwanzig Minuten, zum Beispiel bei Nudeln mit Gemüse. Selbst gekochtes Essen ist gesünder, weil man weiß, was drin ist. Außerdem ist es viel billiger als bestelltes Essen. In Indonesien kocht man in vielen Familien jeden Tag frisch, und das finde ich schön. Ab und zu etwas zu bestellen ist okay, aber nicht jeden Tag.",
   ),
   forum(
     1,

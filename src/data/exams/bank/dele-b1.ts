@@ -102,7 +102,7 @@ const lectura2: Question[] = [
   ...choose(L2, 3, { passage: COMIDA }, [
     ["Según el texto, ¿dónde se tira más comida?", ["En las casas particulares.", "En los supermercados.", "En los restaurantes."], "«No se desperdicia en los restaurantes ni en los supermercados… sino en los hogares» (rumah tangga)."],
     ["¿Cómo funcionan las «neveras solidarias»?", ["Cualquier persona puede dejar o llevarse comida.", "Los restaurantes venden allí su comida más barata.", "Hay que explicar por qué se necesita la comida."], "Siapa pun boleh menaruh dan mengambil makanan «sin dar explicaciones». Jual setengah harga adalah fungsi aplikasi."],
-    ["¿Qué dice Elena Prieto sobre un yogur con la fecha de consumo preferente pasada?", ["Que no es peligroso comerlo.", "Que hay que tirarlo el mismo día.", "Que tiene más sabor que antes."], "«No es peligroso; simplemente puede haber perdido algo de sabor» — rasanya justru bisa berkurang, bukan bertambah."],
+    ["¿Qué dice Elena Prieto sobre un yogur con la fecha de consumo preferente pasada?", ["Que no es peligroso comerlo.", "Que hay que tirarlo el mismo día.", "Que tiene más sabor que antes."], "«No es peligroso; simplemente puede haber perdido algo de sabor»: rasanya justru bisa berkurang, bukan bertambah."],
   ]),
 ];
 
@@ -310,7 +310,7 @@ const auditiva3: Question[] = [
   ...choose(A3, 1, { audio: "El Ayuntamiento de Valencia ha anunciado que, a partir del próximo mes, los autobuses urbanos serán gratuitos para los menores de dieciocho años. Para viajar gratis, los jóvenes solo tendrán que presentar una tarjeta que se puede pedir por internet." }, [
     ["¿Qué necesitan los jóvenes para viajar gratis?", ["Una tarjeta que se solicita por internet.", "Tener más de dieciocho años.", "Comprar un abono mensual."], "Cukup menunjukkan kartu yang dipesan lewat internet. Gratis untuk yang di BAWAH delapan belas tahun."],
   ]),
-  ...choose(A3, 1, { audio: "Mañana empieza en Sevilla la Feria del Libro, que este año celebra su quincuagésima edición. Hasta el domingo, más de ochenta escritores firmarán sus libros por las mañanas en la plaza Nueva, y por las tardes habrá actividades para niños." }, [
+  ...choose(A3, 1, { audio: "Mañana empieza en Sevilla la Feria del Libro, que este año celebra su edición número cincuenta. Hasta el domingo, más de ochenta escritores firmarán sus libros por las mañanas en la plaza Nueva, y por las tardes habrá actividades para niños." }, [
     ["¿Qué se puede hacer por las tardes en la feria?", ["Participar en actividades infantiles.", "Conseguir la firma de un escritor.", "Asistir a conciertos."], "Penandatanganan buku pagi hari; sore hari ada kegiatan anak."],
   ]),
   ...choose(A3, 1, { audio: "Buenas noticias para los amantes de la naturaleza. Después de diez años cerrado por obras, el jardín botánico de la ciudad volverá a abrir sus puertas este sábado. La entrada será gratuita durante el primer mes." }, [

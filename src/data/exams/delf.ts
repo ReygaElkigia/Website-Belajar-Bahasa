@@ -103,7 +103,7 @@ export const delfB1: Exam = {
       questions: [
         mc({
           task: "Compréhension de l'oral",
-          audio: "Journaliste : Vous avez ouvert un café où les clients peuvent réparer leurs objets. Pourquoi ? Femme : Parce qu'on jette trop de choses qui marchent encore presque. Ici, des bénévoles aident les gens à réparer une lampe, un vélo, un grille-pain. On économise de l'argent et on crée du lien entre voisins.",
+          audio: "Journaliste : Vous avez ouvert un café où les clients peuvent réparer leurs objets. Pourquoi ? Femme : Parce qu'on jette trop de choses qui marchent encore, ou presque. Ici, des bénévoles aident les gens à réparer une lampe, un vélo, un grille-pain. On économise de l'argent et on crée du lien entre voisins.",
           prompt: "Selon la femme, quels sont les avantages du café ?",
           opts: ["économiser de l'argent et rencontrer des voisins", "acheter des objets neufs moins chers", "apprendre un métier rémunéré", "vendre des vélos d'occasion"],
         }),
@@ -359,7 +359,7 @@ delfB1.parts.push({
     mc({
       task: "Compréhension des écrits",
       passage:
-        "Dans de nombreux collèges, les élèves participent désormais au jardin de l'établissement. Les professeurs observent que ce projet développe le sens des responsabilités et améliore l'ambiance en classe. Les légumes récoltés sont utilisés à la cantine.",
+        "Dans de nombreux collèges, les élèves s'occupent désormais du jardin de l'établissement. Les professeurs observent que ce projet développe le sens des responsabilités et améliore l'ambiance en classe. Les légumes récoltés sont utilisés à la cantine.",
       prompt: "Selon le texte, quel est un effet du projet ?",
       opts: ["Les élèves deviennent plus responsables.", "Les élèves ont moins de cours.", "La cantine ferme.", "Les professeurs travaillent moins."],
     }),

@@ -308,7 +308,7 @@ const schreiben2: Question[] = [
     "Ihr Freund Daniel hat am Samstag Geburtstag und lädt Sie zu seiner Party ein. Schreiben Sie Daniel eine E-Mail: Bedanken Sie sich. Was bringen Sie mit? Wann kommen Sie?",
     ["berterima kasih atas undangan", "apa yang dibawa", "kapan datang"],
     false,
-    "Lieber Daniel,\nvielen Dank für deine Einladung! Ich komme gern zu deiner Party. Ich bringe einen Kuchen und Getränke mit. Ich komme am Samstag um sieben Uhr. Ist das gut?\nViele Grüße\nRina",
+    "Lieber Daniel,\nvielen Dank für deine Einladung! Ich komme gern zu deiner Party. Ich bringe einen Kuchen und Getränke mit. Ich komme am Samstag um sieben Uhr. Passt das?\nViele Grüße\nRina",
   ),
   msg(
     1,
@@ -329,7 +329,7 @@ const schreiben2: Question[] = [
     2,
     "Sie fahren eine Woche weg. Schreiben Sie Ihrer Nachbarin, Frau Schneider: Bitten Sie: Sie soll Ihre Blumen gießen. Sie soll Ihre Post nehmen. Wann kommen Sie zurück?",
     ["meminta menyiram bunga", "meminta mengambil surat/pos", "kapan kembali"],
-    true,
+    false,
     "Liebe Frau Schneider,\nich fahre morgen eine Woche zu meinen Eltern. Können Sie bitte meine Blumen gießen? Und können Sie bitte auch meine Post nehmen? Ich komme am Sonntag zurück. Vielen Dank!\nViele Grüße\nSiti Rahma",
   ),
   // Mahir
@@ -422,7 +422,7 @@ const sprechen3: Question[] = [
   request(2, "ein Handy", "Kannst du mir bitte deine Telefonnummer sagen?", ["Menambahkan alasan singkat."], "Bitte: Kann ich bitte kurz dein Handy haben? Mein Akku ist leer. Reaktion: Ja, klar. Meine Nummer ist null eins sieben eins, zwei drei vier, fünf sechs."),
   // Mahir
   request(3, "ein Ticket / eine Fahrkarte (Sie sprechen mit einer fremden Person am Bahnhof)", "Können Sie bitte kurz meinen Koffer halten?", ["Memakai bentuk Sie kepada orang asing.", "Menolak dengan sopan bila perlu: Tut mir leid, ich habe keine Zeit."], "Bitte: Entschuldigung, können Sie mir bitte helfen? Wo kann ich eine Fahrkarte kaufen? Reaktion: Ja, natürlich. Ich halte Ihren Koffer."),
-  request(3, "Geld / ein Portemonnaie (Sie haben kein Geld dabei)", "Kannst du mir bitte dein Fahrrad leihen?", ["Menambahkan alasan atau janji: Ich gebe es dir morgen zurück.", "Bila menolak, memberi alasan: Tut mir leid, ich brauche es heute."], "Bitte: Kannst du mir bitte fünf Euro leihen? Ich habe mein Portemonnaie zu Hause. Ich gebe sie dir morgen zurück. Reaktion: Tut mir leid, ich brauche mein Fahrrad heute. Aber morgen geht es."),
+  request(3, "Geld / ein Portemonnaie (Sie haben kein Geld dabei)", "Kannst du mir bitte dein Fahrrad leihen?", ["Menambahkan alasan atau janji: Ich gebe es dir morgen zurück.", "Bila menolak, memberi alasan: Tut mir leid, ich brauche es heute."], "Bitte: Kannst du mir bitte fünf Euro leihen? Ich habe mein Portemonnaie zu Hause vergessen. Ich gebe sie dir morgen zurück. Reaktion: Tut mir leid, ich brauche mein Fahrrad heute. Aber morgen geht es."),
 ];
 
 export const goetheA1Bank: Pick<Exam, "bank" | "taskGroups" | "taskAlias"> = {

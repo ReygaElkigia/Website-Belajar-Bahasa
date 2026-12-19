@@ -494,7 +494,7 @@ cilsB1.parts.push({
   questions: [
     mc({
       task: "Ascolto",
-      audio: "Intervistatore: Perché ha deciso di aprire un negozio di biciclette? Donna: Perché in città sempre più persone usano la bici per andare al lavoro, ma mancavano posti dove ripararla. Ho visto un'occasione e l'ho presa.",
+      audio: "Intervistatore: Perché ha deciso di aprire un negozio di biciclette? Donna: Perché in città sempre più persone usano la bici per andare al lavoro, ma mancavano posti dove ripararla. Ho visto un'occasione e l'ho colta.",
       prompt: "Perché la donna ha aperto il negozio?",
       opts: ["Mancavano posti per riparare le bici.", "Voleva vendere automobili.", "Le biciclette costano poco.", "Non aveva altro lavoro."],
     }),
