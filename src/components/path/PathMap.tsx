@@ -87,7 +87,7 @@ function TalkCover({ cover }: { cover: StageCover }) {
 
 /** Penjelasan isi satu tingkat: huruf, unit tema, kanji, tata bahasa, bacaan, berbicara, dan ujian. */
 function StageCoverList({ cover }: { cover: StageCover }) {
-  // Di HP rinciannya terlipat (ringkasan satu baris tetap tampil); di layar lebar CSS selalu membukanya.
+  // Rinciannya terlipat (ringkasan satu baris tetap tampil) dan dibuka bila perlu.
   const [open, setOpen] = useState(false);
   const id = useId();
   const rows: { icon: React.ReactNode; head: string; text: string }[] = [];
@@ -157,6 +157,8 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
   const router = useRouter();
   const just = params.get("selesai");
   const [openKey, setOpenKey] = useState<string | null>(null);
+  // Unit yang sudah tuntas dilipat; yang dibuka lagi oleh pengguna dicatat di sini.
+  const [unfolded, setUnfolded] = useState<Set<string>>(() => new Set());
   const [sound, setSound] = useState(true);
   const [now, setNow] = useState(() => Date.now());
   const [mounted, setMounted] = useState(false);
@@ -255,17 +257,18 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
               {stages.map((s) => {
                 const note = stageNote(covers[s.id], talk);
                 return (
-                  <button key={s.id} type="button" className="path-level-chip" aria-pressed={s.id === stage.id} onClick={() => setStage(s.id)}>
+                  <button
+                    key={s.id}
+                    type="button"
+                    className="path-level-chip"
+                    aria-pressed={s.id === stage.id}
+                    title={note ? [note.topics, note.meta].filter(Boolean).join("\n") : undefined}
+                    onClick={() => setStage(s.id)}
+                  >
                     <span className="path-level-chip-badge">
                       <strong>{s.label}</strong>
                       <span className="tiny">{s.cefr.join("–")}</span>
                     </span>
-                    {note ? (
-                      <span className="path-level-chip-note">
-                        {note.topics ? <span>{note.topics}</span> : null}
-                        {note.meta ? <span className="tiny">{note.meta}</span> : null}
-                      </span>
-                    ) : null}
                   </button>
                 );
               })}
@@ -369,6 +372,31 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
             </ol>
           );
           const lifted = sec.lessons.some((d) => d.key === openKey) ? { zIndex: 30 } : undefined;
+          const secId = sec.kind === "track" ? sec.id : sec.u.id;
+          // Bagian yang semua pelajarannya selesai cukup tampil sebagai satu baris; isinya bisa dibuka lagi.
+          // Tata bahasa dan bacaan yang belum selesai tetap tampil di bawahnya.
+          const finished = mounted && sec.lessons.length > 0 && sec.lessons.every((d) => stateOf(d.key) === "done");
+          const folded = finished && !unfolded.has(secId) && !sec.lessons.some((d) => d.key === openKey);
+          const toggleFold = () =>
+            setUnfolded((cur) => {
+              const next = new Set(cur);
+              if (next.has(secId)) next.delete(secId);
+              else next.add(secId);
+              return next;
+            });
+          const stars = sec.lessons.reduce((n, d) => n + (results[d.key]?.stars ?? 0), 0);
+          const foldBar = finished ? (
+            <button type="button" className="path-fold" aria-expanded={!folded} onClick={toggleFold}>
+              <Check size={16} strokeWidth={3} aria-hidden />
+              <span>
+                {sec.lessons.length} pelajaran selesai · {stars}/{sec.lessons.length * 3} bintang
+              </span>
+              <span className="path-fold-act">
+                {folded ? "Lihat lagi" : "Lipat"}
+                <ChevronDown size={16} aria-hidden />
+              </span>
+            </button>
+          ) : null;
 
           if (sec.kind === "track") {
             const allDone = sec.lessons.every((d) => results[d.key]);
@@ -387,7 +415,8 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
                     <span>{sec.more.label}</span>
                   </Link>
                 </header>
-                {nodes}
+                {foldBar}
+                {folded ? null : nodes}
               </section>
             );
           }
@@ -414,8 +443,9 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
                   <span>Catatan</span>
                 </Link>
               </header>
-              {nodes}
-              {unitGrammar.map((g) => {
+              {foldBar}
+              {folded ? null : nodes}
+              {(folded ? unitGrammar.filter((g) => (p.grammar?.[lang.slug]?.[g.id]?.best ?? 0) < PASS) : unitGrammar).map((g) => {
                 const best = p.grammar?.[lang.slug]?.[g.id]?.best ?? 0;
                 const ok = best >= PASS;
                 return (
@@ -434,7 +464,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
                   </Link>
                 );
               })}
-              {unitStories.map((story) => {
+              {(folded ? unitStories.filter((st) => (p.reads[lang.slug]?.[st.id] ?? 0) < PASS) : unitStories).map((story) => {
                 const read = (p.reads[lang.slug]?.[story.id] ?? 0) >= PASS;
                 return (
                   <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" data-done={read || undefined} style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>

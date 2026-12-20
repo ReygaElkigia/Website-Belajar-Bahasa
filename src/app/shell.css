@@ -586,8 +586,15 @@
     display: none;
   }
 
+  /* Sisanya (hati, mode santai, efek suara) jarang diubah: pindah ke bawah jalur agar
+     kolom jalur tidak terhimpit di antara menu kiri dan kolom kanan. */
+  body:has(.side-rail) .path-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   body:has(.side-rail) .path-side {
-    top: 76px;
+    position: static;
+    max-width: 560px;
   }
 }
 
