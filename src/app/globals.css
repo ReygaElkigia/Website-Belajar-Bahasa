@@ -2624,6 +2624,7 @@ body {
 }
 
 /* Halaman unit: daftar semua unit di panel samping, terlipat. */
+.panel-fold > summary,
 .unit-index > summary {
   display: grid;
   gap: 2px;
@@ -2631,10 +2632,12 @@ body {
   list-style: none;
 }
 
+.panel-fold > summary::-webkit-details-marker,
 .unit-index > summary::-webkit-details-marker {
   display: none;
 }
 
+.panel-fold > summary h3,
 .unit-index > summary h3 {
   display: flex;
   align-items: center;
@@ -2643,6 +2646,7 @@ body {
   margin: 0;
 }
 
+.panel-fold > summary h3::after,
 .unit-index > summary h3::after {
   content: "";
   flex: none;
@@ -2654,10 +2658,12 @@ body {
   transition: transform 160ms ease;
 }
 
+.panel-fold[open] > summary h3::after,
 .unit-index[open] > summary h3::after {
   transform: rotate(-135deg);
 }
 
+.panel-fold > summary:focus-visible,
 .unit-index > summary:focus-visible {
   outline: 3px solid var(--pen);
   outline-offset: 4px;
@@ -2686,4 +2692,72 @@ body {
   .vocab-meaning > .term-note {
     flex-basis: 100%;
   }
+}
+
+/* Deretan chip yang bisa digeser di HP, bukan bertumpuk beberapa baris. */
+@media (max-width: 640px) {
+  .chips-scroll {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .chips-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .chips-scroll > .chip {
+    flex: none;
+  }
+}
+
+/* Bagian halaman (h2) yang bisa dilipat, misalnya Format ujian. */
+.fold-sec > summary {
+  display: grid;
+  gap: 4px;
+  padding: 12px 16px;
+  border: 2px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+  cursor: pointer;
+  list-style: none;
+}
+
+.fold-sec > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold-sec[open] > summary {
+  border-color: var(--stroke);
+}
+
+.fold-sec > summary h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.fold-sec > summary h2::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid var(--pen);
+  border-bottom: 2px solid var(--pen);
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+}
+
+.fold-sec[open] > summary h2::after {
+  transform: rotate(-135deg);
+}
+
+.fold-sec > summary:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
 }

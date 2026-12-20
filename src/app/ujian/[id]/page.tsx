@@ -74,9 +74,38 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
       <section className="section">
         <div className="wrap two-col">
           <div className="stack" style={{ display: "grid", gap: 48 }}>
-            <section>
-              <h2 style={{ marginBottom: 16 }}>Format ujian</h2>
-              <div style={{ overflowX: "auto" }}>
+            <section id="latihan">
+              <h2 style={{ marginBottom: 8 }}>Latihan per bagian dan simulasi</h2>
+              <p className="small muted" style={{ marginBottom: 24 }}>
+                Kerjakan per bagian atau sekaligus seperti ujian sungguhan. Skor terbaikmu tersimpan di perangkat ini.
+              </p>
+              <VoiceNotice tts={l.tts} name={l.name} />
+              <div className="mt-4">
+                <PremiumGate locked={!isFreeExam(e.id)} what="latihan ujian tingkat lanjut ini">
+                  <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate cbt={{ examName: e.name }} />
+                </PremiumGate>
+              </div>
+            </section>
+            <section id="bank-soal">
+              <h2 style={{ marginBottom: 8 }}>Bank soal</h2>
+              <p className="small muted" style={{ marginBottom: 24 }}>
+                {questionCount(e) + (e.bank?.length ?? 0)} soal per jenis tugas. Pilih tugas dan nomor soalnya; jawabanmu langsung dinilai.
+                {e.bank?.some((q) => q.level) && " Soal di setiap tugas berurutan dari tahap Dasar, Menengah, sampai Mahir."}
+              </p>
+              <PremiumGate locked={!isFreeExam(e.id)} what="bank soal ujian tingkat lanjut ini">
+                <ExamBank exam={e} tts={l.tts} dir={l.dir} />
+              </PremiumGate>
+            </section>
+
+            {/* Format resmi jarang dibaca ulang: terlipat, dengan ringkasan di kepalanya. */}
+            <details className="fold-sec">
+              <summary>
+                <h2>Format ujian</h2>
+                <span className="small muted">
+                  {e.format.length} bagian: {e.format.map((f) => f.name).join(", ")}
+                </span>
+              </summary>
+              <div style={{ overflowX: "auto", marginTop: 16 }}>
                 <table className="format-table">
                   <thead>
                     <tr>
@@ -98,55 +127,33 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
                   </tbody>
                 </table>
               </div>
-            </section>
+            </details>
 
-            <section id="bank-soal">
-              <h2 style={{ marginBottom: 8 }}>Bank soal</h2>
-              <p className="small muted" style={{ marginBottom: 24 }}>
-                {questionCount(e) + (e.bank?.length ?? 0)} soal, dikelompokkan per jenis tugas. Pilih tugasnya, lalu nomor soal
-                yang mau kamu kerjakan. Jawabanmu langsung dinilai, dan soal yang sudah dikerjakan diberi tanda.
-                {e.bank?.some((q) => q.level) && " Soal di setiap tugas berurutan dari tahap Dasar, Menengah, sampai Mahir."}
-              </p>
-              <PremiumGate locked={!isFreeExam(e.id)} what="bank soal ujian tingkat lanjut ini">
-                <ExamBank exam={e} tts={l.tts} dir={l.dir} />
-              </PremiumGate>
-            </section>
-
-            <section id="latihan">
-              <h2 style={{ marginBottom: 8 }}>Latihan per bagian dan simulasi</h2>
-              <p className="small muted" style={{ marginBottom: 24 }}>
-                Soalnya ditulis tim Tutur mengikuti jenis tugas resmi. Kerjakan per bagian. Skor terbaikmu tersimpan di
-                perangkat ini.
-              </p>
-              <VoiceNotice tts={l.tts} name={l.name} />
-              <div className="mt-4">
-                <PremiumGate locked={!isFreeExam(e.id)} what="latihan ujian tingkat lanjut ini">
-                  <ExamParts exam={e} tts={l.tts} dir={l.dir} simulate cbt={{ examName: e.name }} />
-                </PremiumGate>
-              </div>
-            </section>
           </div>
 
           <aside className="aside-sticky">
-            <div className="panel">
-              <h3>Penilaian</h3>
-              <p className="small muted" style={{ marginBottom: 8 }}>
-                {e.level}
-              </p>
-              <ul className="small" style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
+            <details className="panel panel-fold">
+              <summary>
+                <h3>Penilaian</h3>
+                <span className="small muted">{e.level}</span>
+              </summary>
+              <ul className="small" style={{ margin: "12px 0 0", paddingLeft: 18, display: "grid", gap: 8 }}>
                 {e.scoring.map((s) => (
                   <li key={s}>{s}</li>
                 ))}
               </ul>
-            </div>
-            <div className="panel">
-              <h3>Kiat</h3>
-              <ul className="small" style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
+            </details>
+            <details className="panel panel-fold">
+              <summary>
+                <h3>Kiat</h3>
+                <span className="small muted">{e.tips.length} kiat mengerjakan</span>
+              </summary>
+              <ul className="small" style={{ margin: "12px 0 0", paddingLeft: 18, display: "grid", gap: 8 }}>
                 {e.tips.map((s) => (
                   <li key={s}>{s}</li>
                 ))}
               </ul>
-            </div>
+            </details>
             <div className="panel">
               <h3>Sumber resmi</h3>
               <p className="small muted" style={{ marginBottom: 8 }}>
