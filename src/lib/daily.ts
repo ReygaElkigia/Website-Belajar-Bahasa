@@ -1,0 +1,148 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+import { gainXp, noteSkill, today } from "@/lib/progress";
+
+/** Tugas harian: 5 kalimat sehari per bahasa, masing-masing 3 kesempatan mengucapkan. */
+export const DAILY_TASKS = 5;
+export const DAILY_TRIES = 3;
+export const DAILY_XP = 5;
+export const DAILY_BONUS = 10;
+const MAX_MISTAKES = 40;
+
+export interface DailyResult {
+  id: string;
+  ok: boolean;
+  /** Teks yang tertangkap pengenal suara di tiap percobaan. */
+  heard: string[];
+  skipped?: boolean;
+}
+
+export interface DailyMistake {
+  id: string;
+  heard: string[];
+  date: string;
+}
+
+export interface DailyLang {
+  /** Paket ke berapa (0 = hari pertama). Naik setelah 5 tugas selesai. */
+  day: number;
+  date: string;
+  results: DailyResult[];
+  /** Tanggal-tanggal tugas harian tuntas. */
+  doneDates: string[];
+  mistakes: DailyMistake[];
+}
+
+type Store = Record<string, DailyLang>;
+
+const KEY = "tutur:harian:v1";
+const EVENT = "tutur:harian";
+const EMPTY: Store = {};
+
+let cache: { raw: string | null; value: Store } = { raw: null, value: EMPTY };
+
+function snapshot(): Store {
+  if (typeof window === "undefined") return EMPTY;
+  let raw: string | null = null;
+  try {
+    raw = localStorage.getItem(KEY);
+  } catch {
+    return EMPTY;
+  }
+  if (raw === cache.raw) return cache.value;
+  let value: Store = EMPTY;
+  try {
+    const v = raw ? JSON.parse(raw) : null;
+    if (v && typeof v === "object") value = v as Store;
+  } catch {
+    /* data rusak: mulai dari kosong */
+  }
+  cache = { raw, value };
+  return value;
+}
+
+function subscribe(cb: () => void) {
+  window.addEventListener(EVENT, cb);
+  window.addEventListener("storage", cb);
+  return () => {
+    window.removeEventListener(EVENT, cb);
+    window.removeEventListener("storage", cb);
+  };
+}
+
+function save(next: Store) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(next));
+  } catch {
+    /* penyimpanan penuh atau diblokir */
+  }
+  window.dispatchEvent(new Event(EVENT));
+}
+
+const blank = (): DailyLang => ({ day: 0, date: today(), results: [], doneDates: [], mistakes: [] });
+
+/**
+ * Keadaan hari ini. Paket yang tuntas kemarin diganti paket berikutnya;
+ * paket yang belum tuntas dilanjutkan dengan hasil yang sudah ada.
+ */
+export function dailyToday(s: DailyLang | undefined): DailyLang {
+  if (!s) return blank();
+  const t = today();
+  if (s.date === t) return s;
+  if (s.results.length >= DAILY_TASKS) return { ...s, day: s.day + 1, date: t, results: [] };
+  return { ...s, date: t };
+}
+
+/** Indeks kalimat untuk paket ini (berputar dari awal bila semua kalimat sudah dipakai). */
+export function dailyIndexes(day: number, total: number): number[] {
+  if (!total) return [];
+  return Array.from({ length: DAILY_TASKS }, (_, i) => (day * DAILY_TASKS + i) % total);
+}
+
+export function useDaily(): Store {
+  return useSyncExternalStore(subscribe, snapshot, () => EMPTY);
+}
+
+export function useDailyLang(slug: string): DailyLang {
+  return dailyToday(useDaily()[slug]);
+}
+
+/** Simpan hasil satu tugas. Salah atau dilewati masuk daftar review; benar memberi XP. */
+export function recordDaily(slug: string, result: DailyResult) {
+  const all = snapshot();
+  const cur = dailyToday(all[slug]);
+  if (cur.results.some((r) => r.id === result.id) || cur.results.length >= DAILY_TASKS) return;
+  const results = [...cur.results, result];
+  const finished = results.length >= DAILY_TASKS;
+  let mistakes = cur.mistakes.filter((m) => m.id !== result.id);
+  if (!result.ok) mistakes = [...mistakes, { id: result.id, heard: result.heard, date: cur.date }].slice(-MAX_MISTAKES);
+  const doneDates = finished && !cur.doneDates.includes(cur.date) ? [...cur.doneDates, cur.date].slice(-400) : cur.doneDates;
+  save({ ...all, [slug]: { ...cur, results, mistakes, doneDates } });
+  if (!result.skipped) noteSkill(slug, "bicara", result.ok);
+  const xp = (result.ok ? DAILY_XP : 0) + (finished ? DAILY_BONUS : 0);
+  if (xp) gainXp(xp, finished ? "Tugas harian tuntas" : "Tugas harian", slug);
+}
+
+/** Kalimat di daftar review berhasil diucapkan dengan benar: hapus dari daftar. */
+export function clearDailyMistake(slug: string, id: string) {
+  const all = snapshot();
+  const cur = all[slug];
+  if (!cur?.mistakes.some((m) => m.id === id)) return;
+  save({ ...all, [slug]: { ...cur, mistakes: cur.mistakes.filter((m) => m.id !== id) } });
+}
+
+/** Berapa hari berturut-turut tugas harian bahasa ini tuntas (hari ini atau kemarin sebagai ujung). */
+export function dailyStreak(s: DailyLang | undefined): number {
+  if (!s?.doneDates.length) return 0;
+  const on = new Set(s.doneDates);
+  const d = new Date();
+  const key = (x: Date) => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`;
+  if (!on.has(key(d))) d.setDate(d.getDate() - 1);
+  let n = 0;
+  while (on.has(key(d))) {
+    n++;
+    d.setDate(d.getDate() - 1);
+  }
+  return n;
+}

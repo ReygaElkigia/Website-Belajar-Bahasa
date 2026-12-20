@@ -12,12 +12,15 @@ import { unitsFor } from "@/data/curriculum";
 import { pathDefs } from "@/lib/lessons";
 import { trackOf } from "@/lib/trackMode";
 import { SkillPanel } from "@/components/SkillPanel";
+import { DailyCard } from "@/components/daily/DailyCard";
 
 export interface DashLang {
   slug: string;
   name: string;
   /** Ada latihan menulis karangan (untuk saran latihan menulis). */
   menulis?: boolean;
+  /** Tema tugas harian dan jumlah kalimatnya (lihat data/daily.ts). */
+  daily?: [string, number][];
 }
 
 /** Kartu hafalan yang sudah jatuh tempo untuk diulang. */
@@ -97,6 +100,8 @@ export function HomeDashboard({ languages }: { languages: DashLang[] }) {
             </Link>
           </span>
         </div>
+
+        <DailyCard langs={langs.map((l) => ({ slug: l.slug, name: l.name, themes: l.daily ?? [] }))} />
 
         <ul className="dash-tiles">
           <li className="dash-tile" data-tone="streak">
