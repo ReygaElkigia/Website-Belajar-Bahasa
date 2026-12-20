@@ -2,7 +2,8 @@
 
 import { useCallback, useSyncExternalStore } from "react";
 import { PASS, type ProgressState } from "@/lib/progress";
-import { lessonDefs } from "@/lib/lessons";
+import { pathDefs } from "@/lib/lessons";
+import type { TrackMode } from "@/lib/trackMode";
 
 /**
  * Tingkat kemampuan yang dipilih pengguna per bahasa, mis. JLPT N3 untuk
@@ -75,7 +76,7 @@ export function unitsOfStage<U extends { level: string }>(units: U[], stage: Sta
  * Tahap bawaan bila pengguna belum memilih: tahap dari hasil tes penempatan,
  * atau tahap tempat pelajaran berikutnya berada.
  */
-export function defaultStageId(slug: string, units: { id: string; level: string }[], stages: StageLite[], p: ProgressState): string | undefined {
+export function defaultStageId(slug: string, units: { id: string; level: string }[], stages: StageLite[], p: ProgressState, mode: TrackMode = "akademik"): string | undefined {
   if (!stages.length) return undefined;
   const placed = p.placed?.[slug];
   const placedLevel = placed ? units.find((u) => u.id === placed)?.level : undefined;
@@ -84,14 +85,15 @@ export function defaultStageId(slug: string, units: { id: string; level: string 
     if (s) return s.id;
   }
   const results = p.path[slug] ?? {};
-  const next = units.find((u) => (p.done[slug]?.[u.id] ?? 0) < PASS && lessonDefs(u.id).some((d) => !results[d.key]));
+  // Jalur Cepat bicara tidak menamatkan unit lewat Tantangan, jadi cukup cari pelajaran yang belum dikerjakan.
+  const next = units.find((u) => (mode === "bicara" || (p.done[slug]?.[u.id] ?? 0) < PASS) && pathDefs(u.id, mode).some((d) => !results[d.key]));
   return (next && stages.find((x) => x.cefr.includes(next.level))?.id) ?? stages[0].id;
 }
 
 /** Tahap aktif: pilihan pengguna bila ada, kalau tidak tahap bawaan. */
-export function useActiveStage(slug: string, units: { id: string; level: string }[], stages: StageLite[], p: ProgressState, mounted: boolean) {
+export function useActiveStage(slug: string, units: { id: string; level: string }[], stages: StageLite[], p: ProgressState, mounted: boolean, mode: TrackMode = "akademik") {
   const [choice, setChoice] = useStageChoice(slug);
-  const id = (mounted && choice && stages.some((s) => s.id === choice) ? choice : undefined) ?? (mounted ? defaultStageId(slug, units, stages, p) : stages[0]?.id);
+  const id = (mounted && choice && stages.some((s) => s.id === choice) ? choice : undefined) ?? (mounted ? defaultStageId(slug, units, stages, p, mode) : stages[0]?.id);
   const stage = stages.find((s) => s.id === id);
   return { stage, setStage: setChoice, chosen: mounted && !!choice };
 }

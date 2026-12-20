@@ -2,14 +2,16 @@
 
 import Link from "@/components/Link";
 import { useEffect, useMemo, useState } from "react";
-import { Compass, Play } from "lucide-react";
+import { Compass, GraduationCap, Mic, Play } from "lucide-react";
 import { useProgress } from "@/lib/progress";
 import { unitsOfStage, useActiveStage, type StageLite } from "@/lib/stageChoice";
 import { buildPathSections, pathState, type PathExtras } from "@/lib/pathPlan";
+import { TRACK_MODES, useTrack } from "@/lib/trackMode";
 
 /**
- * Tombol tujuan utama di atas jalur: langsung membuka pelajaran berikutnya,
- * sehingga pengunjung selalu tahu langkah selanjutnya.
+ * Pilihan jalur (Akademik atau Cepat bicara) dan tombol tujuan utama di atas
+ * jalur: langsung membuka pelajaran berikutnya, sehingga pengunjung selalu
+ * tahu langkah selanjutnya.
  */
 export function PathStart({
   slug,
@@ -26,16 +28,17 @@ export function PathStart({
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
 
-  const { stage } = useActiveStage(slug, units, stages, p, mounted);
+  const [mode, setMode] = useTrack(slug);
+  const { stage } = useActiveStage(slug, units, stages, p, mounted, mode);
   const results = p.path[slug] ?? {};
   const firstStage = !stage || stages[0]?.id === stage.id;
   // Pelajaran di tingkat yang sedang dipilih saja, dengan urutan yang sama seperti peta Jalur.
   const flat = useMemo(
     () =>
-      buildPathSections(slug, unitsOfStage(units, stage), stage, firstStage, extras).flatMap((sec) =>
+      buildPathSections(slug, unitsOfStage(units, stage), stage, firstStage, extras, mode).flatMap((sec) =>
         sec.lessons.map((l) => ({ key: l.key, unit: sec.kind === "unit" ? sec.u.id : undefined, l, where: sec.kind === "unit" ? `Unit ${sec.ui + 1}: ${sec.u.title} · ` : sec.id.startsWith("huruf") ? `${sec.title} · ` : "" })),
       ),
-    [slug, units, stage, firstStage, extras],
+    [slug, units, stage, firstStage, extras, mode],
   );
   const placed = p.placed?.[slug];
   const next = pathState(flat, results, placed).current;
@@ -47,6 +50,19 @@ export function PathStart({
 
   return (
     <div className="path-start">
+      <div className="path-mode" role="radiogroup" aria-label="Pilih jalur belajar">
+        {TRACK_MODES.map((m) => (
+          <button key={m.id} type="button" role="radio" aria-checked={mode === m.id} className="path-mode-opt" onClick={() => setMode(m.id)}>
+            <span className="path-mode-icon" aria-hidden>
+              {m.id === "bicara" ? <Mic size={20} /> : <GraduationCap size={20} />}
+            </span>
+            <span className="path-mode-text">
+              <strong>{m.name}</strong>
+              <span className="tiny">{m.about}</span>
+            </span>
+          </button>
+        ))}
+      </div>
       {next ? (
         <Link className="btn btn-primary btn-lg path-start-go" href={next.l.href}>
           <Play size={20} aria-hidden />

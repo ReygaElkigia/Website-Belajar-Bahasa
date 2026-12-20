@@ -5122,6 +5122,76 @@ body[data-lesson] .tabbar {
   min-height: 64px;
 }
 
+/* Pilihan jalur: Akademik atau Cepat bicara, di atas tombol Mulai. */
+.path-mode {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  flex-basis: 100%;
+  max-width: 640px;
+}
+
+.path-mode-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 2px solid var(--rule);
+  border-radius: 14px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.path-mode-opt:hover {
+  border-color: var(--stroke);
+}
+
+.path-mode-opt[aria-checked="true"] {
+  border-color: var(--stroke);
+  background: var(--pen-wash);
+  box-shadow: 3px 3px 0 var(--stroke);
+}
+
+.path-mode-opt:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.path-mode-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--paper, rgba(0, 0, 0, 0.04));
+}
+
+.path-mode-opt[aria-checked="true"] .path-mode-icon {
+  background: var(--pen);
+  color: #fff;
+}
+
+.path-mode-text {
+  display: grid;
+  gap: 2px;
+}
+
+.path-mode-text .tiny {
+  color: var(--ink-2);
+}
+
+@media (max-width: 480px) {
+  .path-mode {
+    grid-template-columns: 1fr;
+  }
+}
+
 .path-start-go {
   min-height: 64px;
   padding: 8px 26px 8px 20px;

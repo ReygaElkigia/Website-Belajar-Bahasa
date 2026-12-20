@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { getLanguage, languages, unitPhrases, unitVocab } from "@/data";
+import { getLanguage, languages, unitVocab } from "@/data";
 import { unitsFor } from "@/data/curriculum";
 import { stagesFor } from "@/data/levelPaths";
 import { readingsFor } from "@/data/readings";
@@ -18,6 +18,7 @@ import { languageIntro } from "@/data/languageIntro";
 import { pronunciationIntro } from "@/data/pronunciationIntro";
 import { examById } from "@/data/exams";
 import { FREE_UNITS, SPEAKING_UNITS } from "@/data/speaking/units";
+import { unitPhrasesAll } from "@/data/speaking";
 import { kanjiTrack, liteTrack } from "@/lib/pathTracks";
 import { letterTrack } from "@/lib/writeInfo";
 import type { PathExtras, StageCover } from "@/lib/pathPlan";
@@ -72,7 +73,8 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
       letters: i === 0 && hurufTrack ? [...new Set(hurufTrack.lessons.map((x) => x.part))] : undefined,
       units: us.map((u) => u.title),
       words: us.reduce((n, u) => n + unitVocab(l, u.id).length, 0),
-      phrases: us.reduce((n, u) => n + unitPhrases(l, u.id).length, 0),
+      // Semua frasa yang dilatih di pelajaran Frasa dan Ucapan siap pakai, termasuk frasa tambahan naskah berbicara.
+      phrases: us.reduce((n, u) => n + unitPhrasesAll(l, u.id).length, 0),
       kanji: s.kanji ? { label: LEVEL_INFO[s.kanji].label, count: kanjiIndex[s.kanji].length } : undefined,
       grammar: us.flatMap((u) => (grammar[u.id] ?? []).map((t) => t.title)),
       stories: read.filter((r) => !r.dialog).length,

@@ -598,7 +598,7 @@ export function Speak({ ex, tts, dir, locked, autoDone }: ExProps<Extract<Exerci
 
   return (
     <div className="ex">
-      <h2 className="ex-title">Ucapkan kata ini</h2>
+      <h2 className="ex-title">{ex.item.kind === "phrase" ? "Ucapkan kalimat ini" : "Ucapkan kata ini"}</h2>
       <TargetText item={ex.item} tts={tts} dir={dir} />
       <button type="button" className="ex-mic" data-on={listening || undefined} onClick={start} disabled={locked || listening}>
         <Mic size={28} strokeWidth={2} aria-hidden />

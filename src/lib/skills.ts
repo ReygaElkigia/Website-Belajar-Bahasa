@@ -7,7 +7,7 @@
  */
 
 import type { Exercise } from "@/lib/lessons";
-import { lessonDefs, type LessonDef } from "@/lib/lessons";
+import { anyDefs, type LessonDef } from "@/lib/lessons";
 import { PASS, type ProgressState } from "@/lib/progress";
 import { unitsFor } from "@/data/curriculum";
 import { READING_IDS, WORK_PART_IDS, WRITING_PART_IDS, workExamId, writingExamId } from "@/data/progressMeta";
@@ -92,7 +92,7 @@ function tallyLang(p: ProgressState, lang: string, into: Tally) {
   if (!trackedN) {
     const path = p.path[lang] ?? {};
     const icon = new Map<string, LessonDef["icon"]>();
-    for (const u of unitsFor(lang)) for (const d of lessonDefs(u.id)) icon.set(d.key, d.icon);
+    for (const u of unitsFor(lang)) for (const d of anyDefs(u.id)) icon.set(d.key, d.icon);
     for (const [key, node] of Object.entries(path)) {
       const mix = key.startsWith("huruf:") ? { baca: 5, tulis: 3 } : key.startsWith("kenal:") ? { tata: 3 } : LESSON_MIX[icon.get(key) ?? "book"];
       for (const [k, n] of Object.entries(mix)) add(k as SkillId, n ?? 0, node.best);

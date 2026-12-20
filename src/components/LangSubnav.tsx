@@ -12,6 +12,7 @@ import { useActiveStage } from "@/lib/stageChoice";
 import { preloadReadings, speak } from "@/lib/speech";
 import type { LangMeta } from "@/lib/currentLang";
 import { Flag } from "@/components/Flag";
+import { useTrack } from "@/lib/trackMode";
 
 /**
  * Bilah navigasi di dalam satu bahasa: selalu menunjukkan bahasa yang sedang
@@ -53,7 +54,8 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const stages = stagesFor(lang.slug);
-  const { stage } = useActiveStage(lang.slug, units, stages, progress, mounted);
+  const [mode] = useTrack(lang.slug);
+  const { stage } = useActiveStage(lang.slug, units, stages, progress, mounted, mode);
   const first = rest.split("/")[0];
   const LIBRARY = ["", "pustaka", "huruf", "kanji", "tata-bahasa", "bacaan", "kalimat", "menulis", "kerja", "tonton"];
   const writing = /^huruf\/(buku|tulis)(\/|$)/.test(rest);

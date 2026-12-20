@@ -11,6 +11,8 @@ import { Flag } from "@/components/Flag";
 import { UnitIcon } from "@/components/UnitIcon";
 import { unitsOfStage, useActiveStage, type StageLite } from "@/lib/stageChoice";
 import { buildPathSections, pathState, type NodeState, type PathExtras, type PathLesson, type StageCover } from "@/lib/pathPlan";
+import { useTrack } from "@/lib/trackMode";
+import { CEFR_GOAL, type Cefr } from "@/data/levelPaths";
 
 interface UnitInfo {
   id: string;
@@ -46,10 +48,16 @@ function listOf(names: string[], max = 4) {
 const num = (n: number) => n.toLocaleString("id-ID");
 
 /** Catatan singkat di samping tombol tingkat: tema yang dipelajari, lalu jumlah isinya. */
-function stageNote(cover?: StageCover): { topics: string; meta: string } | null {
+function stageNote(cover?: StageCover, talk = false): { topics: string; meta: string } | null {
   if (!cover) return null;
   // Judul unit sering memakai "dan" (mis. "Salam dan sapaan"), jadi dipisah titik tengah, bukan koma dan "dan".
-  const names = [...(cover.letters?.length ? ["Huruf"] : []), ...cover.units];
+  const names = [...(cover.letters?.length && !talk ? ["Huruf"] : []), ...cover.units];
+  if (talk) {
+    const shown = names.length > 4 ? names.slice(0, 3) : names;
+    const topics = shown.join(" · ") + (names.length > shown.length ? ` · +${names.length - shown.length} tema lain` : "");
+    const meta = [cover.units.length ? `${cover.units.length} unit` : "", cover.phrases ? `${num(cover.phrases)} ucapan` : "", cover.talk ? `${cover.talk} percakapan` : ""].filter(Boolean).join(" · ");
+    return topics || meta ? { topics, meta } : null;
+  }
   const shown = names.length > 4 ? names.slice(0, 3) : names;
   const topics = shown.join(" · ") + (names.length > shown.length ? ` · +${names.length - shown.length} tema lain` : "");
   const meta = [
@@ -61,6 +69,20 @@ function stageNote(cover?: StageCover): { topics: string; meta: string } | null 
     .filter(Boolean)
     .join(" · ");
   return topics || meta ? { topics, meta } : null;
+}
+
+/** Isi satu tingkat di jalur Cepat bicara: ucapan siap pakai, percakapan, dan bicara bebas. */
+function TalkCover({ cover }: { cover: StageCover }) {
+  const parts = [
+    cover.phrases ? `${num(cover.phrases)} ucapan siap pakai dari ${cover.units.length} tema` : "",
+    cover.talk ? `${cover.talk} percakapan bermain peran` : "",
+    cover.free ? `${cover.free} latihan bicara bebas` : "",
+  ].filter(Boolean);
+  return (
+    <p className="small path-level-goal">
+      <strong>Yang dilatih:</strong> {parts.join(", ")}. Tanpa huruf, tata bahasa, atau mengetik: dengarkan, pahami artinya, lalu tirukan. Cara bacanya selalu ditampilkan.
+    </p>
+  );
 }
 
 /** Penjelasan isi satu tingkat: huruf, unit tema, kanji, tata bahasa, bacaan, berbicara, dan ujian. */
@@ -140,7 +162,9 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
   const [mounted, setMounted] = useState(false);
   const currentRef = useRef<HTMLDivElement>(null);
   const results = p.path[lang.slug] ?? {};
-  const { stage, setStage } = useActiveStage(lang.slug, units, stages, p, mounted);
+  const [mode] = useTrack(lang.slug);
+  const talk = mode === "bicara";
+  const { stage, setStage } = useActiveStage(lang.slug, units, stages, p, mounted, mode);
   const stageIdx = stages.findIndex((s) => s.id === stage?.id);
   const nextStage = stageIdx >= 0 ? stages[stageIdx + 1] : undefined;
   // Hanya unit di tingkat yang dipilih; nomor unit tetap mengikuti jalur lengkap.
@@ -153,7 +177,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
     return () => window.clearInterval(t);
   }, []);
 
-  const sections = useMemo(() => buildPathSections(lang.slug, shown, stage, stageIdx <= 0, extras), [lang.slug, shown, stage, stageIdx, extras]);
+  const sections = useMemo(() => buildPathSections(lang.slug, shown, stage, stageIdx <= 0, extras, mode), [lang.slug, shown, stage, stageIdx, extras, mode]);
   const flat = useMemo(() => sections.flatMap((sec) => sec.lessons.map((l) => ({ key: l.key, unit: sec.kind === "unit" ? sec.u.id : undefined }))), [sections]);
   // Hasil tes penempatan: jalur dimulai dari unit itu, pelajaran sebelumnya tetap terbuka untuk diulang.
   const placedUnit = mounted ? p.placed?.[lang.slug] : undefined;
@@ -229,7 +253,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
             </h2>
             <div className="path-level-chips" role="group" aria-label="Pilih tingkat kemampuan">
               {stages.map((s) => {
-                const note = stageNote(covers[s.id]);
+                const note = stageNote(covers[s.id], talk);
                 return (
                   <button key={s.id} type="button" className="path-level-chip" aria-pressed={s.id === stage.id} onClick={() => setStage(s.id)}>
                     <span className="path-level-chip-badge">
@@ -247,12 +271,22 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
               })}
             </div>
             <p className="small path-level-goal">
-              <strong>Target {stage.label}:</strong> {stage.goal}
+              {talk ? (
+                <>
+                  <strong>Target bicara {stage.cefr.join("–")}:</strong> {CEFR_GOAL[stage.cefr[stage.cefr.length - 1] as Cefr] ?? stage.goal}
+                </>
+              ) : (
+                <>
+                  <strong>Target {stage.label}:</strong> {stage.goal}
+                </>
+              )}
             </p>
-            {covers[stage.id] ? <StageCoverList cover={covers[stage.id]} /> : null}
-            <Link className="btn btn-sm path-level-book" href={`/bahasa/${lang.slug}/tingkat/${stage.id}/`}>
-              <BookOpenText size={16} aria-hidden /> Baca buku pelajaran {stage.label}
-            </Link>
+            {covers[stage.id] ? talk ? <TalkCover cover={covers[stage.id]} /> : <StageCoverList cover={covers[stage.id]} /> : null}
+            {talk ? null : (
+              <Link className="btn btn-sm path-level-book" href={`/bahasa/${lang.slug}/tingkat/${stage.id}/`}>
+                <BookOpenText size={16} aria-hidden /> Baca buku pelajaran {stage.label}
+              </Link>
+            )}
           </section>
         ) : null}
 
@@ -359,8 +393,9 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
           }
 
           const { u, ui } = sec;
-          const unitStories = stories.filter((s) => s.after === ui);
-          const unitGrammar = grammar[u.id] ?? [];
+          // Jalur Cepat bicara tanpa kartu tata bahasa dan bacaan.
+          const unitStories = talk ? [] : stories.filter((s) => s.after === ui);
+          const unitGrammar = talk ? [] : (grammar[u.id] ?? []);
           const unitDone = (p.done[lang.slug]?.[u.id] ?? 0) >= PASS;
           return (
             <section key={u.id} className="path-unit" aria-labelledby={`pu-${u.id}`} style={lifted}>
@@ -426,7 +461,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
               <p>
                 <strong>Akhir tingkat {stage.label}.</strong>
                 <br />
-                <span className="small muted">Sudah siap? Naik ke tingkat berikutnya, atau uji diri lewat latihan ujian.</span>
+                <span className="small muted">{talk ? "Sudah lancar dengan ucapan di tingkat ini? Naik ke tingkat berikutnya." : "Sudah siap? Naik ke tingkat berikutnya, atau uji diri lewat latihan ujian."}</span>
               </p>
               <button
                 type="button"
@@ -443,7 +478,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
             <p>
               <strong>Garis akhir jalur bahasa {lang.name}.</strong>
               <br />
-              <span className="small muted">Lanjutkan dengan latihan ujian resmi dan menonton klip asli.</span>
+              <span className="small muted">{talk ? "Terus latih telinga dengan menonton klip asli, atau coba jalur Akademik untuk memperdalam tata bahasa." : "Lanjutkan dengan latihan ujian resmi dan menonton klip asli."}</span>
             </p>
           )}
         </div>
@@ -473,7 +508,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
             </span>
           </div>
           <p className="tiny muted mt-2">
-            {doneCount} dari {totalCount} pelajaran · {unitsPassed} unit tamat
+            {doneCount} dari {totalCount} pelajaran{talk ? "" : ` · ${unitsPassed} unit tamat`}
           </p>
         </div>
 
