@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "@/components/Link";
-import { Check, ChevronRight, Mic, RotateCcw } from "lucide-react";
+import { AlarmClock, BellRing, Check, ChevronRight, Mic, RotateCcw } from "lucide-react";
 import { Flag } from "@/components/Flag";
-import { DAILY_TASKS, dailyIndexes, dailyStreak, dailyToday, useDaily } from "@/lib/daily";
+import { DAILY_TASKS, dailyIndexes, dailyStreak, dailyToday, untilMidnight, useDaily, useMinute } from "@/lib/daily";
 
 export interface DailyCardLang {
   slug: string;
@@ -24,6 +24,7 @@ function themeAt(themes: [string, number][], i: number) {
 /** Kartu tugas harian di beranda: 5 kalimat untuk diucapkan per bahasa yang sedang dipelajari. */
 export function DailyCard({ langs }: { langs: DailyCardLang[] }) {
   const store = useDaily();
+  const now = useMinute();
   const rows = langs
     .filter((l) => l.themes.length)
     .map((l) => {
@@ -42,18 +43,36 @@ export function DailyCard({ langs }: { langs: DailyCardLang[] }) {
     });
   if (!rows.length) return null;
   const open = rows.filter((r) => r.done < DAILY_TASKS).length;
+  const left = rows.reduce((n, r) => n + Math.max(0, DAILY_TASKS - r.done), 0);
+  const time = now ? untilMidnight(now) : null;
 
   return (
-    <section className="daily-home" aria-labelledby="daily-home-title">
+    <section className="daily-home" aria-labelledby="daily-home-title" data-urgent={open ? "" : undefined} data-late={open && time && time.min <= 180 ? "" : undefined}>
       <div className="daily-home-head">
         <span className="daily-home-icon" aria-hidden>
-          <Mic size={20} />
+          {open ? <BellRing size={20} /> : <Mic size={20} />}
+          {open > 0 && <span className="daily-bell-badge">{left > 9 ? "9+" : left}</span>}
         </span>
-        <span>
-          <strong id="daily-home-title">Tugas harian</strong>
-          <span className="tiny muted">
-            {open ? `Ucapkan ${DAILY_TASKS} kalimat hari ini${rows.length > 1 ? " di tiap bahasa" : ""}.` : "Semua tugas hari ini tuntas. Sampai besok!"}
+        <span className="daily-home-titles">
+          <span className="daily-home-title-row">
+            <strong id="daily-home-title">Tugas harian</strong>
+            {open > 0 && <span className="daily-home-flag">Belum selesai</span>}
           </span>
+          {open ? (
+            <span className="daily-home-timer small">
+              <AlarmClock size={14} aria-hidden />
+              <span>
+                Sisa {left} kalimat{time ? (
+                  <>
+                    {" "}
+                    · hari berganti dalam <b>{time.text}</b>
+                  </>
+                ) : null}
+              </span>
+            </span>
+          ) : (
+            <span className="tiny muted">Semua tugas hari ini tuntas. Sampai besok!</span>
+          )}
         </span>
       </div>
       <ul className="daily-home-list">

@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { gainXp, noteSkill, today } from "@/lib/progress";
 
 /** Tugas harian: 5 kalimat sehari per bahasa, masing-masing 3 kesempatan mengucapkan. */
@@ -145,4 +145,25 @@ export function dailyStreak(s: DailyLang | undefined): number {
     d.setDate(d.getDate() - 1);
   }
   return n;
+}
+
+/** Sisa waktu sampai tengah malam (pergantian tugas harian), mis. "5 jam 12 menit". */
+export function untilMidnight(now: Date) {
+  const end = new Date(now);
+  end.setHours(24, 0, 0, 0);
+  const min = Math.max(1, Math.ceil((end.getTime() - now.getTime()) / 60_000));
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  return { text: h ? `${h} jam ${m} menit` : `${m} menit`, min };
+}
+
+/** Waktu sekarang yang diperbarui tiap menit (null sebelum terpasang di peramban). */
+export function useMinute(): Date | null {
+  const [now, setNow] = useState<Date | null>(null);
+  useEffect(() => {
+    setNow(new Date());
+    const t = window.setInterval(() => setNow(new Date()), 60_000);
+    return () => window.clearInterval(t);
+  }, []);
+  return now;
 }
