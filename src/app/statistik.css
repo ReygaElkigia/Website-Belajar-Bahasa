@@ -1,13 +1,66 @@
 /* Statistik rinci di dashboard beranda (components/StatsPanel.tsx). */
 
-.dash-stats {
+/* ---------- Panel dashboard yang bisa dilipat (components/FoldPanel.tsx) ---------- */
+.fold {
+  margin-top: 12px;
+}
+
+.fold-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.fold-titles {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.fold-toggle {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--pen-wash);
+  color: var(--pen);
+  font-weight: 700;
+}
+
+.fold-toggle svg {
+  transition: transform 160ms ease;
+}
+
+.fold[data-open] .fold-toggle svg {
+  transform: rotate(180deg);
+}
+
+.fold-head:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.fold-body {
   display: grid;
   gap: 12px;
   margin-top: 12px;
 }
 
-.dash-stats .dash-panel-head {
-  margin-bottom: 0;
+.fold-body[hidden] {
+  display: none;
 }
 
 .stats-tabs {

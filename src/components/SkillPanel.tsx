@@ -4,6 +4,7 @@ import Link from "@/components/Link";
 import { useState } from "react";
 import { ChevronRight } from "lucide-react";
 import type { ProgressState } from "@/lib/progress";
+import { FoldPanel } from "@/components/FoldPanel";
 import { SKILLS, skillProfile, type SkillId, type SkillStat } from "@/lib/skills";
 
 export interface SkillLang {
@@ -104,12 +105,14 @@ export function SkillPanel({ p, langs, main }: { p: ProgressState; langs: SkillL
   const balanced = lean.share - byShare[byShare.length - 1].share <= 12;
 
   return (
-    <div className="dash-panel dash-skills">
+    <FoldPanel
+      id="keterampilan"
+      title="Profil keterampilan"
+      summary={total ? `Paling kuat: ${strong.label} · perlu dilatih: ${weak.label}` : "Belum ada jawaban yang tercatat"}
+      className="dash-skills"
+    >
       <div className="dash-panel-head dash-skills-head">
-        <span>
-          <strong>Profil keterampilan</strong>
-          <span className="small muted">Kemampuan dan arah latihanmu dari {total} jawaban</span>
-        </span>
+        <span className="small muted">Kemampuan dan arah latihanmu dari {total} jawaban</span>
         {langs.length > 1 && (
           <div className="chips dash-skill-chips" role="group" aria-label="Pilih bahasa untuk profil keterampilan">
             <button type="button" className="chip" aria-pressed={pick === "semua"} onClick={() => setPick("semua")}>
@@ -209,6 +212,6 @@ export function SkillPanel({ p, langs, main }: { p: ProgressState; langs: SkillL
           </table>
         </div>
       </div>
-    </div>
+    </FoldPanel>
   );
 }

@@ -22,7 +22,7 @@ import {
 import { Flag } from "@/components/Flag";
 import { useProfile } from "@/lib/profile";
 import { useAccount } from "@/lib/account";
-import { PASS, today, useProgress } from "@/lib/progress";
+import { PASS, useProgress } from "@/lib/progress";
 import { unitsFor } from "@/data/curriculum";
 import { pathDefs } from "@/lib/lessons";
 import { trackOf } from "@/lib/trackMode";
@@ -116,8 +116,6 @@ export function ForYou({ languages, examNames }: { languages: ForYouLang[]; exam
   const from = Math.max(startIdx, furthest + 1);
   const next = flat.find((f, k) => k >= from && !results[f.d.key]) ?? flat.find((f) => !results[f.d.key]);
   const fresh = !Object.keys(results).length;
-  const todayXp = p.xpDays[today()] ?? 0;
-  const pct = Math.min(100, Math.round((todayXp / p.goal) * 100));
   const exam = profile.exam && examNames[profile.exam] ? { id: profile.exam, name: examNames[profile.exam] } : null;
   const recs = recommend(l, profile.why, profile.skills, exam, p.done[l.slug] ?? {}, next?.u.id);
   const name = acct.account && acct.account.kind !== "guest" ? acct.account.name : "";
@@ -163,14 +161,6 @@ export function ForYou({ languages, examNames }: { languages: ForYouLang[]; exam
                 Semua pelajaran selesai. Lihat jalur
               </Link>
             )}
-            <div className="foryou-goal" aria-label={`Hari ini ${todayXp} dari ${p.goal} XP`}>
-              <span className="small">
-                Hari ini <b>{todayXp}</b>/{p.goal} XP
-              </span>
-              <span className="foryou-goal-bar" aria-hidden>
-                <i style={{ width: `${pct}%` }} />
-              </span>
-            </div>
           </div>
 
           {recs.length > 0 && (
