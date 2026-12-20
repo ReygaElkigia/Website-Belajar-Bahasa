@@ -15,8 +15,7 @@ export default function VideoPage() {
         <div className="stack">
           <h1>Video</h1>
           <p className="lead">
-            Video pilihan dari kanal belajar bahasa di YouTube, dikelompokkan menurut tujuannya: kenalan dengan huruf, hafalan
-            frasa, atau melatih telinga lewat percakapan sungguhan. Nyalakan subtitle kalau masih susah mengikuti.
+            Video pilihan dari YouTube untuk mengenal huruf, menghafal frasa, dan melatih telinga lewat percakapan.
           </p>
         </div>
       </PageHero>

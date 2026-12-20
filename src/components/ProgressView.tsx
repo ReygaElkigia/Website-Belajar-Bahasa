@@ -27,6 +27,7 @@ export interface LangLite {
 export function ProgressView({ languages, conceptCount }: { languages: LangLite[]; conceptCount: number }) {
   const p = useProgress();
   const [confirm, setConfirm] = useState(false);
+  const [allBadges, setAllBadges] = useState(false);
   // Isi halaman bergantung pada tanggal dan penyimpanan perangkat, jadi hanya dirender di peramban.
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
@@ -74,7 +75,8 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
   const goalPct = Math.min(100, Math.round((todayXp / p.goal) * 100));
 
   return (
-    <div className="stack" style={{ display: "grid", gap: 64 }}>
+    // minmax(0, 1fr): tabel per bahasa yang lebar cukup digeser di dalam kotaknya, bukan melebarkan halaman.
+    <div className="stack" style={{ display: "grid", gap: 56, gridTemplateColumns: "minmax(0, 1fr)" }}>
       <section className="level-card">
         <Mascot mood={goalPct >= 100 ? "cheer" : todayXp > 0 ? "happy" : "idle"} size={132} live />
         <div className="level-main">
@@ -120,7 +122,11 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
           {p.badges.length} dari {BADGES.length} lencana terkumpul.
         </p>
         <ul className="badge-grid">
-          {BADGES.map((b) => {
+          {/* Lencana yang sudah didapat lebih dulu; sisanya cukup tiga, selebihnya lewat tombol. */}
+          {[...BADGES]
+            .sort((a, b) => Number(p.badges.includes(b.id)) - Number(p.badges.includes(a.id)))
+            .filter((b, i) => allBadges || p.badges.includes(b.id) || i < p.badges.length + 3)
+            .map((b) => {
             const got = p.badges.includes(b.id);
             return (
               <li key={b.id} className="badge-item" data-got={got}>
@@ -131,6 +137,11 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
             );
           })}
         </ul>
+        {BADGES.length > p.badges.length + 3 && (
+          <button type="button" className="btn btn-sm mt-4" aria-expanded={allBadges} onClick={() => setAllBadges((v) => !v)}>
+            {allBadges ? "Tampilkan lebih sedikit" : `Lihat semua ${BADGES.length} lencana`}
+          </button>
+        )}
       </section>
 
       <dl className="stats">
@@ -332,11 +343,18 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
         )}
       </section>
 
-      <AppPanel langs={languages} />
-
       <section className="panel">
         <LeaderboardMini />
       </section>
+
+      {/* Pengaturan jarang diubah: satu bagian terlipat. */}
+      <details className="fold-sec">
+        <summary>
+          <h2>Pengaturan dan data</h2>
+          <span className="small muted">Aplikasi dan offline, Ikana, cadangan progres</span>
+        </summary>
+        <div style={{ display: "grid", gap: 16, marginTop: 16 }}>
+      <AppPanel langs={languages} />
 
       <TuuSettingsPanel compact />
 
@@ -377,6 +395,8 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
           )}
         </div>
       </section>
+        </div>
+      </details>
     </div>
   );
 }

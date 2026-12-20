@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { getProfile } from "@/lib/profile";
 import type { Video, VideoKind } from "@/data/types";
 import { VideoCard } from "./VideoCard";
 
@@ -17,13 +18,20 @@ export function VideoLibrary({ languages }: { languages: VideoLang[] }) {
   const [lang, setLang] = useState("semua");
   const [kind, setKind] = useState<VideoKind | "semua">("semua");
 
+  // Mulai dari bahasa yang sedang dipelajari (bila punya video), bukan semua 27 video sekaligus.
+  useEffect(() => {
+    const prof = getProfile();
+    const mine = prof && !prof.skipped ? prof.lang : undefined;
+    if (mine && languages.some((l) => l.slug === mine && l.videos.length)) setLang(mine);
+  }, [languages]);
+
   const all = languages.flatMap((l) => l.videos.map((v) => ({ v, l })));
   const shown = all.filter(({ v, l }) => (lang === "semua" || l.slug === lang) && (kind === "semua" || v.kind === kind));
 
   return (
     <div>
       <div className="stack">
-        <div className="chips" role="group" aria-label="Saring menurut bahasa">
+        <div className="chips chips-scroll" role="group" aria-label="Saring menurut bahasa">
           <button type="button" className="chip" aria-pressed={lang === "semua"} onClick={() => setLang("semua")}>
             Semua bahasa
           </button>
