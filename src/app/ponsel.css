@@ -207,16 +207,17 @@ html[data-sheet] .tuu-dock {
   }
 }
 
+/* ---------- Beranda ---------- */
+/* Sudah punya rencana belajar: beranda cukup rencana itu, dashboard, dan pilihan bahasa.
+   Sapaan promosi dan cuplikan fitur (fitur, ujian, kamus, video) tetap ada untuk yang belum
+   punya rencana; fiturnya sendiri tetap di navigasi samping, bilah bawah, dan lembar "Lainnya". */
+body:has(.foryou) .home-hero,
+body:has(.foryou) .home-extra {
+  display: none;
+}
+
 /* ---------- Beranda ponsel ---------- */
 @media (max-width: 859px) {
-  /* Sudah punya rencana belajar: beranda cukup rencana itu dan pilihan bahasa.
-     Sapaan promosi dan cuplikan fitur tetap ada untuk yang belum punya rencana;
-     fiturnya sendiri tetap di bilah bawah dan lembar "Lainnya". */
-  body:has(.foryou) .home-hero,
-  body:has(.foryou) .home-extra {
-    display: none;
-  }
-
   .foryou {
     padding-top: 12px;
   }

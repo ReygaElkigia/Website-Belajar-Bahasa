@@ -4,6 +4,7 @@ import Link from "@/components/Link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { BookOpen, CalendarCheck, ChevronRight, GraduationCap, Sparkles } from "lucide-react";
 import { Flag } from "@/components/Flag";
+import { FoldPanel } from "@/components/FoldPanel";
 import { BADGES } from "@/data/gamify";
 import { unitsFor } from "@/data/curriculum";
 import { MAX_SHIELDS, PASS, learnedCount, streak, today, type ProgressState } from "@/lib/progress";
@@ -112,12 +113,21 @@ export function StatsPanel({ p, langs, exams }: { p: ProgressState; langs: StatL
     tabRefs.current[k]?.focus();
   };
 
+  // Ringkasan satu baris untuk kepala panel saat terlipat.
+  const lessons = langs.reduce((n, l) => n + Object.keys(p.path[l.slug] ?? {}).length, 0);
+  const examScores = Object.values(p.exams).flatMap((e) => Object.values(e));
+  const dailyDays = langs.reduce((n, l) => n + (daily[l.slug]?.doneDates.length ?? 0), 0);
+  const summary = [
+    `${num(lessons)} pelajaran`,
+    examScores.length ? `ujian rata-rata ${avg(examScores)}%` : null,
+    `${num(dailyDays)} hari tugas harian`,
+    `${num(p.xp)} XP`,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+
   return (
-    <div className="dash-panel dash-stats" aria-labelledby="stats-title">
-      <div className="dash-panel-head">
-        <strong id="stats-title">Statistik rinci</strong>
-        <span className="small muted">{tab === "lainnya" ? "Semua bahasa" : one ? one.name : `${langs.length} bahasa`}</span>
-      </div>
+    <FoldPanel id="statistik" title="Statistik rinci" summary={summary} className="dash-stats">
 
       <div className="stats-tabs" role="tablist" aria-label="Jenis statistik">
         {TABS.map((t, i) => (
@@ -161,7 +171,7 @@ export function StatsPanel({ p, langs, exams }: { p: ProgressState; langs: StatL
         {tab === "harian" && <Daily store={daily} L={L} showRows={!one} />}
         {tab === "lainnya" && <Other p={p} extra={extra} gameSlug={langs[0]?.slug} />}
       </div>
-    </div>
+    </FoldPanel>
   );
 }
 
