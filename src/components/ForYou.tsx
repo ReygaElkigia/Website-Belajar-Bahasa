@@ -24,7 +24,8 @@ import { useProfile } from "@/lib/profile";
 import { useAccount } from "@/lib/account";
 import { PASS, today, useProgress } from "@/lib/progress";
 import { unitsFor } from "@/data/curriculum";
-import { lessonDefs } from "@/lib/lessons";
+import { pathDefs } from "@/lib/lessons";
+import { trackOf } from "@/lib/trackMode";
 import { levelById, skillById, whyById, type Skill, type Why } from "@/data/onboarding";
 
 export interface ForYouLang {
@@ -106,7 +107,8 @@ export function ForYou({ languages, examNames }: { languages: ForYouLang[]; exam
 
   const units = unitsFor(l.slug);
   const results = p.path[l.slug] ?? {};
-  const flat = units.flatMap((u, ui) => lessonDefs(u.id).map((d) => ({ u, ui, d })));
+  // Pelajaran menurut jalur yang dipilih di halaman Jalur (Akademik atau Cepat bicara).
+  const flat = units.flatMap((u, ui) => pathDefs(u.id, trackOf(l.slug)).map((d) => ({ u, ui, d })));
   const placed = p.placed?.[l.slug];
   const startIdx = Math.max(0, placed ? flat.findIndex((f) => f.u.id === placed) : 0);
   // Lanjutkan dari pelajaran terjauh yang sudah dikerjakan, seperti Jalur: pelajaran yang terlewat (mis. Pengantar unit lama) tidak menarik mundur.

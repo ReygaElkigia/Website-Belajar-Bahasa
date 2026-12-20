@@ -4,7 +4,8 @@
  * (khusus Jepang) di sela-selanya. Dipakai peta Jalur dan tombol "Lanjutkan".
  */
 
-import { lessonDefs } from "@/lib/lessons";
+import { pathDefs } from "@/lib/lessons";
+import type { TrackMode } from "@/lib/trackMode";
 import type { TrackLessonLite, TrackLite } from "@/lib/pathTracks";
 import type { StageLite } from "@/lib/stageChoice";
 import type { PathNode } from "@/lib/progress";
@@ -78,9 +79,12 @@ export function buildPathSections<U extends UnitLike>(
   stage: StageLite | null | undefined,
   firstStage: boolean,
   extras: PathExtras = {},
+  mode: TrackMode = "akademik",
 ): PathSection<U>[] {
   const out: PathSection<U>[] = [];
-  const { huruf, intro } = extras;
+  // Jalur Cepat bicara: hanya pelajaran berbicara per unit, tanpa pengantar bahasa, huruf, dan kanji.
+  const talk = mode === "bicara";
+  const { huruf, intro } = talk ? {} : extras;
   if (firstStage && intro) {
     // Pertemuan pertama, seperti les: Ikana mengenalkan ciri bahasa ini sebelum huruf dan unit.
     const title = `Mengenal bahasa ${intro.name}`;
@@ -135,14 +139,14 @@ export function buildPathSections<U extends UnitLike>(
     });
   }
 
-  const kanji = stage ? extras.kanji?.[stage.id] : undefined;
+  const kanji = stage && !talk ? extras.kanji?.[stage.id] : undefined;
   const U = shown.length;
   shown.forEach(({ u, index: ui }, i) => {
     out.push({
       kind: "unit",
       u,
       ui,
-      lessons: lessonDefs(u.id).map((d) => ({
+      lessons: pathDefs(u.id, mode).map((d) => ({
         key: d.key,
         title: d.title,
         about: d.about,

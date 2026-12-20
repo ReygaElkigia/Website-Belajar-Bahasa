@@ -199,6 +199,36 @@ export function lessonDefs(unit: string): LessonDef[] {
   ];
 }
 
+/**
+ * Jalur Cepat bicara: pelajaran Ucapan siap pakai (n = 80, dan 81 bila frasa
+ * unit lebih dari 6), lalu Percakapan dan Bicara bebas yang sama dengan jalur
+ * Akademik. Tanpa huruf, kosakata lepas, tata bahasa, mengetik, atau bacaan.
+ */
+export const LESSON_TALK = 80;
+export const LESSON_TALK_2 = 81;
+
+export function talkDefs(unit: string): LessonDef[] {
+  const two = splitPhrases(unit);
+  return [
+    { n: LESSON_TALK, key: `${unit}:${LESSON_TALK}`, title: two ? "Ucapan siap pakai I" : "Ucapan siap pakai", about: "Dengarkan ucapan sehari-hari, pahami artinya, lalu tirukan.", icon: "chat" },
+    ...(two ? [{ n: LESSON_TALK_2, key: `${unit}:${LESSON_TALK_2}`, title: "Ucapan siap pakai II", about: "Ucapan berikutnya, plus ulangan.", icon: "chat" as const }] : []),
+    ...(SPEAKING_UNITS.has(unit)
+      ? [{ n: LESSON_DIALOG, key: `${unit}:${LESSON_DIALOG}`, title: "Percakapan", about: "Dengarkan dialog, pilih balasan, lalu bermain peran dan bicara.", icon: "talk" as const }]
+      : []),
+    ...(FREE_UNITS.has(unit)
+      ? [{ n: LESSON_FREE, key: `${unit}:${LESSON_FREE}`, title: "Bicara bebas", about: "Jawab pertanyaan terbuka dengan kalimatmu sendiri.", icon: "free" as const }]
+      : []),
+  ];
+}
+
+/** Pelajaran satu unit menurut jalur yang dipilih. */
+export function pathDefs(unit: string, mode: "akademik" | "bicara"): LessonDef[] {
+  return mode === "bicara" ? talkDefs(unit) : lessonDefs(unit);
+}
+
+/** Semua pelajaran satu unit dari kedua jalur, untuk mencari pelajaran menurut nomornya. */
+export const anyDefs = (unit: string): LessonDef[] => [...lessonDefs(unit), ...talkDefs(unit).filter((d) => d.n === LESSON_TALK || d.n === LESSON_TALK_2)];
+
 /** Pelajaran kata baru ke-berapa (0, 1, 2, ...) untuk nomor pelajaran n; -1 bila bukan pelajaran kata. */
 export function wordLessonIndex(n: number) {
   return n === 1 || n === 2 ? n - 1 : n >= 5 && n < LESSON_PHRASES_2 ? n - 3 : -1;
@@ -1239,6 +1269,7 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   if (ui >= 0) return buildUseLesson(unit, ui, pool, locale);
 
   if (n === LESSON_DIALOG && unit.dialog) return buildDialogLesson(unit.dialog, canSpeak, locale);
+  if (n === LESSON_TALK || n === LESSON_TALK_2) return buildTalkLesson(unit, n, pool, canSpeak);
   if (n === LESSON_FREE && unit.free?.length) return unit.free.map((prompt) => ({ type: "free" as const, prompt }));
 
   if (n === 3 || n === LESSON_PHRASES_2) {
@@ -1279,6 +1310,26 @@ export function buildLesson(unit: UnitPack, n: number, allWords: Item[], locale:
   ex.push({ type: "meaning", item: ws[6] ?? ws[1], options: options(ws[6] ?? ws[1], pool) });
   if (ps[2]) ex.push({ type: "listen", item: ps[2], options: options(ps[2], phrasePool.length >= 4 ? phrasePool : pool) });
   ex.push({ type: "word", item: ws[7] ?? ws[2], options: options(ws[7] ?? ws[2], pool) });
+  return ex;
+}
+
+/**
+ * Ucapan siap pakai (jalur Cepat bicara): setiap ucapan didengar dan dipahami
+ * artinya, lalu ditirukan dengan mikrofon; ditutup dua soal dengar tanpa
+ * tulisan. Tanpa pengenal suara, menirukan diganti soal dengar.
+ */
+export function buildTalkLesson(unit: UnitPack, n: number, pool: Item[], canSpeak: boolean): Exercise[] {
+  const all = unit.phrases.length ? unit.phrases : unit.words.slice(0, 6);
+  const half = all.length > 6 ? Math.ceil(all.length / 2) : all.length;
+  const fresh = n === LESSON_TALK ? all.slice(0, half) : all.slice(half);
+  const review = n === LESSON_TALK_2 ? sample(all.slice(0, half), 2) : [];
+  const src = all.length >= 4 ? all : [...all, ...pool];
+  const ex: Exercise[] = [];
+  for (const p of fresh) {
+    ex.push({ type: "meaning", item: p, options: options(p, src) });
+    ex.push(canSpeak ? { type: "speak", item: p } : { type: "listen", item: p, options: options(p, src) });
+  }
+  for (const p of shuffle([...review, ...sample(fresh, 2)])) ex.push({ type: "listen", item: p, options: options(p, src) });
   return ex;
 }
 

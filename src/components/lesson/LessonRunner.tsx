@@ -7,7 +7,7 @@ import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
 import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
 import { Baca, NoteText } from "@/components/Term";
-import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, checkBuild, checkTyped, gapExercises, LESSON_INTRO, lessonDefs, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
+import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, anyDefs, checkBuild, checkTyped, gapExercises, LESSON_INTRO, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
 import { kanjiTrack, type Track } from "@/lib/pathTracks";
 import type { UnitDetail } from "@/lib/unitPacks";
 import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
@@ -249,7 +249,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
     ? { n: kenalN, key: `${KENAL}:${kenalN}`, title: kenalN === 2 ? `Cara membaca bahasa ${lang.name}` : `Mengenal bahasa ${lang.name}`, about: "", icon: "teach" }
     : tLesson
       ? { n: tLesson.n, key: tLesson.key, title: tLesson.title, about: tLesson.about, icon: "book" }
-      : (lessonDefs(unit.id).find((d) => d.n === n) ?? lessonDefs(unit.id)[0]);
+      : (anyDefs(unit.id).find((d) => d.n === n) ?? anyDefs(unit.id)[0]);
   const fromPath = params.get("dari") === "jalur";
   // Penjelasan Ikana sebelum soal: Mengenal bahasa, dasar huruf, Pengantar unit, atau topik tata bahasa yang dibuka dari Jalur.
   const teach = useMemo<TeachSlide[] | null>(() => {

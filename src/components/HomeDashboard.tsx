@@ -9,7 +9,8 @@ import { useProfile } from "@/lib/profile";
 import { MAX_SHIELDS, PASS, learnedCount, streak, today, useProgress, type ProgressState } from "@/lib/progress";
 import { levelInfo } from "@/data/gamify";
 import { unitsFor } from "@/data/curriculum";
-import { lessonDefs } from "@/lib/lessons";
+import { pathDefs } from "@/lib/lessons";
+import { trackOf } from "@/lib/trackMode";
 import { SkillPanel } from "@/components/SkillPanel";
 
 export interface DashLang {
@@ -28,7 +29,8 @@ function dueCount(p: ProgressState, lang: string, now: number) {
 function langSummary(p: ProgressState, l: DashLang, now: number) {
   const units = unitsFor(l.slug);
   const results = p.path[l.slug] ?? {};
-  const flat = units.flatMap((u, ui) => lessonDefs(u.id).map((d) => ({ u, ui, d })));
+  // Pelajaran menurut jalur yang dipilih di halaman Jalur (Akademik atau Cepat bicara).
+  const flat = units.flatMap((u, ui) => pathDefs(u.id, trackOf(l.slug)).map((d) => ({ u, ui, d })));
   const lessonsDone = flat.filter((f) => results[f.d.key]).length;
   const furthest = flat.reduce((m, f, k) => (results[f.d.key] ? k : m), -1);
   const next = flat.find((f, k) => k > furthest && !results[f.d.key]) ?? flat.find((f) => !results[f.d.key]);
