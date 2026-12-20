@@ -372,6 +372,35 @@ li[data-state="bad"] .daily-item-no {
   overflow-wrap: anywhere;
 }
 
+/* Selama mencoba, tulisan kalimat disembunyikan: hanya garis abu-abu seukuran jumlah kata. */
+.daily-target[data-hidden] {
+  border-style: dashed;
+}
+
+.daily-hidden-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px 0 2px;
+}
+
+.daily-hidden-line i {
+  display: block;
+  width: 44px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--sheet-2);
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+
+.daily-hidden-line i:nth-child(3n + 2) {
+  width: 64px;
+}
+
+.daily-hidden-line i:nth-child(3n) {
+  width: 30px;
+}
+
 .daily-meaning {
   color: var(--ink-2);
   font-size: 15px;
