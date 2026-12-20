@@ -1,0 +1,336 @@
+/* Statistik rinci di dashboard beranda (components/StatsPanel.tsx). */
+
+.dash-stats {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.dash-stats .dash-panel-head {
+  margin-bottom: 0;
+}
+
+.stats-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--sheet-2);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.stats-tab {
+  display: inline-flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.stats-tab:hover {
+  color: var(--ink);
+}
+
+.stats-tab[aria-selected="true"] {
+  background: var(--sheet);
+  color: var(--pen);
+  box-shadow: 0 1px 0 var(--rule), 0 4px 10px -6px rgb(0 0 0 / 0.25);
+}
+
+.stats-tab:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: -3px;
+}
+
+.stats-langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.stats-langs .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+}
+
+.stats-body {
+  display: grid;
+  gap: 10px;
+}
+
+.stats-h {
+  margin: 6px 0 0;
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stat {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--sheet);
+}
+
+.stat-label {
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-sub {
+  color: var(--ink-2);
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+
+.stat[data-tone="bad"] {
+  border-color: color-mix(in srgb, var(--margin) 40%, var(--rule));
+  background: var(--bad-wash);
+}
+
+.stat[data-tone="bad"] .stat-sub {
+  color: #a3192c;
+}
+
+.stat[data-tone="ok"] {
+  border-color: color-mix(in srgb, var(--ok) 40%, var(--rule));
+  background: var(--ok-wash);
+}
+
+.stat[data-tone="ok"] .stat-sub {
+  color: var(--ok);
+}
+
+.stat-empty {
+  margin: 4px 0;
+}
+
+.stat-bar {
+  height: 6px;
+}
+
+/* Tabel per bahasa */
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-table th,
+.stats-table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--rule);
+  text-align: right;
+}
+
+.stats-table thead th {
+  color: var(--ink-2);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.stats-table th:first-child {
+  text-align: left;
+}
+
+.stats-table tbody tr:last-child th,
+.stats-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.stats-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+}
+
+/* Baris per ujian / per bahasa */
+.stats-rows {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stats-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 8px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.stats-row:hover {
+  border-color: var(--stroke, var(--pen));
+}
+
+.stats-row > svg {
+  flex: none;
+  color: var(--ink-2);
+}
+
+.stats-row-body {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  min-width: 0;
+}
+
+.stats-row-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+}
+
+.stats-row-num {
+  display: grid;
+  flex: none;
+  justify-items: end;
+  font-size: 17px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Grafik XP 7 hari: satu seri, satu warna, garis target. */
+.stats-week {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  height: 150px;
+  padding: 18px 0 22px;
+}
+
+.stats-week-goal {
+  position: absolute;
+  right: 0;
+  left: 0;
+  border-top: 1px dashed var(--rule-strong, var(--rule));
+  pointer-events: none;
+}
+
+.stats-week-goal span {
+  position: absolute;
+  top: -16px;
+  right: 0;
+  color: var(--ink-2);
+  font-size: 11px;
+}
+
+.stats-week-col {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  height: 100%;
+}
+
+.stats-week-bar {
+  position: absolute;
+  bottom: 0;
+  display: block;
+  width: min(100%, 34px);
+  min-height: 2px;
+  border-radius: 4px 4px 0 0;
+  background: color-mix(in srgb, var(--pen) 55%, var(--sheet));
+}
+
+.stats-week-bar[data-met] {
+  background: var(--pen);
+}
+
+.stats-week-col:hover .stats-week-bar {
+  outline: 2px solid var(--sheet);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--pen) 25%, transparent);
+}
+
+.stats-week-val {
+  position: absolute;
+  color: var(--ink-2);
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-week-day {
+  position: absolute;
+  bottom: -20px;
+  color: var(--ink-2);
+  font-size: 12px;
+}
+
+.stats-week-col[data-today] .stats-week-day {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+@media (max-width: 520px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stat-value {
+    font-size: 19px;
+  }
+
+  .stats-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-tab {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+
+  .stats-table {
+    font-size: 13px;
+  }
+
+  .stats-table th,
+  .stats-table td {
+    padding: 7px 4px;
+  }
+}

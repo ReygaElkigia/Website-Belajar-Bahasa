@@ -80,7 +80,9 @@ export default function Home() {
         }))}
         examNames={Object.fromEntries(exams.map((e) => [e.id, e.name]))}
       />
-      <HomeDashboard languages={languages.map((l) => ({ slug: l.slug, name: l.name, menulis: !!writingPracticeFor(l.slug), daily: dailyThemes(l) }))} />
+      <HomeDashboard languages={languages.map((l) => ({ slug: l.slug, name: l.name, menulis: !!writingPracticeFor(l.slug), daily: dailyThemes(l) }))}
+        exams={exams.map((e) => ({ id: e.id, name: e.name, lang: e.lang, level: e.level, parts: e.parts.length }))}
+      />
       <HeroGreeting
         items={greetings}
         totalUnits={totalUnits}

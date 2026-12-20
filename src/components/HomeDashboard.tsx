@@ -13,6 +13,7 @@ import { pathDefs } from "@/lib/lessons";
 import { trackOf } from "@/lib/trackMode";
 import { SkillPanel } from "@/components/SkillPanel";
 import { DailyCard } from "@/components/daily/DailyCard";
+import { StatsPanel, type StatExam } from "@/components/StatsPanel";
 
 export interface DashLang {
   slug: string;
@@ -60,7 +61,7 @@ function langSummary(p: ProgressState, l: DashLang, now: number) {
 }
 
 /** Dashboard progres di beranda: angka hari ini, kemajuan tiap bahasa, dan profil keterampilan. */
-export function HomeDashboard({ languages }: { languages: DashLang[] }) {
+export function HomeDashboard({ languages, exams = [] }: { languages: DashLang[]; exams?: StatExam[] }) {
   const p = useProgress();
   const acct = useAccount();
   const profile = useProfile();
@@ -212,6 +213,8 @@ export function HomeDashboard({ languages }: { languages: DashLang[] }) {
             )}
           </div>
         </div>
+
+        <StatsPanel p={p} langs={langs} exams={exams} />
 
         <SkillPanel p={p} langs={langs} main={main} />
       </div>
