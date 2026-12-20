@@ -70,6 +70,7 @@
 
 .daily-home-body {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   flex: 1;
   gap: 6px;
   min-width: 0;
@@ -553,5 +554,222 @@ li[data-state="bad"] .daily-item-no {
 
   .daily-dots i {
     width: 18px;
+  }
+}
+
+/* ---------- Lonceng notifikasi di header ---------- */
+.daily-bell-wrap {
+  position: relative;
+}
+
+.daily-bell {
+  position: relative;
+  overflow: visible;
+}
+
+.daily-bell[data-urgent] {
+  border-color: color-mix(in srgb, var(--margin) 35%, transparent);
+  border-radius: 999px;
+  background: var(--bad-wash);
+  color: var(--margin);
+}
+
+.daily-bell[data-urgent] svg {
+  transform-origin: 50% 8%;
+  animation: daily-bell-ring 3.2s ease-in-out infinite;
+}
+
+/* Kurang dari tiga jam sebelum hari berganti: bergoyang lebih sering. */
+.daily-bell[data-late] svg {
+  animation-duration: 1.6s;
+}
+
+.daily-bell-badge {
+  position: absolute;
+  top: -5px;
+  right: -7px;
+  display: grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 4px;
+  border: 2px solid var(--sheet);
+  border-radius: 999px;
+  background: var(--margin);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.daily-bell-badge::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--margin) 60%, transparent);
+  animation: daily-bell-pulse 1.6s ease-out infinite;
+}
+
+.daily-bell-ok {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--sheet);
+  border-radius: 50%;
+  background: var(--ok);
+  color: #fff;
+}
+
+@keyframes daily-bell-ring {
+  0%,
+  62%,
+  100% {
+    transform: rotate(0);
+  }
+  66% {
+    transform: rotate(16deg);
+  }
+  72% {
+    transform: rotate(-14deg);
+  }
+  78% {
+    transform: rotate(10deg);
+  }
+  84% {
+    transform: rotate(-6deg);
+  }
+  90% {
+    transform: rotate(2deg);
+  }
+}
+
+@keyframes daily-bell-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--margin) 60%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 9px transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-bell[data-urgent] svg,
+  .daily-bell-badge::after {
+    animation: none;
+  }
+}
+
+.daily-bell-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: -60px;
+  z-index: 60;
+  display: grid;
+  gap: 12px;
+  width: min(320px, calc(100vw - 24px));
+  padding: 14px;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.16);
+}
+
+.daily-bell-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--bad-wash);
+  color: var(--ink);
+}
+
+.daily-bell-alert > span:last-child {
+  display: grid;
+  gap: 2px;
+}
+
+.daily-bell-alert strong {
+  color: #a3192c;
+}
+
+.daily-bell-alert[data-ok] {
+  background: var(--ok-wash);
+}
+
+.daily-bell-alert[data-ok] strong {
+  color: var(--ok);
+}
+
+.daily-bell-alert-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--margin);
+  color: #fff;
+}
+
+.daily-bell-alert[data-ok] .daily-bell-alert-icon {
+  background: var(--ok);
+}
+
+.daily-bell-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.daily-bell-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 6px 10px;
+  border: 2px solid var(--rule);
+  border-radius: 12px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.daily-bell-row:hover {
+  border-color: var(--stroke, var(--pen));
+}
+
+.daily-bell-row[data-done] {
+  color: var(--ok);
+}
+
+.daily-bell-row-body {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  color: var(--ink);
+}
+
+.daily-bell-go {
+  justify-self: stretch;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  /* Kepala situs rapat di HP: beri ruang untuk tanda angka. */
+  .daily-bell-wrap {
+    margin-inline-end: 6px;
+  }
+
+  .daily-bell-menu {
+    position: fixed;
+    top: 64px;
+    right: 12px;
+    left: 12px;
+    width: auto;
   }
 }

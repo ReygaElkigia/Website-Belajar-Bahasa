@@ -10,6 +10,7 @@ import { SoundControls, SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
 import { LangPill } from "./LangPill";
 import { AccountButton } from "./account/AccountButton";
+import { DailyBell } from "./daily/DailyBell";
 import { isBare, MORE_PATHS, navItems } from "./AppShell";
 import { isPremium, useAccount } from "@/lib/account";
 import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
@@ -31,6 +32,7 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
         </Link>
         <div className="header-end">
           <LangPill langs={langs} />
+          <DailyBell langs={langs} />
           <GameHud />
           <SoundMenu />
           <ThemeToggle />
