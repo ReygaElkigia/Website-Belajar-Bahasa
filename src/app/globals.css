@@ -2559,3 +2559,66 @@ body {
 .dict-topic > p {
   padding: 0 14px 14px;
 }
+
+/* Halaman bahasa: daftar unit per tingkat, tiap tingkat terlipat (components/UnitList.tsx). */
+.unit-levels {
+  display: grid;
+  gap: 10px;
+}
+
+.unit-level {
+  border: 2px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+}
+
+.unit-level[open] {
+  border-color: var(--stroke);
+}
+
+.unit-level > summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 10px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.unit-level > summary::-webkit-details-marker {
+  display: none;
+}
+
+.unit-level > summary:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+  border-radius: var(--r-2);
+}
+
+.unit-level-text {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+}
+
+.unit-level-text .tiny {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unit-level-chev {
+  flex: none;
+  color: var(--pen);
+  transition: transform 160ms ease;
+}
+
+.unit-level[open] .unit-level-chev {
+  transform: rotate(180deg);
+}
+
+.unit-level > .units {
+  padding: 0 8px 8px;
+}

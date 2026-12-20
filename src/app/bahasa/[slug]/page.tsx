@@ -88,25 +88,8 @@ export default async function LanguagePage({
                   firstUnit={units[0].id}
                   units={units.map((u) => u.id)}
                 />
-                <Link className="btn" href={`/bahasa/${l.slug}/huruf/`}>
-                  {l.alphabet.title}
-                </Link>
-                {media && (
-                  <Link className="btn" href={`/bahasa/${l.slug}/tonton/`}>
-                    {media.label}
-                  </Link>
-                )}
-                <Link className="btn" href={`/bahasa/${l.slug}/bacaan/`}>
-                  Bacaan A2–C2
-                </Link>
                 <Link className="btn btn-quiet" href={`/bahasa/${l.slug}/penempatan/`}>
                   Tes penempatan
-                </Link>
-                <Link
-                  className="btn btn-quiet"
-                  href={`/latihan/?bahasa=${l.slug}`}
-                >
-                  Kartu hafalan
                 </Link>
               </div>
             </div>
@@ -141,10 +124,7 @@ export default async function LanguagePage({
           <div>
             <div className="section-head">
               <h2>{units.length} unit</h2>
-              <p className="muted">
-                Kerjakan urut dari atas. Tiap unit berisi sepuluh kata, beberapa
-                frasa, dan kuis di akhir.
-              </p>
+              <p className="muted">Kerjakan urut dari atas. Tiap unit berisi kata, frasa, dan kuis di akhir.</p>
             </div>
             <UnitList slug={l.slug} items={unitItems} />
           </div>
@@ -155,29 +135,20 @@ export default async function LanguagePage({
                 <p className="small muted">
                   Latihan dengan format seperti ujian aslinya.
                 </p>
-                <ul
-                  style={{
-                    listStyle: "none",
-                    margin: "12px 0 0",
-                    padding: 0,
-                    display: "grid",
-                    gap: 8,
-                  }}
-                >
-                  {examsForLang(l.slug).map((e) => (
-                    <li key={e.id}>
-                      <Link
-                        href={`/ujian/${e.id}/`}
-                        style={{ fontWeight: 600 }}
-                      >
+                <p className="row mt-3" style={{ gap: "6px 8px" }}>
+                  {examsForLang(l.slug)
+                    .slice(0, 6)
+                    .map((e) => (
+                      <Link key={e.id} className="chip" href={`/ujian/${e.id}/`}>
                         {e.name}
                       </Link>
-                      <span className="tiny muted" style={{ display: "block" }}>
-                        {e.level}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
+                    ))}
+                </p>
+                {examsForLang(l.slug).length > 6 && (
+                  <Link className="btn btn-sm mt-3" href={`/ujian/#ujian-${l.slug}`}>
+                    Semua {examsForLang(l.slug).length} ujian
+                  </Link>
+                )}
               </div>
             )}
             {media && (
@@ -203,22 +174,16 @@ export default async function LanguagePage({
                   Cerita pendek bersuara dengan terjemahan per kalimat dan soal
                   pemahaman.
                 </p>
-                <div className="reading-index" style={{ marginTop: 12 }}>
+                <p className="row mt-3" style={{ gap: "6px 8px" }}>
                   {[...new Set(readings.map((r) => r.level))].map((lv) => (
-                    <div key={lv} className="reading-index-row">
-                      <span className="level-chip">{lv}</span>
-                      <span className="reading-index-links">
-                        {readings
-                          .filter((r) => r.level === lv)
-                          .map((r) => (
-                            <Link key={r.id} href={`/bahasa/${l.slug}/bacaan/#${r.id}`}>
-                              {r.title}
-                            </Link>
-                          ))}
-                      </span>
-                    </div>
+                    <span key={lv} className="level">
+                      {lv} · {readings.filter((r) => r.level === lv).length}
+                    </span>
                   ))}
-                </div>
+                </p>
+                <Link className="btn btn-sm mt-3" href={`/bahasa/${l.slug}/bacaan/`}>
+                  Buka {readings.length} bacaan
+                </Link>
               </div>
             )}
             <OfflineSave slug={l.slug} name={l.name} />
