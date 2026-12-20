@@ -17,9 +17,84 @@
   margin-bottom: 10px;
 }
 
-.daily-home-head > span:last-child {
+.daily-home-titles {
   display: grid;
-  gap: 1px;
+  gap: 2px;
+  min-width: 0;
+}
+
+.daily-home-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+/* Kartu di dashboard saat tugas belum selesai: merah, berdenyut pelan, lonceng bergoyang. */
+.daily-home[data-urgent] {
+  border-color: var(--margin);
+  background: linear-gradient(var(--bad-wash), var(--sheet) 64px);
+  animation: daily-home-glow 2.4s ease-in-out infinite;
+}
+
+.daily-home[data-late] {
+  animation-duration: 1.2s;
+}
+
+.daily-home[data-urgent] .daily-home-icon {
+  position: relative;
+  background: var(--margin);
+}
+
+.daily-home[data-urgent] .daily-home-icon svg {
+  transform-origin: 50% 8%;
+  animation: daily-bell-ring 3.2s ease-in-out infinite;
+}
+
+.daily-home[data-late] .daily-home-icon svg {
+  animation-duration: 1.6s;
+}
+
+.daily-home-flag {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--margin);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.daily-home-timer {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 5px;
+  color: #a3192c;
+}
+
+.daily-home-timer svg {
+  flex: none;
+  margin-top: 3px;
+}
+
+.daily-home[data-urgent] .daily-home-row:not([data-done]) .daily-home-cta {
+  background: var(--margin);
+}
+
+@keyframes daily-home-glow {
+  0%,
+  100% {
+    box-shadow: var(--hard-sm, none), 0 0 0 0 color-mix(in srgb, var(--margin) 0%, transparent);
+  }
+  50% {
+    box-shadow: var(--hard-sm, none), 0 0 0 5px color-mix(in srgb, var(--margin) 22%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-home[data-urgent],
+  .daily-home[data-urgent] .daily-home-icon svg {
+    animation: none;
+  }
 }
 
 .daily-home-icon {

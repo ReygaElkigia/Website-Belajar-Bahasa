@@ -6,18 +6,8 @@ import { AlarmClock, Bell, BellRing, Check, ChevronRight } from "lucide-react";
 import { Flag } from "@/components/Flag";
 import { useAccount } from "@/lib/account";
 import { useProfile } from "@/lib/profile";
-import { DAILY_TASKS, dailyToday, useDaily } from "@/lib/daily";
+import { DAILY_TASKS, dailyToday, untilMidnight, useDaily, useMinute } from "@/lib/daily";
 import type { LangMeta } from "@/lib/currentLang";
-
-/** Sisa waktu sampai tengah malam, mis. "5 jam 12 menit". */
-function untilMidnight(now: Date) {
-  const end = new Date(now);
-  end.setHours(24, 0, 0, 0);
-  const min = Math.max(1, Math.ceil((end.getTime() - now.getTime()) / 60_000));
-  const h = Math.floor(min / 60);
-  const m = min % 60;
-  return { text: h ? `${h} jam ${m} menit` : `${m} menit`, min };
-}
 
 /**
  * Lonceng di header: tanda merah berisi jumlah kalimat tugas harian yang belum dikerjakan,
@@ -29,14 +19,8 @@ export function DailyBell({ langs }: { langs: LangMeta[] }) {
   const profile = useProfile();
   const store = useDaily();
   const [open, setOpen] = useState(false);
-  const [now, setNow] = useState<Date | null>(null);
+  const now = useMinute();
   const wrap = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    setNow(new Date());
-    const t = window.setInterval(() => setNow(new Date()), 60_000);
-    return () => window.clearInterval(t);
-  }, []);
 
   useEffect(() => {
     if (!open) return;
