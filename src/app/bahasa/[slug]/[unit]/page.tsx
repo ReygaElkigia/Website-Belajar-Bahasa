@@ -89,9 +89,8 @@ export default async function UnitPage({ params }: { params: Params }) {
         <div className="wrap two-col">
           <div>
             <h2 style={{ marginBottom: 8 }}>Kosakata</h2>
-            <p className="small muted" style={{ marginBottom: 24 }}>
-              Ucapkan tiap kata keras-keras setelah mendengarnya. Kata yang diucapkan lebih gampang diingat daripada yang
-              cuma dibaca dalam hati.
+            <p className="small muted" style={{ marginBottom: 16 }}>
+              {vocab.length} kata. Dengarkan, lalu ucapkan keras-keras supaya lebih mudah diingat.
             </p>
             <BacaLegend slug={l.slug} className="mb-legend" />
             <NativePrefetch
@@ -122,8 +121,8 @@ export default async function UnitPage({ params }: { params: Params }) {
             <h2 className="mt-7" style={{ marginBottom: 8 }}>
               Frasa
             </h2>
-            <p className="small muted" style={{ marginBottom: 24 }}>
-              Tekan tombol dengar dua kali: sekali untuk mendengar, sekali lagi sambil menirukan.
+            <p className="small muted" style={{ marginBottom: 16 }}>
+              {phrases.length} frasa. Dengarkan sekali, lalu putar lagi sambil menirukan.
             </p>
             <ul className="vocab phrases">
               {phrases.map((p) => (
@@ -157,9 +156,15 @@ export default async function UnitPage({ params }: { params: Params }) {
           </div>
 
           <aside className="aside-sticky">
-            <div className="panel">
-              <h3>Unit bahasa {l.name}</h3>
-              <ol className="small" style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
+            {/* Daftar semua unit terlipat; unit sebelum/sesudah tetap ada di bawah. */}
+            <details className="panel unit-index">
+              <summary>
+                <h3>Unit bahasa {l.name}</h3>
+                <span className="small muted">
+                  Unit {idx + 1} dari {units.length}
+                </span>
+              </summary>
+              <ol className="small" style={{ margin: "12px 0 0", paddingLeft: 20, display: "grid", gap: 6 }}>
                 {units.map((x) => (
                   <li key={x.id}>
                     {x.id === u.id ? (
@@ -170,7 +175,7 @@ export default async function UnitPage({ params }: { params: Params }) {
                   </li>
                 ))}
               </ol>
-            </div>
+            </details>
             <div className="panel">
               <h3>Ulangi nanti</h3>
               <p className="small muted">Kata di unit ini masuk ke kartu hafalan, dan jadwal ulangnya diatur otomatis.</p>

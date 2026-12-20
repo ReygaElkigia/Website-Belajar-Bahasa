@@ -2622,3 +2622,68 @@ body {
 .unit-level > .units {
   padding: 0 8px 8px;
 }
+
+/* Halaman unit: daftar semua unit di panel samping, terlipat. */
+.unit-index > summary {
+  display: grid;
+  gap: 2px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.unit-index > summary::-webkit-details-marker {
+  display: none;
+}
+
+.unit-index > summary h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+}
+
+.unit-index > summary h3::after {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--pen);
+  border-bottom: 2px solid var(--pen);
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+}
+
+.unit-index[open] > summary h3::after {
+  transform: rotate(-135deg);
+}
+
+.unit-index > summary:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+/* HP: baris kosakata lebih padat. Arti, jenis kata, dan lencana penutur asli satu baris;
+   catatan tetap di baris sendiri. */
+@media (max-width: 759px) {
+  .vocab-row {
+    padding-block: 10px;
+    gap: 4px 12px;
+  }
+
+  .vocab-row .term-word {
+    font-size: 22px;
+  }
+
+  .vocab-meaning {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 8px;
+  }
+
+  .vocab-meaning > .term-note {
+    flex-basis: 100%;
+  }
+}
