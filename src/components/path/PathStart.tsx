@@ -56,13 +56,11 @@ export function PathStart({
             <span className="path-mode-icon" aria-hidden>
               {m.id === "bicara" ? <Mic size={20} /> : <GraduationCap size={20} />}
             </span>
-            <span className="path-mode-text">
-              <strong>{m.name}</strong>
-              <span className="tiny">{m.about}</span>
-            </span>
+            <strong>{m.name}</strong>
           </button>
         ))}
       </div>
+      <p className="tiny path-mode-about">{TRACK_MODES.find((m) => m.id === mode)?.about}</p>
       {next ? (
         <Link className="btn btn-primary btn-lg path-start-go" href={next.l.href}>
           <Play size={20} aria-hidden />

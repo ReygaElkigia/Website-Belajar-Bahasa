@@ -157,19 +157,31 @@
   font-size: 1rem;
 }
 
-/* Satu baris per tingkat: lencana tingkat di kiri, catatan kecil isi tingkat di sampingnya. */
+/* Deretan lencana tingkat. Isi tingkat yang dipilih ada di "Yang dipelajari di tingkat ini";
+   ringkasan tiap tingkat muncul sebagai tooltip. */
 .path-level-chips {
   display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px;
+}
+
+/* Enam sebaris bila kotak tingkatnya sendiri cukup lebar (kolom jalur bisa sempit karena panel samping). */
+.path-level {
+  container-type: inline-size;
+}
+
+@container (min-width: 620px) {
+  .path-level-chips {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
 }
 
 .path-level-chip {
   display: grid;
-  grid-template-columns: 82px minmax(0, 1fr);
+  grid-template-columns: 1fr;
   align-items: center;
-  gap: 10px;
-  min-height: 44px;
-  padding: 6px 10px 6px 6px;
+  min-height: 48px;
+  padding: 3px;
   border: 2px solid var(--rule);
   border-radius: 14px;
   background: var(--sheet);
@@ -200,12 +212,6 @@
   color: var(--ink-2);
 }
 
-.path-level-chip-note {
-  display: grid;
-  gap: 2px;
-  font-size: 0.82rem;
-}
-
 .path-level-chip:hover {
   border-color: var(--stroke);
 }
@@ -233,27 +239,11 @@
   margin: 0;
 }
 
-/* HP: tingkat jadi kisi lencana (tiga per baris) tanpa catatan, agar lingkaran
-   pelajaran pertama tidak terdorong dua layar ke bawah. Isi tingkat yang dipilih
-   tetap bisa dibuka lewat "Yang dipelajari". */
+/* HP: kisi lencana tiga per baris. */
 @media (max-width: 640px) {
   .path-level {
     gap: 8px;
     padding: 12px;
-  }
-
-  .path-level-chips {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .path-level-chip {
-    grid-template-columns: 1fr;
-    min-height: 48px;
-    padding: 3px;
-  }
-
-  .path-level-chip-note {
-    display: none;
   }
 
   .path-level-goal {
@@ -345,18 +335,10 @@
   display: none;
 }
 
+/* Rincian isi tingkat terlipat di semua ukuran layar; dibuka lewat "Yang dipelajari di tingkat ini". */
 @media (min-width: 860px) {
-  .path-level-cover-toggle {
-    display: none;
-  }
-
-  .path-level-cover-heading {
-    display: inline;
-  }
-
   /* Dua kolom hanya bila kotaknya sendiri cukup lebar (kolom jalur bisa sempit karena panel samping). */
-  .path-level-cover:not([data-open]) ul,
-  .path-level-cover ul {
+  .path-level-cover[data-open] ul {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
     column-gap: 18px;
@@ -792,4 +774,59 @@
 
 .path-grammar .path-story-icon {
   background: color-mix(in srgb, var(--pen) 22%, var(--sheet));
+}
+
+/* ---------- Bagian jalur yang sudah tuntas: dilipat jadi satu baris ---------- */
+.path-fold {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: 2px dashed var(--rule);
+  border-radius: 14px;
+  background: var(--sheet);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 14px;
+  text-align: start;
+  cursor: pointer;
+}
+
+.path-fold > svg {
+  flex: none;
+  color: var(--ok, #2f9e44);
+}
+
+.path-fold > span:first-of-type {
+  flex: 1;
+  min-width: 0;
+}
+
+.path-fold-act {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  color: var(--pen);
+  font-weight: 700;
+}
+
+.path-fold-act svg {
+  transition: transform 160ms ease;
+}
+
+.path-fold[aria-expanded="true"] .path-fold-act svg {
+  transform: rotate(180deg);
+}
+
+.path-fold:hover {
+  border-color: var(--stroke);
+}
+
+.path-fold:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
 }
