@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ChevronRight, ExternalLink, Globe, Search } from "lucide-react";
+import { ChevronDown, ChevronRight, ExternalLink, Globe, Search } from "lucide-react";
 import { tuu } from "@/lib/companion";
 // Hanya modul ringan: kosakata 12 bahasa diunduh terpisah (loadLexicon) saat dibutuhkan.
 import { concepts, phraseConcepts, unitById } from "@/data/curriculum";
@@ -242,26 +242,41 @@ export function Dictionary({ langs }: { langs: LangInfo[] }) {
   );
 }
 
+/** Daftar kata per topik. Tiap topik terlipat: kepalanya menampilkan jumlah kata dan beberapa contoh. */
 function Browse() {
   return (
     <div className="stack">
       <h2 style={{ fontSize: 22 }}>Jelajahi menurut topik</h2>
-      {Object.values(unitById).map((u) => (
-        <section key={u.id}>
-          <h3 className="small" style={{ fontWeight: 600, marginBottom: 8 }}>
-            {u.title}
-          </h3>
-          <p className="row" style={{ gap: "6px 8px" }}>
-            {concepts
-              .filter((c) => c.unit === u.id)
-              .map((c) => (
-                <Link key={c.id} href={`/kamus/${c.id}/`} className="chip">
-                  {c.word}
-                </Link>
-              ))}
-          </p>
-        </section>
-      ))}
+      <div className="dict-topics">
+        {Object.values(unitById).map((u) => {
+          const words = concepts.filter((c) => c.unit === u.id);
+          if (!words.length) return null;
+          return (
+            <details key={u.id} className="dict-topic">
+              <summary>
+                <span className="dict-topic-name">
+                  <strong>{u.title}</strong>
+                  <span className="tiny muted">
+                    {words.length} kata · {words
+                      .slice(0, 4)
+                      .map((c) => c.word)
+                      .join(", ")}
+                    …
+                  </span>
+                </span>
+                <ChevronDown size={18} className="dict-topic-chev" aria-hidden />
+              </summary>
+              <p className="row" style={{ gap: "6px 8px" }}>
+                {words.map((c) => (
+                  <Link key={c.id} href={`/kamus/${c.id}/`} className="chip">
+                    {c.word}
+                  </Link>
+                ))}
+              </p>
+            </details>
+          );
+        })}
+      </div>
     </div>
   );
 }
