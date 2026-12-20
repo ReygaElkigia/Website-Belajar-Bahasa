@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronRight, Mic, RotateCcw, Snail, SkipForward, Volume2, X } from "lucide-react";
-import { speak } from "@/lib/speech";
+import { speak, useVoiceStatus } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
 import { mainForm, norm, speechScore } from "@/lib/lessons";
 import { Baca } from "@/components/Term";
@@ -146,9 +146,9 @@ function Marked({ phrase, heard, tts, dir }: { phrase: DailyPhrase; heard: strin
 
 /* ---------- Kartu kalimat ---------- */
 
-function Sentence({ phrase, tts, dir, heard }: { phrase: DailyPhrase; tts: string; dir: "ltr" | "rtl"; heard?: string }) {
+function Sentence({ phrase, tts, dir, heard, hidden = false }: { phrase: DailyPhrase; tts: string; dir: "ltr" | "rtl"; heard?: string; hidden?: boolean }) {
   return (
-    <div className="daily-target">
+    <div className="daily-target" data-hidden={hidden || undefined}>
       <span className="daily-audio">
         <button type="button" className="ex-speak" onClick={() => speak(mainForm(phrase.word), tts)} aria-label="Dengarkan">
           <Volume2 size={22} strokeWidth={2} aria-hidden />
@@ -157,6 +157,19 @@ function Sentence({ phrase, tts, dir, heard }: { phrase: DailyPhrase; tts: strin
           <Snail size={18} strokeWidth={2} aria-hidden />
         </button>
       </span>
+      {hidden ? (
+        <span className="daily-target-text">
+          <span className="daily-hidden-line" aria-hidden>
+            {mainForm(phrase.word)
+              .split(/\s+/)
+              .slice(0, 8)
+              .map((_, i) => (
+                <i key={i} />
+              ))}
+          </span>
+          <span className="small muted">Tulisannya disembunyikan. Dengarkan baik-baik, lalu tirukan suaranya. Putar ulang sesering yang kamu mau.</span>
+        </span>
+      ) : (
       <span className="daily-target-text">
         {heard !== undefined ? (
           <Marked phrase={phrase} heard={heard} tts={tts} dir={dir} />
@@ -169,6 +182,7 @@ function Sentence({ phrase, tts, dir, heard }: { phrase: DailyPhrase; tts: strin
         {phrase.baca && <Baca text={phrase.baca} className="ex-baca" />}
         <span className="daily-meaning">“{phrase.meaning}”</span>
       </span>
+      )}
     </div>
   );
 }
@@ -186,6 +200,7 @@ function Task({
   tts,
   dir,
   canSpeak,
+  voice,
   onResult,
   onNext,
   nextLabel,
@@ -195,6 +210,8 @@ function Task({
   tts: string;
   dir: "ltr" | "rtl";
   canSpeak: boolean;
+  /** Perangkat bisa membacakan kalimat. Tanpa suara, tulisannya terpaksa ditampilkan sejak awal. */
+  voice: boolean;
   onResult: (r: DailyResult) => void;
   onNext: () => void;
   nextLabel: string;
@@ -242,9 +259,10 @@ function Task({
           ))}
         </span>
       </div>
-      <h2 className="daily-task-title">{over ? (passed ? "Bagus, ucapanmu benar!" : skipped ? "Dilewati" : "Belum tepat. Begini seharusnya:") : "Dengarkan, lalu ucapkan kalimat ini"}</h2>
+      <h2 className="daily-task-title">{over ? (passed ? "Bagus, ucapanmu benar!" : skipped ? "Dilewati" : "Belum tepat. Begini seharusnya:") : voice ? "Dengarkan, lalu tirukan suaranya" : "Ucapkan kalimat ini"}</h2>
 
-      <Sentence phrase={phrase} tts={tts} dir={dir} heard={failed && best ? best.text : undefined} />
+      <Sentence phrase={phrase} tts={tts} dir={dir} heard={failed && best ? best.text : undefined} hidden={voice && !over} />
+      {!voice && !over && <p className="daily-note small">Perangkat ini belum punya suara bahasa ini, jadi tulisannya ditampilkan. Tambahkan suaranya di pengaturan bahasa perangkat supaya bisa berlatih menirukan.</p>}
 
       {!over && (
         <>
@@ -367,6 +385,8 @@ export function DailyPractice({ slug, tts, dir, langName, phrases }: Props) {
   const tasks = dailyIndexes(st.day, phrases.length).map((i) => phrases[i]);
   const results = new Map(st.results.map((r) => [r.id, r]));
   const [current, setCurrent] = useState<string | null>(null);
+  const voiceStatus = useVoiceStatus(tts);
+  const voice = voiceStatus !== "missing" && voiceStatus !== "unsupported";
   const reviewRef = useRef<HTMLDivElement>(null);
   const taskRef = useRef<HTMLDivElement>(null);
   // Tiap ganti tugas, bawa kartunya ke atas layar.
@@ -414,6 +434,7 @@ export function DailyPractice({ slug, tts, dir, langName, phrases }: Props) {
             tts={tts}
             dir={dir}
             canSpeak={canSpeak}
+            voice={voice}
             onResult={(r) => recordDaily(slug, r)}
             nextLabel={nextOpen ? "Lanjut" : "Lihat hasil"}
             onNext={() => {
@@ -441,7 +462,7 @@ export function DailyPractice({ slug, tts, dir, langName, phrases }: Props) {
             <p className="small muted">
               {allDone
                 ? `${rightCount} dari ${DAILY_TASKS} kalimat benar. Lima kalimat baru menunggu besok.`
-                : `Ucapkan ${DAILY_TASKS} kalimat bahasa ${langName}. Tiap kalimat punya ${DAILY_TRIES} kesempatan. +${DAILY_XP} XP per kalimat benar, +${DAILY_BONUS} XP kalau kelimanya selesai.`}
+                : `Dengarkan ${DAILY_TASKS} kalimat bahasa ${langName}, lalu tirukan suaranya. Tulisannya baru muncul setelah kamu mencoba. Tiap kalimat punya ${DAILY_TRIES} kesempatan. +${DAILY_XP} XP per kalimat benar, +${DAILY_BONUS} XP kalau kelimanya selesai.`}
             </p>
           </div>
           {run > 0 && (
@@ -461,11 +482,15 @@ export function DailyPractice({ slug, tts, dir, langName, phrases }: Props) {
                     {r ? r.ok ? <Check size={16} /> : <X size={16} /> : i + 1}
                   </span>
                   <span className="daily-item-body">
-                    <span lang={tts} dir={dir} className="daily-item-word">
-                      {t.word}
-                    </span>
+                    {r ? (
+                      <span lang={tts} dir={dir} className="daily-item-word">
+                        {t.word}
+                      </span>
+                    ) : (
+                      <span className="daily-item-word">Kalimat {i + 1}</span>
+                    )}
                     <span className="tiny muted">
-                      {t.meaning}
+                      {r ? t.meaning : `${t.theme} · tulisannya muncul setelah dikerjakan`}
                       {r && ` · ${r.ok ? `benar di percobaan ke-${r.heard.length}` : r.skipped ? "dilewati" : "salah 3 kali"}`}
                     </span>
                   </span>

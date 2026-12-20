@@ -41,7 +41,7 @@ export default async function DailyPage({ params }: { params: Promise<{ slug: st
           </nav>
           <h1>Tugas harian</h1>
           <p className="lead">
-            Lima kalimat bahasa {l.name} setiap hari: dengarkan, lalu ucapkan. Mulai dari salam dan perkenalan, lalu naik tema demi tema.
+            Lima kalimat bahasa {l.name} setiap hari: dengarkan, lalu tirukan suaranya. Tulisannya baru muncul setelah kamu mencoba. Mulai dari salam dan perkenalan, lalu naik tema demi tema.
           </p>
           <VoiceNotice tts={l.tts} name={l.name} />
         </div>
