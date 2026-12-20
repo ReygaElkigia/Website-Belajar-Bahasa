@@ -2071,6 +2071,85 @@ body {
   font-size: 22px;
 }
 
+/* Daftar ujian: satu kelompok terlipat per bahasa. */
+.exam-langs {
+  display: grid;
+  gap: 10px;
+}
+
+.exam-lang {
+  scroll-margin-top: 84px;
+  border: 2px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--sheet);
+}
+
+.exam-lang[open] {
+  border-color: var(--stroke);
+}
+
+.exam-lang > summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 10px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.exam-lang > summary::-webkit-details-marker {
+  display: none;
+}
+
+.exam-lang > summary:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+  border-radius: var(--r-2);
+}
+
+.exam-lang-name {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+}
+
+.exam-lang-name strong {
+  font-size: 1.05rem;
+}
+
+.exam-lang-name .small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.exam-lang-chev {
+  flex: none;
+  color: var(--pen);
+  transition: transform 160ms ease;
+}
+
+.exam-lang[open] .exam-lang-chev {
+  transform: rotate(180deg);
+}
+
+.exam-lang > .exam-card-grid {
+  padding: 4px 14px 14px;
+}
+
+@media (max-width: 640px) {
+  .exam-lang .exam-card {
+    padding: 12px 14px;
+    gap: 4px;
+  }
+
+  .exam-lang .exam-card h3 {
+    font-size: 18px;
+  }
+}
+
 .format-table {
   width: 100%;
   border-collapse: collapse;
