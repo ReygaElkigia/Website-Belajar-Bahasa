@@ -32,6 +32,27 @@ export interface DailyLang {
   /** Tanggal-tanggal tugas harian tuntas. */
   doneDates: string[];
   mistakes: DailyMistake[];
+  /** Penghitung sepanjang masa untuk statistik (data lama belum punya). */
+  stats?: DailyStats;
+}
+
+export interface DailyStats {
+  /** Kalimat yang dicoba diucapkan (tidak termasuk yang dilewati tanpa mencoba). */
+  said: number;
+  right: number;
+  /** Benar di percobaan pertama. */
+  first: number;
+  /** Jumlah semua percobaan bicara. */
+  tries: number;
+  skipped: number;
+}
+
+const NO_STATS: DailyStats = { said: 0, right: 0, first: 0, tries: 0, skipped: 0 };
+
+/** Penghitung tugas harian satu bahasa; data lama dihitung kasar dari paket yang sudah tuntas. */
+export function dailyStats(s: DailyLang | undefined): DailyStats {
+  if (!s) return NO_STATS;
+  return s.stats ?? { ...NO_STATS, said: s.day * DAILY_TASKS + s.results.length };
 }
 
 type Store = Record<string, DailyLang>;
@@ -118,7 +139,16 @@ export function recordDaily(slug: string, result: DailyResult) {
   let mistakes = cur.mistakes.filter((m) => m.id !== result.id);
   if (!result.ok) mistakes = [...mistakes, { id: result.id, heard: result.heard, date: cur.date }].slice(-MAX_MISTAKES);
   const doneDates = finished && !cur.doneDates.includes(cur.date) ? [...cur.doneDates, cur.date].slice(-400) : cur.doneDates;
-  save({ ...all, [slug]: { ...cur, results, mistakes, doneDates } });
+  const old = dailyStats(cur);
+  const tried = result.heard.length > 0;
+  const stats: DailyStats = {
+    said: old.said + (tried ? 1 : 0),
+    right: old.right + (result.ok ? 1 : 0),
+    first: old.first + (result.ok && result.heard.length === 1 ? 1 : 0),
+    tries: old.tries + result.heard.length,
+    skipped: old.skipped + (result.skipped ? 1 : 0),
+  };
+  save({ ...all, [slug]: { ...cur, results, mistakes, doneDates, stats } });
   if (!result.skipped) noteSkill(slug, "bicara", result.ok);
   const xp = (result.ok ? DAILY_XP : 0) + (finished ? DAILY_BONUS : 0);
   if (xp) gainXp(xp, finished ? "Tugas harian tuntas" : "Tugas harian", slug);
@@ -166,4 +196,19 @@ export function useMinute(): Date | null {
     return () => window.clearInterval(t);
   }, []);
   return now;
+}
+
+/** Runtunan terpanjang dari daftar tanggal YYYY-MM-DD. */
+export function longestRun(dates: string[]): number {
+  const set = [...new Set(dates)].sort();
+  let best = 0;
+  let run = 0;
+  let prev = 0;
+  for (const d of set) {
+    const t = Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
+    run = prev && t - prev === 86_400_000 ? run + 1 : 1;
+    best = Math.max(best, run);
+    prev = t;
+  }
+  return best;
 }
