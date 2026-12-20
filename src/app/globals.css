@@ -2496,3 +2496,66 @@ body {
     color: #ffd98a;
   }
 }
+
+/* Kamus: daftar kata per topik, tiap topik terlipat. */
+.dict-topics {
+  display: grid;
+  gap: 8px;
+}
+
+.dict-topic {
+  border: 2px solid var(--rule);
+  border-radius: 14px;
+  background: var(--sheet);
+}
+
+.dict-topic[open] {
+  border-color: var(--stroke);
+}
+
+.dict-topic > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 8px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.dict-topic > summary::-webkit-details-marker {
+  display: none;
+}
+
+.dict-topic > summary:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+  border-radius: 14px;
+}
+
+.dict-topic-name {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+}
+
+.dict-topic-name .tiny {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dict-topic-chev {
+  flex: none;
+  color: var(--pen);
+  transition: transform 160ms ease;
+}
+
+.dict-topic[open] .dict-topic-chev {
+  transform: rotate(180deg);
+}
+
+.dict-topic > p {
+  padding: 0 14px 14px;
+}

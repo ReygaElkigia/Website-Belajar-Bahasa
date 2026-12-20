@@ -16,8 +16,7 @@ export default function DictionaryPage() {
         <div className="stack">
           <h1>Kamus</h1>
           <p className="lead">
-            {concepts.length} kata inti dan {phraseConcepts.length} frasa dalam {languages.length} bahasa. Ketik dalam bahasa
-            Indonesia, dalam aksara asli, atau dalam romanisasi.
+            {concepts.length} kata dan {phraseConcepts.length} frasa dalam {languages.length} bahasa. Cari dalam bahasa apa pun.
           </p>
         </div>
       </PageHero>

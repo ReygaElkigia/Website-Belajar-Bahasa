@@ -596,6 +596,17 @@
     position: static;
     max-width: 560px;
   }
+
+  /* Kamus: terjemahan online pindah ke bawah hasil agar kolom pencarian tidak terhimpit. */
+  body:has(.side-rail) .two-col {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-6);
+  }
+
+  body:has(.side-rail) .two-col > .aside-sticky {
+    position: static;
+    max-width: 560px;
+  }
 }
 
 /* Beranda: kolom tengah lebih sempit, jadi sapaan Ikana dan pilihan bahasa
