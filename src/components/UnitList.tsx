@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "@/components/Link";
-import { CircleCheck } from "lucide-react";
+import { useEffect, useState } from "react";
+import { ChevronDown, CircleCheck } from "lucide-react";
 import { PASS, useProgress } from "@/lib/progress";
 import { UnitIcon } from "@/components/UnitIcon";
 
@@ -13,12 +14,62 @@ export interface UnitSummary {
   count: number;
 }
 
+/**
+ * Daftar unit dikelompokkan per tingkat (A1, A2, ...), tiap tingkat terlipat. Tingkat pertama
+ * terbuka di HTML; setelah progres terbaca, tingkat unit yang sedang dikerjakan ikut dibuka.
+ */
 export function UnitList({ slug, items }: { slug: string; items: UnitSummary[] }) {
   const progress = useProgress();
   const scores = progress.done[slug] ?? {};
+  const levels = [...new Set(items.map((u) => u.level))];
+  const passed = (id: string) => scores[id] !== undefined && scores[id] >= PASS;
+  const currentLevel = items.find((u) => !passed(u.id))?.level;
+  const [open, setOpen] = useState<Set<string>>(() => new Set(levels.slice(0, 1)));
+  useEffect(() => {
+    if (currentLevel) setOpen((o) => (o.has(currentLevel) ? o : new Set([...o, currentLevel])));
+  }, [currentLevel]);
+  return (
+    <div className="unit-levels">
+      {levels.map((lv) => {
+        const list = items.filter((u) => u.level === lv);
+        const doneN = list.filter((u) => passed(u.id)).length;
+        return (
+          <details
+            key={lv}
+            className="unit-level"
+            open={open.has(lv)}
+            onToggle={(e) => {
+              const isOpen = (e.currentTarget as HTMLDetailsElement).open;
+              setOpen((o) => {
+                if (o.has(lv) === isOpen) return o;
+                const n = new Set(o);
+                if (isOpen) n.add(lv);
+                else n.delete(lv);
+                return n;
+              });
+            }}
+          >
+            <summary>
+              <span className="level-chip">{lv}</span>
+              <span className="unit-level-text">
+                <strong>{list.length} unit</strong>
+                <span className="tiny muted">{doneN ? `${doneN} selesai · ` : ""}{list.map((u) => u.title).slice(0, 3).join(" · ")}{list.length > 3 ? " …" : ""}</span>
+              </span>
+              <ChevronDown size={18} className="unit-level-chev" aria-hidden />
+            </summary>
+            <UnitRows slug={slug} items={list} all={items} scores={scores} />
+          </details>
+        );
+      })}
+    </div>
+  );
+}
+
+function UnitRows({ slug, items, all, scores }: { slug: string; items: UnitSummary[]; all: UnitSummary[]; scores: Record<string, number> }) {
   return (
     <ol className="units">
-      {items.map((u, n) => {
+      {items.map((u) => {
+        const n = all.indexOf(u);
         const score = scores[u.id];
         const done = score !== undefined && score >= PASS;
         return (
