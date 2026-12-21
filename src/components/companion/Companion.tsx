@@ -136,7 +136,11 @@ function contextFor(path: string, level: number, run: number): Ctx {
     if (c === "jalur") return { key: `jalur:${b}`, lines: L.ROUTE.jalur, vars, base: "wave", slug: b, speakHello: true };
     if (c === "pelajaran") return { key: `pelajaran:${b}`, lines: [], vars, base: "focus", slug: b, quiet: true };
     if (c === "ujian") return { key: `ujianlang:${b}`, lines: L.ROUTE.ujianIndex, vars, base: "idle", slug: b };
+    // Di Tanya jawab Ikana sudah ikut mengobrol di halaman, jadi pendamping diam.
+    if (c === "tanya-jawab") return { key: `tanya:${b}`, lines: [], vars, base: "focus", slug: b, quiet: true };
     const unit = unitById[c];
+    // Subhalaman lain (harian, kosakata, game, ...) bukan unit: jangan sapa dengan kalimat unit.
+    if (!unit) return { key: `${c}:${b}`, lines: [], vars, base: "idle", slug: b };
     return { key: `unit:${b}:${c}`, lines: L.ROUTE.unit, vars: { ...vars, unit: unit?.title.toLowerCase() ?? c }, base: "idle", slug: b };
   }
   if (a === "ujian") return b ? { key: `ujian:${b}`, lines: L.ROUTE.ujian, vars: {}, base: "focus", quiet: true } : { key: "ujian", lines: L.ROUTE.ujianIndex, vars: {}, base: "idle" };
