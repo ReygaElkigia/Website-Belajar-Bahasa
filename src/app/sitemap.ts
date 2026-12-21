@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("syarat/", 0.2),
     page("pengembalian-dana/", 0.2),
     page("tuu/", 0.3),
+    page("tanya-jawab/", 0.5),
     page("kredit/", 0.3),
     page("privasi/", 0.2),
   ];
