@@ -44,7 +44,7 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
 }
 
 /** Tujuan yang di ponsel pindah ke lembar "Lainnya" agar bilah bawah cukup enam tombol. */
-const IN_MORE = ["Huruf", "Mini game", "Progres"];
+const IN_MORE = ["Huruf", "Ngobrol", "Mini game", "Progres"];
 
 /**
  * Bilah bawah ponsel: Beranda, empat tujuan utama, dan "Lainnya". Huruf, Progres, video,

@@ -2430,7 +2430,8 @@ h3 {
   animation: tuu-bubble-in 220ms var(--ease);
 }
 
-.tuu-menu button {
+.tuu-menu button,
+.tuu-menu .tuu-menu-link {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -2446,8 +2447,51 @@ h3 {
 }
 
 .tuu-menu button:hover,
-.tuu-menu button:focus-visible {
+.tuu-menu button:focus-visible,
+.tuu-menu .tuu-menu-link:hover,
+.tuu-menu .tuu-menu-link:focus-visible {
   background: var(--pen-wash);
+}
+
+.tuu-menu .tuu-menu-link {
+  text-decoration: none;
+  color: var(--pen);
+}
+
+/* Label pintasan di bawah Ikana mengambang. */
+.tuu-chat {
+  position: absolute;
+  right: 0;
+  bottom: -10px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--pen);
+  color: var(--on-pen, #fff);
+  box-shadow: 2px 2px 0 var(--stroke);
+  font: 700 12px/1.2 var(--font-sans);
+  white-space: nowrap;
+  text-decoration: none;
+  pointer-events: auto;
+  transition: transform 160ms var(--ease);
+}
+
+.tuu-dock[data-side="left"] .tuu-chat {
+  right: auto;
+  left: 0;
+}
+
+.tuu-chat:hover {
+  transform: translateY(-1px);
+}
+
+.tuu-chat:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
 }
 
 /* Tab kecil saat Tuu disembunyikan */

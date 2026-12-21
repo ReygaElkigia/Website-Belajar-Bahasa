@@ -3,7 +3,7 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, ChartColumn, Ellipsis, Flame, Gamepad2, GraduationCap, Heart, House, Languages, Layers, Play, Route, Shield, UserRound, Zap } from "lucide-react";
+import { BookOpen, ChartColumn, Ellipsis, Flame, Gamepad2, GraduationCap, Heart, House, Languages, Layers, MessageCircle, Play, Route, Shield, UserRound, Zap } from "lucide-react";
 import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 import { heartsNow, MAX_HEARTS, PASS, streak, today, useProgress } from "@/lib/progress";
 import { isPremium, useAccount } from "@/lib/account";
@@ -32,6 +32,9 @@ function useLang(langs: LangMeta[]) {
 
 export const MORE_PATHS = ["/peringkat", "/video", "/tuu", "/kredit", "/kontak", "/syarat", "/privasi", "/pengembalian-dana"];
 
+/** Pintasan Tanya jawab dengan Ikana: langsung ke bahasa yang dipilih, atau ke pemilih bahasa. */
+export const chatHref = (slug: string | null | undefined) => (slug ? `/bahasa/${slug}/tanya-jawab/` : "/tanya-jawab/");
+
 /**
  * Menu utama mengikuti bahasa yang dipilih: Ujian, Latihan, dan Kamus hanya
  * menampilkan bahasa itu. Tanpa bahasa terpilih, menu membuka daftar semua bahasa.
@@ -41,12 +44,14 @@ export function navItems(path: string, slug: string | null) {
   const huruf = /^\/bahasa\/[^/]+\/(huruf|kanji)(\/|$)/.test(path);
   const ujian = /^\/bahasa\/[^/]+\/ujian(\/|$)/.test(path) || path.startsWith("/ujian");
   const game = /^\/bahasa\/[^/]+\/game(\/|$)/.test(path);
+  const chat = /^\/bahasa\/[^/]+\/tanya-jawab(\/|$)/.test(path) || path.startsWith("/tanya-jawab");
   const q = slug ? `?bahasa=${slug}` : "";
   return [
     { href: "/", label: "Beranda", icon: House, tone: "home", on: path === "/" },
-    { href: slug ? `/bahasa/${slug}/jalur/` : "/#bahasa", label: "Belajar", icon: Route, tone: "learn", on: inLang && !huruf && !ujian && !game },
+    { href: slug ? `/bahasa/${slug}/jalur/` : "/#bahasa", label: "Belajar", icon: Route, tone: "learn", on: inLang && !huruf && !ujian && !game && !chat },
     { href: slug ? `/bahasa/${slug}/huruf/` : "/#bahasa", label: "Huruf", icon: Languages, tone: "script", on: huruf },
     { href: `/latihan/${q}`, label: "Latihan", icon: Layers, tone: "practice", on: path.startsWith("/latihan") },
+    { href: chatHref(slug), label: "Ngobrol", title: "Ngobrol dengan Ikana", icon: MessageCircle, tone: "chat", on: chat },
     { href: slug ? `/bahasa/${slug}/ujian/` : "/ujian/", label: "Ujian", icon: GraduationCap, tone: "exam", on: ujian },
     { href: `/kamus/${q}`, label: "Kamus", icon: BookOpen, tone: "dict", on: path.startsWith("/kamus") },
     { href: slug ? `/bahasa/${slug}/game/` : "/#bahasa", label: "Mini game", short: "Game", icon: Gamepad2, tone: "game", on: game },
@@ -90,9 +95,9 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
         <span className="side-label">Tutur</span>
       </Link>
       <ul className="side-list">
-        {navItems(path, lang?.slug ?? null).map(({ href, label, icon: Icon, tone, on }) => (
+        {navItems(path, lang?.slug ?? null).map(({ href, label, title, icon: Icon, tone, on }) => (
           <li key={label}>
-            <Link href={href} className="side-item" data-tone={tone} aria-current={on ? "page" : undefined} title={label}>
+            <Link href={href} className="side-item" data-tone={tone} aria-current={on ? "page" : undefined} title={title ?? label}>
               <span className="side-ico" aria-hidden>
                 <Icon size={22} strokeWidth={2.25} />
               </span>

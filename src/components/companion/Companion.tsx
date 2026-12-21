@@ -3,7 +3,9 @@
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeftRight, EyeOff, Heart, Lightbulb, MoreHorizontal, Volume2, VolumeX, X } from "lucide-react";
+import { ArrowLeftRight, EyeOff, Heart, Lightbulb, MessageCircle, MoreHorizontal, Volume2, VolumeX, X } from "lucide-react";
+import { slugFromPath, useCurrentLang } from "@/lib/currentLang";
+import { chatHref } from "@/components/AppShell";
 import { onTuu, setTuuSettings, useTuuSettings, type Activity } from "@/lib/companion";
 import { onGameEvent, streak, today, useProgress, getProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
@@ -168,6 +170,7 @@ export function Companion() {
   const [msg, setMsg] = useState<Msg | null>(null);
   const [typed, setTyped] = useState(0);
   const [menu, setMenu] = useState(false);
+  const storedLang = useCurrentLang();
   const [dragPos, setDragPos] = useState<{ x: number; y: number } | null>(null);
   /** Layar sempit dan pengunjung masih di bagian atas halaman (pembuka dan tombol utama terlihat). */
   const [nearTop, setNearTop] = useState(false);
@@ -1027,6 +1030,9 @@ export function Companion() {
   }
 
   const text = msg ? msg.text.slice(0, typed) : "";
+  // Pintasan ngobrol: bahasa dari alamat halaman, atau pilihan terakhir.
+  const chatLang = [slugFromPath(pathname), storedLang].find((s) => !!s && !!L.LANG[s]) ?? null;
+  const onChat = /\/tanya-jawab(\/|$)/.test(pathname);
   const runAction = (a: Action) => {
     if (a.speak) {
       speak(a.speak.text, a.speak.tts);
@@ -1098,6 +1104,11 @@ export function Companion() {
 
       {menu && (
         <div className="tuu-menu" role="menu" aria-label="Menu Ikana">
+          {!onChat && (
+            <Link href={chatHref(chatLang)} role="menuitem" className="tuu-menu-link" onClick={() => setMenu(false)}>
+              <MessageCircle size={16} aria-hidden /> Ngobrol dengan Ikana
+            </Link>
+          )}
           <button
             type="button"
             role="menuitem"
@@ -1209,6 +1220,12 @@ export function Companion() {
         >
           <MoreHorizontal size={16} />
         </button>
+        {!onChat && !tucked && !dragPos && !menu && (
+          <Link href={chatHref(chatLang)} className="tuu-chat" aria-label="Ngobrol dengan Ikana">
+            <MessageCircle size={14} strokeWidth={2.25} aria-hidden />
+            <span>Ngobrol dengan Ikana</span>
+          </Link>
+        )}
       </div>
     </div>
   );

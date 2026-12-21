@@ -158,6 +158,9 @@
   .side-item[data-tone="dict"] {
     --tone: #d68a00;
   }
+  .side-item[data-tone="chat"] {
+    --tone: #c2410c;
+  }
   .side-item[data-tone="game"] {
     --tone: #0e9cb5;
   }
