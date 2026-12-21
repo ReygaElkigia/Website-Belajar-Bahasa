@@ -31,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   for (const l of languages) {
     const b = `bahasa/${l.slug}/`;
-    out.push(page(b, 0.9), page(`${b}jalur/`, 0.8), page(`${b}huruf/`, 0.7), page(`${b}tata-bahasa/`, 0.7), page(`${b}bacaan/`, 0.7), page(`${b}menulis/`, 0.6), page(`${b}kerja/`, 0.6), page(`${b}penempatan/`, 0.6), page(`${b}game/`, 0.6));
+    out.push(page(b, 0.9), page(`${b}jalur/`, 0.8), page(`${b}huruf/`, 0.7), page(`${b}tata-bahasa/`, 0.7), page(`${b}bacaan/`, 0.7), page(`${b}menulis/`, 0.6), page(`${b}kerja/`, 0.6), page(`${b}penempatan/`, 0.6), page(`${b}game/`, 0.6), page(`${b}tanya-jawab/`, 0.6));
     if (mediaFor(l.slug)) out.push(page(`${b}tonton/`, 0.6));
     if (["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"].includes(l.slug)) out.push(page(`${b}huruf/tulis/`, 0.6), page(`${b}huruf/buku/`, 0.6));
     const stages = stagesFor(l.slug);

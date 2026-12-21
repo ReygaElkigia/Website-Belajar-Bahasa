@@ -129,6 +129,13 @@ export default async function LanguagePage({
             <UnitList slug={l.slug} items={unitItems} />
           </div>
           <aside className="aside-sticky">
+            <div className="panel">
+              <h3>Tanya jawab dengan Ikana</h3>
+              <p className="small muted">Ngobrol bahasa {l.name}: Ikana bertanya, kamu menjawab bebas lewat suara atau ketikan.</p>
+              <Link className="btn btn-sm btn-primary mt-3" href={`/bahasa/${l.slug}/tanya-jawab/`}>
+                Mulai ngobrol
+              </Link>
+            </div>
             {examsForLang(l.slug).length > 0 && (
               <div className="panel">
                 <h3>Persiapan ujian resmi</h3>
