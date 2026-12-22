@@ -5,6 +5,7 @@ import { conceptById, languages, onlineLanguages } from "@/data";
 import { unitsInEveryLanguage } from "@/data/curriculum";
 import { HeroGreeting, type Greeting } from "@/components/HeroGreeting";
 import { LanguageIndex } from "@/components/LanguageIndex";
+import { LanguageGlobe } from "@/components/globe/LanguageGlobe";
 import { FeatureShowcase } from "@/components/FeatureShowcase";
 import { SpeakButton } from "@/components/Speak";
 import { TermView } from "@/components/Term";
@@ -106,6 +107,12 @@ export default function Home() {
               dari bahasa kita.
             </p>
           </div>
+          <LanguageGlobe
+            items={languageSummaries().map((s) => {
+              const l = languages.find((x) => x.slug === s.slug)!;
+              return { ...s, dir: l.dir, hello: l.vocab.halo.word, roman: l.vocab.halo.roman };
+            })}
+          />
           <LanguageIndex items={languageSummaries()} totalUnits={totalUnits} withFilter />
           <p className="small muted mt-6">
             Cari bahasa lain, misalnya Belanda, Turki, atau Vietnam? Sambil kurikulumnya kami tambah, kamus Tutur sudah bisa

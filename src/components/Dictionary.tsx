@@ -8,19 +8,10 @@ import { tuu } from "@/lib/companion";
 // Hanya modul ringan: kosakata 12 bahasa diunduh terpisah (loadLexicon) saat dibutuhkan.
 import { concepts, phraseConcepts, unitById } from "@/data/curriculum";
 import { onlineLanguages } from "@/data/onlineLanguages";
+import { fold } from "@/lib/fold";
 import { loadLexicon, type LangInfo, type Lexicon } from "@/lib/lexicon";
 import { SpeakButton } from "./Speak";
 import { Flag } from "@/components/Flag";
-
-/** Huruf kecil tanpa diakritik, agar "arigato" cocok dengan "arigatō". */
-export function fold(s: string) {
-  return s
-    .toLowerCase()
-    .normalize("NFKD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[ʿʾ'’]/g, "")
-    .trim();
-}
 
 interface Hit {
   type: "word" | "phrase";

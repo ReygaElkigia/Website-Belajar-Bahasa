@@ -16,6 +16,7 @@ import "./tingkat.css";
 import "./harian.css";
 import "./statistik.css";
 import "./obrolan.css";
+import "./interaktif.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -25,6 +26,7 @@ import { SoundDirector } from "@/components/sound/SoundDirector";
 import { LazyCompanion } from "@/components/companion/LazyCompanion";
 import { FxLayer } from "@/components/fx/FxLayer";
 import { WorldTransition } from "@/components/fx/WorldTransition";
+import { QuickSearchHost } from "@/components/search/QuickSearchHost";
 import { languages } from "@/data";
 import { PHOTO_ART } from "@/components/anime/ScenePhoto";
 import { SITE_URL, siteUrl } from "@/lib/site";
@@ -78,6 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteFooter />
         <SideRail langs={langMeta} />
         <TabBar langs={langMeta} />
+        <QuickSearchHost langs={langMeta} />
         <GameLayer />
         <LazyCompanion />
         <FxLayer />

@@ -14,6 +14,8 @@ import { LangPill } from "./LangPill";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundMenu } from "./sound/SoundMenu";
 import { LeaderboardMini } from "./Leaderboard";
+import { SearchButton } from "./search/QuickSearchHost";
+import { useGlide } from "@/lib/useGlide";
 
 /** Halaman yang tampil tanpa navigasi samping (halaman awal punya tata letaknya sendiri). */
 export const BARE = ["/mulai"];
@@ -65,6 +67,7 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
   const acct = useAccount();
   const [more, setMore] = useState(false);
   const box = useRef<HTMLLIElement>(null);
+  const list = useGlide<HTMLUListElement>(path);
 
   useEffect(() => setMore(false), [path]);
   useEffect(() => {
@@ -88,13 +91,17 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
 
   return (
     <nav className="side-nav" aria-label="Utama">
-      <Link href="/" className="brand side-brand" aria-label="Tutur, ke beranda">
-        <span className="side-brand-mark" aria-hidden>
-          T
-        </span>
-        <span className="side-label">Tutur</span>
-      </Link>
-      <ul className="side-list">
+      <div className="side-top">
+        <Link href="/" className="brand side-brand" aria-label="Tutur, ke beranda">
+          <span className="side-brand-mark" aria-hidden>
+            T
+          </span>
+          <span className="side-label">Tutur</span>
+        </Link>
+        <SearchButton />
+      </div>
+      <ul className="side-list" ref={list}>
+        <li className="glide" role="presentation" aria-hidden />
         {navItems(path, lang?.slug ?? null).map(({ href, label, title, icon: Icon, tone, on }) => (
           <li key={label}>
             <Link href={href} className="side-item" data-tone={tone} aria-current={on ? "page" : undefined} title={title ?? label}>
