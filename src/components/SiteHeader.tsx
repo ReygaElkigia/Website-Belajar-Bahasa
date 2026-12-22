@@ -4,7 +4,7 @@ import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { ChevronDown, Clapperboard, Crown, Ellipsis, Music, Sparkles, Trophy, X } from "lucide-react";
+import { ChevronDown, Clapperboard, Crown, Ellipsis, Music, Search, Sparkles, Trophy, X } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundControls, SoundMenu } from "./sound/SoundMenu";
 import { GameHud } from "./mascot/GameHud";
@@ -12,6 +12,8 @@ import { LangPill } from "./LangPill";
 import { AccountButton } from "./account/AccountButton";
 import { DailyBell } from "./daily/DailyBell";
 import { isBare, MORE_PATHS, navItems } from "./AppShell";
+import { openQuickSearch, SearchButton } from "./search/QuickSearchHost";
+import { useGlide } from "@/lib/useGlide";
 import { isPremium, useAccount } from "@/lib/account";
 import { slugFromPath, useCurrentLang, type LangMeta } from "@/lib/currentLang";
 
@@ -31,6 +33,7 @@ export function SiteHeader({ langs }: { langs: LangMeta[] }) {
           <span className="brand-dot" aria-hidden />
         </Link>
         <div className="header-end">
+          <SearchButton />
           <LangPill langs={langs} />
           <DailyBell langs={langs} />
           <GameHud />
@@ -57,6 +60,7 @@ export function TabBar({ langs }: { langs: LangMeta[] }) {
   const slug = valid(slugFromPath(path)) ?? valid(stored);
   const [more, setMore] = useState(false);
   const moreBtn = useRef<HTMLButtonElement>(null);
+  const bar = useGlide<HTMLElement>(path);
   useEffect(() => setMore(false), [path]);
   if (isBare(path)) return null;
 
@@ -71,7 +75,8 @@ export function TabBar({ langs }: { langs: LangMeta[] }) {
 
   return (
     <>
-      <nav className="tabbar" aria-label="Utama (seluler)">
+      <nav className="tabbar" aria-label="Utama (seluler)" ref={bar}>
+        <span className="glide" aria-hidden />
         {main.map(({ href, label, icon: Icon, on }) => (
           <Link key={label} href={href} aria-current={on ? "page" : undefined}>
             <Icon size={22} strokeWidth={1.75} aria-hidden />
@@ -130,6 +135,18 @@ function MoreSheet({ extra, onClose }: { extra: ReturnType<typeof navItems>; onC
             <X size={20} aria-hidden />
           </button>
         </div>
+
+        <button
+          type="button"
+          className="more-search"
+          onClick={() => {
+            onClose();
+            openQuickSearch();
+          }}
+        >
+          <Search size={20} aria-hidden />
+          Cari halaman, kata, atau ujian
+        </button>
 
         <nav className="more-tiles" aria-label="Halaman lain">
           {tiles.map(({ href, label, icon: Icon }) => (
