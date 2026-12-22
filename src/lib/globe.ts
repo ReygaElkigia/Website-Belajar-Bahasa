@@ -1,4 +1,4 @@
-import { INDONESIA, LAND, WATER } from "@/data/landShapes";
+import { INDONESIA, JAKARTA, LAND, WATER } from "@/data/landShapes";
 
 /** Titik satuan di permukaan bola. */
 export type Vec = [number, number, number];
@@ -30,6 +30,9 @@ export function slerp(a: Vec, b: Vec, t: number): Vec {
 export function distanceKm(a: [number, number], b: [number, number]) {
   return angle(toVec(a), toVec(b)) * 6371;
 }
+
+/** Jarak dari Jakarta, dibulatkan ke puluhan, siap tampil: "5.790". */
+export const kmFromJakarta = (at: [number, number]) => (Math.round(distanceKm(JAKARTA, at) / 10) * 10).toLocaleString("id-ID");
 
 /** Putaran bola: bujur dan lintang yang tepat menghadap pengguna. */
 export interface View {

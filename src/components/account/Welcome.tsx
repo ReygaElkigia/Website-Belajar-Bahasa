@@ -3,12 +3,18 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "@/components/Link";
-import { ArrowRight, Eye, EyeOff, LogOut, UserRound } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, Eye, EyeOff, LogOut, UserRound, Volume2 } from "lucide-react";
 import { MaoLive2D } from "@/components/mao/MaoLive2D";
 import { MaoHearts, useHearts } from "@/components/mao/MaoHearts";
 import { AngerMark } from "@/components/companion/MaoRage";
 import { maoSay } from "@/lib/maoVoice";
 import { FeatureSlides, type SiteStats } from "./FeatureSlides";
+import { Globe } from "@/components/globe/Globe";
+import type { GlobeLang } from "@/components/globe/LanguageGlobe";
+import { PLACES } from "@/data/landShapes";
+import { setCurrentLang } from "@/lib/currentLang";
+import { kmFromJakarta } from "@/lib/globe";
+import { useSay } from "@/lib/useSay";
 import { strokeDetector } from "@/lib/stroke";
 import { getProfile } from "@/lib/profile";
 import {
@@ -27,10 +33,10 @@ import {
 type Mood = "idle" | "happy" | "cheer" | "shy" | "think" | "surprised" | "angry" | "furious" | "petted" | "wave";
 
 const INTRO: { text: string; mood: Mood }[] = [
-  { text: "Halo! Aku Ikana, pemandu belajarmu di Tutur.", mood: "wave" },
-  { text: "Ada 12 bahasa dunia yang bisa kita pelajari bersama, dari A1 sampai C2.", mood: "happy" },
+  { text: "Halo! Aku Ikana. Ketuk satu bendera, nanti kamu dengar sapaannya.", mood: "wave" },
+  { text: "Bola dunianya bisa diputar, lho. Ada 12 bahasa yang bisa kita pelajari bersama.", mood: "happy" },
   { text: "Elus kepalaku pelan-pelan, deh. Tapi jangan dicolek, ya!", mood: "shy" },
-  { text: "Siap? Masuk dulu, lalu kita pilih bahasanya bersama!", mood: "cheer" },
+  { text: "Sudah ketemu bahasanya? Kita bisa mulai sekarang juga, tanpa daftar!", mood: "cheer" },
 ];
 
 const ANGRY = ["Hei! Jangan colek-colek!", "Hmph! Aku bukan tombol, tahu!", "Eh! Tangannya dijaga, ya!"];
@@ -39,12 +45,19 @@ const PETTED = ["Ehehe... kalau pelan begini, aku suka.", "Hmm~ tanganmu hangat.
 const PETLOVE = ["Aku senang sekali! Terus, terus~", "Hehe... kamu pasti jadi murid kesayanganku."];
 const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 
-/** Halaman awal: Ikana besar yang bisa diajak berinteraksi, dan pilihan masuk. */
-export function Welcome({ stats }: { stats: SiteStats }) {
+/**
+ * Halaman awal: Ikana dan bola dunia yang bisa dimainkan. Pengunjung memilih
+ * bahasa dari bendera dan bisa langsung mulai sebagai tamu, atau masuk dulu.
+ */
+export function Welcome({ stats, langs }: { stats: SiteStats; langs: GlobeLang[] }) {
   const router = useRouter();
   const s = useAccount();
   const [mood, setMood] = useState<Mood>("wave");
-  const [line, setLine] = useState(INTRO[0].text);
+  /** Ucapan Ikana; null berarti gelembungnya menampilkan sapaan bahasa terpilih. */
+  const [line, setLine] = useState<string | null>(INTRO[0].text);
+  const [slug, setSlug] = useState("jepang");
+  const [speaking, say] = useSay();
+  const picked = useRef(false);
   const [googleOpen, setGoogleOpen] = useState(false);
   const [name, setName] = useState("");
   const [leaving, setLeaving] = useState(false);
@@ -65,7 +78,10 @@ export function Welcome({ stats }: { stats: SiteStats }) {
     busyUntil.current = Date.now() + ms;
     setLine(text);
     setMood(m);
-    moodTimer.current = window.setTimeout(() => setMood("idle"), ms);
+    moodTimer.current = window.setTimeout(() => {
+      setMood("idle");
+      if (picked.current) setLine(null);
+    }, ms);
   }, []);
 
   // Perkenalan bergiliran selama tidak ada interaksi. Di ponsel balon tetap
@@ -74,7 +90,7 @@ export function Welcome({ stats }: { stats: SiteStats }) {
   useEffect(() => {
     const phone = window.matchMedia("(max-width: 860px)");
     const t = window.setInterval(() => {
-      if (Date.now() < busyUntil.current || leaving || phone.matches) return;
+      if (Date.now() < busyUntil.current || leaving || picked.current || phone.matches) return;
       intro.current = (intro.current + 1) % INTRO.length;
       const next = INTRO[intro.current];
       react(next.text, next.mood, 3000);
@@ -137,7 +153,32 @@ export function Welcome({ stats }: { stats: SiteStats }) {
     maoSay("yay");
     react(text, "cheer", 4000);
     // Pengguna yang belum menjawab pertanyaan perkenalan ditanya dulu.
-    window.setTimeout(() => router.push(getProfile() ? "/" : "/mulai/kenalan/"), 1300);
+    // Bahasa yang sudah dipilih di bola dunia tidak ditanyakan lagi.
+    window.setTimeout(() => router.push(getProfile() ? "/" : `/mulai/kenalan/${picked.current ? `?bahasa=${slug}` : ""}`), 1300);
+  };
+
+  const at = Math.max(0, langs.findIndex((l) => l.slug === slug));
+  const L = langs[at];
+
+  const choose = (l: GlobeLang) => {
+    if (leaving) return;
+    picked.current = true;
+    window.clearTimeout(moodTimer.current);
+    setSlug(l.slug);
+    setLine(null);
+    setMood("happy");
+    moodTimer.current = window.setTimeout(() => setMood("idle"), 2600);
+    say(l.hello, l.tts);
+  };
+  const step = (d: number) => choose(langs[(at + d + langs.length) % langs.length]);
+
+  /** Mulai bahasa yang terpilih; pengunjung baru langsung masuk sebagai tamu. */
+  const start = () => {
+    picked.current = true;
+    setCurrentLang(L.slug);
+    if (!s.account) signInGuest();
+    if (getProfile()) router.push(`/bahasa/${L.slug}/jalur/`);
+    else finish(`Yatta! Ayo belajar bahasa ${L.name} bersama.`);
   };
 
   const guest = () => {
@@ -155,36 +196,84 @@ export function Welcome({ stats }: { stats: SiteStats }) {
 
   return (
     <div className="welcome">
-      <div className="welcome-stage">
-        <p className="welcome-bubble" aria-live="polite">
-          <span className="welcome-bubble-name">Ikana</span>
-          {line}
-        </p>
-        <div
-          className="welcome-ikana"
-          role="img"
-          aria-label="Ikana, maskot Tutur. Elus kepalanya pelan-pelan; ia tidak suka dicolek."
-          onPointerDown={onPointerDown}
-          onPointerMove={onPointerMove}
-          onPointerUp={onPointerUp}
-          onPointerCancel={() => (press.current = null)}
-        >
-          <MaoLive2D mood={mood} priority={2} className="welcome-model" />
-          {(mood === "angry" || mood === "furious") && <AngerMark big={mood === "furious"} />}
-          <MaoHearts hearts={hearts} />
+      <p className="welcome-top">
+        <span className="welcome-brand">
+          Tutur
+          <span className="brand-dot" aria-hidden />
+        </span>
+        <a href="#masuk">{signedIn ? "Akunmu" : "Masuk"}</a>
+      </p>
+      <div className="welcome-hero">
+        <h1 className="welcome-ask">Mau belajar bahasa apa?</h1>
+        <div className="welcome-stage">
+          <div className="welcome-bubble" aria-live="polite">
+            <span className="welcome-bubble-name">Ikana</span>
+            {line ?? (
+              <span key={L.slug} className="welcome-hello">
+                <span className="welcome-hello-word">
+                  <strong lang={L.tts} dir={L.dir}>
+                    {L.hello}
+                  </strong>
+                  <button type="button" className="speak" data-playing={speaking} onClick={() => say(L.hello, L.tts)} aria-label={`Dengarkan ${L.hello}`}>
+                    <Volume2 size={18} strokeWidth={2} aria-hidden />
+                  </button>
+                </span>
+                <span>
+                  Bahasa {L.name}
+                  {L.roman && (
+                    <>
+                      , <i>{L.roman}</i>
+                    </>
+                  )}
+                </span>
+                <span className="welcome-hello-place muted">
+                  {PLACES[L.slug].city}, {kmFromJakarta(PLACES[L.slug].at)} km dari Jakarta
+                </span>
+              </span>
+            )}
+          </div>
+          <div
+            className="welcome-ikana"
+            role="img"
+            aria-label="Ikana, maskot Tutur. Elus kepalanya pelan-pelan; ia tidak suka dicolek."
+            onPointerDown={onPointerDown}
+            onPointerMove={onPointerMove}
+            onPointerUp={onPointerUp}
+            onPointerCancel={() => (press.current = null)}
+          >
+            <MaoLive2D mood={mood} priority={2} className="welcome-model" />
+            {(mood === "angry" || mood === "furious") && <AngerMark big={mood === "furious"} />}
+            <MaoHearts hearts={hearts} />
+          </div>
         </div>
+
+        <div className="welcome-globe">
+          <Globe items={langs} slug={L.slug} onPick={(id) => choose(langs.find((l) => l.slug === id)!)} />
+        </div>
+
+        <div className="welcome-start">
+          <button type="button" className="icon-btn" onClick={() => step(-1)} disabled={leaving} aria-label="Bahasa sebelumnya">
+            <ChevronLeft size={24} aria-hidden />
+          </button>
+          <button type="button" className="btn btn-primary btn-lg" onClick={start} disabled={leaving}>
+            Mulai bahasa {L.name}
+            <ArrowRight size={18} aria-hidden />
+          </button>
+          <button type="button" className="icon-btn" onClick={() => step(1)} disabled={leaving} aria-label="Bahasa berikutnya">
+            <ChevronRight size={24} aria-hidden />
+          </button>
+        </div>
+        {!signedIn && <p className="small muted welcome-free">Langsung sebagai tamu, tanpa daftar.</p>}
       </div>
 
-      <FeatureSlides stats={stats} />
-
-      <div className="welcome-panel">
+      <div className="welcome-panel" id="masuk">
         <p className="welcome-brand">
           Tutur<span className="brand-dot" aria-hidden />
         </p>
 
         {signedIn ? (
           <div className="welcome-card">
-            <h1 className="welcome-title">Halo lagi!</h1>
+            <h2 className="welcome-title">Halo lagi!</h2>
             <p className="welcome-who">
               <span className="acct-avatar" aria-hidden>
                 {s.account!.name.charAt(0).toUpperCase()}
@@ -281,6 +370,8 @@ export function Welcome({ stats }: { stats: SiteStats }) {
           .
         </p>
       </div>
+
+      <FeatureSlides stats={stats} />
     </div>
   );
 }
@@ -332,7 +423,7 @@ function EmailAuth({
 
   return (
     <div className="welcome-auth">
-      <h1 className="welcome-title">{tab === "daftar" ? "Buat profil" : "Masuk"}</h1>
+      <h2 className="welcome-title">{tab === "daftar" ? "Buat profil" : "Masuk"}</h2>
       <form id="auth-panel" aria-label={tab === "daftar" ? "Buat profil" : "Masuk"} className="welcome-google-form" onSubmit={submit} noValidate>
         {tab === "daftar" && (
           <>

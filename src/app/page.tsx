@@ -18,7 +18,7 @@ import { dailyThemes } from "@/data/daily";
 import { workPracticeFor } from "@/data/workPractice";
 import { writingPracticeFor } from "@/data/writingPractice";
 import { mediaFor } from "@/data/media";
-import { languageSummaries } from "@/lib/summaries";
+import { globeLangs, languageSummaries } from "@/lib/summaries";
 import { baseExams, exams, questionCount } from "@/data/exams";
 
 const SAMPLE_WORD = "terimakasih";
@@ -107,12 +107,7 @@ export default function Home() {
               dari bahasa kita.
             </p>
           </div>
-          <LanguageGlobe
-            items={languageSummaries().map((s) => {
-              const l = languages.find((x) => x.slug === s.slug)!;
-              return { ...s, dir: l.dir, hello: l.vocab.halo.word, roman: l.vocab.halo.roman };
-            })}
-          />
+          <LanguageGlobe items={globeLangs()} />
           <LanguageIndex items={languageSummaries()} totalUnits={totalUnits} withFilter />
           <p className="small muted mt-6">
             Cari bahasa lain, misalnya Belanda, Turki, atau Vietnam? Sambil kurikulumnya kami tambah, kamus Tutur sudah bisa
