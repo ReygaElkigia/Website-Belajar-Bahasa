@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { themeFor, themeVars } from "@/data/themes";
-import { BookOpen, Flame, Heart, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
+import { BookOpen, Flame, Heart, HeartCrack, Infinity as InfinityIcon, Lightbulb, Medal, Volume2, VolumeX, X, Zap, Target, Timer } from "lucide-react";
 import { Baca, NoteText } from "@/components/Term";
 import { buildGrammar, buildLesson, buildPractice, buildReview, buildTrackLesson, buildWriteLesson, anyDefs, checkBuild, checkTyped, gapExercises, LESSON_INTRO, voiceOf, type Exercise, type GrammarPack, type Item, type LessonDef, type UnitPack } from "@/lib/lessons";
 import { kanjiTrack, type Track } from "@/lib/pathTracks";
@@ -14,7 +14,7 @@ import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
 import { fullSentence, type Drill } from "@/data/grammarDrills/parse";
 import type { TeachSlide } from "@/data/languageIntro";
 import { skillOf } from "@/lib/skills";
-import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, noteSkill, PASS, setRelaxed, useProgress } from "@/lib/progress";
+import { clearMistake, completeGrammar, completeLesson, fmtDuration, gainHeart, gainXp, getProgress, heartsNow, loseHeart, MAX_HEARTS, mistakeIds, noteMistake, noteSkill, PASS, setRelaxed, today, useProgress } from "@/lib/progress";
 import { tuu } from "@/lib/companion";
 import { sfx, sfxOn, setSfx } from "@/lib/sfx";
 import { speak, stopSpeaking } from "@/lib/speech";
@@ -29,6 +29,9 @@ import { WriteExercise } from "./WriteExercise";
 import { DialogReply, DialogRoleplay, DialogView } from "./DialogExercises";
 import { FreeSpeak } from "./FreeSpeak";
 import { TeachScreen } from "./TeachScreen";
+import { CountUp } from "@/components/fx/CountUp";
+import { ComboBanner, DoneStars, GoalMeter, MissedList, ResultMark, type Missed } from "./LessonParts";
+import { burst, buzz, flyToBar, slideOut } from "./lessonFx";
 
 /** Jatah petunjuk per pelajaran; satu soal paling banyak dua petunjuk. */
 export const HINTS_PER_LESSON = 3;
@@ -70,6 +73,24 @@ function skipAnswer(ex: Exercise) {
   const target = ex.type === "word" || ("pics" in ex && !!ex.pics) || (ex.type === "build" && ex.dir === "to-target") || (ex.type === "listen" && ex.item.glyph === "huruf");
   return { ok: false, solution: target ? ex.item.word : ex.item.meaning, solutionRoman: target ? ex.item.roman : undefined, say: voiceOf(ex.item) };
 }
+
+/** Isi soal untuk daftar "Perlu diulang" di layar selesai. */
+function missedOf(ex: Exercise): Missed | null {
+  if (ex.type === "gap") {
+    const full = fullSentence(ex.drill);
+    // Soal cek pemahaman berbahasa Indonesia bukan kata yang perlu diulang.
+    return ex.drill.native ? null : { id: full, word: full, roman: ex.drill.roman, meaning: ex.drill.meaning, say: full };
+  }
+  if (ex.type === "reply") {
+    const l = ex.dialog.lines[ex.at];
+    return { id: l.word, word: l.word, roman: l.roman ?? l.baca, meaning: l.meaning, say: voiceOf(l) };
+  }
+  if (!("item" in ex)) return null;
+  return { id: ex.item.id, word: ex.item.word, roman: ex.item.roman, meaning: ex.item.meaning, say: voiceOf(ex.item) };
+}
+
+/** Paling banyak kata di daftar "Perlu diulang". */
+const MISSED_MAX = 6;
 
 type Phase = "teach" | "learn" | "play" | "done" | "nohearts" | "quit";
 
@@ -283,13 +304,28 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
   const [phase, setPhase] = useState<Phase>("play");
   const [combo, setCombo] = useState(0);
   const [stats, setStats] = useState({ right: 0, wrong: 0, best: 0 });
-  const [summary, setSummary] = useState<{ xp: number; acc: number; ms: number; stars: number; passed: boolean; rec: Rec } | null>(null);
+  const [summary, setSummary] = useState<{ xp: number; acc: number; ms: number; stars: number; passed: boolean; rec: Rec; missed: Missed[]; day: { before: number; after: number; goal: number } } | null>(null);
+  /** Hati yang baru saja hilang; kuncinya memutar ulang animasinya. */
+  const [lost, setLost] = useState(0);
   const [sound, setSound] = useState(true);
   const [mounted, setMounted] = useState(false);
   const narrow = useNarrow();
   const checker = useRef<(() => Answer) | null>(null);
   const started = useRef(Date.now());
   const seq = useRef(0);
+  const stage = useRef<HTMLDivElement>(null);
+  const bar = useRef<HTMLDivElement>(null);
+  const missed = useRef<Missed[]>([]);
+  /** Soal lama sedang bergeser keluar: ketukan dan Enter diabaikan. */
+  const leaving = useRef(false);
+  const swap = useCallback((then: () => void) => {
+    if (leaving.current) return;
+    leaving.current = true;
+    slideOut(stage.current, () => {
+      leaving.current = false;
+      then();
+    });
+  }, []);
   /** Nilai soal menulis (0..100) di percobaan pertama; rata-ratanya menjadi akurasi pelajaran menulis. */
   const scores = useRef<number[]>([]);
   // Pelafalan jawaban yang dijadwalkan setelah seruan Ikana; dibatalkan saat soal berganti.
@@ -343,6 +379,8 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
     setCombo(0);
     setStats({ right: 0, wrong: 0, best: 0 });
     scores.current = [];
+    missed.current = [];
+    setLost(0);
     setSummary(null);
     started.current = Date.now();
     const p = getProgress();
@@ -385,6 +423,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
       } else if (practice) {
         xp = 8;
         gainHeart(1);
+        gainXp(xp, review ? "Ulangan kesalahan" : "Latihan", lang.slug);
         stars = 0;
       } else {
         const tantangan = !track && def.n === 4;
@@ -395,16 +434,19 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
       }
       tuu({ type: "finish", source: "quiz", score: acc });
       sfx.done();
-      setSummary({ xp, acc, ms, stars, passed, rec });
+      const p = getProgress();
+      const after = p.xpDays[today()] ?? 0;
+      setSummary({ xp, acc, ms, stars, passed, rec, missed: missed.current.slice(0, MISSED_MAX), day: { before: Math.max(0, after - xp), after, goal: p.goal } });
       setPhase("done");
     },
-    [practice, def, lang.slug, unit.id, grammar, gTopic, gGroup, track],
+    [practice, review, def, lang.slug, unit.id, grammar, gTopic, gGroup, track],
   );
 
   const applyAnswer = useCallback(
     (a: Answer) => {
-      if (!slot) return;
+      if (!slot || leaving.current) return;
       setResult(a);
+      buzz(a.ok);
       if (a.score !== undefined && !slot.retry) scores.current.push(a.score);
       tuu({ type: "answer", correct: a.ok, source: "quiz" });
       // Profil keterampilan di dashboard: hanya percobaan pertama tiap soal.
@@ -425,13 +467,23 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
         else sfx.right();
         setSolved((s) => s + 1);
         setStats((s) => ({ ...s, right: s.right + (slot.retry ? 0 : 1), best: Math.max(s.best, c) }));
+        // Sesudah tanda hasil tergambar: percikan di jawaban, lalu bintangnya terbang ke bilah progres.
+        window.setTimeout(() => {
+          const s = stage.current;
+          const from = s?.querySelector('.ex-option[data-state="right"], .ex-answer-line .ex-tile:last-child, .ex-input') ?? s;
+          burst(from);
+          flyToBar(from, bar.current);
+        }, 60);
       } else {
         setCombo(0);
         sfx.wrong();
         setStats((s) => ({ ...s, wrong: s.wrong + (slot.retry ? 0 : 1) }));
+        const m = missedOf(slot.ex);
+        if (m && !missed.current.some((x) => x.id === m.id)) missed.current.push(m);
         // Menulis, bermain peran, dan bicara bebas tidak mengurangi hati: tulisan atau ucapan yang kurang pas cukup diulang.
         if (!gentle && slot.ex.type !== "write" && slot.ex.type !== "roleplay" && slot.ex.type !== "free") {
           loseHeart();
+          if (!getProgress().relaxed) setLost((n) => n + 1);
           window.setTimeout(() => sfx.heart(), 250);
         }
         // Soal yang salah diulang di akhir pelajaran.
@@ -460,45 +512,51 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
   const next = useCallback(() => {
     const ni = idx + 1;
     hushAnswer();
-    setResult(null);
-    setHint(0);
-    setReady(false);
-    checker.current = null;
-    const p = getProgress();
-    if (!gentle && !p.relaxed && heartsNow(p).n <= 0 && ni < slots.length) {
-      setPhase("nohearts");
-      return;
-    }
-    if (ni >= slots.length) {
-      finish(stats.right, stats.wrong, stats.best);
-      return;
-    }
-    setIdx(ni);
-  }, [idx, slots.length, gentle, finish, stats, hushAnswer]);
+    swap(() => {
+      setResult(null);
+      setHint(0);
+      setReady(false);
+      checker.current = null;
+      const p = getProgress();
+      if (!gentle && !p.relaxed && heartsNow(p).n <= 0 && ni < slots.length) {
+        setPhase("nohearts");
+        return;
+      }
+      if (ni >= slots.length) {
+        finish(stats.right, stats.wrong, stats.best);
+        return;
+      }
+      setIdx(ni);
+    });
+  }, [idx, slots.length, gentle, finish, stats, hushAnswer, swap]);
 
   const autoDone = useCallback(
     (a: Answer | "skip") => {
       if (a === "skip") {
         hushAnswer();
-        setSolved((s) => s + 1);
-        setResult(null);
-        setHint(0);
-        const ni = idx + 1;
-        if (ni >= slots.length) finish(stats.right, stats.wrong, stats.best);
-        else setIdx(ni);
+        swap(() => {
+          setSolved((s) => s + 1);
+          setResult(null);
+          setHint(0);
+          const ni = idx + 1;
+          if (ni >= slots.length) finish(stats.right, stats.wrong, stats.best);
+          else setIdx(ni);
+        });
         return;
       }
       applyAnswer(a);
     },
-    [applyAnswer, idx, slots.length, finish, stats, hushAnswer],
+    [applyAnswer, idx, slots.length, finish, stats, hushAnswer, swap],
   );
 
   /** Dari layar "kenali dulu" ke soal pertama. Waktu rekor baru dihitung dari sini. */
   const begin = useCallback(() => {
     hushAnswer();
-    started.current = Date.now();
-    setPhase("play");
-  }, [hushAnswer]);
+    swap(() => {
+      started.current = Date.now();
+      setPhase("play");
+    });
+  }, [hushAnswer, swap]);
 
   // Enter: mulai, periksa, atau lanjut
   useEffect(() => {
@@ -585,25 +643,22 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
                 : track || kenal ? `${def.title}.` : `${def.title}, ${unit.title.toLowerCase()}.`}
           </p>
           {(!practice || grammar) && summary.stars > 0 && (
-            <div className="lesson-stars" aria-label={`${summary.stars} dari 3 bintang`}>
-              {[1, 2, 3].map((s) => (
-                <span key={s} data-on={s <= summary.stars || undefined} style={{ animationDelay: `${300 + s * 220}ms` }}>
-                  ★
-                </span>
-              ))}
-            </div>
+            <DoneStars stars={summary.stars} />
           )}
           <div className="lesson-cards">
             <div className="lesson-card" data-tone="xp">
               <span>Total XP</span>
               <strong>
-                <Zap size={18} aria-hidden /> {summary.xp}
+                <Zap size={18} aria-hidden /> <CountUp value={summary.xp} duration={900} />
               </strong>
             </div>
             <div className="lesson-card" data-tone="acc">
               <span>Akurasi</span>
               <strong>
-                <Target size={18} aria-hidden /> {summary.acc}%
+                <Target size={18} aria-hidden />
+                <span>
+                  <CountUp value={summary.acc} duration={1100} />%
+                </span>
               </strong>
             </div>
             <div className="lesson-card" data-tone="time" data-record={summary.rec?.record || undefined}>
@@ -615,7 +670,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
             <div className="lesson-card" data-tone="combo">
               <span>Combo terbaik</span>
               <strong>
-                <Flame size={18} aria-hidden /> {stats.best}
+                <Flame size={18} aria-hidden /> <CountUp value={stats.best} duration={900} />
               </strong>
             </div>
           </div>
@@ -625,6 +680,8 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
               {recordText(summary.rec, summary.ms, summary.acc)}
             </p>
           )}
+          <GoalMeter {...summary.day} />
+          <MissedList items={summary.missed} tts={lang.tts} dir={lang.dir} />
           <div className="lesson-done-actions">
             {(!summary.passed || grammar) && (
               <button type="button" className="btn btn-lg" onClick={() => window.location.reload()}>
@@ -706,7 +763,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
 
         <main className="lesson-body">
           {narrow && <MaoLive2D mood="happy" className="lesson-buddy" />}
-          <div className="lesson-stage">
+          <div className="lesson-stage" ref={stage}>
             <div className="ex">
               <span className="ex-badge">
                 <BookOpen size={12} aria-hidden /> Materi
@@ -783,7 +840,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
         <button type="button" className="icon-btn" onClick={leave} aria-label="Keluar dari pelajaran">
           <X size={24} />
         </button>
-        <div className="lesson-bar" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Progres pelajaran">
+        <div className="lesson-bar" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Progres pelajaran" ref={bar} data-hot={combo >= 5 || undefined}>
           <i style={{ width: `${Math.max(4, pct)}%` }} />
           {combo >= 3 && (
             <span className="lesson-combo" key={combo}>
@@ -804,13 +861,14 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
         </button>
         <span className="lesson-hearts" data-low={!relaxed && !gentle && hearts.n <= 1 || undefined} title={relaxed ? "Mode santai: hati tak terbatas" : `${hearts.n} dari ${MAX_HEARTS} hati`}>
           <Heart size={22} fill="currentColor" aria-hidden />
+          {lost > 0 && <HeartCrack key={`pecah-${lost}`} className="heart-broken" size={26} aria-hidden />}
           {relaxed || practice ? <InfinityIcon size={18} aria-label="Tak terbatas" /> : <span key={hearts.n}>{hearts.n}</span>}
         </span>
       </header>
 
       <main className="lesson-body">
         {narrow && <MaoLive2D mood={mood} className="lesson-buddy" paused={phase === "quit"} />}
-        <div className="lesson-stage" key={slot.key}>
+        <div className="lesson-stage" key={slot.key} ref={stage}>
           <div className="lesson-stage-top">
             {slot.retry ? <span className="ex-badge ex-badge-retry">Kesalahan sebelumnya</span> : <span />}
             {steps > 0 && !result && (
@@ -855,12 +913,15 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
         </div>
       </main>
 
+      {result?.ok && combo > 0 && combo % 5 === 0 && <ComboBanner n={combo} />}
+
       <footer className="lesson-foot" data-result={result ? (result.ok ? "right" : "wrong") : undefined}>
         {/* Ikana berdiri di atas bilah bawah dan bereaksi pada setiap jawaban. */}
         {!narrow && <MaoLive2D mood={mood} className="lesson-mao" paused={phase === "quit"} />}
         <div className="lesson-foot-inner">
           {result ? (
             <div className="lesson-feedback" role="status" aria-live="assertive">
+              <ResultMark ok={result.ok} />
               <div>
                 <strong className="lesson-feedback-title">
                   {result.ok ? (result.typo ? "Benar, perhatikan ejaannya" : RIGHT[(solved + combo) % RIGHT.length]) : WRONG[idx % WRONG.length]}

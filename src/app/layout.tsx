@@ -18,6 +18,7 @@ import "./statistik.css";
 import "./obrolan.css";
 import "./interaktif.css";
 import "./transisi.css";
+import "./pelajaran.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";

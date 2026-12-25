@@ -7,6 +7,7 @@ import { sfx } from "@/lib/sfx";
 import { speechScore, voiceOf, type DialogLine, type DialogPack, type Exercise } from "@/lib/lessons";
 import { Baca } from "@/components/Term";
 import type { ExProps } from "./Exercises";
+import { OptionMark } from "./LessonParts";
 
 /** Satu gelembung dialog. a = lawan bicara (kiri), b = kamu (kanan). */
 function Bubble({
@@ -209,6 +210,7 @@ export function DialogReply({ ex, tts, dir, locked, setChecker, hint = 0 }: ExPr
                 </span>
                 {o.roman && <span className="ex-roman">{o.roman}</span>}
               </span>
+              {locked && <OptionMark state={o.id === line.id ? "right" : picked === o.id ? "wrong" : undefined} />}
             </button>
           </li>
         ))}
