@@ -67,7 +67,8 @@ function assetsOf(htmlFiles) {
   const set = new Set();
   for (const f of htmlFiles.filter((x) => x.endsWith(".html"))) {
     const html = readFileSync(f, "utf8");
-    for (const m of html.matchAll(/\/_next\/static\/[^"'\s)]+/g)) set.add(m[0].slice(1).replace(/^.*?_next\//, "_next/"));
+    // Tanpa \: di dalam data halaman alamatnya ditutup \" dan garis miringnya bukan bagian alamat.
+    for (const m of html.matchAll(/\/_next\/static\/[^"'\s)\\]+/g)) set.add(m[0].slice(1).replace(/^.*?_next\//, "_next/"));
   }
   return [...set];
 }

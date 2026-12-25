@@ -91,7 +91,7 @@ if (manifest) {
   try {
     const m = JSON.parse(manifest);
     if (Object.keys(m.languages ?? {}).length < 12) fail("offline-manifest.json: kurang dari 12 bahasa");
-    const gone = [...new Set(Object.values(m.languages ?? {}).flatMap((l) => l.files))].filter((f) => !fs.existsSync(path.join(out, f)));
+    const gone = [...new Set(Object.values(m.languages ?? {}).flatMap((l) => l.files))].filter((f) => f.includes("\\") || !fs.existsSync(path.join(out, f))); // Windows mengabaikan \ di ujung nama, server tidak
     if (gone.length) fail(`offline-manifest.json: ${gone.length} berkas tidak ada, mis. ${gone[0]}`);
   } catch {
     fail("offline-manifest.json: JSON tidak valid");
