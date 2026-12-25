@@ -15,7 +15,7 @@ export function emojiFile(emoji: string): string {
     .join("-");
 }
 
-function One({ emoji }: { emoji: string }) {
+function One({ emoji, lazy }: { emoji: string; lazy?: boolean }) {
   const [broken, setBroken] = useState(false);
   const file = emojiFile(emoji);
   if (broken || !FLUENT_EMOJI.has(file)) return <span className="pic-emoji">{emoji}</span>;
@@ -28,6 +28,7 @@ function One({ emoji }: { emoji: string }) {
       width={160}
       height={160}
       decoding="async"
+      loading={lazy ? "lazy" : undefined}
       draggable={false}
       onError={() => setBroken(true)}
     />
@@ -39,13 +40,13 @@ function One({ emoji }: { emoji: string }) {
  * (atau bila gambar gagal dimuat, mis. saat luring). Beberapa emoji dalam satu
  * gambar (mis. "🚗🚙") ditampilkan berdampingan.
  */
-export function PicImage({ pic }: { pic: string }) {
+export function PicImage({ pic, lazy }: { pic: string; lazy?: boolean }) {
   const parts = seg ? [...seg.segment(pic)].map((s) => s.segment) : [pic];
-  if (parts.length === 1) return <One emoji={pic} />;
+  if (parts.length === 1) return <One emoji={pic} lazy={lazy} />;
   return (
     <span className="pic-group" data-n={parts.length}>
       {parts.map((p, i) => (
-        <One key={i} emoji={p} />
+        <One key={i} emoji={p} lazy={lazy} />
       ))}
     </span>
   );

@@ -1,0 +1,617 @@
+/* Kamus: pencarian hidup, kata hari ini, dan kartu kata 12 bahasa
+   (components/Dictionary.tsx dan components/dictionary/). */
+
+/* ---------- Pencarian ---------- */
+/* Baris bahasa yang digeser tidak boleh melebarkan halaman. */
+.dict > * {
+  min-width: 0;
+}
+
+.dict-langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.dict-langs .chip {
+  flex: none;
+  cursor: pointer;
+}
+
+@media (max-width: 859px) {
+  /* Di HP satu baris yang digeser; tepinya menembus sisi layar. */
+  .dict-langs {
+    flex-wrap: nowrap;
+    margin-inline: -16px;
+    padding: 4px 16px 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .dict-langs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .dict-langs .chip {
+    min-height: 44px;
+  }
+}
+
+.dict-try {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 4px;
+}
+
+.dict-try button {
+  min-height: 36px;
+  padding: 0 8px;
+  border: 0;
+  background: none;
+  color: var(--pen);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.dict-pic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--sheet-2);
+  color: var(--ink-2);
+  font-size: 28px;
+  line-height: 1;
+}
+
+/* Tanpa gambar: huruf pertama katanya. */
+.dict-pic:not(:has(.pic-img, .pic-emoji)) {
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.dict-results {
+  display: grid;
+  gap: 8px;
+  border-top: 0;
+}
+
+.dict-results .result > a {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 2px solid var(--rule);
+  border-radius: 16px;
+  background: var(--sheet);
+  transition: transform 160ms var(--ease), box-shadow 160ms var(--ease), border-color 160ms ease;
+}
+
+.dict-results .result > a:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .dict-results .result > a:hover {
+    border-color: var(--stroke);
+    box-shadow: var(--hard-sm);
+    transform: translate(-1px, -2px);
+  }
+
+  .result > a:hover .dict-pic > *,
+  .dict-topic > summary:hover .dict-pic > *,
+  .wotd-card:hover .wotd-pic > * {
+    transform: scale(1.14) rotate(-6deg);
+  }
+}
+
+.dict-pic > *,
+.wotd-pic > * {
+  transition: transform 260ms var(--ease);
+}
+
+.dict-star {
+  display: inline;
+  color: #f2b01e;
+  vertical-align: -2px;
+}
+
+.dict-topic .chip .pic-img,
+.dict-topic .chip .pic-emoji {
+  font-size: 18px;
+}
+
+.dict-topic[open] > p {
+  animation: dict-rise 260ms var(--ease);
+}
+
+@keyframes dict-rise {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+#terjemahan {
+  scroll-margin-top: 84px;
+}
+
+/* ---------- Kata hari ini ---------- */
+.stack > .wotd ~ * {
+  margin-top: 28px;
+}
+
+.wotd {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+}
+
+.wotd > button {
+  border: 2px solid var(--stroke);
+  border-radius: 20px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  box-shadow: var(--hard-sm);
+  cursor: pointer;
+  transition: transform 160ms var(--ease), box-shadow 160ms var(--ease);
+}
+
+.wotd > button:active {
+  box-shadow: none;
+  transform: translate(2px, 3px);
+}
+
+.wotd > button:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 3px;
+}
+
+.wotd-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  min-height: 116px;
+  padding: 14px 18px;
+  text-align: left;
+}
+
+.wotd-pic {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  font-size: 60px;
+}
+
+.wotd-text {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.wotd-text strong {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.wotd-line {
+  display: block;
+  height: 30px;
+  overflow: hidden;
+}
+
+.wotd-line > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 30px;
+  color: var(--pen);
+  font-weight: 700;
+  animation: wotd-turn 420ms var(--ease);
+}
+
+.wotd-line > span > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@keyframes wotd-turn {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+.wotd-dice {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  font-size: var(--t-small) !important;
+  font-weight: 700 !important;
+}
+
+.wotd-dice svg {
+  color: var(--pen);
+  transition: transform 420ms var(--ease);
+}
+
+.wotd-dice:hover svg {
+  transform: rotate(180deg);
+}
+
+/* ---------- Kartu kata ---------- */
+.word-dialog {
+  width: min(720px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid var(--stroke);
+  border-radius: 24px;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--hard-lg);
+}
+
+.word-dialog[open] {
+  display: flex;
+  animation: badge-open 340ms var(--ease);
+}
+
+.word-dialog::backdrop {
+  background: rgb(14 17 36 / 0.6);
+  animation: badge-fade 240ms ease;
+}
+
+.word-sheet {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.word-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 14px 12px 22px;
+}
+
+.word-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  animation: word-in 300ms var(--ease);
+}
+
+.word-title h2 {
+  font-size: clamp(24px, 6vw, 32px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.word-title p {
+  margin: 0;
+}
+
+.word-pic {
+  flex: none;
+  display: grid;
+  font-size: 56px;
+  line-height: 1;
+}
+
+@keyframes word-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--from, 0));
+  }
+}
+
+.word-x {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.word-x:hover {
+  background: var(--sheet-2);
+  color: var(--ink);
+}
+
+.word-body {
+  flex: 1;
+  min-height: 0;
+  padding: 4px 22px 20px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.word-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.word-tools .btn {
+  min-height: 44px;
+}
+
+.word-save[aria-pressed="true"] svg {
+  color: #f2b01e;
+}
+
+.word-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.word-tiles > li {
+  display: grid;
+  min-width: 0;
+  animation: word-tile 320ms var(--ease) backwards;
+}
+
+@keyframes word-tile {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+}
+
+.word-tile {
+  scroll-margin: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+  min-height: 92px;
+  padding: 10px 14px 12px;
+  border: 2px solid var(--rule);
+  border-radius: 16px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 160ms var(--ease), box-shadow 160ms var(--ease), border-color 160ms ease, background-color 160ms ease;
+}
+
+.word-tile[data-mine] {
+  border-color: var(--pen);
+}
+
+.word-tile[data-on] {
+  border-color: var(--stroke);
+  background: var(--pen-wash);
+  box-shadow: var(--hard-sm);
+  transform: translateY(-2px);
+}
+
+.word-tile:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  button.word-tile:hover {
+    border-color: var(--stroke);
+    box-shadow: var(--hard-sm);
+    transform: translateY(-2px);
+  }
+}
+
+.word-tile-wait {
+  cursor: default;
+}
+
+.word-lang {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  color: var(--ink-2);
+  font-size: var(--t-small);
+}
+
+.word-term {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+/* Tiga batang kecil di pojok: diam, lalu menari selama bahasanya berbunyi. */
+.word-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 16px;
+  margin-left: auto;
+  color: var(--pen);
+}
+
+.word-wave i {
+  width: 3px;
+  height: 100%;
+  border-radius: 2px;
+  background: currentColor;
+  transform: scaleY(0.4);
+}
+
+.word-wave i:nth-child(2) {
+  transform: scaleY(0.8);
+}
+
+[data-on] > .word-lang .word-wave i {
+  animation: word-wave 620ms ease-in-out infinite alternate;
+}
+
+[data-on] > .word-lang .word-wave i:nth-child(2) {
+  animation-delay: -300ms;
+}
+
+[data-on] > .word-lang .word-wave i:nth-child(3) {
+  animation-delay: -480ms;
+}
+
+@keyframes word-wave {
+  from {
+    transform: scaleY(0.25);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.word-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 16px;
+  border-top: 2px solid var(--rule);
+}
+
+.word-foot > :last-child {
+  margin-left: auto;
+}
+
+.word-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.word-step .icon-btn {
+  width: 44px;
+  height: 44px;
+}
+
+.word-step .icon-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+@media (max-width: 640px) {
+  /* Di HP kartunya naik dari bawah dan memakai lebar penuh. */
+  .word-dialog {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: calc(100dvh - 40px);
+    margin: auto 0 0;
+    border-width: 2px 0 0;
+    border-radius: 24px 24px 0 0;
+    box-shadow: none;
+  }
+
+  .word-dialog[open] {
+    animation-name: word-up;
+  }
+
+  .word-top {
+    padding: 16px 8px 10px 16px;
+  }
+
+  .word-body {
+    padding: 4px 16px 16px;
+  }
+
+  .word-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .word-tile {
+    padding: 10px 10px 12px 12px;
+  }
+
+  .word-term {
+    font-size: 19px;
+  }
+
+  .word-foot {
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  }
+}
+
+@keyframes word-up {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+/* ---------- Halaman satu kata ---------- */
+.headword-pic {
+  align-self: center;
+  font-size: 52px;
+  line-height: 1;
+}
+
+.tour-btn {
+  justify-self: start;
+  min-height: 44px;
+}
+
+.translation[data-tour] {
+  margin-inline: -12px;
+  padding-inline: 12px;
+  border-radius: 12px;
+  transition: background-color 200ms ease;
+}
+
+.translation[data-on] {
+  background: var(--pen-wash);
+}
+
+.translation[data-on] .speak {
+  border-color: var(--pen);
+  background: var(--pen);
+  color: var(--on-pen);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word-dialog[open],
+  .word-dialog::backdrop,
+  .word-title,
+  .word-tiles > li,
+  .word-wave i,
+  .wotd-line > span,
+  .dict-topic[open] > p {
+    animation: none !important;
+  }
+}
