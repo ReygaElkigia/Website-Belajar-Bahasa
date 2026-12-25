@@ -1,0 +1,591 @@
+/* Ujian yang lebih hidup: daftar yang bisa dicari, peta soal, dan layar hasil
+   (components/exam/). Tampilan dasar ujian ada di ujian.css. */
+
+/* ---------- Daftar ujian ---------- */
+.exam-find {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.exam-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exam-chips .chip {
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.tier-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 14px;
+}
+
+.tier-bars i {
+  width: 4px;
+  height: 40%;
+  border-radius: 1px;
+  background: currentColor;
+  opacity: 0.28;
+}
+
+.tier-bars i:nth-child(2) {
+  height: 70%;
+}
+
+.tier-bars i:nth-child(3) {
+  height: 100%;
+}
+
+.tier-bars i:first-child,
+.tier-bars[data-n="2"] i:nth-child(2),
+.tier-bars[data-n="3"] i {
+  opacity: 1;
+}
+
+.exam-hit {
+  display: grid;
+  min-width: 0;
+}
+
+.exam-hit h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.exam-hit h3 .flag {
+  flex: none;
+}
+
+.exam-best {
+  display: grid;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.exam-lang[open] > .exam-card-grid {
+  animation: exam-open 280ms var(--ease);
+}
+
+@keyframes exam-open {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* ---------- Cincin skor ---------- */
+.score-ring {
+  --tier: #c0392b;
+  position: relative;
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+}
+
+.score-ring[data-tier="mid"] {
+  --tier: #c77c00;
+}
+
+.score-ring[data-tier="high"] {
+  --tier: #1d8a4e;
+}
+
+.score-ring svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.score-ring circle {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 4;
+}
+
+.score-ring circle + circle {
+  stroke: var(--tier);
+  stroke-dasharray: 100;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1100ms cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+.score-ring strong {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-ring[data-big] {
+  width: 132px;
+  height: 132px;
+}
+
+/* Baris bagian latihan: keterangan, cincin (bila ada), tombol. */
+.part-list li:has(.score-ring) {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+/* ---------- Bar atas ujian ---------- */
+.cbt-ring {
+  width: 18px;
+  height: 18px;
+  transform: rotate(-90deg);
+}
+
+.cbt-ring circle {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.3);
+  stroke-width: 3;
+}
+
+.cbt-ring circle + circle {
+  stroke: #fff;
+  stroke-dasharray: 100;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.cbt-timer[data-low] {
+  animation: cbt-beat 1s ease-in-out infinite;
+}
+
+@keyframes cbt-beat {
+  50% {
+    box-shadow: 0 0 0 5px rgb(255 138 128 / 0.35);
+  }
+}
+
+.cbt-map {
+  position: relative;
+}
+
+button.cbt-count {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.cbt-count:hover {
+  background: rgb(255 255 255 / 0.18);
+}
+
+button.cbt-count:focus-visible {
+  outline: 3px solid #7aa7ea;
+  outline-offset: 2px;
+}
+
+button.cbt-count svg {
+  transition: transform 200ms ease;
+}
+
+button.cbt-count[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.cbt-map-box {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 5;
+  width: min(380px, calc(100vw - 24px));
+  max-height: min(70dvh, 560px);
+  padding: 16px;
+  overflow-y: auto;
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 14px;
+  box-shadow: 0 14px 36px rgb(20 28 40 / 0.28);
+  transform-origin: top right;
+  animation: cbt-pop 200ms cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+.cbt-map-box > p {
+  margin: 10px 0 0;
+}
+
+@keyframes cbt-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+}
+
+/* Garis kemajuan: satu ruas per soal, renggang di antara bagian ujian. */
+.cbt-progress {
+  display: flex;
+  gap: 2px;
+  height: 6px;
+  background: #e9edf2;
+}
+
+.cbt-progress i {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  background: #cfd6e0;
+  transition: background-color 300ms ease;
+}
+
+.cbt-progress i[data-start] {
+  margin-left: 6px;
+}
+
+.cbt-progress i[data-state="answered"] {
+  background: var(--pen);
+}
+
+.cbt-progress i[data-state="skip"] {
+  background: #e0a13a;
+}
+
+.cbt-progress i[data-state="now"] {
+  background: #8fb8ee;
+}
+
+.cbt-alert {
+  position: absolute;
+  top: 78px;
+  left: 50%;
+  z-index: 4;
+  margin: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.cbt-alert span {
+  display: block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #b3261e;
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 8px 22px rgb(20 28 40 / 0.3);
+  animation: cbt-pop 260ms cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+/* Soal berikutnya masuk dari kanan. */
+.cbt-body {
+  overflow-x: hidden;
+}
+
+.cbt-body > * {
+  animation: cbt-next 260ms cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+@keyframes cbt-next {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+
+.cbt-ask {
+  animation: badge-fade 160ms ease;
+}
+
+.cbt-ask-box {
+  animation: cbt-pop 220ms cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+/* ---------- Peta soal ---------- */
+.qmap {
+  display: grid;
+  gap: 12px;
+}
+
+.qmap-title {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.qmap ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.qmap-cell {
+  --c: #f2f4f7;
+  --t: #4f5a6e;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 36px;
+  padding: 0;
+  border: 1px solid rgb(29 36 51 / 0.14);
+  border-radius: 6px;
+  background: var(--c);
+  color: var(--t);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.qmap-cell[data-state="answered"] {
+  --c: #1d63c7;
+  --t: #fff;
+}
+
+.qmap-cell[data-state="now"] {
+  --c: #e8f0fc;
+  --t: #164f9f;
+  outline: 2px solid #1d63c7;
+}
+
+.qmap-cell[data-state="right"],
+.qmap-cell[data-state="selfdone"] {
+  --c: #1d7a46;
+  --t: #fff;
+}
+
+.qmap-cell[data-state="part"] {
+  --c: #fbe3b5;
+  --t: #6b4300;
+}
+
+.qmap-cell[data-state="wrong"] {
+  --c: #c0392b;
+  --t: #fff;
+}
+
+.qmap-cell[data-state="skip"] {
+  --c: #fff;
+  border: 2px dashed #a9762a;
+}
+
+button.qmap-cell {
+  height: 44px;
+  cursor: pointer;
+  transition: transform 140ms ease;
+}
+
+button.qmap-cell:hover {
+  transform: translateY(-2px);
+}
+
+button.qmap-cell:focus-visible {
+  outline: 3px solid #7aa7ea;
+  outline-offset: 2px;
+}
+
+/* Di layar hasil nomornya muncul berurutan. */
+.cbt-result .qmap li {
+  animation: qmap-in 260ms cubic-bezier(0.22, 0.8, 0.2, 1) backwards;
+  animation-delay: calc(var(--n) * 24ms);
+}
+
+@keyframes qmap-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+
+.qmap-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.qmap-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qmap-legend .qmap-cell {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  outline-width: 1px;
+}
+
+/* ---------- Layar hasil ---------- */
+.cbt-score {
+  align-items: center;
+  gap: 16px 24px;
+  margin-bottom: 16px;
+}
+
+.cbt-score .score-ring strong {
+  color: var(--ink);
+  font-size: 34px;
+}
+
+.cbt-score > div {
+  flex: 1 1 260px;
+}
+
+.cbt-score p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.cbt-score .cbt-verdict {
+  margin-bottom: 4px;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.cbt-parts {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 16px 0;
+  border-block: 1px solid var(--rule);
+  list-style: none;
+}
+
+.cbt-parts li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 12px;
+}
+
+.cbt-parts strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.cbt-part-bar {
+  grid-column: 1 / -1;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--sheet-2);
+}
+
+.cbt-part-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #c0392b;
+  transition: width 700ms cubic-bezier(0.22, 0.8, 0.2, 1);
+  transition-delay: calc(300ms + var(--k) * 180ms);
+}
+
+.cbt-part-bar i[data-tier="mid"] {
+  background: #c77c00;
+}
+
+.cbt-part-bar i[data-tier="high"] {
+  background: #1d7a46;
+}
+
+.cbt-review > .small {
+  margin: 0 0 12px;
+}
+
+.cbt-show {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 12px;
+}
+
+.cbt-show button {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cbt-show button[aria-pressed="true"] {
+  border-color: var(--pen);
+  background: var(--pen);
+  color: #fff;
+}
+
+.cbt-show button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.cbt-show button:focus-visible,
+.cbt-review-list summary:focus-visible {
+  outline: 3px solid #7aa7ea;
+  outline-offset: 2px;
+}
+
+.cbt-review-list li {
+  animation: exam-open 220ms ease;
+}
+
+@media (max-width: 640px) {
+  /* Di HP cincin duduk di atas tombolnya supaya keterangan tetap lebar. */
+  .part-list li:has(.score-ring) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    justify-items: center;
+  }
+
+  .part-list li:has(.score-ring) > :first-child {
+    grid-row: 1 / span 2;
+    justify-self: stretch;
+  }
+}
+
+@media (max-width: 760px) {
+  .cbt-alert {
+    top: 66px;
+  }
+
+  .cbt-map-box {
+    position: fixed;
+    top: 60px;
+    right: 12px;
+  }
+
+  .score-ring[data-big] {
+    width: 108px;
+    height: 108px;
+  }
+
+  .cbt-score .score-ring strong {
+    font-size: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exam-lang[open] > .exam-card-grid,
+  .cbt-timer[data-low],
+  .cbt-map-box,
+  .cbt-alert span,
+  .cbt-body > *,
+  .cbt-ask,
+  .cbt-ask-box,
+  .cbt-result .qmap li,
+  .cbt-review-list li {
+    animation: none;
+  }
+
+  .score-ring circle + circle,
+  .cbt-ring circle + circle,
+  .cbt-part-bar i {
+    transition: none;
+  }
+}

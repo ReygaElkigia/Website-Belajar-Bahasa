@@ -12,7 +12,7 @@ body[data-exam] {
 body[data-exam] .tuu-dock,
 body[data-exam] .tuu-peek,
 body[data-exam] .tabbar,
-body[data-exam] .fx-confetti,
+body[data-exam="on"] .fx-confetti,
 body[data-exam] .fx-layer {
   display: none;
 }
