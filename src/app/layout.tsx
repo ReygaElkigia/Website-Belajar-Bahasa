@@ -17,6 +17,7 @@ import "./harian.css";
 import "./statistik.css";
 import "./obrolan.css";
 import "./interaktif.css";
+import "./transisi.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -25,6 +26,7 @@ import { PwaBoot } from "@/components/pwa/PwaBoot";
 import { SoundDirector } from "@/components/sound/SoundDirector";
 import { LazyCompanion } from "@/components/companion/LazyCompanion";
 import { FxLayer } from "@/components/fx/FxLayer";
+import { HeroGuard } from "@/components/fx/HeroGuard";
 import { WorldTransition } from "@/components/fx/WorldTransition";
 import { QuickSearchHost } from "@/components/search/QuickSearchHost";
 import { languages } from "@/data";
@@ -84,6 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <GameLayer />
         <LazyCompanion />
         <FxLayer />
+        <HeroGuard />
         <WorldTransition langs={langMeta} />
         <PwaBoot />
         <SoundDirector />

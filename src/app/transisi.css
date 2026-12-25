@@ -1,0 +1,161 @@
+/* ---------- Transisi antarhalaman ----------
+   Pasangan bendanya (foto, ikon, judul) ditandai di components/fx/Morph.tsx.
+   Transisi hanya berjalan bila ada pasangan yang cocok di dua halaman. */
+
+.morph-text {
+  display: inline-block;
+}
+
+/* Halaman tetap bisa diketuk selama transisi berjalan. */
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-group(*) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+}
+
+/* Urutan tumpukan: foto, kartu judul, isi kartunya, lalu menu situs. */
+::view-transition-group(.morph-foto) {
+  z-index: 1;
+}
+::view-transition-group(kartu-judul) {
+  z-index: 2;
+}
+::view-transition-group(.morph-ikon),
+::view-transition-group(.morph-teks) {
+  z-index: 3;
+}
+
+/* Foto dipotong mengikuti bingkainya, bukan digepengkan. */
+::view-transition-old(.morph-foto),
+::view-transition-new(.morph-foto) {
+  height: 100%;
+  object-fit: cover;
+  overflow: clip;
+}
+
+::view-transition-old(.morph-ikon),
+::view-transition-new(.morph-ikon) {
+  height: 100%;
+}
+
+::view-transition-old(.morph-teks),
+::view-transition-new(.morph-teks) {
+  height: 100%;
+  object-fit: contain;
+  object-position: 0 50%;
+}
+
+/* Kartu judul: ukurannya berubah, isi barunya memudar masuk di atas isi lama.
+   Isi lama tidak ikut memudar, agar foto di belakangnya tidak tembus.
+   Bila halaman sebelumnya tidak punya kartu judul, kartunya naik dari bawah. */
+.hero-card {
+  view-transition-name: kartu-judul;
+}
+::view-transition-old(kartu-judul),
+::view-transition-new(kartu-judul) {
+  height: 100%;
+  object-fit: none;
+  object-position: 0 0;
+  overflow: clip;
+}
+::view-transition-old(kartu-judul) {
+  animation: none;
+}
+::view-transition-new(kartu-judul) {
+  animation: 240ms ease both morph-muncul;
+}
+::view-transition-old(kartu-judul):only-child {
+  animation: 160ms ease both morph-hilang;
+}
+@keyframes morph-muncul {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes morph-hilang {
+  to {
+    opacity: 0;
+  }
+}
+::view-transition-new(kartu-judul):only-child {
+  animation: morph-naik 420ms cubic-bezier(0.22, 0.8, 0.2, 1) both;
+}
+@keyframes morph-naik {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+/* Menu, kepala situs, dan Ikana diam di tempatnya, di atas benda yang bergerak:
+   gambar lamanya langsung diganti yang baru, kecuali bila di halaman baru
+   bendanya memang tidak ada. */
+.site-header {
+  view-transition-name: situs-kepala;
+}
+.lang-subnav {
+  view-transition-name: situs-bahasa;
+}
+.side-nav {
+  view-transition-name: situs-menu;
+}
+.side-rail {
+  view-transition-name: situs-ringkasan;
+}
+.tabbar {
+  view-transition-name: situs-tab;
+}
+.tuu-dock {
+  view-transition-name: situs-ikana;
+}
+.world-warp {
+  view-transition-name: situs-dunia;
+}
+.site-header,
+.lang-subnav,
+.side-nav,
+.side-rail,
+.tabbar,
+.tuu-dock,
+.world-warp {
+  view-transition-class: situs;
+}
+::view-transition-group(.situs) {
+  z-index: 10;
+  animation: none;
+}
+::view-transition-group(situs-ikana) {
+  z-index: 11;
+}
+::view-transition-group(situs-dunia) {
+  z-index: 12;
+}
+::view-transition-old(.situs) {
+  display: none;
+}
+::view-transition-old(.situs):only-child {
+  display: block;
+  animation-duration: 160ms;
+}
+::view-transition-new(.situs) {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  ::view-transition-old(*) {
+    display: none !important;
+  }
+}

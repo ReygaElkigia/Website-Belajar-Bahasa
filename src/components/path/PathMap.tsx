@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "@/components/Link";
+import { MorphBadge, MorphText } from "@/components/fx/Morph";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { BookOpen, BookOpenText, Check, ChevronDown, ChevronRight, Flame, GraduationCap, Heart, Infinity as InfinityIcon, Lock, MessageCircle, MessagesSquare, Mic, Notebook, PenLine, Play, Puzzle, RotateCcw, Table2, Timer, Trophy, Volume2, VolumeX } from "lucide-react";
@@ -429,14 +430,18 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
           return (
             <section key={u.id} className="path-unit" aria-labelledby={`pu-${u.id}`} style={lifted}>
               <header className="path-banner" data-done={unitDone || undefined}>
-                <span className="path-banner-icon">
-                  <UnitIcon id={u.id} size={26} />
-                </span>
+                <MorphBadge name={`unit-ikon-${u.id}`}>
+                  <span className="path-banner-icon">
+                    <UnitIcon id={u.id} size={26} />
+                  </span>
+                </MorphBadge>
                 <div className="path-banner-text">
                   <span className="path-banner-kicker">
                     Unit {ui + 1} · {u.level}
                   </span>
-                  <h2 id={`pu-${u.id}`}>{u.title}</h2>
+                  <h2 id={`pu-${u.id}`}>
+                    <MorphText name={`unit-${u.id}`}>{u.title}</MorphText>
+                  </h2>
                 </div>
                 <Link href={`/bahasa/${lang.slug}/${u.id}/`} className="path-banner-book" title="Buku catatan unit: kosakata dan frasa">
                   <Notebook size={20} aria-hidden />

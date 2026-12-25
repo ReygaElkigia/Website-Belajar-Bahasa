@@ -6,6 +6,7 @@ import { unitsDone, useProgress } from "@/lib/progress";
 import { themeFor, themeVars } from "@/data/themes";
 import { ChallengeMeter, formatSpeakers } from "./LangMeta";
 import { SceneBackdrop } from "./anime/SceneBackdrop";
+import { MorphScene } from "./fx/Morph";
 import { Flag } from "@/components/Flag";
 
 export interface LangSummary {
@@ -68,7 +69,9 @@ export function LanguageIndex({
             <li key={l.slug} className="themed" style={themeVars(t)}>
               <Link href={`/bahasa/${l.slug}/jalur/`} className="lang-card">
                 <span className="lang-card-scene">
-                  <SceneBackdrop theme={t} compact lazy sizes="(max-width: 700px) 50vw, 420px" />
+                  <MorphScene slug={l.slug}>
+                    <SceneBackdrop theme={t} compact lazy sizes="(max-width: 700px) 50vw, 420px" />
+                  </MorphScene>
                   <span className="lang-card-theme">{t.name}</span>
                   <span className="lang-card-flag">
                     <Flag slug={l.slug} size={46} />

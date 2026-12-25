@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { ChevronDown, CircleCheck } from "lucide-react";
 import { PASS, useProgress } from "@/lib/progress";
 import { UnitIcon } from "@/components/UnitIcon";
+import { MorphBadge, MorphText } from "@/components/fx/Morph";
 
 export interface UnitSummary {
   id: string;
@@ -78,10 +79,14 @@ function UnitRows({ slug, items, all, scores }: { slug: string; items: UnitSumma
               <span className="unit-num">{done ? <CircleCheck size={22} strokeWidth={1.75} aria-label="Selesai" /> : n + 1}</span>
               <span>
                 <span className="row" style={{ gap: 8 }}>
-                  <span className="unit-badge">
-                    <UnitIcon id={u.id} size={16} />
+                  <MorphBadge name={`unit-ikon-${u.id}`}>
+                    <span className="unit-badge">
+                      <UnitIcon id={u.id} size={16} />
+                    </span>
+                  </MorphBadge>
+                  <span className="unit-title">
+                    <MorphText name={`unit-${u.id}`}>{u.title}</MorphText>
                   </span>
-                  <span className="unit-title">{u.title}</span>
                   <span className="level">{u.level}</span>
                 </span>
                 <span className="small muted" style={{ display: "block", marginTop: 2 }}>
