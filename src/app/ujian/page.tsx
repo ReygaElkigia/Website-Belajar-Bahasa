@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
-import Link from "@/components/Link";
-import { MorphText } from "@/components/fx/Morph";
 import { languages } from "@/data";
 import { exams, questionCount } from "@/data/exams";
 import { PageHero } from "@/components/anime/Themed";
-import { Flag } from "@/components/Flag";
-import { ChevronDown } from "lucide-react";
-import { OpenMyExamLangs } from "@/components/OpenMyExamLangs";
+import { ExamFinder, type ExamGroup, type Tier } from "@/components/exam/ExamFinder";
 
 export const metadata: Metadata = {
   title: "Latihan ujian bahasa",
@@ -19,6 +15,30 @@ function examFamily(name: string) {
   const first = name.split(" ")[0].replace(/-\d$/, "");
   return first === "Latihan" ? name.replace(/\s+[ABC][12]$/, "") : first;
 }
+
+/** Tingkat untuk saringan. Ujian dengan satu skala untuk semua kemampuan (mis. IELTS) masuk ke ketiganya. */
+function tiersOf(id: string, level: string): Tier[] {
+  const cefr = (/-([abc])[12]$/.exec(id)?.[1] ?? /(?:^|\(|CEFR |kira-kira )([ABC])[12]\b/.exec(level)?.[1])?.toUpperCase();
+  if (cefr) return [cefr === "A" ? "Dasar" : cefr === "B" ? "Menengah" : "Mahir"];
+  const n = Number(/^(?:jlpt-n|hsk-)(\d)/.exec(id)?.[1]);
+  if (id.startsWith("jlpt")) return [n >= 4 ? "Dasar" : n >= 2 ? "Menengah" : "Mahir"];
+  if (id.startsWith("hsk")) return [n <= 3 ? "Dasar" : n <= 5 ? "Menengah" : "Mahir"];
+  if (id === "topik-1") return ["Dasar"];
+  if (id === "topik-2") return ["Menengah", "Mahir"];
+  return ["Dasar", "Menengah", "Mahir"];
+}
+
+const GROUPS: ExamGroup[] = languages
+  .map((l) => {
+    const list = exams.filter((e) => e.lang === l.slug);
+    return {
+      slug: l.slug,
+      name: l.name,
+      families: [...new Set(list.map((e) => examFamily(e.name)))].join(", "),
+      items: list.map((e) => ({ id: e.id, name: e.name, org: e.org, level: e.level, count: questionCount(e), parts: e.parts.map((p) => p.id), tiers: tiersOf(e.id, e.level) })),
+    };
+  })
+  .filter((g) => g.items.length);
 
 export default function ExamsPage() {
   return (
@@ -33,41 +53,7 @@ export default function ExamsPage() {
       </PageHero>
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="wrap exam-langs">
-          {/* Satu kelompok per bahasa, terlipat; bahasa yang sedang dipelajari dibuka otomatis. */}
-          {languages
-            .filter((l) => exams.some((e) => e.lang === l.slug))
-            .map((l) => {
-              const list = exams.filter((e) => e.lang === l.slug);
-              return (
-                <details key={l.slug} className="exam-lang" id={`ujian-${l.slug}`} data-lang={l.slug}>
-                  <summary>
-                    <Flag slug={l.slug} size={28} />
-                    <span className="exam-lang-name">
-                      <strong>Bahasa {l.name}</strong>
-                      <span className="small muted">
-                        {list.length} ujian · {[...new Set(list.map((e) => examFamily(e.name)))].join(", ")}
-                      </span>
-                    </span>
-                    <ChevronDown size={20} className="exam-lang-chev" aria-hidden />
-                  </summary>
-                  <div className="exam-card-grid">
-                    {list.map((e) => (
-                      <Link key={e.id} href={`/ujian/${e.id}/`} className="exam-card">
-                        <h3>
-                          <MorphText name={`ujian-${e.id}`}>{e.name}</MorphText>
-                        </h3>
-                        <span className="small muted">{e.org}</span>
-                        <span className="row" style={{ gap: 8, marginTop: 4 }}>
-                          <span className="level">{e.level}</span>
-                          <span className="level">{questionCount(e)} soal latihan</span>
-                        </span>
-                      </Link>
-                    ))}
-                  </div>
-                </details>
-              );
-            })}
-          <OpenMyExamLangs examLang={Object.fromEntries(exams.map((e) => [e.id, e.lang]))} />
+          <ExamFinder groups={GROUPS} />
           <p className="small muted">
             Tutur tidak berafiliasi dengan penyelenggara ujian mana pun. Nama ujian adalah merek milik penyelenggaranya.
             Untuk pendaftaran, jadwal, dan biaya, selalu cek situs resminya.

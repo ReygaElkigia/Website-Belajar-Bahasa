@@ -4,6 +4,7 @@ import { useMemo, useRef, useState } from "react";
 import { Timer } from "lucide-react";
 import type { Exam, PracticePart } from "@/data/exams/types";
 import { useProgress } from "@/lib/progress";
+import { ScoreRing } from "./exam/ScoreRing";
 import { ExamRunner } from "./ExamRunner";
 import { ExamCbt } from "./ExamCbt";
 
@@ -97,15 +98,13 @@ export function ExamParts({ exam, tts, dir, simulate, cbt }: Props) {
                   dengan satu batas waktu ±{sim.minutes} menit. Kalau waktunya
                   habis, soal yang belum dijawab dihitung salah.
                 </p>
-                {best[SIM_ID] !== undefined && (
-                  <p
-                    className="small"
-                    style={{ marginTop: 4, color: "var(--ok)" }}
-                  >
-                    Skor simulasi terbaik: {best[SIM_ID]}%
-                  </p>
-                )}
               </div>
+              {best[SIM_ID] !== undefined && (
+                <ScoreRing
+                  value={best[SIM_ID]}
+                  label="Skor simulasi terbaik"
+                />
+              )}
               <button
                 type="button"
                 className="btn btn-primary"
@@ -134,19 +133,10 @@ export function ExamParts({ exam, tts, dir, simulate, cbt }: Props) {
                   >
                     {p.instructions}
                   </span>
-                  {best[p.id] !== undefined && (
-                    <span
-                      className="small"
-                      style={{
-                        display: "block",
-                        marginTop: 4,
-                        color: "var(--ok)",
-                      }}
-                    >
-                      Skor terbaik: {best[p.id]}%
-                    </span>
-                  )}
                 </span>
+                {best[p.id] !== undefined && (
+                  <ScoreRing value={best[p.id]} label="Skor terbaik" />
+                )}
                 <button
                   type="button"
                   className="btn btn-primary btn-sm"

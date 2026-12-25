@@ -1,5 +1,6 @@
 import Link from "@/components/Link";
 import { MorphText } from "@/components/fx/Morph";
+import { ExamBest } from "@/components/exam/ExamBest";
 import { questionCount } from "@/data/exams";
 import type { Exam } from "@/data/exams/types";
 
@@ -20,6 +21,7 @@ export function ExamCardGrid({ exams }: { exams: Exam[] }) {
             <span className="level">{e.level}</span>
             <span className="level">{questionCount(e)} soal latihan</span>
           </span>
+          <ExamBest id={e.id} parts={e.parts.map((p) => p.id)} />
         </Link>
       ))}
     </div>

@@ -2,11 +2,13 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { Check, ChevronRight, Clock, LogOut, Minus, RotateCcw, X } from "lucide-react";
+import { Check, ChevronDown, ChevronRight, LogOut, Minus, RotateCcw, X } from "lucide-react";
 import type { PracticePart, Question } from "@/data/exams/types";
-import { gainXp, saveExamPart } from "@/lib/progress";
+import { gainXp, getProgress, saveExamPart } from "@/lib/progress";
 import { XP } from "@/data/gamify";
 import { AudioPlayer, Checklist, QuestionInput, isAuto, type Result } from "./ExamRunner";
+import { QuestionMap, type MapGroup, type MarkState } from "./exam/QuestionMap";
+import { ResultTop } from "./exam/ResultTop";
 import BidiText from "./BidiText";
 
 interface Props {
@@ -25,6 +27,18 @@ interface Props {
 
 type Phase = "intro" | "test" | "done";
 type Ask = "exit" | "skip" | "finish" | null;
+
+/** Pengingat sisa waktu (detik), hanya bila bagiannya jauh lebih panjang dari itu. */
+const ALERTS = [300, 60];
+/** Lama pengingat tampil, dalam detik. */
+const ALERT_SHOW = 6;
+
+type Show = "all" | "redo" | "right";
+const SHOW: { id: Show; label: string; has: MarkState[] }[] = [
+  { id: "all", label: "Semua", has: [] },
+  { id: "redo", label: "Perlu diulang", has: ["wrong", "part", "skip"] },
+  { id: "right", label: "Benar", has: ["right", "selfdone"] },
+];
 
 /** Jawaban benar dalam bentuk teks, untuk pembahasan setelah ujian. */
 function answerText(q: Question): string | undefined {
@@ -70,6 +84,12 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
   const [ask, setAsk] = useState<Ask>(null);
   const [timedOut, setTimedOut] = useState(false);
   const [run, setRun] = useState(0);
+  const [map, setMap] = useState(false);
+  const [show, setShow] = useState<Show>("all");
+  // Skor terbaik sebelum percobaan ini, untuk dibandingkan di layar hasil.
+  const [before, setBefore] = useState<number | undefined>(() => getProgress().exams[examId]?.[part.id]);
+  const mapBox = useRef<HTMLDivElement>(null);
+  const review = useRef<HTMLOListElement>(null);
   const getter = useRef<(() => Result | null) | null>(null);
   const body = useRef<HTMLDivElement>(null);
   const q = part.questions[i];
@@ -86,6 +106,11 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
       delete document.body.dataset.exam;
     };
   }, []);
+
+  // Konfeti hanya boleh tampil setelah ujiannya selesai.
+  useEffect(() => {
+    document.body.dataset.exam = phase === "done" ? "done" : "on";
+  }, [phase]);
 
   // Waktu berjalan hanya saat mengerjakan.
   useEffect(() => {
@@ -104,6 +129,19 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
   useEffect(() => {
     body.current?.scrollTo(0, 0);
   }, [i, phase]);
+
+  // Peta soal ditutup dengan Esc atau ketukan di luarnya.
+  useEffect(() => {
+    if (!map) return;
+    const key = (e: KeyboardEvent) => e.key === "Escape" && setMap(false);
+    const tap = (e: PointerEvent) => !mapBox.current?.contains(e.target as Node) && setMap(false);
+    document.addEventListener("keydown", key);
+    document.addEventListener("pointerdown", tap);
+    return () => {
+      document.removeEventListener("keydown", key);
+      document.removeEventListener("pointerdown", tap);
+    };
+  }, [map]);
 
   const finishWith = useCallback(
     (list: (Result | undefined)[]) => {
@@ -125,6 +163,7 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
       return;
     }
     getter.current = null;
+    setMap(false);
     const list = [...answers];
     list[i] = got ?? undefined;
     if (i + 1 >= total) finishWith(list);
@@ -141,7 +180,6 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
     const vals = scored.map((r) => r?.score ?? 0);
     return total ? Math.round((vals.reduce((a, b) => a + b, 0) / total) * 100) : 0;
   }, [scored, total]);
-  const pending = scored.filter((r) => r?.pending).length;
   const awarded = useRef(false);
   useEffect(() => {
     if (phase !== "done") return;
@@ -170,6 +208,9 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
     setLeft(seconds);
     setTimedOut(false);
     setAsk(null);
+    setMap(false);
+    setShow("all");
+    setBefore(getProgress().exams[examId]?.[part.id]);
     awarded.current = false;
     setRun((r) => r + 1);
   };
@@ -179,6 +220,35 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
   const section = origin ? origin.section : part.section;
   const split = phase === "test" && !!q.passage;
   const low = phase === "test" && left <= 60;
+  const alert = phase === "test" ? ALERTS.find((a) => seconds >= a * 2 && left <= a && left > a - ALERT_SHOW) : undefined;
+
+  const groups = useMemo<MapGroup[]>(() => {
+    const out: MapGroup[] = [];
+    for (let k = 0; k < total; k++) {
+      if (!k || (from && from[k] !== from[k - 1])) out.push({ title: from?.[k].title ?? part.title, from: k, to: k + 1 });
+      else out[out.length - 1].to = k + 1;
+    }
+    return out;
+  }, [from, part.title, total]);
+  const states = scored.map((r, k): MarkState => {
+    if (phase !== "done") return k === i ? "now" : k > i ? "todo" : r ? "answered" : "skip";
+    if (!r) return "skip";
+    if (!r.auto) return r.pending ? "self" : "selfdone";
+    return r.score >= 0.99 ? "right" : r.score > 0 ? "part" : "wrong";
+  });
+  const shown = (k: number) => show === "all" || SHOW.find((s) => s.id === show)!.has.includes(states[k]);
+
+  const openReview = (k: number) => {
+    setShow("all");
+    // Menunggu daftarnya lengkap lagi bila tadi disaring.
+    window.setTimeout(() => {
+      const d = review.current?.querySelectorAll("details")[k];
+      if (!d) return;
+      d.open = true;
+      d.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      d.querySelector("summary")?.focus({ preventScroll: true });
+    }, 0);
+  };
 
   // Dirender langsung di <body>: pembungkus halaman memakai transform (animasi masuk),
   // yang membuat position: fixed terkunci di dalamnya.
@@ -191,22 +261,39 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
         </div>
         <div className="cbt-meta">
           <span className="cbt-timer" data-low={low || undefined} role="timer" aria-live="off" title="Sisa waktu">
-            <Clock size={16} aria-hidden />
-            <span className="cbt-meta-label">Sisa waktu</span> {phase === "done" ? "Selesai" : clock(left)}
+            <svg className="cbt-ring" viewBox="0 0 20 20" aria-hidden>
+              <circle cx="10" cy="10" r="8" pathLength="100" />
+              <circle cx="10" cy="10" r="8" pathLength="100" style={{ strokeDashoffset: phase === "done" ? 0 : 100 - (left / seconds) * 100 }} />
+            </svg>
+            {phase !== "done" && <span className="cbt-meta-label">Sisa waktu</span>} {phase === "done" ? "Selesai" : clock(left)}
           </span>
           {phase === "test" && (
-            <span className="cbt-count">
-              <span className="cbt-meta-label">Soal</span> {i + 1} <span className="cbt-meta-label">dari</span>
-              <span aria-hidden className="cbt-slash">/</span> {total}
-            </span>
+            <div ref={mapBox} className="cbt-map">
+              <button type="button" className="cbt-count" aria-expanded={map} aria-controls="cbt-map" title="Peta soal" onClick={() => setMap(!map)}>
+                <span className="cbt-meta-label">Soal</span> {i + 1} <span className="cbt-meta-label">dari</span>
+                <span aria-hidden className="cbt-slash">/</span> {total}
+                <ChevronDown size={16} aria-hidden />
+              </button>
+              {map && (
+                <div id="cbt-map" className="cbt-map-box" role="region" aria-label="Peta soal">
+                  <QuestionMap states={states} groups={groups} />
+                  <p className="small muted">Soal yang sudah ditinggalkan tidak bisa dibuka lagi.</p>
+                </div>
+              )}
+            </div>
           )}
         </div>
       </header>
       {phase === "test" && (
         <div className="cbt-progress" aria-hidden>
-          <i style={{ width: `${(i / total) * 100}%` }} />
+          {states.map((s, k) => (
+            <i key={k} data-state={s} data-start={(k > 0 && groups.some((g) => g.from === k)) || undefined} />
+          ))}
         </div>
       )}
+      <p className="cbt-alert" role="status">
+        {alert && <span key={alert}>Sisa waktu {alert / 60} menit</span>}
+      </p>
       {instruction && phase !== "done" && (
         <p className="cbt-instruction" lang={phase === "test" && q.task ? tts : undefined}>
           {instruction}
@@ -252,26 +339,26 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
         )}
 
         {phase === "done" && (
-          <div className="cbt-sheet cbt-result" aria-live="polite">
+          <div className="cbt-sheet cbt-result">
             <h1>Hasil {part.title}</h1>
             {timedOut && <p className="cbt-warn">Waktu habis. Soal yang belum dijawab dihitung salah.</p>}
-            <div className="cbt-score">
-              <strong>{pending ? "…" : `${pct}%`}</strong>
-              <span>
-                {pending
-                  ? `Nilai sendiri ${pending} tugas di bawah pakai daftar kriteria, lalu skor akhirnya muncul.`
-                  : [
-                      scored.some((r) => r?.auto) &&
-                        `${scored.filter((r) => r && r.auto && r.score >= 0.99).length} benar · ${
-                          scored.filter((r) => r && r.auto && r.score > 0 && r.score < 0.99).length
-                        } sebagian · ${scored.filter((r) => r && r.auto && r.score === 0).length} salah`,
-                      scored.some((r) => r && !r.auto) && `${scored.filter((r) => r && !r.auto).length} dinilai sendiri`,
-                      `${scored.filter((r) => !r).length} tidak dijawab`,
-                    ]
-                      .filter(Boolean)
-                      .join(" · ")}
-              </span>
-            </div>
+            <ResultTop
+              key={run}
+              part={part}
+              scored={scored}
+              pct={pct}
+              before={before}
+              from={from}
+              tts={tts}
+              summary={[
+                scored.some((r) => r?.auto) &&
+                  `${states.filter((s) => s === "right").length} benar · ${states.filter((s) => s === "part").length} sebagian · ${states.filter((s) => s === "wrong").length} salah`,
+                scored.some((r) => r && !r.auto) && `${scored.filter((r) => r && !r.auto).length} dinilai sendiri`,
+                `${scored.filter((r) => !r).length} tidak dijawab`,
+              ]
+                .filter(Boolean)
+                .join(" · ")}
+            />
             <p className="small muted">
               Ini persentase latihan, bukan skor resmi. Tiap penyelenggara punya skala dan pembobotannya sendiri.
             </p>
@@ -310,10 +397,23 @@ export function ExamCbt({ examName, examId, langSlug, part, tts, dir, onExit, ti
 
             <section className="cbt-review">
               <h2>Pembahasan</h2>
-              <ol className="cbt-review-list">
+              <p className="small muted">Ketuk nomor soal untuk langsung ke pembahasannya.</p>
+              <QuestionMap states={states} groups={groups} onPick={openReview} />
+              <div className="cbt-show" role="group" aria-label="Saring pembahasan">
+                {SHOW.map((s) => {
+                  const n = s.has.length ? states.filter((x) => s.has.includes(x)).length : total;
+                  return (
+                    <button key={s.id} type="button" aria-pressed={show === s.id} disabled={!n} onClick={() => setShow(s.id)}>
+                      {s.label} ({n})
+                    </button>
+                  );
+                })}
+              </div>
+              <ol ref={review} className="cbt-review-list">
                 {part.questions.map((x, k) => {
                   const r = scored[k];
-                  const state = !r ? "skip" : !r.auto ? (r.pending ? "self" : "selfdone") : r.score >= 0.99 ? "right" : r.score > 0 ? "part" : "wrong";
+                  if (!shown(k)) return null;
+                  const state = states[k];
                   const key = answerText(x);
                   return (
                     <li key={k} data-state={state}>
