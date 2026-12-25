@@ -1,4 +1,5 @@
 import Link from "@/components/Link";
+import { MorphText } from "@/components/fx/Morph";
 import { questionCount } from "@/data/exams";
 import type { Exam } from "@/data/exams/types";
 
@@ -8,7 +9,9 @@ export function ExamCardGrid({ exams }: { exams: Exam[] }) {
     <div className="exam-card-grid">
       {exams.map((e) => (
         <Link key={e.id} href={`/ujian/${e.id}/`} className="exam-card">
-          <h3>{e.name}</h3>
+          <h3>
+            <MorphText name={`ujian-${e.id}`}>{e.name}</MorphText>
+          </h3>
           <span className="small muted">{e.org}</span>
           <span className="small">
             {e.format.length} bagian ujian, {e.parts.length} bagian latihan

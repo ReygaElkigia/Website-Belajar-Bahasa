@@ -46,6 +46,12 @@ export function WorldTransition({ langs }: { langs: LangMeta[] }) {
       if (!to || to === from) return;
       const meta = langs.find((l) => l.slug === to);
       if (!meta) return;
+      // Kartu bahasa yang fotonya terlihat membesar sendiri menjadi halamannya.
+      const photo = a.querySelector(".lang-card-scene > .scene");
+      if (photo && photo.getBoundingClientRect().height > 0 && "startViewTransition" in document) {
+        sfx.magic();
+        return;
+      }
       e.preventDefault();
       timers.current.forEach(clearTimeout);
       timers.current = [];

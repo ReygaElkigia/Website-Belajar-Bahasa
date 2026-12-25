@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
+import { MorphText } from "@/components/fx/Morph";
 import { languages } from "@/data";
 import { exams, questionCount } from "@/data/exams";
 import { PageHero } from "@/components/anime/Themed";
@@ -52,7 +53,9 @@ export default function ExamsPage() {
                   <div className="exam-card-grid">
                     {list.map((e) => (
                       <Link key={e.id} href={`/ujian/${e.id}/`} className="exam-card">
-                        <h3>{e.name}</h3>
+                        <h3>
+                          <MorphText name={`ujian-${e.id}`}>{e.name}</MorphText>
+                        </h3>
                         <span className="small muted">{e.org}</span>
                         <span className="row" style={{ gap: 8, marginTop: 4 }}>
                           <span className="level">{e.level}</span>

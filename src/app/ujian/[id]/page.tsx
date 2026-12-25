@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
+import { MorphText } from "@/components/fx/Morph";
 import { notFound } from "next/navigation";
 import { ExternalLink, Info } from "lucide-react";
 import { getLanguage } from "@/data";
@@ -57,7 +58,9 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
             <span aria-hidden>/</span>
             <span>{e.name}</span>
           </nav>
-          <h1>{e.name}</h1>
+          <h1>
+            <MorphText name={`ujian-${e.id}`}>{e.name}</MorphText>
+          </h1>
           <p className="muted" dir="auto">
             {e.fullName}
           </p>

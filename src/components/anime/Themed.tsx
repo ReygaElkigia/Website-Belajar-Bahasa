@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { themeFor, themeVars, type AnimeTheme } from "@/data/themes";
+import { MorphScene } from "@/components/fx/Morph";
 import { Particles } from "./Particles";
 import { Parallax } from "./Parallax";
 import { SceneBackdrop } from "./SceneBackdrop";
@@ -34,19 +35,21 @@ export function PageHero({
   const t = themeFor(slug);
   return (
     <div className="page-anime-head">
-      <section className="anime-hero" style={{ "--hero-h": `${height}px` } as React.CSSProperties} aria-label={`Ilustrasi tema ${t.name}`}>
-        <Parallax>
-          <SceneBackdrop theme={t} compact />
-          <Particles kind={t.particle} seed={t.id.length + 3} density={0.8} />
-        </Parallax>
-        {/* Halaman umum memakai foto bahasa yang sedang dipelajari, jadi nama tema bawaan tidak cocok. */}
-        {showTag && t.id !== "default" && (
-          <span className="theme-tag" title={t.mood}>
-            <i aria-hidden />
-            {t.name}
-          </span>
-        )}
-      </section>
+      <MorphScene slug={slug}>
+        <section className="anime-hero" style={{ "--hero-h": `${height}px` } as React.CSSProperties} aria-label={`Ilustrasi tema ${t.name}`}>
+          <Parallax>
+            <SceneBackdrop theme={t} compact />
+            <Particles kind={t.particle} seed={t.id.length + 3} density={0.8} />
+          </Parallax>
+          {/* Halaman umum memakai foto bahasa yang sedang dipelajari, jadi nama tema bawaan tidak cocok. */}
+          {showTag && t.id !== "default" && (
+            <span className="theme-tag" title={t.mood}>
+              <i aria-hidden />
+              {t.name}
+            </span>
+          )}
+        </section>
+      </MorphScene>
       <div className="wrap">
         <div className="hero-card" style={{ "--overlap": `${overlap}px` } as React.CSSProperties}>
           {children}

@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import Link from "@/components/Link";
+import { MorphText } from "@/components/fx/Morph";
 import { conceptById, languages, onlineLanguages } from "@/data";
 import { unitsInEveryLanguage } from "@/data/curriculum";
 import { HeroGreeting, type Greeting } from "@/components/HeroGreeting";
@@ -146,7 +147,9 @@ export default function Home() {
                 <Link className="home-exam" href={`/ujian/${e.id}/`}>
                   <Flag slug={e.lang} size={30} />
                   <span className="home-exam-body">
-                    <strong>{e.name}</strong>
+                    <strong>
+                      <MorphText name={`ujian-${e.id}`}>{e.name}</MorphText>
+                    </strong>
                     <span className="small muted">{e.org}</span>
                   </span>
                   <span className="home-exam-count small">{questionCount(e)} soal</span>

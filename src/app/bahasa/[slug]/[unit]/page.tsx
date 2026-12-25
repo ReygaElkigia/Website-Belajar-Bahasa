@@ -13,6 +13,7 @@ import { LiveNativeBadge, NativePrefetch } from "@/components/NativeLive";
 import { creditFor } from "@/data/audioCredits";
 import { PageHero, Themed } from "@/components/anime/Themed";
 import { UnitIcon } from "@/components/UnitIcon";
+import { MorphBadge, MorphText } from "@/components/fx/Morph";
 import { Flag } from "@/components/Flag";
 import { RealSentences } from "@/components/kalimat/RealSentences";
 import { PremiumGate } from "@/components/account/PremiumGate";
@@ -74,10 +75,12 @@ export default async function UnitPage({ params }: { params: Params }) {
             <span className="level">{u.level}</span>
           </div>
           <h1 className="unit-heading">
-            <span className="unit-badge unit-badge-lg">
-              <UnitIcon id={u.id} size={28} />
-            </span>
-            {u.title}
+            <MorphBadge name={`unit-ikon-${u.id}`}>
+              <span className="unit-badge unit-badge-lg">
+                <UnitIcon id={u.id} size={28} />
+              </span>
+            </MorphBadge>
+            <MorphText name={`unit-${u.id}`}>{u.title}</MorphText>
           </h1>
           <p className="lead">{u.summary}</p>
           <VoiceNotice tts={l.tts} name={l.name} />
