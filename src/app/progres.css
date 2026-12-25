@@ -1,0 +1,898 @@
+/* =========================================================
+   Halaman Progres: grafik dan kalender per hari, lencana,
+   dan kartu per bahasa (components/progress/).
+   ========================================================= */
+
+@property --ring {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+/* ---------- Bilah kemajuan ---------- */
+
+.pg-fill {
+  display: block;
+  width: 100%;
+  height: 10px;
+  overflow: hidden;
+  border: 1.5px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet-2);
+}
+
+.pg-fill i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--pen);
+  transition: width 900ms var(--ease);
+}
+
+html[data-theme="dark"] .pg-fill {
+  border-color: var(--rule-strong);
+}
+
+.level-bar .pg-fill {
+  height: 14px;
+}
+
+/* ---------- Kartu level ---------- */
+
+.level-box {
+  container-type: inline-size;
+}
+
+@container (min-width: 480px) {
+  .level-card {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .level-card .goal-box {
+    grid-column: 1 / -1;
+  }
+}
+
+@container (min-width: 760px) {
+  .level-card {
+    grid-template-columns: auto minmax(0, 1fr) 260px;
+  }
+
+  .level-card .goal-box {
+    grid-column: auto;
+  }
+}
+
+/* ---------- Target harian ---------- */
+
+.goal-ring {
+  --ring: var(--pct);
+  background:
+    radial-gradient(circle, var(--sheet) 0 58%, transparent 59%),
+    conic-gradient(var(--pen) calc(var(--ring) * 1%), var(--sheet-2) 0);
+  transition: --ring 800ms var(--ease);
+}
+
+@starting-style {
+  .goal-ring {
+    --ring: 0;
+  }
+}
+
+.goal-ring[data-met] {
+  animation: pg-pop 520ms var(--ease) 500ms;
+}
+
+@keyframes pg-pop {
+  40% {
+    scale: 1.08;
+  }
+}
+
+/* ---------- Empat angka ringkas ---------- */
+
+.pg-stats {
+  gap: 14px;
+}
+
+.pg-stats > div {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+}
+
+.pg-stats svg {
+  color: var(--pen);
+}
+
+.pg-stats [data-k="run"] svg {
+  color: #e2622b;
+}
+
+.pg-stats dd {
+  font-size: 36px;
+}
+
+/* ---------- Hari demi hari ---------- */
+
+.days {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.days[data-cal] {
+  padding: 20px;
+  border: 2px solid var(--stroke);
+  border-radius: 24px;
+  background: var(--sheet);
+  box-shadow: var(--hard);
+}
+
+/* Diukur dari lebar bagiannya, bukan layar: di desktop ada kolom ringkasan di kanan. */
+#hari {
+  container-type: inline-size;
+}
+
+@container (min-width: 760px) {
+  .days[data-cal] {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 20px 36px;
+    padding: 24px 28px;
+  }
+
+  .days[data-cal] .days-info {
+    grid-column: 1 / -1;
+  }
+}
+
+.days-info {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 2px 20px;
+  min-height: 72px;
+}
+
+.days-info > * {
+  margin: 0;
+  animation: days-slide 260ms var(--ease);
+}
+
+@keyframes days-slide {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+}
+
+.days-date {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  gap: 0 8px;
+  font-weight: 700;
+}
+
+.days-date .muted {
+  font-weight: 500;
+}
+
+.days-xp {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.days-xp small {
+  color: var(--ink-2);
+  font-size: 16px;
+}
+
+.days-notes {
+  display: grid;
+  gap: 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.days-notes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.days-notes svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--ink-2);
+}
+
+.days-notes li[data-tone="ok"] svg {
+  color: var(--ok);
+}
+
+.days-chart {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  min-width: 0;
+}
+
+.days-range {
+  justify-self: start;
+}
+
+.days-range button {
+  min-height: 40px;
+  padding-inline: 16px;
+  transition: background-color 160ms ease;
+}
+
+.days-range button[aria-pressed="true"] {
+  background: var(--pen);
+  color: var(--on-pen, #fff);
+}
+
+.days-plot {
+  position: relative;
+  display: grid;
+  height: 210px;
+  /* Ruang angka di atas batang; label hari menggantung di bawah garis dasar. */
+  margin: 22px 48px 26px 0;
+  border-bottom: 2px solid var(--rule-strong);
+  touch-action: pan-y;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.days:not([data-cal]) .days-plot {
+  height: 130px;
+}
+
+.days-goal {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  left: 0;
+  border-top: 2px dashed var(--rule-strong);
+  pointer-events: none;
+  transition: bottom 600ms var(--ease);
+}
+
+.days-goal span {
+  position: absolute;
+  left: calc(100% + 6px);
+  color: var(--ink-2);
+  font-size: 12px;
+  line-height: 1.15;
+  transform: translateY(-50%);
+}
+
+.days-col {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-width: 0;
+  height: 100%;
+  padding: 0 1px;
+  border: 0;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  cursor: pointer;
+}
+
+.days-col[data-show] {
+  background: var(--pen-wash);
+}
+
+.days-col:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.days-bar {
+  position: relative;
+  display: block;
+  width: min(100%, 38px);
+  border: 2px solid var(--stroke);
+  border-bottom: 0;
+  border-radius: 6px 6px 0 0;
+  background: color-mix(in srgb, var(--pen) 38%, var(--sheet));
+  transition: height 700ms var(--ease);
+}
+
+.days-plot[data-range="28"] .days-bar {
+  border-width: 1.5px 1.5px 0;
+  border-radius: 4px 4px 0 0;
+}
+
+.days-bar[data-met] {
+  background: var(--pen);
+}
+
+.days-bar[data-zero] {
+  border: 0;
+}
+
+html[data-theme="dark"] .days-bar {
+  border-color: var(--rule-strong);
+}
+
+.days-val {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(100% + 2px);
+  left: 50%;
+  padding: 0 3px;
+  border-radius: 4px;
+  background: var(--sheet);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  transform: translateX(-50%);
+}
+
+.days-col[data-show] .days-val {
+  background: var(--stroke);
+  color: #fff;
+}
+
+.days-label {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 50%;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  transform: translateX(-50%);
+}
+
+.days-col[data-today] .days-label,
+.days-col[data-show] .days-label {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.days-sum {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.days-sum strong {
+  color: var(--ink);
+}
+
+/* Kalender */
+.days-head,
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.days-head {
+  margin-bottom: 6px;
+  color: var(--ink-2);
+  font-size: 12px;
+  text-align: center;
+}
+
+.days-cell {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0;
+  border: 1.5px solid var(--rule);
+  border-radius: 10px;
+  background: var(--sheet);
+  color: var(--ink-2);
+  font: 600 14px/1 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: scale 200ms var(--ease);
+}
+
+.days[data-seen] .days-cell {
+  animation: days-cell 360ms var(--ease) backwards;
+}
+
+@keyframes days-cell {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+
+.days-cell:disabled {
+  border-style: dashed;
+  opacity: 0.5;
+  cursor: default;
+}
+
+.days-cell[data-state="some"],
+.days-legend i[data-state="some"] {
+  border-color: var(--pen);
+  background: color-mix(in srgb, var(--pen) 22%, var(--sheet));
+  color: var(--ink);
+}
+
+.days-cell[data-state="met"],
+.days-legend i[data-state="met"] {
+  border-color: var(--stroke);
+  background: var(--pen);
+  color: var(--on-pen, #fff);
+}
+
+.days-cell[data-state="frozen"],
+.days-legend i[data-state="frozen"] {
+  border-color: #2f7fd8;
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, #2f7fd8 28%, var(--sheet)) 0 4px, var(--sheet) 4px 8px);
+  color: var(--ink);
+}
+
+.days-cell[data-today] {
+  border-width: 2.5px;
+  border-color: var(--stroke);
+  font-weight: 800;
+}
+
+html[data-theme="dark"] .days-cell[data-today] {
+  border-color: var(--ink);
+}
+
+.days-cell[data-show] {
+  scale: 1.12;
+  box-shadow: var(--hard-sm);
+}
+
+.days-cell:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.days-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 12px 0 0;
+  padding: 0;
+  color: var(--ink-2);
+  list-style: none;
+}
+
+.days-legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.days-legend i {
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid;
+  border-radius: 4px;
+}
+
+/* ---------- Lencana ---------- */
+
+#lencana,
+#hari {
+  scroll-margin-top: 90px;
+}
+
+.badge-cell {
+  display: grid;
+  animation: demo-rise 420ms var(--ease) backwards;
+}
+
+.badge-item {
+  align-content: start;
+  width: 100%;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    transform 180ms var(--ease),
+    box-shadow 180ms var(--ease);
+}
+
+.badge-item:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: var(--hard);
+}
+
+.badge-item:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.badge-item:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 3px;
+}
+
+/* Kabur di seluruh kartu membuat tulisannya sulit dibaca; medalinya sendiri sudah kelabu. */
+.badge-item[data-got="false"] {
+  opacity: 1;
+}
+
+.badge-item[data-got="false"] .badge-ico {
+  opacity: 0.7;
+}
+
+.badge-item .pg-fill {
+  height: 8px;
+  margin-top: 2px;
+}
+
+.badge-got {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  color: var(--ok);
+  font-weight: 700;
+}
+
+.badge-dialog {
+  width: min(380px, calc(100vw - 32px));
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  border: 2px solid var(--stroke);
+  border-radius: 24px;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--hard-lg);
+}
+
+.badge-dialog[open] {
+  animation: badge-open 380ms var(--ease);
+}
+
+.badge-dialog::backdrop {
+  background: rgb(14 17 36 / 0.6);
+  animation: badge-fade 240ms ease;
+}
+
+@keyframes badge-open {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.9);
+  }
+}
+
+@keyframes badge-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.badge-sheet {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 24px;
+  text-align: center;
+}
+
+.badge-sheet h3,
+.badge-sheet p {
+  margin: 0;
+}
+
+.badge-sheet h3 {
+  font-size: 24px;
+}
+
+.badge-close {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.badge-close:hover {
+  background: var(--sheet-2);
+}
+
+.badge-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  perspective: 700px;
+}
+
+.badge-rays {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  margin: -150px 0 0 -150px;
+  background: repeating-conic-gradient(color-mix(in srgb, var(--pop) 34%, transparent) 0 15deg, transparent 0 30deg);
+  -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 62%);
+  mask-image: radial-gradient(circle, #000 20%, transparent 62%);
+  animation: badge-rays 24s linear infinite;
+}
+
+@keyframes badge-rays {
+  to {
+    rotate: 1turn;
+  }
+}
+
+.badge-medal {
+  position: relative;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transform-style: preserve-3d;
+  transition: transform 160ms ease-out;
+  cursor: pointer;
+}
+
+.badge-medal:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.badge-medal > span,
+.badge-medal svg {
+  display: block;
+}
+
+.badge-dialog[open][data-got="true"] .badge-medal > span {
+  animation: badge-spin 900ms var(--ease);
+}
+
+.badge-need {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.badge-need .pg-fill {
+  height: 14px;
+}
+
+.badge-need .btn {
+  margin-top: 8px;
+}
+
+/* ---------- Perisai ---------- */
+
+.shield-steps {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.shield-steps i {
+  width: 26px;
+  height: 10px;
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 999px;
+  background: var(--sheet-2);
+}
+
+.shield-steps i[data-on] {
+  border-color: #2f7fd8;
+  background: #2f7fd8;
+}
+
+/* ---------- Per bahasa ---------- */
+
+.lang-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  align-items: start;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lang-prog {
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+}
+
+.lang-prog h3 {
+  margin: 0;
+}
+
+.lang-prog h3 button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 64px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.lang-prog h3 button:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 3px;
+}
+
+.lang-prog h3 button > svg:last-child {
+  flex: none;
+  transition: rotate 240ms var(--ease);
+}
+
+.lang-prog[data-open] h3 button > svg:last-child {
+  rotate: 180deg;
+}
+
+.lang-prog-text {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.lang-prog-text strong {
+  font-size: 17px;
+}
+
+.lang-prog-fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 320ms var(--ease);
+}
+
+.lang-prog[data-open] .lang-prog-fold {
+  grid-template-rows: 1fr;
+}
+
+.lang-prog-fold > div {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.lang-prog-fold ul {
+  display: grid;
+  margin: 0;
+  padding: 0 8px;
+  list-style: none;
+}
+
+.lang-prog-fold li a {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr) auto 16px;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 8px;
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.lang-prog-fold li a:hover {
+  background: var(--pen-wash);
+}
+
+.lang-prog-fold a:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: -3px;
+}
+
+.lang-prog-num {
+  min-width: 52px;
+  color: var(--ink-2);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.lang-prog-fold .btn {
+  margin: 10px 16px 18px;
+}
+
+/* ---------- Layar kecil dan gerak minimal ---------- */
+
+@media (max-width: 520px) {
+  .days[data-cal] {
+    padding: 16px 14px;
+  }
+
+  .days-info {
+    min-height: 92px;
+  }
+
+  .days-plot {
+    height: 170px;
+  }
+
+  .badge-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pg-stats > div {
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge-rays,
+  .badge-dialog[open],
+  .badge-cell,
+  .days-info > *,
+  .days[data-seen] .days-cell {
+    animation: none;
+  }
+
+  .pg-fill i,
+  .days-bar {
+    transition-delay: 0ms !important;
+  }
+}
+
+/* Saat grafik dan kalender ditumpuk, rincian harinya menempel di atas:
+   hari yang diketuk di kalender langsung terbaca tanpa menggulir balik. */
+@container (max-width: 759.98px) {
+  .days[data-cal] .days-info {
+    position: sticky;
+    z-index: 5;
+    top: 62px;
+    margin: -8px -4px 0;
+    padding: 8px 4px;
+    border-bottom: 2px solid var(--rule);
+    background: var(--sheet);
+    transition: top 220ms var(--ease);
+  }
+
+  /* Header menyingkir saat menggulir turun di layar sempit (anime.css). */
+  @media (max-width: 859px) {
+    html[data-scroll-dir="down"] .days[data-cal] .days-info {
+      top: 0;
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  #hari .days[data-cal] .days-info {
+    top: 0;
+  }
+}

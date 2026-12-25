@@ -621,7 +621,7 @@ export function Companion() {
         say(L.fill(L.pick(L.GAME.badge), { badge: badgeById[e.id]?.name ?? e.id }), {
           mood: "proud",
           priority: 2,
-          actions: [{ label: "Lihat lencana", href: "/progres/" }],
+          actions: [{ label: "Lihat lencana", href: "/progres/#lencana" }],
         });
       } else if (e.type === "goal") {
         say(L.pick(L.GAME.goal), { mood: "cheer", priority: 2 });

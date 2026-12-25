@@ -66,6 +66,7 @@ export function GameLayer() {
           const b = badgeById[e.id];
           title = `Lencana baru: ${b?.name ?? e.id}`;
           body = b?.how ?? "";
+          link = { href: "/progres/#lencana", label: "Lihat lencana" };
           icon = (
             <span className="toast-badge">
               <BadgeIcon icon={b?.icon ?? "star"} size={56} />

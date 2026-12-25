@@ -3,20 +3,22 @@
 import Link from "@/components/Link";
 import { useEffect, useState } from "react";
 import { unitsFor } from "@/data/curriculum";
-import { Award, Shield } from "lucide-react";
+import { Award, BookOpenCheck, Brain, Flame, Languages, Shield } from "lucide-react";
 import { MAX_SHIELDS, PASS, SHIELD_EVERY, learnedCount, resetProgress, setGoal, streak, today, useProgress } from "@/lib/progress";
-import { BADGES, GOALS, levelInfo } from "@/data/gamify";
+import { GOALS, levelInfo } from "@/data/gamify";
 import { Mascot } from "./mascot/Mascot";
-import { BadgeIcon } from "./mascot/BadgeIcon";
+import { BadgeWall } from "./progress/BadgeWall";
+import { DaysPanel } from "./progress/DaysPanel";
+import { Fill } from "./progress/Fill";
+import { LangCards } from "./progress/LangCards";
 import { AppPanel } from "./pwa/AppPanel";
 import { BackupPanel } from "./BackupPanel";
 import { CountUp } from "./fx/CountUp";
 import { TuuSettingsPanel } from "./companion/TuuSettingsPanel";
 import { Flag } from "@/components/Flag";
-import { READING_IDS, WORK_PART_IDS, WRITING_PART_IDS, workExamId, writingExamId } from "@/data/progressMeta";
+import { workExamId, writingExamId } from "@/data/progressMeta";
+import { useCurrentLang } from "@/lib/currentLang";
 import { LeaderboardMini } from "./Leaderboard";
-
-const DAYS = 28;
 
 export interface LangLite {
   slug: string;
@@ -27,16 +29,17 @@ export interface LangLite {
 export function ProgressView({ languages, conceptCount }: { languages: LangLite[]; conceptCount: number }) {
   const p = useProgress();
   const [confirm, setConfirm] = useState(false);
-  const [allBadges, setAllBadges] = useState(false);
+  const current = useCurrentLang();
   // Isi halaman bergantung pada tanggal dan penyimpanan perangkat, jadi hanya dirender di peramban.
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
+  // Tautan seperti /progres/#lencana dibuka sebelum bagiannya ada, jadi digulir setelah isinya tampil.
+  useEffect(() => {
+    if (mounted && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, [mounted]);
   if (!mounted) return <div style={{ minHeight: 480 }} aria-busy="true" />;
 
-  const active = languages.filter((l) => p.done[l.slug] || p.cards[l.slug] || p.reads[l.slug] || p.exams[workExamId(l.slug)] || p.exams[writingExamId(l.slug)]);
-  const readsDone = (slug: string) => READING_IDS.filter((id) => (p.reads[slug]?.[id] ?? 0) >= PASS).length;
-  const writeDone = (slug: string) => WRITING_PART_IDS.filter((id) => p.exams[writingExamId(slug)]?.[id] !== undefined).length;
-  const workDone = (slug: string) => WORK_PART_IDS.filter((id) => p.exams[workExamId(slug)]?.[id] !== undefined).length;
+  const active = languages.filter((l) => p.path[l.slug] || p.grammar[l.slug] || p.done[l.slug] || p.cards[l.slug] || p.reads[l.slug] || p.exams[workExamId(l.slug)] || p.exams[writingExamId(l.slug)]);
   const unitsDone = languages.reduce(
     (n, l) => n + Object.values(p.done[l.slug] ?? {}).filter((s) => s >= PASS).length,
     0,
@@ -44,8 +47,6 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
   const words = languages.reduce((n, l) => n + learnedCount(p, l.slug), 0);
   const run = streak(p.days, p.frozen);
 
-  const set = new Set(p.days);
-  const frozen = new Set(p.frozen);
   const toShield = SHIELD_EVERY - (run % SHIELD_EVERY);
   const certs = Object.entries(p.certs).flatMap(([slug, lv]) =>
     Object.entries(lv).map(([level, date]) => ({ slug, level, date, name: languages.find((l) => l.slug === slug)?.name ?? slug })),
@@ -63,13 +64,6 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
       return { slug: l.slug, name: l.name, level, done, total: inLevel.length };
     })
     .filter((x): x is NonNullable<typeof x> => x !== null && x.done > 0);
-  const cells = Array.from({ length: DAYS }, (_, k) => {
-    const d = new Date();
-    d.setDate(d.getDate() - (DAYS - 1 - k));
-    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-    return { key, on: set.has(key), frozen: frozen.has(key), label: d.toLocaleDateString("id-ID", { day: "numeric", month: "long" }) };
-  });
-
   const lv = levelInfo(p.xp);
   const todayXp = p.xpDays[today()] ?? 0;
   const goalPct = Math.min(100, Math.round((todayXp / p.goal) * 100));
@@ -77,13 +71,14 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
   return (
     // minmax(0, 1fr): tabel per bahasa yang lebar cukup digeser di dalam kotaknya, bukan melebarkan halaman.
     <div className="stack" style={{ display: "grid", gap: 56, gridTemplateColumns: "minmax(0, 1fr)" }}>
-      <section className="level-card">
+      <div className="level-box">
+        <section className="level-card">
         <Mascot mood={goalPct >= 100 ? "cheer" : todayXp > 0 ? "happy" : "idle"} size={132} live />
         <div className="level-main">
           <p className="small muted">Level {lv.level}</p>
           <h2>{lv.title}</h2>
-          <div className="bar mt-3" aria-hidden>
-            <i style={{ width: `${lv.pct}%` }} />
+          <div className="mt-3 level-bar">
+            <Fill value={lv.into} max={lv.span} />
           </div>
           <p className="small muted mt-2">
             <CountUp value={p.xp} /> XP total. {lv.next - p.xp} XP lagi menuju level {lv.level + 1}.
@@ -100,7 +95,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
           <p className="small" style={{ fontWeight: 600 }}>
             Target harian
           </p>
-          <div className="goal-ring" style={{ "--pct": goalPct } as React.CSSProperties}>
+          <div className="goal-ring" data-met={goalPct >= 100 || undefined} style={{ "--pct": goalPct } as React.CSSProperties}>
             <span>
               {todayXp}
               <small>/{p.goal}</small>
@@ -114,56 +109,33 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
             ))}
           </div>
         </div>
-      </section>
+        </section>
+      </div>
 
-      <section>
-        <h2 style={{ fontSize: 22, marginBottom: 6 }}>Lencana</h2>
-        <p className="small muted" style={{ marginBottom: 18 }}>
-          {p.badges.length} dari {BADGES.length} lencana terkumpul.
-        </p>
-        <ul className="badge-grid">
-          {/* Lencana yang sudah didapat lebih dulu; sisanya cukup tiga, selebihnya lewat tombol. */}
-          {[...BADGES]
-            .sort((a, b) => Number(p.badges.includes(b.id)) - Number(p.badges.includes(a.id)))
-            .filter((b, i) => allBadges || p.badges.includes(b.id) || i < p.badges.length + 3)
-            .map((b) => {
-            const got = p.badges.includes(b.id);
-            return (
-              <li key={b.id} className="badge-item" data-got={got}>
-                <BadgeIcon icon={b.icon} size={64} locked={!got} />
-                <strong>{b.name}</strong>
-                <span className="tiny muted">{b.how}</span>
-              </li>
-            );
-          })}
-        </ul>
-        {BADGES.length > p.badges.length + 3 && (
-          <button type="button" className="btn btn-sm mt-4" aria-expanded={allBadges} onClick={() => setAllBadges((v) => !v)}>
-            {allBadges ? "Tampilkan lebih sedikit" : `Lihat semua ${BADGES.length} lencana`}
-          </button>
-        )}
-      </section>
-
-      <dl className="stats">
-        <div>
+      <dl className="stats pg-stats">
+        <div data-k="run">
+          <Flame size={24} strokeWidth={2.25} aria-hidden />
           <dt>Runtunan hari belajar</dt>
           <dd>
             <CountUp value={run} />
           </dd>
         </div>
-        <div>
+        <div data-k="unit">
+          <BookOpenCheck size={24} strokeWidth={2.25} aria-hidden />
           <dt>Unit selesai</dt>
           <dd>
             <CountUp value={unitsDone} />
           </dd>
         </div>
-        <div>
+        <div data-k="word">
+          <Brain size={24} strokeWidth={2.25} aria-hidden />
           <dt>Kata yang sudah melekat</dt>
           <dd>
             <CountUp value={words} />
           </dd>
         </div>
-        <div>
+        <div data-k="lang">
+          <Languages size={24} strokeWidth={2.25} aria-hidden />
           <dt>Bahasa yang dipelajari</dt>
           <dd>
             <CountUp value={active.length} />
@@ -171,22 +143,17 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
         </div>
       </dl>
 
-      <section>
-        <h2 style={{ fontSize: 22, marginBottom: 16 }}>Empat minggu terakhir</h2>
-        <div className="calendar" role="img" aria-label={`${cells.filter((c) => c.on).length} hari aktif dalam ${DAYS} hari terakhir`}>
-          {cells.map((c) => (
-            <i
-              key={c.key}
-              data-on={c.on}
-              data-frozen={!c.on && c.frozen ? "" : undefined}
-              title={`${c.label}${c.key === today() ? " (hari ini)" : ""}${!c.on && c.frozen ? " · diselamatkan perisai" : ""}`}
-            />
-          ))}
-        </div>
-        <p className="small muted mt-3">
-          Satu kotak itu satu hari. Kotak biru artinya hari itu kamu menyelesaikan kuis atau kartu hafalan
-          {cells.some((c) => !c.on && c.frozen) ? "; kotak bergaris berarti hari itu diselamatkan perisai runtunan" : ""}.
+      <section id="hari">
+        <h2 style={{ fontSize: 22, marginBottom: 6 }}>Hari demi hari</h2>
+        <p className="small muted" style={{ marginBottom: 18 }}>
+          Ketuk satu hari, atau geser jarimu di atas grafik, untuk melihat rinciannya.
         </p>
+        <DaysPanel p={p} langs={languages} />
+      </section>
+
+      <section id="lencana">
+        <h2 style={{ fontSize: 22, marginBottom: 6 }}>Lencana</h2>
+        <BadgeWall p={p} slug={current ?? active[0]?.slug ?? null} />
       </section>
 
       <section id="perisai" className="shield-card">
@@ -212,6 +179,11 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
                 ? `Belajar ${SHIELD_EVERY} hari berturut-turut untuk mendapat perisai pertama.`
                 : `${toShield} hari lagi menuju perisai berikutnya.`}
           </p>
+          <div className="shield-steps" aria-hidden>
+            {Array.from({ length: SHIELD_EVERY }, (_, k) => (
+              <i key={k} data-on={p.shields >= MAX_SHIELDS || k < run % SHIELD_EVERY || undefined} style={{ animationDelay: `${k * 60}ms` }} />
+            ))}
+          </div>
         </div>
       </section>
 
@@ -248,9 +220,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
                 <span className="small">
                   {n.name} {n.level}: {n.done} dari {n.total} unit
                 </span>
-                <div className="bar" aria-hidden>
-                  <i style={{ width: `${Math.round((n.done / n.total) * 100)}%` }} />
-                </div>
+                <Fill value={n.done} max={n.total} />
               </li>
             ))}
           </ul>
@@ -268,78 +238,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
             </Link>
           </div>
         ) : (
-          <div style={{ overflowX: "auto" }}>
-            <table className="progress-table">
-              <thead>
-                <tr>
-                  <th scope="col">Bahasa</th>
-                  <th scope="col" style={{ minWidth: 160 }}>
-                    Unit selesai
-                  </th>
-                  <th scope="col" className="num">
-                    Kata melekat
-                  </th>
-                  <th scope="col" className="num">
-                    Bacaan
-                  </th>
-                  <th scope="col" className="num">
-                    Menulis
-                  </th>
-                  <th scope="col" className="num">
-                    Latihan kerja
-                  </th>
-                  <th scope="col">
-                    <span className="sr-only">Tindakan</span>
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {active.map((l) => {
-                  const done = Object.values(p.done[l.slug] ?? {}).filter((s) => s >= PASS).length;
-                  return (
-                    <tr key={l.slug}>
-                      <th scope="row" style={{ color: "var(--ink)" }}>
-                        <span className="flag-label">
-                          <Flag slug={l.slug} size={22} /> {l.name}
-                        </span>
-                      </th>
-                      <td>
-                        <div className="row" style={{ flexWrap: "nowrap" }}>
-                          <div className="bar" style={{ flex: 1, minWidth: 80 }}>
-                            <i style={{ width: `${(done / unitsFor(l.slug).length) * 100}%` }} />
-                          </div>
-                          <span className="tiny" style={{ whiteSpace: "nowrap" }}>
-                            {done} / {unitsFor(l.slug).length}
-                          </span>
-                        </div>
-                      </td>
-                      <td className="num">
-                        {learnedCount(p, l.slug)} / {conceptCount}
-                      </td>
-                      <td className="num">
-                        <Link href={`/bahasa/${l.slug}/bacaan/`}>
-                          {readsDone(l.slug)} / {READING_IDS.length}
-                        </Link>
-                      </td>
-                      <td className="num">
-                        <Link href={`/bahasa/${l.slug}/menulis/`}>
-                          {writeDone(l.slug)} / {WRITING_PART_IDS.length}
-                        </Link>
-                      </td>
-                      <td className="num">
-                        <Link href={`/bahasa/${l.slug}/kerja/`}>
-                          {workDone(l.slug)} / {WORK_PART_IDS.length}
-                        </Link>
-                      </td>
-                      <td style={{ textAlign: "right" }}>
-                        <Link href={`/bahasa/${l.slug}/jalur/`}>Lanjutkan</Link>
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
+          <LangCards p={p} langs={[...active].sort((a, b) => Number(b.slug === current) - Number(a.slug === current))} conceptCount={conceptCount} />
         )}
       </section>
 
