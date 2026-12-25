@@ -25,7 +25,8 @@ const SCRIPTS: Record<string, { guides: WriteGuides; prefix?: string }> = {
 /** Bahasa ini punya pelajaran huruf di Jalur. */
 export const hasLetterTrack = (slug: string) => slug in SCRIPTS;
 
-function writeInfo(slug: string, alphabet: Alphabet): WriteInfo | undefined {
+/** Garis bantu dan berkas goresan tiap huruf; undefined untuk bahasa beraksara Latin. */
+export function writeInfo(slug: string, alphabet: Alphabet): WriteInfo | undefined {
   const sc = SCRIPTS[slug];
   if (!sc) return undefined;
   const want = new Set(alphabet.sections.flatMap((s) => s.items.filter((g): g is NonNullable<typeof g> => !!g).map((g) => g.char)));

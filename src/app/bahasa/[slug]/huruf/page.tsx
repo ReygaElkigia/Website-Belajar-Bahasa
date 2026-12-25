@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { getLanguage, languages, units } from "@/data";
-import { GlyphGrid } from "@/components/GlyphGrid";
+import { LetterBoard } from "@/components/huruf/LetterBoard";
+import { writeInfo } from "@/lib/writeInfo";
 import { VoiceNotice } from "@/components/VoiceNotice";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
@@ -40,7 +41,7 @@ export default async function AlphabetPage({ params }: { params: Promise<{ slug:
           </nav>
           <h1>{l.alphabet.title}</h1>
           <p className="lead">{l.alphabet.intro}</p>
-          <p className="small muted">Ketuk hurufnya untuk mendengar bunyinya.</p>
+          <p className="small muted">{WRITE.has(l.slug) ? "Ketuk hurufnya untuk mendengar bunyinya dan melihatnya digambar." : "Ketuk hurufnya untuk mendengar bunyinya."}</p>
           {WRITE.has(l.slug) && (
             <div className="btn-row">
               <Link className="btn btn-primary" href={`/bahasa/${l.slug}/huruf/buku/`}>
@@ -57,13 +58,7 @@ export default async function AlphabetPage({ params }: { params: Promise<{ slug:
 
       <section className="section">
         <div className="wrap">
-          {l.alphabet.sections.map((s) => (
-            <section key={s.title} className="glyph-section">
-              <h2 style={{ fontSize: 24 }}>{s.title}</h2>
-              {s.note && <p className="small muted mt-2">{s.note}</p>}
-              <GlyphGrid section={s} tts={l.tts} dir={l.dir} />
-            </section>
-          ))}
+          <LetterBoard slug={l.slug} tts={l.tts} dir={l.dir} sections={l.alphabet.sections} write={writeInfo(l.slug, l.alphabet) ?? null} />
 
           <div className="panel mt-7 row between">
             <div>
