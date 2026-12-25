@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "@/components/Link";
-import { ArrowLeft, ArrowLeftRight, Crown, Ear, Flame, Grid3x3, Heart, Layers, RotateCcw, Sparkles, Trophy, Zap } from "lucide-react";
+import { ArrowLeft, ArrowLeftRight, Crown, Flame, Layers, RotateCcw, Sparkles, Trophy } from "lucide-react";
 import { loadLexicon, type LangInfo, type Lexicon } from "@/lib/lexicon";
 import { buildDecks, enrichKanji, loadKanji, type Deck, type DeckGroup, type GameCard, type KanjiLevels } from "@/lib/decks";
 import { MODES, deckStars, langStars, saveGame, useCardScores, type GameMode } from "@/lib/cardGame";
@@ -21,25 +21,19 @@ import { PremiumLock } from "@/components/account/PremiumGate";
 import { SceneBackdrop } from "@/components/anime/SceneBackdrop";
 import { Particles } from "@/components/anime/Particles";
 import { Mascot, type MascotMood } from "@/components/mascot/Mascot";
+import { calm } from "@/components/lesson/lessonFx";
 import { ClassicGame } from "./ClassicGame";
 import { ChoiceGame } from "./ChoiceGame";
 import { MatchGame } from "./MatchGame";
+import { ModeDemo, demoCards, useDemoLap } from "./ModeDemo";
+import { Ready } from "./Ready";
+import { TodayPanel } from "./TodayPanel";
+import { DUE_DECK, QUICK_DECK, WRONG_DECK, bestMode, modesFor, pickToday, quickDeck } from "./today";
 import { Stars, TargetText, type GameResult } from "./ui";
-
-const MODE_ICON: Record<GameMode, typeof Layers> = { klasik: Layers, kilat: Zap, pasangkan: Grid3x3, dengar: Ear, bertahan: Heart };
+import { useCount } from "@/lib/useCount";
+import { useSeen } from "@/lib/useSeen";
 
 type Screen = { kind: "decks" } | { kind: "deck"; deck: Deck } | { kind: "play"; deck: Deck; mode: GameMode; cards: GameCard[]; run: number } | { kind: "result"; deck: Deck; result: GameResult; record: boolean; xp: number; prevBest: number };
-
-/** Mode yang bisa dimainkan dengan dek ini. */
-function modesFor(deck: Deck) {
-  const unique = new Set(deck.cards.map((c) => c.back)).size;
-  return MODES.filter((m) => {
-    if (m.id === "pasangkan") return unique >= 3;
-    if (m.id === "dengar") return unique >= 4 && deck.cards.some((c) => c.say);
-    if (m.id === "kilat" || m.id === "bertahan") return unique >= 4;
-    return true;
-  });
-}
 
 export function CardArena({ langs }: { langs: LangInfo[] }) {
   const params = useSearchParams();
@@ -100,11 +94,16 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
     }));
     due.push(...listed.filter((c) => box[c.id].due <= now));
     const out: Deck[] = [];
-    if (due.length) out.push({ id: "pintar-jatuh-tempo", kind: "kosakata", title: "Jatuh tempo hari ini", tag: `${due.length} kartu`, premium: false, srs: true, cards: due });
-    if (wrong.length >= 4) out.push({ id: "pintar-sering-salah", kind: "kosakata", title: "Sering salah", tag: `${wrong.length} kartu`, premium: false, srs: false, cards: wrong.slice(0, 40) });
+    if (due.length) out.push({ id: DUE_DECK, kind: "kosakata", title: "Jatuh tempo hari ini", tag: `${due.length} kartu`, premium: false, srs: true, cards: due });
+    if (wrong.length >= 4) out.push({ id: WRONG_DECK, kind: "kosakata", title: "Sering salah", tag: `${wrong.length} kartu`, premium: false, srs: false, cards: wrong.slice(0, 40) });
     if (listed.length) out.push({ id: "pintar-hafal", kind: "kosakata", title: "Kata hafal dari daftar kosakata", tag: `${listed.length} kata`, premium: false, srs: true, cards: listed });
     return out;
   }, [data, groups, allCards, premium, progress, lang.slug, wordCards]);
+
+  // Saran hari ini dan campuran untuk Latihan kilat.
+  const units = useMemo(() => (groups.find((g) => g.kind === "kosakata")?.decks ?? []).filter((d) => premium || !d.premium), [groups, premium]);
+  const today = useMemo(() => pickToday(smart, units, scores, lang.slug, progress.placed?.[lang.slug]), [smart, units, scores, lang.slug, progress.placed]);
+  const quick = useMemo(() => quickDeck(smart, today, units), [smart, today, units]);
 
   // Bahasa terpilih digeser ke tengah daftar (tanpa menggulir halaman).
   const langBar = useRef<HTMLElement>(null);
@@ -117,6 +116,15 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
   const [screen, setScreen] = useState<Screen>({ kind: "decks" });
   const [reverse, setReverse] = useState(false);
   const [mood, setMood] = useState<MascotMood>("idle");
+  // Mode kilat memberi aba-aba dulu; berisi nomor permainan yang waktunya sudah berjalan.
+  const [ready, setReady] = useState(0);
+  const panel = useRef<HTMLDivElement>(null);
+  const run = screen.kind === "play" ? screen.run : 0;
+  useEffect(() => {
+    // Papan permainan dibawa ke layar bila tombolnya ditekan dari jauh di bawah atau di atas.
+    const box = run ? panel.current?.getBoundingClientRect() : undefined;
+    if (box && (box.top < 60 || (box.top > 100 && box.bottom > window.innerHeight - 80))) window.scrollBy({ top: box.top - 74, behavior: calm() ? "auto" : "smooth" });
+  }, [run]);
 
   // ?unit=… dari halaman unit langsung membuka dek unit itu.
   const unitParam = params.get("unit");
@@ -150,10 +158,11 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
     window.scrollTo({ top: Math.max(0, (document.getElementById("arena")?.offsetTop ?? 0) - 80), behavior: "smooth" });
   };
 
+  const runs = useRef(0);
   const play = (deck: Deck, mode: GameMode, cards = deck.cards) => {
     sfx.primary();
     setMood("idle");
-    setScreen((s) => ({ kind: "play", deck, mode, cards, run: (s.kind === "play" ? s.run : 0) + 1 }));
+    setScreen({ kind: "play", deck, mode, cards, run: ++runs.current });
   };
 
   const finish = useCallback(
@@ -227,7 +236,7 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
           <Mascot mood={mood} size={88} live className="cg-mascot" title={`Ikana, maskot Tutur, sedang ${moodLabel(mood)}`} />
         </div>
 
-        <div className="cg-panel">
+        <div className="cg-panel" ref={panel}>
           {!data ? (
             lexError ? (
               <p className="small" aria-live="polite">
@@ -239,7 +248,10 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
               </div>
             )
           ) : screen.kind === "decks" ? (
-            <DeckBrowser groups={groups} smart={smart} lang={lang} scores={scores} locked={locked} onOpen={openDeck} />
+            <>
+              {today && <TodayPanel pick={today} quick={quick} quickBest={scores[lang.slug]?.[QUICK_DECK]?.kilat?.score ?? 0} lang={lang} onPlay={play} />}
+              <DeckBrowser groups={groups} smart={smart.filter((d) => d.id !== today?.deck.id)} today={today?.deck.id} lang={lang} scores={scores} locked={locked} onOpen={openDeck} />
+            </>
           ) : screen.kind === "deck" ? (
             <DeckDetail
               deck={screen.deck}
@@ -264,7 +276,9 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
                   {MODES.find((m) => m.id === screen.mode)?.title} · {screen.deck.title}
                 </span>
               </div>
-              {screen.mode === "klasik" ? (
+              {screen.mode === "kilat" && ready !== screen.run ? (
+                <Ready onGo={() => setReady(screen.run)} />
+              ) : screen.mode === "klasik" ? (
                 <ClassicGame lang={lang} cards={screen.cards} pool={allCards} reverse={reverse} srs={screen.deck.srs} track={tracks(screen.deck)} backLabel={screen.deck.kind === "huruf" ? "bunyi" : "arti"} onFinish={finish(screen.deck)} onMood={setMood} />
               ) : screen.mode === "pasangkan" ? (
                 <MatchGame lang={lang} cards={screen.cards} pool={allCards} reverse={reverse} srs={false} track={false} backLabel={screen.deck.kind === "huruf" ? "bunyi" : "arti"} onFinish={finish(screen.deck)} onMood={setMood} />
@@ -301,6 +315,7 @@ function moodLabel(m: MascotMood) {
 function DeckBrowser({
   groups,
   smart,
+  today,
   lang,
   scores,
   locked,
@@ -308,6 +323,8 @@ function DeckBrowser({
 }: {
   groups: DeckGroup[];
   smart: Deck[];
+  /** Dek yang disarankan hari ini, ditandai di daftar. */
+  today?: string;
   lang: LangInfo;
   scores: ReturnType<typeof useCardScores>;
   locked: (d: Deck) => boolean;
@@ -321,7 +338,7 @@ function DeckBrowser({
         <div className="cg-smart">
           {smart.map((d) => (
             <button key={d.id} type="button" className="cg-smart-deck" onClick={() => onOpen(d)}>
-              {d.id === "pintar-jatuh-tempo" ? <RotateCcw size={18} aria-hidden /> : <Flame size={18} aria-hidden />}
+              {d.id === DUE_DECK ? <RotateCcw size={18} aria-hidden /> : <Flame size={18} aria-hidden />}
               <span>
                 <strong>{d.title}</strong>
                 <span className="tiny muted"> · {d.tag}</span>
@@ -349,15 +366,15 @@ function DeckBrowser({
         ))}
       </div>
       {group && (
-        <div role="tabpanel" aria-label={group.title}>
+        <div role="tabpanel" aria-label={group.title} key={group.kind}>
           <p className="small muted cg-blurb">{group.blurb}</p>
           <ul className="cg-decks">
-            {group.decks.map((d) => {
+            {group.decks.map((d, i) => {
               const st = deckStars(scores, lang.slug, d.id);
               const isLocked = locked(d);
               const sample = d.cards.slice(0, 3);
               return (
-                <li key={d.id}>
+                <li key={d.id} style={{ "--i": Math.min(i, 9) } as React.CSSProperties}>
                   <button type="button" className="cg-deck" data-locked={isLocked || undefined} data-kind={d.kind} onClick={() => onOpen(d)}>
                     <span className="cg-deck-stack" aria-hidden>
                       <span className="cg-deck-glyph" lang={lang.tts} dir={lang.dir}>
@@ -365,7 +382,10 @@ function DeckBrowser({
                       </span>
                     </span>
                     <span className="cg-deck-body">
-                      <span className="cg-deck-title">{d.title}</span>
+                      <span className="cg-deck-title">
+                        {d.title}
+                        {d.id === today && <span className="cg-tag">Hari ini</span>}
+                      </span>
                       <span className="cg-deck-sample" lang={lang.tts} dir={lang.dir}>
                         {sample.map((c) => c.front).join(" · ")}
                       </span>
@@ -414,6 +434,10 @@ function DeckDetail({
   const modes = modesFor(deck);
   const best = scores[lang.slug]?.[deck.id] ?? {};
   const [peek, setPeek] = useState(false);
+  const [list, seen] = useSeen<HTMLUListElement>(0.3);
+  const [active, setHover] = useDemoLap(modes.length, seen);
+  const demo = useMemo(() => demoCards(deck.cards), [deck.cards]);
+  const next = bestMode(deck, best);
   return (
     <div className="cg-detail">
       <button type="button" className="cg-back" onClick={onBack}>
@@ -438,18 +462,18 @@ function DeckDetail({
             </button>
             <span className="tiny muted">Arah soal untuk Klasik, Kilat, dan Bertahan.</span>
           </div>
-          <ul className="cg-modes">
-            {modes.map((m) => {
-              const Icon = MODE_ICON[m.id];
+          <ul className="cg-modes" ref={list} onPointerLeave={() => setHover(-1)}>
+            {modes.map((m, i) => {
               const b = best[m.id];
               return (
                 <li key={m.id}>
-                  <button type="button" className="cg-mode" data-mode={m.id} onClick={() => onPlay(m.id)}>
-                    <span className="cg-mode-icon" aria-hidden>
-                      <Icon size={22} />
-                    </span>
+                  <button type="button" className="cg-mode" data-mode={m.id} data-next={m.id === next || undefined} onPointerEnter={() => setHover(i)} onFocus={() => setHover(i)} onBlur={() => setHover(-1)} onClick={() => onPlay(m.id)}>
+                    <ModeDemo mode={m.id} cards={demo} lang={lang} on={active === i} />
                     <span className="cg-mode-body">
-                      <span className="cg-mode-title">{m.title}</span>
+                      <span className="cg-mode-title">
+                        {m.title}
+                        {m.id === next && <span className="cg-tag">Cocok untukmu</span>}
+                      </span>
                       <span className="small muted">{m.blurb}</span>
                       <span className="tiny muted">{m.stars}</span>
                     </span>
@@ -504,6 +528,7 @@ function ResultScreen({
   onDecks: () => void;
 }) {
   const { result, record, xp, prevBest } = screen;
+  const score = useCount(result.score);
   const title = result.stars >= 3 ? "Sempurna!" : result.stars === 2 ? "Hebat!" : result.stars === 1 ? "Lumayan!" : "Ayo coba lagi!";
   return (
     <div className="cg-result" aria-live="polite">
@@ -512,7 +537,10 @@ function ResultScreen({
         <Stars n={result.stars} size={44} />
       </div>
       <h3 className="cg-result-title">{title}</h3>
-      <p className="cg-result-score">{result.score.toLocaleString("id-ID")}</p>
+      <p className="cg-result-score">
+        <span aria-hidden>{score.toLocaleString("id-ID")}</span>
+        <span className="sr-only">Skor {result.score.toLocaleString("id-ID")}</span>
+      </p>
       {record && (
         <p className="cg-record">
           <Sparkles size={16} aria-hidden /> Rekor baru! Sebelumnya {prevBest.toLocaleString("id-ID")}

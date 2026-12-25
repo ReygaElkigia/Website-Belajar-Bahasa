@@ -1,0 +1,909 @@
+/* Arena kartu yang hidup: saran hari ini, Latihan kilat, peragaan cara main,
+   aba-aba, dan kartu yang bisa digeser. Dasarnya ada di kartu.css. */
+
+/* ---------- Saran hari ini ---------- */
+
+.cg-today {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding-bottom: 22px;
+  border-bottom: 2px solid var(--rule);
+}
+
+.cg-today > *,
+.cg-today-body {
+  min-width: 0;
+}
+
+.cg-today-main {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.cg-today-body {
+  display: grid;
+  gap: 4px;
+  justify-items: start;
+}
+
+.cg-today-tag {
+  margin: 0;
+  color: var(--pen-strong);
+  font: 800 0.85rem var(--font-sans);
+}
+
+.cg-today-body h3 {
+  margin: 0;
+  font: 800 clamp(1.25rem, 2.4vw, 1.55rem) / 1.2 var(--font-display);
+}
+
+.cg-today-body .small {
+  margin: 0 0 8px;
+}
+
+/* Tumpukan kartu yang bisa diintip */
+.cg-fan {
+  position: relative;
+  flex: none;
+  width: 112px;
+  height: 148px;
+  margin: 4px 6px 4px 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  perspective: 700px;
+}
+
+.cg-fan-back,
+.cg-fan-face {
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--stroke);
+  border-radius: 16px;
+}
+
+.cg-fan-back {
+  background: var(--sheet-2);
+  transform: rotate(-9deg) translateX(-6px);
+  transition: transform 0.3s var(--ease);
+}
+
+.cg-fan-back + .cg-fan-back {
+  background: var(--pen-wash);
+  transform: rotate(6deg) translateX(5px);
+}
+
+.cg-fan:hover .cg-fan-back,
+.cg-fan:focus-visible .cg-fan-back {
+  transform: rotate(-15deg) translateX(-12px);
+}
+
+.cg-fan:hover .cg-fan-back + .cg-fan-back,
+.cg-fan:focus-visible .cg-fan-back + .cg-fan-back {
+  transform: rotate(12deg) translateX(11px);
+}
+
+.cg-fan-card {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.45s var(--ease);
+}
+
+.cg-fan-card[data-open] {
+  transform: rotateY(180deg);
+}
+
+.cg-fan-face {
+  display: grid;
+  place-items: center;
+  padding: 8px 8px 24px;
+  background: var(--pen);
+  color: var(--on-pen, #fff);
+  font: 800 1.25rem / 1.15 var(--font-display);
+  text-align: center;
+  overflow-wrap: anywhere;
+  backface-visibility: hidden;
+}
+
+.cg-fan-face[data-long] {
+  font-size: 0.95rem;
+}
+
+.cg-fan-face + .cg-fan-face {
+  background: var(--sheet);
+  color: var(--ink);
+  transform: rotateY(180deg);
+}
+
+.cg-fan-hint {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: rgb(0 0 0 / 0.5);
+  color: #fff;
+  font: 700 0.72rem var(--font-sans);
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+/* Latihan kilat */
+.cg-quick {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  overflow: hidden;
+  padding: 12px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--pop);
+  color: #1b1d3a;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: var(--hard-sm);
+  transition: transform 0.15s var(--ease), box-shadow 0.15s var(--ease);
+}
+
+.cg-quick:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--hard);
+}
+
+.cg-quick:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+/* Kilap yang menyapu sekali saat disorot */
+.cg-quick::after {
+  position: absolute;
+  inset: 0 auto 0 -40%;
+  width: 30%;
+  background: linear-gradient(100deg, transparent, rgb(255 255 255 / 0.65), transparent);
+  content: "";
+  transform: skewX(-18deg);
+  pointer-events: none;
+}
+
+.cg-quick:hover::after {
+  left: 120%;
+  transition: left 0.7s ease-out;
+}
+
+.cg-quick-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: #1b1d3a;
+  color: #ffd64d;
+}
+
+.cg-quick:hover .cg-quick-icon svg {
+  animation: cg-zap 0.45s var(--ease);
+}
+
+@keyframes cg-zap {
+  35% {
+    transform: scale(1.35) rotate(-12deg);
+  }
+}
+
+.cg-quick-body {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.cg-quick-body strong {
+  font: 800 1.08rem var(--font-display);
+}
+
+.cg-quick > svg {
+  flex: none;
+}
+
+/* Lima cara main */
+.cg-ways h4 {
+  margin: 0 0 8px;
+  font: 700 0.95rem var(--font-sans);
+}
+
+.cg-strip {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cg-strip li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.cg-way {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  width: 100%;
+  height: 100%;
+  padding: 6px 6px 8px;
+  border: 2px solid var(--rule-strong);
+  border-radius: 16px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  transition: transform 0.15s var(--ease), box-shadow 0.15s var(--ease), border-color 0.15s;
+}
+
+.cg-way[data-live] {
+  border-color: var(--stroke);
+}
+
+.cg-way:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--hard-sm);
+}
+
+.cg-way .mdemo {
+  width: 100%;
+}
+
+.cg-way-title {
+  font: 700 0.84rem / 1.2 var(--font-sans);
+  text-align: center;
+}
+
+/* ---------- Peragaan cara main ---------- */
+
+.mdemo {
+  --demo: 2.8s;
+  --md: var(--pen);
+  position: relative;
+  display: grid;
+  gap: 4px;
+  align-content: center;
+  justify-items: center;
+  width: 92px;
+  height: 68px;
+  overflow: hidden;
+  padding: 6px;
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--md) 20%, var(--sheet));
+  color: var(--ink);
+  font: 800 0.66rem / 1 var(--font-sans);
+  perspective: 300px;
+}
+
+.mdemo[data-mode="kilat"] {
+  --md: var(--pop);
+}
+
+.mdemo[data-mode="pasangkan"] {
+  --md: #3fbf8f;
+}
+
+.mdemo[data-mode="dengar"] {
+  --md: #8a6cf0;
+}
+
+.mdemo[data-mode="bertahan"] {
+  --md: #e8577a;
+}
+
+.mdemo[data-on] * {
+  animation-duration: var(--demo);
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+.md-card {
+  position: relative;
+  width: 48px;
+  height: 44px;
+  transform-style: preserve-3d;
+}
+
+.md-card b {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 2px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 8px;
+  background: var(--md);
+  color: var(--on-pen, #fff);
+  white-space: nowrap;
+  backface-visibility: hidden;
+}
+
+.md-card b + b {
+  background: var(--sheet);
+  color: var(--ink);
+  transform: rotateY(180deg);
+}
+
+.mdemo[data-on] .md-card {
+  animation-name: md-flip;
+}
+
+@keyframes md-flip {
+  0%,
+  14% {
+    transform: none;
+  }
+  34%,
+  62% {
+    transform: rotateY(180deg);
+  }
+  /* Tanpa opacity: itu membuat sisi baliknya tidak terlihat. */
+  78% {
+    transform: translateX(96px) rotateY(180deg);
+  }
+  78.1% {
+    transform: translateX(-96px);
+  }
+  92% {
+    transform: none;
+  }
+}
+
+.md-ok {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  color: var(--ok);
+  opacity: 0;
+}
+
+.mdemo[data-on] .md-ok {
+  animation-name: md-ok;
+}
+
+@keyframes md-ok {
+  0%,
+  52% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  62%,
+  78% {
+    opacity: 1;
+    transform: none;
+  }
+  88%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.md-time {
+  width: 100%;
+  height: 5px;
+  border-radius: 9px;
+  background: var(--stroke);
+  transform-origin: left;
+}
+
+.mdemo[data-on] .md-time {
+  animation-name: md-time;
+  animation-timing-function: linear;
+}
+
+@keyframes md-time {
+  to {
+    transform: scaleX(0.1);
+  }
+}
+
+.md-opt {
+  width: 100%;
+  overflow: hidden;
+  padding: 4px 3px;
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 6px;
+  background: var(--sheet);
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mdemo[data-on] .md-hit {
+  animation-name: md-hit;
+}
+
+@keyframes md-hit {
+  0%,
+  42% {
+    background: var(--sheet);
+    color: var(--ink);
+    transform: none;
+  }
+  48% {
+    transform: scale(0.92);
+  }
+  55%,
+  92% {
+    border-color: #1f8a56;
+    background: #1f8a56;
+    color: #fff;
+    transform: none;
+  }
+}
+
+.md-plus {
+  position: absolute;
+  right: 4px;
+  bottom: 5px;
+  padding: 3px 6px;
+  border-radius: 999px;
+  background: #1b1d3a;
+  color: #ffd64d;
+  font-size: 0.72rem;
+  opacity: 0;
+}
+
+.mdemo[data-on] .md-plus {
+  animation-name: md-plus;
+}
+
+@keyframes md-plus {
+  0%,
+  50% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  58%,
+  78% {
+    opacity: 1;
+    transform: none;
+  }
+  92%,
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.md-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  width: 100%;
+}
+
+.md-tile {
+  display: grid;
+  place-items: center;
+  height: 25px;
+  overflow: hidden;
+  padding: 0 2px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 6px;
+  background: var(--md);
+  white-space: nowrap;
+}
+
+.md-pair {
+  background: var(--sheet);
+}
+
+.mdemo[data-on] .md-pair {
+  animation-name: md-pair;
+}
+
+.mdemo[data-on] .md-pair ~ .md-pair {
+  animation-name: md-pair-b;
+}
+
+@keyframes md-pair {
+  0%,
+  12% {
+    background: var(--md);
+    color: transparent;
+    transform: none;
+  }
+  18% {
+    transform: scaleX(0.1);
+  }
+  24%,
+  58% {
+    background: var(--sheet);
+    color: var(--ink);
+    transform: none;
+  }
+  66%,
+  94% {
+    background: #1f8a56;
+    color: #fff;
+  }
+}
+
+@keyframes md-pair-b {
+  0%,
+  36% {
+    background: var(--md);
+    color: transparent;
+    transform: none;
+  }
+  42% {
+    transform: scaleX(0.1);
+  }
+  48%,
+  58% {
+    background: var(--sheet);
+    color: var(--ink);
+    transform: none;
+  }
+  66%,
+  94% {
+    background: #1f8a56;
+    color: #fff;
+  }
+}
+
+.md-ear {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 20px;
+}
+
+.mdemo[data-on] .md-ear {
+  animation-name: md-ear;
+}
+
+@keyframes md-ear {
+  0%,
+  40%,
+  100% {
+    transform: none;
+  }
+  8%,
+  24% {
+    transform: scale(1.35);
+  }
+  16%,
+  32% {
+    transform: scale(0.95);
+  }
+}
+
+.md-hearts {
+  display: flex;
+  gap: 4px;
+  color: #e8577a;
+}
+
+.md-hearts svg {
+  fill: currentColor;
+}
+
+.md-run {
+  display: flex;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.md-run i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #1f8a56;
+}
+
+.mdemo[data-on] .md-run i {
+  animation-name: md-dot;
+}
+
+.mdemo[data-on] .md-run i:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.mdemo[data-on] .md-run i:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.mdemo[data-on] .md-run i:nth-child(4) {
+  animation-delay: 0.9s;
+}
+
+.mdemo[data-on] .md-run i:nth-child(5) {
+  background: var(--rule-strong);
+}
+
+.mdemo[data-on] .md-run i {
+  animation-fill-mode: backwards;
+}
+
+@keyframes md-dot {
+  0% {
+    opacity: 0.2;
+    transform: scale(0.3);
+  }
+  10% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+  16%,
+  62% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.mdemo[data-on] .md-hearts svg:last-child {
+  animation-name: md-lose;
+}
+
+@keyframes md-lose {
+  0%,
+  52% {
+    color: #e8577a;
+    transform: none;
+  }
+  56% {
+    transform: translateX(-3px);
+  }
+  60% {
+    transform: translateX(3px) scale(1.25);
+  }
+  68%,
+  94% {
+    color: var(--rule-strong);
+    transform: scale(0.8);
+  }
+}
+
+/* ---------- Daftar dek dan detail ---------- */
+
+.cg-decks > li {
+  animation: cg-in 0.3s var(--ease) backwards;
+  animation-delay: calc(var(--i, 0) * 35ms);
+}
+
+.cg-deck-stack {
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.cg-deck:hover .cg-deck-stack {
+  transform: rotate(-5deg) translateY(-2px);
+  box-shadow:
+    7px 3px 0 -2px var(--sheet),
+    7px 3px 0 0 var(--stroke),
+    14px 6px 0 -2px var(--sheet),
+    14px 6px 0 0 var(--stroke);
+}
+
+.cg-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #1f7a4d;
+  color: #fff;
+  font: 800 0.72rem / 1.4 var(--font-sans);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.cg-mode[data-next] {
+  background: var(--pen-wash);
+}
+
+/* ---------- Permainan ---------- */
+
+.cg-ready {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 300px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.cg-ready-n {
+  display: grid;
+  place-items: center;
+  width: 128px;
+  height: 128px;
+  border: 3px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--pop);
+  color: #1b1d3a;
+  font: 800 4.4rem / 1 var(--font-display);
+  box-shadow: var(--hard);
+  animation: cg-count 0.65s var(--ease);
+}
+
+@keyframes cg-count {
+  from {
+    opacity: 0;
+    transform: scale(1.7);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(0.94);
+  }
+  60% {
+    transform: none;
+  }
+}
+
+.cg-prompt-box {
+  position: relative;
+}
+
+.cg-gain {
+  z-index: 1;
+}
+
+.cg-gain[data-bad] {
+  color: #c02b4b;
+}
+
+html[data-theme="dark"] .cg-gain[data-bad] {
+  color: #ff8fa6;
+}
+
+.cg-flip[data-flipped] {
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.cg-flip[data-flipped]:active {
+  cursor: grabbing;
+}
+
+.cg-fly {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  perspective: 1200px;
+  user-select: none;
+  animation: cg-deal 0.3s var(--ease);
+}
+
+@keyframes cg-deal {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.93);
+  }
+}
+
+.cg-stamp {
+  position: absolute;
+  top: 18px;
+  z-index: 2;
+  padding: 4px 14px;
+  border: 3px solid currentColor;
+  border-radius: 10px;
+  background: #fff;
+  font: 800 1.2rem var(--font-display);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cg-stamp[data-for="yes"] {
+  left: 18px;
+  color: #1f7a4d;
+  transform: rotate(-10deg);
+}
+
+.cg-stamp[data-for="no"] {
+  right: 18px;
+  color: #c02b4b;
+  transform: rotate(10deg);
+}
+
+.cg-fly[data-side="yes"] .cg-stamp[data-for="yes"],
+.cg-fly[data-side="no"] .cg-stamp[data-for="no"] {
+  opacity: var(--pull, 1);
+}
+
+.cg-keys-touch {
+  display: none;
+}
+
+@media (hover: none) {
+  .cg-keys-touch {
+    display: inline;
+  }
+
+  .cg-keys-board {
+    display: none;
+  }
+}
+
+/* ---------- Ponsel ---------- */
+
+@media (max-width: 640px) {
+  .cg-today-main {
+    gap: 18px;
+  }
+
+  .cg-fan {
+    width: 88px;
+    height: 118px;
+    margin-left: 6px;
+  }
+
+  .cg-fan-face {
+    font-size: 1.05rem;
+  }
+
+  .cg-fan-face[data-long] {
+    font-size: 0.82rem;
+  }
+
+  .cg-quick {
+    padding: 11px 12px;
+    gap: 11px;
+  }
+
+  .cg-quick > svg {
+    display: none;
+  }
+
+  /* Kartu cara main digeser ke samping. */
+  .cg-strip {
+    margin: 0 -14px;
+    padding: 3px 14px 6px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding: 14px;
+    scrollbar-width: none;
+  }
+
+  .cg-strip li {
+    flex: 0 0 108px;
+    scroll-snap-align: start;
+  }
+
+  .cg-mode {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .cg-mode .mdemo {
+    width: 78px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cg-decks > li,
+  .cg-ready-n,
+  .cg-fly,
+  .cg-quick:hover .cg-quick-icon svg {
+    animation: none;
+  }
+
+  .cg-fan-card,
+  .cg-fan-back,
+  .cg-deck-stack,
+  .cg-quick:hover::after {
+    transition: none;
+  }
+}

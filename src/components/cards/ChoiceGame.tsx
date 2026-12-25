@@ -8,6 +8,7 @@ import { clearMistake, noteMistake } from "@/lib/progress";
 import { sfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
+import { burst, buzz } from "@/components/lesson/lessonFx";
 import { TargetText, distractors, type GameProps } from "./ui";
 
 type ChoiceMode = Extract<GameMode, "kilat" | "dengar" | "bertahan">;
@@ -17,6 +18,8 @@ const DENGAR_N = 10;
 const LIVES = 3;
 
 interface Question {
+  /** Nomor soal, agar kotak soal hanya beranimasi saat soalnya berganti. */
+  n: number;
   card: GameCard;
   options: GameCard[];
 }
@@ -32,6 +35,7 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
   // Soal dengar selalu menjawab arti; selain itu mengikuti arah yang dipilih.
   const answerSide: "front" | "back" = listen ? "back" : reverse ? "front" : "back";
   const queue = useRef<GameCard[]>([]);
+  const count = useRef(0);
   const nextCard = useCallback(() => {
     if (!queue.current.length) queue.current = shuffle(cards);
     return queue.current.shift()!;
@@ -39,7 +43,7 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
   const makeQuestion = useCallback((): Question => {
     const card = nextCard();
     const opts = [card, ...distractors(card, cards, pool, 3, answerSide)];
-    return { card, options: shuffle(opts) };
+    return { n: ++count.current, card, options: shuffle(opts) };
   }, [nextCard, cards, pool, answerSide]);
 
   const [q, setQ] = useState<Question>(() => makeQuestion());
@@ -51,11 +55,12 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
   const [maxCombo, setMaxCombo] = useState(0);
   const [lives, setLives] = useState(LIVES);
   const [missed, setMissed] = useState<GameCard[]>([]);
-  const [gain, setGain] = useState<{ id: number; text: string } | null>(null);
+  const [gain, setGain] = useState<{ id: number; text: string; bad?: boolean } | null>(null);
   const deadline = useRef(Date.now() + KILAT_MS);
   const [left, setLeft] = useState(KILAT_MS);
   const shownAt = useRef(Date.now());
   const over = useRef(false);
+  const opts = useRef<HTMLDivElement>(null);
   const stats = useRef({ score, correct, asked, maxCombo, missed });
   stats.current = { score, correct, asked, maxCombo, missed };
 
@@ -117,6 +122,7 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
       if (picked || over.current) return;
       const ok = opt.id === q.card.id || opt[answerSide] === q.card[answerSide];
       setPicked(opt.id);
+      buzz(ok);
       setAsked((n) => n + 1);
       tuu({ type: "answer", correct: ok, source: "card" });
       let endNow = false;
@@ -124,6 +130,7 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
         const c = combo + 1;
         const fast = mode === "kilat" && Date.now() - shownAt.current < 2500 ? 50 : 0;
         const pts = 100 * multiplier(c) + fast;
+        burst(opts.current?.children[q.options.indexOf(opt)], "#2fb36b", 8 + 4 * multiplier(c));
         setCombo(c);
         setMaxCombo((m) => Math.max(m, c));
         setScore((s) => s + pts);
@@ -140,7 +147,10 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
         setCombo(0);
         setMissed((m) => [...m, q.card]);
         if (track) noteMistake(lang.slug, q.card.id);
-        if (mode === "kilat") deadline.current -= 3000;
+        if (mode === "kilat") {
+          deadline.current -= 3000;
+          setGain({ id: Date.now(), text: "−3 dtk", bad: true });
+        } else setGain(null);
         if (mode === "bertahan") {
           setLives((l) => l - 1);
           if (lives - 1 <= 0) endNow = true;
@@ -218,12 +228,13 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
         </div>
       )}
 
-      <div className="cg-prompt" key={q.card.id + asked}>
-        {gain && (
-          <span className="cg-gain" key={gain.id} aria-hidden>
-            {gain.text}
-          </span>
-        )}
+      <div className="cg-prompt-box">
+      {gain && (
+        <span className="cg-gain" key={gain.id} data-bad={gain.bad || undefined} aria-hidden>
+          {gain.text}
+        </span>
+      )}
+      <div className="cg-prompt" key={q.n}>
         {listen ? (
           <button type="button" className="cg-listen" onClick={() => q.card.say && speak(q.card.say, lang.tts)} aria-label="Putar lagi">
             <Volume2 size={44} aria-hidden />
@@ -236,8 +247,9 @@ export function ChoiceGame({ mode, lang, cards, pool, reverse, track, backLabel,
         )}
         <span className="cg-hint">{listen ? `Apa ${backLabel}nya?` : promptTarget ? `Pilih ${backLabel}nya` : `Pilih dalam bahasa ${lang.name}`}</span>
       </div>
+      </div>
 
-      <div className="cg-options" role="group" aria-label="Pilihan jawaban">
+      <div className="cg-options" ref={opts} role="group" aria-label="Pilihan jawaban">
         {q.options.map((o, idx) => {
           const isRight = o.id === q.card.id;
           const state = picked ? (isRight ? "right" : o.id === picked ? "wrong" : "dim") : undefined;
