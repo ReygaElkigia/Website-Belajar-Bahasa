@@ -237,12 +237,7 @@ export function FxLayer() {
       { rootMargin: "120px" },
     );
     const scan = () =>
-      document.querySelectorAll<HTMLElement>(".anime-hero, .lang-card-scene, .scene-card, .flash-stage").forEach((el) => {
-        if (!el.dataset.watched) {
-          el.dataset.watched = "";
-          io.observe(el);
-        }
-      });
+      document.querySelectorAll<HTMLElement>(".anime-hero, .lang-card-scene, .scene-card, .flash-stage").forEach((el) => io.observe(el));
     scan();
     const t = window.setTimeout(scan, 600);
     return () => {

@@ -24,6 +24,7 @@ import { SpeakButton } from "@/components/Speak";
 import { NoteText, TermView } from "@/components/Term";
 import { GlyphGrid } from "@/components/GlyphGrid";
 import { Reader } from "@/components/Reader";
+import { storyWords } from "@/lib/storyWords";
 import { PremiumGate } from "@/components/account/PremiumGate";
 
 export interface BookChapter {
@@ -67,6 +68,7 @@ function GrammarNote({ l, t }: { l: Language; t: GrammarTopic }) {
 }
 
 function ReadingBlock({ l, r }: { l: Language; r: Reading }) {
+  const words = storyWords(l, [r]);
   return (
     <section className="book-reading" aria-label={`Bacaan: ${r.title}`}>
       <h4>
@@ -74,7 +76,7 @@ function ReadingBlock({ l, r }: { l: Language; r: Reading }) {
       </h4>
       <p className="small muted">{r.summary}</p>
       <PremiumGate level={r.level} what="bacaan ini">
-        <Reader reading={r} langSlug={l.slug} tts={l.tts} dir={l.dir} />
+        <Reader reading={r} hits={words.hits[r.id]} gloss={words.gloss} langSlug={l.slug} tts={l.tts} dir={l.dir} />
       </PremiumGate>
     </section>
   );
