@@ -91,18 +91,38 @@ if (manifest) {
   try {
     const m = JSON.parse(manifest);
     if (Object.keys(m.languages ?? {}).length < 12) fail("offline-manifest.json: kurang dari 12 bahasa");
+    const gone = [...new Set(Object.values(m.languages ?? {}).flatMap((l) => l.files))].filter((f) => !fs.existsSync(path.join(out, f)));
+    if (gone.length) fail(`offline-manifest.json: ${gone.length} berkas tidak ada, mis. ${gone[0]}`);
   } catch {
     fail("offline-manifest.json: JSON tidak valid");
   }
 }
 
-const htmlCount = (function count(d) {
-  return fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : e.name.endsWith(".html") ? 1 : 0), 0);
+// Hitung halaman dan ukuran situs. Halaman hasil Next.js (punya __next._tree.txt)
+// wajib punya index.txt, yang diminta peramban saat pindah halaman.
+let htmlCount = 0;
+let bytes = 0;
+(function count(d) {
+  const entries = fs.readdirSync(d, { withFileTypes: true });
+  const names = new Set(entries.map((e) => e.name));
+  if (names.has("__next._tree.txt") && !names.has("index.txt")) fail(`${path.relative(out, d)}: index.txt hilang`);
+  for (const e of entries) {
+    const p = path.join(d, e.name);
+    if (e.isDirectory()) {
+      count(p);
+      continue;
+    }
+    if (e.name.endsWith(".html")) htmlCount++;
+    bytes += fs.statSync(p).size;
+  }
 })(out);
+const mb = Math.round(bytes / 1048576);
+// GitHub Pages membatasi situs sekitar 1 GB.
+if (mb > 900) console.warn(`PERINGATAN: situs ${mb} MB, mendekati batas GitHub Pages (sekitar 1 GB).`);
 
 if (errors.length) {
   console.error(`Uji asap GAGAL (${errors.length} masalah):`);
   for (const e of errors) console.error(`  - ${e}`);
   process.exit(1);
 }
-console.log(`Uji asap lolos: ${htmlCount} halaman HTML, ${langs.length} bahasa, ${jsonCount} berkas data JSON.`);
+console.log(`Uji asap lolos: ${htmlCount} halaman HTML, ${langs.length} bahasa, ${jsonCount} berkas data JSON, ${mb} MB.`);
