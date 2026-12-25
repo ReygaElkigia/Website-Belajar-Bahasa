@@ -472,7 +472,7 @@ export function PathMap({ lang, units, stories, stages = [], extras, grammar = {
               {(folded ? unitStories.filter((st) => (p.reads[lang.slug]?.[st.id] ?? 0) < PASS) : unitStories).map((story) => {
                 const read = (p.reads[lang.slug]?.[story.id] ?? 0) >= PASS;
                 return (
-                  <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/#${story.id}`} className="path-story" data-done={read || undefined} style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
+                  <Link key={story.id} href={`/bahasa/${lang.slug}/bacaan/?cerita=${story.id}`} className="path-story" data-done={read || undefined} style={{ "--off": `${OFFSETS[step++ % OFFSETS.length]}px` } as React.CSSProperties}>
                     <span className="path-story-icon">
                       {read ? <Check size={26} strokeWidth={3} aria-hidden /> : <BookOpenText size={26} aria-hidden />}
                     </span>

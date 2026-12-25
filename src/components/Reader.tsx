@@ -1,169 +1,167 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import {
-  Check,
-  Eye,
-  EyeOff,
-  Languages,
-  Pause,
-  Play,
-  RotateCcw,
-  Volume2,
-  X,
-} from "lucide-react";
-import { speak, stopSpeaking } from "@/lib/speech";
-import { completeReading, PASS, useProgress } from "@/lib/progress";
-import { tuu } from "@/lib/companion";
-import { XP } from "@/data/gamify";
+import { Eye, EyeOff, Languages, Pause, Play, Snail, Volume2 } from "lucide-react";
+import { preloadNativeAudio, speak, stopSpeaking } from "@/lib/speech";
+import type { Gloss, StoryHit } from "@/lib/storyWords";
 import type { Reading } from "@/data/readings";
-import { MascotSays } from "./mascot/Mascot";
+import { calm } from "./lesson/lessonFx";
+import { StoryQuiz } from "./bacaan/StoryQuiz";
+import { WordPop, type Picked } from "./bacaan/WordPop";
 
 interface Props {
   reading: Reading;
   langSlug: string;
   tts: string;
   dir: "ltr" | "rtl";
+  /** Kata kamus di tiap kalimat (lib/storyWords.ts): bisa diketuk artinya. */
+  hits?: StoryHit[];
+  gloss?: Record<string, Gloss>;
+  /** Tampil di layar hasil, mis. tautan ke cerita berikutnya. */
+  next?: React.ReactNode;
 }
 
+/** Jeda antarkalimat. */
+const GAP = 350;
+/** Perangkat tanpa suara bahasa ini langsung "selesai": beri waktu membaca kalimatnya. */
+const NO_VOICE = 2200;
+
 /**
- * Pembaca cerita bertingkat: dengarkan per kalimat atau seluruhnya,
- * buka terjemahan bila perlu, lalu jawab soal pemahaman.
+ * Pembaca cerita bertingkat: dengarkan per kalimat atau seluruhnya, ketuk kata
+ * atau kalimat untuk artinya, lalu jawab soal pemahaman.
  */
-export function Reader({ reading, langSlug, tts, dir }: Props) {
-  const hasRoman = reading.sentences.some((s) => s.roman);
+export function Reader({ reading, langSlug, tts, dir, hits, gloss, next }: Props) {
+  const lines = reading.sentences;
+  const hasRoman = lines.some((s) => s.roman);
+  const speakers = [...new Set(lines.map((x) => x.speaker))];
   const [showRoman, setShowRoman] = useState(false);
   const [showAll, setShowAll] = useState(false);
+  const [slow, setSlow] = useState(false);
   const [opened, setOpened] = useState<Set<number>>(new Set());
   const [playing, setPlaying] = useState<number | null>(null);
+  const [live, setLive] = useState(false);
   const [flash, setFlash] = useState<number | null>(null);
-  const [answers, setAnswers] = useState<(number | null)[]>(() =>
-    reading.questions.map(() => null),
-  );
-  const [reported, setReported] = useState(false);
-  const [firstPass, setFirstPass] = useState(false);
-  const playRef = useRef(false);
+  const [word, setWord] = useState<Picked | null>(null);
   const lineRefs = useRef<(HTMLLIElement | null)[]>([]);
-  const progress = useProgress();
-  const best = progress.reads[langSlug]?.[reading.id];
+  const text = useRef<HTMLDivElement>(null);
+  // Naik setiap ada suara baru: kabar "selesai" dari suara lama diabaikan.
+  const turn = useRef(0);
+  const timer = useRef(0);
 
-  useEffect(() => () => stopSpeaking(), []);
+  useEffect(() => preloadNativeAudio(tts), [tts]);
+  useEffect(
+    () => () => {
+      if (!turn.current) return;
+      turn.current++;
+      window.clearTimeout(timer.current);
+      stopSpeaking();
+    },
+    [],
+  );
 
-  const playFrom = (i: number) => {
-    if (i >= reading.sentences.length || !playRef.current) {
-      playRef.current = false;
-      setPlaying(null);
-      return;
-    }
-    setPlaying(i);
-    lineRefs.current[i]?.scrollIntoView({
-      block: "nearest",
-      behavior: "smooth",
-    });
-    speak(reading.sentences[i].text, tts, {
-      onEnd: () => window.setTimeout(() => playFrom(i + 1), 350),
-    });
+  const stop = () => {
+    turn.current++;
+    window.clearTimeout(timer.current);
+    stopSpeaking();
+    setPlaying(null);
+    setLive(false);
   };
 
-  const togglePlayAll = () => {
-    if (playRef.current) {
-      playRef.current = false;
-      stopSpeaking();
-      setPlaying(null);
-    } else {
-      playRef.current = true;
-      playFrom(0);
-    }
+  /** Bacakan mulai kalimat ke-i; `one` = kalimat itu saja. */
+  const play = (i: number, one = false, slowly = slow) => {
+    const mine = ++turn.current;
+    window.clearTimeout(timer.current);
+    setLive(!one);
+    setWord(null);
+    const step = (n: number) => {
+      if (mine !== turn.current) return;
+      if (n >= lines.length || (one && n > i)) {
+        setPlaying(null);
+        setLive(false);
+        return;
+      }
+      setPlaying(n);
+      if (!one) lineRefs.current[n]?.scrollIntoView({ block: "center", behavior: calm() ? "auto" : "smooth" });
+      let done = false;
+      const since = Date.now();
+      const after = () => {
+        if (done || mine !== turn.current) return;
+        done = true;
+        window.clearTimeout(timer.current);
+        timer.current = window.setTimeout(() => step(n + 1), one ? 0 : Date.now() - since < 250 ? NO_VOICE : GAP);
+      };
+      // Perangkat yang tidak pernah mengabari suaranya selesai tidak boleh membuat cerita berhenti.
+      timer.current = window.setTimeout(after, 5000 + lines[n].text.length * (slowly ? 400 : 260));
+      speak(lines[n].text, tts, { slow: slowly, onEnd: after });
+    };
+    step(i);
   };
 
   const toggleLine = (i: number) =>
     setOpened((o) => {
       const n = new Set(o);
-      if (n.has(i)) n.delete(i);
-      else n.add(i);
+      if (!n.delete(i)) n.add(i);
       return n;
     });
 
   const jumpTo = (line: number) => {
     const i = line - 1;
-    lineRefs.current[i]?.scrollIntoView({
-      block: "center",
-      behavior: "smooth",
-    });
+    lineRefs.current[i]?.scrollIntoView({ block: "center", behavior: calm() ? "auto" : "smooth" });
     setFlash(i);
     window.setTimeout(() => setFlash(null), 1600);
   };
 
-  const answered = answers.filter((a) => a !== null).length;
-  const right = answers.filter(
-    (a, i) => a === reading.questions[i].answer,
-  ).length;
-  const done = answered === reading.questions.length;
-  const score = Math.round((right / reading.questions.length) * 100);
-
-  useEffect(() => {
-    if (done && !reported) {
-      setFirstPass(score >= PASS && (best ?? 0) < PASS);
-      completeReading(langSlug, reading.id, score);
-      tuu({ type: "finish", source: "reading", score });
-      setReported(true);
+  const tapWord = (el: HTMLElement, id: string, surface: string) => {
+    if (word?.el === el) {
+      setWord(null);
+      return;
     }
-  }, [done, reported, langSlug, reading.id, score, best]);
-
-  const retry = () => {
-    setAnswers(reading.questions.map(() => null));
-    setReported(false);
-    setFirstPass(false);
+    stop();
+    setWord({ el, id, surface });
+    turn.current++;
+    speak(surface, tts);
   };
 
   return (
     <div className="reader">
       <div className="reader-read">
-        <div className="reader-tools panel">
-          <button
-            type="button"
-            className="btn btn-primary btn-sm"
-            onClick={togglePlayAll}
-            aria-pressed={playing !== null}
-          >
-            {playing !== null ? (
-              <Pause size={16} aria-hidden />
-            ) : (
-              <Play size={16} aria-hidden />
-            )}
-            {playing !== null ? "Hentikan" : "Dengarkan semua"}
+        <div className="reader-tools panel" data-live={live || undefined}>
+          <button type="button" className="btn btn-primary btn-sm" onClick={() => (live ? stop() : play(0))}>
+            {live ? <Pause size={16} aria-hidden /> : <Play size={16} aria-hidden />}
+            {live ? "Hentikan" : "Dengarkan semua"}
+          </button>
+          <button type="button" className="btn btn-sm" onClick={() => setShowAll((v) => !v)} aria-pressed={showAll}>
+            {showAll ? <EyeOff size={16} aria-hidden /> : <Eye size={16} aria-hidden />}
+            {showAll ? "Sembunyikan arti" : "Semua arti"}
           </button>
           <button
             type="button"
-            className="btn btn-sm"
-            onClick={() => setShowAll((v) => !v)}
-            aria-pressed={showAll}
+            className="btn btn-sm btn-quiet reader-toggle"
+            onClick={() => {
+              setSlow(!slow);
+              // Sedang dibacakan: lanjut dari kalimat ini dengan kecepatan baru.
+              if (live && playing !== null) play(playing, false, !slow);
+            }}
+            aria-pressed={slow}
           >
-            {showAll ? (
-              <EyeOff size={16} aria-hidden />
-            ) : (
-              <Eye size={16} aria-hidden />
-            )}
-            {showAll ? "Sembunyikan arti" : "Tampilkan semua arti"}
+            <Snail size={16} aria-hidden /> Pelan
           </button>
           {hasRoman && (
-            <button
-              type="button"
-              className="btn btn-sm btn-quiet"
-              onClick={() => setShowRoman((v) => !v)}
-              aria-pressed={showRoman}
-            >
-              <Languages size={16} aria-hidden />
-              {showRoman ? "Tanpa romanisasi" : "Romanisasi"}
+            <button type="button" className="btn btn-sm btn-quiet reader-toggle" onClick={() => setShowRoman((v) => !v)} aria-pressed={showRoman}>
+              <Languages size={16} aria-hidden /> Romanisasi
             </button>
           )}
-          <span className="tiny muted reader-hint">
-            Ketuk kalimat untuk melihat artinya.
-          </span>
+          {live && (
+            <span className="reader-bar" aria-hidden>
+              <i style={{ width: `${(((playing ?? 0) + 1) / lines.length) * 100}%` }} />
+            </span>
+          )}
         </div>
+        <p className="small muted reader-hint">{hits?.length ? "Ketuk kata bergaris untuk artinya, atau kalimatnya untuk terjemahan lengkap." : "Ketuk kalimat untuk melihat artinya."}</p>
 
-        <ol className="reader-text panel">
-          {reading.sentences.map((s, i) => {
+        <div className="reader-page" ref={text}>
+        <ol className="reader-text panel" data-live={live || undefined}>
+          {lines.map((s, i) => {
             const open = showAll || opened.has(i);
             return (
               <li
@@ -180,146 +178,72 @@ export function Reader({ reading, langSlug, tts, dir }: Props) {
                 </span>
                 <div className="reader-body">
                   {s.speaker && (
-                    <span className="reader-speaker" data-turn={"abc"[Math.min(2, [...new Set(reading.sentences.map((x) => x.speaker))].indexOf(s.speaker))]}>
+                    <span className="reader-speaker" data-turn={"abc"[Math.min(2, speakers.indexOf(s.speaker))]}>
                       {s.speaker}
                     </span>
                   )}
-                  <button
-                    type="button"
-                    className="reader-sentence"
-                    onClick={() => toggleLine(i)}
-                    aria-expanded={open}
-                  >
-                    <span lang={tts} dir={dir}>
-                      {s.text}
-                    </span>
-                  </button>
-                  {showRoman && s.roman && (
-                    <span className="term-roman">{s.roman}</span>
-                  )}
+                  {/* Mengetuk kalimat = jalan pintas; tombol mata di kanan melakukan hal yang sama untuk papan ketik. */}
+                  <p className="reader-sentence" onClick={() => toggleLine(i)} lang={tts} dir={dir}>
+                    <Words text={s.text} hits={hits?.filter((h) => h[0] === i)} active={word?.el} onTap={tapWord} />
+                  </p>
+                  {showRoman && s.roman && <span className="term-roman">{s.roman}</span>}
                   {open && <span className="reader-meaning">{s.meaning}</span>}
                 </div>
-                <button
-                  type="button"
-                  className="speak"
-                  onClick={() => speak(s.text, tts)}
-                  aria-label={`Dengarkan kalimat ${i + 1}`}
-                >
-                  <Volume2 size={18} strokeWidth={1.75} />
-                </button>
+                <span className="reader-acts">
+                  <button type="button" className="speak" onClick={() => toggleLine(i)} aria-expanded={open} disabled={showAll} aria-label={`Arti kalimat ${i + 1}`}>
+                    {open ? <EyeOff size={18} strokeWidth={1.75} /> : <Eye size={18} strokeWidth={1.75} />}
+                  </button>
+                  <button type="button" className="speak" onClick={() => play(i, true)} aria-label={`Dengarkan kalimat ${i + 1}`}>
+                    <Volume2 size={18} strokeWidth={1.75} />
+                  </button>
+                </span>
               </li>
             );
           })}
         </ol>
+        {word && gloss?.[word.id] && <WordPop key={word.id + word.surface} picked={word} gloss={gloss[word.id]} box={text} langSlug={langSlug} tts={tts} dir={dir} onClose={() => setWord(null)} />}
+        </div>
       </div>
 
-      <section className="reader-questions" aria-labelledby={`q-${reading.id}`}>
-        <div className="row between">
-          <h2 id={`q-${reading.id}`} style={{ fontSize: 24 }}>
-            Soal pemahaman
-          </h2>
-          <span className="small muted">
-            {answered} dari {reading.questions.length} dijawab
-            {best !== undefined && ` · skor terbaik ${best}`}
-          </span>
-        </div>
-        <ol className="reader-qlist">
-          {reading.questions.map((q, qi) => {
-            const picked = answers[qi];
-            return (
-              <li key={q.q} className="panel reader-q">
-                <p style={{ fontWeight: 600 }}>
-                  {qi + 1}. {q.q}
-                </p>
-                <ul className="options">
-                  {q.options.map((o, oi) => {
-                    const state =
-                      picked === null
-                        ? undefined
-                        : oi === q.answer
-                          ? "right"
-                          : oi === picked
-                            ? "wrong"
-                            : undefined;
-                    return (
-                      <li key={o}>
-                        <button
-                          type="button"
-                          className="option"
-                          data-state={state}
-                          disabled={picked !== null}
-                          onClick={() => {
-                            tuu({ type: "answer", correct: oi === q.answer, source: "reading" });
-                            setAnswers((a) =>
-                              a.map((x, i) => (i === qi ? oi : x)),
-                            );
-                          }}
-                        >
-                          <kbd aria-hidden>{String.fromCharCode(65 + oi)}</kbd>
-                          <span>{o}</span>
-                          {state === "right" && (
-                            <Check
-                              size={18}
-                              style={{ marginLeft: "auto", color: "var(--ok)" }}
-                              aria-label="Benar"
-                            />
-                          )}
-                          {state === "wrong" && (
-                            <X
-                              size={18}
-                              style={{
-                                marginLeft: "auto",
-                                color: "var(--margin)",
-                              }}
-                              aria-label="Salah"
-                            />
-                          )}
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ul>
-                {picked !== null && (
-                  <p className="small mt-2">
-                    {picked === q.answer ? "Benar. " : "Belum tepat. "}
-                    <button
-                      type="button"
-                      className="link-btn"
-                      onClick={() => jumpTo(q.line)}
-                    >
-                      Lihat kalimat {q.line}
-                    </button>
-                  </p>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-
-        {done && (
-          <div className="panel reader-result" aria-live="polite">
-            <MascotSays
-              mood={score >= 100 ? "cheer" : score >= PASS ? "happy" : "think"}
-              size={110}
-              live
-            >
-              <strong>
-                Skor {score}: {right} dari {reading.questions.length} benar.
-              </strong>{" "}
-              {score >= PASS
-                ? firstPass
-                  ? "Bacaan ini ditandai selesai."
-                  : "Pemahamanmu bagus."
-                : "Baca lagi kalimat yang ditunjuk, lalu coba sekali lagi. Bacaan dianggap lulus kalau skormu 70 ke atas."}
-              {firstPass && <span className="xp-chip">+{XP.reading} XP</span>}
-            </MascotSays>
-            <button type="button" className="btn btn-sm mt-4" onClick={retry}>
-              <RotateCcw size={16} aria-hidden />
-              Jawab ulang
-            </button>
-          </div>
-        )}
-      </section>
+      <StoryQuiz reading={reading} langSlug={langSlug} tts={tts} dir={dir} onLine={jumpTo} next={next} />
     </div>
   );
+}
+
+/** Kalimat dengan kata kamus yang bisa diketuk. */
+function Words({ text, hits, active, onTap }: { text: string; hits?: StoryHit[]; active?: HTMLElement; onTap: (el: HTMLElement, id: string, surface: string) => void }) {
+  if (!hits?.length) return <>{text}</>;
+  const out: React.ReactNode[] = [];
+  let at = 0;
+  for (const [, from, to, id] of hits) {
+    if (from > at) out.push(text.slice(at, from));
+    const surface = text.slice(from, to);
+    // <span>, bukan <button>: huruf Arab dan Hindi tetap tersambung, dan barisnya tetap bisa patah.
+    out.push(
+      <span
+        key={from}
+        role="button"
+        tabIndex={0}
+        className="rw"
+        aria-haspopup="dialog"
+        ref={(el) => {
+          if (el) el.dataset.on = String(el === active);
+        }}
+        onClick={(e) => {
+          e.stopPropagation();
+          onTap(e.currentTarget, id, surface);
+        }}
+        onKeyDown={(e) => {
+          if (e.key !== "Enter" && e.key !== " ") return;
+          e.preventDefault();
+          onTap(e.currentTarget, id, surface);
+        }}
+      >
+        {surface}
+      </span>,
+    );
+    at = to;
+  }
+  if (at < text.length) out.push(text.slice(at));
+  return <>{out}</>;
 }
