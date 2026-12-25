@@ -22,6 +22,7 @@ import "./pelajaran.css";
 import "./progres.css";
 import "./kamus.css";
 import "./ujian-hidup.css";
+import "./latihan-hidup.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";

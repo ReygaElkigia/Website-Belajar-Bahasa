@@ -7,6 +7,7 @@ import { starsFor } from "@/lib/cardGame";
 import { sfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
+import { burst, buzz } from "@/components/lesson/lessonFx";
 import type { GameProps } from "./ui";
 
 const PAIRS = 6;
@@ -36,6 +37,7 @@ export function MatchGame({ lang, cards, backLabel, onFinish, onMood }: GameProp
   const start = useRef(Date.now());
   const [secs, setSecs] = useState(0);
   const finished = useRef(false);
+  const grid = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const t = window.setInterval(() => !finished.current && setSecs(Math.floor((Date.now() - start.current) / 1000)), 500);
@@ -61,6 +63,8 @@ export function MatchGame({ lang, cards, backLabel, onFinish, onMood }: GameProp
       const f = new Set(found).add(a.card.id);
       window.setTimeout(() => {
         setFound(f);
+        buzz(true);
+        next.forEach((k) => burst(grid.current?.children[tiles.findIndex((x) => x.key === k)], "#2fb36b", 9));
         setOpen([]);
         if (c >= 2) sfx.combo(c);
         else sfx.right();
@@ -114,7 +118,7 @@ export function MatchGame({ lang, cards, backLabel, onFinish, onMood }: GameProp
           </span>
         </span>
       </div>
-      <div className="cg-grid" role="group" aria-label="Papan ubin">
+      <div className="cg-grid" ref={grid} role="group" aria-label="Papan ubin">
         {tiles.map((t) => {
           const isFound = found.has(t.card.id);
           const isOpen = isFound || open.includes(t.key);
