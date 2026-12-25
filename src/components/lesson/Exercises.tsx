@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Lightbulb, Mic, Snail, Volume2 } from "lucide-react";
 import { speak } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
@@ -9,6 +9,8 @@ import { GAP } from "@/data/grammarDrills/parse";
 import { Baca } from "@/components/Term";
 import { MaoPortrait } from "@/components/mao/MaoPortrait";
 import { PicImage } from "./PicImage";
+import { OptionMark } from "./LessonParts";
+import { burst, flyFrom, useTileFlight } from "./lessonFx";
 
 export interface Answer {
   ok: boolean;
@@ -211,6 +213,7 @@ export function Choice({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<E
               ) : (
                 <span className="ex-option-text">{o.meaning}</span>
               )}
+              {locked && <OptionMark state={o.id === item.id ? "right" : picked === o.id ? "wrong" : undefined} />}
             </button>
           </li>
         ))}
@@ -238,6 +241,14 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
   const struck = new Set(wrongOrder.slice(0, hint));
   const [before, after] = pick ? ["", ""] : d.prompt.split(GAP);
   const chosen = picked === null ? null : ex.options[picked];
+  // Kata yang dipilih meluncur dari tombolnya ke celah kalimat.
+  const box = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    if (picked === null) return;
+    const from = box.current?.querySelectorAll(".ex-option-text")[picked];
+    const word = box.current?.querySelector<HTMLElement>(".ex-gap-word");
+    if (from && word) flyFrom(word, from.getBoundingClientRect(), 320);
+  }, [picked]);
 
   useEffect(() => {
     setChecker(
@@ -262,7 +273,7 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
   }, [ex.options, locked, hint]);
 
   return (
-    <div className="ex">
+    <div className="ex" ref={box}>
       <span className="ex-badge">{ex.badge ?? (d.native ? "Cek pemahaman" : "Tata bahasa")}</span>
       <h2 className="ex-title">{pick ? "Pilih kalimat yang benar" : d.native ? "Lengkapi pernyataannya" : "Lengkapi kalimatnya"}</h2>
       <div className="ex-target ex-gap-target">
@@ -270,7 +281,7 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
           <p className={`ex-gap-sentence${d.native ? " ex-gap-native" : ""}`} lang={d.native ? "id" : tts} dir={d.native ? "ltr" : dir}>
             {before}
             <span className="ex-gap-slot" data-filled={chosen ? true : undefined}>
-              {chosen ? chosen.text : " "}
+              {chosen ? <span className="ex-gap-word">{chosen.text}</span> : " "}
             </span>
             {after}
           </p>
@@ -300,6 +311,7 @@ export function Gap({ ex, tts, dir, locked, setChecker, hint = 0 }: ExProps<Extr
                 </span>
                 {o.roman && <span className="ex-roman">{o.roman}</span>}
               </span>
+              {locked && <OptionMark state={o.text === d.answer.text ? "right" : picked === i ? "wrong" : undefined} />}
             </button>
           </li>
         ))}
@@ -329,7 +341,7 @@ export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exer
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hint]);
 
-  const pick = (side: "l" | "r", id: string, item: Item) => {
+  const pick = (side: "l" | "r", id: string, item: Item, el: HTMLElement) => {
     if (done.includes(id)) return;
     // Huruf tidak dibacakan saat dipasangkan: bunyinya sama dengan pasangannya (あ = a).
     if (side === "l" && item.glyph !== "huruf") say(voiceOf(item), tts);
@@ -340,6 +352,7 @@ export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exer
     }
     if (sel.id === id) {
       sfx.right();
+      burst(el, "#2fb36b", 10);
       setOkFlash(id);
       window.setTimeout(() => setOkFlash(null), 450);
       const next = [...done, id];
@@ -370,7 +383,7 @@ export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exer
         <ul>
           {left.map((it) => (
             <li key={it.id}>
-              <button type="button" className="ex-tile ex-match-tile" data-state={state(it.id, "l")} disabled={done.includes(it.id)} onClick={() => pick("l", it.id, it)}>
+              <button type="button" className="ex-tile ex-match-tile" data-state={state(it.id, "l")} disabled={done.includes(it.id)} onClick={(e) => pick("l", it.id, it, e.currentTarget)}>
                 <span className="ex-match-word">
                   <span lang={tts} dir={dir}>
                     {it.word}
@@ -385,7 +398,7 @@ export function Match({ ex, tts, dir, autoDone, hint = 0 }: ExProps<Extract<Exer
         <ul>
           {right.map((it) => (
             <li key={it.id}>
-              <button type="button" className="ex-tile ex-match-tile" data-state={state(it.id, "r")} disabled={done.includes(it.id)} onClick={() => pick("r", it.id, it)}>
+              <button type="button" className="ex-tile ex-match-tile" data-state={state(it.id, "r")} disabled={done.includes(it.id)} onClick={(e) => pick("r", it.id, it, e.currentTarget)}>
                 {it.meaning}
               </button>
             </li>
@@ -445,6 +458,8 @@ export function TypeIn({ ex, tts, dir, locked, setChecker, check, hint = 0 }: Ex
 export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExProps<Extract<Exercise, { type: "build" }>> & { check: (p: string[], a: string[]) => boolean }) {
   const tiles = useMemo(() => ex.tiles.map((t, i) => ({ t, k: `${i}` })), [ex]);
   const [chosen, setChosen] = useState<string[]>([]);
+  const box = useRef<HTMLDivElement>(null);
+  const snap = useTileFlight(box, chosen);
   const toTarget = ex.dir === "to-target";
   // Dengar dan susun: tulisan disembunyikan; arti bisa dibuka bila suara tidak terdengar.
   const listen = toTarget && !!ex.listen;
@@ -473,13 +488,14 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
   const tap = (k: string) => {
     if (locked) return;
     sfx.tap();
+    snap();
     setChosen((c) => (c.includes(k) ? c.filter((x) => x !== k) : [...c, k]));
     const t = tiles[Number(k)].t;
     if (toTarget && !listen && !chosen.includes(k)) speak(t, tts);
   };
 
   return (
-    <div className="ex">
+    <div className="ex" ref={box}>
       {listen && <span className="ex-badge">Dengar dan susun</span>}
       <h2 className="ex-title">{listen ? "Susun kalimat yang kamu dengar" : toTarget ? "Susun dalam bahasa yang dipelajari" : "Tuliskan dalam bahasa Indonesia"}</h2>
       {listen ? (
@@ -528,15 +544,15 @@ export function Build({ ex, tts, dir, locked, setChecker, check, hint = 0 }: ExP
         </HintNote>
       )}
       <div className="ex-answer-line" data-empty={!chosen.length || undefined} dir={toTarget ? dir : "ltr"}>
-        {chosen.map((k) => (
-          <button key={k} type="button" className="ex-tile ex-tile-in" onClick={() => tap(k)} disabled={locked} lang={toTarget ? tts : "id"}>
+        {chosen.map((k, i) => (
+          <button key={k} type="button" className="ex-tile" data-tile={k} style={{ "--i": i } as React.CSSProperties} onClick={() => tap(k)} disabled={locked} lang={toTarget ? tts : "id"}>
             {tiles[Number(k)].t}
           </button>
         ))}
       </div>
       <div className="ex-bank" dir={toTarget ? dir : "ltr"}>
         {tiles.map(({ t, k }) => (
-          <button key={k} type="button" className="ex-tile" data-used={chosen.includes(k) || undefined} onClick={() => tap(k)} disabled={locked || chosen.includes(k)} lang={toTarget ? tts : "id"}>
+          <button key={k} type="button" className="ex-tile" data-tile={k} data-used={chosen.includes(k) || undefined} onClick={() => tap(k)} disabled={locked || chosen.includes(k)} lang={toTarget ? tts : "id"}>
             {t}
           </button>
         ))}

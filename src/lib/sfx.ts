@@ -186,6 +186,13 @@ export const sfx = {
       bell(988, 0.14, 0.6, 0.08);
     });
   },
+  /** Bintang hasil mendarat: lonceng yang makin tinggi. */
+  star(i: number) {
+    play(() => {
+      bell([1319, 1568, 2093][Math.min(2, i)], 0, 0.5, 0.11);
+      sparkle(0.08, 3, 0.02);
+    });
+  },
   /** Naik level: fanfare besar. */
   levelUp() {
     play(() => {

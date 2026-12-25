@@ -333,8 +333,18 @@ export function FxLayer() {
         }, 60);
       }
     };
+    // Percikan yang diminta komponen lain, mis. jawaban benar di pelajaran.
+    const onBurst = (e: Event) => {
+      if (reduced()) return;
+      const d = (e as CustomEvent<{ x: number; y: number; color: string; n: number }>).detail;
+      spawn(d.x, d.y, d.color, d.n, true);
+    };
     document.addEventListener("pointerdown", down, { passive: true });
-    return () => document.removeEventListener("pointerdown", down);
+    window.addEventListener("tutur:burst", onBurst);
+    return () => {
+      document.removeEventListener("pointerdown", down);
+      window.removeEventListener("tutur:burst", onBurst);
+    };
   }, []);
 
   /* Jejak partikel bertema di atas pemandangan */
