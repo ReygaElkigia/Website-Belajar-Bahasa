@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { Welcome } from "@/components/account/Welcome";
 import { concepts, languages, phraseConcepts, units } from "@/data";
 import { exams } from "@/data/exams";
+import { globeLangs } from "@/lib/summaries";
 
 export const metadata: Metadata = {
   title: "Mulai bersama Ikana",
-  description: "Kenalan dengan Ikana, pemandu belajar Tutur, lalu masuk sebagai tamu atau dengan Google untuk mulai belajar 12 bahasa dunia.",
+  description: "Putar bola dunia, dengar sapaan dalam 12 bahasa, lalu mulai belajar bersama Ikana. Bisa langsung sebagai tamu, tanpa daftar.",
 };
 
 export default function WelcomePage() {
@@ -16,5 +17,5 @@ export default function WelcomePage() {
     words: concepts.length + phraseConcepts.length,
     units: units.length,
   };
-  return <Welcome stats={stats} />;
+  return <Welcome stats={stats} langs={globeLangs()} />;
 }

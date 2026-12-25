@@ -97,6 +97,13 @@ export function Onboarding({ languages, exams }: { languages: OnboardLang[]; exa
     } else {
       setGoalXp(getProgress().goal || 50);
     }
+    // Bahasa sudah dipilih di bola dunia halaman awal: langsung ke pertanyaan berikutnya.
+    const chosen = new URLSearchParams(window.location.search).get("bahasa");
+    if (chosen && languages.some((l) => l.slug === chosen)) {
+      setLang(chosen);
+      setStep("why");
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   useEffect(() => {
     if (!lang && current && languages.some((l) => l.slug === current)) setLang(current);
