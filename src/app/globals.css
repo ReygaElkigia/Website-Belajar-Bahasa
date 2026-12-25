@@ -1825,29 +1825,6 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-.calendar {
-  display: grid;
-  grid-template-columns: repeat(7, 14px);
-  grid-auto-flow: row;
-  gap: 4px;
-}
-
-.calendar i {
-  width: 14px;
-  height: 14px;
-  border-radius: 3px;
-  background: var(--rule);
-}
-
-.calendar i[data-on="true"] {
-  background: var(--pen);
-}
-
-/* Hari yang diselamatkan perisai runtunan. */
-.calendar i[data-frozen] {
-  background: repeating-linear-gradient(135deg, #2f7fd8 0 3px, color-mix(in srgb, #2f7fd8 35%, var(--sheet)) 3px 6px);
-}
-
 .shield-card {
   display: flex;
   gap: 20px;

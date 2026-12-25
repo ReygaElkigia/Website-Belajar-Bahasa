@@ -5,9 +5,10 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { BookOpen, CalendarCheck, ChevronRight, GraduationCap, Sparkles } from "lucide-react";
 import { Flag } from "@/components/Flag";
 import { FoldPanel } from "@/components/FoldPanel";
-import { BADGES } from "@/data/gamify";
+import { DaysPanel } from "@/components/progress/DaysPanel";
+import { BADGES, levelInfo } from "@/data/gamify";
 import { unitsFor } from "@/data/curriculum";
-import { MAX_SHIELDS, PASS, learnedCount, streak, today, type ProgressState } from "@/lib/progress";
+import { MAX_SHIELDS, PASS, learnedCount, streak, type ProgressState } from "@/lib/progress";
 import { DAILY_TASKS, dailyStats, dailyStreak, dailyToday, longestRun, useDaily } from "@/lib/daily";
 
 /** Data ujian yang dibutuhkan statistik (nama, bahasa, jumlah bagian latihan). */
@@ -169,7 +170,7 @@ export function StatsPanel({ p, langs, exams }: { p: ProgressState; langs: StatL
         {tab === "belajar" && <Learn p={p} L={L} showRows={!one} />}
         {tab === "ujian" && <Exams p={p} exams={exams.filter((e) => (one ? e.lang === one.slug : langs.some((l) => l.slug === e.lang) || !!p.exams[e.id] || !!extra.bank[e.id]))} bank={extra.bank} />}
         {tab === "harian" && <Daily store={daily} L={L} showRows={!one} />}
-        {tab === "lainnya" && <Other p={p} extra={extra} gameSlug={langs[0]?.slug} />}
+        {tab === "lainnya" && <Other p={p} extra={extra} langs={langs} />}
       </div>
     </FoldPanel>
   );
@@ -420,25 +421,8 @@ function Daily({ store, L, showRows }: { store: ReturnType<typeof useDaily>; L: 
 
 /* ---------- Lainnya ---------- */
 
-const DAY_NAMES = ["Min", "Sen", "Sel", "Rab", "Kam", "Jum", "Sab"];
-
-function lastDays(n: number) {
-  const out: { key: string; label: string }[] = [];
-  const d = new Date();
-  d.setDate(d.getDate() - (n - 1));
-  for (let i = 0; i < n; i++) {
-    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-    out.push({ key, label: DAY_NAMES[d.getDay()] });
-    d.setDate(d.getDate() + 1);
-  }
-  return out;
-}
-
-function Other({ p, extra, gameSlug }: { p: ProgressState; extra: Extra; gameSlug?: string }) {
-  const week = lastDays(7).map((d) => ({ ...d, xp: p.xpDays[d.key] ?? 0 }));
-  const weekXp = week.reduce((n, d) => n + d.xp, 0);
-  const max = Math.max(p.goal, ...week.map((d) => d.xp), 1);
-  const t = today();
+function Other({ p, extra, langs }: { p: ProgressState; extra: Extra; langs: StatLang[] }) {
+  const gameSlug = langs[0]?.slug;
   const games = Object.keys(GAMES)
     .map((id) => ({ id, best: Math.max(0, ...Object.values(extra.mini).map((m) => m?.[id] ?? 0)) }))
     .filter((g) => g.best > 0);
@@ -446,28 +430,13 @@ function Other({ p, extra, gameSlug }: { p: ProgressState; extra: Extra; gameSlu
   return (
     <>
       <h3 className="stats-h">XP 7 hari terakhir</h3>
-      <div className="stats-week" role="img" aria-label={`XP 7 hari terakhir: ${week.map((d) => `${d.label} ${d.xp}`).join(", ")}. Target ${p.goal} XP per hari.`}>
-        <span className="stats-week-goal" style={{ bottom: `calc(22px + ${p.goal / max} * (100% - 40px))` }} aria-hidden>
-          <span>target {p.goal}</span>
-        </span>
-        {week.map((d) => (
-          <span key={d.key} className="stats-week-col" data-today={d.key === t || undefined} title={`${d.label}: ${d.xp} XP`}>
-            <span className="stats-week-bar" style={{ height: `${(d.xp / max) * 100}%` }} data-met={d.xp >= p.goal || undefined} />
-            {d.xp > 0 && (
-              <span className="stats-week-val" style={{ bottom: `calc(${(d.xp / max) * 100}% + 2px)` }}>
-                {d.xp}
-              </span>
-            )}
-            <span className="stats-week-day">{d.label}</span>
-          </span>
-        ))}
-      </div>
+      <DaysPanel p={p} langs={langs} ranges={[7]} calendar={false} />
 
       <ul className="stats-grid">
-        <Stat label="Total XP" value={num(p.xp)} sub={`${num(weekXp)} XP minggu ini · rata-rata ${Math.round(weekXp / 7)}/hari`} />
+        <Stat label="Total XP" value={num(p.xp)} sub={`Level ${levelInfo(p.xp).level}`} />
         <Stat label="Hari aktif" value={num(p.days.length)} sub={`Runtunan ${streak(p.days, p.frozen)} hari · terpanjang ${longestRun([...p.days, ...p.frozen])}`} />
         <Stat label="Perisai runtunan" value={`${p.shields}/${MAX_SHIELDS}`} sub={p.frozen.length ? `${p.frozen.length} hari pernah diselamatkan` : "Belum pernah terpakai"} />
-        <Stat label="Lencana" value={`${p.badges.length}/${BADGES.length}`} sub={<Link href="/progres/">Lihat semua lencana</Link>} />
+        <Stat label="Lencana" value={`${p.badges.length}/${BADGES.length}`} sub={<Link href="/progres/#lencana">Lihat semua lencana</Link>} />
         <Stat label="Kartu diulang" value={num(p.reviews)} sub="Sepanjang masa" />
         {extra.kanji > 0 && <Stat label="Kanji dikenal" value={num(extra.kanji)} sub="Dari latihan kanji" />}
       </ul>

@@ -263,6 +263,10 @@ export function badgeFacts(s: ProgressState): BadgeFacts {
     unitsPassed: passed.reduce((a, b) => a + b, 0),
     languagesWithUnit: passed.filter((n) => n > 0).length,
     fullLanguage: full,
+    bestUnit: Math.max(0, ...langs.flatMap((l) => Object.values(s.done[l]))),
+    bestLanguage: langs
+      .map((l): [number, number] => [unitsFor(l).filter((u) => (s.done[l]?.[u.id] ?? 0) >= PASS).length, unitsFor(l).length])
+      .reduce((a, b) => (b[0] / b[1] > a[0] / a[1] ? b : a), [0, unitsFor("jepang").length]),
     perfectUnit: langs.some((l) => Object.values(s.done[l]).some((x) => x >= 100)),
     wordsLearned: Object.keys(s.cards).reduce((n, l) => n + learnedCount(s, l), 0),
     cardsReviewed: s.reviews,
