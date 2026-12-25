@@ -3,7 +3,8 @@
 // 2. Tulis out/offline-manifest.json: daftar berkas yang perlu disimpan
 //    untuk memakai satu bahasa tanpa internet.
 // 3. Sisipkan alamat kanonik dan og:url di setiap halaman.
-import { readFileSync, readdirSync, statSync, writeFileSync, existsSync } from "node:fs";
+// 4. Buang salinan data halaman yang tidak pernah diminta peramban.
+import { readFileSync, readdirSync, rmSync, statSync, writeFileSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -21,6 +22,27 @@ function walk(dir) {
     return statSync(p).isDirectory() ? walk(p) : [p];
   });
 }
+
+// 4. Next.js menulis data tiap halaman dua kali: index.txt (dipakai saat pindah
+//    halaman) dan __next._full.txt (tidak pernah diminta di mode export).
+//    Salinannya dibuang karena GitHub Pages membatasi situs sekitar 1 GB.
+//    Dilakukan sebelum manifest offline ditulis, jadi unduhan offline ikut mengecil.
+//    Kalau versi Next.js berikutnya mulai memakainya, berkas itu dibiarkan.
+let cut = 0;
+let cutBytes = 0;
+if (walk(join(out, "_next/static")).some((f) => f.endsWith(".js") && /_full["'`.]/.test(readFileSync(f, "utf8")))) {
+  console.warn("PERINGATAN: kode peramban menyebut _full; salinan data halaman tidak dibuang.");
+} else {
+  for (const f of walk(out).filter((x) => x.endsWith("__next._full.txt"))) {
+    const twin = f.replace(/__next\._full\.txt$/, "index.txt");
+    const copy = readFileSync(f);
+    if (!existsSync(twin) || !readFileSync(twin).equals(copy)) continue;
+    rmSync(f);
+    cut++;
+    cutBytes += copy.length;
+  }
+}
+console.log(`${cut} salinan data halaman dibuang (${Math.round(cutBytes / 1048576)} MB)`);
 
 const pageFiles = (dir) => walk(dir).filter((f) => f.endsWith(".html") || f.endsWith(".txt"));
 const rel = (f) => relative(out, f).split("\\").join("/");
@@ -45,7 +67,8 @@ function assetsOf(htmlFiles) {
   const set = new Set();
   for (const f of htmlFiles.filter((x) => x.endsWith(".html"))) {
     const html = readFileSync(f, "utf8");
-    for (const m of html.matchAll(/\/_next\/static\/[^"'\s)]+/g)) set.add(m[0].slice(1).replace(/^.*?_next\//, "_next/"));
+    // Tanpa \: di dalam data halaman alamatnya ditutup \" dan garis miringnya bukan bagian alamat.
+    for (const m of html.matchAll(/\/_next\/static\/[^"'\s)\\]+/g)) set.add(m[0].slice(1).replace(/^.*?_next\//, "_next/"));
   }
   return [...set];
 }
