@@ -6,6 +6,9 @@ import { SpeakButton } from "@/components/Speak";
 import { TermView } from "@/components/Term";
 import { NativeBadge } from "@/components/NativeBadge";
 import { LiveNativeBadge, NativePrefetch } from "@/components/NativeLive";
+import { PlayAll } from "@/components/dictionary/PlayAll";
+import { PicImage } from "@/components/lesson/PicImage";
+import { conceptPictures } from "@/data/conceptPictures";
 import { creditFor } from "@/data/audioCredits";
 import { PageHero } from "@/components/anime/Themed";
 
@@ -49,6 +52,11 @@ export default async function EntryPage({ params }: { params: Promise<{ id: stri
             <span>{c.word}</span>
           </nav>
           <div className="headword">
+            {conceptPictures[c.id] && (
+              <span className="headword-pic" aria-hidden>
+                <PicImage pic={conceptPictures[c.id]} />
+              </span>
+            )}
             <h1>{c.word}</h1>
             <span className="pos" style={{ fontSize: 20 }}>
               {c.pos}
@@ -57,6 +65,12 @@ export default async function EntryPage({ params }: { params: Promise<{ id: stri
           <p className="muted">
             Dari unit {unitIndex}, {u.title.toLowerCase()}.
           </p>
+          <PlayAll
+            stops={languages.flatMap((l) => {
+              const t = l.vocab[c.id];
+              return t ? [{ slug: l.slug, text: t.word.split(" / ")[0], tts: l.tts }] : [];
+            })}
+          />
         </div>
       </PageHero>
 
@@ -68,7 +82,7 @@ export default async function EntryPage({ params }: { params: Promise<{ id: stri
                 const t = l.vocab[c.id];
                 if (!t) return null;
                 return (
-                  <li key={l.slug} className="translation">
+                  <li key={l.slug} className="translation" data-tour={l.slug}>
                     <span className="lang-label">
                       <Link href={`/bahasa/${l.slug}/${c.unit}/`}>{l.name}</Link>
                     </span>
