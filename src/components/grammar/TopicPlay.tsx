@@ -6,7 +6,8 @@ import { ROLES, type Parsed, type Seg } from "@/data/coach/types";
 import type { Example } from "@/data/types";
 import { tuu } from "@/lib/companion";
 import { sfx } from "@/lib/sfx";
-import { speak, stopSpeaking } from "@/lib/speech";
+import { speak } from "@/lib/speech";
+import { usePlayList } from "@/lib/usePlayList";
 import { burst, buzz, calm } from "@/components/lesson/lessonFx";
 
 /** Bahasa tanpa spasi antarkata: potongan kalimat disambung langsung. */
@@ -19,58 +20,12 @@ type Dir = "ltr" | "rtl";
 
 /** Contoh kalimat: dibacakan satu per satu, artinya bisa ditutup untuk menguji diri. */
 export function Examples({ examples, tts, dir }: { examples: Example[]; tts: string; dir: Dir }) {
-  const [on, setOn] = useState<number | null>(null);
-  const [all, setAll] = useState(false);
+  const { on, all, play, halt } = usePlayList(
+    examples.map((e) => sayOf(e.text)),
+    tts,
+  );
   const [quiz, setQuiz] = useState(false);
   const [seen, setSeen] = useState<Set<number>>(new Set());
-  // Naik setiap ada suara baru: kabar "selesai" dari suara lama diabaikan.
-  const turn = useRef(0);
-  const timer = useRef(0);
-
-  const halt = () => {
-    turn.current++;
-    window.clearTimeout(timer.current);
-    stopSpeaking();
-    setOn(null);
-    setAll(false);
-  };
-  useEffect(
-    () => () => {
-      if (!turn.current) return;
-      turn.current++;
-      window.clearTimeout(timer.current);
-      stopSpeaking();
-    },
-    [],
-  );
-
-  const play = (from: number, rest: boolean) => {
-    const mine = ++turn.current;
-    window.clearTimeout(timer.current);
-    setAll(rest);
-    const step = (i: number) => {
-      if (mine !== turn.current) return;
-      if (i >= examples.length || (!rest && i > from)) {
-        setOn(null);
-        setAll(false);
-        return;
-      }
-      setOn(i);
-      const since = Date.now();
-      let done = false;
-      const after = () => {
-        if (done || mine !== turn.current) return;
-        done = true;
-        window.clearTimeout(timer.current);
-        // Perangkat tanpa suara bahasa ini langsung "selesai": beri waktu membaca.
-        timer.current = window.setTimeout(() => step(i + 1), rest ? (Date.now() - since < 250 ? 1800 : 450) : 0);
-      };
-      const text = sayOf(examples[i].text);
-      timer.current = window.setTimeout(after, 5000 + text.length * 260);
-      speak(text, tts, { onEnd: after });
-    };
-    step(from);
-  };
 
   return (
     <section id="gt-contoh" className="gt-part" aria-labelledby="gt-contoh-h">

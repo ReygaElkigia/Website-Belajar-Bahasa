@@ -1,7 +1,8 @@
 /**
  * Memeriksa daftar kosakata per tingkat (src/data/wordlists/<bahasa>/<tingkat>.ts):
  * jumlah kolom, kolom wajib terisi, kana dan romanisasi berbentuk benar, jenis
- * kata Inggris dikenal, dan tidak ada kata ganda di seluruh tingkat satu bahasa.
+ * kata Inggris dikenal, tidak ada kata ganda di seluruh tingkat satu bahasa, dan
+ * setiap kata punya judul tema (#).
  *
  *   node scripts/check-wordlist.mjs [bahasa]
  */
@@ -61,9 +62,20 @@ for (const slug of process.argv[2] ? [process.argv[2]] : Object.keys(ORDER)) {
     const src = readFileSync(resolve(ROOT, slug, `${lv}.ts`), "utf8").replace(/\r\n/g, "\n");
     const body = src.slice(src.indexOf("`") + 1, src.lastIndexOf("`"));
     let n = 0;
+    // Judul tema (#) jadi alamat ?tema=<id> di situs: harus ada, tidak ganda, dan berisi kata.
+    const themes = new Map();
+    let theme = null;
     body.split("\n").forEach((raw, i) => {
       const line = raw.trim();
-      if (!line || line.startsWith("#")) return;
+      if (!line) return;
+      if (line.startsWith("#")) {
+        theme = line.replace(/^#+\s*/, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+        if (themes.has(theme)) errs.push(`${lv}:${i + 1} tema "${line}" ganda`);
+        themes.set(theme, 0);
+        return;
+      }
+      if (theme === null) errs.push(`${lv}:${i + 1}: kata sebelum judul tema (#)`);
+      else themes.set(theme, themes.get(theme) + 1);
       n++;
       const at = `${lv}:${i + 1} "${line.slice(0, 40)}"`;
       const c = line.split("|").map((s) => s.trim());
@@ -96,6 +108,7 @@ for (const slug of process.argv[2] ? [process.argv[2]] : Object.keys(ORDER)) {
       if (seen.has(key)) errs.push(`${at}: ganda dengan ${seen.get(key)}`);
       else seen.set(key, `${lv}:${i + 1}`);
     });
+    for (const [t, k] of themes) if (!k) errs.push(`${lv}: tema "${t}" kosong`);
     counts.push(`${lv} ${n}/${TARGET[lv]}`);
   }
   console.log(`${slug}: ${counts.join(", ")}${errs.length ? `, ${errs.length} galat` : ""}`);
