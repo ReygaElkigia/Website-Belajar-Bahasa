@@ -10,9 +10,10 @@ import type { ExProps } from "./Exercises";
 import { OptionMark } from "./LessonParts";
 
 /** Satu gelembung dialog. a = lawan bicara (kiri), b = kamu (kanan). */
-function Bubble({
+export function Bubble({
   line,
   who,
+  side = line.who,
   tts,
   dir,
   meaning = true,
@@ -21,6 +22,8 @@ function Bubble({
 }: {
   line: DialogLine;
   who: string;
+  /** Sisi gelembung bila pengguna memerankan tokoh lain. */
+  side?: DialogLine["who"];
   tts: string;
   dir: "ltr" | "rtl";
   meaning?: boolean;
@@ -28,7 +31,7 @@ function Bubble({
   onPlay?: () => void;
 }) {
   return (
-    <li className="dlg-line" data-who={line.who} data-active={active || undefined}>
+    <li className="dlg-line" data-who={side} data-active={active || undefined}>
       <span className="dlg-who">{who}</span>
       <div className="dlg-bubble">
         <button type="button" className="dlg-play" onClick={onPlay ?? (() => speak(voiceOf(line), tts))} aria-label={`Dengarkan: ${line.meaning}`}>

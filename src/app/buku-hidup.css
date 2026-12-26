@@ -1,0 +1,553 @@
+/* Buku pelajaran: bab yang bisa didengar, dimainkan, dan diuji.
+   Memakai dasar dari tingkat.css (.book-*), kosakata-hidup.css (.wt-*, .wq-*), tata-hidup.css (.gt-*), dan latihan-hidup.css (.cg-*). */
+
+/* ---------- Bilah dan kepala bab ---------- */
+
+.bk-segs {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: 4px;
+}
+
+.bk-segs i {
+  flex: 1;
+  height: 8px;
+  border-radius: 8px;
+  background: var(--rule);
+  transition: background 300ms ease, flex-grow 300ms var(--ease);
+}
+
+.bk-segs i[data-state="done"] {
+  background: #1f8a56;
+}
+
+.bk-segs i[data-now] {
+  flex-grow: 2;
+  box-shadow: inset 0 0 0 2px var(--pen);
+}
+
+.bk-segs i[data-now]:not([data-state]) {
+  background: var(--pen);
+}
+
+.book .book-head {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px 14px;
+}
+
+.book-head h2 {
+  outline: none;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.book-head .wt-icon {
+  width: 54px;
+  height: 54px;
+}
+
+.bk-parts {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  gap: 8px;
+}
+
+.book-page[data-turn="maju"] {
+  animation: bk-next 320ms var(--ease);
+}
+
+.book-page[data-turn="mundur"] {
+  animation: bk-prev 320ms var(--ease);
+}
+
+@keyframes bk-next {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+
+@keyframes bk-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
+}
+
+.bk-card {
+  width: 100%;
+  min-height: 0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* Kartu daftar isi memakai .wt-card, bukan baris polos lama. */
+.book-contents .wt-list {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 12px;
+}
+
+.book-contents .cg-quick {
+  margin-bottom: 14px;
+}
+
+.book-body > .notice {
+  margin: 0;
+}
+
+.bk-part {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+/* Lebih kuat dari jarak umum halaman bahasa: di sini masih ada bilah buku di bawah menu. */
+.book .book-body .bk-part {
+  scroll-margin-top: 215px;
+}
+
+.bk-part > * {
+  min-width: 0;
+}
+
+.bk-part > h3 {
+  outline: none;
+}
+
+.bk-part + .bk-part {
+  margin-top: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 2px dashed var(--rule);
+}
+
+/* ---------- Kosakata dan frasa ---------- */
+
+.bk-terms {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bk-terms[data-wide] {
+  grid-template-columns: 1fr;
+}
+
+.bk-terms > li {
+  scroll-margin: 230px 0 90px;
+}
+
+.bk-term {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  justify-items: start;
+  gap: 2px;
+  width: 100%;
+  height: 100%;
+  padding: 12px 14px;
+  border: 2px solid var(--rule);
+  border-radius: 16px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms var(--ease), opacity 300ms ease;
+}
+
+.bk-term:hover {
+  border-color: var(--stroke);
+  transform: translateY(-2px);
+}
+
+.bk-term:active {
+  transform: scale(0.985);
+}
+
+.bk-term[data-on] {
+  border-color: var(--pen);
+  box-shadow: 0 0 0 4px var(--pen-wash);
+}
+
+.bk-terms[data-live] .bk-term:not([data-on]) {
+  opacity: 0.5;
+}
+
+.bk-term-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+
+.bk-term-top svg {
+  flex: none;
+  margin-top: 5px;
+  color: var(--pen-strong);
+}
+
+.bk-word {
+  min-width: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.bk-mean {
+  display: block;
+  min-width: 0;
+  margin-top: 2px;
+  animation: cg-in 0.2s var(--ease);
+}
+
+.bk-mean .term-note {
+  display: block;
+}
+
+/* Kartu di HP lebih sempit dari label ini. */
+.bk-mean .note-rare-tag {
+  white-space: normal;
+}
+
+.bk-veil {
+  margin-top: 4px;
+  padding: 3px 10px;
+  border: 2px dashed var(--rule-strong);
+  border-radius: 10px;
+  color: var(--ink-2);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+/* ---------- Percakapan ---------- */
+
+.bk-dialog,
+.bk-play {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.bk-roles {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  border-radius: 16px;
+}
+
+.bk-roles button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 46px;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.bk-roles svg {
+  flex: none;
+}
+
+.bk-chat > li {
+  scroll-margin: 230px 0 90px;
+  transition: opacity 300ms ease;
+}
+
+.bk-play .bk-chat > li {
+  animation: bk-bubble 260ms var(--ease);
+}
+
+.bk-chat[data-live] > li:not([data-active]) {
+  opacity: 0.5;
+}
+
+@keyframes bk-bubble {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+.bk-turn {
+  margin: 0;
+  color: var(--ink-2);
+  font-weight: 700;
+}
+
+.bk-say,
+.bk-end {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--pen-wash);
+  scroll-margin-bottom: 90px;
+}
+
+.bk-say p,
+.bk-end p {
+  margin: 0;
+}
+
+.bk-say p[data-ok] {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+.bk-end p {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.bk-end svg {
+  flex: none;
+}
+
+.bk-say .btn-row,
+.bk-end .btn-row {
+  margin: 0;
+}
+
+.bk-mic[data-on] {
+  border-color: var(--margin);
+  color: var(--margin);
+}
+
+/* ---------- Bicara bebas ---------- */
+
+.bk-asks {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bk-ask {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 2px solid var(--rule);
+  border-radius: 16px;
+  background: var(--sheet);
+}
+
+.bk-ask-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+}
+
+.bk-ask-line > div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.bk-keys {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.bk-keys .chip {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+}
+
+.bk-answer {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 14px;
+  border-left: 5px solid var(--pen);
+  border-radius: 4px 16px 16px 4px;
+  background: var(--pen-wash);
+  animation: cg-in 0.25s var(--ease);
+}
+
+/* ---------- Tata bahasa ---------- */
+
+.bk-topic-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 14px;
+}
+
+.bk-examples .gt-target {
+  font-size: 1.15rem;
+}
+
+.bk-examples li {
+  padding: 10px 12px;
+}
+
+.book-grammar .btn-row {
+  margin: 0;
+}
+
+.book-grammar .gt-part h2 {
+  font-size: 1.1rem;
+}
+
+.stage-kanji li:has(> a) {
+  display: block;
+  padding: 0;
+}
+
+.stage-kanji a {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 2px;
+  height: 100%;
+  padding: 8px 4px;
+  border-radius: inherit;
+  color: inherit;
+  text-decoration: none;
+  transition: background 160ms ease;
+}
+
+.stage-kanji a:hover {
+  background: var(--pen-wash);
+}
+
+/* ---------- Uji bab ---------- */
+
+.bk-quiz {
+  scroll-margin: 220px 0 90px;
+}
+
+.bk-start {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px 16px;
+  padding: 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--pen-wash);
+  box-shadow: var(--hard-sm);
+}
+
+.bk-start strong {
+  font: 700 1.08rem / 1.3 var(--font-display);
+}
+
+.bk-start-icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--stroke);
+  border-radius: 15px;
+  background: var(--sheet);
+  color: var(--pen-strong);
+}
+
+.bk-start[data-done] .bk-start-icon {
+  border-color: transparent;
+  background: #1f8a56;
+  color: #fff;
+}
+
+.bk-quiz .wq-word[data-long] {
+  font-size: clamp(1.25rem, 4.6vw, 1.7rem);
+}
+
+.bk-quiz .dlg-chat {
+  width: 100%;
+  text-align: start;
+}
+
+.bk-last {
+  margin-bottom: var(--s-4);
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .bk-start {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .book-body .wr .gt-bar {
+    gap: 6px;
+  }
+
+  .book-body .wr .gt-bar .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding-inline: 8px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .bk-start .btn {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+
+  .bk-roles button {
+    gap: 5px;
+    padding-inline: 6px;
+    font-size: 13.5px;
+  }
+
+  .bk-roles svg {
+    display: none;
+  }
+
+  .bk-terms:not([data-wide]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .bk-term {
+    padding: 10px 11px;
+  }
+
+  .bk-word {
+    font-size: 1.15rem;
+  }
+
+  .bk-say .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .bk-ask-line {
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-page[data-turn],
+  .bk-play .bk-chat > li,
+  .bk-mean,
+  .bk-answer {
+    animation: none;
+  }
+
+  .bk-term,
+  .bk-segs i {
+    transition: none;
+  }
+}

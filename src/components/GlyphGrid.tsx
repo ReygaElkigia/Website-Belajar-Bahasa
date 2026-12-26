@@ -12,7 +12,8 @@ export function GlyphGrid({ section, tts, dir }: { section: GlyphSection; tts: s
   // Tabel kana 5 kolom harus tetap 5 kolom agar barisnya sejajar.
   const style = {
     "--cols": cols,
-    "--cols-sm": cols === 5 ? 5 : Math.min(cols, 4),
+    // Keterangan berkata panjang ("lidah melengkung") tidak muat di empat kolom layar HP.
+    "--cols-sm": cols === 5 ? 5 : Math.min(cols, section.items.some((g) => g && /\p{L}{10}/u.test(g.roman)) ? 3 : 4),
     // Kisi huruf tidak perlu melebar penuh; sel sekitar 150px paling mudah dipindai.
     maxWidth: cols * 150,
   } as React.CSSProperties;

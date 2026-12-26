@@ -66,7 +66,8 @@ for (const f of walk(out).filter((x) => x.endsWith("index.html"))) {
 function assetsOf(htmlFiles) {
   const set = new Set();
   for (const f of htmlFiles.filter((x) => x.endsWith(".html"))) {
-    const html = readFileSync(f, "utf8");
+    // Next.js memotong data halaman jadi beberapa <script>, kadang di tengah nama berkas: sambung dulu.
+    const html = readFileSync(f, "utf8").split('"])</script><script>self.__next_f.push([1,"').join("");
     // Tanpa \: di dalam data halaman alamatnya ditutup \" dan garis miringnya bukan bagian alamat.
     for (const m of html.matchAll(/\/_next\/static\/[^"'\s)\\]+/g)) set.add(m[0].slice(1).replace(/^.*?_next\//, "_next/"));
   }
