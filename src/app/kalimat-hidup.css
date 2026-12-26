@@ -1,0 +1,242 @@
+/* Kalimat nyata: rak unit, daftar yang dibacakan, dan latihan.
+   Memakai dasar dari bacaan.css (.shelf, .story, .sq, .rw), tata-hidup.css (.gt-examples), dan kosakata-hidup.css (.wt-*, .wq-*). */
+
+.ks-tabs {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* ---------- Baca dan dengar ---------- */
+
+.ks-read {
+  display: grid;
+  gap: 12px;
+}
+
+.ks-read > * {
+  min-width: 0;
+}
+
+.ks-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ks-hint {
+  margin: 0;
+}
+
+.ks-list .gt-target {
+  line-height: 1.6;
+}
+
+.ks-list .gt-target:has(rt) {
+  line-height: 2;
+}
+
+.ks-list li {
+  transition: border-color 200ms ease, box-shadow 200ms ease, opacity 300ms ease;
+}
+
+.ks-list[data-live] li:not([data-on]) {
+  opacity: 0.45;
+}
+
+.ks-ok {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #1f8a56;
+  color: #fff;
+}
+
+/* ---------- Latihan ---------- */
+
+.wq-ask.ks-ask {
+  min-height: 0;
+  padding: 10px 0;
+}
+
+.ks-goal {
+  font: 700 clamp(1.25rem, 4.4vw, 1.7rem) / 1.4 var(--font-display);
+}
+
+.ks-line {
+  font: 700 clamp(1.3rem, 4.8vw, 1.8rem) / 1.7 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+.ks-line rt {
+  color: var(--ink-2);
+  font-size: 0.5em;
+  font-weight: 600;
+}
+
+.ks-gap {
+  display: inline-block;
+  min-width: 3.2em;
+  min-height: 1.5em;
+  vertical-align: middle;
+  margin: 0 0.12em;
+  padding: 0 0.3em;
+  border: 2px dashed var(--pen);
+  border-radius: 10px;
+  background: var(--pen-wash);
+  line-height: 1.35;
+  text-align: center;
+}
+
+.ks-gap[data-state] {
+  min-width: 0;
+  min-height: 0;
+  vertical-align: baseline;
+  border-style: solid;
+  animation: hb-pop 0.35s var(--ease);
+}
+
+.ks-gap[data-state="right"] {
+  border-color: #2fb36b;
+}
+
+.ks-build {
+  display: grid;
+  gap: 14px;
+}
+
+.ks-row,
+.ks-bank {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.ks-row {
+  min-height: 80px;
+  padding: 14px;
+  border: 2px dashed var(--rule-strong);
+  border-radius: 16px;
+  background: var(--sheet-2);
+  transition: border-color 200ms ease;
+}
+
+.ks-row[data-full] {
+  border-color: var(--pen);
+}
+
+.ks-bank {
+  justify-content: center;
+}
+
+.ks-tile {
+  position: relative;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 8px 15px;
+  border: 2px solid var(--stroke);
+  border-radius: 13px;
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke);
+  color: var(--ink);
+  font: 700 1.12rem / 1.3 var(--font-sans);
+  overflow-wrap: anywhere;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html[data-theme="dark"] .ks-tile:not([data-used], [data-state]) {
+  border-color: var(--rule-strong);
+}
+
+.ks-tile:disabled {
+  color: var(--ink);
+  cursor: default;
+  opacity: 1;
+}
+
+/* Bekas tempat keping di bank tetap terlihat, supaya sisanya tidak bergeser. */
+.ks-tile[data-used] {
+  border-color: transparent;
+  background: var(--rule);
+  box-shadow: none;
+  color: transparent;
+}
+
+.ks-tile[data-drag] {
+  z-index: 4;
+  box-shadow: var(--hard);
+  cursor: grabbing;
+}
+
+.ks-tile[data-state="right"] {
+  border-color: #2fb36b;
+  box-shadow: 0 3px 0 #2fb36b;
+}
+
+.ks-tile[data-state="wrong"] {
+  border-color: var(--margin);
+  box-shadow: 0 3px 0 var(--margin);
+}
+
+.ks-proof {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ks-proof > div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ks-proof .term-word {
+  font-size: 1.15rem;
+  overflow-wrap: anywhere;
+}
+
+.ks-missed {
+  width: 100%;
+  text-align: left;
+}
+
+.ks-missed ul {
+  display: grid;
+  gap: 10px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ks-missed li {
+  padding: 12px 14px;
+  border: 2px solid var(--rule);
+  border-radius: 14px;
+  background: var(--sheet);
+}
+
+@media (max-width: 640px) {
+  .ks .sq-options {
+    grid-template-columns: 1fr;
+  }
+
+  .ks-tools .btn {
+    flex: 1 1 auto;
+  }
+
+  .ks-list li {
+    gap: 12px;
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ks-gap[data-state] {
+    animation: none;
+  }
+}

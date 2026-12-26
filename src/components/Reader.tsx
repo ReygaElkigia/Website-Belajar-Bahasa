@@ -8,6 +8,7 @@ import type { Reading } from "@/data/readings";
 import { calm } from "./lesson/lessonFx";
 import { StoryQuiz } from "./bacaan/StoryQuiz";
 import { WordPop, type Picked } from "./bacaan/WordPop";
+import { Words } from "./bacaan/Words";
 
 interface Props {
   reading: Reading;
@@ -208,42 +209,4 @@ export function Reader({ reading, langSlug, tts, dir, hits, gloss, next }: Props
       <StoryQuiz reading={reading} langSlug={langSlug} tts={tts} dir={dir} onLine={jumpTo} next={next} />
     </div>
   );
-}
-
-/** Kalimat dengan kata kamus yang bisa diketuk. */
-function Words({ text, hits, active, onTap }: { text: string; hits?: StoryHit[]; active?: HTMLElement; onTap: (el: HTMLElement, id: string, surface: string) => void }) {
-  if (!hits?.length) return <>{text}</>;
-  const out: React.ReactNode[] = [];
-  let at = 0;
-  for (const [, from, to, id] of hits) {
-    if (from > at) out.push(text.slice(at, from));
-    const surface = text.slice(from, to);
-    // <span>, bukan <button>: huruf Arab dan Hindi tetap tersambung, dan barisnya tetap bisa patah.
-    out.push(
-      <span
-        key={from}
-        role="button"
-        tabIndex={0}
-        className="rw"
-        aria-haspopup="dialog"
-        ref={(el) => {
-          if (el) el.dataset.on = String(el === active);
-        }}
-        onClick={(e) => {
-          e.stopPropagation();
-          onTap(e.currentTarget, id, surface);
-        }}
-        onKeyDown={(e) => {
-          if (e.key !== "Enter" && e.key !== " ") return;
-          e.preventDefault();
-          onTap(e.currentTarget, id, surface);
-        }}
-      >
-        {surface}
-      </span>,
-    );
-    at = to;
-  }
-  if (at < text.length) out.push(text.slice(at));
-  return <>{out}</>;
 }

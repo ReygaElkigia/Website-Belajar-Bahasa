@@ -61,11 +61,11 @@ export interface RubyPart {
 
 /**
  * Mengurai furigana Tatoeba. "[鶏肉|とり|にく]" berarti tiap huruf punya bacaannya
- * sendiri; "[今日|きょう]" berarti satu bacaan untuk seluruh kata.
+ * sendiri; "[今日|きょう]" berarti satu bacaan untuk seluruh kata; "[5|]" tanpa bacaan.
  */
 export function parseFurigana(src: string): RubyPart[] {
   const out: RubyPart[] = [];
-  const re = /\[([^\]|]+)\|([^\]]+)\]/g;
+  const re = /\[([^\]|]+)\|([^\]]*)\]/g;
   let last = 0;
   for (let m = re.exec(src); m; m = re.exec(src)) {
     if (m.index > last) out.push({ base: src.slice(last, m.index) });
@@ -73,7 +73,7 @@ export function parseFurigana(src: string): RubyPart[] {
     const readings = m[2].split("|");
     const chars = [...base];
     if (readings.length === chars.length) chars.forEach((c, i) => out.push(readings[i] ? { base: c, rt: readings[i] } : { base: c }));
-    else out.push({ base, rt: readings.join("") });
+    else out.push(m[2] ? { base, rt: readings.join("") } : { base });
     last = re.lastIndex;
   }
   if (last < src.length) out.push({ base: src.slice(last) });

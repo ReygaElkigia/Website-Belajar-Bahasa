@@ -2,10 +2,10 @@
 
 import Link from "@/components/Link";
 import { useEffect, useRef, useState } from "react";
-import { ExternalLink, MessageSquareQuote } from "lucide-react";
-import { loadKalimat, tatoebaUrl, type Kalimat, type KalimatData } from "@/lib/kalimat";
+import { MessageSquareQuote } from "lucide-react";
+import { loadKalimat, type Kalimat, type KalimatData } from "@/lib/kalimat";
 import { SpeakButton } from "@/components/Speak";
-import { SentenceText } from "./SentenceText";
+import { SentenceSource, SentenceText } from "./SentenceText";
 
 /**
  * Kalimat nyata dari Tatoeba untuk satu unit. Datanya baru diunduh saat bagian
@@ -60,24 +60,14 @@ export function RealSentences({ slug, unit, tts, dir, langName }: { slug: string
                 <SentenceText s={s} tts={tts} dir={dir} />
                 <span className="vocab-meaning">
                   <span style={{ fontWeight: 600 }}>{s.ind}</span>
-                  {s.src === "tutur" ? (
-                    <span className="sentence-src sentence-own tiny" title="Ditulis Tutur karena Tatoeba belum punya kalimat yang cocok untuk unit ini">
-                      Contoh Tutur · belum diperiksa penutur asli
-                    </span>
-                  ) : (
-                    <a className="sentence-src tiny" href={tatoebaUrl(s.id)} target="_blank" rel="noreferrer" title="Lihat di Tatoeba">
-                      Tatoeba #{s.id}
-                      {s.via ? " · lewat bahasa Inggris" : ""}
-                      <ExternalLink size={11} aria-hidden />
-                    </a>
-                  )}
+                  <SentenceSource s={s} />
                 </span>
                 <SpeakButton text={s.t} lang={tts} />
               </li>
             ))}
           </ul>
           <div className="btn-row mt-4">
-            <Link className="btn btn-primary btn-sm" href={`/bahasa/${slug}/kalimat/?unit=${unit}`}>
+            <Link className="btn btn-primary btn-sm" href={`/bahasa/${slug}/kalimat/?unit=${unit}&latih=1`}>
               Latih kalimat unit ini
             </Link>
           </div>

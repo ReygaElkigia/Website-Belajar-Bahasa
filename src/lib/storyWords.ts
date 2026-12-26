@@ -1,5 +1,4 @@
 import { concepts } from "@/data/curriculum";
-import type { Reading } from "@/data/readings";
 import type { Language, Term } from "@/data/types";
 
 /**
@@ -101,7 +100,13 @@ function common(a: string, b: string) {
   return n;
 }
 
-export function storyWords(l: Pick<Language, "tts" | "vocab">, readings: Reading[]): StoryWords {
+/** Teks apa pun yang berisi kalimat dan terjemahannya: bacaan, atau kalimat nyata satu unit. */
+interface Source {
+  id: string;
+  sentences: { text: string; meaning: string }[];
+}
+
+export function storyWords(l: Pick<Language, "tts" | "vocab">, readings: Source[]): StoryWords {
   const { tts } = l;
   const meaning = new Map(concepts.map((c) => [c.id, c.word]));
   const entries: Entry[] = [];
