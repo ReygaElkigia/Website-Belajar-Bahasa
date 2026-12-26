@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { kanjiIndex } from "@/data/kanji";
+import { groupsFor } from "@/data/kanji/groups";
 import { KANJI_LEVELS, LEVEL_INFO, type KanjiLevel } from "@/data/kanji/meta";
 import { PageHero, Themed } from "@/components/anime/Themed";
-import { KanjiBrowser } from "@/components/kanji/KanjiBrowser";
+import { KanjiLibrary } from "@/components/kanji/KanjiLibrary";
 import { KanjiCredit } from "@/components/kanji/KanjiCredit";
 
 export const dynamicParams = false;
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ level: st
   if (!kanjiIndex[l]) return {};
   return {
     title: `Kanji JLPT ${LEVEL_INFO[l].label}`,
-    description: `${kanjiIndex[l].length} kanji JLPT ${LEVEL_INFO[l].label} dengan arti, on'yomi, kun'yomi, urutan goresan, contoh kata, dan kuis.`,
+    description: `${kanjiIndex[l].length} kanji JLPT ${LEVEL_INFO[l].label} dengan arti, on'yomi, kun'yomi, urutan goresan, contoh kata, latihan menulis, dan kuis.`,
   };
 }
 
@@ -25,39 +26,41 @@ export default async function KanjiLevelPage({ params }: { params: Promise<{ lev
   const l = level as KanjiLevel;
   const rows = kanjiIndex[l];
   if (!rows) notFound();
+  const groups = groupsFor(l, rows);
+  const { label, blurb } = LEVEL_INFO[l];
+  const themed = l === "n5" || l === "n4";
+  const hero = (
+    <PageHero slug="jepang" height={320} overlap={96}>
+      <div className="stack">
+        <nav className="crumbs" aria-label="Lokasi">
+          <Link href="/">Beranda</Link>
+          <span aria-hidden>/</span>
+          <Link href="/bahasa/jepang/">Jepang</Link>
+          <span aria-hidden>/</span>
+          <Link href="/bahasa/jepang/kanji/">Kanji</Link>
+          <span aria-hidden>/</span>
+          <span aria-current="page">{label}</span>
+        </nav>
+        <h1>Kanji {label}</h1>
+        <p className="lead">
+          {rows.length.toLocaleString("id-ID")} kanji dalam {groups.length} kelompok kecil. {blurb}
+        </p>
+        <nav className="chips" aria-label="Level kanji">
+          {KANJI_LEVELS.map((x) => (
+            <Link key={x} className="chip" href={`/bahasa/jepang/kanji/${x}/`} aria-current={x === l ? "page" : undefined}>
+              {LEVEL_INFO[x].label}
+            </Link>
+          ))}
+        </nav>
+      </div>
+    </PageHero>
+  );
   return (
     <Themed slug="jepang">
-      <PageHero slug="jepang" height={320} overlap={96}>
-        <div className="stack">
-          <nav className="crumbs" aria-label="Lokasi">
-            <Link href="/">Beranda</Link>
-            <span aria-hidden>/</span>
-            <Link href="/bahasa/jepang/">Jepang</Link>
-            <span aria-hidden>/</span>
-            <Link href="/bahasa/jepang/kanji/">Kanji</Link>
-            <span aria-hidden>/</span>
-            <span>{LEVEL_INFO[l].label}</span>
-          </nav>
-          <h1>Kanji {LEVEL_INFO[l].label}</h1>
-          <p className="lead">
-            {rows.length.toLocaleString("id-ID")} kanji. {LEVEL_INFO[l].blurb} Ketuk kanji untuk melihat cara baca, urutan goresan, dan contoh
-            kata.
-          </p>
-          <nav className="chips" aria-label="Level kanji">
-            {KANJI_LEVELS.map((x) => (
-              <Link key={x} className="chip" href={`/bahasa/jepang/kanji/${x}/`} aria-current={x === l ? "page" : undefined}>
-                {LEVEL_INFO[x].label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-      </PageHero>
-      <section className="section">
-        <div className="wrap">
-          <KanjiBrowser level={l} rows={rows} />
-          <KanjiCredit />
-        </div>
-      </section>
+      <KanjiLibrary level={l} label={label} rows={rows} groups={groups} themed={themed} hero={hero} />
+      <div className="wrap">
+        <KanjiCredit />
+      </div>
     </Themed>
   );
 }
