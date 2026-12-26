@@ -36,7 +36,8 @@ export function PageHero({
   return (
     <div className="page-anime-head">
       <MorphScene slug={slug}>
-        <section className="anime-hero" style={{ "--hero-h": `${height}px` } as React.CSSProperties} aria-label={`Ilustrasi tema ${t.name}`}>
+        {/* FxLayer menandai data-offscreen, kadang sebelum bagian ini selesai dihidrasi. */}
+        <section suppressHydrationWarning className="anime-hero" style={{ "--hero-h": `${height}px` } as React.CSSProperties} aria-label={`Ilustrasi tema ${t.name}`}>
           <Parallax>
             <SceneBackdrop theme={t} compact />
             <Particles kind={t.particle} seed={t.id.length + 3} density={0.8} />

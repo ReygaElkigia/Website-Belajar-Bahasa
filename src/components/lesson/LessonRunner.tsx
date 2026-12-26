@@ -289,7 +289,7 @@ function LessonScreen({ lang, units, grammar, tracks, intro, pron }: Props) {
   const allItems = useMemo<Item[]>(() => units.flatMap((u) => [...u.words, ...u.phrases]), [units]);
   const grammarBase = `/bahasa/${lang.slug}/tata-bahasa/`;
   const pathBack = grammar && !fromPath
-    ? `${grammarBase}#${gTopic ? gTopic.id : (gGroup?.key ?? "").toLowerCase()}`
+    ? `${grammarBase}${gTopic ? `?topik=${gTopic.id}` : `#${(gGroup?.key ?? "").toLowerCase()}`}`
     : `/bahasa/${lang.slug}/jalur/`;
 
   const [slots, setSlots] = useState<Slot[]>([]);
