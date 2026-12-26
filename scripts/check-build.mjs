@@ -32,8 +32,9 @@ const pages = [
   ["kredit/jepang/index.html", "Rekaman bahasa"],
   ["bahasa/jepang/tata-bahasa/index.html", "Latihan campuran"],
   ["bahasa/jepang/bacaan/index.html", "Halo, saya Budi"],
-  // Kata tetap terbaca tanpa JavaScript (di dalam <noscript>).
+  // Kata dan kalimat tetap terbaca tanpa JavaScript (di dalam <noscript>).
   ["bahasa/jepang/kosakata/n5/index.html", "selamat pagi"],
+  ["bahasa/jepang/kalimat/index.html", "Selamat ulang tahun!"],
   ["kamus/index.html", "Kamus"],
   ["latihan/index.html", "Kartu hafalan"],
   ["ujian/index.html", "Ujian"],

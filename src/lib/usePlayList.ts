@@ -7,7 +7,7 @@ import { speak, stopSpeaking } from "@/lib/speech";
  * Membacakan daftar teks: satu baris, atau semuanya berurutan. `on` = baris
  * yang sedang berbunyi, `all` = sedang memutar semuanya.
  */
-export function usePlayList(texts: string[], tts: string) {
+export function usePlayList(texts: string[], tts: string, slow = false) {
   const [on, setOn] = useState<number | null>(null);
   const [all, setAll] = useState(false);
   // Naik setiap ada suara baru: kabar "selesai" dari suara lama diabaikan.
@@ -53,7 +53,7 @@ export function usePlayList(texts: string[], tts: string) {
         timer.current = window.setTimeout(() => step(i + 1), rest ? (Date.now() - since < 250 ? 1800 : 450) : 0);
       };
       timer.current = window.setTimeout(after, 5000 + texts[i].length * 260);
-      speak(texts[i], tts, { onEnd: after });
+      speak(texts[i], tts, { slow, onEnd: after });
     };
     step(from);
   };
