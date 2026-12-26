@@ -57,6 +57,9 @@ export function useWordScores(): Store {
   );
 }
 
+/** Skor saat ini di luar komponen React. */
+export const getWordScores = (): Store => read();
+
 export const wordKey = (slug: string, w: string) => `${slug}:${w}`;
 
 export function setWordKnown(key: string, known: boolean) {

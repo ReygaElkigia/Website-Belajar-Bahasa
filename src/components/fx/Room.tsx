@@ -45,12 +45,21 @@ export function useRoom(param: string, ids: string[], pageTitle: (id: string) =>
   }, [open]);
 
   const name = open ? pageTitle(open) : null;
+  // Judul sendiri di depan judul halaman: peramban memakai yang pertama. Judul halaman bisa baru
+  // datang sesudah ini, jadi tidak disalin lalu dikembalikan.
   useLayoutEffect(() => {
     if (!name) return;
-    const old = document.title;
-    document.title = name;
+    const own = document.createElement("title");
+    own.textContent = name;
+    document.head.prepend(own);
+    // React menaruh judul halaman yang datang belakangan paling depan: geser lagi.
+    const watch = new MutationObserver(() => {
+      if (document.head.querySelector("title") !== own) document.head.prepend(own);
+    });
+    watch.observe(document.head, { childList: true });
     return () => {
-      document.title = old;
+      watch.disconnect();
+      own.remove();
     };
   }, [name]);
 

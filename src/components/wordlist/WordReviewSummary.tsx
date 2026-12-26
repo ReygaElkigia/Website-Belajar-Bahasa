@@ -34,7 +34,7 @@ export function WordReviewSummary({ slug }: { slug: string }) {
             </p>
             <div className="chips">
               {[...byLevel].map(([lv, x]) => (
-                <Link key={lv} className="chip" href={`${base}${lv}/?ulang=1`}>
+                <Link key={lv} className="chip" href={`${base}${lv}/?tema=ulang`}>
                   {x.label}: {x.n} kata
                 </Link>
               ))}

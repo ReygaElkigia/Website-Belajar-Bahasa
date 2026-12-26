@@ -30,6 +30,15 @@ export interface ListWord {
   n?: string;
 }
 
+/** Satu tema di dalam satu tingkat: potongan berurutan dari daftar katanya. */
+export interface WordTheme {
+  id: string;
+  title: string;
+  /** Letak kata pertamanya di daftar tingkat, dan jumlah katanya. */
+  from: number;
+  n: number;
+}
+
 /** Blurb CEFR A1–C1 dengan nama ujian yang setara di tiap tingkat. */
 const CEFR_BLURB = [
   "Kata sehari-hari paling dasar: diri sendiri, rumah, makanan, dan angka.",

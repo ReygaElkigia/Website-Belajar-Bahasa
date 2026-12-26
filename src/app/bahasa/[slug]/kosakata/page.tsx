@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
-import { ArrowRight } from "lucide-react";
 import { getLanguage } from "@/data";
-import { WORDLIST_LEVELS, wordCounts, wordsFor } from "@/data/wordlists";
+import { WORDLIST_LEVELS, themesFor, wordCounts } from "@/data/wordlists";
 import { PageHero, Themed } from "@/components/anime/Themed";
+import { WordLevels, type LevelRow } from "@/components/wordlist/WordLevels";
 import { WordReviewSummary } from "@/components/wordlist/WordReviewSummary";
 
 export const dynamicParams = false;
@@ -39,10 +39,14 @@ export default async function WordlistHome({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const l = getLanguage(slug);
   if (!l || !WORDLIST_LEVELS[slug]) notFound();
-  const levels = wordCounts(slug);
-  const total = levels.reduce((n, x) => n + x.count, 0);
+  let total = 0;
+  const levels: LevelRow[] = wordCounts(slug).map((lv) => {
+    const themes = themesFor(slug, lv.id);
+    // Tema yang dibagi ("Kata kerja 1") cukup disebut sekali.
+    const names = [...new Set(themes.map((t) => t.title.replace(/ \d+$/, "")))];
+    return { ...lv, themes: themes.length, peek: names.slice(0, 4), total: (total += lv.count) };
+  });
   const base = `/bahasa/${slug}/`;
-  let before = 0;
   return (
     <Themed slug={slug}>
       <PageHero slug={slug} height={320} overlap={96}>
@@ -56,8 +60,8 @@ export default async function WordlistHome({ params }: { params: Promise<{ slug:
           </nav>
           <h1>Kosakata {EXAM[slug]}</h1>
           <p className="lead">
-            {total.toLocaleString("id-ID")} kata untuk persiapan ujian, di luar kosakata unit Jalur. Dengarkan, tandai yang sudah hafal, lalu uji
-            dirimu dengan kuis. Kata hafal muncul lagi untuk diulang beberapa hari kemudian supaya tidak lupa.
+            {total.toLocaleString("id-ID")} kata untuk persiapan ujian, dikelompokkan per tema. Balik kartunya, uji dengan kuis, dan ulangi
+            beberapa hari kemudian supaya tidak lupa.
           </p>
         </div>
       </PageHero>
@@ -65,31 +69,7 @@ export default async function WordlistHome({ params }: { params: Promise<{ slug:
       <section className="section">
         <div className="wrap">
           <WordReviewSummary slug={slug} />
-          <ol className="kj-levels">
-            {levels.map((lv) => {
-              before += lv.count;
-              return (
-                <li key={lv.id}>
-                  <Link className="kj-level-card" href={`${base}kosakata/${lv.id}/`}>
-                    <span className="kj-level-badge" data-long={lv.label.length > 3 || undefined}>
-                      {lv.label}
-                    </span>
-                    <span className="kj-level-text">
-                      <strong>{lv.count.toLocaleString("id-ID")} kata</strong>
-                      <span className="small muted">{lv.blurb}</span>
-                      <span className="tiny muted">
-                        Kira-kira CEFR {lv.cefr}. Total sampai tingkat ini: {before.toLocaleString("id-ID")}
-                      </span>
-                    </span>
-                    <span className="kj-level-sample wl-sample" lang={l.tts} aria-hidden>
-                      {wordsFor(slug, lv.id)[0]?.w}
-                    </span>
-                    <ArrowRight size={18} aria-hidden />
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
+          <WordLevels slug={slug} levels={levels} />
 
           <div className="panel mt-7 kj-note">
             <h2 style={{ fontSize: 20 }}>Tentang daftar ini</h2>

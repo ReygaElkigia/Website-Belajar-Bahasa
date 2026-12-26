@@ -1,0 +1,361 @@
+/* Kosakata per tingkat: rak tema, ruang tema, kartu, dan kuis.
+   Memakai dasar dari bacaan.css (.shelf, .story, .sq), huruf.css (.hb-top, .lq), dan kartu.css (.cg-*). */
+
+/* ---------- Pilih tingkat ---------- */
+
+.wv-card {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+}
+
+.wv-card > svg {
+  align-self: center;
+}
+
+.wv-card[data-now] {
+  border-color: var(--pen);
+  box-shadow: 3px 3px 0 var(--pen);
+}
+
+.wv-card .kj-level-text {
+  gap: 6px;
+  min-width: 0;
+}
+
+.wv-card strong {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wv-card strong svg {
+  color: var(--ok);
+}
+
+.wv-peek {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.wv-peek > span {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--sheet-2);
+  font-size: 13px;
+}
+
+.wv-meter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 340px;
+}
+
+.wv-meter .tiny {
+  flex: none;
+}
+
+/* ---------- Rak tema ---------- */
+
+.hb-top .wl-due {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+.wt-next {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+.wt-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.wt-tools .seg button,
+.wt-tools .kj-search {
+  min-height: 44px;
+}
+
+.wt-tools .kj-search {
+  flex: 1 1 130px;
+}
+
+.wt-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wt-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 14px;
+  height: 100%;
+  padding: 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 180ms var(--ease), box-shadow 180ms var(--ease);
+}
+
+.wt-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: var(--hard);
+}
+
+.wt-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+  transition: transform 220ms var(--ease);
+}
+
+.wt-card:hover .wt-icon {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.wt-icon[data-full] {
+  border-color: transparent;
+  background: #1f8a56;
+  color: #fff;
+}
+
+.wt-body {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  min-width: 0;
+}
+
+.wt-body strong {
+  font: 700 1.04rem / 1.3 var(--font-display);
+}
+
+.wt-meter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.wt-meter > span {
+  flex: none;
+}
+
+.wt-meter > i {
+  flex: 1;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--rule);
+}
+
+.wt-meter b {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--pen);
+  transition: width 0.4s var(--ease);
+}
+
+.wt-meter[data-full] b {
+  background: #1f8a56;
+}
+
+.wl-row[data-on] {
+  border-color: var(--pen);
+  box-shadow: 0 0 0 4px var(--pen-wash);
+}
+
+.wr {
+  display: grid;
+  gap: 12px;
+}
+
+/* ---------- Ruang tema ---------- */
+
+.wt-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px 16px;
+}
+
+.wt-head .wt-icon {
+  width: 58px;
+  height: 58px;
+}
+
+.wt-head h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  line-height: 1.2;
+  outline: none;
+}
+
+.wt-head p {
+  margin: 2px 0 0;
+}
+
+.wt-head > .pg-fill {
+  grid-column: 1 / -1;
+}
+
+.wt-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.wt-tabs button {
+  display: inline-flex;
+  min-height: 46px;
+  font-size: 15px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Sisa tumpukan terlihat di belakang kartu. */
+.wd .cg-flip {
+  position: relative;
+}
+
+.wd .cg-flip[data-more]::before {
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--stroke);
+  border-radius: 22px;
+  background: var(--sheet-2);
+  content: "";
+  transform: translateY(17px) scale(0.955);
+}
+
+.wd .cg-word,
+.wd .cg-id {
+  overflow-wrap: anywhere;
+}
+
+.wd .cg-target {
+  max-width: 100%;
+  text-align: center;
+}
+
+.wd .cg-count {
+  margin: 0;
+  text-align: center;
+}
+
+.wd .cg-classic-actions {
+  margin-top: 14px;
+}
+
+.wd-done {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #1f8a56;
+  color: #fff;
+  animation: hb-pop 0.45s var(--ease);
+}
+
+/* ---------- Kuis ---------- */
+
+.wq.sq {
+  width: 100%;
+  margin: 0;
+}
+
+.wq-ask {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  min-height: 150px;
+  text-align: center;
+}
+
+.wq-ask p {
+  max-width: 100%;
+  margin: 0;
+}
+
+.wq-word {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 14px;
+  font: 700 clamp(1.6rem, 6vw, 2.5rem) / 1.3 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+.wq-sound {
+  color: var(--ink-2);
+}
+
+.wq-mini {
+  max-width: 220px;
+  font-size: 1.05rem;
+}
+
+.wq .lq-row p {
+  margin: 0 0 8px;
+}
+
+@media (max-width: 640px) {
+  .wt-tools .btn {
+    flex: 1 1 100%;
+  }
+
+  .wt-tools .seg,
+  .wt-tools .kj-search {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  .wt-tools .seg button {
+    flex: 1;
+  }
+
+  .wd .cg-flip {
+    height: 215px;
+  }
+
+  .wd .cg-classic-actions .btn {
+    flex: 1 1 0;
+    padding-inline: 10px;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wt-card,
+  .wt-icon,
+  .wt-meter b {
+    transition: none;
+  }
+
+  .wd-done {
+    animation: none;
+  }
+}

@@ -9,9 +9,10 @@
  * Arti ditulis dalam bahasa Indonesia; beberapa arti dipisah "; ".
  * Kolom catatan boleh ditambahkan di akhir baris (opsional), mis.
  * "jarang dipakai sehari-hari; lebih sering: …".
- * Baris kosong dan baris berawalan # diabaikan. Dipakai saat build saja.
+ * Baris berawalan # adalah judul tema untuk kata-kata di bawahnya; baris
+ * kosong diabaikan. Dipakai saat build saja.
  */
-import { LATIN_WORDLISTS, WORDLIST_LEVELS, type ListWord } from "./meta";
+import { LATIN_WORDLISTS, WORDLIST_LEVELS, type ListWord, type WordTheme } from "./meta";
 import inggris_a1 from "./inggris/a1";
 import inggris_a2 from "./inggris/a2";
 import inggris_b1 from "./inggris/b1";
@@ -116,7 +117,37 @@ export function wordsFor(slug: string, level: string): ListWord[] {
   return hit;
 }
 
+/** Tema yang lebih panjang dari ini dibagi rata, supaya satu tema selesai sekali duduk. */
+const THEME_MAX = 30;
+const THEME_PART = 24;
+
+const themeId = (title: string, part: number) =>
+  title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "") + (part ? `-${part}` : "");
+
+/** Tema satu tingkat, dari baris judul (#) di berkasnya. */
+export function themesFor(slug: string, level: string): WordTheme[] {
+  const raw: { title: string; n: number }[] = [];
+  for (const line of (RAW[slug]?.[level] ?? "").split("\n").map((l) => l.trim())) {
+    if (line.startsWith("#")) raw.push({ title: line.replace(/^#+\s*/, ""), n: 0 });
+    else if (line) raw[raw.length - 1].n++;
+  }
+  const out: WordTheme[] = [];
+  let from = 0;
+  for (const { title, n } of raw) {
+    const parts = n > THEME_MAX ? Math.ceil(n / THEME_PART) : 1;
+    for (let i = 0; i < parts; i++) {
+      const size = Math.floor(n / parts) + (i < n % parts ? 1 : 0);
+      out.push({ id: themeId(title, parts > 1 ? i + 1 : 0), title: parts > 1 ? `${title} ${i + 1}` : title, from, n: size });
+      from += size;
+    }
+  }
+  return out;
+}
+
 /** Jumlah kata per tingkat satu bahasa. */
 export const wordCounts = (slug: string) => (WORDLIST_LEVELS[slug] ?? []).map((lv) => ({ ...lv, count: wordsFor(slug, lv.id).length }));
 
-export { WORDLIST_LEVELS, LATIN_WORDLISTS, hasWordlist, POS_LABEL, type ListWord, type WordLevel } from "./meta";
+export { WORDLIST_LEVELS, LATIN_WORDLISTS, hasWordlist, POS_LABEL, type ListWord, type WordLevel, type WordTheme } from "./meta";
