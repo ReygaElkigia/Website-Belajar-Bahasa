@@ -1,23 +1,36 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
-import { ArrowRight } from "lucide-react";
 import { kanjiIndex } from "@/data/kanji";
+import { groupsFor } from "@/data/kanji/groups";
 import { KANJI_LEVELS, LEVEL_INFO } from "@/data/kanji/meta";
 import { PageHero, Themed } from "@/components/anime/Themed";
 import { KanjiCredit } from "@/components/kanji/KanjiCredit";
-import { KanjiLevelProgress } from "@/components/kanji/KanjiLevelProgress";
+import { KanjiLevels, type KanjiLevelRow } from "@/components/kanji/KanjiLevels";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => [{ slug: "jepang" }];
 
 export const metadata: Metadata = {
   title: "Kanji JLPT N5 sampai N1",
-  description: "2.211 kanji JLPT dari N5 sampai N1: arti dalam bahasa Indonesia, on'yomi, kun'yomi, urutan goresan, contoh kata, dan kuis.",
+  description: "2.211 kanji JLPT dari N5 sampai N1: arti dalam bahasa Indonesia, on'yomi, kun'yomi, urutan goresan, contoh kata, latihan menulis, dan kuis.",
 };
 
 export default function KanjiHome() {
   const total = KANJI_LEVELS.reduce((n, l) => n + kanjiIndex[l].length, 0);
-  let before = 0;
+  let sum = 0;
+  const levels = KANJI_LEVELS.map((l): KanjiLevelRow => {
+    const rows = kanjiIndex[l];
+    const groups = groupsFor(l, rows);
+    sum += rows.length;
+    return {
+      id: l,
+      ...LEVEL_INFO[l],
+      kanji: rows.map((r) => r[0]).join(""),
+      order: groups.flatMap((g) => g.at.map((i) => rows[i][0])).join(""),
+      groups: groups.length,
+      total: sum,
+    };
+  });
   return (
     <Themed slug="jepang">
       <PageHero slug="jepang" height={340} overlap={96}>
@@ -39,29 +52,7 @@ export default function KanjiHome() {
 
       <section className="section">
         <div className="wrap">
-          <ol className="kj-levels">
-            {KANJI_LEVELS.map((l) => {
-              const n = kanjiIndex[l].length;
-              before += n;
-              return (
-                <li key={l}>
-                  <Link className="kj-level-card" href={`/bahasa/jepang/kanji/${l}/`}>
-                    <span className="kj-level-badge">{LEVEL_INFO[l].label}</span>
-                    <span className="kj-level-text">
-                      <strong>{n.toLocaleString("id-ID")} kanji baru</strong>
-                      <span className="small muted">{LEVEL_INFO[l].blurb}</span>
-                      <span className="tiny muted">Total sampai level ini: {before.toLocaleString("id-ID")}</span>
-                      <KanjiLevelProgress kanji={kanjiIndex[l].map((r) => r[0])} />
-                    </span>
-                    <span className="kj-level-sample" lang="ja" aria-hidden>
-                      {kanjiIndex[l].slice(0, 4).map((r) => r[0]).join("")}
-                    </span>
-                    <ArrowRight size={18} aria-hidden />
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
+          <KanjiLevels levels={levels} />
 
           <div className="panel mt-7 kj-note">
             <h2 style={{ fontSize: 20 }}>Tentang daftar ini</h2>

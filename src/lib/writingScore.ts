@@ -389,6 +389,33 @@ function orderOf(mine: Pt[][], exp: Pt[][]): number {
   return Math.max(0, dp[n][m]) / Math.max(m, 1);
 }
 
+/** Goresan contoh sebuah huruf garis (KanjiVG, kotak `box`) sebagai titik 0..1, untuk traceStroke. */
+export const strokePoints = (paths: string[], box: number): Pt[][] => expectedStrokes({ box, kind: "line", chars: {} }, { s: paths }) ?? [];
+
+export type TraceResult = { ok: true } | { ok: false; why: "arah" | "urutan" | "bentuk"; /** Goresan yang sebenarnya ditulis (why = "urutan"). */ other?: number };
+
+/**
+ * Menilai satu goresan di tengah menulis: goresan ke-n harus mirip bentuk,
+ * letak, dan arahnya. Berbeda dengan gradeWriting, letaknya dinilai apa adanya
+ * karena goresan yang benar langsung ditempel di atas contohnya.
+ */
+export function traceStroke(mine: Pt[], exp: Pt[][], n: number, loose = false): TraceResult {
+  const need = loose ? 0.32 : 0.42;
+  const { near, rev } = strokeFit(mine, exp[n]);
+  if (near >= need && !rev) return { ok: true };
+  let other = -1;
+  let best = Math.max(near + 0.1, 0.6);
+  for (let j = n + 1; j < exp.length; j++) {
+    const f = strokeFit(mine, exp[j]);
+    if (f.near > best) {
+      best = f.near;
+      other = j;
+    }
+  }
+  if (other >= 0) return { ok: false, why: "urutan", other };
+  return { ok: false, why: near >= need ? "arah" : "bentuk" };
+}
+
 /**
  * Nilai tulisan: bentuk serta urutan dan arah goresan. Posisi dan ukuran tidak
  * dinilai, baik saat menjiplak maupun menulis dari ingatan. _fromMemory

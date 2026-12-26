@@ -65,6 +65,9 @@ function write(next: Store) {
   listeners.forEach((l) => l());
 }
 
+/** Skor sekarang tanpa berlangganan; hanya di peramban. */
+export const getKanjiScores = () => read();
+
 const EMPTY: Store = {};
 
 export function useKanjiScores(): Store {
