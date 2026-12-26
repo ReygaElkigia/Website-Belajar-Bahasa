@@ -9578,21 +9578,6 @@ html[data-scene="photo"] .pixel-scene[data-current] {
   justify-self: center;
 }
 
-.book-dialog .vocab-row {
-  align-items: center;
-}
-
-.book-dialog-who {
-  min-width: 84px;
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--ink-2);
-}
-
-.book-dialog [data-who="b"] .book-dialog-who {
-  color: var(--pen-strong);
-}
-
 /* Bicara bebas: kata kunci penilai, jawaban ketik, dan tombol cadangan. */
 .ex-free .free-keys {
   display: grid;

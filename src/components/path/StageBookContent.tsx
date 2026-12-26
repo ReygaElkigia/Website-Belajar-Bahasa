@@ -6,13 +6,9 @@
  */
 import type { ReactNode } from "react";
 import Link from "@/components/Link";
-import { ClipboardCheck, Dumbbell, Lightbulb, NotebookPen, Play } from "lucide-react";
+import { ClipboardCheck, Lightbulb, PenTool } from "lucide-react";
 import type { Language } from "@/data/types";
-import { unitVocab } from "@/data";
-import { dialogFor, freeFor, unitPhrasesAll } from "@/data/speaking";
-import { LESSON_DIALOG, LESSON_FREE } from "@/data/speaking/units";
 import { unitsFor } from "@/data/curriculum";
-import type { GrammarTopic } from "@/data/grammarPractice";
 import { grammarByUnit } from "@/data/stagePlan";
 import { readingsFor, type Reading } from "@/data/readings";
 import { examById, questionCount } from "@/data/exams";
@@ -20,52 +16,25 @@ import { kanjiIndex } from "@/data/kanji";
 import { LEVEL_INFO } from "@/data/kanji/meta";
 import { stagesFor, type LevelStage } from "@/data/levelPaths";
 import { stageGuide } from "@/data/stageGuides";
-import { SpeakButton } from "@/components/Speak";
-import { NoteText, TermView } from "@/components/Term";
 import { GlyphGrid } from "@/components/GlyphGrid";
 import { Reader } from "@/components/Reader";
 import { storyWords } from "@/lib/storyWords";
+import { unitPacks } from "@/lib/unitPacks";
 import { PremiumGate } from "@/components/account/PremiumGate";
+import { BookUnit, type UnitChapter } from "./BookUnit";
+import type { BookPage } from "./StageBook";
 
-export interface BookChapter {
-  id: string;
-  /** Baris kecil di atas judul, mis. "Bab 2 · Unit 3 · A1". */
-  kicker: string;
-  title: string;
-  /** Unit yang dibahas bab ini, untuk tanda lulus di daftar isi. */
-  unit?: string;
-  body: ReactNode;
-}
-
-function GrammarNote({ l, t }: { l: Language; t: GrammarTopic }) {
-  return (
-    <article className="grammar-item book-grammar">
-      <h4>{t.title}</h4>
-      <p>{t.body}</p>
-      {t.examples.length ? (
-        <ul className="example-list">
-          {t.examples.map((e) => (
-            <li key={e.text} className="example">
-              <span className="term">
-                <span className="term-word" lang={l.tts} dir={l.dir}>
-                  {e.text}
-                </span>
-                {e.roman && <span className="term-roman">{e.roman}</span>}
-                <span className="small">{e.meaning}</span>
-              </span>
-              <SpeakButton text={e.text.split("→").pop()!.split("/")[0].trim()} lang={l.tts} />
-            </li>
-          ))}
-        </ul>
-      ) : null}
-      {t.drills.length ? (
-        <Link className="btn btn-sm" href={`/bahasa/${l.slug}/tata-bahasa/latihan/?t=${t.id}`}>
-          <Dumbbell size={16} aria-hidden /> Latih · {t.drills.length} soal
-        </Link>
-      ) : null}
-    </article>
-  );
-}
+/** Bagian-bagian yang ada di satu bab unit, untuk tombol lompat dan "lanjut dari". */
+const partsOf = (u: UnitChapter, reads: boolean) =>
+  [
+    u.words.length > 0 && { id: "kosakata", label: "Kosakata" },
+    u.phrases.length > 0 && { id: "frasa", label: "Frasa" },
+    u.dialog && { id: "percakapan", label: "Percakapan" },
+    u.free && { id: "bebas", label: "Bicara bebas" },
+    u.topics.length > 0 && { id: "tata", label: "Tata bahasa" },
+    reads && { id: "bacaan", label: "Bacaan" },
+    { id: "uji", label: "Uji bab" },
+  ].filter((x): x is { id: string; label: string } => !!x);
 
 function ReadingBlock({ l, r }: { l: Language; r: Reading }) {
   const words = storyWords(l, [r]);
@@ -83,7 +52,7 @@ function ReadingBlock({ l, r }: { l: Language; r: Reading }) {
 }
 
 /** Semua bab Buku pelajaran untuk satu tingkat. */
-export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
+export function stageBook(l: Language, stage: LevelStage): BookPage[] {
   const lv = new Set<string>(stage.cefr);
   const all = unitsFor(l.slug);
   const units = all.filter((u) => lv.has(u.level));
@@ -91,11 +60,12 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
   const first = stagesFor(l.slug)[0]?.id === stage.id;
   const guide = stageGuide(l.slug, stage.id);
   const base = `/bahasa/${l.slug}/`;
-  const chapters: BookChapter[] = [];
+  const chapters: BookPage[] = [];
   let n = 0;
 
   // Tata bahasa: topik yang terikat ke unit masuk bab unit itu; sisanya dibagi rata ke bab unit secara berurutan.
   const byUnit = grammarByUnit(l.slug, all, stage.cefr);
+  const packs = unitPacks(l);
 
   // Bacaan: setelah unit yang ditentukan, atau setelah unit terakhir di levelnya (aturan yang sama dengan Jalur).
   const readings = readingsFor(l.slug, l.name).filter((r) => lv.has(r.level));
@@ -133,9 +103,8 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
         <p>{stage.goal}</p>
         <h3>Cara memakai buku ini</h3>
         <p>
-          Baca bab demi bab dari atas ke bawah, lalu tekan <strong>Halaman berikutnya</strong>. Tiap bab unit berisi kosakata, frasa, catatan tata
-          bahasa, dan bacaan yang bisa langsung kamu kerjakan di sini. Tombol latihan di akhir bab tidak wajib. Pakai kalau kamu ingin hafalannya
-          lebih melekat.
+          Buka bab satu per satu. Ketuk kata, frasa, atau kalimat untuk mendengarnya, lalu mainkan percakapannya sebagai salah satu tokoh. Di akhir bab ada
+          uji singkat: kalau nilainya 70% ke atas, babnya ditandai selesai.
         </p>
       </>
     ),
@@ -156,6 +125,11 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
               <GlyphGrid section={s} tts={l.tts} dir={l.dir} />
             </section>
           ))}
+          <div className="btn-row">
+            <Link className="btn btn-sm" href={`${base}huruf/`}>
+              <PenTool size={16} aria-hidden /> Latih huruf dan kuisnya
+            </Link>
+          </div>
         </>
       ),
     });
@@ -170,17 +144,21 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
       title: `${rows.length} kanji ${info.label}`,
       body: (
         <>
-          <p className="book-lead">{info.blurb}</p>
+          <p className="book-lead">{info.blurb} Ketuk satu kanji untuk melihat bacaan, contoh kata, dan goresannya.</p>
           <ul className="stage-kanji" lang="ja">
             {rows.map(([k, meaning]) => (
               <li key={k}>
-                <span className="stage-kanji-char">{k}</span>
-                <span className="tiny">{meaning}</span>
+                <Link href={`${base}kanji/${stage.kanji}/?kelompok=${encodeURIComponent(k)}`}>
+                  <span className="stage-kanji-char">{k}</span>
+                  <span className="tiny" lang="id">
+                    {meaning}
+                  </span>
+                </Link>
               </li>
             ))}
           </ul>
           <Link className="btn btn-sm" href={`${base}kanji/${stage.kanji}/`}>
-            Bacaan on-kun, contoh kata, dan urutan goresan
+            Buka semua kanji {info.label}, kartu, dan kuisnya
           </Link>
         </>
       ),
@@ -189,128 +167,35 @@ export function stageBook(l: Language, stage: LevelStage): BookChapter[] {
 
   for (const u of units) {
     const ui = all.findIndex((x) => x.id === u.id);
-    const vocab = unitVocab(l, u.id);
-    const phrases = unitPhrasesAll(l, u.id);
-    const dialog = dialogFor(l, u.id);
-    const free = freeFor(l, u.id);
+    const pack = packs.find((x) => x.id === u.id)!;
     const grammar = byUnit.get(u.id) ?? [];
     const reads = readAfter.get(u.id) ?? [];
+    const chapter: UnitChapter = {
+      id: u.id,
+      level: u.level,
+      summary: u.summary,
+      words: pack.words,
+      phrases: pack.phrases,
+      dialog: pack.dialog,
+      free: pack.free,
+      topics: grammar.map(({ id, title, body, examples, drills }) => ({ id, title, body, examples, drills })),
+    };
     chapters.push({
       id: u.id,
       kicker: `Bab ${++n} · Unit ${ui + 1} · ${u.level}`,
       title: u.title,
       unit: u.id,
+      level: u.level,
+      parts: partsOf(chapter, reads.length > 0),
       body: (
-        <>
-          <p className="book-lead">{u.summary}</p>
-          <PremiumGate level={u.level} what="bab ini">
-            {vocab.length ? (
-              <>
-                <h3>Kosakata</h3>
-                <ul className="vocab">
-                  {vocab.map((v) => (
-                    <li key={v.id} className="vocab-row">
-                      <TermView term={{ word: v.term.word, roman: v.term.roman, baca: v.term.baca }} lang={l} showNote={false} />
-                      <span className="vocab-meaning">
-                        <span style={{ fontWeight: 600 }}>{v.meaning}</span>
-                        <span className="pos">{v.pos}</span>
-                        {v.term.note && <NoteText note={v.term.note} />}
-                      </span>
-                      <SpeakButton text={v.term.word.split(" / ")[0]} lang={l.tts} />
-                    </li>
-                  ))}
-                </ul>
-              </>
-            ) : null}
-            {phrases.length ? (
-              <>
-                <h3>Frasa</h3>
-                <ul className="vocab phrases">
-                  {phrases.map((p) => (
-                    <li key={p.id} className="vocab-row">
-                      <TermView term={{ word: p.term.word, roman: p.term.roman, baca: p.term.baca }} lang={l} showNote={false} />
-                      <span className="vocab-meaning">
-                        <span style={{ fontWeight: 600 }}>{p.meaning}</span>
-                        {p.term.note && <NoteText note={p.term.note} />}
-                      </span>
-                      <SpeakButton text={p.term.word} lang={l.tts} />
-                    </li>
-                  ))}
-                </ul>
-              </>
-            ) : null}
-            {dialog ? (
-              <>
-                <h3>Percakapan: {dialog.title}</h3>
-                <p className="small muted">{dialog.scene}</p>
-                <ul className="vocab book-dialog">
-                  {dialog.lines.map((d) => (
-                    <li key={d.id} className="vocab-row" data-who={d.who}>
-                      <span className="book-dialog-who">{d.who === "a" ? dialog.partner : (dialog.you ?? "Kamu")}</span>
-                      <TermView term={{ word: d.word, roman: d.roman, baca: d.baca }} lang={l} showNote={false} />
-                      <span className="vocab-meaning">{d.meaning}</span>
-                      <SpeakButton text={d.word} lang={l.tts} />
-                    </li>
-                  ))}
-                </ul>
-                <p className="small">
-                  <Link href={`/bahasa/${l.slug}/pelajaran/?u=${u.id}&l=${LESSON_DIALOG}`}>Latih percakapan ini dengan bermain peran</Link>
-                </p>
-              </>
-            ) : null}
-            {free ? (
-              <>
-                <h3>Bicara bebas</h3>
-                <p className="small muted">Jawab pertanyaan ini dengan kalimatmu sendiri. Contoh jawaban ada di pelajaran.</p>
-                <ul className="vocab book-dialog">
-                  {free.map((f) => (
-                    <li key={f.id} className="vocab-row" data-who="a">
-                      <TermView term={{ word: f.question.word, roman: f.question.roman, baca: f.question.baca }} lang={l} showNote={false} />
-                      <span className="vocab-meaning">{f.question.meaning}</span>
-                      <SpeakButton text={f.question.word} lang={l.tts} />
-                    </li>
-                  ))}
-                </ul>
-                <p className="small">
-                  <Link href={`/bahasa/${l.slug}/pelajaran/?u=${u.id}&l=${LESSON_FREE}`}>Latih bicara bebas</Link>
-                </p>
-              </>
-            ) : null}
-            {grammar.length ? (
-              <>
-                <h3>Tata bahasa</h3>
-                <div className="book-grammar-list">
-                  {grammar.map((t) => (
-                    <GrammarNote key={t.id} l={l} t={t} />
-                  ))}
-                </div>
-              </>
-            ) : null}
-          </PremiumGate>
-          {reads.length ? (
-            <>
-              <h3>Bacaan</h3>
-              {reads.map((r) => (
-                <ReadingBlock key={r.id} l={l} r={r} />
-              ))}
-            </>
-          ) : null}
-          <aside className="book-practice">
-            <NotebookPen size={20} aria-hidden />
-            <div>
-              <strong>Latihan bab ini</strong>
-              <p className="small muted">Pelajaran interaktif lima menit: dengar, susun kalimat, dan ucapkan. Unit dianggap lulus kalau skornya minimal 70%.</p>
-              <div className="btn-row">
-                <Link className="btn btn-primary btn-sm" href={`${base}pelajaran/?u=${u.id}&l=1`}>
-                  <Play size={16} aria-hidden /> Mulai latihan
-                </Link>
-                <Link className="btn btn-sm" href={`${base}${u.id}/#kuis`}>
-                  Kuis unit
-                </Link>
-              </div>
-            </div>
-          </aside>
-        </>
+        <BookUnit
+          slug={l.slug}
+          name={l.name}
+          tts={l.tts}
+          dir={l.dir}
+          unit={chapter}
+          reads={reads.length ? reads.map((r) => <ReadingBlock key={r.id} l={l} r={r} />) : undefined}
+        />
       ),
     });
   }

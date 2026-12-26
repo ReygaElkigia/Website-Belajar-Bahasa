@@ -407,11 +407,6 @@
   white-space: nowrap;
 }
 
-.book-progress {
-  display: block;
-  grid-column: 1 / -1;
-}
-
 .book-page {
   display: grid;
   gap: var(--s-4);
@@ -446,17 +441,6 @@
   align-items: center;
   gap: 10px;
   margin: 0;
-}
-
-.book-done {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: var(--pen);
-  color: #fff;
-  font-size: 0.75rem;
 }
 
 .book-body {
@@ -544,61 +528,6 @@
 .book-contents h3 {
   margin: 0 0 8px;
   font-size: 1.1rem;
-}
-
-.book-contents ol {
-  display: grid;
-  gap: 6px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.book-contents button {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  min-height: 48px;
-  padding: 8px 12px;
-  border: 1px solid var(--rule);
-  border-radius: var(--r-2);
-  background: var(--sheet);
-  color: var(--ink);
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-
-.book-contents button:hover {
-  border-color: var(--stroke);
-}
-
-.book-contents button:focus-visible {
-  outline: 3px solid var(--pen);
-  outline-offset: 2px;
-}
-
-.book-contents button > span:nth-child(2) {
-  display: grid;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.book-contents-check {
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  width: 22px;
-  height: 22px;
-  border: 2px solid var(--rule);
-  border-radius: 6px;
-}
-
-.book-contents button[data-done] .book-contents-check {
-  border-color: var(--pen);
-  background: var(--pen);
-  color: #fff;
 }
 
 .book-pager {

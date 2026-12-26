@@ -14,7 +14,7 @@ import { burst, buzz, calm } from "@/components/lesson/lessonFx";
 const NO_SPACE = /^(ja|zh|th)/;
 const joined = (segs: Seg[], tts: string) => segs.map((s) => s.text).join(NO_SPACE.test(tts) ? "" : " ");
 /** Bagian contoh yang dibacakan: bentuk sesudah panah, tanpa bentuk pilihan sesudah garis miring. */
-const sayOf = (text: string) => text.split("→").pop()!.split("/")[0].trim();
+export const sayOf = (text: string) => text.split("→").pop()!.split("/")[0].trim();
 
 type Dir = "ltr" | "rtl";
 
