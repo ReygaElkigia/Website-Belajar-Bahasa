@@ -49,14 +49,21 @@ export function useRoom(param: string, ids: string[], pageTitle: (id: string) =>
   // datang sesudah ini, jadi tidak disalin lalu dikembalikan.
   useLayoutEffect(() => {
     if (!name) return;
-    const own = document.createElement("title");
-    own.textContent = name;
-    document.head.prepend(own);
-    // React menaruh judul halaman yang datang belakangan paling depan: geser lagi.
+    const make = () => {
+      const el = document.createElement("title");
+      el.textContent = name;
+      document.head.prepend(el);
+      return el;
+    };
+    let own = make();
     const watch = new MutationObserver(() => {
-      if (document.head.querySelector("title") !== own) document.head.prepend(own);
+      // Saat halaman dibuka langsung dari tautan, React memakai <title> pertama yang ditemukannya
+      // sebagai judul halaman lalu menimpa isinya. Yang itu sudah milik React: buat yang baru.
+      if (own.textContent !== name) own = make();
+      // React menaruh judul halaman yang datang belakangan paling depan: geser lagi.
+      else if (document.head.querySelector("title") !== own) document.head.prepend(own);
     });
-    watch.observe(document.head, { childList: true });
+    watch.observe(document.head, { childList: true, subtree: true, characterData: true });
     return () => {
       watch.disconnect();
       own.remove();
