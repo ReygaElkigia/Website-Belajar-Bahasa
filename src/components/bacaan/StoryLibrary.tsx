@@ -1,14 +1,13 @@
 "use client";
 
-import { Suspense, useEffect, useLayoutEffect, useRef } from "react";
-import { useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import { ArrowLeft, ArrowRight, BedDouble, BookOpenText, Briefcase, Building2, Cake, CalendarDays, Check, Clock3, Coffee, Crown, Hand, Landmark, Languages, Mail, MapPin, Mic, Plane, Presentation, Route, Scale, Server, ShoppingBasket, Smartphone, Sofa, Stethoscope, ThermometerSun, Ticket, TrendingUp, Users, Waves, type LucideIcon } from "lucide-react";
 import type { Reading } from "@/data/readings";
 import type { StoryWords } from "@/lib/storyWords";
 import { isPremium, isPremiumLevel, useAccount } from "@/lib/account";
 import { PASS, useProgress } from "@/lib/progress";
-import { sfx } from "@/lib/sfx";
 import { MorphText } from "@/components/fx/Morph";
+import { RoomLink, useRoom } from "@/components/fx/Room";
 import { PremiumGate } from "@/components/account/PremiumGate";
 import { Fill } from "@/components/progress/Fill";
 import { ScoreRing } from "@/components/exam/ScoreRing";
@@ -89,52 +88,14 @@ export function StoryLibrary(props: Props) {
   );
 }
 
-const urlOf = (id: string | null) => (id ? `?cerita=${id}` : window.location.pathname);
-
-/** Alamat berganti tanpa mengunduh ulang halaman; Next.js memperbarui useSearchParams. */
-function goTo(id: string | null) {
-  sfx.tap();
-  window.history.pushState(null, "", urlOf(id));
-}
-
 function Room(props: Props) {
   const { readings, hero, name } = props;
-  const id = useSearchParams().get("cerita");
-  const story = readings.find((r) => r.id === id);
-  const shelfAt = useRef(0);
-  const shown = story?.id ?? null;
-  const last = useRef(shown);
-
-  // Tautan lama memakai #id.
-  useEffect(() => {
-    const old = window.location.hash.slice(1);
-    if (readings.some((r) => r.id === old)) window.history.replaceState(null, "", urlOf(old));
-  }, [readings]);
-
-  // Ingat letak rak: kembali dari cerita mendarat di kartu yang sama.
-  useEffect(() => {
-    if (shown) return;
-    const save = () => (shelfAt.current = window.scrollY);
-    window.addEventListener("scroll", save, { passive: true });
-    return () => window.removeEventListener("scroll", save);
-  }, [shown]);
-
-  const title = useRef<HTMLHeadingElement>(null);
-  useLayoutEffect(() => {
-    if (last.current === shown) return;
-    last.current = shown;
-    window.scrollTo({ top: shown ? 0 : shelfAt.current, behavior: "instant" });
-    if (shown) title.current?.focus({ preventScroll: true });
-  }, [shown]);
-
-  useEffect(() => {
-    if (!story) return;
-    const old = document.title;
-    document.title = `${story.title} (bacaan bahasa ${name}) | Tutur`;
-    return () => {
-      document.title = old;
-    };
-  }, [story, name]);
+  const { open, title } = useRoom(
+    "cerita",
+    readings.map((r) => r.id),
+    (id) => `${readings.find((r) => r.id === id)?.title} (bacaan bahasa ${name}) | Tutur`,
+  );
+  const story = readings.find((r) => r.id === open);
 
   if (!story)
     return (
@@ -211,21 +172,8 @@ function Room(props: Props) {
   );
 }
 
-function StoryLink({ id, className, children }: { id: string | null; className: string; children: React.ReactNode }) {
-  return (
-    <a
-      href={id ? `?cerita=${id}` : "?"}
-      className={className}
-      onClick={(e) => {
-        // Ctrl/Shift/klik tengah tetap membuka tab baru.
-        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button) return;
-        e.preventDefault();
-        goTo(id);
-      }}
-    >
-      {children}
-    </a>
-  );
+function StoryLink(p: { id: string | null; className: string; children: React.ReactNode }) {
+  return <RoomLink param="cerita" {...p} />;
 }
 
 /** `still` = tampilan sementara sebelum halaman hidup: tanpa nama transisi, supaya tidak kembar dengan rak aslinya. */

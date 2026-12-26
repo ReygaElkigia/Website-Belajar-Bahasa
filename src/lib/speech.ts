@@ -1,7 +1,7 @@
 "use client";
 
 import { tuu } from "@/lib/companion";
-import { useEffect, useState } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 import { cachedNative } from "./nativeAudio";
 import { audio, registerSpeechCheck, speechStarted, type Bus } from "./audio";
 
@@ -349,10 +349,28 @@ function speakTts(text: string, lang: string, opts: SpeakOpts = {}) {
 
 if (typeof window !== "undefined") registerSpeechCheck(isSpeaking);
 
+type VoiceStatus = "ok" | "missing" | "unsupported";
+/** Hasil cek terakhir per bahasa, supaya pemberitahuannya langsung ada saat halaman dibuka lagi. */
+const voiceStatus = new Map<string, VoiceStatus>();
+const voiceWatchers = new Set<() => void>();
+const watchVoice = (fn: () => void) => {
+  voiceWatchers.add(fn);
+  return () => void voiceWatchers.delete(fn);
+};
+
 /** Status suara untuk sebuah bahasa: null selama belum diketahui. */
 export function useVoiceStatus(lang: string) {
-  const [status, setStatus] = useState<"ok" | "missing" | "unsupported" | null>(null);
+  const status = useSyncExternalStore(
+    watchVoice,
+    () => voiceStatus.get(lang) ?? null,
+    () => null,
+  );
   useEffect(() => {
+    const setStatus = (s: VoiceStatus) => {
+      if (voiceStatus.get(lang) === s) return;
+      voiceStatus.set(lang, s);
+      voiceWatchers.forEach((fn) => fn());
+    };
     preloadReadings(lang);
     if (!canSpeak()) {
       setStatus("unsupported");

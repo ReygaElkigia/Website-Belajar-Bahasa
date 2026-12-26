@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, Timer } from "lucide-react";
+import { Timer } from "lucide-react";
 import { fmtDuration, useProgress } from "@/lib/progress";
 
 function useMounted() {
@@ -31,19 +31,6 @@ export function GrammarStatus({ slug, id }: { slug: string; id: string }) {
           <Timer size={14} aria-hidden /> {fmtDuration(node.ms)}
         </span>
       )}
-    </span>
-  );
-}
-
-/** Berapa topik di satu level yang sudah dilatih. */
-export function GroupProgress({ slug, ids }: { slug: string; ids: string[] }) {
-  const p = useProgress();
-  const mounted = useMounted();
-  const done = mounted ? ids.filter((id) => p.grammar?.[slug]?.[id]).length : 0;
-  if (!done) return null;
-  return (
-    <span className="grammar-group-progress small" data-all={done === ids.length || undefined}>
-      <Check size={14} aria-hidden /> {done}/{ids.length} dilatih
     </span>
   );
 }
