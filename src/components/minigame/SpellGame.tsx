@@ -2,11 +2,13 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Delete, Volume2 } from "lucide-react";
-import { graphemes, pickDistinct, shuffle, spellable, type Word } from "@/lib/miniGame";
+import { asker, graphemes, shuffle, spellable, type Word } from "@/lib/miniGame";
+import { burst, buzz, useTileFlight } from "@/components/lesson/lessonFx";
 import { sfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
-import type { GameLang, MiniResult } from "./MiniGames";
+import { Hud, usePaused, type GameProps } from "./GameStage";
+import { floatText } from "./gameFx";
 
 const ROUNDS = 8;
 
@@ -33,8 +35,8 @@ function makeTiles(w: Word, pool: Word[]): Tile[] {
  * Susun Kata: arti dan suara diberikan, susun keping huruf menjadi kata
  * bahasa sasaran. Bekerja untuk semua aksara karena dipecah per grafem.
  */
-export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word[]; onFinish: (r: MiniResult) => void }) {
-  const rounds = useMemo(() => pickDistinct(pool.filter(spellable), ROUNDS), [pool]);
+export function SpellGame({ lang, pool, focus, onFinish }: GameProps) {
+  const [rounds] = useState(() => asker(pool.filter(spellable), focus.filter(spellable))(ROUNDS));
   const [i, setI] = useState(0);
   const w = rounds[i];
   const tiles = useMemo(() => (w ? makeTiles(w, pool) : []), [w, pool]);
@@ -45,7 +47,10 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
   const verdict = sel.i === i ? sel.verdict : null;
   const setPicked = (ids: number[]) => setSel({ i, ids, verdict: null });
   const setVerdict = (v: "ok" | "bad") => setSel((p) => ({ ...p, i, verdict: v }));
-  const stats = useRef({ correct: 0, score: 0, missed: [] as Word[] });
+  const stats = useRef({ correct: 0, score: 0, missed: [] as Word[], right: [] as string[] });
+  const box = useRef<HTMLDivElement>(null);
+  const flight = useMemo(() => picked.map(String), [picked.join()]);
+  const snap = useTileFlight(box, flight);
 
   useEffect(() => {
     if (w) speak(w.word, lang.tts);
@@ -59,6 +64,11 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
     if (got === w.word) {
       stats.current.correct++;
       stats.current.score += 10;
+      stats.current.right.push(w.id);
+      const slots = box.current?.querySelector(".sk-slots");
+      floatText(slots, "+10");
+      burst(slots, "#ffd23f", 14);
+      buzz(true);
       setVerdict("ok");
       sfx.right();
       speak(w.word, lang.tts);
@@ -67,6 +77,7 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
     } else {
       stats.current.missed.push(w);
       setVerdict("bad");
+      buzz(false);
       sfx.wrong();
       tuu({ type: "answer", correct: false, source: "card" });
     }
@@ -75,13 +86,14 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
   const advance = () => {
     if (i + 1 >= rounds.length) {
       const s = stats.current;
-      onFinish({ game: "susun", score: s.score, correct: s.correct, total: rounds.length, missed: s.missed, detail: `${s.correct} dari ${rounds.length} kata tersusun benar` });
+      onFinish({ game: "susun", score: s.score, correct: s.correct, total: rounds.length, missed: s.missed, right: s.right, detail: `${s.correct} dari ${rounds.length} kata tersusun benar` });
     } else setI(i + 1);
   };
 
   const pick = (t: Tile) => {
     if (verdict || picked.includes(t.id) || picked.length >= target.length) return;
     sfx.tap();
+    snap();
     const ids = [...picked, t.id];
     setPicked(ids);
     if (ids.length === target.length) check(ids);
@@ -90,21 +102,40 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
   const unpick = (pos: number) => {
     if (verdict) return;
     sfx.pop();
+    snap();
     setPicked(picked.filter((_, k) => k !== pos));
   };
+
+  // Papan ketik: huruf memilih keping, Backspace menghapus, Enter lanjut setelah salah.
+  const paused = usePaused();
+  const keyRef = useRef<(e: KeyboardEvent) => void>(() => {});
+  useEffect(() => {
+    keyRef.current = (e) => {
+      if (paused || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === "Backspace") {
+        if (picked.length) unpick(picked.length - 1);
+        return;
+      }
+      const low = e.key.toLocaleLowerCase();
+      const t = tiles.find((x) => !picked.includes(x.id) && x.g === e.key) ?? tiles.find((x) => !picked.includes(x.id) && x.g.toLocaleLowerCase() === low);
+      if (t) pick(t);
+    };
+  });
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => keyRef.current(e);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   if (!w) return <p className="muted">Belum ada kata yang cocok untuk disusun di level ini.</p>;
 
   return (
-    <div className="mg-play">
-      <div className="mg-hud">
+    <div className="mg-play" ref={box}>
+      <Hud score={stats.current.score}>
         <span className="mg-round">
-          Kata {i + 1} dari {rounds.length}
+          Kata {i + 1}/{rounds.length}
         </span>
-        <span className="mg-score" aria-live="polite">
-          {stats.current.score} <small>poin</small>
-        </span>
-      </div>
+      </Hud>
 
       <div className="sk-card">
         <span className="tiny muted">Susun kata untuk</span>
@@ -117,7 +148,7 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
 
       <div className="sk-slots" data-verdict={verdict ?? undefined} dir={lang.dir} lang={lang.tts} aria-label="Jawabanmu">
         {target.map((_, k) => (
-          <button key={k} type="button" className="sk-slot" data-filled={answer[k] ? "" : undefined} onClick={() => answer[k] && unpick(k)} aria-label={answer[k] ? `Hapus ${answer[k]}` : `Kotak ${k + 1} kosong`}>
+          <button key={k} type="button" className="sk-slot" data-tile={answer[k] ? picked[k] : undefined} data-filled={answer[k] ? "" : undefined} onClick={() => answer[k] && unpick(k)} aria-label={answer[k] ? `Hapus ${answer[k]}` : `Kotak ${k + 1} kosong`}>
             {answer[k] ?? ""}
           </button>
         ))}
@@ -129,7 +160,7 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
           <strong lang={lang.tts} dir={lang.dir}>
             {w.word}
           </strong>
-          <button type="button" className="btn btn-primary" onClick={advance}>
+          <button type="button" className="btn btn-primary" onClick={advance} autoFocus>
             Lanjut <ArrowRight size={18} aria-hidden />
           </button>
         </div>
@@ -137,7 +168,7 @@ export function SpellGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word
         <>
           <div className="sk-tiles" lang={lang.tts} dir={lang.dir}>
             {tiles.map((t) => (
-              <button key={t.id} type="button" className="sk-tile" disabled={picked.includes(t.id) || !!verdict} onClick={() => pick(t)}>
+              <button key={t.id} type="button" className="sk-tile" data-tile={t.id} data-used={picked.includes(t.id) || undefined} disabled={picked.includes(t.id) || !!verdict} onClick={() => pick(t)}>
                 {t.g}
               </button>
             ))}

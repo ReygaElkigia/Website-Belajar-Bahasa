@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Mini game bahasa ${l.name}`,
-    description: `Lima mini game untuk menghafal kosakata bahasa ${l.name}: Hujan Kata, Susun Kata, Kartu Memori, Cocok atau Tidak, dan Dengar & Tebak, per level A1 sampai C2.`,
+    description: `Enam mini game untuk menghafal kosakata bahasa ${l.name}: Hujan Kata, Kolam Kata, Susun Kata, Kartu Memori, Cocok atau Tidak, dan Dengar & Tebak, per level A1 sampai C2.`,
   };
 }
 
@@ -41,12 +41,12 @@ export default async function MiniGamePage({ params }: { params: Promise<{ slug:
             <span>Mini game</span>
           </nav>
           <h1>Mini game bahasa {l.name}</h1>
-          <p className="lead">Hafalan kosakata sambil main. Ada lima game pendek, dari menangkap kata yang berjatuhan sampai menebak kata cuma dari suaranya.</p>
+          <p className="lead">Hafalkan kosakata sambil main. Satu permainan cuma sekitar satu menit.</p>
           <VoiceNotice tts={l.tts} name={l.name} />
         </div>
       </PageHero>
       <section className="section" style={{ paddingTop: 32 }}>
-        <div className="wrap" style={{ maxWidth: 820 }}>
+        <div className="wrap" style={{ maxWidth: 960 }}>
           <MiniGames lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} levels={levels} />
         </div>
       </section>

@@ -1,12 +1,14 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Check, Pause, Play, Timer, X } from "lucide-react";
-import { pickDistinct, type Word } from "@/lib/miniGame";
+import { Check, Timer, X } from "lucide-react";
+import { asker, type Word } from "@/lib/miniGame";
+import { burst, buzz, calm } from "@/components/lesson/lessonFx";
 import { sfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
-import type { GameLang, MiniResult } from "./MiniGames";
+import { Hud, TimeBar, useClock, usePaused, type GameProps } from "./GameStage";
+import { cheer, floatText } from "./gameFx";
 
 /** Lama permainan dan potongan waktu untuk jawaban salah (milidetik). */
 const TIME = 45_000;
@@ -21,8 +23,9 @@ interface Card {
   match: boolean;
 }
 
-function makeCard(pool: Word[], prev?: Word): Card {
-  const [w, other] = pickDistinct(pool, 2, prev ? [prev] : []);
+function makeCard(ask: ReturnType<typeof asker>, prev?: Word): Card {
+  const [w] = ask(1, prev ? [prev] : []);
+  const [other] = ask(1, [w]);
   const match = !other || Math.random() < 0.5;
   return { w, shown: match ? w.meaning : other.meaning, match };
 }
@@ -31,18 +34,18 @@ function makeCard(pool: Word[], prev?: Word): Card {
  * Cocok atau Tidak: kata bahasa sasaran tampil bersama sebuah arti. Putuskan
  * secepatnya apakah artinya cocok, sebanyak mungkin dalam 45 detik.
  */
-export function QuickMatch({ lang, pool, onFinish }: { lang: GameLang; pool: Word[]; onFinish: (r: MiniResult) => void }) {
-  const [card, setCard] = useState<Card>(() => makeCard(pool));
+export function QuickMatch({ lang, pool, focus, onFinish }: GameProps) {
+  const [ask] = useState(() => asker(pool, focus));
+  const paused = usePaused();
+  const cardEl = useRef<HTMLDivElement>(null);
+  const [card, setCard] = useState<Card>(() => makeCard(ask));
   const [n, setN] = useState(0);
-  const [left, setLeft] = useState(TIME);
   const [score, setScore] = useState(0);
   const [combo, setCombo] = useState(0);
-  const [paused, setPaused] = useState(false);
   const [flash, setFlash] = useState<"ok" | "bad" | null>(null);
   const [reveal, setReveal] = useState<Card | null>(null);
   const [drag, setDrag] = useState<number | null>(null);
   const stats = useRef({ correct: 0, total: 0, maxCombo: 0, missed: [] as Word[] });
-  const leftRef = useRef(TIME);
   const scoreRef = useRef(0);
   const busy = useRef(false);
   const ended = useRef(false);
@@ -58,44 +61,29 @@ export function QuickMatch({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
       correct: s.correct,
       total: s.total,
       missed: s.missed,
+      // Benar 50:50 bisa kebetulan: tidak dihitung sebagai hafal.
+      right: [],
       detail: `${s.correct} benar dari ${s.total} kartu, combo terbaik ${s.maxCombo}`,
     });
   }, [onFinish]);
 
-  // Waktu berjalan hanya saat tidak dijeda.
-  useEffect(() => {
-    if (paused) return;
-    let last = performance.now();
-    const id = setInterval(() => {
-      const now = performance.now();
-      leftRef.current -= now - last;
-      last = now;
-      if (leftRef.current <= 0) {
-        leftRef.current = 0;
-        clearInterval(id);
-        finish();
-      }
-      setLeft(leftRef.current);
-    }, 100);
-    return () => clearInterval(id);
-  }, [paused, finish]);
-
-  // Tab disembunyikan: jeda otomatis.
-  useEffect(() => {
-    const onHide = () => document.hidden && setPaused(true);
-    document.addEventListener("visibilitychange", onHide);
-    return () => document.removeEventListener("visibilitychange", onHide);
-  }, []);
+  const { left, add } = useClock(TIME, finish);
 
   const nextCard = useCallback(
     (prev: Word) => {
-      setCard(makeCard(pool, prev));
+      setCard(makeCard(ask, prev));
       setN((x) => x + 1);
       setReveal(null);
       busy.current = false;
     },
-    [pool],
+    [ask],
   );
+
+  /** Kartu yang dijawab benar terlempar ke sisi jawabannya. */
+  const fling = (yes: boolean) => {
+    if (calm()) return;
+    cardEl.current?.animate([{}, { transform: `translateX(${yes ? 120 : -120}%) rotate(${yes ? 18 : -18}deg)`, opacity: 0 }], { duration: 210, easing: "ease-in", fill: "forwards" });
+  };
 
   const answer = (yes: boolean) => {
     if (busy.current || paused || ended.current) return;
@@ -107,11 +95,18 @@ export function QuickMatch({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
       const c = combo + 1;
       s.maxCombo = Math.max(s.maxCombo, c);
       setCombo(c);
-      scoreRef.current += 10 + Math.min(c - 1, 10) * 2;
+      const got = 10 + Math.min(c - 1, 10) * 2;
+      scoreRef.current += got;
+      floatText(cardEl.current, `+${got}`);
+      buzz(true);
+      fling(yes);
       setScore(scoreRef.current);
       setFlash("ok");
-      if (c > 1 && c % 5 === 0) sfx.combo(c);
-      else sfx.right();
+      if (c % 5 === 0) {
+        sfx.combo(c);
+        cheer(`Combo ${c}!`);
+        burst(cardEl.current, "#ffd23f", 16);
+      } else sfx.right();
       if (card.match) speak(card.w.word, lang.tts);
       tuu({ type: "answer", correct: true, source: "card" });
       setTimeout(() => nextCard(card.w), 220);
@@ -122,8 +117,9 @@ export function QuickMatch({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
       setReveal(card);
       sfx.wrong();
       tuu({ type: "answer", correct: false, source: "card" });
-      leftRef.current = Math.max(0, leftRef.current - PENALTY);
-      setLeft(leftRef.current);
+      buzz(false);
+      floatText(cardEl.current, "−2 detik", "bad");
+      add(-PENALTY);
       setTimeout(() => nextCard(card.w), 1100);
     }
   };
@@ -177,31 +173,17 @@ export function QuickMatch({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
 
   return (
     <div className="mg-play">
-      <div className="mg-hud">
-        <span className="qm-time" data-low={secs <= 10 || undefined} aria-label={`Sisa waktu ${secs} detik`}>
+      <Hud score={score} combo={combo}>
+        <span className="mg-time" data-low={secs <= 10 || undefined} aria-label={`Sisa waktu ${secs} detik`}>
           <Timer size={18} aria-hidden /> {secs}
         </span>
-        <span className="mg-score" aria-live="polite">
-          {score} <small>poin</small>
-        </span>
-        {combo > 1 && <span className="mg-combo">×{combo}</span>}
-        <button type="button" className="icon-btn mg-pause" onClick={() => setPaused((p) => !p)} aria-label={paused ? "Lanjutkan" : "Jeda"}>
-          {paused ? <Play size={20} aria-hidden /> : <Pause size={20} aria-hidden />}
-        </button>
-      </div>
+      </Hud>
+      <TimeBar left={left} total={TIME} />
 
-      <div className="qm-timer" data-low={secs <= 10 || undefined} aria-hidden>
-        <span style={{ transform: `scaleX(${left / TIME})` }} />
-      </div>
-
-      {paused ? (
-        <button type="button" className="qm-card qm-paused" onClick={() => setPaused(false)}>
-          <Play size={30} aria-hidden />
-          Dijeda. Ketuk untuk lanjut.
-        </button>
-      ) : (
+      <div className="qm-deck">
         <div
           key={n}
+          ref={cardEl}
           className="qm-card"
           data-flash={flash ?? undefined}
           data-lean={lean ?? undefined}
@@ -221,8 +203,14 @@ export function QuickMatch({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
           {card.w.roman && <span className="qm-roman">{card.w.roman}</span>}
           <span className="qm-eq">artinya</span>
           <strong className="qm-meaning">{card.shown}?</strong>
+          <span className="qm-stamp" data-side="yes" aria-hidden>
+            Cocok
+          </span>
+          <span className="qm-stamp" data-side="no" aria-hidden>
+            Tidak
+          </span>
         </div>
-      )}
+      </div>
 
       <p className="qm-reveal" aria-live="polite">
         {reveal && (
@@ -244,7 +232,7 @@ export function QuickMatch({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
           <Check size={24} strokeWidth={3} aria-hidden /> Cocok
         </button>
       </div>
-      <p className="tiny muted qm-hint">Bisa juga geser kartu ke kanan (cocok) atau ke kiri (tidak), atau tekan ← dan → di papan ketik.</p>
+      <p className="tiny muted qm-hint">Bisa juga geser kartu ke kanan (cocok) atau ke kiri (tidak)<span className="mg-keys">, atau tekan ← dan → di papan ketik</span>.</p>
     </div>
   );
 }

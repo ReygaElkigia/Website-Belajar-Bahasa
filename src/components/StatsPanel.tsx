@@ -38,6 +38,7 @@ const TABS: { id: Tab; label: string; icon: typeof BookOpen }[] = [
 
 const GAMES: Record<string, string> = {
   hujan: "Hujan Kata",
+  kolam: "Kolam Kata",
   susun: "Susun Kata",
   memori: "Kartu Memori",
   cocok: "Cocok atau Tidak",
