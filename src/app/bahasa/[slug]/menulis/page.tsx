@@ -3,7 +3,10 @@ import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { getLanguage, languages } from "@/data";
 import { writingPracticeFor } from "@/data/writingPractice";
-import { ExamParts } from "@/components/ExamParts";
+import { MODEL_GIST, writingSteps } from "@/data/writingHelp";
+import { isWritingSlug } from "@/data/writingSlugs";
+import { WritingLibrary } from "@/components/menulis/WritingLibrary";
+import type { WriteTask } from "@/components/menulis/text";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
 export const dynamicParams = false;
@@ -27,36 +30,59 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
   const l = getLanguage(slug);
   const writing = writingPracticeFor(slug);
   if (!l || !writing) notFound();
+  const steps = writingSteps(slug);
+  const tasks = writing.parts.flatMap((p, i): WriteTask[] => {
+    const q = p.questions[0];
+    if (q.type !== "write") return [];
+    const [level] = p.title.split(" · ");
+    return [
+      {
+        id: p.id,
+        level,
+        title: q.task ?? p.title,
+        prompt: q.prompt,
+        minutes: q.minutes ?? 10,
+        unit: q.unit ?? "kata",
+        min: q.minWords ?? 0,
+        checklist: q.checklist,
+        model: q.model ?? "",
+        gist: MODEL_GIST[i],
+        steps: steps[i],
+      },
+    ];
+  });
 
   return (
     <Themed slug={l.slug}>
-      <PageHero slug={l.slug} height={340} overlap={96}>
-        <div className="stack">
-          <nav className="crumbs" aria-label="Lokasi">
-            <Link href="/">Beranda</Link>
-            <span aria-hidden>/</span>
-            <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>
-            <span aria-hidden>/</span>
-            <span>Menulis</span>
-          </nav>
-          <h1>Menulis bertahap</h1>
-          <p className="lead">
-            Enam tugas menulis bahasa {l.name}, satu untuk tiap level, dari memperkenalkan diri di A1 sampai esai reflektif di C2. Tulis
-            jawabanmu dulu, baru bandingkan dengan contoh dan nilai sendiri pakai daftar periksa.
-          </p>
-          {["jepang", "korea", "mandarin", "rusia", "arab", "thai", "hindi"].includes(l.slug) && (
-            <p className="small">
-              Belum lancar menulis hurufnya? Mulai dari <Link href={`/bahasa/${l.slug}/huruf/buku/`}>buku latihan menulis huruf</Link>.
-            </p>
-          )}
-        </div>
-      </PageHero>
-
-      <section className="section">
-        <div className="wrap">
-          <ExamParts exam={writing} tts={l.tts} dir={l.dir} />
-        </div>
-      </section>
+      <WritingLibrary
+        lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }}
+        exam={writing.id}
+        tasks={tasks}
+        script={isWritingSlug(l.slug)}
+        hero={
+          <PageHero slug={l.slug} height={340} overlap={96}>
+            <div className="stack">
+              <nav className="crumbs" aria-label="Lokasi">
+                <Link href="/">Beranda</Link>
+                <span aria-hidden>/</span>
+                <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>
+                <span aria-hidden>/</span>
+                <span>Menulis</span>
+              </nav>
+              <h1>Menulis bertahap</h1>
+              <p className="lead">
+                Enam tugas menulis bahasa {l.name}, dari memperkenalkan diri di A1 sampai esai di C2. Kumpulkan ide, tulis selangkah demi
+                selangkah dengan bantuan frasa, lalu bandingkan dengan contoh.
+              </p>
+              {isWritingSlug(l.slug) && (
+                <p className="small">
+                  Belum lancar menulis hurufnya? Mulai dari <Link href={`/bahasa/${l.slug}/huruf/buku/`}>buku latihan menulis huruf</Link>.
+                </p>
+              )}
+            </div>
+          </PageHero>
+        }
+      />
 
       <section className="section">
         <div className="wrap">
