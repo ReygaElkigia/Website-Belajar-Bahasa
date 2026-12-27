@@ -1,0 +1,817 @@
+/* Peta perjalanan di halaman Jalur (JourneyMap): perhentian berliku yang dibuka di tempat.
+   Kotak tingkat (.path-level) ada di tingkat.css; panel samping (.path-side) di anime.css. */
+
+/* Satu tingkat tamat. */
+.jl-won {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 24px 18px;
+  border: 2px solid var(--stroke);
+  border-radius: 24px;
+  background: #ffe9a8;
+  box-shadow: var(--hard);
+  color: #4a3500;
+  text-align: center;
+  animation: jl-party 700ms var(--ease) 700ms backwards;
+}
+
+.jl-won h2,
+.jl-won p {
+  margin: 0;
+}
+
+.jl-won h2 {
+  color: inherit;
+}
+
+.jl-intro {
+  scroll-margin-top: 140px;
+  display: grid;
+  gap: 2px;
+}
+
+.jl-intro h2 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+
+.jl-intro p {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.path-level-done {
+  display: block;
+  padding: 5px 4px 1px;
+}
+
+.path-level-done .pg-fill {
+  height: 6px;
+  border-width: 0;
+}
+
+.jl {
+  display: grid;
+  container-type: inline-size;
+}
+
+.jl-map {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- Perhentian ---------- */
+
+.jl-stop {
+  position: relative;
+  scroll-margin-top: 136px;
+}
+
+.jl-stop[data-state="here"] {
+  scroll-margin-top: 196px;
+}
+
+.jl-stop[data-state="here"][data-first] {
+  padding-top: 66px;
+  scroll-margin-top: 130px;
+}
+
+.jl-title {
+  margin: 0;
+  font: inherit;
+}
+
+.jl-head {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 32% minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.jl-stop[data-side="right"] .jl-head {
+  grid-template-columns: minmax(0, 1fr) 32%;
+}
+
+.jl-stop[data-side="right"] .jl-badge {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.jl-stop[data-side="right"] .jl-label {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.jl-badge {
+  position: relative;
+  display: grid;
+  justify-self: center;
+  place-items: center;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: var(--sheet);
+  transition: transform 220ms var(--ease);
+}
+
+.jl-head:hover .jl-badge {
+  transform: scale(1.05);
+}
+
+.jl-head:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 4px;
+  border-radius: 24px;
+}
+
+.jl-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.jl-ring circle {
+  fill: none;
+  stroke: var(--rule-strong);
+  stroke-width: 7;
+}
+
+.jl-ring [data-fill] {
+  stroke: var(--pen);
+  stroke-linecap: butt;
+  transition: stroke-dasharray 1100ms var(--ease);
+}
+
+.jl-stop[data-state="done"] .jl-ring [data-fill] {
+  stroke: #1f8a56;
+}
+
+.jl-icon {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+}
+
+.jl-stop[data-state="here"] .jl-icon {
+  background: var(--pen);
+  color: var(--on-pen);
+}
+
+.jl-stop[data-state="locked"] .jl-icon {
+  border-color: var(--rule-strong);
+  background: var(--sheet);
+  color: var(--ink-2);
+}
+
+.jl-glyph {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.jl-mark {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: #1f8a56;
+  color: #fff;
+}
+
+.jl-stop[data-state="locked"] .jl-mark {
+  border-color: var(--rule-strong);
+  background: var(--sheet);
+  color: var(--ink-2);
+}
+
+.jl-label {
+  display: grid;
+  gap: 1px;
+  padding: 12px 16px;
+  border: 2px solid var(--rule);
+  border-radius: 18px;
+  background: var(--sheet);
+  line-height: 1.35;
+  transition: transform 220ms var(--ease), border-color 200ms ease;
+}
+
+.jl-head:hover .jl-label {
+  border-color: var(--stroke);
+}
+
+.jl-label strong {
+  font: 700 1.1rem / 1.3 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+.jl-stop[data-state="here"] .jl-label,
+.jl-stop[data-open] .jl-label {
+  border-color: var(--stroke);
+  box-shadow: var(--hard-sm);
+}
+
+.jl-kicker {
+  color: var(--ink-2);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.jl-stop[data-state="here"] .jl-kicker {
+  color: var(--pen-strong);
+}
+
+.jl-meta {
+  color: var(--ink-2);
+  font-size: 0.92rem;
+}
+
+.jl-meta svg {
+  color: #d99a00;
+  vertical-align: -2px;
+}
+
+/* Ikana mengintip dari balik kartu, supaya judulnya tidak tertutup. */
+.jl-tuu {
+  position: absolute;
+  z-index: 1;
+  top: -88px;
+  right: 8%;
+  pointer-events: none;
+}
+
+.jl-stop[data-first] .jl-tuu {
+  top: -22px;
+}
+
+.jl-stop[data-side="right"] .jl-tuu {
+  right: auto;
+  left: 8%;
+}
+
+/* ---------- Jalan ---------- */
+
+.jl-road {
+  position: relative;
+  height: 92px;
+  margin-block: -8px;
+}
+
+.jl-road[data-tall] {
+  height: 150px;
+}
+
+.jl-road > svg:not(.jl-decor) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.jl-road > svg:not(.jl-decor) path {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.jl-road-edge {
+  stroke: var(--stroke);
+  stroke-width: 20;
+}
+
+.jl-road-base {
+  stroke: #d3d8ea;
+  stroke-width: 16;
+}
+
+.jl-road-fill {
+  stroke: var(--pen);
+  stroke-width: 16;
+}
+
+.jl-road-done {
+  transition: clip-path 1200ms var(--ease);
+}
+
+.jl-road-line {
+  stroke: #fff;
+  stroke-width: 2.5;
+  stroke-dasharray: 9 9;
+}
+
+.jl-decor {
+  position: absolute;
+  bottom: 14px;
+  left: 7%;
+  width: 62px;
+  height: 62px;
+}
+
+.jl-road[data-from="right"] .jl-decor {
+  right: 7%;
+  left: auto;
+}
+
+.jl-landmark {
+  width: 104px;
+  height: 104px;
+}
+
+/* ---------- Isi perhentian ---------- */
+
+.jl-panel {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 18px;
+  margin-top: 16px;
+  padding: 18px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 22px;
+  background: var(--sheet);
+  box-shadow: var(--hard);
+  animation: jl-open 320ms var(--ease);
+}
+
+.jl-panel::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 16%;
+  width: 17px;
+  height: 17px;
+  border: solid var(--stroke);
+  border-width: 2px 0 0 2px;
+  background: var(--sheet);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.jl-stop[data-side="right"] .jl-panel::before {
+  left: 84%;
+}
+
+@keyframes jl-open {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+/* Langkah berliku: baris ganjil ke kanan, baris genap ke kiri. */
+.jl-steps {
+  display: grid;
+  grid-auto-flow: dense;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.jl-steps[hidden] {
+  display: none;
+}
+
+.jl-steps > li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+}
+
+/* Garis ke langkah berikutnya. */
+.jl-steps > li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: 50%;
+  width: 100%;
+  height: 7px;
+  background: var(--rule-strong);
+}
+
+.jl-steps > li[data-past]:not(:last-child)::before {
+  background: #1f8a56;
+}
+
+.jl-step {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+  font: 700 1.5rem / 1 var(--font-sans);
+  cursor: pointer;
+  transition: transform 180ms var(--ease);
+}
+
+.jl-step:hover {
+  transform: scale(1.07);
+}
+
+.jl-step[data-state="done"] {
+  background: #1f8a56;
+  color: #fff;
+}
+
+.jl-step[data-state="current"] {
+  background: var(--pen);
+  color: var(--on-pen);
+}
+
+.jl-step[data-state="current"]::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border: 4px solid color-mix(in srgb, var(--pen) 45%, transparent);
+  border-radius: 50%;
+  animation: node-ring 1.8s ease-out infinite;
+}
+
+.jl-step[data-state="locked"] {
+  border-color: var(--rule-strong);
+  background: #eef0f8;
+  color: var(--ink-2);
+}
+
+.jl-step[aria-pressed="true"] {
+  outline: 3px solid var(--stroke);
+  outline-offset: 3px;
+}
+
+.jl-step:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 3px;
+}
+
+.jl-step[data-just] {
+  animation: node-just 900ms var(--ease) 500ms 2;
+}
+
+.jl-tick {
+  position: absolute;
+  right: -5px;
+  bottom: -3px;
+  box-sizing: content-box;
+  padding: 3px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: #fff;
+  color: #1f8a56;
+}
+
+.jl-stars {
+  position: relative;
+  z-index: 1;
+  height: 18px;
+  padding-inline: 3px;
+  color: #d99a00;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 1px;
+}
+
+.jl-stars:not(:empty) {
+  background: var(--sheet);
+}
+
+@container (max-width: 519px) {
+  .jl-steps > li:nth-child(8n + 1),
+  .jl-steps > li:nth-child(8n) {
+    grid-column: 1;
+  }
+
+  .jl-steps > li:nth-child(8n + 2),
+  .jl-steps > li:nth-child(8n + 7) {
+    grid-column: 2;
+  }
+
+  .jl-steps > li:nth-child(8n + 3),
+  .jl-steps > li:nth-child(8n + 6) {
+    grid-column: 3;
+  }
+
+  .jl-steps > li:nth-child(8n + 4),
+  .jl-steps > li:nth-child(8n + 5) {
+    grid-column: 4;
+  }
+
+  .jl-steps > li:is(:nth-child(8n + 5), :nth-child(8n + 6), :nth-child(8n + 7))::before {
+    right: 50%;
+    left: auto;
+  }
+
+  .jl-steps > li:nth-child(4n):not(:last-child)::before {
+    left: calc(50% - 3.5px);
+    width: 7px;
+    height: calc(100% + 12px);
+  }
+}
+
+@container (min-width: 520px) {
+  .jl-steps {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .jl-steps > li:nth-child(12n + 1),
+  .jl-steps > li:nth-child(12n) {
+    grid-column: 1;
+  }
+
+  .jl-steps > li:nth-child(12n + 2),
+  .jl-steps > li:nth-child(12n + 11) {
+    grid-column: 2;
+  }
+
+  .jl-steps > li:nth-child(12n + 3),
+  .jl-steps > li:nth-child(12n + 10) {
+    grid-column: 3;
+  }
+
+  .jl-steps > li:nth-child(12n + 4),
+  .jl-steps > li:nth-child(12n + 9) {
+    grid-column: 4;
+  }
+
+  .jl-steps > li:nth-child(12n + 5),
+  .jl-steps > li:nth-child(12n + 8) {
+    grid-column: 5;
+  }
+
+  .jl-steps > li:nth-child(12n + 6),
+  .jl-steps > li:nth-child(12n + 7) {
+    grid-column: 6;
+  }
+
+  .jl-steps > li:is(:nth-child(12n + 7), :nth-child(12n + 8), :nth-child(12n + 9), :nth-child(12n + 10), :nth-child(12n + 11))::before {
+    right: 50%;
+    left: auto;
+  }
+
+  .jl-steps > li:nth-child(6n):not(:last-child)::before {
+    left: calc(50% - 3.5px);
+    width: 7px;
+    height: calc(100% + 12px);
+  }
+
+  .jl-panel {
+    padding: 22px;
+  }
+}
+
+.jl-detail {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--pen-wash);
+}
+
+/* Perhentian panjang (mis. Hiragana): keterangan dan tombolnya ikut turun di tepi bawah layar. */
+@media (min-height: 560px) {
+  .jl-detail[data-long] {
+    position: sticky;
+    z-index: 3;
+    bottom: calc(80px + env(safe-area-inset-bottom));
+    border: 2px solid var(--stroke);
+    box-shadow: 0 0 0 8px var(--sheet);
+  }
+}
+
+@media (min-width: 1024px) and (min-height: 560px) {
+  .jl-detail[data-long] {
+    bottom: 24px;
+  }
+}
+
+.jl-detail > strong {
+  font: 700 1.2rem / 1.35 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+.jl-detail p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.jl-detail > .btn {
+  justify-self: start;
+  margin-top: 6px;
+}
+
+.jl-detail[data-state="locked"] {
+  background: #eef0f8;
+}
+
+.jl-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.jl-record svg,
+.jl-locked svg {
+  vertical-align: -2px;
+}
+
+.jl-locked {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.jl-locked .btn {
+  min-height: 44px;
+}
+
+.jl-extra {
+  display: grid;
+  gap: 10px;
+}
+
+.jl-extra h4 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.jl-extra ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.jl-extra a {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  min-height: 56px;
+  padding: 8px 12px;
+  border: 2px solid var(--rule);
+  border-radius: 14px;
+  color: var(--ink);
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.jl-extra a:hover {
+  border-color: var(--stroke);
+}
+
+.jl-extra a > span:last-child {
+  display: grid;
+}
+
+.jl-extra .tiny {
+  color: var(--ink-2);
+}
+
+.jl-extra-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+}
+
+.jl-extra a[data-done] .jl-extra-icon {
+  background: #1f8a56;
+  color: #fff;
+}
+
+.jl-more {
+  display: inline-flex;
+  justify-self: start;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-weight: 700;
+}
+
+.jl-party {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px 14px;
+  padding: 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: #ffe9a8;
+  color: #4a3500;
+  animation: jl-party 700ms var(--ease) 1300ms backwards;
+}
+
+.jl-party > div {
+  display: grid;
+}
+
+.jl-party strong {
+  font: 700 1.2rem / 1.3 var(--font-display);
+}
+
+.jl-party .btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+@keyframes jl-party {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  60% {
+    transform: scale(1.04);
+  }
+}
+
+/* ---------- Kembali ke posisi ---------- */
+
+.jl-here {
+  position: sticky;
+  z-index: 6;
+  bottom: calc(84px + env(safe-area-inset-bottom));
+  display: inline-flex;
+  justify-self: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  margin-top: -46px;
+  padding: 8px 18px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--pen);
+  box-shadow: var(--hard-sm);
+  color: var(--on-pen);
+  font: 700 1rem / 1 var(--font-sans);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(16px);
+  cursor: pointer;
+  transition: opacity 200ms ease, transform 260ms var(--ease);
+}
+
+.jl-here[data-on] {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+@media (min-width: 1024px) {
+  .jl-here {
+    bottom: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jl-panel,
+  .jl-party,
+  .jl-won,
+  .jl-step[data-just],
+  .jl-step[data-state="current"]::before {
+    animation: none;
+  }
+
+  .jl-road-done,
+  .jl-ring [data-fill] {
+    transition: none;
+  }
+}
