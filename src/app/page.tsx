@@ -16,7 +16,7 @@ import { WelcomeRedirect } from "@/components/account/WelcomeRedirect";
 import { ForYou } from "@/components/ForYou";
 import { HomeDashboard } from "@/components/HomeDashboard";
 import { dailyThemes } from "@/data/daily";
-import { workPracticeFor } from "@/data/workPractice";
+import { hasWorkPractice } from "@/data/workPractice";
 import { writingPracticeFor } from "@/data/writingPractice";
 import { mediaFor } from "@/data/media";
 import { globeLangs, languageSummaries } from "@/lib/summaries";
@@ -76,7 +76,7 @@ export default function Home() {
         languages={languages.map((l) => ({
           slug: l.slug,
           name: l.name,
-          kerja: !!workPracticeFor(l.slug),
+          kerja: hasWorkPractice(l.slug),
           menulis: !!writingPracticeFor(l.slug),
           tonton: !!mediaFor(l.slug),
         }))}

@@ -89,7 +89,8 @@ export default function PrivacyPage() {
             <li>
               <strong>Latihan berbicara.</strong> Latihan yang mendengarkan ucapan Anda memakai fitur pengenalan suara
               bawaan browser. Mikrofon baru aktif setelah Anda menekan tombol dan memberi izin. Di beberapa browser,
-              misalnya Chrome, suara Anda diproses oleh server pembuat browser tersebut, bukan oleh Tutur.
+              misalnya Chrome, suara Anda diproses oleh server pembuat browser tersebut, bukan oleh Tutur. Rekaman
+              presentasi di latihan kerja hanya ada di halaman itu dan hilang begitu halamannya ditutup.
             </li>
             <li>
               <strong>Suara bawaan perangkat.</strong> Kata tanpa rekaman dibacakan oleh mesin suara perangkat Anda.

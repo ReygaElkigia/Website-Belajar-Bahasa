@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, History, PencilLine, Play, Square } from "lucide-react";
 import { XP } from "@/data/gamify";
 import { tuu } from "@/lib/companion";
-import { gainXp, getProgress, saveExamPart } from "@/lib/progress";
+import { gainXp } from "@/lib/progress";
 import { sfx } from "@/lib/sfx";
 import { usePlayList } from "@/lib/usePlayList";
 import { saveDraft, saveVersion, type Draft } from "@/lib/writings";
@@ -13,7 +13,7 @@ import { calm } from "@/components/lesson/lessonFx";
 import { bitsOf, isContent, sentencesOf, type WriteLang, type WriteTask } from "./text";
 
 /** Naskah yang kalimatnya bisa diketuk untuk didengar; kata yang juga ada di naskah lain ditandai. */
-function Script({ title, text, other, lang }: { title: string; text: string; other: Set<string>; lang: WriteLang }) {
+export function Script({ title, text, other, lang }: { title: string; text: string; other: Set<string>; lang: WriteLang }) {
   const list = useMemo(() => sentencesOf(text, lang.tts), [text, lang.tts]);
   const said = useMemo(() => list.map((s) => s.trim()), [list]);
   const player = usePlayList(said, lang.tts);
@@ -53,12 +53,13 @@ function Script({ title, text, other, lang }: { title: string; text: string; oth
   );
 }
 
-const keysOf = (text: string, tts: string) => new Set(bitsOf(text, tts).flatMap((b) => (b.key && isContent(b.key, tts) ? [b.key] : [])));
+export const keysOf = (text: string, tts: string) => new Set(bitsOf(text, tts).flatMap((b) => (b.key && isContent(b.key, tts) ? [b.key] : [])));
 const day = (t: number) => new Date(t).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
 
 interface Props {
   id: string;
-  exam: string;
+  /** Menyimpan nilai; true kalau tugas ini baru pertama kali dinilai. */
+  onScore: (score: number) => boolean;
   task: WriteTask;
   lang: WriteLang;
   draft: Draft;
@@ -69,7 +70,7 @@ interface Props {
 }
 
 /** Tahap 4: naskah sendiri di samping contoh, lalu daftar periksa. */
-export function CompareStage({ id, exam, task, lang, draft, onEdit, onAgain, next }: Props) {
+export function CompareStage({ id, onScore, task, lang, draft, onEdit, onAgain, next }: Props) {
   const text = draft.text ?? "";
   const [view, setView] = useState<"saya" | "contoh">("contoh");
   const [on, setOn] = useState<boolean[]>(() => task.checklist.map(() => false));
@@ -88,9 +89,8 @@ export function CompareStage({ id, exam, task, lang, draft, onEdit, onAgain, nex
 
   const save = () => {
     const score = Math.round((on.filter(Boolean).length / on.length) * 100);
-    const first = getProgress().exams[exam]?.[task.id] === undefined;
     const fresh = saveVersion(id, text, score);
-    saveExamPart(exam, task.id, score, lang.slug);
+    const first = onScore(score);
     // Menilai ulang naskah yang sama persis tidak menambah XP.
     if (fresh) gainXp(XP.selfCheck, "Penilaian diri", lang.slug);
     tuu({ type: "finish", source: "exam", score });
