@@ -2,15 +2,16 @@ import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { getLanguage, languages } from "@/data";
-import { workPracticeFor } from "@/data/workPractice";
-import { ExamParts } from "@/components/ExamParts";
-import { VoiceNotice } from "@/components/VoiceNotice";
+import { hasWorkPractice, workPracticeFor } from "@/data/workPractice";
+import { speakerNote } from "@/data/workHelp";
+import { isWritingSlug } from "@/data/writingSlugs";
+import { WorkLibrary } from "@/components/kerja/WorkLibrary";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return languages.filter((l) => workPracticeFor(l.slug)).map((l) => ({ slug: l.slug }));
+  return languages.filter((l) => hasWorkPractice(l.slug)).map((l) => ({ slug: l.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Bahasa ${l.name} untuk kerja`,
-    description: `Latihan email resmi, presentasi, menangani keluhan, wawancara kerja, dan negosiasi dalam bahasa ${l.name}, dengan contoh jawaban dan daftar periksa.`,
+    description: `Latihan percakapan kerja bahasa ${l.name}: menenangkan tamu yang marah, wawancara kerja, tawar harga, email resmi, dan presentasi satu menit.`,
   };
 }
 
@@ -31,29 +32,34 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
 
   return (
     <Themed slug={l.slug}>
-      <PageHero slug={l.slug} height={340} overlap={96}>
-        <div className="stack">
-          <nav className="crumbs" aria-label="Lokasi">
-            <Link href="/">Beranda</Link>
-            <span aria-hidden>/</span>
-            <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>
-            <span aria-hidden>/</span>
-            <span>Bahasa kerja</span>
-          </nav>
-          <h1>Bahasa {l.name} untuk kerja</h1>
-          <p className="lead">
-            Latihan B2–C1 untuk urusan kantor, mulai dari email resmi, presentasi satu menit, dan menanggapi keluhan sampai wawancara
-            kerja dan negosiasi harga. Kerjakan sendiri dulu, baru bandingkan dengan contoh jawaban dan nilai hasilmu pakai daftar periksa.
-          </p>
-          <VoiceNotice tts={l.tts} name={l.name} />
-        </div>
-      </PageHero>
-
-      <section className="section">
-        <div className="wrap">
-          <ExamParts exam={work} tts={l.tts} dir={l.dir} />
-        </div>
-      </section>
+      <WorkLibrary
+        lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }}
+        exam={work.id}
+        scenes={work.scenes}
+        talks={work.talks}
+        mails={work.mails}
+        tone={work.tone}
+        script={isWritingSlug(l.slug)}
+        note={speakerNote(l.slug)}
+        hero={
+          <PageHero slug={l.slug} height={340} overlap={96}>
+            <div className="stack">
+              <nav className="crumbs" aria-label="Lokasi">
+                <Link href="/">Beranda</Link>
+                <span aria-hidden>/</span>
+                <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>
+                <span aria-hidden>/</span>
+                <span>Bahasa kerja</span>
+              </nav>
+              <h1>Bahasa {l.name} untuk kerja</h1>
+              <p className="lead">
+                Latihan B2–C1 untuk urusan kantor. Tenangkan tamu yang marah, jalani wawancara, tawar harga, lalu tulis email dan
+                presentasi satu menit. Lawan bicaramu bereaksi terhadap tiap jawaban.
+              </p>
+            </div>
+          </PageHero>
+        }
+      />
 
       <section className="section">
         <div className="wrap">

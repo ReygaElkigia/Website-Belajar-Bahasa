@@ -5,7 +5,7 @@ import { BookA, BookOpenText, Briefcase, Brush, Clapperboard, Compass, MessageSq
 import { getLanguage, languages } from "@/data";
 import { mediaFor } from "@/data/media";
 import { writingPracticeFor } from "@/data/writingPractice";
-import { workPracticeFor } from "@/data/workPractice";
+import { hasWorkPractice } from "@/data/workPractice";
 import { hasWordlist } from "@/data/wordlists/meta";
 import { PageHero, Themed } from "@/components/anime/Themed";
 
@@ -62,7 +62,7 @@ export default async function LibraryPage({ params }: { params: Promise<{ slug: 
       title: "Keterampilan",
       items: [
         ...(writingPracticeFor(l.slug) ? [{ href: `${base}menulis/`, title: "Menulis", about: "Dari perkenalan diri sampai esai, dengan contoh jawaban.", icon: PenLine }] : []),
-        ...(workPracticeFor(l.slug) ? [{ href: `${base}kerja/`, title: "Bahasa kerja", about: "Email resmi, presentasi, wawancara, dan negosiasi.", icon: Briefcase }] : []),
+        ...(hasWorkPractice(l.slug) ? [{ href: `${base}kerja/`, title: "Bahasa kerja", about: "Email resmi, presentasi, wawancara, dan negosiasi.", icon: Briefcase }] : []),
         ...(mediaFor(l.slug) ? [{ href: `${base}tonton/`, title: "Tonton", about: "Adegan bersuara, ungkapan khas, dan klip asli.", icon: Clapperboard }] : []),
       ],
     },

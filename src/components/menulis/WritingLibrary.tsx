@@ -6,7 +6,7 @@ import { VoiceNotice } from "@/components/VoiceNotice";
 import { MorphText } from "@/components/fx/Morph";
 import { RoomLink, useRoom } from "@/components/fx/Room";
 import { Fill } from "@/components/progress/Fill";
-import { useProgress } from "@/lib/progress";
+import { getProgress, saveExamPart, useProgress } from "@/lib/progress";
 import { sfx } from "@/lib/sfx";
 import { saveDraft, useDrafts, type Draft } from "@/lib/writings";
 import { CompareStage } from "./WriteCompare";
@@ -134,7 +134,30 @@ function Room(props: Props) {
         <Shelf {...props} />
       </>
     );
-  return <TaskRoom key={task.id} lang={lang} exam={exam} task={task} next={tasks[tasks.indexOf(task) + 1]} script={script} titleRef={title} />;
+  const next = tasks[tasks.indexOf(task) + 1];
+  return (
+    <TaskRoom
+      key={task.id}
+      lang={lang}
+      task={task}
+      script={script}
+      titleRef={title}
+      param={PARAM}
+      back="Semua tugas"
+      onScore={(score) => {
+        const first = getProgress().exams[exam]?.[task.id] === undefined;
+        saveExamPart(exam, task.id, score, lang.slug);
+        return first;
+      }}
+      next={
+        next && (
+          <RoomLink param={PARAM} id={next.id} className="btn btn-primary">
+            Tugas berikutnya <ArrowRight size={16} aria-hidden />
+          </RoomLink>
+        )
+      }
+    />
+  );
 }
 
 const STAGES = [
@@ -147,14 +170,22 @@ type Stage = (typeof STAGES)[number]["id"];
 
 interface RoomProps {
   lang: WriteLang;
-  exam: string;
   task: WriteTask;
-  next?: WriteTask;
   script: boolean;
   titleRef: React.RefObject<HTMLHeadingElement | null>;
+  /** Parameter alamat dan tulisan tautan kembali ke daftarnya. */
+  param: string;
+  back: string;
+  /** Nama judul yang sama di daftarnya. */
+  morph?: string;
+  /** Menyimpan nilai daftar periksa; true kalau tugas ini baru pertama kali dinilai. */
+  onScore: (score: number) => boolean;
+  /** Tautan ke latihan berikutnya. */
+  next?: React.ReactNode;
 }
 
-function TaskRoom({ lang, exam, task, next, script, titleRef }: RoomProps) {
+/** Satu tugas menulis dari ide sampai dibandingkan. Dipakai juga oleh latihan bahasa kerja. */
+export function TaskRoom({ lang, task, script, titleRef, param, back, morph = `tulis-${task.id}`, onScore, next }: RoomProps) {
   const id = idOf(lang, task);
   const draft = useDrafts()[id] ?? {};
   const tabs = useRef<HTMLDivElement>(null);
@@ -189,8 +220,8 @@ function TaskRoom({ lang, exam, task, next, script, titleRef }: RoomProps) {
   const common = { id, task, lang, draft };
   return (
     <article className="wrap reading-wrap story gt mn">
-      <RoomLink param={PARAM} id={null} className="story-back">
-        <ArrowLeft size={18} aria-hidden /> Semua tugas
+      <RoomLink param={param} id={null} className="story-back">
+        <ArrowLeft size={18} aria-hidden /> {back}
       </RoomLink>
       <header className="wt-head">
         <span className="wt-icon mn-level" aria-hidden>
@@ -198,7 +229,7 @@ function TaskRoom({ lang, exam, task, next, script, titleRef }: RoomProps) {
         </span>
         <div>
           <h1 ref={titleRef} tabIndex={-1}>
-            <MorphText name={`tulis-${task.id}`}>{task.title}</MorphText>
+            <MorphText name={morph}>{task.title}</MorphText>
           </h1>
           <p className="small">
             {task.level} · sekitar {task.minutes} menit · minimal {task.min} {task.unit}
@@ -241,16 +272,10 @@ function TaskRoom({ lang, exam, task, next, script, titleRef }: RoomProps) {
         {stage === "banding" && (
           <CompareStage
             {...common}
-            exam={exam}
+            onScore={onScore}
             onEdit={() => open("rapikan")}
             onAgain={() => open("ide")}
-            next={
-              next && (
-                <RoomLink param={PARAM} id={next.id} className="btn btn-primary">
-                  Tugas berikutnya <ArrowRight size={16} aria-hidden />
-                </RoomLink>
-              )
-            }
+            next={next}
           />
         )}
       </div>

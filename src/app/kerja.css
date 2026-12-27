@@ -1,0 +1,713 @@
+/* Bahasa kerja: percakapan dengan lawan bicara yang bereaksi, presentasi, dan kuis nada bicara.
+   Memakai dasar dari bacaan.css (.shelf, .story), kosakata-hidup.css (.wt-*), menulis.css (.mn-*), kalimat-hidup.css (.ks-*), dan anime.css (.dlg-*). */
+
+.kr {
+  --kr-angry: #d43d5e;
+  --kr-calm: #e0a020;
+  --kr-happy: #1f8a56;
+}
+
+.kr p {
+  margin: 0;
+}
+
+.kr .btn-row {
+  margin: 0;
+}
+
+/* Email dan presentasi berdampingan di layar lebar. */
+.kr-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+}
+
+.kr-groups > :first-child {
+  grid-column: 1 / -1;
+}
+
+.kr-line {
+  font-size: 1.14rem;
+  font-weight: 700;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.kr-line[dir="rtl"] {
+  text-align: right;
+}
+
+.kr-arti {
+  color: var(--ink-2);
+}
+
+/* ---------- Lawan bicara ---------- */
+
+.kr-face {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.kr-face path {
+  transition: d 260ms var(--ease);
+}
+
+.kr-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: kr-blink 4.6s infinite;
+}
+
+@keyframes kr-blink {
+  0%,
+  94%,
+  100% {
+    transform: none;
+  }
+  97% {
+    transform: scaleY(0.1);
+  }
+}
+
+.kr-mouth {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: kr-talk 260ms ease-in-out infinite alternate;
+}
+
+@keyframes kr-talk {
+  from {
+    transform: scaleY(0.3);
+  }
+}
+
+.kr-ways button {
+  gap: 6px;
+}
+
+.kr-intro {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: end;
+  gap: 22px;
+  padding: 22px 22px 0;
+  overflow: hidden;
+  border: 2px solid var(--stroke);
+  border-radius: 22px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+}
+
+.kr-intro > div {
+  display: grid;
+  justify-items: start;
+  align-self: center;
+  gap: 10px;
+  padding-bottom: 22px;
+}
+
+.kr-setting {
+  font: 700 1.2rem / 1.4 var(--font-display);
+}
+
+.kr-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  outline: none;
+}
+
+.kr-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.kr-count {
+  padding: 4px 12px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet);
+  font-weight: 800;
+}
+
+.kr-mood {
+  display: grid;
+  flex: 1 1 160px;
+  grid-template-columns: auto minmax(60px, 1fr);
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.kr-mood > span {
+  min-width: 6.4em;
+}
+
+.kr-mood i {
+  height: 14px;
+  overflow: hidden;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet);
+}
+
+.kr-mood b {
+  display: block;
+  height: 100%;
+  background: var(--kr-angry);
+  transition: width 600ms var(--ease), background 400ms ease;
+}
+
+.kr-mood[data-level="1"] b {
+  background: var(--kr-calm);
+}
+
+.kr-mood[data-level="2"] b {
+  background: var(--kr-happy);
+}
+
+.kr-quiet {
+  min-height: 36px;
+}
+
+.kr-them {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  align-items: end;
+  gap: 18px;
+  border-bottom: 2px solid var(--stroke);
+  animation: mn-in 260ms var(--ease);
+}
+
+.kr-bubble {
+  position: relative;
+  display: grid;
+  align-self: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 20px;
+  background: var(--sheet);
+}
+
+/* Ekor gelembung ke arah wajahnya */
+.kr-bubble::before {
+  position: absolute;
+  top: calc(50% - 8px);
+  left: -9px;
+  width: 14px;
+  height: 14px;
+  border-bottom: 2px solid var(--stroke);
+  border-left: 2px solid var(--stroke);
+  background: var(--sheet);
+  content: "";
+  transform: rotate(45deg);
+}
+
+.kr-bubble > .dlg-who {
+  padding: 0;
+}
+
+.kr-bubble > .btn {
+  justify-self: start;
+}
+
+.kr-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kr-goal {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #ffe9a8;
+  color: #4a3500;
+  font-weight: 700;
+}
+
+.kr-goal svg {
+  margin-top: 2px;
+}
+
+.kr-answer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.kr-options {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kr-options .cg-option {
+  justify-content: space-between;
+  width: 100%;
+  font-size: 1.06rem;
+  line-height: 1.5;
+}
+
+.kr-options .cg-option > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.kr-options .cg-option > span[dir="rtl"] {
+  text-align: right;
+}
+
+.kr-options svg {
+  flex: none;
+}
+
+.kr-why {
+  display: grid;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #ffe3e9;
+  color: #6b1024;
+  scroll-margin-bottom: 100px;
+  animation: mn-in 240ms var(--ease);
+}
+
+p.kr-why {
+  display: block;
+}
+
+.kr-options .kr-why {
+  margin-top: -2px;
+  padding: 10px 14px 12px;
+  border-radius: 0 0 14px 14px;
+  font-size: 15px;
+}
+
+.kr-options li:has(.kr-why) .cg-option {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.kr-gloss {
+  font-size: 1.06rem;
+}
+
+.kr-heard {
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: var(--sheet-2);
+}
+
+.kr-model {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 2px solid var(--pen);
+  border-radius: 16px;
+  background: var(--sheet);
+}
+
+.kr-rate {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.kr-done {
+  display: grid;
+  gap: 14px;
+}
+
+.kr-done .dlg-line {
+  max-width: min(94%, 560px);
+  animation: mn-in 280ms var(--ease);
+}
+
+.kr-done .btn-row {
+  justify-content: flex-end;
+}
+
+.kr-done .btn,
+.kr-rate .btn {
+  scroll-margin-bottom: 110px;
+}
+
+.kr-end {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  outline: none;
+}
+
+.kr-end-top {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  align-items: end;
+  gap: 18px;
+  padding: 18px 18px 0;
+  border: 2px solid var(--stroke);
+  border-radius: 22px;
+  background: var(--pen-wash);
+}
+
+.kr-end-top > div {
+  display: grid;
+  align-self: center;
+  gap: 10px;
+  padding-bottom: 18px;
+}
+
+.kr-end-top h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+.kr-end-top p {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.kr-end .dlg-chat {
+  margin-top: 14px;
+}
+
+.kr-long {
+  margin-top: 10px;
+  font-size: 1.06rem;
+  line-height: 1.8;
+}
+
+/* ---------- Presentasi ---------- */
+
+.kr-points {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: poin;
+}
+
+.kr-points:not(.kr-cards) > li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 16px;
+  background: var(--sheet);
+  counter-increment: poin;
+}
+
+.kr-points:not(.kr-cards) > li::before,
+.kr-tick {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--pen);
+  color: var(--on-pen);
+  font-weight: 800;
+}
+
+.kr-points:not(.kr-cards) > li::before {
+  content: counter(poin);
+}
+
+.kr-points strong {
+  display: block;
+}
+
+.kr-points .kr-line {
+  display: block;
+  font-weight: 600;
+}
+
+.kr-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.kr-point {
+  min-height: 50px;
+  padding: 10px 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--sheet);
+  box-shadow: 0 3px 0 var(--stroke);
+  color: var(--ink);
+  font: 700 1rem / 1.3 var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 160ms var(--ease);
+}
+
+.kr-point:hover {
+  transform: translateY(-2px);
+}
+
+.kr-point[data-shake] {
+  border-color: var(--margin);
+  animation: cg-shake 0.4s;
+}
+
+.kr-clock {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px 18px;
+  padding: 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 20px;
+  background: var(--sheet);
+}
+
+.kr-clock:not([data-on]) {
+  grid-template-columns: 84px minmax(0, 1fr);
+}
+
+.kr-clock:not([data-on]) .btn-row {
+  grid-column: 1 / -1;
+}
+
+.kr-clock[data-on] {
+  position: sticky;
+  z-index: 5;
+  top: 128px;
+  box-shadow: var(--hard-sm);
+}
+
+.kr-clock svg {
+  width: 84px;
+  transform: rotate(-90deg);
+}
+
+.kr-clock .btn svg {
+  width: 16px;
+  transform: none;
+}
+
+.kr-clock circle {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 5;
+}
+
+.kr-clock circle + circle {
+  stroke: var(--pen);
+  stroke-dasharray: 100;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 300ms linear;
+}
+
+.kr-clock > div:not(.btn-row) {
+  display: grid;
+}
+
+.kr-clock strong {
+  font: 800 1.9rem / 1.1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.kr-cards button {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid var(--rule);
+  border-radius: 16px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.kr-cards button:disabled {
+  cursor: default;
+}
+
+.kr-cards li[data-now] button {
+  border-color: var(--pen);
+  box-shadow: 0 0 0 4px var(--pen-wash);
+}
+
+.kr-cards .kr-tick {
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+}
+
+.kr-cards li[data-said] .kr-tick {
+  background: var(--kr-happy);
+  color: #fff;
+}
+
+.kr-cards li[data-said] button {
+  border-color: var(--kr-happy);
+}
+
+.kr-tape {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+}
+
+.kr-tape h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.kr-tape audio {
+  width: 100%;
+}
+
+/* ---------- Cocok di kantor? ---------- */
+
+.kr-card {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  min-height: 220px;
+  padding: 24px 20px;
+  border: 2px solid var(--stroke);
+  border-radius: 22px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+  text-align: center;
+  animation: mn-in 240ms var(--ease);
+}
+
+.kr-card[data-state="right"] {
+  background: #dcf7e8;
+  color: #10432b;
+}
+
+.kr-card[data-state="wrong"] {
+  background: #ffe3e9;
+  color: #6b1024;
+}
+
+.kr-say {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.kr-judge {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.kr-judge .cg-option {
+  justify-content: center;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .kr-groups {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .kr-intro {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 14px;
+    padding: 16px 14px 0;
+  }
+
+  .kr-intro > div {
+    padding-bottom: 16px;
+  }
+
+  .kr-setting {
+    font-size: 1.08rem;
+  }
+
+  .kr-them,
+  .kr-end-top {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .kr-bubble {
+    padding: 10px 12px;
+  }
+
+  .kr-stage {
+    gap: 12px;
+  }
+
+  .kr-clock[data-on] {
+    grid-template-columns: 56px minmax(0, 1fr) auto;
+    padding: 10px 12px;
+  }
+
+  .kr-clock[data-on] > svg {
+    width: 56px;
+  }
+
+  .kr-clock[data-on] strong {
+    font-size: 1.4rem;
+  }
+
+  .kr-judge .cg-option {
+    padding-inline: 8px;
+  }
+
+  .kr .ks-tile {
+    padding: 7px 12px;
+    font-size: 1.02rem;
+  }
+
+  .kr .ks-bank,
+  .kr .ks-row {
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kr-eyes,
+  .kr-mouth {
+    animation: none;
+  }
+}
+
+.kr-speech {
+  scroll-margin-top: 140px;
+}
+
+@media (max-width: 720px) {
+  .kr-speech {
+    scroll-margin-top: 78px;
+  }
+
+  .kr-clock[data-on] {
+    top: 70px;
+  }
+}
