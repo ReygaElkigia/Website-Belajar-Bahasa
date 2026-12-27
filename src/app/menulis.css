@@ -1,0 +1,516 @@
+/* Latihan menulis: ide, tulis per langkah, rapikan, bandingkan.
+   Memakai dasar dari bacaan.css (.shelf, .story), kosakata-hidup.css (.wt-*), dan latihan-hidup.css (.cg-quick). */
+
+.mn-level {
+  font: 800 1rem/1 var(--font-display);
+}
+
+.mn-peek {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--ink-2);
+}
+
+.mn-meta b {
+  color: var(--pen-strong);
+}
+
+.mn-task {
+  margin: 0;
+  padding: 14px 16px;
+  border-left: 6px solid var(--pen);
+  border-radius: 4px 16px 16px 4px;
+  background: var(--sheet);
+  font-size: 1.06rem;
+}
+
+.mn-tabs {
+  grid-template-columns: repeat(4, auto);
+}
+
+.mn-tabs button {
+  padding-inline: 8px;
+}
+
+.mn-enter {
+  animation: mn-in 280ms var(--ease);
+}
+
+@keyframes mn-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.mn-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+
+.mn-stage p {
+  margin: 0;
+}
+
+.mn-stage .btn-row {
+  margin: 0;
+}
+
+/* ---------- Ide ---------- */
+
+.mn-ideas {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: ide;
+}
+
+.mn-ideas li {
+  display: grid;
+  gap: 8px 14px;
+  padding: 14px;
+  border: 2px solid var(--rule);
+  border-radius: 16px;
+  background: var(--sheet);
+  counter-increment: ide;
+  transition: border-color 200ms ease;
+}
+
+.mn-ideas li[data-full],
+.mn-ideas li:focus-within {
+  border-color: var(--pen);
+}
+
+.mn-ideas label {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  column-gap: 12px;
+}
+
+.mn-ideas label::before {
+  display: grid;
+  grid-row: 1 / 3;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--pen-wash);
+  color: var(--pen-strong);
+  font-weight: 800;
+  content: counter(ide);
+}
+
+.mn-ideas li[data-full] label::before {
+  background: var(--pen);
+  color: var(--on-pen);
+}
+
+.mn-ideas label .small {
+  grid-column: 2;
+}
+
+/* ---------- Tulis per langkah ---------- */
+
+.mn-dots {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mn-dots li {
+  flex: 1;
+  max-width: 64px;
+}
+
+.mn-dots button {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 44px;
+  border: 2px solid var(--rule-strong);
+  border-radius: 14px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: 800 16px/1 var(--font-sans);
+  cursor: pointer;
+  transition: transform 180ms var(--ease), background 200ms ease;
+}
+
+.mn-dots button:hover {
+  transform: translateY(-2px);
+}
+
+.mn-dots button[data-full] {
+  border-color: #1f8a56;
+  background: #1f8a56;
+  color: #fff;
+}
+
+.mn-dots button[aria-current] {
+  border-color: var(--stroke);
+  box-shadow: 0 0 0 3px var(--pen);
+}
+
+.mn-step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  padding: 18px;
+  border: 2px solid var(--stroke);
+  border-radius: 20px;
+  background: var(--sheet);
+  box-shadow: var(--hard-sm);
+  animation: mn-in 240ms var(--ease);
+}
+
+.mn-step h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  outline: none;
+}
+
+.mn-idea {
+  display: flex;
+  gap: 8px;
+  justify-self: start;
+  padding: 8px 14px;
+  border-radius: 14px;
+  background: #ffe9a8;
+  color: #4a3500;
+  overflow-wrap: anywhere;
+}
+
+.mn-idea svg {
+  flex: none;
+  margin-top: 3px;
+}
+
+.mn-phrases {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mn-phrase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  border: 2px solid var(--rule);
+  border-radius: 16px;
+  background: var(--pen-wash);
+  transition: border-color 180ms ease;
+}
+
+.mn-phrase:hover,
+.mn-phrase:focus-within {
+  border-color: var(--pen);
+}
+
+.mn-phrase .speak {
+  margin-right: 8px;
+}
+
+.mn-put {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  height: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mn-put > svg {
+  margin-top: 4px;
+  color: var(--pen-strong);
+  transition: transform 220ms var(--ease);
+}
+
+.mn-put:hover > svg {
+  transform: rotate(90deg) scale(1.15);
+}
+
+.mn-put > span,
+.mn-put > span > span:not(.sr-only) {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.mn-target {
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.mn-target[dir="rtl"] {
+  text-align: right;
+}
+
+.mn-put .term-note {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.mn-box {
+  scroll-margin: 150px 0 110px;
+}
+
+.mn-under {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.mn-under:empty {
+  display: none;
+}
+
+.mn-under .btn[aria-pressed="true"] {
+  background: var(--pen-wash);
+  font-variant-numeric: tabular-nums;
+}
+
+.mn-keys {
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mn-keys button {
+  min-width: 42px;
+  height: 42px;
+  border: 2px solid var(--rule-strong);
+  border-radius: 10px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: 700 18px/1 var(--font-sans);
+  cursor: pointer;
+}
+
+.mn-keys button:hover {
+  border-color: var(--pen);
+}
+
+.mn-keys button:active {
+  transform: translateY(2px);
+}
+
+.mn-count {
+  display: grid;
+  gap: 6px;
+}
+
+/* ---------- Rapikan ---------- */
+
+.mn-checks {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--sheet);
+  list-style: none;
+}
+
+.mn-checks li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  overflow-wrap: anywhere;
+}
+
+.mn-checks svg {
+  flex: none;
+  margin-top: 4px;
+  color: var(--warn);
+}
+
+.mn-checks li[data-ok] svg {
+  color: var(--ok);
+}
+
+.mn-sync {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+/* ---------- Bandingkan ---------- */
+
+.mn mark {
+  padding: 0 2px;
+  border-radius: 4px;
+  background: #ffe28a;
+  color: #2b2200;
+}
+
+.mn-pair-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  container-type: inline-size;
+}
+
+.mn-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+/* Sempit: satu naskah bergantian. Lebar: keduanya berdampingan. */
+@container (max-width: 539.98px) {
+  .mn-pair[data-view="saya"] > :last-child,
+  .mn-pair[data-view="contoh"] > :first-child {
+    display: none;
+  }
+}
+
+@container (min-width: 540px) {
+  .mn-view {
+    display: none;
+  }
+
+  .mn-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.mn-script {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding: 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--sheet);
+}
+
+.mn-script header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mn-script h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.mn-script p {
+  font-size: 1.06rem;
+  line-height: 1.85;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.mn-sent {
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 180ms ease;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.mn-sent:hover,
+.mn-sent[data-on] {
+  background: var(--pen-wash);
+}
+
+.mn-sent[data-on] {
+  box-shadow: 0 0 0 3px var(--pen-wash);
+}
+
+.mn-more {
+  padding: 12px 16px;
+  border: 2px solid var(--rule);
+  border-radius: 14px;
+  background: var(--sheet);
+}
+
+.mn-more summary {
+  min-height: 24px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mn-more summary svg {
+  vertical-align: -3px;
+}
+
+.mn-more[open] summary {
+  margin-bottom: 10px;
+}
+
+.mn-more ul {
+  margin: 0 0 8px;
+  padding-left: 20px;
+}
+
+.mn-more p {
+  margin: 0;
+}
+
+.mn-list {
+  display: grid;
+  gap: 14px;
+}
+
+.mn-list h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.mn-result {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 2px solid var(--stroke);
+  border-radius: 20px;
+  background: var(--pen-wash);
+  scroll-margin-bottom: 110px;
+}
+
+.mn-result .btn-row {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 420px) {
+  .mn-tabs button {
+    gap: 4px;
+    padding-inline: 4px;
+    font-size: 13.5px;
+  }
+
+  .mn-tabs svg {
+    display: none;
+  }
+
+  .mn-step {
+    padding: 14px;
+  }
+}

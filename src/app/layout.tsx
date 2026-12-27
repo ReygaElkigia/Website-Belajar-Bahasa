@@ -30,6 +30,7 @@ import "./kosakata-hidup.css";
 import "./kalimat-hidup.css";
 import "./kanji-hidup.css";
 import "./buku-hidup.css";
+import "./menulis.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";
