@@ -447,11 +447,6 @@ body:has(.foryou) .home-extra {
   .path-section.section {
     padding-top: 20px;
   }
-
-  /* "Kenali huruf dulu" sudah ada di kartu atas; pita yang sama di jalur tidak diulang. */
-  body:has(.path-start a[href$="/huruf/"]) .path-banner-intro {
-    display: none;
-  }
 }
 
 /* Layar lebar: peringatan suara selalu lengkap, tombol Detail tidak perlu. */
