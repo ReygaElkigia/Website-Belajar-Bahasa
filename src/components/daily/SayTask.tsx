@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Blocks, Check, ChevronRight, Eye, Mic, SkipForward, Snail, Volume2, X } from "lucide-react";
 import type { TuuMood } from "@/components/companion/TuuSprite";
-import { burst, buzz, calm, useTileFlight } from "@/components/lesson/lessonFx";
+import { burst, buzz, calm } from "@/components/lesson/lessonFx";
 import { Baca } from "@/components/Term";
 import type { DailyPhrase } from "@/data/daily";
 import { DAILY_TRIES, type DailyResult } from "@/lib/daily";
@@ -12,7 +12,8 @@ import { sfx } from "@/lib/sfx";
 import { speak, stopSpeaking } from "@/lib/speech";
 import { useMic } from "@/lib/useMic";
 import type { DailyLangProps } from "./PhraseRow";
-import { PASS_SCORE, bestOf, heardPieces, noSpaces, pieces, wordKey } from "./pieces";
+import { PASS_SCORE, bestOf, heardPieces, noSpaces, pieces, scrap, wordKey } from "./pieces";
+import { TileBuild } from "./TileBuild";
 
 export interface Scene {
   mood: TuuMood;
@@ -316,9 +317,6 @@ function Meter({ value }: { value: number }) {
   );
 }
 
-/** Potongan yang bukan kata utuh, mis. "てい" dari ています; tidak layak jadi pengecoh. */
-const scrap = (w: string, tts: string) => noSpaces(tts) && (Array.from(w).length < 2 || /^[ぁ-ゖ]{1,2}$/.test(w));
-
 /** Mode tanpa bicara: susun ubin kata sesuai kalimat yang didengar. */
 function Tiles({ phrase, pool, lang, left, tries, onCheck }: { phrase: DailyPhrase; pool: DailyPhrase[]; lang: DailyLangProps; left: number; tries: Try[]; onCheck: (ok: boolean, text: string) => void }) {
   const { tts, dir } = lang;
@@ -335,57 +333,9 @@ function Tiles({ phrase, pool, lang, left, tries, onCheck }: { phrase: DailyPhra
     }
     return { answer, tiles: shuffle([...answer, ...extra]) };
   });
-  const [chosen, setChosen] = useState<string[]>([]);
-  const box = useRef<HTMLDivElement>(null);
-  const snap = useTileFlight(box, chosen);
-  const tap = (k: string) => {
-    sfx.tap();
-    snap();
-    setChosen((c) => (c.includes(k) ? c.filter((x) => x !== k) : [...c, k]));
-  };
-  const check = () => {
-    const words = chosen.map((k) => tiles[Number(k)]);
-    const right = words.map((w, i) => !!answer[i] && wordKey(w) === wordKey(answer[i]));
-    const ok = words.length === answer.length && right.every(Boolean);
-    // Yang letaknya benar dari depan tetap; sisanya kembali ke bawah.
-    const keep = right.indexOf(false) < 0 ? words.length : right.indexOf(false);
-    if (!ok) {
-      snap();
-      setChosen(chosen.slice(0, keep));
-    }
-    onCheck(ok, words.join(noSpaces(tts) ? "" : " "));
-  };
   return (
-    <div className="dl-tiles" ref={box}>
-      <div className="dl-line" dir={dir} lang={tts} aria-label="Susunanmu">
-        {chosen.map((k) => (
-          <button key={k} type="button" className="ex-tile" data-tile={k} onClick={() => tap(k)}>
-            {tiles[Number(k)]}
-          </button>
-        ))}
-        {!chosen.length && (
-          <span className="dl-line-hint" lang="id" dir="ltr">
-            Ketuk kata di bawah secara berurutan
-          </span>
-        )}
-      </div>
-      <div className="dl-bank" dir={dir} lang={tts}>
-        {tiles.map((t, i) => {
-          const k = String(i);
-          const used = chosen.includes(k);
-          return (
-            <button key={k} type="button" className="ex-tile" data-tile={k} data-used={used || undefined} disabled={used} onClick={() => tap(k)}>
-              {t}
-            </button>
-          );
-        })}
-      </div>
-      <div className="dl-check">
-        <Chances tries={tries} />
-        <button type="button" className="btn btn-primary" disabled={!chosen.length || !left} onClick={check}>
-          Periksa
-        </button>
-      </div>
-    </div>
+    <TileBuild answer={answer} tiles={tiles} tts={tts} dir={dir} locked={!left} onCheck={onCheck}>
+      <Chances tries={tries} />
+    </TileBuild>
   );
 }

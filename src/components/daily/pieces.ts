@@ -19,6 +19,9 @@ export const wordKey = (s: string) => plain(s).replace(/\s/g, "");
 
 type Seg = { segment(s: string): Iterable<{ segment: string; isWordLike?: boolean }> };
 
+/** Potongan yang bukan kata utuh, mis. "てい" dari ています; tidak layak jadi pengecoh. */
+export const scrap = (w: string, tts: string) => noSpaces(tts) && (Array.from(w).length < 2 || /^[ぁ-ゖ]{1,2}$/.test(w));
+
 /** Potong kalimat menjadi kata; tanda baca ikut kata sebelumnya. */
 export function pieces(sentence: string, tts: string): Piece[] {
   const text = mainForm(sentence);
