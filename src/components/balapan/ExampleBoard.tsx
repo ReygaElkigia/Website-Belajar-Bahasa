@@ -1,17 +1,16 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Crown, Info, Pencil, Trophy } from "lucide-react";
-import Link from "@/components/Link";
+import { Crown, Pencil, Trophy } from "lucide-react";
 import { Flag } from "@/components/Flag";
 import { useProgress } from "@/lib/progress";
 import { useAccount } from "@/lib/account";
 import { useCurrentLang } from "@/lib/currentLang";
 import { langName } from "@/data/langNames";
-import { DEMO_BOARD, NICK_MAX, buildBoard, daysLeft, setNick, useNick, useNow, weekXp, type BoardPeriod, type BoardRow } from "@/lib/leaderboard";
+import { NICK_MAX, buildBoard, setNick, useNick, useNow, weekXp, type BoardPeriod, type BoardRow } from "@/lib/leaderboard";
 
-/** Papan peringkat untuk satu periode, termasuk baris kamu. */
-export function useBoard(period: BoardPeriod) {
+/** Papan contoh untuk satu periode, termasuk baris kamu. */
+function useBoard(period: BoardPeriod) {
   const p = useProgress();
   const acct = useAccount();
   const lang = useCurrentLang();
@@ -20,7 +19,7 @@ export function useBoard(period: BoardPeriod) {
   const name = nick || (acct.account && acct.account.kind !== "guest" ? acct.account.name : "") || "Kamu";
   const xp = period === "minggu" ? (now ? weekXp(p, now) : 0) : p.xp;
   const rows = useMemo(() => (now ? buildBoard(period, now, { name, lang: lang ?? "inggris", xp }) : []), [period, now, name, lang, xp]);
-  return { rows, now, me: rows.find((r) => r.me), lang };
+  return { rows, now, me: rows.find((r) => r.me) };
 }
 
 const HUES = [8, 28, 45, 95, 150, 175, 200, 225, 260, 290, 320, 340];
@@ -37,32 +36,21 @@ function Avatar({ row, size = 40 }: { row: BoardRow; size?: number }) {
 const fmt = (n: number) => n.toLocaleString("id-ID");
 const label = (r: BoardRow) => (r.me && r.name !== "Kamu" ? `${r.name} (kamu)` : r.name);
 
-export function Leaderboard() {
+/** Papan antar-pemain. Pemain lainnya masih contoh sampai Tutur punya server (lihat lib/leaderboard.ts). */
+export function ExampleBoard() {
   const [period, setPeriod] = useState<BoardPeriod>("minggu");
-  const { rows, now, me, lang } = useBoard(period);
+  const { rows, now, me } = useBoard(period);
   const [editing, setEditing] = useState(false);
   const nick = useNick();
   const [draft, setDraft] = useState("");
 
-  if (!now || !me) return <div className="panel lb-loading" aria-busy="true" />;
+  if (!now || !me) return null;
 
-  const ahead = me.rank > 1 ? rows[me.rank - 2] : null;
   const top = rows.slice(0, 3);
   const podium = [top[1], top[0], top[2]].filter(Boolean);
-  const learn = lang ? `/bahasa/${lang}/jalur/` : "/#bahasa";
 
   return (
     <div className="lb stack">
-      {DEMO_BOARD && (
-        <p className="lb-demo small" role="note">
-          <Info size={18} aria-hidden />
-          <span>
-            <strong>Mode demo.</strong> Pemain lain di papan ini masih contoh, belum pengguna sungguhan. XP-mu asli dari perangkat ini.
-            Papan peringkat sungguhan menyusul setelah Tutur punya server.
-          </span>
-        </p>
-      )}
-
       <div className="seg lb-seg" role="radiogroup" aria-label="Periode peringkat">
         {(["minggu", "semua"] as BoardPeriod[]).map((x) => (
           <button key={x} type="button" role="radio" aria-checked={period === x} onClick={() => setPeriod(x)}>
@@ -70,28 +58,6 @@ export function Leaderboard() {
           </button>
         ))}
       </div>
-
-      <section className="panel lb-me" aria-label="Posisimu">
-        <span className="lb-me-rank">
-          <small>Peringkat</small>#{me.rank}
-        </span>
-        <div className="lb-me-text">
-          <p>
-            <strong>{fmt(me.xp)} XP</strong> {period === "minggu" ? "minggu ini" : "total"}, dari {rows.length} pemain.
-          </p>
-          <p className="small muted">
-            {ahead
-              ? `${fmt(ahead.xp - me.xp + 1)} XP lagi untuk menyalip ${ahead.name}${ahead.name.endsWith(".") ? "" : "."}`
-              : period === "minggu"
-                ? "Kamu memimpin minggu ini. Pertahankan!"
-                : "Kamu di puncak. Luar biasa!"}
-            {period === "minggu" && ` Peringkat mingguan diulang tiap Senin, ${daysLeft(now)} hari lagi.`}
-          </p>
-        </div>
-        <Link className="btn btn-primary" href={learn}>
-          Tambah XP
-        </Link>
-      </section>
 
       <ol className="lb-podium" aria-label="Tiga teratas">
         {podium.map((r) => (
@@ -166,22 +132,5 @@ export function Leaderboard() {
         )}
       </section>
     </div>
-  );
-}
-
-/** Ringkasan kecil untuk kolom kanan dan halaman Progres. */
-export function LeaderboardMini() {
-  const { me, rows } = useBoard("minggu");
-  if (!me) return null;
-  return (
-    <Link href="/peringkat/" className="lb-mini">
-      <Trophy size={22} aria-hidden />
-      <span>
-        <strong>Peringkat #{me.rank}</strong>
-        <span className="tiny muted">
-          {fmt(me.xp)} XP minggu ini · {rows.length} pemain
-        </span>
-      </span>
-    </Link>
   );
 }

@@ -18,7 +18,7 @@ import { TuuSettingsPanel } from "./companion/TuuSettingsPanel";
 import { Flag } from "@/components/Flag";
 import { workExamId, writingExamId } from "@/data/progressMeta";
 import { useCurrentLang } from "@/lib/currentLang";
-import { LeaderboardMini } from "./Leaderboard";
+import { RaceMini } from "@/components/balapan/RaceMini";
 
 export interface LangLite {
   slug: string;
@@ -243,7 +243,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
       </section>
 
       <section className="panel">
-        <LeaderboardMini />
+        <RaceMini />
       </section>
 
       {/* Pengaturan jarang diubah: satu bagian terlipat. */}

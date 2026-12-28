@@ -1,0 +1,450 @@
+/* Balapan mingguan: halaman /peringkat/ dan panel kecilnya di kolom kanan.
+   Kartunya memakai .dl-panel dari harian-hidup.css. */
+
+.bl-hub {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.bl-loading {
+  min-height: 420px;
+}
+
+/* ---------- Keadaan balapan ---------- */
+
+.bl-head {
+  justify-items: center;
+  padding: 24px 18px;
+  background: #d7ecff;
+  color: #10284a;
+  text-align: center;
+  box-shadow: var(--hard);
+}
+
+.bl-head[data-win] {
+  background: #ffe9a8;
+  color: #3d2c00;
+}
+
+.dl-panel.bl-head h2 {
+  max-width: 20ch;
+  font-size: clamp(1.7rem, 7.5vw, 2.4rem);
+  line-height: 1.15;
+}
+
+.bl-kicker {
+  font-weight: 700;
+}
+
+.bl-goals {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bl-goals li {
+  display: flex;
+  flex: 0 1 260px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 2px solid var(--stroke);
+  border-radius: 18px;
+  background: #fff;
+  color: #1b1f3b;
+  font-weight: 700;
+  text-align: start;
+}
+
+.bl-goals li i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border: 2px solid var(--stroke);
+  border-radius: 50%;
+  background: #eef1f8;
+}
+
+.bl-goals li[data-done] i {
+  background: #1f8a56;
+  color: #fff;
+}
+
+.bl-goals li[data-new] i {
+  animation: dl-stamp 460ms var(--ease) 300ms backwards;
+}
+
+.bl-goals small {
+  display: block;
+  color: #4b5270;
+  font-size: 0.92rem;
+  font-weight: 400;
+}
+
+.bl-head .btn {
+  justify-content: center;
+  min-width: min(100%, 260px);
+}
+
+/* ---------- Lintasan ---------- */
+
+.bl-race {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.bl-lanes {
+  display: grid;
+  gap: 14px;
+}
+
+/* Paragraf biasa dibatasi lebarnya; yang ini harus rata dengan lintasannya. */
+.bl-race p {
+  max-width: none;
+}
+
+.bl-lane p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.bl-lane p span {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --at: 0 di garis mulai, 1 di ujung kanan. Pelari selebar --w tetap di dalam lintasan. */
+.bl-road {
+  --w: 48px;
+  position: relative;
+  height: 52px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: repeating-linear-gradient(90deg, transparent 0 14px, var(--rule-strong) 14px 28px) 0 50% / 100% 2px no-repeat, var(--sheet-2);
+}
+
+.bl-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(var(--w) + (100% - var(--w)) * var(--at));
+  border-radius: inherit;
+  background: #c3cbe0;
+  transition: width 560ms var(--ease);
+}
+
+.bl-lane[data-me] .bl-fill {
+  background: var(--pen);
+}
+
+.bl-runner {
+  position: absolute;
+  top: 0;
+  left: calc((100% - var(--w)) * var(--at));
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--w);
+  height: 48px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: inset 0 0 0 2px var(--stroke);
+  color: #1b1f3b;
+  transition: left 560ms var(--ease);
+}
+
+.bl-finish {
+  position: absolute;
+  top: 50%;
+  left: calc((100% - var(--w)) * var(--at) + var(--w) / 2);
+  color: #b3541e;
+  line-height: 0;
+  transform: translate(-3px, -50%);
+}
+
+.bl-gap {
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: var(--sheet-2);
+  line-height: 1.45;
+}
+
+/* Tujuh hari: batang minggu ini dan lawannya, sekaligus pemilih hari. */
+.bl-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.bl-days button {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 8px 2px 6px;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bl-days button:hover:not(:disabled) {
+  background: var(--pen-wash);
+}
+
+.bl-days button[aria-pressed="true"] {
+  border-color: var(--stroke);
+  background: var(--pen-wash);
+}
+
+.bl-days button:disabled {
+  color: var(--ink-2);
+  font-weight: 400;
+  cursor: default;
+}
+
+.bl-bars {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  height: 72px;
+  border-bottom: 2px solid var(--rule-strong);
+}
+
+.bl-bars i {
+  width: min(38%, 14px);
+  min-height: 0;
+  border-radius: 4px 4px 0 0;
+  background: #a9b3cd;
+  transition: height 500ms var(--ease);
+}
+
+.bl-bars i[data-me],
+.bl-key i[data-me] {
+  background: var(--pen);
+}
+
+.bl-under {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bl-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.bl-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bl-key i {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: #a9b3cd;
+}
+
+/* ---------- Podium ---------- */
+
+.bl-podium {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  align-items: end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bl-podium li > * {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: center;
+}
+
+.bl-podium button {
+  cursor: pointer;
+}
+
+.bl-podium strong {
+  font-size: 0.98rem;
+  line-height: 1.25;
+}
+
+.bl-podium li > * > span:not(.sr-only) {
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.bl-podium b {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 70px;
+  margin-top: 8px;
+  border: 2px solid var(--stroke);
+  border-radius: 16px 16px 6px 6px;
+  background: #f6cfae;
+  color: #1b1f3b;
+  font: 700 1.6rem / 1 var(--font-display);
+  transform-origin: 50% 100%;
+  animation: bl-grow 480ms var(--ease) calc(var(--i) * 130ms) backwards;
+}
+
+.bl-podium li[data-place="1"] b {
+  height: 124px;
+  background: #ffd45c;
+}
+
+.bl-podium li[data-place="2"] b {
+  height: 96px;
+  background: #dfe4ef;
+}
+
+.bl-podium li[data-empty] b {
+  border-style: dashed;
+  border-color: var(--rule-strong);
+  background: none;
+  color: var(--ink-2);
+}
+
+.bl-podium button:hover b {
+  filter: brightness(1.04);
+}
+
+.bl-podium button[aria-pressed="true"] b {
+  box-shadow: 0 0 0 4px var(--pen);
+}
+
+.bl-crown {
+  color: #e0a100;
+}
+
+@keyframes bl-grow {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+.bl-note {
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+/* ---------- Papan contoh ---------- */
+
+.bl-example > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.bl-example > summary::-webkit-details-marker {
+  display: none;
+}
+
+.bl-example > summary small {
+  display: block;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.bl-example > summary svg {
+  flex: none;
+  transition: transform 200ms var(--ease);
+}
+
+.bl-example[open] > summary svg {
+  transform: rotate(180deg);
+}
+
+.bl-example .lb {
+  margin-top: 16px;
+}
+
+/* ---------- Panel kecil ---------- */
+
+.bl-mini {
+  display: grid;
+  gap: 8px;
+  color: inherit;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.bl-mini-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 14px;
+  margin-right: 20px;
+  border: 2px solid var(--stroke);
+  border-radius: 999px;
+  background: var(--sheet-2);
+}
+
+.bl-mini-bar i {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--pen);
+}
+
+.bl-mini-bar svg {
+  position: absolute;
+  right: -21px;
+  color: #b3541e;
+}
+
+@container (min-width: 760px) {
+  .bl-hub {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  }
+
+  .bl-head,
+  .bl-example {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bl-hub * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

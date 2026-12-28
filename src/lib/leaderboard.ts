@@ -12,8 +12,6 @@ import type { ProgressState } from "./progress";
  * (mis. Supabase) siap, ganti `demoPlayers` dengan data dari server; bentuk
  * `BoardRow` dan tampilan tidak perlu berubah.
  */
-export const DEMO_BOARD = true;
-
 export type BoardPeriod = "minggu" | "semua";
 
 export interface BoardRow {
@@ -53,11 +51,6 @@ export function weekXp(p: ProgressState, now: number) {
   let sum = 0;
   for (let t = weekStart(now); t <= now; t += DAY) sum += p.xpDays[ymd(t)] ?? 0;
   return sum;
-}
-
-/** Sisa hari sampai minggu berganti (Senin berikutnya). */
-export function daysLeft(now: number) {
-  return Math.max(1, Math.ceil((weekStart(now) + 7 * DAY - now) / DAY));
 }
 
 /** Angka acak 0..1 yang tetap untuk satu kunci. */

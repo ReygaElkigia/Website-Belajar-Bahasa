@@ -120,7 +120,7 @@ function MoreSheet({ extra, onClose }: { extra: ReturnType<typeof navItems>; onC
 
   const tiles = [
     ...extra.map(({ href, label, short, icon }) => ({ href, label: short ?? label, icon })),
-    { href: "/peringkat/", label: "Peringkat", icon: Trophy },
+    { href: "/peringkat/", label: "Balapan", icon: Trophy },
     { href: "/video/", label: "Video", icon: Clapperboard },
     { href: "/tuu/", label: "Ikana", icon: Sparkles },
   ];
