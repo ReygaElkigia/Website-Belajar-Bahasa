@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 import { SceneBackdrop } from "@/components/anime/SceneBackdrop";
@@ -10,6 +10,7 @@ import type { DailyPhrase } from "@/data/daily";
 import { themeFor, themeVars } from "@/data/themes";
 import type { DailyResult } from "@/lib/daily";
 import { micSupported } from "@/lib/useMic";
+import { useRoom } from "@/lib/useRoom";
 import type { DailyLangProps } from "./PhraseRow";
 import { SayTask, type Scene } from "./SayTask";
 
@@ -43,26 +44,9 @@ export function SpeakRoom({
   const [i, setI] = useState(() => phrases.findIndex((p) => !before.some((r) => r.id === p.id)));
   const [scene, setScene] = useState<Scene>({ mood: "wave", text: "Dengarkan aku, ya!" });
   const [canMic] = useState(micSupported);
-  const box = useRef<HTMLDivElement>(null);
+  const box = useRoom(onExit);
   const step = useRef<HTMLDivElement>(null);
   const phrase = i >= 0 ? phrases[i] : undefined;
-
-  useEffect(() => {
-    document.body.dataset.minigame = "";
-    box.current?.focus({ preventScroll: true });
-    return () => {
-      delete document.body.dataset.minigame;
-    };
-  }, []);
-  const exit = useRef(onExit);
-  useEffect(() => {
-    exit.current = onExit;
-  });
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && exit.current();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, []);
 
   const following = phrases.findIndex((p, k) => k > i && !results.some((r) => r.id === p.id));
   const go = () =>

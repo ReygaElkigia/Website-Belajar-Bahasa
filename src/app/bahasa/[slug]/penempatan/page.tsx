@@ -4,7 +4,9 @@ import { notFound } from "next/navigation";
 import { getLanguage, languages, unitPhrases, unitVocab } from "@/data";
 import { unitsFor } from "@/data/curriculum";
 import { PageHero, Themed } from "@/components/anime/Themed";
-import { PlacementTest, type PlacementLevel } from "@/components/path/PlacementTest";
+import { PlacementTest } from "@/components/placement/PlacementTest";
+import { CEFR_GOAL, stagesFor, type Cefr } from "@/data/levelPaths";
+import type { PlacementLevel } from "@/lib/placement";
 
 export const dynamicParams = false;
 
@@ -37,8 +39,9 @@ export default async function PlacementPage({ params }: { params: Promise<{ slug
     const first = units.findIndex((u) => u.level === lv);
     return {
       level: lv,
+      goal: CEFR_GOAL[lv as Cefr],
       unit: { id: us[0].id, index: first, title: us[0].title },
-      words: us.flatMap((u) => unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, meaning: v.meaning }))),
+      words: us.flatMap((u) => unitVocab(l, u.id).map((v) => ({ id: v.id, word: v.term.word, roman: v.term.roman, meaning: v.meaning, pos: v.pos }))),
       phrases: us.flatMap((u) => unitPhrases(l, u.id).map((p) => ({ id: p.id, word: p.term.word, roman: p.term.roman, meaning: p.meaning }))),
     };
   });
@@ -56,14 +59,14 @@ export default async function PlacementPage({ params }: { params: Promise<{ slug
           </nav>
           <h1>Tes penempatan</h1>
           <p className="lead">
-            Sudah bisa sedikit bahasa {l.name}? Jawab beberapa soal yang naik dari A1 sampai C2. Tesnya berhenti begitu soal mulai
-            terlalu sulit, lalu Jalur-mu dimulai dari unit yang pas. Unit sebelumnya tetap terbuka kalau mau diulang.
+            Sudah bisa sedikit bahasa {l.name}? Mendaki bareng Ikana dan lihat sampai pos mana kamu bisa. Setelah itu jalurmu dimulai
+            dari unit yang pas.
           </p>
         </div>
       </PageHero>
       <section className="section">
-        <div className="wrap" style={{ maxWidth: 760 }}>
-          <PlacementTest lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} levels={levels} />
+        <div className="wrap dl-wrap" style={{ maxWidth: 980 }}>
+          <PlacementTest lang={{ slug: l.slug, name: l.name, tts: l.tts, dir: l.dir }} levels={levels} stages={stagesFor(l.slug).map((s) => ({ id: s.id, cefr: s.cefr }))} />
         </div>
       </section>
     </Themed>

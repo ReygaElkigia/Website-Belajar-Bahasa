@@ -5623,20 +5623,6 @@ button.world-flag[aria-current="true"] {
   }
 }
 
-/* Tes penempatan */
-.placement-word {
-  margin: 0;
-  font: 800 clamp(26px, 6vw, 40px) / 1.25 var(--font-display);
-  color: var(--ink);
-}
-
-.placement-word:lang(ja) { font-family: var(--font-ja); }
-.placement-word:lang(ko) { font-family: var(--font-ko); }
-.placement-word:lang(zh) { font-family: var(--font-zh); }
-.placement-word:lang(th) { font-family: var(--font-th); }
-.placement-word:lang(hi) { font-family: var(--font-hi); }
-.placement-word:lang(ar) { font-family: var(--font-ar); }
-
 .path-start-place {
   flex-basis: 100%;
   margin: 0;
