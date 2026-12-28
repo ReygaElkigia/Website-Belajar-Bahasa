@@ -8,6 +8,8 @@ export const DAILY_TASKS = 5;
 export const DAILY_TRIES = 3;
 export const DAILY_XP = 5;
 export const DAILY_BONUS = 10;
+/** Kalimat yang disusun dari ubin kata, untuk saat tidak bisa bicara. */
+export const DAILY_QUIET_XP = 3;
 const MAX_MISTAKES = 40;
 
 export interface DailyResult {
@@ -16,6 +18,8 @@ export interface DailyResult {
   /** Teks yang tertangkap pengenal suara di tiap percobaan. */
   heard: string[];
   skipped?: boolean;
+  /** Disusun dari ubin kata, bukan diucapkan. */
+  quiet?: boolean;
 }
 
 export interface DailyMistake {
@@ -31,6 +35,8 @@ export interface DailyLang {
   results: DailyResult[];
   /** Tanggal-tanggal tugas harian tuntas. */
   doneDates: string[];
+  /** Jumlah kalimat benar per tanggal tuntas (data lama belum punya). */
+  log?: Record<string, number>;
   mistakes: DailyMistake[];
   /** Penghitung sepanjang masa untuk statistik (data lama belum punya). */
   stats?: DailyStats;
@@ -45,6 +51,8 @@ export interface DailyStats {
   /** Jumlah semua percobaan bicara. */
   tries: number;
   skipped: number;
+  /** Disusun dari ubin kata dengan benar (data lama belum punya). */
+  quiet?: number;
 }
 
 const NO_STATS: DailyStats = { said: 0, right: 0, first: 0, tries: 0, skipped: 0 };
@@ -143,14 +151,16 @@ export function recordDaily(slug: string, result: DailyResult) {
   const tried = result.heard.length > 0;
   const stats: DailyStats = {
     said: old.said + (tried ? 1 : 0),
-    right: old.right + (result.ok ? 1 : 0),
-    first: old.first + (result.ok && result.heard.length === 1 ? 1 : 0),
+    right: old.right + (result.ok && !result.quiet ? 1 : 0),
+    first: old.first + (result.ok && !result.quiet && result.heard.length === 1 ? 1 : 0),
     tries: old.tries + result.heard.length,
     skipped: old.skipped + (result.skipped ? 1 : 0),
+    quiet: (old.quiet ?? 0) + (result.ok && result.quiet ? 1 : 0),
   };
-  save({ ...all, [slug]: { ...cur, results, mistakes, doneDates, stats } });
-  if (!result.skipped) noteSkill(slug, "bicara", result.ok);
-  const xp = (result.ok ? DAILY_XP : 0) + (finished ? DAILY_BONUS : 0);
+  const log = finished ? Object.fromEntries([...Object.entries(cur.log ?? {}), [cur.date, results.filter((r) => r.ok).length]].slice(-400)) : cur.log;
+  save({ ...all, [slug]: { ...cur, results, mistakes, doneDates, stats, ...(log ? { log } : {}) } });
+  if (!result.skipped) noteSkill(slug, result.quiet ? "dengar" : "bicara", result.ok);
+  const xp = (result.ok ? (result.quiet ? DAILY_QUIET_XP : DAILY_XP) : 0) + (finished ? DAILY_BONUS : 0);
   if (xp) gainXp(xp, finished ? "Tugas harian tuntas" : "Tugas harian", slug);
 }
 
@@ -162,12 +172,30 @@ export function clearDailyMistake(slug: string, id: string) {
   save({ ...all, [slug]: { ...cur, mistakes: cur.mistakes.filter((m) => m.id !== id) } });
 }
 
+/** Paket (0 = hari pertama) yang tuntas pada tanggal itu; null bila hari itu tidak tuntas. */
+export function dailyPackOn(s: DailyLang, date: string): number | null {
+  const i = s.doneDates.indexOf(date);
+  if (i < 0) return null;
+  // Tiap tanggal tuntas = satu paket berurutan; daftar tanggalnya bisa terpotong di depan.
+  const finished = s.day + (s.results.length >= DAILY_TASKS ? 1 : 0);
+  return Math.max(0, finished - s.doneDates.length + i);
+}
+
+const GOALS = [3, 7, 14, 30, 60, 100, 200, 365];
+/** Target runtunan berikutnya dan target yang sudah dilewati. */
+export function streakGoal(run: number) {
+  const next = GOALS.find((g) => g > run) ?? Math.ceil((run + 1) / 100) * 100;
+  return { next, from: GOALS.filter((g) => g <= run).pop() ?? 0 };
+}
+
+export const dateKey = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
 /** Berapa hari berturut-turut tugas harian bahasa ini tuntas (hari ini atau kemarin sebagai ujung). */
 export function dailyStreak(s: DailyLang | undefined): number {
   if (!s?.doneDates.length) return 0;
   const on = new Set(s.doneDates);
   const d = new Date();
-  const key = (x: Date) => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`;
+  const key = dateKey;
   if (!on.has(key(d))) d.setDate(d.getDate() - 1);
   let n = 0;
   while (on.has(key(d))) {
