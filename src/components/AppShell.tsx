@@ -13,7 +13,7 @@ import { UnitIcon } from "@/components/UnitIcon";
 import { LangPill } from "./LangPill";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundMenu } from "./sound/SoundMenu";
-import { LeaderboardMini } from "./Leaderboard";
+import { RaceMini } from "@/components/balapan/RaceMini";
 import { SearchButton } from "./search/QuickSearchHost";
 import { useGlide } from "@/lib/useGlide";
 
@@ -144,7 +144,7 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
           </button>
           {more && (
             <div className="side-more-menu panel" id="side-more-menu">
-              <Link href="/peringkat/">Papan peringkat</Link>
+              <Link href="/peringkat/">Balapan mingguan</Link>
               <Link href="/video/">Video pilihan</Link>
               <Link href="/tuu/">Kenalan dengan Ikana</Link>
               <Link href="/langganan/">{isPremium(acct) ? "Langganan Premium" : "Coba Premium"}</Link>
@@ -269,12 +269,12 @@ export function SideRail({ langs }: { langs: LangMeta[] }) {
 
       <section className="rail-card">
         <div className="rail-head">
-          <h2>Papan peringkat</h2>
+          <h2>Balapan mingguan</h2>
           <Link href="/peringkat/" className="rail-link">
             Lihat
           </Link>
         </div>
-        <LeaderboardMini />
+        <RaceMini />
       </section>
 
       {acct.ready && (!acct.account || acct.account.kind === "guest") ? (

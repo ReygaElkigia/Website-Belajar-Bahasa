@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/anime/Themed";
-import { Leaderboard } from "@/components/Leaderboard";
+import { RacePage } from "@/components/balapan/RacePage";
 
 export const metadata: Metadata = {
-  title: "Papan peringkat",
-  description: "Bandingkan XP belajarmu minggu ini dengan pelajar Tutur lain.",
+  title: "Balapan mingguan",
+  description: "Kalahkan XP minggu lalumu dan pecahkan rekor belajarmu sendiri.",
   robots: { index: false, follow: true },
 };
 
@@ -13,13 +13,13 @@ export default function LeaderboardPage() {
     <>
       <PageHero height={300} overlap={90}>
         <div className="stack">
-          <h1>Papan peringkat</h1>
-          <p className="lead">Kumpulkan XP dari pelajaran, latihan, dan ujian untuk naik peringkat.</p>
+          <h1>Balapan mingguan</h1>
+          <p className="lead">Lawanmu dirimu sendiri: salip XP minggu lalu, lalu pecahkan rekormu.</p>
         </div>
       </PageHero>
       <section className="section" style={{ paddingTop: 40 }}>
-        <div className="wrap" style={{ maxWidth: 760 }}>
-          <Leaderboard />
+        <div className="wrap dl-wrap" style={{ maxWidth: 980 }}>
+          <RacePage />
         </div>
       </section>
     </>

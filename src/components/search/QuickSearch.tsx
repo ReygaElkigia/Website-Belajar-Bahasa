@@ -76,7 +76,7 @@ function pageRows(slug: string | null, name?: string): Row[] {
     row("/ujian/", "Semua ujian", "tes sertifikat"),
     row("/kamus/", "Kamus", "arti terjemah kata"),
     row("/progres/", "Progres", "statistik lencana runtunan xp"),
-    row("/peringkat/", "Papan peringkat", "leaderboard"),
+    row("/peringkat/", "Balapan mingguan", "papan peringkat leaderboard rekor xp"),
     row("/video/", "Video pilihan", "tonton"),
     row("/tuu/", "Kenalan dengan Ikana", "maskot"),
     row("/langganan/", "Langganan Premium", "akun profil bayar harga"),

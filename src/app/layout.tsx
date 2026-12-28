@@ -37,6 +37,7 @@ import "./jalur-hidup.css";
 import "./game-hidup.css";
 import "./harian-hidup.css";
 import "./penempatan.css";
+import "./balapan.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";

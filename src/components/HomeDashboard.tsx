@@ -92,9 +92,9 @@ export function HomeDashboard({ languages, exams = [] }: { languages: DashLang[]
         <div className="dash-head">
           <h2 id="dash-title">Dashboard belajarmu</h2>
           <span className="dash-head-links">
-            <Link href="/peringkat/" className="dash-more small" aria-label="Papan peringkat">
+            <Link href="/peringkat/" className="dash-more small" aria-label="Balapan mingguan">
               <Trophy size={16} aria-hidden />
-              <span className="dash-more-extra">&nbsp;Peringkat</span>
+              <span className="dash-more-extra">&nbsp;Balapan</span>
             </Link>
             <Link href="/progres/" className="dash-more small" aria-label="Progres lengkap">
               Progres<span className="dash-more-extra">&nbsp;lengkap</span> <ChevronRight size={16} aria-hidden />
