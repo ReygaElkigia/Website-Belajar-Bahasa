@@ -231,7 +231,7 @@ function Learn({ p, L, showRows }: { p: ProgressState; L: StatLang[]; showRows: 
       <ul className="stats-grid">
         <Stat label="Topik tata bahasa" value={num(grammar.length)} sub={grammar.length ? `Rata-rata ${avg(grammar.map((g) => g.best))}%` : "Belum dilatih"} />
         <Stat label="Bacaan selesai" value={num(reads.length)} sub={reads.length ? `Rata-rata ${avg(reads)}% · ${reads.filter((r) => r >= PASS).length} lulus` : "Belum ada"} />
-        <Stat label="Sertifikat level" value={num(certs.length)} sub={certs.length ? certs.join(", ") : "Tuntaskan satu level"} />
+        <Stat label="Sertifikat tingkat" value={num(certs.length)} sub={certs.length ? certs.join(", ") : "Tuntaskan satu tingkat"} />
         {L.length === 1 && per[0].placed && <Stat label="Tes penempatan" value="Sudah" sub={`Mulai dari unit ${per[0].placed}`} />}
       </ul>
 
@@ -385,7 +385,7 @@ function Daily({ store, L, showRows }: { store: ReturnType<typeof useDaily>; L: 
         <Stat label="Benar" value={num(tot.right)} sub={pct(tot.right, tot.said) !== null ? `Akurasi ${pct(tot.right, tot.said)}%` : "Belum ada data"} />
         <Stat label="Benar di percobaan pertama" value={num(tot.first)} sub={pct(tot.first, tot.right) !== null ? `${pct(tot.first, tot.right)}% dari yang benar` : "Belum ada data"} />
         <Stat label="Rata-rata percobaan" value={tot.said ? (tot.tries / tot.said).toLocaleString("id-ID", { maximumFractionDigits: 1 }) : "–"} sub="Per kalimat (paling banyak 3)" />
-        <Stat label="Review menunggu" value={num(pending)} sub="Kalimat yang belum berhasil" tone={pending ? "bad" : undefined} />
+        <Stat label="Menunggu diulang" value={num(pending)} sub="Kalimat yang belum berhasil" tone={pending ? "bad" : undefined} />
       </ul>
 
       {(showRows || per.length === 1) && (

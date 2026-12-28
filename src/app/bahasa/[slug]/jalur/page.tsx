@@ -100,9 +100,7 @@ export default async function PathPage({ params }: { params: Promise<{ slug: str
               </span>
               <SpeakButton text={l.native} lang={l.tts} />
             </div>
-            <Suspense>
-              <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title, level: u.level }))} stages={stageLite} extras={extras} />
-            </Suspense>
+            <PathStart slug={l.slug} units={units.map((u) => ({ id: u.id, title: u.title, level: u.level }))} stages={stageLite} extras={extras} />
           </div>
         </div>
         <VoiceNotice tts={l.tts} name={l.name} />

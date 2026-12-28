@@ -34,7 +34,7 @@
 .daily-home[data-urgent] {
   border-color: var(--margin);
   background: linear-gradient(var(--bad-wash), var(--sheet) 64px);
-  animation: daily-home-glow 2.4s ease-in-out infinite;
+  animation: daily-home-glow 2.4s ease-in-out 4;
 }
 
 .daily-home[data-late] {
@@ -287,8 +287,12 @@
   position: absolute;
   inset: -2px;
   border-radius: inherit;
-  box-shadow: 0 0 0 0 color-mix(in srgb, var(--margin) 60%, transparent);
-  animation: daily-bell-pulse 1.6s ease-out infinite;
+  border: 3px solid var(--margin);
+  opacity: 0;
+  pointer-events: none;
+  /* Beberapa denyut saat halaman dibuka saja; loncengnya sendiri tetap bergoyang. Lonceng ini ada di
+     semua halaman, jadi denyut tanpa henti membuat prosesor HP tidak pernah istirahat. */
+  animation: daily-bell-pulse 1.6s ease-out 4;
 }
 
 .daily-bell-ok {
@@ -330,10 +334,12 @@
 
 @keyframes daily-bell-pulse {
   0% {
-    box-shadow: 0 0 0 0 color-mix(in srgb, var(--margin) 60%, transparent);
+    opacity: 0.6;
+    transform: none;
   }
   100% {
-    box-shadow: 0 0 0 9px transparent;
+    opacity: 0;
+    transform: scale(1.8);
   }
 }
 

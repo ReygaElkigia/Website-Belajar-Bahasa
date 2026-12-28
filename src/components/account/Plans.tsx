@@ -248,7 +248,7 @@ export function Plans() {
               <div className="pay-done">
                 <MaoLive2D mood="cheer" priority={3} className="pay-mao" />
                 <p className="pay-done-title">Yatta! Premium aktif sampai {formatDate(s.sub.until)}.</p>
-                <p className="small muted">Semua level sampai C2, bacaan lanjutan, dan ujian tingkat atas sudah terbuka.</p>
+                <p className="small muted">Semua tingkat sampai C2, bacaan lanjutan, dan ujian tingkat atas sudah terbuka.</p>
                 <button type="button" className="btn btn-primary" onClick={close}>
                   Mulai belajar
                 </button>

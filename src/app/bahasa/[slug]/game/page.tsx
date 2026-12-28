@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Mini game bahasa ${l.name}`,
-    description: `Enam mini game untuk menghafal kosakata bahasa ${l.name}: Hujan Kata, Kolam Kata, Susun Kata, Kartu Memori, Cocok atau Tidak, dan Dengar & Tebak, per level A1 sampai C2.`,
+    description: `Enam mini game untuk menghafal kosakata bahasa ${l.name}: Hujan Kata, Kolam Kata, Susun Kata, Kartu Memori, Cocok atau Tidak, dan Dengar & Tebak, per tingkat A1 sampai C2.`,
   };
 }
 

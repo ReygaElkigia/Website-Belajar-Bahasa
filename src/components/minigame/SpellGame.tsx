@@ -127,7 +127,7 @@ export function SpellGame({ lang, pool, focus, onFinish }: GameProps) {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  if (!w) return <p className="muted">Belum ada kata yang cocok untuk disusun di level ini.</p>;
+  if (!w) return <p className="muted">Belum ada kata yang cocok untuk disusun di tingkat ini.</p>;
 
   return (
     <div className="mg-play" ref={box}>

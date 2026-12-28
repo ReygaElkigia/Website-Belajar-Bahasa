@@ -1,5 +1,6 @@
 "use client";
 
+import { calm } from "@/components/lesson/lessonFx";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronRight, Keyboard, Mic, RotateCcw, Send, Shuffle, SkipForward, Square, Volume2 } from "lucide-react";
 import { speak, stopSpeaking } from "@/lib/speech";
@@ -125,7 +126,7 @@ export function IkanaChat({ slug, tts, dir, langName, topics, engine = offlineEn
   }, [slug, topics, levels]);
 
   useEffect(() => {
-    if (topic) endRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    if (topic) endRef.current?.scrollIntoView({ block: "nearest", behavior: calm() ? "auto" : "smooth" });
   }, [msgs, waiting, finished, topic]);
 
   const push = (m: NewMsg) => setMsgs((list) => [...list, { ...m, id: nextId.current++ } as Msg]);

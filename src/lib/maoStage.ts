@@ -155,7 +155,8 @@ function canAnimate() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
   const nav = navigator as Navigator & { connection?: { saveData?: boolean }; deviceMemory?: number };
   if (nav.connection?.saveData) return false;
-  if (nav.deviceMemory !== undefined && nav.deviceMemory < 2) return false;
+  if (nav.deviceMemory !== undefined && nav.deviceMemory <= 2) return false;
+  if (nav.hardwareConcurrency && nav.hardwareConcurrency <= 2) return false;
   try {
     const c = document.createElement("canvas");
     if (!(c.getContext("webgl") || c.getContext("experimental-webgl"))) return false;
@@ -337,18 +338,25 @@ async function boot() {
     const awakeDt = coarse ? 1000 / 24 : 1000 / 30;
     const sleepDt = 1000 / 10;
     let last = performance.now();
+    // Tidur di antara dua gambar: meminta bingkai terus-menerus membangunkan seluruh halaman 60 sampai
+    // 120 kali per detik, padahal Ikana hanya digambar 24 sampai 30 kali.
+    const later = (ms: number) => window.setTimeout(() => requestAnimationFrame(tick), ms);
     const tick = (now: number) => {
-      requestAnimationFrame(tick);
       const a = active();
       const halted = !a || a.paused || document.hidden || document.documentElement.hasAttribute("data-scrolling");
       if (halted) {
         last = now;
+        later(150);
         return;
       }
       const dt = now - last;
       const minDt = a.mood === "sleep" ? sleepDt : awakeDt;
-      if (dt < minDt - 1) return;
+      if (dt < minDt - 1) {
+        requestAnimationFrame(tick);
+        return;
+      }
       last = now;
+      later(minDt - 10);
       target = FACE_LIST.indexOf(faceFor(a.mood));
       const k = 1 - Math.exp(-dt / 200);
       for (let i = 0; i < weights.length; i++) weights[i] += ((i === target ? 1 : 0) - weights[i]) * k;
@@ -368,12 +376,26 @@ async function boot() {
   }
 }
 
+let queued = false;
+
+/**
+ * Ikana yang bergerak menyibukkan prosesor beberapa ratus milidetik (di HP lambat bisa lebih dari
+ * sedetik), jadi baru disiapkan setelah halaman selesai dimuat dan sempat tenang. Potret diam
+ * menggantikannya selama menunggu.
+ */
 function scheduleBoot() {
-  if (engine || booting || disabled) return;
+  if (engine || booting || disabled || queued) return;
+  queued = true;
+  if (document.readyState === "complete") window.setTimeout(whenIdle, 1500);
+  else window.addEventListener("load", () => window.setTimeout(whenIdle, 1500), { once: true });
+}
+
+function whenIdle() {
+  queued = false;
   type IdleWin = Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
   const win = window as IdleWin;
-  if (win.requestIdleCallback) win.requestIdleCallback(() => void boot(), { timeout: 4000 });
-  else window.setTimeout(() => void boot(), 1200);
+  if (win.requestIdleCallback) win.requestIdleCallback(() => void boot(), { timeout: 6000 });
+  else void boot();
 }
 
 /** Daftarkan tempat untuk Ikana. Slot terakhir yang dipasang mendapat Ikana yang bergerak. */

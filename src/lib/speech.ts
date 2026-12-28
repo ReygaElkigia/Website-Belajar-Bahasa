@@ -376,12 +376,18 @@ export function useVoiceStatus(lang: string) {
       setStatus("unsupported");
       return;
     }
-    const check = () => setStatus(hasVoiceFor(lang) ? "ok" : "missing");
+    // Chrome mengisi daftar suara belakangan. Selama masih kosong, statusnya belum diketahui, supaya
+    // peringatan "belum punya suara" tidak berkedip di perangkat yang sebenarnya punya.
+    const check = (sure = false) => {
+      if (hasVoiceFor(lang)) setStatus("ok");
+      else if (sure || window.speechSynthesis.getVoices().length) setStatus("missing");
+    };
+    const onChange = () => check();
     check();
-    window.speechSynthesis.addEventListener("voiceschanged", check);
-    const t = window.setTimeout(check, 1200);
+    window.speechSynthesis.addEventListener("voiceschanged", onChange);
+    const t = window.setTimeout(() => check(true), 2000);
     return () => {
-      window.speechSynthesis.removeEventListener("voiceschanged", check);
+      window.speechSynthesis.removeEventListener("voiceschanged", onChange);
       window.clearTimeout(t);
     };
   }, [lang]);

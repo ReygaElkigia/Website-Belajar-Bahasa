@@ -159,6 +159,8 @@ export function ExamFinder({ groups }: { groups: ExamGroup[] }) {
           <details
             key={g.slug}
             className="exam-lang"
+            // Skrip di halaman ujian sudah membuka kelompok yang sesuai sebelum React siap.
+            suppressHydrationWarning
             id={`ujian-${g.slug}`}
             open={open.has(g.slug)}
             onToggle={(ev) => {

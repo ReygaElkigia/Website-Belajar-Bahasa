@@ -150,6 +150,8 @@ export function MiniGames({ lang, levels }: { lang: GameLang; levels: string[] }
   const Play_ = run ? PLAY[run.game] : null;
   return (
     <div className="gh" ref={hub}>
+      {/* Sebelum tanggalnya diketahui, tempat tantangan sudah disediakan supaya daftar game tidak turun. */}
+      {!daily && <div className="gh-daily" style={{ minHeight: 190, visibility: "hidden" }} aria-hidden />}
       {daily && (
         <button type="button" className="gh-daily" data-done={dailyDone || undefined} disabled={!usable} onClick={() => open(daily)}>
           <GamePoster game={daily} words={samples} />

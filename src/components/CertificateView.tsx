@@ -45,8 +45,8 @@ function Sheet({ name, langName, slug, level, date, units }: Props) {
         <p className="cert-given">diberikan kepada</p>
         <h1 className="cert-name">{name.trim() || "Pelajar Tutur"}</h1>
         <p className="cert-body">
-          yang telah menyelesaikan seluruh {units.length} unit level <b>{level}</b> bahasa <b>{langName}</b> di Tutur, dan kini mampu{" "}
-          {CAN_DO[level] ?? "memakai materi level ini."}
+          yang telah menyelesaikan seluruh {units.length} unit tingkat <b>{level}</b> bahasa <b>{langName}</b> di Tutur, dan kini mampu{" "}
+          {CAN_DO[level] ?? "memakai materi tingkat ini."}
         </p>
         <p className="cert-units">{units.join(" · ")}</p>
         <footer className="cert-foot">
@@ -116,7 +116,7 @@ export function CertificateView({ languages }: { languages: LangLite[] }) {
       <div className="empty">
         <p>
           Sertifikat bahasa {lang.name} {q.l} belum terbuka. Baru {done} dari {inLevel.length} unit yang selesai. Tuntaskan semua unit
-          di level ini untuk membukanya.
+          di tingkat ini untuk membukanya.
         </p>
         <Link className="btn btn-primary" href={`/bahasa/${lang.slug}/jalur/`}>
           Lanjut belajar

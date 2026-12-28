@@ -110,7 +110,7 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
   useEffect(() => {
     const bar = langBar.current;
     const chip = bar?.querySelector<HTMLElement>('[aria-pressed="true"]');
-    if (bar && chip) bar.scrollTo({ left: chip.offsetLeft - bar.clientWidth / 2 + chip.offsetWidth / 2, behavior: "smooth" });
+    if (bar && chip) bar.scrollTo({ left: chip.offsetLeft - bar.clientWidth / 2 + chip.offsetWidth / 2, behavior: calm() ? "auto" : "smooth" });
   }, [lang.slug]);
 
   const [screen, setScreen] = useState<Screen>({ kind: "decks" });
@@ -155,7 +155,7 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
       enrichKanji(deck)
         .then((full) => setScreen((s) => (s.kind === "deck" && s.deck.id === full.id ? { kind: "deck", deck: full } : s)))
         .catch(() => {});
-    window.scrollTo({ top: Math.max(0, (document.getElementById("arena")?.offsetTop ?? 0) - 80), behavior: "smooth" });
+    window.scrollTo({ top: Math.max(0, (document.getElementById("arena")?.offsetTop ?? 0) - 80), behavior: calm() ? "auto" : "smooth" });
   };
 
   const runs = useRef(0);
@@ -225,11 +225,12 @@ export function CardArena({ langs }: { langs: LangInfo[] }) {
           <div className="cg-stats" aria-label="Ringkasan">
             <span className="cg-stat">
               <Trophy size={16} aria-hidden /> {total}
-              {maxStars ? `/${maxStars}` : ""} bintang
+              {maxStars ? `/${maxStars}` : lexError ? "" : "/1000"} bintang
             </span>
-            {deckCount > 0 && (
-              <span className="cg-stat">
-                <Layers size={16} aria-hidden /> {deckCount} dek · {cardCount.toLocaleString("id-ID")} kartu
+            {/* Selama dek dimuat, tempatnya sudah disediakan supaya panel di bawahnya tidak turun. */}
+            {(deckCount > 0 || !lexError) && (
+              <span className="cg-stat" style={deckCount ? undefined : { visibility: "hidden" }}>
+                <Layers size={16} aria-hidden /> {deckCount || 80} dek · {(cardCount || 3000).toLocaleString("id-ID")} kartu
               </span>
             )}
           </div>
@@ -446,7 +447,7 @@ function DeckDetail({
       <div className="cg-detail-head">
         <h3>{deck.title}</h3>
         <p className="small muted">
-          {deck.cards.length} kartu{deck.level ? ` · level ${deck.level}` : ""}
+          {deck.cards.length} kartu{deck.level ? ` · tingkat ${deck.level}` : ""}
           {deck.srs ? " · ikut jadwal ulang" : ""}
         </p>
       </div>

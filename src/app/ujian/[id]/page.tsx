@@ -190,7 +190,7 @@ function MovedExam({ to }: { to: string }) {
     <section className="section">
       <meta httpEquiv="refresh" content={`0; url=${href}`} />
       <div className="wrap stack">
-        <h1>Ujian ini sudah dipisah per level</h1>
+        <h1>Ujian ini sudah dipisah per tingkat</h1>
         <p className="lead">
           Halaman ini sekarang ada di <Link href={`/ujian/${to}/`}>{examById[to].name}</Link>.
         </p>

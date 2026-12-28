@@ -190,7 +190,7 @@ export function ProgressView({ languages, conceptCount }: { languages: LangLite[
       <section id="sertifikat">
         <h2 style={{ fontSize: 22, marginBottom: 6 }}>Sertifikat</h2>
         <p className="small muted" style={{ marginBottom: 18 }}>
-          Selesaikan semua unit di satu level (misalnya A1) dan kamu dapat sertifikat yang bisa dicetak atau disimpan
+          Selesaikan semua unit di satu tingkat (misalnya A1) dan kamu dapat sertifikat yang bisa dicetak atau disimpan
           sebagai PDF.
         </p>
         {certs.length > 0 && (

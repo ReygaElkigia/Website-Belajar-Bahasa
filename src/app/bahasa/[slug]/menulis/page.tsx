@@ -89,7 +89,7 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
           <div className="panel row between">
             <div>
               <h3 style={{ marginBottom: 4 }}>Butuh pola kalimatnya?</h3>
-              <p className="small muted">Catatan tata bahasa per level ada di halaman bahasa, dari A1 sampai C2.</p>
+              <p className="small muted">Catatan tata bahasa per tingkat ada di halaman bahasa, dari A1 sampai C2.</p>
             </div>
             <Link className="btn btn-primary" href={`/bahasa/${l.slug}/tata-bahasa/#b1`}>
               Buka tata bahasa dan latihan

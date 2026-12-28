@@ -452,7 +452,8 @@
   inset: -8px;
   border: 4px solid color-mix(in srgb, var(--pen) 45%, transparent);
   border-radius: 50%;
-  animation: node-ring 1.8s ease-out infinite;
+  /* Beberapa denyut, lalu cincinnya diam sebagai penanda. */
+  animation: node-ring 1.8s ease-out 5;
 }
 
 .jl-step[data-state="locked"] {

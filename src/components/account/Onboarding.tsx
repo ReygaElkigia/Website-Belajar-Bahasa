@@ -360,7 +360,7 @@ export function Onboarding({ languages, exams }: { languages: OnboardLang[]; exa
               <div>
                 <dt>Mulai dari</dt>
                 <dd>
-                  Level {levelById[level].start}
+                  Tingkat {levelById[level].start}
                   {levelById[level].start !== "A1" && " (unit sebelumnya tetap bisa dibuka)"}
                 </dd>
               </div>

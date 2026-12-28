@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Tes penempatan bahasa ${l.name}`,
-    description: `Tes singkat untuk tahu level bahasa ${l.name} kamu, dari A1 sampai C2, lalu mulai belajar dari unit yang pas.`,
+    description: `Tes singkat untuk tahu tingkat bahasa ${l.name} kamu, dari A1 sampai C2, lalu mulai belajar dari unit yang pas.`,
   };
 }
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { calm } from "@/components/lesson/lessonFx";
 import { useMemo, useRef, useState } from "react";
 import { Timer } from "lucide-react";
 import type { Exam, PracticePart } from "@/data/exams/types";
@@ -48,7 +49,7 @@ export function ExamParts({ exam, tts, dir, simulate, cbt }: Props) {
   const open = (id: string) => {
     setActive(id);
     requestAnimationFrame(() =>
-      top.current?.scrollIntoView({ behavior: "smooth", block: "start" }),
+      top.current?.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" }),
     );
   };
 

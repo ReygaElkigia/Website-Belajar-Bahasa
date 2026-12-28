@@ -292,7 +292,7 @@ export function SideRail({ langs }: { langs: LangMeta[] }) {
       ) : acct.ready && !isPremium(acct) ? (
         <section className="rail-card rail-premium">
           <h2>Coba Premium</h2>
-          <p className="small muted">Buka level B1 sampai C2 dan semua latihan ujian.</p>
+          <p className="small muted">Buka tingkat B1 sampai C2 dan semua latihan ujian.</p>
           <Link className="btn rail-cta" href="/langganan/">
             Lihat paket
           </Link>

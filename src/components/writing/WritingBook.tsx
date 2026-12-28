@@ -1,5 +1,6 @@
 "use client";
 
+import { calm } from "@/components/lesson/lessonFx";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronLeft, ChevronRight, Eraser, PenLine, Play, RotateCcw, Trash2, Undo2, Volume2 } from "lucide-react";
 import { speak } from "@/lib/speech";
@@ -330,7 +331,7 @@ export function WritingBook({ slug, sets, tts, dir, speakable = true }: Props) {
   const go = (n: number) => {
     setPageNo(n);
     setAnim(null);
-    requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start", behavior: "smooth" }));
+    requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start", behavior: calm() ? "auto" : "smooth" }));
   };
 
   if (!set) return null;

@@ -1,5 +1,6 @@
 "use client";
 
+import { calm } from "@/components/lesson/lessonFx";
 import Link from "@/components/Link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Pause, Play, Volume2 } from "lucide-react";
@@ -71,7 +72,7 @@ export function HeroGreeting({
     const box = tabs.current;
     const el = box?.children[i] as HTMLElement | undefined;
     if (box && el && box.scrollWidth > box.clientWidth) {
-      box.scrollTo({ left: el.offsetLeft - box.clientWidth / 2 + el.clientWidth / 2, behavior: "smooth" });
+      box.scrollTo({ left: el.offsetLeft - box.clientWidth / 2 + el.clientWidth / 2, behavior: calm() ? "auto" : "smooth" });
     }
   }, [i]);
   const timer = useRef<number | null>(null);

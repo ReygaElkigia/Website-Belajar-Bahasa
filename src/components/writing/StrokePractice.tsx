@@ -1,5 +1,6 @@
 "use client";
 
+import { calm } from "@/components/lesson/lessonFx";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import {
@@ -396,7 +397,7 @@ export function StrokePractice({
     setRun((r) => r + 1);
     setClear((k) => k + 1);
     requestAnimationFrame(() =>
-      panel.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }),
+      panel.current?.scrollIntoView({ block: "nearest", behavior: calm() ? "auto" : "smooth" }),
     );
   };
 

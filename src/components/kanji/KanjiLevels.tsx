@@ -55,7 +55,7 @@ export function KanjiLevels({ levels }: { levels: KanjiLevelRow[] }) {
                       <span className="tiny">{n.toLocaleString("id-ID")} hafal</span>
                     </span>
                   ) : (
-                    <span className="tiny muted">Total sampai level ini: {l.total.toLocaleString("id-ID")} kanji</span>
+                    <span className="tiny muted">Total sampai tingkat ini: {l.total.toLocaleString("id-ID")} kanji</span>
                   )}
                 </span>
                 <ArrowRight size={18} aria-hidden />

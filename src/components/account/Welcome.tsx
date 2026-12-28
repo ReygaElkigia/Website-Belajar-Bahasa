@@ -363,7 +363,7 @@ export function Welcome({ stats, langs }: { stats: SiteStats; langs: GlobeLang[]
           A1 dan A2 gratis. B1 ke atas termasuk{" "}
           <Link
             href="/langganan/"
-            onPointerEnter={() => !leaving && react("Premium membuka semua level sampai C2, bacaan lanjutan, dan ujian tingkat atas!", "cheer", 3200)}
+            onPointerEnter={() => !leaving && react("Premium membuka semua tingkat sampai C2, bacaan lanjutan, dan ujian lanjutan!", "cheer", 3200)}
           >
             Premium
           </Link>

@@ -5,7 +5,7 @@ import { Plans } from "@/components/account/Plans";
 
 export const metadata: Metadata = {
   title: "Langganan Premium",
-  description: "Tutur Premium membuka semua level B1 sampai C2, bacaan lanjutan, dan latihan ujian tingkat atas. Rp29.000 per bulan atau Rp249.000 per tahun.",
+  description: "Tutur Premium membuka semua tingkat B1 sampai C2, bacaan lanjutan, dan latihan ujian lanjutan. Rp29.000 per bulan atau Rp249.000 per tahun.",
 };
 
 export default function SubscriptionPage() {
@@ -19,7 +19,7 @@ export default function SubscriptionPage() {
             <span>Langganan</span>
           </nav>
           <h1>Tutur Premium</h1>
-          <p className="lead">A1 dan A2 tetap gratis untuk semua. Premium membuka semua level sampai C2, bacaan lanjutan, dan ujian tingkat atas.</p>
+          <p className="lead">A1 dan A2 tetap gratis untuk semua. Premium membuka semua tingkat sampai C2, bacaan lanjutan, dan ujian tingkat atas.</p>
         </div>
       </PageHero>
       <section className="section" style={{ paddingTop: 40 }}>
