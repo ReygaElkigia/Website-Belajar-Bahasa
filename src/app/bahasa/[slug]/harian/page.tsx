@@ -41,15 +41,17 @@ export default async function DailyPage({ params }: { params: Promise<{ slug: st
           </nav>
           <h1>Tugas harian</h1>
           <p className="lead">
-            Lima kalimat bahasa {l.name} setiap hari: dengarkan, lalu tirukan suaranya. Tulisannya baru muncul setelah kamu mencoba. Mulai dari salam dan perkenalan, lalu naik tema demi tema.
+            Lima kalimat bahasa {l.name} setiap hari. Dengarkan Ikana, lalu tirukan. Kata yang sudah jelas akan terbuka.
           </p>
           <VoiceNotice tts={l.tts} name={l.name} />
         </div>
       </PageHero>
 
-      <section className="section" style={{ paddingTop: 40 }}>
-        <div className="wrap" style={{ maxWidth: 760 }}>
-          <DailyPractice slug={l.slug} tts={l.tts} dir={l.dir} langName={l.name} phrases={dailyPhrases(l)} />
+      <section className="section" style={{ paddingTop: 28 }}>
+        <div className="wrap" style={{ maxWidth: 980 }}>
+          <div className="dl-wrap">
+            <DailyPractice slug={l.slug} tts={l.tts} dir={l.dir} langName={l.name} phrases={dailyPhrases(l)} />
+          </div>
         </div>
       </section>
     </Themed>

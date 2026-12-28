@@ -361,14 +361,14 @@ function Daily({ store, L, showRows }: { store: ReturnType<typeof useDaily>; L: 
     };
   });
   const tot = per.reduce(
-    (a, x) => ({ said: a.said + x.s.said, right: a.right + x.s.right, first: a.first + x.s.first, tries: a.tries + x.s.tries, skipped: a.skipped + x.s.skipped }),
-    { said: 0, right: 0, first: 0, tries: 0, skipped: 0 },
+    (a, x) => ({ said: a.said + x.s.said, right: a.right + x.s.right, first: a.first + x.s.first, tries: a.tries + x.s.tries, skipped: a.skipped + x.s.skipped, quiet: a.quiet + (x.s.quiet ?? 0) }),
+    { said: 0, right: 0, first: 0, tries: 0, skipped: 0, quiet: 0 },
   );
   const days = per.reduce((n, x) => n + x.days, 0);
   const pending = per.reduce((n, x) => n + x.st.mistakes.length, 0);
   const todayLeft = per.reduce((n, x) => n + (DAILY_TASKS - x.todayDone), 0);
 
-  if (!tot.said && !days && !per.some((x) => x.todayDone)) {
+  if (!tot.said && !tot.quiet && !days && !per.some((x) => x.todayDone)) {
     return (
       <Empty>
         Belum ada tugas harian yang dikerjakan. Ucapkan 5 kalimat hari ini lewat kartu Tugas harian di atas.
@@ -381,7 +381,7 @@ function Daily({ store, L, showRows }: { store: ReturnType<typeof useDaily>; L: 
       <ul className="stats-grid">
         <Stat label="Hari ini" value={`${per.reduce((n, x) => n + x.todayDone, 0)}/${per.length * DAILY_TASKS}`} sub={todayLeft ? `Sisa ${todayLeft} kalimat` : "Tuntas"} tone={todayLeft ? "bad" : "ok"} />
         <Stat label="Hari tuntas" value={num(days)} sub={`Runtunan ${Math.max(0, ...per.map((x) => x.run))} hari · terpanjang ${Math.max(0, ...per.map((x) => x.best))}`} />
-        <Stat label="Kalimat diucapkan" value={num(tot.said)} sub={tot.skipped ? `${num(tot.skipped)} dilewati` : "Tidak ada yang dilewati"} />
+        <Stat label="Kalimat diucapkan" value={num(tot.said)} sub={[tot.quiet && `${num(tot.quiet)} disusun`, tot.skipped && `${num(tot.skipped)} dilewati`].filter(Boolean).join(" · ") || "Tidak ada yang dilewati"} />
         <Stat label="Benar" value={num(tot.right)} sub={pct(tot.right, tot.said) !== null ? `Akurasi ${pct(tot.right, tot.said)}%` : "Belum ada data"} />
         <Stat label="Benar di percobaan pertama" value={num(tot.first)} sub={pct(tot.first, tot.right) !== null ? `${pct(tot.first, tot.right)}% dari yang benar` : "Belum ada data"} />
         <Stat label="Rata-rata percobaan" value={tot.said ? (tot.tries / tot.said).toLocaleString("id-ID", { maximumFractionDigits: 1 }) : "–"} sub="Per kalimat (paling banyak 3)" />

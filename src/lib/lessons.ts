@@ -318,7 +318,7 @@ function pictureChoice(type: "intro" | "meaning", item: Item, pool: Item[], near
 export const mainForm = (w: string) => w.split(" / ")[0].trim();
 
 // Termasuk tanda baca Arab (، ؛ ؟) dan Dewanagari (। ॥) agar tidak menempel pada ubin kata.
-const PUNCT = /[.,!?;:"“”‘’¿¡。、！？「」…()«»—–\-،؛؟।॥]/g;
+const PUNCT = /[.,!?;:"“”‘’¿¡。、，；：！？「」…()«»—–\-،؛؟।॥]/g;
 
 /** Pecah kalimat menjadi ubin kata. Bahasa tanpa spasi memakai Intl.Segmenter. */
 export function segment(text: string, locale: string): string[] {
