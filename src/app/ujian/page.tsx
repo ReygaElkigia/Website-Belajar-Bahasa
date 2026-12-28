@@ -40,6 +40,12 @@ const GROUPS: ExamGroup[] = languages
   })
   .filter((g) => g.items.length);
 
+/**
+ * Membuka kelompok bahasa yang sedang dipelajari sebelum halaman digambar, supaya daftarnya tidak
+ * melompat saat React siap. Pilihannya sama dengan di ExamFinder.
+ */
+const OPEN_MINE = `try{var g=[].slice.call(document.querySelectorAll("details.exam-lang")),m={},r=function(k){return JSON.parse(localStorage.getItem(k)||"{}")||{}},o=r("tutur:profil:v1"),p=r("tutur:progress:v1");if(o.lang&&!o.skipped)m[o.lang]=1;["path","done","cards"].forEach(function(k){Object.keys(p[k]||{}).forEach(function(x){m[x]=1})});var h=decodeURIComponent(location.hash.slice(1)),e=p.exams||{},w=g.filter(function(d){return m[d.id.slice(6)]||d.id===h||[].some.call(d.querySelectorAll("a.exam-card"),function(a){return e[a.pathname.split("/").filter(Boolean).pop()]})});(w.length?w:g.slice(0,1)).forEach(function(d){d.open=true})}catch(e){}`;
+
 export default function ExamsPage() {
   return (
     <>
@@ -54,6 +60,7 @@ export default function ExamsPage() {
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="wrap exam-langs">
           <ExamFinder groups={GROUPS} />
+          <script dangerouslySetInnerHTML={{ __html: OPEN_MINE }} />
           <p className="small muted">
             Tutur tidak berafiliasi dengan penyelenggara ujian mana pun. Nama ujian adalah merek milik penyelenggaranya.
             Untuk pendaftaran, jadwal, dan biaya, selalu cek situs resminya.

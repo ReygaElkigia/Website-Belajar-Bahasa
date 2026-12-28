@@ -71,7 +71,7 @@ export function ResultView({
       <div className="dl-end-card">
         <Climb levels={levels.map((l) => l.level)} climb={run.climb} at={top} from={Math.max(-1, top - 1)} top={top} mood={reached ? "cheer" : "happy"} />
         <h2 ref={title} tabIndex={-1}>
-          {reached ? `Perkiraan levelmu: ${reached.level}` : "Mulai dari dasar saja"}
+          {reached ? `Perkiraan tingkatmu: ${reached.level}` : "Mulai dari dasar saja"}
         </h2>
         <p>{reached ? reached.goal : "Soal A1 masih terasa sulit, jadi paling pas mulai dari unit pertama. Semua orang mulai dari sini."}</p>
         {was >= 0 && top > was && <p className="pt-up">Naik dari {before} sejak tes sebelumnya!</p>}

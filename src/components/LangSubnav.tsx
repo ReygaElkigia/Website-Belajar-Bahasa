@@ -1,5 +1,6 @@
 "use client";
 
+import { calm } from "@/components/lesson/lessonFx";
 import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -46,7 +47,7 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
     ro.observe(el);
     return () => ro.disconnect();
   }, [measure]);
-  const nudge = (dir: 1 | -1) => scroller.current?.scrollBy({ left: dir * Math.max(160, (scroller.current?.clientWidth ?? 0) * 0.6), behavior: "smooth" });
+  const nudge = (dir: 1 | -1) => scroller.current?.scrollBy({ left: dir * Math.max(160, (scroller.current?.clientWidth ?? 0) * 0.6), behavior: calm() ? "auto" : "smooth" });
 
   // Pintu utama: belajar berurutan (Jalur), membaca (Buku pelajaran), latihan menulis huruf
   // (hanya bahasa beraksara goresan), dan rujukan (Pustaka).
@@ -73,7 +74,7 @@ export function LangSubnav({ lang, accent, pop }: { lang: LangMeta; accent: stri
   // Geser tab aktif ke tengah pada layar sempit.
   useEffect(() => {
     const el = scroller.current?.querySelector<HTMLElement>("[aria-current='page']");
-    el?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    el?.scrollIntoView({ block: "nearest", inline: "center", behavior: calm() ? "auto" : "smooth" });
   }, [rest]);
 
   return (

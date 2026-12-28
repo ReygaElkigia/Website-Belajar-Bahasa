@@ -4,7 +4,7 @@ import { CertificateView } from "@/components/CertificateView";
 
 export const metadata: Metadata = {
   title: "Sertifikat",
-  description: "Sertifikat penyelesaian level di Tutur, siap dicetak atau disimpan sebagai PDF.",
+  description: "Sertifikat penyelesaian tingkat di Tutur, siap dicetak atau disimpan sebagai PDF.",
   robots: { index: false, follow: false },
 };
 

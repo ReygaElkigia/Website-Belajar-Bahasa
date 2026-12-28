@@ -774,10 +774,13 @@ h3 {
 
 /* ---------- Partikel ---------- */
 
+/* Jatuh dan naiknya memakai translate dengan satuan cqh (tinggi wadah), bukan top: digambar
+   kartu grafis saja, tanpa menghitung ulang tata letak di tiap bingkai. */
 .particles {
   position: absolute;
   inset: 0;
   overflow: hidden;
+  container-type: size;
   pointer-events: none;
 }
 
@@ -792,21 +795,21 @@ h3 {
 
 @keyframes fall {
   0% {
-    top: -8%;
+    translate: 0 0;
     transform: translateX(0) rotate(0deg);
   }
   50% {
     transform: translateX(var(--sway)) rotate(180deg);
   }
   100% {
-    top: 108%;
+    translate: 0 116cqh;
     transform: translateX(calc(var(--sway) * -0.4)) rotate(360deg);
   }
 }
 
 @keyframes rise {
   0% {
-    top: 108%;
+    translate: 0 0;
     transform: translateX(0);
     opacity: 0;
   }
@@ -820,7 +823,7 @@ h3 {
     opacity: 1;
   }
   100% {
-    top: -12%;
+    translate: 0 -120cqh;
     transform: translateX(calc(var(--sway) * -0.5));
     opacity: 0;
   }
@@ -840,10 +843,10 @@ h3 {
 
 @keyframes rain {
   from {
-    top: -10%;
+    translate: 0 0;
   }
   to {
-    top: 110%;
+    translate: 0 118cqh;
   }
 }
 
@@ -926,6 +929,7 @@ h3 {
 
 .p-lantern i,
 .p-bubble i {
+  top: 108%;
   animation-name: rise;
 }
 
@@ -3590,6 +3594,9 @@ body:has(.lang-subnav) [id] {
    ========================================================= */
 
 .path-section {
+  /* Petanya baru muncul setelah progres dibaca; tempatnya disediakan supaya kaki halaman tidak melompat. */
+  min-height: 100vh;
+  min-height: 100svh;
   padding-top: 24px;
 }
 
@@ -4481,6 +4488,10 @@ body[data-lesson] .tabbar {
   letter-spacing: 0.03em;
 }
 
+.path-start[data-wait] {
+  visibility: hidden;
+}
+
 .path-start {
   display: flex;
   flex-wrap: wrap;
@@ -4587,7 +4598,8 @@ body[data-lesson] .tabbar {
 }
 
 .path-start-go.btn-primary {
-  animation: start-glow 2.4s ease-in-out infinite;
+  /* Tiga denyut saja: cukup untuk menarik mata, lalu halamannya tenang. */
+  animation: start-glow 2.4s ease-in-out 3;
 }
 
 @keyframes start-glow {

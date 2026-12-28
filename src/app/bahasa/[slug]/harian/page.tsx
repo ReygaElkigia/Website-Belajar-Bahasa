@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!l) return {};
   return {
     title: `Tugas harian bahasa ${l.name}`,
-    description: `Lima kalimat bahasa ${l.name} setiap hari untuk diucapkan, dari salam dan perkenalan sampai percakapan sehari-hari, dengan review kesalahan.`,
+    description: `Lima kalimat bahasa ${l.name} setiap hari untuk diucapkan, dari salam dan perkenalan sampai percakapan sehari-hari. Yang masih salah bisa diulang.`,
   };
 }
 

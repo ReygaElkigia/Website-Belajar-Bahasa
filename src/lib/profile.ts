@@ -1,7 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import type { Level, Skill, Why } from "@/data/onboarding";
+import { levelById, skillById, whyById, type Level, type Skill, type Why } from "@/data/onboarding";
 
 /** Jawaban pertanyaan perkenalan, disimpan di perangkat ini. */
 export interface LearnProfile {
@@ -20,6 +20,8 @@ export const PROFILE_KEY = "tutur:profil:v1";
 const EVENT = "tutur-profil";
 let cache: { raw: string | null; value: LearnProfile | null } | null = null;
 
+const known = <T extends string>(list: unknown, by: Record<T, unknown>) => (Array.isArray(list) ? (list as T[]).filter((x) => x in by) : []);
+
 function read(): LearnProfile | null {
   let raw: string | null = null;
   try {
@@ -30,7 +32,12 @@ function read(): LearnProfile | null {
   if (cache && cache.raw === raw) return cache.value;
   let value: LearnProfile | null = null;
   try {
-    value = raw ? (JSON.parse(raw) as LearnProfile) : null;
+    const p = raw ? (JSON.parse(raw) as LearnProfile) : null;
+    // Data dari versi lama atau cadangan yang tidak lengkap tidak boleh menjatuhkan beranda.
+    value =
+      p && typeof p.lang === "string"
+        ? { ...p, why: known(p.why, whyById), skills: known(p.skills, skillById), level: p.level in levelById ? p.level : "nol", goal: Number(p.goal) || 50 }
+        : null;
   } catch {
     value = null;
   }

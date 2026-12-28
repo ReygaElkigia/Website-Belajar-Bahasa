@@ -2007,7 +2007,11 @@ body {
   *,
   *::before,
   *::after {
+    animation-delay: 0s !important;
     animation-duration: 0.01ms !important;
+    /* Tanpa ini, animasi yang berulang terus berkedip secepat kilat. */
+    animation-iteration-count: 1 !important;
+    transition-delay: 0s !important;
     transition-duration: 0.01ms !important;
   }
 }

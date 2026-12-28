@@ -57,7 +57,7 @@ export default async function LevelPathsPage({ params }: { params: Promise<{ slu
           </nav>
           <h1>Buku pelajaran bahasa {l.name}</h1>
           <p className="lead">
-            Tiap tingkat kemampuan punya satu buku. Isinya kosakata, frasa, tata bahasa, bacaan, dan persiapan ujian, dibaca bab demi bab dalam satu halaman. Padanan level CEFR-nya cuma perkiraan.
+            Tiap tingkat kemampuan punya satu buku. Isinya kosakata, frasa, tata bahasa, bacaan, dan persiapan ujian, dibaca bab demi bab dalam satu halaman. Padanan tingkat CEFR-nya cuma perkiraan.
           </p>
           <p className="small">
             Belum tahu levelmu? <Link href={`/bahasa/${l.slug}/penempatan/`}>Ikuti tes penempatan</Link>.

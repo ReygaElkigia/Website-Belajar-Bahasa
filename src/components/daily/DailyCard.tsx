@@ -109,7 +109,7 @@ export function DailyCard({ langs }: { langs: DailyCardLang[] }) {
               </Link>
               {r.mistakes > 0 && (
                 <Link href={`/bahasa/${r.slug}/harian/#review`} className="daily-home-review tiny">
-                  <RotateCcw size={13} aria-hidden /> Review {r.mistakes} kesalahan
+                  <RotateCcw size={13} aria-hidden /> Ulangi {r.mistakes} kesalahan
                 </Link>
               )}
             </li>

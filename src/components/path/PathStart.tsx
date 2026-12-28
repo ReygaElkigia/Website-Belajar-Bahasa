@@ -46,10 +46,9 @@ export function PathStart({
   const fresh = done === 0;
   const pct = Math.round((done / flat.length) * 100);
 
-  if (!mounted) return <div className="path-start" aria-hidden />;
-
+  // Sebelum progres dibaca, isinya sudah ada tetapi tersembunyi, supaya tempatnya tidak berubah.
   return (
-    <div className="path-start">
+    <div className="path-start" data-wait={!mounted || undefined} aria-hidden={!mounted || undefined}>
       <div className="path-mode" role="radiogroup" aria-label="Pilih jalur belajar">
         {TRACK_MODES.map((m) => (
           <button key={m.id} type="button" role="radio" aria-checked={mode === m.id} className="path-mode-opt" onClick={() => setMode(m.id)}>

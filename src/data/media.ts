@@ -830,7 +830,7 @@ B|बस, ज़्यादा मत खाना।|bas, zyādā mat khānā.
   },
 
   inggris: {
-    label: "Belajar dari Kartun dan Serial",
+    label: "Belajar dari kartun dan serial",
     media: "kartun dan serial animasi",
     intro:
       "Serial animasi berbahasa Inggris memakai bahasa lisan dengan banyak bentuk singkat (I've, let's, gonna) dan ungkapan yang jarang diajarkan di kelas. Untuk mulai, coba Avatar: The Last Airbender yang bergaya anime, atau Peppa Pig yang berbahasa Inggris Britania.",

@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const l = getLanguage(slug);
   if (!l) return {};
   return {
-    title: `Tanya jawab bahasa ${l.name} dengan Ikana`,
+    title: `Ngobrol bahasa ${l.name} dengan Ikana`,
     description: `Latihan ngobrol bahasa ${l.name}: Ikana bertanya, kamu menjawab bebas lewat mikrofon atau mengetik, lalu mendapat tanggapan dan contoh jawaban. Tema A1 sampai C2.`,
   };
 }
@@ -38,9 +38,9 @@ export default async function ChatPage({ params }: { params: Promise<{ slug: str
             <span aria-hidden>/</span>
             <Link href={`/bahasa/${l.slug}/`}>{l.name}</Link>
             <span aria-hidden>/</span>
-            <span>Tanya jawab</span>
+            <span>Ngobrol</span>
           </nav>
-          <h1>Tanya jawab dengan Ikana</h1>
+          <h1>Ngobrol dengan Ikana</h1>
           <p className="lead">
             Ngobrol bahasa {l.name} dalam {topics.length} tema, dari salam sampai diskusi. Ikana bertanya, kamu menjawab dengan kalimatmu sendiri.
           </p>

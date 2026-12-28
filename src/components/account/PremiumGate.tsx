@@ -54,7 +54,7 @@ export function PremiumLock({ level, what = "materi ini" }: { level?: string; wh
       </span>
       <div className="premium-lock-body">
         <p className="premium-lock-title">
-          <Crown size={16} aria-hidden /> {level ? `Level ${level} ke atas` : "Materi lanjutan"} khusus Premium
+          <Crown size={16} aria-hidden /> {level ? `Tingkat ${level} ke atas` : "Materi lanjutan"} khusus Premium
         </p>
         <p className="small muted">
           Mau membuka {what}? Berlangganan Tutur Premium, mulai Rp29.000 per bulan. Level A1 dan A2 tetap gratis.
