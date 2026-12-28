@@ -34,6 +34,7 @@ import "./menulis.css";
 import "./kerja.css";
 import "./tonton.css";
 import "./jalur-hidup.css";
+import "./game-hidup.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";

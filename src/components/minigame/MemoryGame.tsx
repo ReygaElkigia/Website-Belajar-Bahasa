@@ -1,13 +1,16 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
-import { pickDistinct, shuffle, type Word } from "@/lib/miniGame";
+import { useEffect, useRef, useState } from "react";
+import { asker, shuffle, type Word } from "@/lib/miniGame";
+import { burst, buzz } from "@/components/lesson/lessonFx";
 import { sfx } from "@/lib/sfx";
 import { speak } from "@/lib/speech";
 import { tuu } from "@/lib/companion";
-import type { GameLang, MiniResult } from "./MiniGames";
+import { Hud, usePaused, type GameProps } from "./GameStage";
+import { floatText } from "./gameFx";
 
 const PAIRS = 6;
+const short = (w: Word) => w.word.length <= 18;
 
 interface Card {
   key: string;
@@ -19,20 +22,30 @@ interface Card {
  * Kartu Memori: semua kartu tertutup. Buka dua sekaligus untuk menemukan
  * pasangan kata dan artinya; makin sedikit langkah, makin tinggi skornya.
  */
-export function MemoryGame({ lang, pool, onFinish }: { lang: GameLang; pool: Word[]; onFinish: (r: MiniResult) => void }) {
-  const cards = useMemo<Card[]>(() => {
-    const ws = pickDistinct(
-      pool.filter((w) => w.word.length <= 18),
-      PAIRS,
-    );
+export function MemoryGame({ lang, pool, focus, onFinish }: GameProps) {
+  const [cards] = useState<Card[]>(() => {
+    const ws = asker(pool.filter(short), focus.filter(short))(PAIRS);
     return shuffle(ws.flatMap((w) => [{ key: `${w.id}:w`, w, side: "word" as const }, { key: `${w.id}:m`, w, side: "meaning" as const }]));
-  }, [pool]);
+  });
+  const grid = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState<number[]>([]);
   const [done, setDone] = useState<Set<string>>(new Set());
   const [moves, setMoves] = useState(0);
   const [wrong, setWrong] = useState(false);
-  const started = useRef(Date.now());
-  const missed = useRef<Word[]>([]);
+  // Waktu bermain, tidak termasuk saat dijeda.
+  const paused = usePaused();
+  const spent = useRef(0);
+  const since = useRef(0);
+  useEffect(() => {
+    if (paused) return;
+    since.current = Date.now();
+    return () => {
+      spent.current += Date.now() - since.current;
+      since.current = 0;
+    };
+  }, [paused]);
+  /** Berapa kali tiap kata salah dipasangkan. Meleset sekali-dua kali itu wajar: letaknya belum diketahui. */
+  const slips = useRef(new Map<Word, number>());
 
   const flip = (k: number) => {
     const c = cards[k];
@@ -47,12 +60,15 @@ export function MemoryGame({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
     if (a.w.id === b.w.id) {
       setTimeout(() => {
         sfx.right();
+        buzz(true);
+        now.forEach((x) => burst(grid.current?.children[x], "#ffd23f", 8));
+        floatText(grid.current?.children[k], "Cocok!");
         tuu({ type: "answer", correct: true, source: "card" });
         setDone((d) => new Set(d).add(a.w.id));
         setOpen([]);
       }, 380);
     } else {
-      for (const x of [a.w, b.w]) if (!missed.current.some((m) => m.id === x.id)) missed.current.push(x);
+      for (const x of [a.w, b.w]) slips.current.set(x, (slips.current.get(x) ?? 0) + 1);
       setWrong(true);
       setTimeout(() => {
         setWrong(false);
@@ -63,7 +79,7 @@ export function MemoryGame({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
 
   useEffect(() => {
     if (!cards.length || done.size < cards.length / 2) return;
-    const secs = Math.round((Date.now() - started.current) / 1000);
+    const secs = Math.round((spent.current + (since.current ? Date.now() - since.current : 0)) / 1000);
     const pairs = cards.length / 2;
     // Sempurna = langkah sama dengan jumlah pasangan; tiap langkah lebih mengurangi skor.
     const score = Math.max(20, 100 - (moves - pairs) * 6) + Math.max(0, 60 - secs);
@@ -74,7 +90,9 @@ export function MemoryGame({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
           score,
           correct: pairs,
           total: pairs,
-          missed: missed.current,
+          missed: [...slips.current].filter(([, n]) => n >= 4).map(([w]) => w),
+          // Terbuka di langkah yang sama bisa kebetulan: tidak dihitung sebagai hafal.
+          right: [],
           detail: `${moves} langkah, ${secs} detik`,
         }),
       600,
@@ -84,15 +102,12 @@ export function MemoryGame({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
 
   return (
     <div className="mg-play">
-      <div className="mg-hud">
+      <Hud score={moves} unit="langkah">
         <span className="mg-round">
-          {done.size} dari {cards.length / 2} pasangan
+          {done.size}/{cards.length / 2} pasangan
         </span>
-        <span className="mg-score">
-          {moves} <small>langkah</small>
-        </span>
-      </div>
-      <div className="mm-grid">
+      </Hud>
+      <div className="mm-grid" ref={grid}>
         {cards.map((c, k) => {
           const shown = open.includes(k) || done.has(c.w.id);
           return (
@@ -104,6 +119,7 @@ export function MemoryGame({ lang, pool, onFinish }: { lang: GameLang; pool: Wor
               data-done={done.has(c.w.id) || undefined}
               data-wrong={(wrong && open.includes(k)) || undefined}
               data-side={c.side}
+              style={{ animationDelay: `${k * 45}ms` }}
               onClick={() => flip(k)}
               aria-label={shown ? (c.side === "word" ? c.w.word : c.w.meaning) : `Kartu ${k + 1}, tertutup`}
             >
