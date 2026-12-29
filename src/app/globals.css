@@ -1116,6 +1116,18 @@ body {
   font-weight: 500;
 }
 
+/* Di HP, nama asli dan tombol suaranya selalu di baris kedua. Kalau dibiarkan membungkus sendiri,
+   tombolnya kadang turun sendirian, dan halaman melompat saat huruf situs selesai diunduh. */
+@media (max-width: 639px) {
+  .lang-title {
+    align-items: center;
+  }
+
+  .lang-title h1 {
+    flex: 0 0 100%;
+  }
+}
+
 .facts {
   margin: 0;
   display: grid;
