@@ -1,0 +1,139 @@
+/* =========================================================
+   Huruf pengganti selama huruf situs diunduh.
+   Arial (Windows, Mac, iPhone) dan Roboto (Android) diperbesar atau diperkecil supaya lebarnya sama
+   dengan M PLUS Rounded 1c (judul) dan Nunito (teks). Jadi baris tidak berpindah saat hurufnya
+   datang. Skala Arial diukur dari teks situs ini; skala Roboto dihitung dari lebar rata-ratanya.
+   Hanya huruf Latin: aksara lain tetap memakai huruf perangkat.
+   ========================================================= */
+
+@font-face {
+  font-family: "Tutur Judul Arial";
+  font-weight: 500;
+  src: local("Arial"), local("ArialMT");
+  size-adjust: 106.4%;
+  ascent-override: 101%;
+  descent-override: 30.1%;
+  line-gap-override: 8.5%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Judul Arial";
+  font-weight: 700;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  size-adjust: 102.7%;
+  ascent-override: 104.7%;
+  descent-override: 31.2%;
+  line-gap-override: 8.8%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Judul Roboto";
+  font-weight: 500;
+  src: local("Roboto Medium"), local("Roboto-Medium");
+  size-adjust: 105.6%;
+  ascent-override: 101.8%;
+  descent-override: 30.3%;
+  line-gap-override: 8.5%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Judul Roboto";
+  font-weight: 700;
+  src: local("Roboto Bold"), local("Roboto-Bold");
+  size-adjust: 109%;
+  ascent-override: 98.6%;
+  descent-override: 29.3%;
+  line-gap-override: 8.3%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Arial";
+  font-weight: 200 500;
+  src: local("Arial"), local("ArialMT");
+  size-adjust: 100.2%;
+  ascent-override: 100.9%;
+  descent-override: 35.2%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Arial";
+  font-weight: 600;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  size-adjust: 95.6%;
+  ascent-override: 105.8%;
+  descent-override: 36.9%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Arial";
+  font-weight: 700;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  size-adjust: 97.7%;
+  ascent-override: 103.5%;
+  descent-override: 36.1%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Arial";
+  font-weight: 800 1000;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  size-adjust: 99.9%;
+  ascent-override: 101.2%;
+  descent-override: 35.3%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Roboto";
+  font-weight: 200 500;
+  src: local("Roboto"), local("Roboto Regular"), local("Roboto-Regular");
+  size-adjust: 100.5%;
+  ascent-override: 100.6%;
+  descent-override: 35.1%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Roboto";
+  font-weight: 600;
+  src: local("Roboto Bold"), local("Roboto-Bold");
+  size-adjust: 101.5%;
+  ascent-override: 99.7%;
+  descent-override: 34.8%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Roboto";
+  font-weight: 700;
+  src: local("Roboto Bold"), local("Roboto-Bold");
+  size-adjust: 103.7%;
+  ascent-override: 97.5%;
+  descent-override: 34.1%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}
+
+@font-face {
+  font-family: "Tutur Teks Roboto";
+  font-weight: 800 1000;
+  src: local("Roboto Bold"), local("Roboto-Bold");
+  size-adjust: 106%;
+  ascent-override: 95.3%;
+  descent-override: 33.3%;
+  line-gap-override: 0%;
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}

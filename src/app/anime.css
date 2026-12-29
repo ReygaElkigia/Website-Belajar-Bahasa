@@ -4,9 +4,9 @@
    ========================================================= */
 
 :root {
-  --font-display: "M PLUS Rounded 1c", "Nunito Variable", system-ui, sans-serif;
+  --font-display: "M PLUS Rounded 1c", "Tutur Judul Arial", "Tutur Judul Roboto", "Nunito Variable", system-ui, sans-serif;
   --font-serif: var(--font-display);
-  --font-sans: "Nunito Variable", "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Nunito Variable", "Nunito", "Tutur Teks Arial", "Tutur Teks Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --paper: #f3f6ff;
   --sheet: #ffffff;
@@ -4477,7 +4477,9 @@ body[data-lesson] .tabbar {
 
 /* Pembuka jalur: tujuan utama bahasa */
 .path-hero-kicker {
-  justify-self: start;
+  /* Satu kotak utuh walau isinya dua baris di HP sempit. */
+  display: block;
+  width: fit-content;
   padding: 3px 12px;
   border: 2px solid var(--stroke);
   border-radius: 999px;
