@@ -14,7 +14,7 @@
   overflow: hidden;
   padding: 0;
   border: 2px solid var(--stroke);
-  border-radius: 24px;
+  border-radius: var(--r-2);
   background: #ffe9a8;
   box-shadow: var(--hard);
   color: #4a3500;
@@ -57,7 +57,7 @@
   margin: 6px 16px 16px;
   padding: 6px 20px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--pen);
   color: var(--on-pen);
   font-weight: 700;
@@ -190,7 +190,7 @@
   overflow: hidden;
   padding: 0;
   border: 2px solid var(--stroke);
-  border-radius: 22px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: var(--hard-sm);
   color: var(--ink);
@@ -351,7 +351,7 @@
 .gp-swing,
 .gp-tiles b {
   border: 2px solid #1b1f3b;
-  border-radius: 10px;
+  border-radius: var(--r-1);
   background: #fff;
 }
 
@@ -476,7 +476,7 @@
   place-items: center;
   overflow: hidden;
   border: 2px solid #1b1f3b;
-  border-radius: 12px;
+  border-radius: var(--r-1);
   backface-visibility: hidden;
 }
 
@@ -759,7 +759,7 @@ body[data-minigame] .tabbar {
 .mg-note {
   padding: 4px 14px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sheet);
   font-size: 0.92rem;
   font-weight: 700;
@@ -821,7 +821,7 @@ body[data-minigame] .tabbar {
   min-height: 60px;
   padding: 6px 16px 6px 6px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sheet);
   box-shadow: var(--hard-sm);
 }
@@ -894,7 +894,7 @@ body[data-minigame] .tabbar {
   align-items: center;
   gap: 3px;
   padding: 4px 10px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #b84300;
   color: #fff;
   font-weight: 800;
@@ -907,7 +907,7 @@ body[data-minigame] .tabbar {
   height: 14px;
   overflow: hidden;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sheet);
 }
 
@@ -944,7 +944,7 @@ body[data-minigame] .tabbar {
   left: 50%;
   padding: 10px 26px;
   border: 3px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #ffd23f;
   box-shadow: var(--hard);
   color: #1b1f3b;
@@ -987,7 +987,7 @@ body[data-minigame] .tabbar {
   width: min(340px, 100%);
   padding: 24px;
   border: 2px solid var(--stroke);
-  border-radius: 24px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: var(--hard);
   text-align: center;
@@ -1039,7 +1039,7 @@ body[data-minigame] .tabbar {
   align-self: center;
   max-width: 46ch;
   padding: 6px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: rgb(255 255 255 / 0.75);
   color: #1b1f3b;
 }
@@ -1068,7 +1068,7 @@ body[data-minigame] .tabbar {
   gap: 12px;
   padding: 10px 14px;
   border: 2px solid var(--stroke);
-  border-radius: 20px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   animation: pd-order 380ms var(--ease);
 }
@@ -1095,7 +1095,7 @@ body[data-minigame] .tabbar {
   gap: 5px;
   padding: 4px 12px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #fff3cf;
   color: #1b1f3b;
   font-weight: 700;
@@ -1173,7 +1173,7 @@ body[data-minigame] .tabbar {
 .pd-fish:focus-visible {
   outline: 3px solid #1b1f3b;
   outline-offset: 2px;
-  border-radius: 28px;
+  border-radius: var(--r-2);
 }
 
 .pd-word {
@@ -1212,7 +1212,7 @@ body[data-minigame] .tabbar {
   inset: 0 14px;
   border: 2.5px solid #1b1f3b;
   background: var(--fish);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
 }
 
 .pd-tail {
@@ -1276,7 +1276,7 @@ body[data-minigame] .tabbar {
   gap: 8px;
   padding: 22px 18px;
   border: 2px solid var(--stroke);
-  border-radius: 26px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: var(--hard);
   text-align: center;
@@ -1339,7 +1339,7 @@ body[data-minigame] .tabbar {
   align-items: center;
   gap: 4px;
   padding: 5px 14px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #eef0f8;
   font-size: 0.92rem;
   font-weight: 700;

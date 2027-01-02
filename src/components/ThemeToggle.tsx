@@ -16,7 +16,7 @@ export function ThemeToggle({ labeled = false }: { labeled?: boolean }) {
     setDark(next);
     document.documentElement.dataset.theme = next ? "dark" : "light";
     tuu({ type: "theme", dark: next });
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", next ? "#10141c" : "#f5f7fb");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#03103a");
     try {
       localStorage.setItem("tutur:theme", next ? "dark" : "light");
     } catch {

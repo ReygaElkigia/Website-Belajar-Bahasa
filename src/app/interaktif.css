@@ -227,7 +227,7 @@ html[data-theme="dark"] .globe-stage {
 
 .side-list > .glide {
   border: 2px solid color-mix(in srgb, var(--pen) 55%, transparent);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--pen-wash);
 }
 
@@ -252,7 +252,7 @@ html[data-theme="dark"] .globe-stage {
   width: 52px;
   height: 30px;
   margin-top: 4px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--pen-wash);
 }
 
@@ -312,7 +312,7 @@ html[data-theme="dark"] .globe-stage {
   margin-bottom: 12px;
   padding: 0 14px;
   border: 2px solid var(--rule);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--paper);
   color: var(--ink-2);
   font: inherit;
@@ -342,7 +342,7 @@ html[data-theme="dark"] .globe-stage {
   flex-direction: column;
   max-height: min(70vh, 620px);
   border: 2px solid var(--stroke);
-  border-radius: 20px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: var(--hard-lg);
   overflow: hidden;
@@ -403,7 +403,7 @@ html[data-theme="dark"] .globe-stage {
   gap: 12px;
   min-height: 48px;
   padding: 4px 10px;
-  border-radius: 12px;
+  border-radius: var(--r-1);
   color: var(--ink);
   text-decoration: none;
   scroll-margin: 36px 0 8px;

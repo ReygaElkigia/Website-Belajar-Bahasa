@@ -90,7 +90,7 @@ export function SideNav({ langs }: { langs: LangMeta[] }) {
   const moreOn = MORE_PATHS.some((p) => path.startsWith(p));
 
   return (
-    <nav className="side-nav" aria-label="Utama">
+    <nav className="side-nav" aria-label="Utama" style={lang ? ({ "--accent-bahasa": themeFor(lang.slug).accent } as React.CSSProperties) : undefined}>
       <div className="side-top">
         <Link href="/" className="brand side-brand" aria-label="Tutur, ke beranda">
           <span className="side-brand-mark" aria-hidden>

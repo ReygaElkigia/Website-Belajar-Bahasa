@@ -3,16 +3,20 @@
 Tutur adalah situs belajar bahasa dunia untuk penutur bahasa Indonesia:
 huruf, kosakata, frasa, kamus, video, latihan, dan latihan ujian resmi.
 
-## Arah desain: dunia anime per bahasa
+## Arah desain: malam biru
 
-Setiap bahasa punya "dunia" sendiri yang digambar sebagai pemandangan anime
-orisinal: langit bergradasi ala film animasi, matahari atau bulan bercahaya,
-awan yang hanyut, siluet landmark, dan partikel yang bergerak. Antarmuka di
-atasnya memakai bahasa visual komik: panel dengan garis tinta tebal, bayangan
-keras yang bergeser, balon kata, dan tekstur titik raster (screentone).
+Antarmuka memakai bidang datar biru laut malam, sudut tajam, potongan miring,
+dan huruf miring yang berat, terinspirasi menu gim RPG Jepang modern tetapi
+digambar sendiri: tidak ada logo, karakter, tata letak, atau aset gim lain.
+Aturannya ada di `src/app/malam.css`, yang dimuat paling akhir.
 
-Semua ilustrasi adalah SVG buatan sendiri (`src/components/anime/Scene.tsx`).
-Tidak ada karakter, logo, atau adegan dari anime tertentu.
+- Navigasi dan kartu judul selalu "malam" di kedua tema. Isi pelajaran memakai
+  bidang terang, atau gelap bila pengguna memilihnya, supaya nyaman dibaca lama.
+- Biru (`--pen`) dipakai untuk semua tombol dan tautan. Warna tiap bahasa
+  (`--accent`, `--pop`) hanya pita kecil: tepi kartu judul dan irisan di
+  belakang menu yang aktif.
+- Setiap bahasa tetap punya "dunia" sendiri: foto, nama tema, dan partikelnya.
+- Aksara yang dipelajari selalu tegak, tidak pernah dimiringkan.
 
 ## Tema per bahasa (`src/data/themes.ts`)
 
@@ -34,34 +38,33 @@ Tidak ada karakter, logo, atau adegan dari anime tertentu.
 
 Setiap tema menetapkan: 3 warna langit, matahari/bulan, warna lapisan jauh/
 tengah/dekat, `accent` (terang) dan `accentDark` (mode gelap), serta `pop`.
-Halaman bahasa, unit, huruf, ujian, dan kartu hafalan dibungkus `.themed`
-sehingga tombol, tautan, dan sorotan ikut berwarna aksen bahasanya.
-
 ## Warna dasar
 
-| Token        | Terang    | Gelap     | Peran |
-|--------------|-----------|-----------|-------|
-| `--paper`    | `#F3F6FF` | `#0E1124` | Latar halaman (dengan screentone) |
-| `--sheet`    | `#FFFFFF` | `#171B36` | Panel dan kartu |
-| `--ink`      | `#1B1F3B` | `#EEF1FF` | Teks utama |
-| `--ink-2`    | `#4E5578` | `#AAB2D8` | Teks sekunder |
-| `--stroke`   | `#1B1F3B` | `#05060F` | Garis tinta dan bayangan keras |
-| `--pen`      | aksen tema| aksen gelap tema | Tombol, tautan, fokus |
-| `--pop`      | per tema  | per tema  | Sorotan, badge |
+| Token      | Terang    | Malam / gelap | Peran |
+|------------|-----------|---------------|-------|
+| `--paper`  | `#EAF4FF` | `#020A26`     | Latar halaman dengan pita cahaya miring |
+| `--sheet`  | `#FFFFFF` | `#071B52`     | Panel dan kartu |
+| `--ink`    | `#06194D` | `#F0F8FF`     | Teks utama |
+| `--ink-2`  | `#3B5288` | `#A9C8F2`     | Teks sekunder |
+| `--stroke` | `#0A2F8F` | `#2A63CF`     | Garis bidang |
+| `--bayang` | `#A5D3FF` | `#0B3AA6`     | Bidang geser di belakang panel (`--hard`) |
+| `--pen`    | `#0B50E0` | `#5AD7FF`     | Tombol, tautan, fokus |
+
+Teks di atas `--pen` memakai `--on-pen`, bukan putih langsung, karena di tema
+gelap `--pen` berwarna muda.
 
 ## Tipografi
 
-- **M PLUS Rounded 1c** (700, 800): judul, nama bahasa, angka besar. Huruf
-  bulat khas antarmuka anime; juga mendukung kana dan kanji.
-- **Nunito** (variable): teks dan antarmuka.
+- **Nunito** miring 900: judul halaman, menu, tombol, dan angka besar.
+- **Nunito** tegak: teks dan antarmuka.
 - Aksara lain memakai font sistem lewat `:lang()`.
 
 ## Bentuk
 
-- Panel: border 2px `--stroke`, radius 20px, bayangan keras `4px 4px 0`.
-- Tombol: pil, border 2px, bayangan keras 3px; naik saat hover, turun saat ditekan.
-- Balon kata (hero beranda): border 3px, ekor miring.
-- Kartu hafalan: kertas bergaris yang melayang di atas pemandangan bahasa.
+- Sudut: `--r-1`, `--r-2`, `--r-pill` (3 sampai 4px). Jangan menulis radius langsung.
+- Tombol: jajar genjang lewat `clip-path`; warna menyapu dari kiri saat hover.
+  Garis fokus digambar di dalam tombol karena bagian luarnya terpotong.
+- Kemiringan semua bidang: `--miring` (-12 derajat).
 
 ## Gerak (fluid)
 
@@ -69,6 +72,7 @@ sehingga tombol, tautan, dan sorotan ikut berwarna aksen bahasanya.
   ke dunia bahasa berikutnya.
 - Parallax: lapisan pemandangan bergeser mengikuti kursor dan scroll.
 - Partikel CSS per tema; kincir angin berputar; bintang berkelip; awan hanyut.
+- Sapuan tiga bilah miring saat pindah halaman (`components/fx/Sapuan.tsx`).
 - Transisi halaman (`app/template.tsx`) dan kemunculan saat scroll
   (`animation-timeline: view()`, hanya di peramban yang mendukung).
 - Umpan balik: jawaban benar "pop", jawaban salah bergetar, tombol dengar berdenyut.

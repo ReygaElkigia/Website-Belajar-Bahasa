@@ -517,7 +517,7 @@ body[data-exam] .fx-layer {
 .cbt-btn-primary {
   border-color: var(--pen-strong);
   background: var(--pen);
-  color: #fff;
+  color: var(--on-pen);
 }
 
 .cbt-btn-primary:hover {
@@ -659,7 +659,7 @@ body[data-exam] .fx-layer {
   height: 100%;
   padding: 12px 14px;
   border: 2px solid var(--stroke, var(--rule-strong));
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: 0 3px 0 var(--stroke, var(--rule-strong));
   color: var(--ink);
@@ -687,7 +687,7 @@ body[data-exam] .fx-layer {
   height: 6px;
   margin-top: 4px;
   overflow: hidden;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: var(--sheet-2, var(--rule));
 }
 
@@ -741,7 +741,7 @@ body[data-exam] .fx-layer {
   min-height: 52px;
   padding: 8px 12px;
   border: 1px solid var(--rule-strong);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
@@ -816,7 +816,7 @@ body[data-exam] .fx-layer {
   display: inline-block;
   margin-left: 8px;
   padding: 1px 8px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: var(--ok-wash);
   color: var(--ink);
   font-size: 12px;

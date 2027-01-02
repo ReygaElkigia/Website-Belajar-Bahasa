@@ -213,7 +213,7 @@
   gap: 10px;
   padding: 12px 26px;
   border: 3px solid #1b1f3b;
-  border-radius: 20px;
+  border-radius: var(--r-2);
   background: #ff8a3d;
   box-shadow: 0 6px 0 #1b1f3b;
   color: #1b1f3b;
@@ -409,7 +409,7 @@
   grid-column: 1 / -1;
   height: 14px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sheet-2);
   overflow: hidden;
 }
@@ -417,7 +417,7 @@
 .lesson-goal-bar i {
   display: block;
   height: 100%;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--pen);
   animation: goal-fill 1100ms 900ms var(--ease) backwards;
 }
@@ -460,7 +460,7 @@
   min-height: 56px;
   padding: 8px 14px;
   border: 2px solid var(--rule-strong);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;

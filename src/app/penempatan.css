@@ -36,7 +36,7 @@
   min-height: 60px;
   padding: 8px 14px;
   border: 2px solid var(--rule-strong);
-  border-radius: 18px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
@@ -61,7 +61,7 @@
   height: 32px;
   padding: 0 8px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--highlight);
   color: #1b1f3b;
   font: 700 0.95rem / 1 var(--font-display);
@@ -151,7 +151,7 @@
   gap: 3px;
   padding: 5px 9px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #fff;
   color: #1b1f3b;
   font: 700 0.88rem / 1 var(--font-display);
@@ -250,7 +250,7 @@
   min-height: 54px;
   padding: 8px 16px;
   border: 2px solid var(--stroke);
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: 0 4px 0 var(--stroke);
   color: var(--ink);
@@ -352,7 +352,7 @@
 .pt-room .dl-end-card .pt-climb {
   overflow: hidden;
   border: 2px solid var(--stroke);
-  border-radius: 20px;
+  border-radius: var(--r-2);
   /* Di layar lebar gunungnya dibatasi supaya tombol di bawahnya tetap terlihat. */
   max-width: max(260px, 44vh);
 }
@@ -368,7 +368,7 @@
 
 .pt-up {
   padding: 6px 16px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--ok-wash);
   color: #0d4a30;
   font-weight: 700;
@@ -416,7 +416,7 @@
   place-items: center;
   width: 24px;
   height: 24px;
-  border-radius: 8px;
+  border-radius: var(--r-1);
   background: #1f8a56;
   color: #fff;
 }

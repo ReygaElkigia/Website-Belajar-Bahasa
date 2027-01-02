@@ -661,7 +661,7 @@ body {
   font-weight: 600;
   letter-spacing: -0.03em;
   color: var(--ink);
-  border-radius: 8px;
+  border-radius: var(--r-1);
   overflow-wrap: anywhere;
 }
 
@@ -1843,7 +1843,7 @@ body {
   align-items: center;
   padding: 20px 22px;
   border: 1px solid var(--rule);
-  border-radius: 18px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   scroll-margin-top: 90px;
 }
@@ -1859,7 +1859,7 @@ body {
   place-items: center;
   width: 52px;
   height: 52px;
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet-2);
   color: var(--ink-3, #9aa3ad);
 }
@@ -1893,7 +1893,7 @@ body {
   min-height: 64px;
   padding: 12px 14px;
   border: 1px solid var(--rule);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   color: var(--ink);
   text-decoration: none;
@@ -2498,7 +2498,7 @@ body {
 
 .dict-topic {
   border: 2px solid var(--rule);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 
@@ -2523,7 +2523,7 @@ body {
 .dict-topic > summary:focus-visible {
   outline: 3px solid var(--pen);
   outline-offset: 2px;
-  border-radius: 14px;
+  border-radius: var(--r-2);
 }
 
 .dict-topic-name {
@@ -2660,7 +2660,7 @@ body {
 .unit-index > summary:focus-visible {
   outline: 3px solid var(--pen);
   outline-offset: 4px;
-  border-radius: 8px;
+  border-radius: var(--r-1);
 }
 
 /* HP: baris kosakata lebih padat. Arti, jenis kata, dan lencana penutur asli satu baris;
