@@ -26,9 +26,9 @@
 
 .stage-here {
   padding: 1px 8px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--pen);
-  color: #fff;
+  color: var(--on-pen);
   font-weight: 700;
 }
 
@@ -183,7 +183,7 @@
   min-height: 48px;
   padding: 3px;
   border: 2px solid var(--rule);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
@@ -198,7 +198,7 @@
   align-self: stretch;
   align-content: center;
   padding: 4px 6px;
-  border-radius: 10px;
+  border-radius: var(--r-1);
   background: var(--paper, rgba(0, 0, 0, 0.04));
   line-height: 1.15;
   text-align: center;
@@ -223,11 +223,11 @@
 
 .path-level-chip[aria-pressed="true"] .path-level-chip-badge {
   background: var(--pen);
-  color: #fff;
+  color: var(--on-pen);
 }
 
 .path-level-chip[aria-pressed="true"] .path-level-chip-badge .tiny {
-  color: #fff;
+  color: var(--on-pen);
 }
 
 .path-level-chip:focus-visible {
@@ -327,7 +327,7 @@
 .path-level-cover-toggle:focus-visible {
   outline: 3px solid var(--pen);
   outline-offset: 2px;
-  border-radius: 8px;
+  border-radius: var(--r-1);
 }
 
 .path-level-cover:not([data-open]) ul,
@@ -395,7 +395,7 @@
   min-height: 40px;
   padding: 6px 10px;
   border: 1px solid var(--rule);
-  border-radius: 10px;
+  border-radius: var(--r-1);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
@@ -634,7 +634,7 @@
   width: 44px;
   height: 44px;
   border: 2px solid var(--stroke);
-  border-radius: 12px;
+  border-radius: var(--r-1);
   background: var(--pop);
   color: #1b1f3b;
 }

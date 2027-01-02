@@ -1,0 +1,656 @@
+/* =========================================================
+   Malam biru: bahasa visual Tutur. Dimuat paling akhir.
+
+   Bidang datar biru laut malam, sudut tajam, potongan miring, dan huruf
+   miring yang berat. Navigasi dan kartu judul selalu "malam"; isi pelajaran
+   tetap di bidang terang (atau gelap bila pengguna memilihnya) supaya
+   nyaman dibaca lama. Warna tiap bahasa (--accent, --pop) menjadi pita
+   kecil, bukan warna utama.
+   ========================================================= */
+
+:root {
+  --r-1: 3px;
+  --r-2: 4px;
+  --r-card: 4px;
+  --r-pill: 3px;
+  --miring: -12deg;
+
+  --laut-0: #020a26;
+  --laut-1: #03103a;
+  --laut-2: #0a2a86;
+  --laut-3: #0b50e0;
+  --es: #5ad7ff;
+  --merah-teks: #a3192c;
+  --di-merah: #ffffff;
+
+  --bayang: #a5d3ff;
+  --hard: 6px 6px 0 var(--bayang);
+  --hard-sm: 3px 3px 0 var(--bayang);
+  --hard-lg: 10px 10px 0 var(--bayang);
+}
+
+:root,
+.themed {
+  --pen: var(--laut-3);
+  --pen-strong: #073bb0;
+  --pen-wash: #dcebff;
+}
+
+:root {
+  --paper: #eaf4ff;
+  --sheet: #ffffff;
+  --sheet-2: #e0eeff;
+  --ink: #06194d;
+  --ink-2: #3b5288;
+  --rule: #c2dbf8;
+  --rule-strong: #8db6ea;
+  --stroke: #0a2f8f;
+  --tone: transparent;
+}
+
+/* Palet malam: tema gelap, dan bagian yang selalu malam di kedua tema. */
+:root[data-theme="dark"],
+:root[data-theme="dark"] .themed,
+.side-nav,
+.site-header,
+.tabbar,
+.themed .hero-card,
+.hero-card,
+.foryou-card,
+.home-hero .home-hero-copy {
+  --pen: var(--es);
+  --pen-strong: #a6ebff;
+  --pen-wash: #0e3a8f;
+  --on-pen: #03103a;
+}
+
+:root[data-theme="dark"],
+.side-nav,
+.site-header,
+.tabbar,
+.hero-card,
+.foryou-card,
+.home-hero .home-hero-copy {
+  --paper: #020a26;
+  --sheet: #071b52;
+  --sheet-2: #0d2a72;
+  --ink: #f0f8ff;
+  --ink-2: #a9c8f2;
+  --rule: #17409a;
+  --rule-strong: #2f67c9;
+  --stroke: #2a63cf;
+  --bayang: #0b3aa6;
+  --margin: #ff8a9c;
+  --merah-teks: #ffb6c1;
+  --di-merah: #03103a;
+  --ok: #5fe0b4;
+  --ok-wash: #0c3f4d;
+  --bad-wash: #431a45;
+  --warn: #ffd072;
+  --highlight: color-mix(in srgb, var(--pop) 45%, #071b52);
+}
+
+/* ---------- Latar ---------- */
+
+body {
+  background-image: none;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(112deg, transparent 58%, color-mix(in srgb, var(--es) 11%, transparent) 58.1% 69%, transparent 69.1%),
+    linear-gradient(112deg, transparent 72%, color-mix(in srgb, var(--laut-3) 9%, transparent) 72.1% 75%, transparent 75.1%),
+    linear-gradient(180deg, transparent 45%, color-mix(in srgb, var(--laut-3) 14%, transparent));
+  pointer-events: none;
+}
+
+/* ---------- Huruf ---------- */
+
+h1,
+h2,
+.brand,
+.score,
+.stats dd,
+.unit-num,
+.step-num,
+.dash-tile-value,
+.rail-stat b,
+.btn {
+  font-style: italic;
+  font-weight: 900;
+}
+
+h1 {
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+h2 {
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  font-weight: 800;
+}
+
+/* Aksara yang sedang dipelajari tampil tegak dan apa adanya. */
+:is(h1, h2, h3, .btn) [lang]:not([lang="id"]),
+:is(h1, h2, h3, .btn)[lang]:not([lang="id"]),
+.native[lang] {
+  font-style: normal;
+  letter-spacing: normal;
+}
+
+/* ---------- Tombol ---------- */
+
+.btn {
+  --potong: 12px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  clip-path: polygon(var(--potong) 0, 100% 0, calc(100% - var(--potong)) 100%, 0 100%);
+  background-color: var(--btn-bg);
+  background-image: linear-gradient(105deg, var(--sapu, var(--laut-3)) 50%, transparent 50.1%);
+  background-position: 100% 0;
+  background-repeat: no-repeat;
+  background-size: 240% 100%;
+  letter-spacing: -0.01em;
+  transition:
+    background-position 260ms var(--ease),
+    color 120ms ease,
+    transform 180ms var(--ease);
+}
+
+.btn:not(.btn-primary):not(.btn-quiet) {
+  --btn-bg: color-mix(in srgb, var(--pen) 16%, var(--sheet));
+  --sapu: var(--pen);
+}
+
+.btn-primary {
+  --sapu: var(--laut-1);
+}
+
+:is(.hero-card, .foryou-card, .home-hero-copy, .site-header, [data-theme="dark"]) .btn-primary {
+  --sapu: #ffffff;
+}
+
+.btn:hover {
+  transform: translateX(3px);
+  box-shadow: none;
+}
+
+.btn:active {
+  transform: translateX(3px) scale(0.97);
+  box-shadow: none;
+}
+
+.btn:not(.btn-quiet):not(:disabled):not([aria-disabled="true"]):hover {
+  background-position: 0 0;
+}
+
+.btn:not(.btn-primary):not(.btn-quiet):not(:disabled):not([aria-disabled="true"]):hover {
+  color: var(--on-pen);
+}
+
+.btn-quiet {
+  clip-path: none;
+  background-image: none;
+}
+
+/* Garis fokus biasa terpotong clip-path, jadi digambar di dalam tombol. */
+.btn:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: -6px;
+}
+
+.btn-sm {
+  --potong: 8px;
+}
+
+.btn-lg {
+  --potong: 16px;
+  padding-inline: 32px;
+}
+
+/* ---------- Bidang ---------- */
+
+.panel,
+.entry,
+.exam-card,
+.card-face,
+.exam-passage,
+.lang-card,
+.flash-panel {
+  border-width: 1.5px;
+}
+
+.rail-card,
+.dash-tile,
+.dash-panel {
+  border: 0;
+  box-shadow: var(--hard-sm);
+}
+
+/* ---------- Kartu judul halaman ---------- */
+
+.hero-card,
+.foryou-card,
+.home-hero .home-hero-copy {
+  color: var(--ink);
+  border: 0;
+  background:
+    linear-gradient(112deg, transparent 70%, rgb(90 215 255 / 0.16) 70.1% 82%, rgb(90 215 255 / 0.32) 82.1%),
+    linear-gradient(100deg, var(--laut-1) 20%, var(--laut-2) 72%, #0c48c4);
+}
+
+.hero-card h1 {
+  font-size: clamp(38px, 6vw, 68px);
+}
+
+.foryou-hello h2 {
+  font-size: clamp(28px, 4vw, 46px);
+  line-height: 1;
+}
+
+/* Pita warna bahasa di tepi atas kartu judul. */
+.hero-card::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 28px;
+  width: 132px;
+  height: 12px;
+  background: linear-gradient(90deg, var(--accent) 62%, var(--pop) 62.1%);
+  transform: skewX(var(--miring));
+}
+
+/* ---------- Pemandangan ---------- */
+
+.anime-hero {
+  border-bottom: 0;
+}
+
+.anime-hero::after {
+  inset: 0;
+  height: auto;
+  background:
+    linear-gradient(112deg, rgb(3 16 58 / 0.82) 0 24%, rgb(6 40 140 / 0.5) 24.1% 40%, rgb(11 80 224 / 0.2) 40.1%),
+    linear-gradient(to top, rgb(3 16 58 / 0.6), transparent 60%);
+}
+
+/* Nama tema menjadi tulisan besar di atas foto, bukan label kecil. */
+.anime-hero .theme-tag {
+  top: 18px;
+  right: auto;
+  left: var(--gutter);
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: rgb(255 255 255 / 0.3);
+  font-size: clamp(34px, 7vw, 84px);
+  font-style: italic;
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+}
+
+.anime-hero .theme-tag i {
+  display: none;
+}
+
+/* ---------- Navigasi ---------- */
+
+.side-nav {
+  border-right: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 78% 90%, transparent 0 74px, rgb(90 215 255 / 0.5) 75px 77px, transparent 78px),
+    radial-gradient(circle at 78% 90%, rgb(90 215 255 / 0.28) 0 58px, transparent 59px),
+    linear-gradient(112deg, transparent 62%, rgb(90 215 255 / 0.1) 62.2%),
+    linear-gradient(180deg, var(--laut-0), var(--laut-2) 66%, #0c55d8);
+}
+
+.side-nav .side-brand,
+.side-nav .side-brand:hover {
+  color: #fff;
+}
+
+.side-brand-mark {
+  border: 0;
+  background: var(--es);
+  color: var(--laut-1);
+  box-shadow: none;
+  transform: skewX(var(--miring));
+}
+
+.side-nav .side-item {
+  min-height: 48px;
+  color: #d5e9ff;
+  font-style: italic;
+  font-weight: 900;
+}
+
+.side-nav .side-item:hover {
+  background: none;
+  color: var(--es);
+}
+
+.side-nav .side-ico {
+  width: 30px;
+  height: 30px;
+  background: none;
+  color: inherit;
+}
+
+.side-nav .side-avatar {
+  background: var(--es);
+  color: var(--laut-1);
+}
+
+.side-nav .side-item[aria-current="page"],
+.side-nav .side-item[data-on] {
+  border-color: transparent;
+  background: none;
+  color: var(--es);
+}
+
+/* Huruf gelap hanya setelah bidang putihnya terpasang di belakangnya. */
+.side-nav .side-list[data-glide="on"] .side-item[aria-current="page"],
+.side-nav .side-list[data-glide="on"] .side-item[data-on],
+.tabbar[data-glide="on"] a[aria-current="page"],
+.tabbar[data-glide="on"] button[data-on] {
+  color: var(--laut-1);
+}
+
+/* Penanda: bidang putih miring dengan irisan warna bahasa di belakangnya. */
+.side-list > .glide {
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.side-list > .glide::before,
+.side-list > .glide::after {
+  content: "";
+  position: absolute;
+  inset: 3px -10px 3px 0;
+  background: #fff;
+  transform: skewX(var(--miring));
+}
+
+.side-list > .glide::before {
+  inset: 9px -18px -3px 10px;
+  background: var(--accent-bahasa, var(--es));
+}
+
+/* Lembar dan menu yang muncul dari navigasi. */
+.side-more-menu {
+  box-shadow: 0 18px 40px rgb(2 10 38 / 0.5);
+}
+
+.site-header {
+  border-bottom: 0;
+  background: linear-gradient(112deg, var(--laut-0) 46%, var(--laut-2) 46.2%);
+  color: var(--ink);
+}
+
+.tabbar {
+  border-top: 0;
+  background: linear-gradient(112deg, var(--laut-0) 40%, var(--laut-1) 40.2% 74%, var(--laut-2) 74.2%);
+}
+
+.tabbar a,
+.tabbar button {
+  color: #b9d6fb;
+  font-weight: 800;
+}
+
+.tabbar a[aria-current="page"],
+.tabbar button[data-on] {
+  color: var(--es);
+}
+
+.tabbar > .glide {
+  justify-items: stretch;
+}
+
+.tabbar > .glide::before {
+  width: auto;
+  height: auto;
+  margin: 5px 3px;
+  border-radius: 0;
+  background: #fff;
+  transform: skewX(var(--miring));
+}
+
+.lang-subnav {
+  border-bottom: 0;
+  box-shadow: 0 3px 0 var(--bayang);
+}
+
+.lang-subnav-id {
+  border: 0;
+  background: none;
+}
+
+.lang-subnav-tabs a {
+  padding-inline: 16px;
+  font-weight: 800;
+}
+
+.lang-subnav-tabs a[aria-current="page"] {
+  border-radius: 0;
+  background: var(--pen);
+  color: var(--on-pen);
+  box-shadow: none;
+  clip-path: polygon(9px 0, 100% 0, calc(100% - 9px) 100%, 0 100%);
+}
+
+/* ---------- Angka ringkasan ---------- */
+
+.dash-tile-value {
+  font-size: 40px;
+  letter-spacing: -0.04em;
+}
+
+.dash-tile-title {
+  font-size: 28px;
+}
+
+.dash-tile-icon {
+  background: none;
+}
+
+.rail-stat b {
+  font-size: 21px;
+}
+
+/* ---------- Layar menengah dan lebar ---------- */
+
+@media (min-width: 1280px) {
+  /* Menu menuruni garis miring yang sama dengan bidang lainnya. */
+  .side-nav .side-list > li:not(.glide) {
+    padding-left: calc(var(--n, 0) * 3px);
+  }
+  .side-list > li:nth-child(3) { --n: 1; }
+  .side-list > li:nth-child(4) { --n: 2; }
+  .side-list > li:nth-child(5) { --n: 3; }
+  .side-list > li:nth-child(6) { --n: 4; }
+  .side-list > li:nth-child(7) { --n: 5; }
+  .side-list > li:nth-child(8) { --n: 6; }
+  .side-list > li:nth-child(9) { --n: 7; }
+  .side-list > li:nth-child(10) { --n: 8; }
+  .side-list > li:nth-child(11) { --n: 9; }
+  .side-list > li:nth-child(12) { --n: 10; }
+
+  .side-nav .side-item {
+    gap: 10px;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* ---------- Gerak ---------- */
+
+.sapuan {
+  position: fixed;
+  inset: 0;
+  z-index: 190;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sapuan i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 46vw;
+  background: var(--laut-2);
+  transform: translateX(-90vw) skewX(var(--miring));
+  animation: sapuan 460ms cubic-bezier(0.5, 0, 0.3, 1) both;
+}
+
+.sapuan i:nth-child(2) {
+  width: 22vw;
+  background: var(--es);
+  animation-delay: 50ms;
+}
+
+.sapuan i:nth-child(3) {
+  width: 9vw;
+  background: #fff;
+  animation-delay: 100ms;
+}
+
+@keyframes sapuan {
+  to {
+    transform: translateX(130vw) skewX(var(--miring));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter {
+    animation-name: masuk;
+    animation-duration: 420ms;
+  }
+
+  .hero-card > *,
+  .foryou-card > * {
+    animation: masuk-miring 480ms var(--ease) backwards;
+  }
+  .hero-card > :nth-child(2),
+  .foryou-card > :nth-child(2) {
+    animation-delay: 60ms;
+  }
+  .hero-card > :nth-child(n + 3),
+  .foryou-card > :nth-child(n + 3) {
+    animation-delay: 120ms;
+  }
+
+  .anime-hero .theme-tag {
+    animation: masuk-miring 620ms var(--ease) backwards;
+  }
+}
+
+@keyframes masuk {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes masuk-miring {
+  from {
+    transform: translateX(-36px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+  .btn:hover,
+  .btn:active {
+    transform: none;
+  }
+}
+
+/* ---------- Penyesuaian per bagian ---------- */
+
+.side-rail {
+  background: none;
+}
+
+.dash-tile-value small,
+.foryou-go-sub,
+.btn small {
+  font-style: normal;
+  letter-spacing: normal;
+}
+
+.exam-card h3,
+.exam-card strong:first-child {
+  font-style: italic;
+  font-weight: 900;
+}
+
+:root[data-theme="dark"] .rail-stat[data-k="xp"] {
+  color: #ffd072;
+}
+
+.home-hero-copy h1 {
+  font-size: clamp(34px, 5vw, 58px);
+}
+
+.hero-stats dd {
+  font-style: italic;
+  font-weight: 900;
+  font-size: 30px;
+  letter-spacing: -0.04em;
+}
+
+.lang-card .lang-name strong,
+.lang-card h3 {
+  font-style: italic;
+  font-weight: 900;
+}
+
+/* Menu ikon: tanpa hiasan bulan supaya ikon paling bawah tetap jelas. */
+@media (max-width: 1279px) {
+  .side-nav {
+    background:
+      linear-gradient(112deg, transparent 62%, rgb(90 215 255 / 0.1) 62.2%),
+      linear-gradient(180deg, var(--laut-0), var(--laut-2) 66%, #0c55d8);
+  }
+}
+
+/* Sapaan panjang (misalnya Rusia) mengecil supaya balonnya tidak keluar layar HP. */
+@media (max-width: 640px) {
+  .home-hero .bubble .hero-say {
+    font-size: clamp(18px, calc((100vw - 248px) / var(--w, 5)), 32px) !important;
+  }
+}
+
+/* Label obrolan: biru tetap, karena aksen beberapa bahasa kurang kontras dengan teksnya. */
+.tuu-chat {
+  background: var(--laut-3);
+  color: #fff;
+}
+
+/* Jawaban yang sudah diperiksa selalu berlatar hijau atau merah muda terang, juga di tema
+   gelap, jadi teks dan tombol suara di dalamnya kembali memakai warna tema terang. */
+.ex-option[data-state],
+.lesson-foot[data-result] {
+  --sheet: #ffffff;
+  --ink: #06194d;
+  --ink-2: #3b5288;
+  --stroke: #0a2f8f;
+  --pen: var(--laut-3);
+  --on-pen: #ffffff;
+}

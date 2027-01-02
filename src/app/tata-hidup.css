@@ -50,7 +50,7 @@
   height: 100%;
   padding: 14px;
   border: 2px solid var(--stroke);
-  border-radius: 18px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: var(--hard-sm);
   color: var(--ink);
@@ -69,7 +69,7 @@
   width: 36px;
   height: 36px;
   border: 2px solid var(--stroke);
-  border-radius: 12px;
+  border-radius: var(--r-1);
   background: var(--sheet-2);
   font: 700 0.95rem var(--font-display);
   transition: transform 220ms var(--ease);
@@ -206,7 +206,7 @@
   gap: 14px;
   padding: 14px 16px;
   border: 2px solid var(--rule);
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   transition: border-color 200ms ease, transform 200ms var(--ease), box-shadow 200ms ease;
 }
@@ -239,7 +239,7 @@
   min-height: 36px;
   padding: 0 14px;
   border: 2px dashed var(--rule-strong);
-  border-radius: 10px;
+  border-radius: var(--r-1);
   background: var(--sheet-2);
   color: var(--ink-2);
   font: 700 0.9rem var(--font-sans);
@@ -258,7 +258,7 @@
   gap: 14px;
   padding: 16px;
   border: 2px solid var(--stroke);
-  border-radius: 18px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 
@@ -307,7 +307,7 @@
   min-height: 44px;
   padding: 6px 12px;
   border: 2px solid var(--edge);
-  border-radius: 12px;
+  border-radius: var(--r-1);
   background: color-mix(in srgb, var(--role) 10%, var(--sheet));
   color: var(--ink);
   font: inherit;
@@ -360,7 +360,7 @@ button.gd-seg:hover {
 
 .gd-info b {
   padding: 2px 12px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--role);
   color: #fff;
 }
@@ -372,7 +372,7 @@ button.gd-seg:hover {
   gap: 14px;
   padding: 18px;
   border: 2px solid var(--stroke);
-  border-radius: 18px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 
@@ -392,7 +392,7 @@ button.gd-seg:hover {
   gap: 10px;
   padding: 14px;
   border: 2px dashed var(--rule-strong);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet-2);
 }
 
@@ -423,7 +423,7 @@ button.gd-seg:hover {
   max-width: 100%;
   padding: 8px 16px;
   border: 2px solid var(--stroke);
-  border-radius: 12px;
+  border-radius: var(--r-1);
   background: var(--sheet);
   box-shadow: var(--hard-sm);
   color: var(--ink);

@@ -66,7 +66,7 @@
   width: 40px;
   height: 4px;
   margin: 0 auto 6px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: var(--rule);
 }
 
@@ -95,7 +95,7 @@
   gap: 6px;
   padding: 10px 2px 8px;
   border: 2px solid var(--rule);
-  border-radius: 16px;
+  border-radius: var(--r-2);
   color: var(--ink);
   font-size: 12px;
   font-weight: 700;
@@ -111,7 +111,7 @@
   place-items: center;
   width: 36px;
   height: 36px;
-  border-radius: 12px;
+  border-radius: var(--r-1);
   background: color-mix(in srgb, var(--pen) 12%, transparent);
   color: var(--pen);
 }

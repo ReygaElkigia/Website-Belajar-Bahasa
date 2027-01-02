@@ -83,7 +83,7 @@
   margin: 0 0.12em;
   padding: 0 0.3em;
   border: 2px dashed var(--pen);
-  border-radius: 10px;
+  border-radius: var(--r-1);
   background: var(--pen-wash);
   line-height: 1.35;
   text-align: center;
@@ -118,7 +118,7 @@
   min-height: 80px;
   padding: 14px;
   border: 2px dashed var(--rule-strong);
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet-2);
   transition: border-color 200ms ease;
 }
@@ -137,7 +137,7 @@
   max-width: 100%;
   padding: 8px 15px;
   border: 2px solid var(--stroke);
-  border-radius: 13px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: 0 3px 0 var(--stroke);
   color: var(--ink);
@@ -216,7 +216,7 @@ html[data-theme="dark"] .ks-tile:not([data-used], [data-state]) {
 .ks-missed li {
   padding: 12px 14px;
   border: 2px solid var(--rule);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 

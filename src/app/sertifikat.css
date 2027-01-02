@@ -23,7 +23,7 @@
   min-height: 44px;
   padding: 0 14px;
   border: 1.5px solid var(--rule);
-  border-radius: 12px;
+  border-radius: var(--r-1);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
@@ -209,7 +209,7 @@
   place-items: center;
   width: 64px;
   height: 64px;
-  border-radius: 18px;
+  border-radius: var(--r-2);
   flex: none;
 }
 

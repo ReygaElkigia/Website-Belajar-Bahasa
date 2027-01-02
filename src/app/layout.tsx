@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/nunito";
-import "@fontsource/m-plus-rounded-1c/latin-500.css";
-import "@fontsource/m-plus-rounded-1c/latin-700.css";
+import "@fontsource-variable/nunito/wght-italic.css";
 import "./huruf-cadangan.css";
 import "./globals.css";
 import "./anime.css";
@@ -39,6 +38,7 @@ import "./game-hidup.css";
 import "./harian-hidup.css";
 import "./penempatan.css";
 import "./balapan.css";
+import "./malam.css";
 import { SiteHeader, TabBar } from "@/components/SiteHeader";
 import { SideNav, SideRail } from "@/components/AppShell";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -49,6 +49,7 @@ import { LazyCompanion } from "@/components/companion/LazyCompanion";
 import { FxLayer } from "@/components/fx/FxLayer";
 import { HeroGuard } from "@/components/fx/HeroGuard";
 import { WorldTransition } from "@/components/fx/WorldTransition";
+import { Sapuan } from "@/components/fx/Sapuan";
 import { QuickSearchHost } from "@/components/search/QuickSearchHost";
 import { languages } from "@/data";
 import { PHOTO_ART } from "@/components/anime/ScenePhoto";
@@ -78,7 +79,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f5f7fb",
+  themeColor: "#03103a",
 };
 
 // Tema terang adalah bawaan; tema gelap hanya bila pengguna memilihnya lewat tombol.
@@ -108,6 +109,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <LazyCompanion />
         <FxLayer />
         <HeroGuard />
+        <Sapuan />
         <WorldTransition langs={langMeta} />
         <PwaBoot />
         <SoundDirector />

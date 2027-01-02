@@ -95,7 +95,7 @@
   padding: 22px 22px 0;
   overflow: hidden;
   border: 2px solid var(--stroke);
-  border-radius: 22px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: var(--hard-sm);
 }
@@ -129,7 +129,7 @@
 .kr-count {
   padding: 4px 12px;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sheet);
   font-weight: 800;
 }
@@ -151,7 +151,7 @@
   height: 14px;
   overflow: hidden;
   border: 2px solid var(--stroke);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sheet);
 }
 
@@ -191,7 +191,7 @@
   margin-bottom: 16px;
   padding: 12px 16px;
   border: 2px solid var(--stroke);
-  border-radius: 20px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 
@@ -228,7 +228,7 @@
   grid-template-columns: auto minmax(0, 1fr);
   gap: 10px;
   padding: 12px 16px;
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: #ffe9a8;
   color: #4a3500;
   font-weight: 700;
@@ -277,7 +277,7 @@
   display: grid;
   gap: 10px;
   padding: 12px 16px;
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: #ffe3e9;
   color: #6b1024;
   scroll-margin-bottom: 100px;
@@ -306,7 +306,7 @@ p.kr-why {
 
 .kr-heard {
   padding: 10px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet-2);
 }
 
@@ -315,7 +315,7 @@ p.kr-why {
   gap: 4px;
   padding: 14px 16px;
   border: 2px solid var(--pen);
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 
@@ -358,7 +358,7 @@ p.kr-why {
   gap: 18px;
   padding: 18px 18px 0;
   border: 2px solid var(--stroke);
-  border-radius: 22px;
+  border-radius: var(--r-2);
   background: var(--pen-wash);
 }
 
@@ -409,7 +409,7 @@ p.kr-why {
   gap: 12px;
   padding: 12px 14px;
   border: 2px solid var(--stroke);
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   counter-increment: poin;
 }
@@ -449,7 +449,7 @@ p.kr-why {
   min-height: 50px;
   padding: 10px 16px;
   border: 2px solid var(--stroke);
-  border-radius: 14px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: 0 3px 0 var(--stroke);
   color: var(--ink);
@@ -475,7 +475,7 @@ p.kr-why {
   gap: 12px 18px;
   padding: 16px;
   border: 2px solid var(--stroke);
-  border-radius: 20px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 
@@ -533,7 +533,7 @@ p.kr-why {
   width: 100%;
   padding: 12px 14px;
   border: 2px solid var(--rule);
-  border-radius: 16px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
@@ -570,7 +570,7 @@ p.kr-why {
   gap: 10px;
   padding: 16px;
   border: 2px solid var(--stroke);
-  border-radius: 18px;
+  border-radius: var(--r-2);
   background: var(--sheet);
 }
 
@@ -593,7 +593,7 @@ p.kr-why {
   min-height: 220px;
   padding: 24px 20px;
   border: 2px solid var(--stroke);
-  border-radius: 22px;
+  border-radius: var(--r-2);
   background: var(--sheet);
   box-shadow: var(--hard-sm);
   text-align: center;
