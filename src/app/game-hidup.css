@@ -691,6 +691,7 @@ body[data-minigame] .tabbar {
   left: 0;
   width: 100%;
   height: 110px;
+  overflow: visible;
 }
 
 .mg-weed {
@@ -1173,7 +1174,7 @@ body[data-minigame] .tabbar {
 .pd-fish:focus-visible {
   outline: 3px solid #1b1f3b;
   outline-offset: 2px;
-  border-radius: var(--r-2);
+  border-radius: 28px;
 }
 
 .pd-word {
@@ -1212,7 +1213,7 @@ body[data-minigame] .tabbar {
   inset: 0 14px;
   border: 2.5px solid #1b1f3b;
   background: var(--fish);
-  border-radius: var(--r-pill);
+  border-radius: 999px;
 }
 
 .pd-tail {

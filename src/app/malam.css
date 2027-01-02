@@ -636,3 +636,21 @@ h3 {
     font-size: clamp(18px, calc((100vw - 248px) / var(--w, 5)), 32px) !important;
   }
 }
+
+/* Label obrolan: biru tetap, karena aksen beberapa bahasa kurang kontras dengan teksnya. */
+.tuu-chat {
+  background: var(--laut-3);
+  color: #fff;
+}
+
+/* Jawaban yang sudah diperiksa selalu berlatar hijau atau merah muda terang, juga di tema
+   gelap, jadi teks dan tombol suara di dalamnya kembali memakai warna tema terang. */
+.ex-option[data-state],
+.lesson-foot[data-result] {
+  --sheet: #ffffff;
+  --ink: #06194d;
+  --ink-2: #3b5288;
+  --stroke: #0a2f8f;
+  --pen: var(--laut-3);
+  --on-pen: #ffffff;
+}

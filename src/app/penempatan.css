@@ -63,7 +63,7 @@
   border: 2px solid var(--stroke);
   border-radius: var(--r-pill);
   background: var(--highlight);
-  color: #1b1f3b;
+  color: var(--ink);
   font: 700 0.95rem / 1 var(--font-display);
 }
 
